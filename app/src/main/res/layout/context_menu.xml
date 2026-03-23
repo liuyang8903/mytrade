@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.metaquotes.channels.CustomScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+    <FrameLayout
+        android:id="@+id/clickable_frame"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@+id/container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleX="0.95"
+            android:scaleY="0.95">
+            <FrameLayout
+                android:id="@+id/itemView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_gravity="end"
+                android:id="@+id/recycler_popup_menu"
+                android:background="@drawable/context_menu_background"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/popup_chat_message_menu_margin"
+                android:scaleX="0"
+                android:scaleY="0"
+                android:elevation="4dp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+        </LinearLayout>
+    </FrameLayout>
+</net.metaquotes.channels.CustomScrollView>

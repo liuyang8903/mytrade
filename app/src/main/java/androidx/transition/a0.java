@@ -1,0 +1,134 @@
+package androidx.transition;
+
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.ObjectAnimator;
+import android.animation.PropertyValuesHolder;
+import android.animation.TimeInterpolator;
+import android.util.Property;
+import android.view.View;
+import androidx.transition.Transition;
+import defpackage.a12;
+import defpackage.tr2;
+
+/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* loaded from: classes.dex */
+abstract class a0 {
+    static Animator a(View view, y yVar, int i, int i2, float f, float f2, float f3, float f4, TimeInterpolator timeInterpolator, Transition transition) {
+        float translationX = view.getTranslationX();
+        float translationY = view.getTranslationY();
+        if (((int[]) yVar.b.getTag(a12.i)) != null) {
+            f = (r2[0] - i) + translationX;
+            f2 = (r2[1] - i2) + translationY;
+        }
+        view.setTranslationX(f);
+        view.setTranslationY(f2);
+        if (f == f3 && f2 == f4) {
+            return null;
+        }
+        ObjectAnimator ofPropertyValuesHolder = ObjectAnimator.ofPropertyValuesHolder(view, PropertyValuesHolder.ofFloat((Property<?, Float>) View.TRANSLATION_X, f, f3), PropertyValuesHolder.ofFloat((Property<?, Float>) View.TRANSLATION_Y, f2, f4));
+        a aVar = new a(view, yVar.b, translationX, translationY);
+        transition.b(aVar);
+        ofPropertyValuesHolder.addListener(aVar);
+        ofPropertyValuesHolder.setInterpolator(timeInterpolator);
+        return ofPropertyValuesHolder;
+    }
+
+    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    private static class a extends AnimatorListenerAdapter implements Transition.f {
+        private final View a;
+        private final View b;
+        private int[] c;
+        private float d;
+        private float e;
+        private final float f;
+        private final float g;
+        private boolean h;
+
+        a(View view, View view2, float f, float f2) {
+            this.b = view;
+            this.a = view2;
+            this.f = f;
+            this.g = f2;
+            int i = a12.i;
+            int[] iArr = (int[]) view2.getTag(i);
+            this.c = iArr;
+            if (iArr != null) {
+                view2.setTag(i, null);
+            }
+        }
+
+        private void h() {
+            if (this.c == null) {
+                this.c = new int[2];
+            }
+            this.b.getLocationOnScreen(this.c);
+            this.a.setTag(a12.i, this.c);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void b(Transition transition) {
+            h();
+            this.d = this.b.getTranslationX();
+            this.e = this.b.getTranslationY();
+            this.b.setTranslationX(this.f);
+            this.b.setTranslationY(this.g);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void c(Transition transition, boolean z) {
+            if (this.h) {
+                return;
+            }
+            this.a.setTag(a12.i, null);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void d(Transition transition) {
+            c(transition, false);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void e(Transition transition) {
+            this.h = true;
+            this.b.setTranslationX(this.f);
+            this.b.setTranslationY(this.g);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public /* synthetic */ void f(Transition transition, boolean z) {
+            tr2.b(this, transition, z);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void g(Transition transition) {
+            this.b.setTranslationX(this.d);
+            this.b.setTranslationY(this.e);
+        }
+
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationCancel(Animator animator) {
+            this.h = true;
+            this.b.setTranslationX(this.f);
+            this.b.setTranslationY(this.g);
+        }
+
+        @Override // android.animation.Animator.AnimatorListener
+        public void onAnimationEnd(Animator animator, boolean z) {
+            if (z) {
+                return;
+            }
+            this.b.setTranslationX(this.f);
+            this.b.setTranslationY(this.g);
+        }
+
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationEnd(Animator animator) {
+            onAnimationEnd(animator, false);
+        }
+
+        @Override // androidx.transition.Transition.f
+        public void a(Transition transition) {
+        }
+    }
+}

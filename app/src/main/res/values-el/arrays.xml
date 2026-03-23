@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Διάγραμμα ράβδων</item>
+        <item>Κηροπήγιο</item>
+        <item>Διάγραμμα με γραμμές</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Απόκρυψη όγκων</item>
+        <item>Εμφάνιση όγκων ελάχιστης μεταβολής</item>
+        <item>Εμφάνιση πραγματικών όγκων</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Ποτέ</item>
+        <item>Μόνο στην σίγαση</item>
+        <item>Πάντα</item>
+    </array>
+</resources>

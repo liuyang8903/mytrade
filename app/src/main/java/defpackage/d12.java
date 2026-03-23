@@ -1,0 +1,53 @@
+package defpackage;
+
+/* loaded from: classes.dex */
+public abstract class d12 {
+    public static final int A = 2131362915;
+    public static final int B = 2131362916;
+    public static final int C = 2131362917;
+    public static final int D = 2131362923;
+    public static final int E = 2131362925;
+    public static final int F = 2131362927;
+    public static final int G = 2131362928;
+    public static final int H = 2131362930;
+    public static final int I = 2131362931;
+    public static final int J = 2131362933;
+    public static final int K = 2131362935;
+    public static final int L = 2131362981;
+    public static final int M = 2131362998;
+    public static final int N = 2131363006;
+    public static final int O = 2131363039;
+    public static final int P = 2131363040;
+    public static final int Q = 2131363094;
+    public static final int R = 2131363095;
+    public static final int S = 2131363122;
+    public static final int T = 2131363123;
+    public static final int U = 2131363129;
+    public static final int V = 2131363141;
+    public static final int a = 2131361858;
+    public static final int b = 2131361859;
+    public static final int c = 2131361860;
+    public static final int d = 2131361865;
+    public static final int e = 2131361866;
+    public static final int f = 2131361872;
+    public static final int g = 2131361876;
+    public static final int h = 2131361878;
+    public static final int i = 2131361880;
+    public static final int j = 2131361944;
+    public static final int k = 2131361951;
+    public static final int l = 2131362020;
+    public static final int m = 2131362154;
+    public static final int n = 2131362155;
+    public static final int o = 2131362179;
+    public static final int p = 2131362180;
+    public static final int q = 2131362195;
+    public static final int r = 2131362196;
+    public static final int s = 2131362258;
+    public static final int t = 2131362291;
+    public static final int u = 2131362340;
+    public static final int v = 2131362361;
+    public static final int w = 2131362376;
+    public static final int x = 2131362428;
+    public static final int y = 2131362565;
+    public static final int z = 2131362785;
+}

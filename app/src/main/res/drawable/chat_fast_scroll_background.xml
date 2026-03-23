@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp"/>
+            <solid android:color="@color/chat_fast_scroll_background"/>
+            <stroke
+                android:width="1dp"
+                android:color="@color/chat_fast_scroll_border"/>
+        </shape>
+    </item>
+</layer-list>

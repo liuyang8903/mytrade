@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="?android:attr/selectableItemBackground"
+    android:focusable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingTop="8dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp">
+        <net.metaquotes.common.ui.RobotoTextView
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@+id/title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/rate_experience"
+            android:layout_weight="1"/>
+        <LinearLayout
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView style="@style/RateStar"/>
+            <ImageView style="@style/RateStar"/>
+            <ImageView style="@style/RateStar"/>
+            <ImageView style="@style/RateStar"/>
+            <ImageView style="@style/RateStar"/>
+        </LinearLayout>
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@+id/navigate_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:tint="#8e8e93"/>
+    </LinearLayout>
+</LinearLayout>

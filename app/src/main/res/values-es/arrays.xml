@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Barras</item>
+        <item>Velas japonesas</item>
+        <item>Líneas</item>
+    </array>
+    <array name="chart_volumes">
+        <item>No mostrar volúmenes</item>
+        <item>Mostrar volúmenes de tick</item>
+        <item>Mostrar volúmenes reales</item>
+    </array>
+    <array name="download_modes">
+        <item>Nunca</item>
+        <item>Solo con Wi-Fi</item>
+        <item>Siempre</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Nunca</item>
+        <item>Sólo en modo silencioso</item>
+        <item>Siempre</item>
+    </array>
+</resources>

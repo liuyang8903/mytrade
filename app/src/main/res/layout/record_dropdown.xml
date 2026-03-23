@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <net.metaquotes.common.ui.RobotoTextView
+        android:textSize="15sp"
+        android:textColor="@color/list_item_base_color"
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:id="@+id/param_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"/>
+</LinearLayout>

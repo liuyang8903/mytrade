@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Bar chart</item>
+        <item>Candlestick</item>
+        <item>Chart Garis</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Jangan tampilkan volume</item>
+        <item>Tampilkan volume tick</item>
+        <item>Tampilkan volume sebenarnya</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Tidak Pernah</item>
+        <item>Hanya saat diam</item>
+        <item>Selalu</item>
+    </array>
+</resources>

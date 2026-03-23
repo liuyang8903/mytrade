@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Sloupcový graf</item>
+        <item>Svíčkový graf</item>
+        <item>Čárový graf</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Nezobrazovat objemy</item>
+        <item>Zobrazit zaškrtávací objemy</item>
+        <item>Zobrazit skutečné objemy</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Nikdy</item>
+        <item>Pouze při tichém módu</item>
+        <item>Vždy</item>
+    </array>
+</resources>

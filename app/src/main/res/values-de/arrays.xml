@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Balkenchart</item>
+        <item>Kerzenchart</item>
+        <item>Linienchart</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Volumen ausblenden</item>
+        <item>Tick-Volumen einblenden</item>
+        <item>Echte Volumen einblenden</item>
+    </array>
+    <array name="download_modes">
+        <item>Nie</item>
+        <item>Nur über WLAN</item>
+        <item>Immer</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Nie</item>
+        <item>Nur im Ruhemodus</item>
+        <item>Immer</item>
+    </array>
+</resources>

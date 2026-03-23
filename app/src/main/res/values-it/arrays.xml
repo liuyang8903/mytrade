@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Grafico a Barre</item>
+        <item>Candela</item>
+        <item>Grafico a linea</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Nascondi volumi</item>
+        <item>Mostra volumi tick</item>
+        <item>Mostra volumi reali</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Mai</item>
+        <item>Solo quando silenzioso</item>
+        <item>Sempre</item>
+    </array>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>Бары</item>
+        <item>Японские свечи</item>
+        <item>Линии</item>
+    </array>
+    <array name="chart_volumes">
+        <item>Не показывать объемы</item>
+        <item>Показывать тиковые объемы</item>
+        <item>Показывать реальные объемы</item>
+    </array>
+    <array name="download_modes">
+        <item>Никогда</item>
+        <item>Только по Wi-Fi</item>
+        <item>Всегда</item>
+    </array>
+    <array name="vibration_modes">
+        <item>Никогда</item>
+        <item>Только в режиме без звука</item>
+        <item>Всегда</item>
+    </array>
+</resources>

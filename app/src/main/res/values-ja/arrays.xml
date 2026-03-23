@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>バーチャート</item>
+        <item>ローソク足</item>
+        <item>ラインチャート</item>
+    </array>
+    <array name="chart_volumes">
+        <item>出来高を表示しない</item>
+        <item>ティックボリュームを表示</item>
+        <item>実出来高を表示</item>
+    </array>
+    <array name="download_modes">
+        <item>ダウンロードしない</item>
+        <item>Wi-Fiのみ</item>
+        <item>常時</item>
+    </array>
+    <array name="vibration_modes">
+        <item>使用しない</item>
+        <item>サイレントモード時のみ</item>
+        <item>常時</item>
+    </array>
+</resources>

@@ -1,0 +1,522 @@
+package net.metaquotes.metatrader4.ui.selected;
+
+import android.app.AlertDialog;
+import android.content.ActivityNotFoundException;
+import android.content.DialogInterface;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.content.res.Resources;
+import android.graphics.Paint;
+import android.graphics.Rect;
+import android.net.Uri;
+import android.os.Bundle;
+import android.util.DisplayMetrics;
+import android.view.LayoutInflater;
+import android.view.Menu;
+import android.view.MenuInflater;
+import android.view.MenuItem;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.AdapterView;
+import android.widget.ListAdapter;
+import android.widget.ListView;
+import android.widget.TextView;
+import android.widget.ViewFlipper;
+import androidx.fragment.app.FragmentActivity;
+import defpackage.c32;
+import defpackage.db2;
+import defpackage.e62;
+import defpackage.gy2;
+import defpackage.hs1;
+import defpackage.i71;
+import defpackage.of1;
+import defpackage.ok2;
+import defpackage.qj0;
+import defpackage.sy1;
+import defpackage.u10;
+import defpackage.vd1;
+import defpackage.yj0;
+import java.util.ArrayList;
+import net.metaquotes.common.ui.CardView;
+import net.metaquotes.common.ui.RobotoButton;
+import net.metaquotes.common.ui.RobotoTextView;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.terminal.Publisher;
+import net.metaquotes.metatrader4.tools.Journal;
+import net.metaquotes.metatrader4.tools.Settings;
+import net.metaquotes.metatrader4.types.SelectedRecord;
+import net.metaquotes.metatrader4.ui.common.EmptyDataStub;
+import net.metaquotes.metatrader4.ui.selected.SelectedFragment;
+
+/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* loaded from: classes.dex */
+public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b implements AdapterView.OnItemClickListener, View.OnClickListener, AdapterView.OnItemLongClickListener {
+    private db2 J0;
+    private int K0;
+    private View L0;
+    private TextView M0;
+    private View N0;
+    private View O0;
+    private ListView P0;
+    e62 Q0;
+    hs1 R0;
+    private final sy1 S0;
+    private final sy1 T0;
+    private final sy1 U0;
+    sy1 V0;
+
+    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    class a implements sy1 {
+        a() {
+        }
+
+        @Override // defpackage.sy1
+        public void a(int i, int i2, Object obj) {
+            if (!SelectedFragment.this.J0.h() || SelectedFragment.this.s0() == null || SelectedFragment.this.P0 == null) {
+                return;
+            }
+            for (int i3 = 0; i3 < SelectedFragment.this.P0.getChildCount(); i3++) {
+                ((BaseSelectedView) SelectedFragment.this.P0.getChildAt(i3)).a();
+            }
+        }
+    }
+
+    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    public interface b {
+        void A(int i);
+
+        void v(int i);
+    }
+
+    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    private class c extends ok2 {
+        public c(ListView listView) {
+            super(listView);
+            l(true, true);
+        }
+
+        @Override // defpackage.ok2
+        protected void k(int i) {
+            super.k(i);
+            if (i == 4) {
+                if (d() != 1) {
+                    SelectedFragment.this.Q0.d(R.id.content, R.id.nav_trade, null);
+                    return;
+                }
+                gy2 H = SelectedFragment.this.H();
+                if (H instanceof b) {
+                    b bVar = (b) H;
+                    SelectedRecord selectedRecord = (SelectedRecord) SelectedFragment.this.J0.getItem(c());
+                    if (selectedRecord != null) {
+                        bVar.A(selectedRecord.a);
+                    }
+                }
+            }
+        }
+    }
+
+    public SelectedFragment() {
+        super(2);
+        this.K0 = 0;
+        this.S0 = new sy1() { // from class: za2
+            @Override // defpackage.sy1
+            public final void a(int i, int i2, Object obj) {
+                SelectedFragment.this.O2(i, i2, obj);
+            }
+        };
+        this.T0 = new a();
+        this.U0 = new sy1() { // from class: ab2
+            @Override // defpackage.sy1
+            public final void a(int i, int i2, Object obj) {
+                SelectedFragment.this.P2(i, i2, obj);
+            }
+        };
+        this.V0 = new sy1() { // from class: bb2
+            @Override // defpackage.sy1
+            public final void a(int i, int i2, Object obj) {
+                SelectedFragment.this.Q2(i, i2, obj);
+            }
+        };
+    }
+
+    private void N2(View view) {
+        this.O0 = view.findViewById(R.id.rate_layout);
+        this.L0 = view.findViewById(R.id.text_yes);
+        this.N0 = view.findViewById(R.id.text_no);
+        this.M0 = (TextView) view.findViewById(R.id.rate_text);
+        if (this.K0 != 0) {
+            W2(this.L0, R.string.rate_it);
+            W2(this.N0, R.string.rate_not_now);
+            int i = this.K0;
+            if (i == 1) {
+                W2(this.M0, R.string.rate_hint);
+            } else if (i == 2) {
+                W2(this.M0, R.string.rate_us);
+            }
+        } else {
+            W2(this.L0, R.string.rate_yes);
+            W2(this.N0, R.string.rate_no);
+            W2(this.M0, R.string.rate_text);
+        }
+        CardView cardView = (CardView) view.findViewById(R.id.cardview_no);
+        CardView cardView2 = (CardView) view.findViewById(R.id.cardview_yes);
+        View view2 = this.L0;
+        if (view2 == null || this.N0 == null || this.M0 == null || cardView == null || cardView2 == null) {
+            return;
+        }
+        view2.setOnClickListener(this);
+        this.N0.setOnClickListener(this);
+        int S2 = S2(this.L0) + this.L0.getPaddingLeft() + this.L0.getPaddingRight();
+        cardView.setMinimumWidth(S2);
+        cardView2.setMinimumWidth(S2);
+        this.L0.setMinimumWidth(S2);
+        this.N0.setMinimumWidth(S2);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void O2(int i, int i2, Object obj) {
+        Y2();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void P2(int i, int i2, Object obj) {
+        Z2();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void Q2(int i, int i2, Object obj) {
+        u2();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void R2(SelectedRecord selectedRecord, vd1 vd1Var, DialogInterface dialogInterface, int i) {
+        T2(selectedRecord, vd1Var.d(i));
+        dialogInterface.dismiss();
+    }
+
+    private int S2(View view) {
+        Paint paint = view instanceof RobotoButton ? ((RobotoButton) view).getPaint() : view instanceof RobotoTextView ? ((TextView) view).getPaint() : new Paint();
+        Rect rect = new Rect();
+        H().getWindowManager().getDefaultDisplay().getMetrics(new DisplayMetrics());
+        paint.getTextBounds(o0(R.string.rate_yes), 0, o0(R.string.rate_yes).length(), rect);
+        int width = rect.width() + rect.left;
+        paint.getTextBounds(o0(R.string.rate_no), 0, o0(R.string.rate_no).length(), rect);
+        int width2 = rect.width() + rect.left;
+        paint.getTextBounds(o0(R.string.rate_not_now), 0, o0(R.string.rate_not_now).length(), rect);
+        int width3 = rect.width() + rect.left;
+        paint.getTextBounds(o0(R.string.rate_it), 0, o0(R.string.rate_it).length(), rect);
+        return Math.max(Math.max(width, width2), Math.max(width3, rect.width() + rect.left));
+    }
+
+    private void T2(SelectedRecord selectedRecord, int i) {
+        gy2 H = H();
+        if (H instanceof b) {
+            b bVar = (b) H;
+            if (i == R.id.menu_selected_new_order) {
+                if (selectedRecord != null) {
+                    this.R0.g(selectedRecord.b);
+                }
+            } else if (i == R.id.menu_chart) {
+                if (selectedRecord != null) {
+                    bVar.A(selectedRecord.a);
+                }
+            } else if (i == R.id.menu_properties) {
+                if (selectedRecord != null) {
+                    bVar.v(selectedRecord.a);
+                }
+            } else if (i == R.id.menu_mode) {
+                Settings.o("MarketWatch.ViewMode", Settings.c("MarketWatch.ViewMode", 1) == 1 ? 0 : 1);
+                Z2();
+            }
+        }
+    }
+
+    private void U2() {
+        this.K0 = 0;
+        W2(this.N0, R.string.rate_no);
+        W2(this.L0, R.string.rate_yes);
+        W2(this.M0, R.string.rate_text);
+        View view = this.O0;
+        if (view != null) {
+            view.setVisibility(8);
+        }
+        c32.f();
+    }
+
+    private void V2() {
+        this.Q0.d(of1.j() ? R.id.content_dialog : R.id.content, R.id.nav_send_description, null);
+    }
+
+    private void W2(View view, int i) {
+        try {
+            if (view instanceof TextView) {
+                ((TextView) view).setText(i);
+            }
+        } catch (Resources.NotFoundException | IllegalStateException | NullPointerException unused) {
+        }
+    }
+
+    private void X2() {
+        String packageName;
+        FragmentActivity H = H();
+        if (H == null || (packageName = H.getPackageName()) == null || packageName.length() == 0) {
+            return;
+        }
+        try {
+            Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("market://details?id=" + packageName));
+            intent.addFlags(1207959552);
+            H.startActivity(intent);
+        } catch (ActivityNotFoundException unused) {
+            Journal.add("Android", "Unable to open market application");
+            H.startActivity(new Intent("android.intent.action.VIEW", Uri.parse("https://play.google.com/store/apps/details?id=" + packageName)));
+        }
+        View view = this.O0;
+        if (view != null) {
+            view.setVisibility(8);
+        }
+        c32.a();
+    }
+
+    private void Y2() {
+        View s0;
+        net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
+        if (r0 == null) {
+            return;
+        }
+        ArrayList arrayList = new ArrayList();
+        if (r0.selectedGet(arrayList)) {
+            this.J0.c(arrayList);
+            if (y0() && (s0 = s0()) != null) {
+                ViewFlipper viewFlipper = (ViewFlipper) s0.findViewById(R.id.view_flipper);
+                EmptyDataStub emptyDataStub = (EmptyDataStub) s0.findViewById(R.id.empty_data_stub);
+                if (this.P0 == null || viewFlipper == null || emptyDataStub == null) {
+                    return;
+                }
+                int i = (arrayList.isEmpty() || !r0.accountsIsBasesVisible()) ? 0 : 1;
+                if (i == 0) {
+                    emptyDataStub.h(EmptyDataStub.a.n);
+                } else {
+                    emptyDataStub.g();
+                }
+                viewFlipper.setDisplayedChild(i);
+            }
+        }
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
+        return layoutInflater.inflate(R.layout.fragment_selected_symbols, viewGroup, false);
+    }
+
+    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    public void V0() {
+        super.V0();
+        Publisher.unsubscribe(32767, this.U0);
+    }
+
+    public void Z2() {
+        int c2;
+        ListView listView;
+        if (this.J0 == null || (c2 = Settings.c("MarketWatch.ViewMode", 0)) == this.J0.g()) {
+            return;
+        }
+        db2 db2Var = new db2(this.J0.f(), c2);
+        db2Var.a(this.J0);
+        this.J0.d();
+        this.J0 = db2Var;
+        if (!y0() || s0() == null || (listView = this.P0) == null) {
+            return;
+        }
+        listView.setAdapter((ListAdapter) this.J0);
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public boolean c1(MenuItem menuItem) {
+        int itemId = menuItem.getItemId();
+        if (itemId == R.id.menu_symbols) {
+            this.Q0.d(R.id.content, R.id.nav_symbols_folders, null);
+            yj0.a.SYMBOLS.b();
+            return true;
+        }
+        if (itemId != R.id.menu_edit) {
+            return super.c1(menuItem);
+        }
+        this.Q0.d(R.id.content, R.id.nav_quotes_edit, null);
+        return true;
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void e1() {
+        super.e1();
+        Publisher.unsubscribe(9100, this.S0);
+        Publisher.unsubscribe(9101, this.T0);
+        Publisher.unsubscribe(1, this.V0);
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void j1() {
+        super.j1();
+        if (z0() || A0()) {
+            return;
+        }
+        Y2();
+        Publisher.subscribe(9100, this.S0);
+        Publisher.subscribe(9101, this.T0);
+        Publisher.subscribe(1, this.V0);
+    }
+
+    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    public void l1() {
+        super.l1();
+        B2();
+        z2(R.string.tab_quotes);
+        if (this.O0 != null) {
+            if (c32.e()) {
+                this.O0.setVisibility(0);
+                c32.k();
+            } else {
+                this.O0.setVisibility(8);
+                this.K0 = 0;
+            }
+        }
+    }
+
+    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    public void n1(View view, Bundle bundle) {
+        super.n1(view, bundle);
+        this.J0 = new db2(H(), Settings.c("MarketWatch.ViewMode", 1));
+        ListView listView = (ListView) view.findViewById(R.id.selected_list);
+        this.P0 = listView;
+        if (listView != null) {
+            new i71(this.P0, R.id.list_view_state_quotes).a(t0());
+            this.P0.setAdapter((ListAdapter) this.J0);
+            this.P0.setOnItemClickListener(this);
+            if (!of1.j()) {
+                ListView listView2 = this.P0;
+                listView2.setOnTouchListener(new c(listView2));
+            }
+            this.P0.setOnItemLongClickListener(this);
+        }
+        Publisher.subscribe(32767, this.U0);
+        N2(view);
+        yj0.a.MARKET_WATCH.b();
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        long j;
+        net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
+        FragmentActivity H = H();
+        if (view == null || r0 == null || H == null) {
+            return;
+        }
+        try {
+            j = H.getPackageManager().getPackageInfo(H.getPackageName(), 0).lastUpdateTime / 1000;
+        } catch (PackageManager.NameNotFoundException | NullPointerException unused) {
+            j = -1;
+        }
+        int id = view.getId();
+        if (id != R.id.text_yes) {
+            if (id == R.id.text_no) {
+                int i = this.K0;
+                if (i == 0) {
+                    W2(this.L0, R.string.rate_it);
+                    W2(this.N0, R.string.rate_not_now);
+                    W2(this.M0, R.string.rate_us);
+                    this.K0 = 2;
+                    return;
+                }
+                if (i == 1 || i == 2) {
+                    qj0.r(c32.d(), c32.b(), j);
+                    U2();
+                    return;
+                }
+                return;
+            }
+            return;
+        }
+        int i2 = this.K0;
+        if (i2 == 0) {
+            W2(this.L0, R.string.rate_it);
+            W2(this.N0, R.string.rate_not_now);
+            W2(this.M0, R.string.rate_hint);
+            this.K0 = 1;
+            return;
+        }
+        if (i2 == 1) {
+            qj0.p((c32.d() + (System.currentTimeMillis() / 1000)) - c32.c(), c32.b() + 1, j);
+            X2();
+        } else {
+            if (i2 != 2) {
+                return;
+            }
+            qj0.o(c32.d(), c32.b(), j);
+            U2();
+            c32.j();
+            V2();
+        }
+    }
+
+    @Override // android.widget.AdapterView.OnItemClickListener
+    public void onItemClick(AdapterView adapterView, View view, int i, long j) {
+        gy2 H = H();
+        if (H instanceof b) {
+            b bVar = (b) H;
+            if (!of1.j()) {
+                adapterView.showContextMenuForChild(view);
+                return;
+            }
+            SelectedRecord selectedRecord = (SelectedRecord) this.J0.getItem(i);
+            if (selectedRecord != null) {
+                bVar.A(selectedRecord.a);
+            }
+        }
+    }
+
+    @Override // android.widget.AdapterView.OnItemLongClickListener
+    public boolean onItemLongClick(AdapterView adapterView, View view, int i, long j) {
+        final SelectedRecord selectedRecord;
+        net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
+        FragmentActivity H = H();
+        boolean z = false;
+        if (r0 == null || H == null || (selectedRecord = (SelectedRecord) this.J0.getItem(i)) == null) {
+            return false;
+        }
+        int i2 = Settings.c("MarketWatch.ViewMode", 1) == 0 ? R.string.view_mode_extended : R.string.view_mode_simple;
+        final vd1 vd1Var = new vd1(H);
+        if (r0.tradeAllowed() && r0.selectedIsTradable(selectedRecord.a) && selectedRecord.f() >= 0) {
+            z = true;
+        }
+        vd1Var.c(H.getString(R.string.menu_new_order), R.id.menu_selected_new_order, z);
+        if (!of1.j()) {
+            vd1Var.a(H.getString(R.string.menu_chart), R.id.menu_chart);
+        }
+        vd1Var.a(H.getString(R.string.menu_symbol_info), R.id.menu_properties);
+        vd1Var.a(H.getString(i2), R.id.menu_mode);
+        AlertDialog.Builder builder = new AlertDialog.Builder(H);
+        builder.setTitle(selectedRecord.b);
+        builder.setAdapter(vd1Var, new DialogInterface.OnClickListener() { // from class: ya2
+            @Override // android.content.DialogInterface.OnClickListener
+            public final void onClick(DialogInterface dialogInterface, int i3) {
+                SelectedFragment.this.R2(selectedRecord, vd1Var, dialogInterface, i3);
+            }
+        });
+        builder.create().show();
+        return true;
+    }
+
+    @Override // defpackage.jc
+    public void w2(Menu menu, MenuInflater menuInflater) {
+        u10 u10Var = new u10(N());
+        net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
+        MenuItem add = menu.add(0, R.id.menu_symbols, 1, R.string.menu_add);
+        add.setIcon(u10Var.d(R.drawable.ic_menu_add));
+        add.setShowAsAction(6);
+        if (r0 != null) {
+            add.setEnabled(r0.s0());
+        }
+        MenuItem add2 = menu.add(0, R.id.menu_edit, 1, R.string.menu_edit);
+        add2.setIcon(u10Var.d(R.drawable.ic_edit));
+        add2.setShowAsAction(6);
+    }
+}

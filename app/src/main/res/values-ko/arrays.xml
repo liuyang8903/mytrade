@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>바 차트</item>
+        <item>캔들 차트</item>
+        <item>선 차트</item>
+    </array>
+    <array name="chart_volumes">
+        <item>거래량 생략</item>
+        <item>틱 거래량 보기</item>
+        <item>실 거래량 보기</item>
+    </array>
+    <array name="download_modes">
+        <item>하지 않음</item>
+        <item>WiFi 연결 시에만</item>
+        <item>항상</item>
+    </array>
+    <array name="vibration_modes">
+        <item>안함</item>
+        <item>무음시에만</item>
+        <item>항상</item>
+    </array>
+</resources>

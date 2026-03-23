@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/menu_footer_container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageButton
+        android:id="@+id/settings"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@drawable/ic_menu_settings_gray"
+        style="@android:style/Widget.Holo.Button.Borderless"/>
+    <ImageButton
+        android:id="@+id/about"
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:src="@drawable/ic_menu_about_gray"
+        style="@android:style/Widget.Holo.Button.Borderless"/>
+</LinearLayout>

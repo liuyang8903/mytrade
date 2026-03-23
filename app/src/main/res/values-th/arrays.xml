@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>กราฟแท่ง</item>
+        <item>แท่งเทียน</item>
+        <item>กราฟเส้น</item>
+    </array>
+    <array name="chart_volumes">
+        <item>ไม่แสดง volume</item>
+        <item>แสดง tick volume</item>
+        <item>แสดง real volume</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>ไม่ใช้</item>
+        <item>เมื่อใช้โหมดเงียบเท่านั้น</item>
+        <item>เสมอ</item>
+    </array>
+</resources>

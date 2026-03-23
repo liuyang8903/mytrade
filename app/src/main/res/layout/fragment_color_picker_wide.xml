@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:background="@color/dialog_title"
+        android:layout_width="match_parent"
+        android:layout_height="65dp">
+        <TextView
+            android:textColor="@color/tabbar_selected"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="16dp"
+            android:text="@string/line_color"
+            style="@style/DialogWindowTitle"/>
+    </LinearLayout>
+    <View
+        android:background="@color/tabbar_selected"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"/>
+    <ScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet
+                android:id="@+id/colors"
+                android:layout_width="wrap_content"
+                android:layout_height="400dp"
+                android:layout_margin="10dp"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

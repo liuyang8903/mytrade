@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="chart_line_types">
+        <item>柱形圖</item>
+        <item>蠟燭圖</item>
+        <item>線型圖</item>
+    </array>
+    <array name="chart_volumes">
+        <item>不顯示交易量</item>
+        <item>顯示最小交易量</item>
+        <item>顯示真實交易量</item>
+    </array>
+    <array name="download_modes">
+        <item>Never</item>
+        <item>Use Wi-Fi only</item>
+        <item>Always</item>
+    </array>
+    <array name="vibration_modes">
+        <item>從不</item>
+        <item>只在靜默時</item>
+        <item>總是</item>
+    </array>
+</resources>

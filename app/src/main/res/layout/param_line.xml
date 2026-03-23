@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="5dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <net.metaquotes.common.ui.MetaTraderSpinner
+        android:gravity="bottom|right"
+        android:id="@+id/param_value"
+        android:paddingRight="12dp"
+        android:layout_width="0px"
+        android:layout_height="44dp"
+        android:layout_marginRight="6dp"
+        android:layout_weight="1"
+        style="@style/MQSpinner"/>
+    <net.metaquotes.metatrader4.ui.indicators.view.LineStyleView
+        android:id="@+id/param_line"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="15dp"/>
+</LinearLayout>

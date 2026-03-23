@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:paddingLeft="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="47.5dp"
+    android:minHeight="47.5dp">
+    <net.metaquotes.common.ui.RobotoTextView
+        android:gravity="bottom"
+        android:id="@+id/caption"
+        android:paddingRight="16dp"
+        android:paddingBottom="2dp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        style="@style/ExpandedListHeader"/>
+    <View
+        android:background="@color/color_list_divider"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"/>
+</LinearLayout>
