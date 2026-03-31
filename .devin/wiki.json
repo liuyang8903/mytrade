@@ -1,0 +1,58 @@
+{
+  "repo_notes": [
+    {
+      "content": "This is a MetaTrader 4 Android mobile trading application. The codebase has three primary layers: the UI Layer (Android Fragments and Material Components), the Service/Integration Layer (GMS, Firebase, and IPC), and the Data/Core Layer (Paging, Persistence, and the Terminal Engine). The app bridges a high-performance C++ trading engine via JNI with two native libraries: libmt4.so (trading terminal core) and libchannels.so (messaging/social networking). There are 300+ JNI native methods across 29 classes. The wiki/JNI-Native-Methods-Reference.md file contains a complete reference of all native method declarations.",
+      "author": "System"
+    },
+    {
+      "content": "Main directories: app/src/main/java/net/metaquotes/metatrader4/ui/ contains the primary trading UI (Charts, Trade, History, Orders). app/src/main/java/net/metaquotes/channels/ contains the messaging and social networking components. app/src/main/java/net/metaquotes/metatrader4/terminal/ contains the Terminal engine classes with JNI bindings to libmt4.so. app/src/main/java/net/metaquotes/tools/ contains utility classes like Journal, MQString, ExceptionHandler, BrokerSignature, ContactDevSignature.",
+      "author": "System"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Architecture Overview",
+      "purpose": "High-level overview of the MetaTrader 4 Android application architecture, including the three-layer design (UI, Service/Integration, Data/Core), the JNI bridge to C++ native libraries (libmt4.so and libchannels.so), and how the components interact."
+    },
+    {
+      "title": "Trading Terminal Engine",
+      "purpose": "Document the terminal engine classes in net.metaquotes.metatrader4.terminal/, including the class hierarchy (TerminalNative -> TerminalNetwork -> TerminalServers -> TerminalAccounts -> TerminalSymbols -> TerminalSelected -> TerminalTrade -> TerminalHistory -> TerminalObject -> TerminalNews -> TerminalMail), how they bridge to libmt4.so, and how the singleton pattern manages the connection to trading servers.",
+      "parent": "Architecture Overview"
+    },
+    {
+      "title": "Messaging and Channels System",
+      "purpose": "Document the messaging and social networking subsystem in net.metaquotes.channels/, including SocketChatEngine, NotificationsBase, DownloadDispatcher, NativeAvatar, ChatApi, and how they bridge to libchannels.so for MQL5-based private chats, public channels, and group management.",
+      "parent": "Architecture Overview"
+    },
+    {
+      "title": "JNI Native Methods Reference",
+      "purpose": "Comprehensive reference of all 300+ JNI native method declarations across 29 classes, grouped by class. For each class, document the full package path, the native library it belongs to (libmt4.so or libchannels.so), and list every native method with its access modifier, signature, and source line number. Use the data from wiki/JNI-Native-Methods-Reference.md as the primary source. The classes include: SocketChatEngine (83 methods), TerminalHistory (57), TerminalTrade (35), NotificationsBase (22), TerminalAccounts (22), TerminalNews (17), TerminalSelected (17), TerminalServers (15), TerminalMail (14), TerminalNetwork (12), TerminalObject (9), TerminalNative (7), TerminalSymbols (7), ChartRenderer (6), ChannelsBinFileAnalyticsBase (5), Journal (5), MQString (5), ExceptionHandler (3), MT4Application (2), DownloadDispatcher (2), NativeAvatar (2), ChatApi (1), ComplaintSignature (1), ConnectionState (1), CryptUtil (1), MiniatureBase (1), WhiteLabelsLoader (1), BrokerSignature (1), ContactDevSignature (1).",
+      "parent": "Architecture Overview",
+      "page_notes": [
+        {
+          "content": "This page should include a summary overview table listing all 29 classes with their native library and method count, followed by detailed sections for each class. Each class section should include: the full file path, native library (libmt4.so or libchannels.so), method count, and a table of all native methods with access modifier, method signature, and line number. Reference the complete data in wiki/JNI-Native-Methods-Reference.md."
+        }
+      ]
+    },
+    {
+      "title": "UI Architecture",
+      "purpose": "Document the UI layer including Android Fragments, Material Components, Jetpack Navigation, the modular Fragment system for Charts, Trade, History, and Orders views, and custom LayoutManagers for high-frequency chart and message rendering.",
+      "parent": "Architecture Overview"
+    },
+    {
+      "title": "Chart Rendering System",
+      "purpose": "Document the ChartRenderer class and OpenGL-based chart rendering system, including how it draws price bars/candles, manages textures and alphabets for text rendering, and interacts with the native libmt4.so library for chart data.",
+      "parent": "UI Architecture"
+    },
+    {
+      "title": "Data and Paging System",
+      "purpose": "Document the asynchronous paging system for loading large datasets (trade history, message threads), the snapshot-based data loading mechanism, and the InvalidationTracker for SQLite table change monitoring.",
+      "parent": "Architecture Overview"
+    },
+    {
+      "title": "Tools and Utilities",
+      "purpose": "Document utility classes in net.metaquotes.metatrader4.tools/ including Journal (logging), MQString (character encoding bridge between Java and native code), ExceptionHandler (crash reporting), and signature generation classes (BrokerSignature, ContactDevSignature).",
+      "parent": "Architecture Overview"
+    }
+  ]
+}
