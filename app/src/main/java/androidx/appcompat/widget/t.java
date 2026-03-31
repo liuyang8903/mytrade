@@ -5,9 +5,9 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.ViewParent;
-import defpackage.jf2;
+import defpackage.pq2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class t implements View.OnTouchListener, View.OnAttachStateChangeListener {
     private final float m;
@@ -20,7 +20,7 @@ public abstract class t implements View.OnTouchListener, View.OnAttachStateChang
     private int t;
     private final int[] u = new int[2];
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a implements Runnable {
         a() {
         }
@@ -34,7 +34,7 @@ public abstract class t implements View.OnTouchListener, View.OnAttachStateChang
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b implements Runnable {
         b() {
         }
@@ -69,7 +69,7 @@ public abstract class t implements View.OnTouchListener, View.OnAttachStateChang
     private boolean f(MotionEvent motionEvent) {
         s sVar;
         View view = this.p;
-        jf2 b2 = b();
+        pq2 b2 = b();
         if (b2 != null && b2.a() && (sVar = (s) b2.k()) != null && sVar.isShown()) {
             MotionEvent obtainNoHistory = MotionEvent.obtainNoHistory(motionEvent);
             i(view, obtainNoHistory);
@@ -173,12 +173,12 @@ public abstract class t implements View.OnTouchListener, View.OnAttachStateChang
         return true;
     }
 
-    public abstract jf2 b();
+    public abstract pq2 b();
 
     protected abstract boolean c();
 
     protected boolean d() {
-        jf2 b2 = b();
+        pq2 b2 = b();
         if (b2 == null || !b2.a()) {
             return true;
         }

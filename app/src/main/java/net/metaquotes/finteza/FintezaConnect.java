@@ -7,15 +7,15 @@ import android.net.Uri;
 import android.os.Build;
 import android.os.SystemClock;
 import android.text.TextUtils;
-import defpackage.hm0;
-import defpackage.hn1;
-import defpackage.k42;
-import defpackage.mu2;
-import defpackage.of1;
-import defpackage.pu2;
-import defpackage.s70;
-import defpackage.tw1;
-import defpackage.vw0;
+import defpackage.a83;
+import defpackage.ee2;
+import defpackage.i11;
+import defpackage.ml1;
+import defpackage.o52;
+import defpackage.sp0;
+import defpackage.tt1;
+import defpackage.x73;
+import defpackage.x80;
 import java.io.File;
 import java.io.FileFilter;
 import java.io.IOException;
@@ -36,7 +36,7 @@ import javax.net.ssl.SSLException;
 import net.metaquotes.common.tools.Keep;
 import net.metaquotes.metatrader4.tools.Settings;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public final class FintezaConnect {
@@ -61,12 +61,12 @@ public final class FintezaConnect {
     private static final String USERNAME = "MetaTrader 4 Android";
     private static volatile FintezaConnect _sInstance;
     private String _mId;
-    private final tw1 _mPreferences;
+    private final o52 _mPreferences;
     private final Runnable _mSendThreadWrapper;
     private volatile boolean _mStopFlag;
     private final long _mTimeStartSession;
     private String _mUserAgent;
-    private final hm0 journal;
+    private final sp0 journal;
     private String screenResolution;
     private final Object _mSync = new Object();
     private Thread _mThread = null;
@@ -84,7 +84,7 @@ public final class FintezaConnect {
     private String _mCdn = "";
     private String _mPing = "0";
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -101,7 +101,7 @@ public final class FintezaConnect {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements FileFilter {
         b() {
         }
@@ -112,7 +112,7 @@ public final class FintezaConnect {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c {
         final String a;
         final int b;
@@ -144,23 +144,23 @@ public final class FintezaConnect {
         }
     }
 
-    private FintezaConnect(Context context, hm0 hm0Var, short s, String str) {
+    private FintezaConnect(Context context, sp0 sp0Var, short s, String str) {
         this._mUserAgent = null;
-        this.journal = hm0Var;
-        k42.l();
+        this.journal = sp0Var;
+        ee2.l();
         this._mId = str;
         this._mTimeStartSession = SystemClock.elapsedRealtime();
         this._mUserAgent = getUserAgent(getVersion(context));
-        this.screenResolution = of1.e(context);
+        this.screenResolution = ml1.e(context);
         setProduct(s);
-        tw1 tw1Var = new tw1(context);
-        this._mPreferences = tw1Var;
-        createNewUniqIfNotValid(tw1Var, context);
+        o52 o52Var = new o52(context);
+        this._mPreferences = o52Var;
+        createNewUniqIfNotValid(o52Var, context);
         this._mSendThreadWrapper = new a();
-        long b2 = tw1Var.b();
+        long b2 = o52Var.b();
         long currentTimeMillis = System.currentTimeMillis() / 1000;
         if (b2 == 0 || b2 > currentTimeMillis || b2 + 315360000 < currentTimeMillis) {
-            tw1Var.m(currentTimeMillis);
+            o52Var.m(currentTimeMillis);
         }
     }
 
@@ -174,7 +174,7 @@ public final class FintezaConnect {
 
     private void appendExtras(Uri.Builder builder, long j) {
         String valueOf = String.valueOf(this._mPreferences.b());
-        builder.appendQueryParameter("model", of1.j() ? "tablet" : "mobile");
+        builder.appendQueryParameter("model", ml1.j() ? "tablet" : "mobile");
         builder.appendQueryParameter("fv_date", valueOf);
         builder.appendQueryParameter("model_device", Build.DEVICE);
         builder.appendQueryParameter("model_vendor", Build.BRAND);
@@ -209,12 +209,12 @@ public final class FintezaConnect {
         }
     }
 
-    private void createNewUniqIfNotValid(tw1 tw1Var, Context context) {
-        String e = tw1Var.e();
-        if (e == null || e.isEmpty() || new pu2().b(e)) {
+    private void createNewUniqIfNotValid(o52 o52Var, Context context) {
+        String e = o52Var.e();
+        if (e == null || e.isEmpty() || new a83().b(e)) {
             return;
         }
-        tw1Var.p(new mu2().b(context), tw1Var.i());
+        o52Var.p(new x73().b(context), o52Var.i());
     }
 
     public static String getBrokerServerName() {
@@ -325,7 +325,7 @@ public final class FintezaConnect {
     private static String getUserAgent(String str) {
         StringBuilder sb = new StringBuilder();
         sb.append(USERNAME);
-        sb.append(of1.j() ? " Tablet" : " Mobile");
+        sb.append(ml1.j() ? " Tablet" : " Mobile");
         sb.append("/4.");
         sb.append(str);
         sb.append(" (Android ");
@@ -344,10 +344,10 @@ public final class FintezaConnect {
         return packageInfo != null ? packageInfo.versionName.substring(4) : "";
     }
 
-    public static synchronized void initialize(Context context, hm0 hm0Var, short s, String str) {
+    public static synchronized void initialize(Context context, sp0 sp0Var, short s, String str) {
         synchronized (FintezaConnect.class) {
             if (_sInstance == null) {
-                _sInstance = new FintezaConnect(context, hm0Var, s, str);
+                _sInstance = new FintezaConnect(context, sp0Var, s, str);
             }
         }
     }
@@ -380,11 +380,11 @@ public final class FintezaConnect {
                 httpURLConnection.setRequestMethod(str);
             }
             if (!TextUtils.isEmpty(this._mUserAgent)) {
-                httpURLConnection.setRequestProperty("User-Agent", vw0.d(this._mUserAgent));
+                httpURLConnection.setRequestProperty("User-Agent", i11.d(this._mUserAgent));
             }
-            String c2 = new s70().a("server", this._mBrokerServer).c();
-            httpURLConnection.setRequestProperty("Cookie", vw0.d(c2));
-            k42.y(str2, c2, this._mUserAgent);
+            String c2 = new x80().a("server", this._mBrokerServer).c();
+            httpURLConnection.setRequestProperty("Cookie", i11.d(c2));
+            ee2.y(str2, c2, this._mUserAgent);
             return httpURLConnection;
         } catch (MalformedURLException | ProtocolException | IOException unused) {
             return null;
@@ -435,7 +435,7 @@ public final class FintezaConnect {
             return $assertionsDisabled;
         }
         Uri.Builder builder = new Uri.Builder();
-        builder.scheme("https").authority("content.mql5.com").appendPath("tr");
+        builder.scheme("https").authority("content.finteza.com").appendPath("tr");
         builder.appendQueryParameter("event", cVar.e + " " + cVar.f);
         if (!TextUtils.isEmpty(cVar.a)) {
             builder.appendQueryParameter("id", cVar.a);
@@ -527,7 +527,7 @@ public final class FintezaConnect {
             } else if (TextUtils.equals(next.f, INSTALL_FINISH)) {
                 Settings.m("MQAPI.First.Shipped", true);
             }
-            if (!hn1.d()) {
+            if (!tt1.d()) {
                 try {
                     Thread.sleep(5000L);
                 } catch (InterruptedException unused) {

@@ -9,14 +9,14 @@ import android.os.Handler;
 import androidx.lifecycle.i;
 import androidx.lifecycle.t;
 import androidx.lifecycle.w;
-import defpackage.p61;
-import defpackage.rh0;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.ek0;
+import defpackage.k61;
+import defpackage.ob1;
+import defpackage.qc0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class t implements p61 {
+public final class t implements ob1 {
     public static final b u = new b(null);
     private static final t v = new t();
     private int m;
@@ -25,7 +25,7 @@ public final class t implements p61 {
     private boolean o = true;
     private boolean p = true;
     private final n r = new n(this);
-    private final Runnable s = new Runnable() { // from class: dx1
+    private final Runnable s = new Runnable() { // from class: h62
         @Override // java.lang.Runnable
         public final void run() {
             t.j(t.this);
@@ -33,7 +33,7 @@ public final class t implements p61 {
     };
     private final w.a t = new d();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
         public static final a a = new a();
 
@@ -41,24 +41,24 @@ public final class t implements p61 {
         }
 
         public static final void a(Activity activity, Application.ActivityLifecycleCallbacks activityLifecycleCallbacks) {
-            v11.e(activity, "activity");
-            v11.e(activityLifecycleCallbacks, "callback");
+            k61.e(activity, "activity");
+            k61.e(activityLifecycleCallbacks, "callback");
             activity.registerActivityLifecycleCallbacks(activityLifecycleCallbacks);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b {
-        public /* synthetic */ b(sa0 sa0Var) {
+        public /* synthetic */ b(qc0 qc0Var) {
             this();
         }
 
-        public final p61 a() {
+        public final ob1 a() {
             return t.v;
         }
 
         public final void b(Context context) {
-            v11.e(context, "context");
+            k61.e(context, "context");
             t.v.i(context);
         }
 
@@ -66,11 +66,11 @@ public final class t implements p61 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class c extends rh0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class c extends ek0 {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        public static final class a extends rh0 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static final class a extends ek0 {
             final /* synthetic */ t this$0;
 
             a(t tVar) {
@@ -79,13 +79,13 @@ public final class t implements p61 {
 
             @Override // android.app.Application.ActivityLifecycleCallbacks
             public void onActivityPostResumed(Activity activity) {
-                v11.e(activity, "activity");
+                k61.e(activity, "activity");
                 this.this$0.f();
             }
 
             @Override // android.app.Application.ActivityLifecycleCallbacks
             public void onActivityPostStarted(Activity activity) {
-                v11.e(activity, "activity");
+                k61.e(activity, "activity");
                 this.this$0.g();
             }
         }
@@ -93,29 +93,29 @@ public final class t implements p61 {
         c() {
         }
 
-        @Override // defpackage.rh0, android.app.Application.ActivityLifecycleCallbacks
+        @Override // defpackage.ek0, android.app.Application.ActivityLifecycleCallbacks
         public void onActivityCreated(Activity activity, Bundle bundle) {
-            v11.e(activity, "activity");
+            k61.e(activity, "activity");
             if (Build.VERSION.SDK_INT < 29) {
                 w.n.b(activity).f(t.this.t);
             }
         }
 
-        @Override // defpackage.rh0, android.app.Application.ActivityLifecycleCallbacks
+        @Override // defpackage.ek0, android.app.Application.ActivityLifecycleCallbacks
         public void onActivityPaused(Activity activity) {
-            v11.e(activity, "activity");
+            k61.e(activity, "activity");
             t.this.e();
         }
 
         @Override // android.app.Application.ActivityLifecycleCallbacks
         public void onActivityPreCreated(Activity activity, Bundle bundle) {
-            v11.e(activity, "activity");
+            k61.e(activity, "activity");
             a.a(activity, new a(t.this));
         }
 
-        @Override // defpackage.rh0, android.app.Application.ActivityLifecycleCallbacks
+        @Override // defpackage.ek0, android.app.Application.ActivityLifecycleCallbacks
         public void onActivityStopped(Activity activity) {
-            v11.e(activity, "activity");
+            k61.e(activity, "activity");
             t.this.h();
         }
     }
@@ -129,8 +129,8 @@ public final class t implements p61 {
         tVar.l();
     }
 
-    @Override // defpackage.p61
-    public i E() {
+    @Override // defpackage.ob1
+    public i G() {
         return this.r;
     }
 
@@ -139,7 +139,7 @@ public final class t implements p61 {
         this.n = i;
         if (i == 0) {
             Handler handler = this.q;
-            v11.b(handler);
+            k61.b(handler);
             handler.postDelayed(this.s, 700L);
         }
     }
@@ -153,7 +153,7 @@ public final class t implements p61 {
                 this.o = false;
             } else {
                 Handler handler = this.q;
-                v11.b(handler);
+                k61.b(handler);
                 handler.removeCallbacks(this.s);
             }
         }
@@ -174,11 +174,11 @@ public final class t implements p61 {
     }
 
     public final void i(Context context) {
-        v11.e(context, "context");
+        k61.e(context, "context");
         this.q = new Handler();
         this.r.i(i.a.ON_CREATE);
         Context applicationContext = context.getApplicationContext();
-        v11.c(applicationContext, "null cannot be cast to non-null type android.app.Application");
+        k61.c(applicationContext, "null cannot be cast to non-null type android.app.Application");
         ((Application) applicationContext).registerActivityLifecycleCallbacks(new c());
     }
 
@@ -196,7 +196,7 @@ public final class t implements p61 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class d implements w.a {
         d() {
         }

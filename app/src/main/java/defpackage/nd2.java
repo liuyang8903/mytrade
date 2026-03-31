@@ -1,34 +1,34 @@
 package defpackage;
 
-import android.app.Application;
-import android.app.Service;
+import java.util.regex.MatchResult;
+import java.util.regex.Matcher;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class nd2 implements ws0 {
-    private final Service m;
-    private Object n;
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface a {
-        md2 a();
-    }
-
-    public nd2(Service service) {
-        this.m = service;
-    }
-
-    private Object a() {
-        Application application = this.m.getApplication();
-        mw1.d(application instanceof ws0, "Hilt service must be attached to an @HiltAndroidApp Application. Found: %s", application.getClass());
-        return ((a) vi0.a(application, a.class)).a().a(this.m).build();
-    }
-
-    @Override // defpackage.ws0
-    public Object e() {
-        if (this.n == null) {
-            this.n = a();
+public abstract class nd2 {
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final wh1 e(Matcher matcher, int i, CharSequence charSequence) {
+        if (matcher.find(i)) {
+            return new yh1(matcher, charSequence);
         }
-        return this.n;
+        return null;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final wh1 f(Matcher matcher, CharSequence charSequence) {
+        if (matcher.matches()) {
+            return new yh1(matcher, charSequence);
+        }
+        return null;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final e61 g(MatchResult matchResult) {
+        return jc2.j(matchResult.start(), matchResult.end());
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final e61 h(MatchResult matchResult, int i) {
+        return jc2.j(matchResult.start(i), matchResult.end(i));
     }
 }

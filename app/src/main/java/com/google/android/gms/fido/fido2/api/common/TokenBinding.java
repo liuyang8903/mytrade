@@ -3,12 +3,12 @@ package com.google.android.gms.fido.fido2.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.dd3;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.ht3;
+import defpackage.pi2;
+import defpackage.x42;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TokenBinding extends AbstractSafeParcelable {
     public static final Parcelable.Creator<TokenBinding> CREATOR = new i();
@@ -17,7 +17,7 @@ public class TokenBinding extends AbstractSafeParcelable {
     private final TokenBindingStatus m;
     private final String n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public enum TokenBindingStatus implements Parcelable {
         PRESENT("present"),
         SUPPORTED("supported"),
@@ -30,7 +30,7 @@ public class TokenBinding extends AbstractSafeParcelable {
             this.m = str;
         }
 
-        public static TokenBindingStatus a(String str) {
+        public static TokenBindingStatus d(String str) {
             for (TokenBindingStatus tokenBindingStatus : values()) {
                 if (str.equals(tokenBindingStatus.m)) {
                     return tokenBindingStatus;
@@ -55,7 +55,7 @@ public class TokenBinding extends AbstractSafeParcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(String str) {
             super(String.format("TokenBindingStatus %s not supported", str));
@@ -63,21 +63,13 @@ public class TokenBinding extends AbstractSafeParcelable {
     }
 
     TokenBinding(String str, String str2) {
-        kw1.l(str);
+        x42.l(str);
         try {
-            this.m = TokenBindingStatus.a(str);
+            this.m = TokenBindingStatus.d(str);
             this.n = str2;
         } catch (a e) {
             throw new IllegalArgumentException(e);
         }
-    }
-
-    public String c0() {
-        return this.n;
-    }
-
-    public String d0() {
-        return this.m.toString();
     }
 
     public boolean equals(Object obj) {
@@ -85,18 +77,26 @@ public class TokenBinding extends AbstractSafeParcelable {
             return false;
         }
         TokenBinding tokenBinding = (TokenBinding) obj;
-        return dd3.a(this.m, tokenBinding.m) && dd3.a(this.n, tokenBinding.n);
+        return ht3.a(this.m, tokenBinding.m) && ht3.a(this.n, tokenBinding.n);
     }
 
     public int hashCode() {
         return Arrays.hashCode(new Object[]{this.m, this.n});
     }
 
+    public String m0() {
+        return this.n;
+    }
+
+    public String n0() {
+        return this.m.toString();
+    }
+
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a2 = z72.a(parcel);
-        z72.t(parcel, 2, d0(), false);
-        z72.t(parcel, 3, c0(), false);
-        z72.b(parcel, a2);
+        int a2 = pi2.a(parcel);
+        pi2.t(parcel, 2, n0(), false);
+        pi2.t(parcel, 3, m0(), false);
+        pi2.b(parcel, a2);
     }
 }

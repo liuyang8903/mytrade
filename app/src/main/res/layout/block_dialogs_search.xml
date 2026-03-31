@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
     android:id="@+id/dialogs_search"
-    android:background="@color/background"
+    android:background="?attr/channelsColorBackground"
     android:focusable="true"
     android:focusableInTouchMode="true"
     android:visibility="gone"
@@ -18,7 +18,8 @@
         android:layout_marginLeft="24dp"
         android:layout_marginTop="16dp"
         android:layout_marginRight="24dp"
-        android:layout_alignParentTop="true">
+        android:layout_alignParentTop="true"
+        android:layout_marginHorizontal="24dp">
         <EditText
             android:textSize="16sp"
             android:textColorHint="@drawable/edit_text_hint_selector"
@@ -31,7 +32,8 @@
             android:layout_height="36dp"
             android:hint="@string/chat_search"
             android:singleLine="true"
-            android:textAlignment="viewStart"/>
+            android:textAlignment="viewStart"
+            android:paddingHorizontal="8dp"/>
         <ImageView
             android:id="@+id/search_close"
             android:visibility="gone"
@@ -44,10 +46,10 @@
     </RelativeLayout>
     <com.google.android.material.tabs.TabLayout
         android:id="@+id/tabs"
-        android:background="@color/background"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_below="@+id/edit_search_container"
+        app:tabBackground="?attr/channelsColorBackground"
         app:tabIndicatorColor="@color/dialogs_search_tab_selected_text_color"
         app:tabSelectedTextColor="@color/dialogs_search_tab_selected_text_color"
         app:tabTextAppearance="@android:style/TextAppearance.Widget.TabWidget">
@@ -69,7 +71,7 @@
     </com.google.android.material.tabs.TabLayout>
     <View
         android:id="@+id/separator"
-        android:background="@color/separator_color"
+        android:background="?attr/channelsColorBorder"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_below="@+id/tabs"/>

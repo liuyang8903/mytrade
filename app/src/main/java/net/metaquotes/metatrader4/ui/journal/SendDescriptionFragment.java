@@ -18,11 +18,11 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.dm0;
-import defpackage.e62;
-import defpackage.ji2;
-import defpackage.mb2;
-import defpackage.u10;
+import defpackage.eu2;
+import defpackage.gp0;
+import defpackage.jg2;
+import defpackage.lm2;
+import defpackage.u20;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
@@ -32,8 +32,9 @@ import net.metaquotes.metatrader4.tools.ExceptionHandler;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.types.AccountRecord;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SendDescriptionFragment extends b implements TextWatcher {
     private EditText J0;
@@ -42,9 +43,9 @@ public class SendDescriptionFragment extends b implements TextWatcher {
     private int M0 = -1;
     private String N0 = null;
     boolean O0 = false;
-    e62 P0;
+    jg2 P0;
 
-    private void H2(Intent intent, Activity activity) {
+    private void I2(Intent intent, Activity activity) {
         String str = this.N0;
         if (str == null) {
             return;
@@ -53,11 +54,11 @@ public class SendDescriptionFragment extends b implements TextWatcher {
             intent.putExtra("android.intent.extra.STREAM", Uri.fromFile(new File(this.N0)));
             return;
         }
-        StringBuilder h = ji2.h();
-        if (h == null) {
+        StringBuilder g = eu2.g();
+        if (g == null) {
             return;
         }
-        String sb = h.toString();
+        String sb = g.toString();
         if (str.startsWith(sb)) {
             str = activity.getCacheDir().getAbsolutePath() + str.substring(sb.length());
         }
@@ -67,11 +68,11 @@ public class SendDescriptionFragment extends b implements TextWatcher {
             file.delete();
             FileOutputStream fileOutputStream = new FileOutputStream(file);
             FileInputStream fileInputStream = new FileInputStream(this.N0);
-            byte[] bArr = new byte[1024];
+            byte[] bArr = new byte[Segment.SHARE_MINIMUM];
             while (true) {
                 int read = fileInputStream.read(bArr);
                 if (read <= 0) {
-                    intent.putExtra("android.intent.extra.STREAM", dm0.a(activity, "net.metaquotes.metatrader4", file));
+                    intent.putExtra("android.intent.extra.STREAM", gp0.a(activity, "net.metaquotes.metatrader4", file));
                     return;
                 }
                 fileOutputStream.write(bArr, 0, read);
@@ -80,7 +81,7 @@ public class SendDescriptionFragment extends b implements TextWatcher {
         }
     }
 
-    private boolean I2() {
+    private boolean J2() {
         String str;
         FragmentActivity H = H();
         if (H == null || this.J0 == null) {
@@ -135,7 +136,7 @@ public class SendDescriptionFragment extends b implements TextWatcher {
         intent.putExtra("android.intent.extra.EMAIL", new String[]{"mobile@metaquotes.net"});
         intent.putExtra("android.intent.extra.SUBJECT", str2);
         intent.putExtra("android.intent.extra.TEXT", sb.toString());
-        H2(intent, H);
+        I2(intent, H);
         Journal.flush();
         try {
             intent.addFlags(1207959552);
@@ -159,15 +160,15 @@ public class SendDescriptionFragment extends b implements TextWatcher {
         }
     }
 
-    public void J2(String str) {
+    public void K2(String str) {
         this.L0 = str;
     }
 
-    public void K2(String str) {
+    public void L2(String str) {
         this.N0 = str;
     }
 
-    public void L2(int i) {
+    public void M2(int i) {
         this.M0 = i;
     }
 
@@ -178,23 +179,23 @@ public class SendDescriptionFragment extends b implements TextWatcher {
 
     @Override // androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
-        return menuItem.getItemId() == R.id.description_done ? I2() : super.c1(menuItem);
+        return menuItem.getItemId() == R.id.description_done ? J2() : super.c1(menuItem);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        C2();
-        z2(R.string.problem_description);
+        D2();
+        A2(R.string.problem_description);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        mb2 mb2Var = new mb2(L());
-        J2(mb2Var.k());
-        L2(mb2Var.m());
-        K2(mb2Var.l());
+        lm2 lm2Var = new lm2(L());
+        K2(lm2Var.k());
+        M2(lm2Var.m());
+        L2(lm2Var.l());
         EditText editText = (EditText) view.findViewById(R.id.problem_description);
         this.J0 = editText;
         String str = this.L0;
@@ -209,19 +210,19 @@ public class SendDescriptionFragment extends b implements TextWatcher {
     @Override // android.text.TextWatcher
     public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
         this.O0 = this.J0.getText().length() >= this.M0;
-        u2();
+        v2();
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         MenuItem add = menu.add(0, R.id.description_done, 0, R.string.button_done);
-        u10 u10Var = new u10(R1());
-        add.setIcon(this.O0 ? u10Var.d(R.drawable.ic_send_mail) : u10Var.c(R.drawable.ic_send_mail, R.color.gray_7));
+        u20 u20Var = new u20(R1());
+        add.setIcon(this.O0 ? u20Var.d(R.drawable.ic_send_mail) : u20Var.c(R.drawable.ic_send_mail, R.color.gray_7));
         add.setShowAsAction(2);
         if (this.M0 != -1) {
             add.setEnabled(this.O0);
         }
-        super.w2(menu, menuInflater);
+        super.x2(menu, menuInflater);
     }
 
     @Override // android.text.TextWatcher

@@ -1,69 +1,47 @@
 package defpackage;
 
-import defpackage.oj2;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class e71 implements fc2 {
-    private final fc2 a;
-    private final int b;
+public class e71 extends d71 {
 
-    public /* synthetic */ e71(fc2 fc2Var, sa0 sa0Var) {
-        this(fc2Var);
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class a {
+        public static final a a = new a();
+        public static final Integer b;
 
-    @Override // defpackage.fc2
-    public oc2 c() {
-        return oj2.b.a;
-    }
-
-    @Override // defpackage.fc2
-    public int d() {
-        return this.b;
-    }
-
-    @Override // defpackage.fc2
-    public String e(int i) {
-        return String.valueOf(i);
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        static {
+            Integer num;
+            Object obj;
+            Integer num2 = null;
+            try {
+                obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);
+            } catch (Throwable unused) {
+            }
+            if (obj instanceof Integer) {
+                num = (Integer) obj;
+                if (num != null && num.intValue() > 0) {
+                    num2 = num;
+                }
+                b = num2;
+            }
+            num = null;
+            if (num != null) {
+                num2 = num;
+            }
+            b = num2;
         }
-        if (!(obj instanceof e71)) {
-            return false;
+
+        private a() {
         }
-        e71 e71Var = (e71) obj;
-        return v11.a(this.a, e71Var.a) && v11.a(a(), e71Var.a());
     }
 
-    @Override // defpackage.fc2
-    public fc2 f(int i) {
-        if (i >= 0) {
-            return this.a;
-        }
-        throw new IllegalArgumentException(("Illegal index " + i + ", " + a() + " expects only non-negative indices").toString());
+    private final boolean c(int i) {
+        Integer num = a.b;
+        return num == null || num.intValue() >= i;
     }
 
-    @Override // defpackage.fc2
-    public boolean g(int i) {
-        if (i >= 0) {
-            return false;
-        }
-        throw new IllegalArgumentException(("Illegal index " + i + ", " + a() + " expects only non-negative indices").toString());
-    }
-
-    public int hashCode() {
-        return (this.a.hashCode() * 31) + a().hashCode();
-    }
-
-    public String toString() {
-        return a() + '(' + this.a + ')';
-    }
-
-    private e71(fc2 fc2Var) {
-        this.a = fc2Var;
-        this.b = 1;
+    @Override // defpackage.m22
+    public hc2 b() {
+        return c(34) ? new p22() : super.b();
     }
 }

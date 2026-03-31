@@ -1,39 +1,11 @@
 package defpackage;
 
-import android.os.Looper;
-import java.util.Collections;
-import java.util.Set;
-import java.util.WeakHashMap;
+import androidx.fragment.app.Fragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ut0 {
-    private static final Set a = Collections.newSetFromMap(new WeakHashMap());
+public interface ut0 {
+    ut0 a(Fragment fragment);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface a extends b50 {
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface b extends kq1 {
-    }
-
-    public static Set b() {
-        Set set = a;
-        synchronized (set) {
-        }
-        return set;
-    }
-
-    public abstract com.google.android.gms.common.api.internal.a a(com.google.android.gms.common.api.internal.a aVar);
-
-    public abstract Looper c();
-
-    public boolean d(rf2 rf2Var) {
-        throw new UnsupportedOperationException();
-    }
-
-    public void e() {
-        throw new UnsupportedOperationException();
-    }
+    tt0 build();
 }

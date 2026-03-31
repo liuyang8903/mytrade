@@ -1,91 +1,42 @@
 package defpackage;
 
-import android.content.Context;
-import android.view.View;
-import android.view.ViewGroup;
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class d61 extends RecyclerView.h {
-    protected final Context d;
-    protected int e = 0;
-    private View f;
+public final class d61 extends z51 {
+    private final int m;
+    private final int n;
+    private boolean o;
+    private int p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public class a extends b {
-        public a(ViewGroup viewGroup, View view) {
-            super(view);
-            RecyclerView.p layoutManager = ((RecyclerView) viewGroup).getLayoutManager();
-            if (layoutManager != null) {
-                d61.this.f.setLayoutParams(new RecyclerView.LayoutParams(layoutManager.t0(), -2));
-            }
+    public d61(int i, int i2, int i3) {
+        this.m = i3;
+        this.n = i2;
+        boolean z = false;
+        if (i3 <= 0 ? i >= i2 : i <= i2) {
+            z = true;
         }
+        this.o = z;
+        this.p = z ? i : i2;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public class b extends RecyclerView.d0 {
-        public b(View view) {
-            super(view);
-        }
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.o;
     }
 
-    public d61(Context context) {
-        this.d = context;
-    }
-
-    protected abstract void J(Object obj, int i, b bVar);
-
-    protected abstract Object K(int i);
-
-    protected long L(int i) {
-        return -1L;
-    }
-
-    protected abstract View M(ViewGroup viewGroup);
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    /* renamed from: N, reason: merged with bridge method [inline-methods] */
-    public void w(b bVar, int i) {
-        boolean z = i == 0 && this.f != null;
-        int i2 = i - (this.f != null ? 1 : 0);
-        J(z ? null : K(i2), i2, bVar);
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    /* renamed from: O, reason: merged with bridge method [inline-methods] */
-    public b y(ViewGroup viewGroup, int i) {
-        return (i != 0 || this.f == null) ? new b(M(viewGroup)) : new a(viewGroup, this.f);
-    }
-
-    public void P(View view) {
-        this.f = view;
-        n();
-    }
-
-    public void Q(int i) {
-        this.e = i;
-        n();
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public int a() {
-        return this.e + (this.f != null ? 1 : 0);
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public long i(int i) {
-        return L(i - (this.f != null ? 1 : 0));
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public int j(int i) {
-        if (i == 0 && this.f != null) {
-            return 0;
-        }
-        if (m()) {
+    @Override // defpackage.z51
+    public int nextInt() {
+        int i = this.p;
+        if (i != this.n) {
+            this.p = this.m + i;
             return i;
         }
-        return 1;
+        if (!this.o) {
+            throw new NoSuchElementException();
+        }
+        this.o = false;
+        return i;
     }
 }

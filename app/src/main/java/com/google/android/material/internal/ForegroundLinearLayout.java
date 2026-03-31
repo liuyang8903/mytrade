@@ -8,11 +8,10 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.Gravity;
 import androidx.appcompat.widget.LinearLayoutCompat;
-import defpackage.j22;
-import defpackage.v22;
-import defpackage.xo2;
+import defpackage.tb2;
+import defpackage.z03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ForegroundLinearLayout extends LinearLayoutCompat {
     private Drawable B;
@@ -152,16 +151,16 @@ public class ForegroundLinearLayout extends LinearLayoutCompat {
         super(context, attributeSet, i);
         this.C = new Rect();
         this.D = new Rect();
-        this.E = v22.H0;
+        this.E = 119;
         this.F = true;
         this.G = false;
-        TypedArray i2 = xo2.i(context, attributeSet, j22.V3, i, 0, new int[0]);
-        this.E = i2.getInt(j22.X3, this.E);
-        Drawable drawable = i2.getDrawable(j22.W3);
+        TypedArray i2 = z03.i(context, attributeSet, tb2.O3, i, 0, new int[0]);
+        this.E = i2.getInt(tb2.Q3, this.E);
+        Drawable drawable = i2.getDrawable(tb2.P3);
         if (drawable != null) {
             setForeground(drawable);
         }
-        this.F = i2.getBoolean(j22.Y3, true);
+        this.F = i2.getBoolean(tb2.R3, true);
         i2.recycle();
     }
 }

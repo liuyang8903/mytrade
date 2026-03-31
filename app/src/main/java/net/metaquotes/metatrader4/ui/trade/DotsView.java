@@ -7,10 +7,10 @@ import android.graphics.Paint;
 import android.graphics.RectF;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.of1;
+import defpackage.ml1;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class DotsView extends View {
     private final RectF m;
@@ -34,8 +34,8 @@ public class DotsView extends View {
 
     @Override // android.view.View
     protected void onDraw(Canvas canvas) {
-        int c = (int) of1.c(8.0f, getResources());
-        float c2 = of1.c(2.5f, getResources());
+        int c = (int) ml1.c(8.0f, getResources());
+        float c2 = ml1.c(2.5f, getResources());
         int width = getWidth() / c;
         this.m.bottom = getHeight();
         RectF rectF = this.m;

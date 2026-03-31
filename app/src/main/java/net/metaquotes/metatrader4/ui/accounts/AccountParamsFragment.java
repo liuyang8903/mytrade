@@ -19,10 +19,10 @@ import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.n1;
-import defpackage.of1;
-import defpackage.ug1;
+import defpackage.g1;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.vm1;
 import java.util.regex.Pattern;
 import net.metaquotes.common.ui.MetaTraderSpinner;
 import net.metaquotes.metatrader4.R;
@@ -31,7 +31,7 @@ import net.metaquotes.metatrader4.types.ServerLabelInfo;
 import net.metaquotes.metatrader4.types.ServerRecord;
 import net.metaquotes.metatrader4.ui.accounts.AccountParamsFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AccountParamsFragment extends k implements AdapterView.OnItemSelectedListener {
     private static final Pattern O0 = Pattern.compile("[a-zA-Z0-9\\+\\._%\\-\\+]{1,256}@[a-zA-Z0-9][a-zA-Z0-9\\-]{0,64}(\\.[a-zA-Z0-9][a-zA-Z0-9\\-]{0,25})+");
@@ -39,9 +39,9 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
     private MetaTraderSpinner.a K0;
     private MetaTraderSpinner.a L0;
     private ServerRecord M0 = null;
-    e62 N0;
+    jg2 N0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a extends BaseAdapter {
         private static final int[] o = {3000, 5000, 10000, 25000, 50000, 100000, 500000, 1000000, 5000000};
         private final LayoutInflater m;
@@ -115,7 +115,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         public final int a;
 
@@ -128,7 +128,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c {
         public final String a;
         public final String b;
@@ -143,17 +143,6 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    public static /* synthetic */ boolean H2(TextView textView, View view, MotionEvent motionEvent) {
-        if (textView != null) {
-            textView.requestFocus();
-            InputMethodManager inputMethodManager = (InputMethodManager) textView.getContext().getSystemService("input_method");
-            if (inputMethodManager != null) {
-                inputMethodManager.showSoftInput(textView, 0);
-            }
-        }
-        return false;
-    }
-
     public static /* synthetic */ boolean I2(TextView textView, View view, MotionEvent motionEvent) {
         if (textView != null) {
             textView.requestFocus();
@@ -165,7 +154,18 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         return false;
     }
 
-    public static /* synthetic */ boolean J2(EditText editText, View view, MotionEvent motionEvent) {
+    public static /* synthetic */ boolean J2(TextView textView, View view, MotionEvent motionEvent) {
+        if (textView != null) {
+            textView.requestFocus();
+            InputMethodManager inputMethodManager = (InputMethodManager) textView.getContext().getSystemService("input_method");
+            if (inputMethodManager != null) {
+                inputMethodManager.showSoftInput(textView, 0);
+            }
+        }
+        return false;
+    }
+
+    public static /* synthetic */ boolean K2(EditText editText, View view, MotionEvent motionEvent) {
         if (editText != null) {
             editText.requestFocus();
             InputMethodManager inputMethodManager = (InputMethodManager) editText.getContext().getSystemService("input_method");
@@ -176,7 +176,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         return false;
     }
 
-    private int M2(String str) {
+    private int N2(String str) {
         if (TextUtils.isEmpty(str)) {
             return R.string.email_required;
         }
@@ -186,7 +186,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         return 0;
     }
 
-    private int N2(String str) {
+    private int O2(String str) {
         if (TextUtils.isEmpty(str)) {
             return R.string.name_required;
         }
@@ -216,7 +216,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    private int O2(String str) {
+    private int P2(String str) {
         if (TextUtils.isEmpty(str)) {
             return R.string.phone_required;
         }
@@ -235,11 +235,11 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void P2(View view) {
-        L2();
+    public /* synthetic */ void Q2(View view) {
+        M2();
     }
 
-    private void R2(View view, String str) {
+    private void S2(View view, String str) {
         View selectedView;
         TextView textView;
         View findViewById;
@@ -247,7 +247,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
             findViewById.setEnabled(false);
         }
         this.J0.a(str);
-        if (of1.j()) {
+        if (ml1.j()) {
             TextView textView2 = (TextView) view.findViewById(R.id.deposit_currency);
             if (textView2 != null) {
                 textView2.setText(str);
@@ -262,14 +262,14 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         textView.setText(str);
     }
 
-    private void S2(View view) {
+    private void T2(View view) {
         this.J0 = new a(R1());
         Spinner spinner = (Spinner) view.findViewById(R.id.deposit);
         spinner.setAdapter((SpinnerAdapter) this.J0);
         spinner.setSelection(5);
     }
 
-    private void T2(View view, ServerLabelInfo serverLabelInfo) {
+    private void U2(View view, ServerLabelInfo serverLabelInfo) {
         MetaTraderSpinner.a aVar = new MetaTraderSpinner.a(view.getContext(), R.layout.record_param_spinner, R.id.param_title);
         this.L0 = aVar;
         aVar.setDropDownViewResource(R.layout.record_param_spinner_dropdown);
@@ -287,7 +287,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    private void U2(View view, ServerLabelInfo serverLabelInfo) {
+    private void V2(View view, ServerLabelInfo serverLabelInfo) {
         MetaTraderSpinner.a aVar = new MetaTraderSpinner.a(view.getContext(), R.layout.record_param_spinner, R.id.param_title);
         this.K0 = aVar;
         aVar.setDropDownViewResource(R.layout.record_param_spinner_dropdown);
@@ -306,7 +306,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
     }
 
-    private void V2(View view, ServerRecord serverRecord) {
+    private void W2(View view, ServerRecord serverRecord) {
         if (view == null || serverRecord == null) {
             return;
         }
@@ -318,10 +318,10 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         if (textView2 != null) {
             textView2.setText(serverRecord.n);
         }
-        ug1.E((ImageView) view.findViewById(R.id.icon), serverRecord, false);
+        vm1.F((ImageView) view.findViewById(R.id.icon), serverRecord, false);
     }
 
-    private void W2(View view, String str) {
+    private void X2(View view, String str) {
         EditText editText = (EditText) view.findViewById(R.id.email);
         if (TextUtils.isEmpty(str)) {
             Account[] accountsByType = AccountManager.get(H()).getAccountsByType("com.google");
@@ -334,10 +334,10 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         editText.setText(str);
     }
 
-    private void X2(View view, String str) {
+    private void Y2(View view, String str) {
         EditText editText = (EditText) view.findViewById(R.id.phone);
         if (TextUtils.isEmpty(str)) {
-            str = n1.m(H(), "");
+            str = g1.m(H(), "");
             if (TextUtils.isEmpty(str)) {
                 return;
             }
@@ -345,45 +345,45 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         editText.setText(str);
     }
 
-    private void Y2(View view, int i) {
+    private void Z2(View view, int i) {
         Toast.makeText(H(), i, 0).show();
         view.requestFocus();
     }
 
-    private void Z2(View view, String str) {
+    private void a3(View view, String str) {
         Toast.makeText(H(), str, 0).show();
         view.requestFocus();
     }
 
-    public void L2() {
+    public void M2() {
         View s0 = s0();
         if (s0 == null) {
             return;
         }
         TextView textView = (TextView) s0.findViewById(R.id.name);
         String charSequence = textView.getText().toString();
-        int N2 = N2(charSequence);
-        if (N2 != 0) {
-            if (N2 == R.string.name_to_short) {
-                Z2(textView, String.format(o0(N2), 6));
+        int O2 = O2(charSequence);
+        if (O2 != 0) {
+            if (O2 == R.string.name_to_short) {
+                a3(textView, String.format(o0(O2), 6));
                 return;
             } else {
-                Y2(textView, N2);
+                Z2(textView, O2);
                 return;
             }
         }
         TextView textView2 = (TextView) s0.findViewById(R.id.phone);
         String charSequence2 = textView2.getText().toString();
-        int O2 = O2(charSequence2);
-        if (O2 != 0) {
-            Y2(textView2, O2);
+        int P2 = P2(charSequence2);
+        if (P2 != 0) {
+            Z2(textView2, P2);
             return;
         }
         TextView textView3 = (TextView) s0.findViewById(R.id.email);
         String charSequence3 = textView3.getText().toString();
-        int M2 = M2(charSequence3);
-        if (M2 != 0) {
-            Y2(textView3, M2);
+        int N2 = N2(charSequence3);
+        if (N2 != 0) {
+            Z2(textView3, N2);
             return;
         }
         c cVar = (c) this.K0.getItem(((Spinner) s0.findViewById(R.id.account_type)).getSelectedItemPosition());
@@ -403,11 +403,11 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         Settings.r("full_name", charSequence);
         Settings.r("phone", charSequence2);
         Settings.r("email", charSequence3);
-        Q2(charSequence, charSequence2, charSequence3, str, i, num.intValue());
+        R2(charSequence, charSequence2, charSequence3, str, i, num.intValue());
     }
 
-    public void Q2(String str, String str2, String str3, String str4, int i, int i2) {
-        n1 w = n1.w();
+    public void R2(String str, String str2, String str3, String str4, int i, int i2) {
+        g1 w = g1.w();
         if (w == null || this.M0 == null) {
             return;
         }
@@ -425,28 +425,28 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         return layoutInflater.inflate(R.layout.fragment_new_demo_account, viewGroup, false);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        C2();
+        D2();
         if (L().getBoolean("is_demo", false)) {
-            z2(R.string.open_demo_account_title);
+            A2(R.string.open_demo_account_title);
         } else {
-            z2(R.string.login_with_existing_account_short_title);
+            A2(R.string.login_with_existing_account_short_title);
         }
-        y2(o0(R.string.personal_info));
-        this.M0 = n1.w().r();
-        V2(s0(), this.M0);
+        z2(o0(R.string.personal_info));
+        this.M0 = g1.w().r();
+        W2(s0(), this.M0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         ServerLabelInfo serversGetLabelInfo;
         Spinner spinner;
         super.n1(view, bundle);
         Bundle L = L();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        n1 w = n1.w();
+        g1 w = g1.w();
         if (w == null) {
             return;
         }
@@ -460,39 +460,39 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
         View findViewById = view.findViewById(R.id.name_hint);
         if (findViewById != null) {
-            findViewById.setOnTouchListener(new View.OnTouchListener() { // from class: p1
+            findViewById.setOnTouchListener(new View.OnTouchListener() { // from class: i1
                 @Override // android.view.View.OnTouchListener
                 public final boolean onTouch(View view2, MotionEvent motionEvent) {
-                    return AccountParamsFragment.J2(editText, view2, motionEvent);
+                    return AccountParamsFragment.K2(editText, view2, motionEvent);
                 }
             });
         }
-        V2(view, r);
-        X2(view, w.z());
+        W2(view, r);
+        Y2(view, w.z());
         final TextView textView = (TextView) view.findViewById(R.id.phone);
         View findViewById2 = view.findViewById(R.id.phone_hint);
         if (findViewById2 != null) {
-            findViewById2.setOnTouchListener(new View.OnTouchListener() { // from class: q1
+            findViewById2.setOnTouchListener(new View.OnTouchListener() { // from class: j1
                 @Override // android.view.View.OnTouchListener
                 public final boolean onTouch(View view2, MotionEvent motionEvent) {
-                    return AccountParamsFragment.H2(textView, view2, motionEvent);
+                    return AccountParamsFragment.I2(textView, view2, motionEvent);
                 }
             });
         }
-        W2(view, w.y());
+        X2(view, w.y());
         final TextView textView2 = (TextView) view.findViewById(R.id.email);
         View findViewById3 = view.findViewById(R.id.email_hint);
         if (findViewById3 != null) {
-            findViewById3.setOnTouchListener(new View.OnTouchListener() { // from class: r1
+            findViewById3.setOnTouchListener(new View.OnTouchListener() { // from class: k1
                 @Override // android.view.View.OnTouchListener
                 public final boolean onTouch(View view2, MotionEvent motionEvent) {
-                    return AccountParamsFragment.I2(textView2, view2, motionEvent);
+                    return AccountParamsFragment.J2(textView2, view2, motionEvent);
                 }
             });
         }
+        V2(view, serversGetLabelInfo);
         U2(view, serversGetLabelInfo);
-        T2(view, serversGetLabelInfo);
-        S2(view);
+        T2(view);
         String u = w.u();
         if (u != null && (spinner = (Spinner) view.findViewById(R.id.account_type)) != null) {
             for (int i = 0; i < this.K0.getCount(); i++) {
@@ -502,7 +502,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
                 }
             }
         }
-        R2(view, serversGetLabelInfo.b[0]);
+        S2(view, serversGetLabelInfo.b[0]);
         Spinner spinner2 = (Spinner) view.findViewById(R.id.leverage);
         int x = w.x();
         for (int i2 = 0; i2 < this.L0.getCount(); i2++) {
@@ -513,10 +513,10 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         }
         View findViewById4 = view.findViewById(R.id.request_button);
         if (findViewById4 != null) {
-            findViewById4.setOnClickListener(new View.OnClickListener() { // from class: s1
+            findViewById4.setOnClickListener(new View.OnClickListener() { // from class: l1
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) {
-                    AccountParamsFragment.this.P2(view2);
+                    AccountParamsFragment.this.Q2(view2);
                 }
             });
         }
@@ -528,7 +528,7 @@ public class AccountParamsFragment extends k implements AdapterView.OnItemSelect
         if (cVar == null) {
             return;
         }
-        R2(s0(), cVar.b);
+        S2(s0(), cVar.b);
     }
 
     @Override // android.widget.AdapterView.OnItemSelectedListener

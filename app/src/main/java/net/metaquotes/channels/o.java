@@ -1,30 +1,30 @@
 package net.metaquotes.channels;
 
-import defpackage.ax0;
-import defpackage.gm1;
-import defpackage.t92;
-import defpackage.tv1;
+import defpackage.e42;
+import defpackage.m11;
+import defpackage.pk2;
+import defpackage.ss1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class o {
-    public static void a(n nVar, ax0 ax0Var) {
-        nVar.B0 = ax0Var;
+    public static void a(n nVar, m11 m11Var) {
+        nVar.B0 = m11Var;
     }
 
-    public static void b(n nVar, d2 d2Var) {
-        nVar.z0 = d2Var;
+    public static void b(n nVar, e2 e2Var) {
+        nVar.z0 = e2Var;
     }
 
-    public static void c(n nVar, gm1 gm1Var) {
-        nVar.A0 = gm1Var;
+    public static void c(n nVar, ss1 ss1Var) {
+        nVar.A0 = ss1Var;
     }
 
-    public static void d(n nVar, tv1 tv1Var) {
-        nVar.x0 = tv1Var;
+    public static void d(n nVar, e42 e42Var) {
+        nVar.x0 = e42Var;
     }
 
-    public static void e(n nVar, t92 t92Var) {
-        nVar.y0 = t92Var;
+    public static void e(n nVar, pk2 pk2Var) {
+        nVar.y0 = pk2Var;
     }
 }

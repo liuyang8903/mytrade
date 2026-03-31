@@ -8,10 +8,9 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.widget.OverScroller;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.ix2;
-import defpackage.sd1;
+import defpackage.gj1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
     private Runnable p;
@@ -22,7 +21,7 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
     private int u;
     private VelocityTracker v;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a implements Runnable {
         private final CoordinatorLayout m;
         private final View n;
@@ -44,7 +43,7 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
             }
             HeaderBehavior headerBehavior = HeaderBehavior.this;
             headerBehavior.T(this.m, this.n, headerBehavior.q.getCurrY());
-            ix2.i0(this.n, this);
+            this.n.postOnAnimation(this);
         }
     }
 
@@ -85,10 +84,10 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
         L13:
             int r1 = r12.getActionIndex()
             if (r1 != 0) goto L1b
-            r1 = 1
+            r1 = r8
             goto L1c
         L1b:
-            r1 = 0
+            r1 = r7
         L1c:
             int r2 = r12.getPointerId(r1)
             r9.s = r2
@@ -116,7 +115,7 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
             r2 = r11
             r0.S(r1, r2, r3, r4, r5)
         L4b:
-            r1 = 0
+            r1 = r7
             goto L80
         L4d:
             android.view.VelocityTracker r1 = r9.v
@@ -135,10 +134,10 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
             r1 = r10
             r2 = r11
             r0.N(r1, r2, r3, r4, r5)
-            r1 = 1
+            r1 = r8
             goto L72
         L71:
-            r1 = 0
+            r1 = r7
         L72:
             r9.r = r7
             r9.s = r6
@@ -184,7 +183,7 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
         }
         a aVar = new a(coordinatorLayout, view);
         this.p = aVar;
-        ix2.i0(view, aVar);
+        view.postOnAnimation(aVar);
         return true;
     }
 
@@ -211,7 +210,7 @@ abstract class HeaderBehavior<V extends View> extends ViewOffsetBehavior<V> {
     int U(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         int b;
         int I = I();
-        if (i2 == 0 || I < i2 || I > i3 || I == (b = sd1.b(i, i2, i3))) {
+        if (i2 == 0 || I < i2 || I > i3 || I == (b = gj1.b(i, i2, i3))) {
             return 0;
         }
         K(b);

@@ -2,12 +2,12 @@ package com.google.android.gms.fido.u2f.api.common;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.sp1;
-import defpackage.wc3;
-import defpackage.z72;
-import defpackage.zc3;
+import defpackage.at3;
+import defpackage.dt3;
+import defpackage.pi2;
+import defpackage.rx1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class ErrorResponseData extends ResponseData {
@@ -16,16 +16,8 @@ public class ErrorResponseData extends ResponseData {
     private final String n;
 
     ErrorResponseData(int i, String str) {
-        this.m = ErrorCode.b(i);
+        this.m = ErrorCode.e(i);
         this.n = str;
-    }
-
-    public int c0() {
-        return this.m.a();
-    }
-
-    public String d0() {
-        return this.n;
     }
 
     public boolean equals(Object obj) {
@@ -33,16 +25,24 @@ public class ErrorResponseData extends ResponseData {
             return false;
         }
         ErrorResponseData errorResponseData = (ErrorResponseData) obj;
-        return sp1.a(this.m, errorResponseData.m) && sp1.a(this.n, errorResponseData.n);
+        return rx1.a(this.m, errorResponseData.m) && rx1.a(this.n, errorResponseData.n);
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n);
+        return rx1.b(this.m, this.n);
+    }
+
+    public int m0() {
+        return this.m.d();
+    }
+
+    public String n0() {
+        return this.n;
     }
 
     public String toString() {
-        wc3 a = zc3.a(this);
-        a.a("errorCode", this.m.a());
+        at3 a = dt3.a(this);
+        a.a("errorCode", this.m.d());
         String str = this.n;
         if (str != null) {
             a.b("errorMessage", str);
@@ -52,9 +52,9 @@ public class ErrorResponseData extends ResponseData {
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 2, c0());
-        z72.t(parcel, 3, d0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 2, m0());
+        pi2.t(parcel, 3, n0(), false);
+        pi2.b(parcel, a);
     }
 }

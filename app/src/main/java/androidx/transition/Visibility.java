@@ -9,18 +9,18 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.transition.Transition;
-import defpackage.a12;
-import defpackage.rs2;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.k53;
+import defpackage.ka2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class Visibility extends Transition {
     private static final String[] a0 = {"android:visibility:visibility", "android:visibility:parent"};
     private int Z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a extends AnimatorListenerAdapter implements Transition.g {
         private final View a;
         private final int b;
         private final ViewGroup c;
@@ -56,7 +56,7 @@ public abstract class Visibility extends Transition {
             b0.c(viewGroup, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
             i(false);
             if (this.f) {
@@ -65,22 +65,22 @@ public abstract class Visibility extends Transition {
             c0.g(this.a, this.b);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
-            transition.a0(this);
+            transition.f0(this);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
             i(true);
             if (this.f) {
@@ -122,11 +122,11 @@ public abstract class Visibility extends Transition {
             }
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
         }
 
@@ -135,8 +135,8 @@ public abstract class Visibility extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class b extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class b extends AnimatorListenerAdapter implements Transition.g {
         private final ViewGroup a;
         private final View b;
         private final View c;
@@ -149,31 +149,31 @@ public abstract class Visibility extends Transition {
         }
 
         private void h() {
-            this.c.setTag(a12.d, null);
+            this.c.setTag(ka2.d, null);
             this.a.getOverlay().remove(this.b);
             this.d = false;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
-            transition.a0(this);
+            transition.f0(this);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
             if (this.d) {
                 h();
             }
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
@@ -198,7 +198,7 @@ public abstract class Visibility extends Transition {
         @Override // android.animation.Animator.AnimatorListener
         public void onAnimationStart(Animator animator, boolean z) {
             if (z) {
-                this.c.setTag(a12.d, this.b);
+                this.c.setTag(ka2.d, this.b);
                 this.a.getOverlay().add(this.b);
                 this.d = true;
             }
@@ -212,20 +212,20 @@ public abstract class Visibility extends Transition {
             h();
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c {
         boolean a;
         boolean b;
@@ -242,7 +242,7 @@ public abstract class Visibility extends Transition {
         this.Z = 3;
     }
 
-    private void o0(y yVar) {
+    private void t0(y yVar) {
         yVar.a.put("android:visibility:visibility", Integer.valueOf(yVar.b.getVisibility()));
         yVar.a.put("android:visibility:parent", yVar.b.getParent());
         int[] iArr = new int[2];
@@ -250,7 +250,7 @@ public abstract class Visibility extends Transition {
         yVar.a.put("android:visibility:screenLocation", iArr);
     }
 
-    private c q0(y yVar, y yVar2) {
+    private c v0(y yVar, y yVar2) {
         c cVar = new c();
         cVar.a = false;
         cVar.b = false;
@@ -310,67 +310,74 @@ public abstract class Visibility extends Transition {
         return cVar;
     }
 
+    public void A0(int i) {
+        if ((i & (-4)) != 0) {
+            throw new IllegalArgumentException("Only MODE_IN and MODE_OUT flags are allowed");
+        }
+        this.Z = i;
+    }
+
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return a0;
     }
 
     @Override // androidx.transition.Transition
-    public boolean M(y yVar, y yVar2) {
+    public boolean R(y yVar, y yVar2) {
         if (yVar == null && yVar2 == null) {
             return false;
         }
         if (yVar != null && yVar2 != null && yVar2.a.containsKey("android:visibility:visibility") != yVar.a.containsKey("android:visibility:visibility")) {
             return false;
         }
-        c q0 = q0(yVar, yVar2);
-        return q0.a && (q0.c == 0 || q0.d == 0);
+        c v0 = v0(yVar, yVar2);
+        return v0.a && (v0.c == 0 || v0.d == 0);
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar);
+    public void m(y yVar) {
+        t0(yVar);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
-        o0(yVar);
+    public void p(y yVar) {
+        t0(yVar);
     }
 
-    public int p0() {
+    @Override // androidx.transition.Transition
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
+        c v0 = v0(yVar, yVar2);
+        if (!v0.a) {
+            return null;
+        }
+        if (v0.e == null && v0.f == null) {
+            return null;
+        }
+        return v0.b ? x0(viewGroup, yVar, v0.c, yVar2, v0.d) : z0(viewGroup, yVar, v0.c, yVar2, v0.d);
+    }
+
+    public int u0() {
         return this.Z;
     }
 
-    public Animator r0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator w0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         return null;
     }
 
-    @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
-        c q0 = q0(yVar, yVar2);
-        if (!q0.a) {
-            return null;
-        }
-        if (q0.e == null && q0.f == null) {
-            return null;
-        }
-        return q0.b ? s0(viewGroup, yVar, q0.c, yVar2, q0.d) : u0(viewGroup, yVar, q0.c, yVar2, q0.d);
-    }
-
-    public Animator s0(ViewGroup viewGroup, y yVar, int i, y yVar2, int i2) {
+    public Animator x0(ViewGroup viewGroup, y yVar, int i, y yVar2, int i2) {
         if ((this.Z & 1) != 1 || yVar2 == null) {
             return null;
         }
         if (yVar == null) {
             View view = (View) yVar2.b.getParent();
-            if (q0(z(view, false), L(view, false)).a) {
+            if (v0(E(view, false), Q(view, false)).a) {
                 return null;
             }
         }
-        return r0(viewGroup, yVar2.b, yVar, yVar2);
+        return w0(viewGroup, yVar2.b, yVar, yVar2);
     }
 
-    public Animator t0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator y0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         return null;
     }
 
@@ -383,29 +390,22 @@ public abstract class Visibility extends Transition {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public android.animation.Animator u0(android.view.ViewGroup r11, androidx.transition.y r12, int r13, androidx.transition.y r14, int r15) {
+    public android.animation.Animator z0(android.view.ViewGroup r11, androidx.transition.y r12, int r13, androidx.transition.y r14, int r15) {
         /*
             Method dump skipped, instructions count: 262
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.Visibility.u0(android.view.ViewGroup, androidx.transition.y, int, androidx.transition.y, int):android.animation.Animator");
-    }
-
-    public void v0(int i) {
-        if ((i & (-4)) != 0) {
-            throw new IllegalArgumentException("Only MODE_IN and MODE_OUT flags are allowed");
-        }
-        this.Z = i;
+        throw new UnsupportedOperationException("Method not decompiled: androidx.transition.Visibility.z0(android.view.ViewGroup, androidx.transition.y, int, androidx.transition.y, int):android.animation.Animator");
     }
 
     public Visibility(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.Z = 3;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.e);
-        int g = rs2.g(obtainStyledAttributes, (XmlResourceParser) attributeSet, "transitionVisibilityMode", 0, 0);
+        int g = k53.g(obtainStyledAttributes, (XmlResourceParser) attributeSet, "transitionVisibilityMode", 0, 0);
         obtainStyledAttributes.recycle();
         if (g != 0) {
-            v0(g);
+            A0(g);
         }
     }
 }

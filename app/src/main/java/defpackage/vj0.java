@@ -1,27 +1,38 @@
 package defpackage;
 
-import android.content.Context;
+import android.text.Editable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class vj0 implements jl0 {
-    private final ny1 a;
+final class vj0 extends Editable.Factory {
+    private static final Object a = new Object();
+    private static volatile Editable.Factory b;
+    private static Class c;
 
-    public vj0(ny1 ny1Var) {
-        this.a = ny1Var;
+    private vj0() {
+        try {
+            c = Class.forName("android.text.DynamicLayout$ChangeWatcher", false, vj0.class.getClassLoader());
+        } catch (Throwable unused) {
+        }
     }
 
-    public static vj0 a(ny1 ny1Var) {
-        return new vj0(ny1Var);
+    public static Editable.Factory getInstance() {
+        if (b == null) {
+            synchronized (a) {
+                try {
+                    if (b == null) {
+                        b = new vj0();
+                    }
+                } finally {
+                }
+            }
+        }
+        return b;
     }
 
-    public static String c(Context context) {
-        return (String) jw1.c(tj0.b(context), "Cannot return null from a non-@Nullable @Provides method");
-    }
-
-    @Override // defpackage.ny1
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public String get() {
-        return c((Context) this.a.get());
+    @Override // android.text.Editable.Factory
+    public Editable newEditable(CharSequence charSequence) {
+        Class cls = c;
+        return cls != null ? bs2.c(cls, charSequence) : super.newEditable(charSequence);
     }
 }

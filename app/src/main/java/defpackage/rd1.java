@@ -1,25 +1,10 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class rd1 {
-    public static float a(float f, float f2, float f3, float f4) {
-        return (float) Math.hypot(f3 - f, f4 - f2);
-    }
-
-    public static float b(float f, float f2, float f3, float f4, float f5, float f6) {
-        return e(a(f, f2, f3, f4), a(f, f2, f5, f4), a(f, f2, f5, f6), a(f, f2, f3, f6));
-    }
-
-    public static boolean c(float f, float f2, float f3) {
-        return f + f3 >= f2;
-    }
-
-    public static float d(float f, float f2, float f3) {
-        return ((1.0f - f3) * f) + (f3 * f2);
-    }
-
-    private static float e(float f, float f2, float f3, float f4) {
-        return (f <= f2 || f <= f3 || f <= f4) ? (f2 <= f3 || f2 <= f4) ? f3 > f4 ? f3 : f4 : f2 : f;
+public abstract class rd1 extends sd1 {
+    @Override // defpackage.sd1
+    public boolean r() {
+        return false;
     }
 }

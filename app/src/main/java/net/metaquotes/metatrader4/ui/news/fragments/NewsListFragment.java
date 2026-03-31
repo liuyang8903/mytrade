@@ -12,42 +12,42 @@ import android.widget.AdapterView;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.ViewFlipper;
-import defpackage.e62;
-import defpackage.jl1;
-import defpackage.of1;
-import defpackage.qn1;
-import defpackage.sy1;
-import defpackage.u10;
-import defpackage.yj0;
+import defpackage.d82;
+import defpackage.fu1;
+import defpackage.jg2;
+import defpackage.lm0;
+import defpackage.ml1;
+import defpackage.rr1;
+import defpackage.u20;
 import java.util.Iterator;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.NewsMessage;
 import net.metaquotes.metatrader4.ui.common.EmptyDataStub;
 import net.metaquotes.metatrader4.ui.news.fragments.NewsListFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class NewsListFragment extends c implements AdapterView.OnItemClickListener {
-    private qn1 N0;
+    private fu1 N0;
     private final Handler O0;
     private int P0;
-    e62 Q0;
+    jg2 Q0;
     private ListView R0;
-    private final sy1 S0;
+    private final d82 S0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
             if (NewsListFragment.this.N0 != null && r0 != null && !r0.newsNeedFavorites()) {
                 NewsListFragment.this.N0.notifyDataSetChanged();
             }
-            NewsListFragment.this.U2();
-            NewsListFragment.this.u2();
+            NewsListFragment.this.V2();
+            NewsListFragment.this.v2();
         }
     }
 
@@ -58,13 +58,13 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         this.O0 = new Handler();
     }
 
-    private void R2(int i) {
+    private void S2(int i) {
         Bundle bundle = new Bundle();
         bundle.putInt("NewsPosition", i);
-        this.Q0.b(of1.j() ? R.id.content_right : R.id.content, R.id.nav_news_view, bundle, new jl1.a().g(R.id.nav_news_view, true).a());
+        this.Q0.b(ml1.j() ? R.id.content_right : R.id.content, R.id.nav_news_view, bundle, new rr1.a().g(R.id.nav_news_view, true).a());
     }
 
-    private void T2(int i) {
+    private void U2(int i) {
         NewsMessage newsMessage;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || (newsMessage = (NewsMessage) this.N0.getItem(i)) == null) {
@@ -76,20 +76,20 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
             return;
         }
         r0.setReaded(j);
-        if (of1.j()) {
+        if (ml1.j()) {
             this.N0.d(newsMessage.a);
         }
-        R2(i);
-        this.O0.postDelayed(new Runnable() { // from class: xn1
+        S2(i);
+        this.O0.postDelayed(new Runnable() { // from class: mu1
             @Override // java.lang.Runnable
             public final void run() {
-                NewsListFragment.this.S2();
+                NewsListFragment.this.T2();
             }
         }, 500L);
     }
 
-    @Override // defpackage.nc
-    public void H2() {
+    @Override // defpackage.sc
+    public void I2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || this.N0 == null) {
             return;
@@ -103,26 +103,26 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
             }
         }
         if (this.G0.contains(Long.valueOf(this.N0.c()))) {
-            T2(0);
+            U2(0);
         }
         this.G0.clear();
-        S2();
-        U2();
-        N2(false);
+        T2();
+        V2();
+        O2(false);
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         return this.N0.getCount() != this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
-        qn1 qn1Var = this.N0;
-        if (qn1Var == null || qn1Var.getCount() == 0) {
+    @Override // defpackage.sc
+    protected void M2() {
+        fu1 fu1Var = this.N0;
+        if (fu1Var == null || fu1Var.getCount() == 0) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             for (int i = 0; i < this.N0.getCount(); i++) {
                 this.G0.add(Long.valueOf(this.N0.getItemId(i)));
             }
@@ -132,17 +132,17 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         this.N0.notifyDataSetChanged();
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (!super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (!super.O2(z)) {
             return false;
         }
         this.G0.clear();
-        qn1 qn1Var = this.N0;
-        if (qn1Var == null) {
+        fu1 fu1Var = this.N0;
+        if (fu1Var == null) {
             return true;
         }
-        qn1Var.f(z);
+        fu1Var.f(z);
         return true;
     }
 
@@ -151,14 +151,23 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         return layoutInflater.inflate(R.layout.fragment_news_list, viewGroup, false);
     }
 
-    public final void S2() {
-        qn1 qn1Var = this.N0;
-        if (qn1Var != null) {
-            qn1Var.notifyDataSetChanged();
+    public final void T2() {
+        fu1 fu1Var = this.N0;
+        if (fu1Var != null) {
+            fu1Var.notifyDataSetChanged();
         }
     }
 
-    public void U2() {
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
+    public void V0() {
+        super.V0();
+        ListView listView = this.R0;
+        if (listView != null) {
+            j2(listView);
+        }
+    }
+
+    public void V2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         View s0 = s0();
         if (r0 == null || s0 == null) {
@@ -166,8 +175,8 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         }
         ViewFlipper viewFlipper = (ViewFlipper) s0.findViewById(R.id.view_flipper);
         EmptyDataStub emptyDataStub = (EmptyDataStub) s0.findViewById(R.id.empty_data_stub);
-        qn1 qn1Var = this.N0;
-        int i = (qn1Var == null || qn1Var.getCount() <= 0) ? 0 : 1;
+        fu1 fu1Var = this.N0;
+        int i = (fu1Var == null || fu1Var.getCount() <= 0) ? 0 : 1;
         if (i == 0) {
             emptyDataStub.h(r0.newsNeedFavorites() ? EmptyDataStub.a.s : EmptyDataStub.a.r);
         } else {
@@ -181,16 +190,7 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
-    public void V0() {
-        super.V0();
-        ListView listView = this.R0;
-        if (listView != null) {
-            j2(listView);
-        }
-    }
-
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem == null) {
             return false;
@@ -212,31 +212,31 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         findItem.setEnabled(r0.newsTotal() != 0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        B2();
-        z2(R.string.menu_news);
-        qn1 qn1Var = this.N0;
-        if (qn1Var != null) {
-            qn1Var.notifyDataSetChanged();
-            U2();
+        C2();
+        A2(R.string.menu_news);
+        fu1 fu1Var = this.N0;
+        if (fu1Var != null) {
+            fu1Var.notifyDataSetChanged();
+            V2();
         }
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 != null) {
             r0.e((short) 5000, this.S0);
         }
-        if (of1.j()) {
-            R2(this.P0);
+        if (ml1.j()) {
+            S2(this.P0);
         }
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
-        qn1 qn1Var = this.N0;
-        if (qn1Var != null) {
-            qn1Var.d(-2147483648L);
+        fu1 fu1Var = this.N0;
+        if (fu1Var != null) {
+            fu1Var.d(-2147483648L);
         }
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 != null) {
@@ -244,21 +244,22 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        qn1 qn1Var = new qn1(R1(), this.G0);
-        this.N0 = qn1Var;
-        qn1Var.notifyDataSetChanged();
+        fu1 fu1Var = new fu1(R1(), this.G0);
+        this.N0 = fu1Var;
+        fu1Var.notifyDataSetChanged();
         ListView listView = (ListView) view.findViewById(R.id.content_list);
         this.R0 = listView;
         if (listView != null) {
-            listView.setAdapter((ListAdapter) this.N0);
+            net.metaquotes.metatrader4.ui.a.l(listView).c().a();
+            this.R0.setAdapter((ListAdapter) this.N0);
             O1(this.R0);
             this.R0.setOnItemClickListener(this);
         }
-        U2();
-        yj0.b.NEWS.b();
+        V2();
+        lm0.b.NEWS.e();
     }
 
     @Override // android.widget.AdapterView.OnItemClickListener
@@ -267,28 +268,33 @@ public class NewsListFragment extends c implements AdapterView.OnItemClickListen
         if (net.metaquotes.metatrader4.terminal.a.r0() == null || (newsMessage = (NewsMessage) this.N0.getItem(i)) == null) {
             return;
         }
-        if (I2()) {
-            super.K2(newsMessage.a);
+        if (J2()) {
+            super.L2(newsMessage.a);
             this.N0.notifyDataSetChanged();
         } else {
             this.P0 = i;
-            T2(i);
+            U2(i);
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (this.N0 != null && r0 != null) {
             MenuItem add = menu.add(0, R.id.menu_news_categories, 0, R.string.categories);
-            add.setIcon(new u10(N()).d(R.drawable.ic_folder));
+            add.setIcon(new u20(N()).d(R.drawable.ic_folder));
             add.setShowAsAction(6);
             add.setEnabled(r0.newsTotal() != 0);
         }
-        qn1 qn1Var = this.N0;
-        if (qn1Var == null || qn1Var.getCount() == 0) {
+        fu1 fu1Var = this.N0;
+        if (fu1Var == null || fu1Var.getCount() == 0) {
             return;
         }
-        super.w2(menu, menuInflater);
+        super.x2(menu, menuInflater);
     }
 }

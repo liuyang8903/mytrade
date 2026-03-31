@@ -4,60 +4,60 @@ import android.content.Context;
 import androidx.emoji2.text.EmojiCompatInitializer;
 import androidx.emoji2.text.e;
 import androidx.lifecycle.ProcessLifecycleInitializer;
-import defpackage.bb0;
-import defpackage.cb0;
-import defpackage.o01;
-import defpackage.p61;
-import defpackage.xq2;
+import defpackage.ad0;
+import defpackage.j33;
+import defpackage.ob1;
+import defpackage.y41;
+import defpackage.zc0;
 import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.ThreadPoolExecutor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class EmojiCompatInitializer implements o01 {
+public class EmojiCompatInitializer implements y41 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements cb0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements ad0 {
         final /* synthetic */ androidx.lifecycle.i m;
 
         a(androidx.lifecycle.i iVar) {
             this.m = iVar;
         }
 
-        @Override // defpackage.cb0
-        public /* synthetic */ void c(p61 p61Var) {
-            bb0.f(this, p61Var);
+        @Override // defpackage.ad0
+        public /* synthetic */ void c(ob1 ob1Var) {
+            zc0.e(this, ob1Var);
         }
 
-        @Override // defpackage.cb0
-        public /* synthetic */ void d(p61 p61Var) {
-            bb0.e(this, p61Var);
+        @Override // defpackage.ad0
+        public /* synthetic */ void e(ob1 ob1Var) {
+            zc0.d(this, ob1Var);
         }
 
-        @Override // defpackage.cb0
-        public /* synthetic */ void e(p61 p61Var) {
-            bb0.c(this, p61Var);
+        @Override // defpackage.ad0
+        public /* synthetic */ void g(ob1 ob1Var) {
+            zc0.c(this, ob1Var);
         }
 
-        @Override // defpackage.cb0
-        public /* synthetic */ void g(p61 p61Var) {
-            bb0.b(this, p61Var);
+        @Override // defpackage.ad0
+        public /* synthetic */ void j(ob1 ob1Var) {
+            zc0.b(this, ob1Var);
         }
 
-        @Override // defpackage.cb0
-        public void j(p61 p61Var) {
+        @Override // defpackage.ad0
+        public void l(ob1 ob1Var) {
             EmojiCompatInitializer.this.e();
             this.m.d(this);
         }
 
-        @Override // defpackage.cb0
-        public /* synthetic */ void n(p61 p61Var) {
-            bb0.a(this, p61Var);
+        @Override // defpackage.ad0
+        public /* synthetic */ void q(ob1 ob1Var) {
+            zc0.a(this, ob1Var);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b extends e.c {
         protected b(Context context) {
             super(new c(context));
@@ -65,11 +65,11 @@ public class EmojiCompatInitializer implements o01 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c implements e.h {
         private final Context a;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a extends e.i {
             final /* synthetic */ e.i a;
             final /* synthetic */ ThreadPoolExecutor b;
@@ -129,7 +129,7 @@ public class EmojiCompatInitializer implements o01 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d implements Runnable {
         d() {
         }
@@ -137,22 +137,22 @@ public class EmojiCompatInitializer implements o01 {
         @Override // java.lang.Runnable
         public void run() {
             try {
-                xq2.a("EmojiCompat.EmojiCompatInitializer.run");
+                j33.a("EmojiCompat.EmojiCompatInitializer.run");
                 if (e.i()) {
                     e.c().l();
                 }
             } finally {
-                xq2.b();
+                j33.b();
             }
         }
     }
 
-    @Override // defpackage.o01
+    @Override // defpackage.y41
     public List a() {
         return Collections.singletonList(ProcessLifecycleInitializer.class);
     }
 
-    @Override // defpackage.o01
+    @Override // defpackage.y41
     /* renamed from: c, reason: merged with bridge method [inline-methods] */
     public Boolean b(Context context) {
         e.h(new b(context));
@@ -161,8 +161,8 @@ public class EmojiCompatInitializer implements o01 {
     }
 
     void d(Context context) {
-        androidx.lifecycle.i E = ((p61) androidx.startup.a.e(context).f(ProcessLifecycleInitializer.class)).E();
-        E.a(new a(E));
+        androidx.lifecycle.i G = ((ob1) androidx.startup.a.e(context).f(ProcessLifecycleInitializer.class)).G();
+        G.a(new a(G));
     }
 
     void e() {

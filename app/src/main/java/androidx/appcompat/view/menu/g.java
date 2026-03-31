@@ -20,14 +20,15 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import androidx.appcompat.view.menu.k;
 import defpackage.a7;
-import defpackage.bk2;
-import defpackage.lf0;
-import defpackage.o2;
-import defpackage.y12;
+import defpackage.aw2;
+import defpackage.h2;
+import defpackage.ib2;
+import defpackage.rh0;
+import okio.internal.Buffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class g implements bk2 {
+public final class g implements aw2 {
     private m A;
     private Runnable B;
     private MenuItem.OnMenuItemClickListener C;
@@ -35,7 +36,7 @@ public final class g implements bk2 {
     private CharSequence E;
     private int L;
     private View M;
-    private o2 N;
+    private h2 N;
     private MenuItem.OnActionExpandListener O;
     private ContextMenu.ContextMenuInfo Q;
     private final int m;
@@ -49,8 +50,8 @@ public final class g implements bk2 {
     private char v;
     private Drawable x;
     e z;
-    private int u = 4096;
-    private int w = 4096;
+    private int u = Buffer.SEGMENTING_THRESHOLD;
+    private int w = Buffer.SEGMENTING_THRESHOLD;
     private int y = 0;
     private ColorStateList F = null;
     private PorterDuff.Mode G = null;
@@ -60,12 +61,12 @@ public final class g implements bk2 {
     private int K = 16;
     private boolean P = false;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements o2.b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements h2.b {
         a() {
         }
 
-        @Override // o2.b
+        @Override // h2.b
         public void onActionProviderVisibilityChanged(boolean z) {
             g gVar = g.this;
             gVar.z.M(gVar);
@@ -90,12 +91,12 @@ public final class g implements bk2 {
 
     private Drawable e(Drawable drawable) {
         if (drawable != null && this.J && (this.H || this.I)) {
-            drawable = lf0.r(drawable).mutate();
+            drawable = rh0.r(drawable).mutate();
             if (this.H) {
-                lf0.o(drawable, this.F);
+                rh0.o(drawable, this.F);
             }
             if (this.I) {
-                lf0.p(drawable, this.G);
+                rh0.p(drawable, this.G);
             }
             this.J = false;
         }
@@ -110,24 +111,24 @@ public final class g implements bk2 {
         return (this.L & 4) == 4;
     }
 
-    @Override // defpackage.bk2
-    public bk2 a(o2 o2Var) {
-        o2 o2Var2 = this.N;
-        if (o2Var2 != null) {
-            o2Var2.g();
+    @Override // defpackage.aw2
+    public aw2 a(h2 h2Var) {
+        h2 h2Var2 = this.N;
+        if (h2Var2 != null) {
+            h2Var2.g();
         }
         this.M = null;
-        this.N = o2Var;
+        this.N = h2Var;
         this.z.N(true);
-        o2 o2Var3 = this.N;
-        if (o2Var3 != null) {
-            o2Var3.i(new a());
+        h2 h2Var3 = this.N;
+        if (h2Var3 != null) {
+            h2Var3.i(new a());
         }
         return this;
     }
 
-    @Override // defpackage.bk2
-    public o2 b() {
+    @Override // defpackage.aw2
+    public h2 b() {
         return this.N;
     }
 
@@ -135,7 +136,7 @@ public final class g implements bk2 {
         this.z.L(this);
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public boolean collapseActionView() {
         if ((this.L & 8) == 0) {
             return false;
@@ -150,7 +151,7 @@ public final class g implements bk2 {
         return false;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public boolean expandActionView() {
         if (!j()) {
             return false;
@@ -175,22 +176,22 @@ public final class g implements bk2 {
         throw new UnsupportedOperationException("This is not supported, use MenuItemCompat.getActionProvider()");
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public View getActionView() {
         View view = this.M;
         if (view != null) {
             return view;
         }
-        o2 o2Var = this.N;
-        if (o2Var == null) {
+        h2 h2Var = this.N;
+        if (h2Var == null) {
             return null;
         }
-        View c = o2Var.c(this);
+        View c = h2Var.c(this);
         this.M = c;
         return c;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public int getAlphabeticModifiers() {
         return this.w;
     }
@@ -200,7 +201,7 @@ public final class g implements bk2 {
         return this.v;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public CharSequence getContentDescription() {
         return this.D;
     }
@@ -225,12 +226,12 @@ public final class g implements bk2 {
         return e(b);
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public ColorStateList getIconTintList() {
         return this.F;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public PorterDuff.Mode getIconTintMode() {
         return this.G;
     }
@@ -250,7 +251,7 @@ public final class g implements bk2 {
         return this.Q;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public int getNumericModifiers() {
         return this.u;
     }
@@ -281,7 +282,7 @@ public final class g implements bk2 {
         return charSequence != null ? charSequence : this.q;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public CharSequence getTooltipText() {
         return this.E;
     }
@@ -294,23 +295,23 @@ public final class g implements bk2 {
         Resources resources = this.z.w().getResources();
         StringBuilder sb = new StringBuilder();
         if (ViewConfiguration.get(this.z.w()).hasPermanentMenuKey()) {
-            sb.append(resources.getString(y12.n));
+            sb.append(resources.getString(ib2.n));
         }
         int i = this.z.J() ? this.w : this.u;
-        d(sb, i, 65536, resources.getString(y12.j));
-        d(sb, i, 4096, resources.getString(y12.f));
-        d(sb, i, 2, resources.getString(y12.e));
-        d(sb, i, 1, resources.getString(y12.k));
-        d(sb, i, 4, resources.getString(y12.m));
-        d(sb, i, 8, resources.getString(y12.i));
+        d(sb, i, 65536, resources.getString(ib2.j));
+        d(sb, i, Buffer.SEGMENTING_THRESHOLD, resources.getString(ib2.f));
+        d(sb, i, 2, resources.getString(ib2.e));
+        d(sb, i, 1, resources.getString(ib2.k));
+        d(sb, i, 4, resources.getString(ib2.m));
+        d(sb, i, 8, resources.getString(ib2.i));
         if (g == '\b') {
-            sb.append(resources.getString(y12.g));
+            sb.append(resources.getString(ib2.g));
         } else if (g == '\n') {
-            sb.append(resources.getString(y12.h));
+            sb.append(resources.getString(ib2.h));
         } else if (g != ' ') {
             sb.append(g);
         } else {
-            sb.append(resources.getString(y12.l));
+            sb.append(resources.getString(ib2.l));
         }
         return sb.toString();
     }
@@ -324,7 +325,7 @@ public final class g implements bk2 {
         return (aVar == null || !aVar.c()) ? getTitle() : getTitleCondensed();
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public boolean isActionViewExpanded() {
         return this.P;
     }
@@ -346,15 +347,15 @@ public final class g implements bk2 {
 
     @Override // android.view.MenuItem
     public boolean isVisible() {
-        o2 o2Var = this.N;
-        return (o2Var == null || !o2Var.f()) ? (this.K & 8) == 0 : (this.K & 8) == 0 && this.N.b();
+        h2 h2Var = this.N;
+        return (h2Var == null || !h2Var.f()) ? (this.K & 8) == 0 : (this.K & 8) == 0 && this.N.b();
     }
 
     public boolean j() {
-        o2 o2Var;
+        h2 h2Var;
         if ((this.L & 8) != 0) {
-            if (this.M == null && (o2Var = this.N) != null) {
-                this.M = o2Var.c(this);
+            if (this.M == null && (h2Var = this.N) != null) {
+                this.M = h2Var.c(this);
             }
             if (this.M != null) {
                 return true;
@@ -385,8 +386,8 @@ public final class g implements bk2 {
                 Log.e("MenuItemImpl", "Can't find activity to handle intent; ignoring", e);
             }
         }
-        o2 o2Var = this.N;
-        return o2Var != null && o2Var.d();
+        h2 h2Var = this.N;
+        return h2Var != null && h2Var.d();
     }
 
     public boolean l() {
@@ -405,17 +406,17 @@ public final class g implements bk2 {
         return (this.L & 2) == 2;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     /* renamed from: p, reason: merged with bridge method [inline-methods] */
-    public bk2 setActionView(int i) {
+    public aw2 setActionView(int i) {
         Context w = this.z.w();
         setActionView(LayoutInflater.from(w).inflate(i, (ViewGroup) new LinearLayout(w), false));
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     /* renamed from: q, reason: merged with bridge method [inline-methods] */
-    public bk2 setActionView(View view) {
+    public aw2 setActionView(View view) {
         int i;
         this.M = view;
         this.N = null;
@@ -496,7 +497,7 @@ public final class g implements bk2 {
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public MenuItem setIconTintList(ColorStateList colorStateList) {
         this.F = colorStateList;
         this.H = true;
@@ -505,7 +506,7 @@ public final class g implements bk2 {
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public MenuItem setIconTintMode(PorterDuff.Mode mode) {
         this.G = mode;
         this.I = true;
@@ -550,7 +551,7 @@ public final class g implements bk2 {
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public void setShowAsAction(int i) {
         int i2 = i & 3;
         if (i2 != 0 && i2 != 1 && i2 != 2) {
@@ -610,9 +611,9 @@ public final class g implements bk2 {
         this.Q = contextMenuInfo;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     /* renamed from: w, reason: merged with bridge method [inline-methods] */
-    public bk2 setShowAsActionFlags(int i) {
+    public aw2 setShowAsActionFlags(int i) {
         setShowAsAction(i);
         return this;
     }
@@ -634,20 +635,20 @@ public final class g implements bk2 {
     }
 
     @Override // android.view.MenuItem
-    public bk2 setContentDescription(CharSequence charSequence) {
+    public aw2 setContentDescription(CharSequence charSequence) {
         this.D = charSequence;
         this.z.N(false);
         return this;
     }
 
     @Override // android.view.MenuItem
-    public bk2 setTooltipText(CharSequence charSequence) {
+    public aw2 setTooltipText(CharSequence charSequence) {
         this.E = charSequence;
         this.z.N(false);
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public MenuItem setAlphabeticShortcut(char c, int i) {
         if (this.v == c && this.w == i) {
             return this;
@@ -658,7 +659,7 @@ public final class g implements bk2 {
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public MenuItem setNumericShortcut(char c, int i) {
         if (this.t == c && this.u == i) {
             return this;
@@ -669,7 +670,7 @@ public final class g implements bk2 {
         return this;
     }
 
-    @Override // defpackage.bk2, android.view.MenuItem
+    @Override // defpackage.aw2, android.view.MenuItem
     public MenuItem setShortcut(char c, char c2, int i, int i2) {
         this.t = c;
         this.u = KeyEvent.normalizeMetaState(i);

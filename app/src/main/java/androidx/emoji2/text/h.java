@@ -10,21 +10,21 @@ import android.view.KeyEvent;
 import android.view.inputmethod.InputConnection;
 import androidx.emoji2.text.e;
 import androidx.emoji2.text.l;
-import defpackage.mh0;
+import defpackage.zj0;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class h {
     private final e.j a;
     private final l b;
-    private e.InterfaceC0019e c;
+    private e.InterfaceC0018e c;
     private final boolean d;
     private final int[] e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         static int a(CharSequence charSequence, int i, int i2) {
             int length = charSequence.length();
@@ -94,7 +94,7 @@ final class h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b implements c {
         public n a;
         private final e.j b;
@@ -123,14 +123,14 @@ final class h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface c {
         boolean a(CharSequence charSequence, int i, int i2, m mVar);
 
         Object getResult();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class e {
         private int a = 1;
         private final l.a b;
@@ -230,26 +230,26 @@ final class h {
         }
     }
 
-    h(l lVar, e.j jVar, e.InterfaceC0019e interfaceC0019e, boolean z, int[] iArr, Set set) {
+    h(l lVar, e.j jVar, e.InterfaceC0018e interfaceC0018e, boolean z, int[] iArr, Set set) {
         this.a = jVar;
         this.b = lVar;
-        this.c = interfaceC0019e;
+        this.c = interfaceC0018e;
         this.d = z;
         this.e = iArr;
         g(set);
     }
 
     private static boolean a(Editable editable, KeyEvent keyEvent, boolean z) {
-        mh0[] mh0VarArr;
+        zj0[] zj0VarArr;
         if (f(keyEvent)) {
             return false;
         }
         int selectionStart = Selection.getSelectionStart(editable);
         int selectionEnd = Selection.getSelectionEnd(editable);
-        if (!e(selectionStart, selectionEnd) && (mh0VarArr = (mh0[]) editable.getSpans(selectionStart, selectionEnd, mh0.class)) != null && mh0VarArr.length > 0) {
-            for (mh0 mh0Var : mh0VarArr) {
-                int spanStart = editable.getSpanStart(mh0Var);
-                int spanEnd = editable.getSpanEnd(mh0Var);
+        if (!e(selectionStart, selectionEnd) && (zj0VarArr = (zj0[]) editable.getSpans(selectionStart, selectionEnd, zj0.class)) != null && zj0VarArr.length > 0) {
+            for (zj0 zj0Var : zj0VarArr) {
+                int spanStart = editable.getSpanStart(zj0Var);
+                int spanEnd = editable.getSpanEnd(zj0Var);
                 if ((z && spanStart == selectionStart) || ((!z && spanEnd == selectionStart) || (selectionStart > spanStart && selectionStart < spanEnd))) {
                     editable.delete(spanStart, spanEnd);
                     return true;
@@ -278,11 +278,11 @@ final class h {
                 max = Math.max(selectionStart - i, 0);
                 min = Math.min(selectionEnd + i2, editable.length());
             }
-            mh0[] mh0VarArr = (mh0[]) editable.getSpans(max, min, mh0.class);
-            if (mh0VarArr != null && mh0VarArr.length > 0) {
-                for (mh0 mh0Var : mh0VarArr) {
-                    int spanStart = editable.getSpanStart(mh0Var);
-                    int spanEnd = editable.getSpanEnd(mh0Var);
+            zj0[] zj0VarArr = (zj0[]) editable.getSpans(max, min, zj0.class);
+            if (zj0VarArr != null && zj0VarArr.length > 0) {
+                for (zj0 zj0Var : zj0VarArr) {
+                    int spanStart = editable.getSpanStart(zj0Var);
+                    int spanEnd = editable.getSpanEnd(zj0Var);
                     max = Math.min(spanStart, max);
                     min = Math.max(spanEnd, min);
                 }
@@ -335,9 +335,9 @@ final class h {
     private Object i(CharSequence charSequence, int i, int i2, int i3, boolean z, c cVar) {
         int i4;
         e eVar = new e(this.b.f(), this.d, this.e);
-        int codePointAt = Character.codePointAt(charSequence, i);
         int i5 = 0;
         boolean z2 = true;
+        int codePointAt = Character.codePointAt(charSequence, i);
         loop0: while (true) {
             i4 = i;
             while (i < i2 && i5 < i3 && z2) {
@@ -384,7 +384,7 @@ final class h {
         throw new UnsupportedOperationException("Method not decompiled: androidx.emoji2.text.h.h(java.lang.CharSequence, int, int, int, boolean):java.lang.CharSequence");
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d implements c {
         private final String a;
 

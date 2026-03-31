@@ -6,12 +6,12 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.net.Uri;
 import android.text.TextUtils;
-import defpackage.ad0;
-import defpackage.fx3;
-import defpackage.g53;
-import defpackage.ot1;
+import defpackage.cf0;
+import defpackage.id4;
+import defpackage.il3;
+import defpackage.w12;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class b {
     public static final int a = d.a;
@@ -33,14 +33,14 @@ public class b {
             if (i != 3) {
                 return null;
             }
-            int i2 = fx3.c;
+            int i2 = id4.c;
             Uri fromParts = Uri.fromParts("package", "com.google.android.gms", null);
             Intent intent = new Intent("android.settings.APPLICATION_DETAILS_SETTINGS");
             intent.setData(fromParts);
             return intent;
         }
-        if (context != null && ad0.d(context)) {
-            int i3 = fx3.c;
+        if (context != null && cf0.d(context)) {
+            int i3 = id4.c;
             Intent intent2 = new Intent("com.google.android.clockwork.home.UPDATE_ANDROID_WEAR_ACTION");
             intent2.setPackage("com.google.android.wearable.app");
             return intent2;
@@ -59,12 +59,12 @@ public class b {
         sb.append("-");
         if (context != null) {
             try {
-                sb.append(g53.a(context).e(context.getPackageName(), 0).versionCode);
+                sb.append(il3.a(context).e(context.getPackageName(), 0).versionCode);
             } catch (PackageManager.NameNotFoundException unused) {
             }
         }
         String sb2 = sb.toString();
-        int i4 = fx3.c;
+        int i4 = id4.c;
         Intent intent3 = new Intent("android.intent.action.VIEW");
         Uri.Builder appendQueryParameter = Uri.parse("market://details").buildUpon().appendQueryParameter("id", "com.google.android.gms");
         if (!TextUtils.isEmpty(sb2)) {
@@ -85,7 +85,7 @@ public class b {
         if (b2 == null) {
             return null;
         }
-        return ot1.b(context, i2, b2, 134217728, false);
+        return w12.b(context, i2, b2, 134217728, false);
     }
 
     public String e(int i) {

@@ -22,34 +22,34 @@ import androidx.activity.result.IntentSenderRequest;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.q;
 import androidx.lifecycle.i;
-import defpackage.bq1;
-import defpackage.ce1;
-import defpackage.ci1;
-import defpackage.cu1;
-import defpackage.dq1;
-import defpackage.fq1;
-import defpackage.fy2;
-import defpackage.gy2;
-import defpackage.h3;
-import defpackage.j12;
-import defpackage.j3;
-import defpackage.jq1;
-import defpackage.oq0;
-import defpackage.p3;
-import defpackage.p61;
-import defpackage.p82;
-import defpackage.r3;
-import defpackage.rq1;
-import defpackage.sq1;
-import defpackage.t3;
-import defpackage.t50;
-import defpackage.tq0;
-import defpackage.u3;
-import defpackage.u82;
-import defpackage.v3;
-import defpackage.wd1;
-import defpackage.yp0;
-import defpackage.yq1;
+import defpackage.a3;
+import defpackage.a70;
+import defpackage.ao1;
+import defpackage.c3;
+import defpackage.cy1;
+import defpackage.ey1;
+import defpackage.fj2;
+import defpackage.gy1;
+import defpackage.i22;
+import defpackage.i3;
+import defpackage.k3;
+import defpackage.kj2;
+import defpackage.ky1;
+import defpackage.m3;
+import defpackage.mj1;
+import defpackage.mu0;
+import defpackage.n3;
+import defpackage.o3;
+import defpackage.ob1;
+import defpackage.ru0;
+import defpackage.sj1;
+import defpackage.sy1;
+import defpackage.ta2;
+import defpackage.ty1;
+import defpackage.wt0;
+import defpackage.xb3;
+import defpackage.yb3;
+import defpackage.zy1;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 import java.util.ArrayDeque;
@@ -66,13 +66,13 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.atomic.AtomicInteger;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class FragmentManager {
     private static boolean S = false;
-    private t3 D;
-    private t3 E;
-    private t3 F;
+    private m3 D;
+    private m3 E;
+    private m3 F;
     private boolean H;
     private boolean I;
     private boolean J;
@@ -82,51 +82,51 @@ public abstract class FragmentManager {
     private ArrayList N;
     private ArrayList O;
     private androidx.fragment.app.n P;
-    private tq0.c Q;
+    private ru0.c Q;
     private boolean b;
     ArrayList d;
     private ArrayList e;
-    private dq1 g;
+    private ey1 g;
     private ArrayList m;
     private androidx.fragment.app.j v;
-    private yp0 w;
+    private wt0 w;
     private Fragment x;
     Fragment y;
     private final ArrayList a = new ArrayList();
     private final p c = new p();
     private final androidx.fragment.app.k f = new androidx.fragment.app.k(this);
-    private final bq1 h = new b(false);
+    private final cy1 h = new b(false);
     private final AtomicInteger i = new AtomicInteger();
     private final Map j = Collections.synchronizedMap(new HashMap());
     private final Map k = Collections.synchronizedMap(new HashMap());
     private final Map l = Collections.synchronizedMap(new HashMap());
     private final androidx.fragment.app.l n = new androidx.fragment.app.l(this);
     private final CopyOnWriteArrayList o = new CopyOnWriteArrayList();
-    private final t50 p = new t50() { // from class: aq0
-        @Override // defpackage.t50
+    private final a70 p = new a70() { // from class: yt0
+        @Override // defpackage.a70
         public final void accept(Object obj) {
             FragmentManager.e(FragmentManager.this, (Configuration) obj);
         }
     };
-    private final t50 q = new t50() { // from class: bq0
-        @Override // defpackage.t50
+    private final a70 q = new a70() { // from class: zt0
+        @Override // defpackage.a70
         public final void accept(Object obj) {
             FragmentManager.a(FragmentManager.this, (Integer) obj);
         }
     };
-    private final t50 r = new t50() { // from class: cq0
-        @Override // defpackage.t50
+    private final a70 r = new a70() { // from class: au0
+        @Override // defpackage.a70
         public final void accept(Object obj) {
-            FragmentManager.d(FragmentManager.this, (ci1) obj);
+            FragmentManager.d(FragmentManager.this, (ao1) obj);
         }
     };
-    private final t50 s = new t50() { // from class: dq0
-        @Override // defpackage.t50
+    private final a70 s = new a70() { // from class: bu0
+        @Override // defpackage.a70
         public final void accept(Object obj) {
-            FragmentManager.c(FragmentManager.this, (cu1) obj);
+            FragmentManager.c(FragmentManager.this, (i22) obj);
         }
     };
-    private final ce1 t = new c();
+    private final sj1 t = new c();
     int u = -1;
     private androidx.fragment.app.i z = null;
     private androidx.fragment.app.i A = new d();
@@ -135,12 +135,12 @@ public abstract class FragmentManager {
     ArrayDeque G = new ArrayDeque();
     private Runnable R = new f();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements h3 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements a3 {
         a() {
         }
 
-        @Override // defpackage.h3
+        @Override // defpackage.a3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
         public void a(Map map) {
             String[] strArr = (String[]) map.keySet().toArray(new String[0]);
@@ -165,45 +165,45 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends bq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends cy1 {
         b(boolean z) {
             super(z);
         }
 
-        @Override // defpackage.bq1
+        @Override // defpackage.cy1
         public void d() {
             FragmentManager.this.F0();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements ce1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements sj1 {
         c() {
         }
 
-        @Override // defpackage.ce1
+        @Override // defpackage.sj1
         public boolean a(MenuItem menuItem) {
             return FragmentManager.this.I(menuItem);
         }
 
-        @Override // defpackage.ce1
+        @Override // defpackage.sj1
         public void b(Menu menu) {
             FragmentManager.this.J(menu);
         }
 
-        @Override // defpackage.ce1
+        @Override // defpackage.sj1
         public void c(Menu menu, MenuInflater menuInflater) {
             FragmentManager.this.B(menu, menuInflater);
         }
 
-        @Override // defpackage.ce1
+        @Override // defpackage.sj1
         public void d(Menu menu) {
             FragmentManager.this.N(menu);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends androidx.fragment.app.i {
         d() {
         }
@@ -214,7 +214,7 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements z {
         e() {
         }
@@ -225,7 +225,7 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f implements Runnable {
         f() {
         }
@@ -236,26 +236,26 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class g implements oq0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class g implements mu0 {
         final /* synthetic */ Fragment m;
 
         g(Fragment fragment) {
             this.m = fragment;
         }
 
-        @Override // defpackage.oq0
+        @Override // defpackage.mu0
         public void a(FragmentManager fragmentManager, Fragment fragment) {
             this.m.M0(fragment);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class h implements h3 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class h implements a3 {
         h() {
         }
 
-        @Override // defpackage.h3
+        @Override // defpackage.a3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
         public void a(ActivityResult activityResult) {
             LaunchedFragmentInfo launchedFragmentInfo = (LaunchedFragmentInfo) FragmentManager.this.G.pollLast();
@@ -274,12 +274,12 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class i implements h3 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class i implements a3 {
         i() {
         }
 
-        @Override // defpackage.h3
+        @Override // defpackage.a3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
         public void a(ActivityResult activityResult) {
             LaunchedFragmentInfo launchedFragmentInfo = (LaunchedFragmentInfo) FragmentManager.this.G.pollFirst();
@@ -298,12 +298,12 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class j extends j3 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class j extends c3 {
         j() {
         }
 
-        @Override // defpackage.j3
+        @Override // defpackage.c3
         /* renamed from: d, reason: merged with bridge method [inline-methods] */
         public Intent a(Context context, IntentSenderRequest intentSenderRequest) {
             Bundle bundleExtra;
@@ -313,7 +313,7 @@ public abstract class FragmentManager {
                 intent.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundleExtra);
                 a.removeExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE");
                 if (a.getBooleanExtra("androidx.fragment.extra.ACTIVITY_OPTIONS_BUNDLE", false)) {
-                    intentSenderRequest = new IntentSenderRequest.a(intentSenderRequest.e()).b(null).c(intentSenderRequest.c(), intentSenderRequest.b()).a();
+                    intentSenderRequest = new IntentSenderRequest.a(intentSenderRequest.d()).b(null).c(intentSenderRequest.c(), intentSenderRequest.b()).a();
                 }
             }
             intent.putExtra("androidx.activity.result.contract.extra.INTENT_SENDER_REQUEST", intentSenderRequest);
@@ -323,14 +323,14 @@ public abstract class FragmentManager {
             return intent;
         }
 
-        @Override // defpackage.j3
+        @Override // defpackage.c3
         /* renamed from: e, reason: merged with bridge method [inline-methods] */
         public ActivityResult c(int i, Intent intent) {
             return new ActivityResult(i, intent);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface k {
         void a(Fragment fragment, boolean z);
 
@@ -339,12 +339,12 @@ public abstract class FragmentManager {
         void onBackStackChanged();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface l {
         boolean a(ArrayList arrayList, ArrayList arrayList2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class m implements l {
         final String a;
         final int b;
@@ -366,7 +366,7 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class n implements l {
         private final String a;
 
@@ -380,7 +380,7 @@ public abstract class FragmentManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class o implements l {
         private final String a;
 
@@ -395,7 +395,7 @@ public abstract class FragmentManager {
     }
 
     static Fragment D0(View view) {
-        Object tag = view.getTag(j12.a);
+        Object tag = view.getTag(ta2.a);
         if (tag instanceof Fragment) {
             return (Fragment) tag;
         }
@@ -520,9 +520,9 @@ public abstract class FragmentManager {
         }
     }
 
-    public static /* synthetic */ void c(FragmentManager fragmentManager, cu1 cu1Var) {
+    public static /* synthetic */ void c(FragmentManager fragmentManager, i22 i22Var) {
         if (fragmentManager.L0()) {
-            fragmentManager.M(cu1Var.a(), false);
+            fragmentManager.M(i22Var.a(), false);
         }
     }
 
@@ -637,9 +637,9 @@ public abstract class FragmentManager {
         }
     }
 
-    public static /* synthetic */ void d(FragmentManager fragmentManager, ci1 ci1Var) {
+    public static /* synthetic */ void d(FragmentManager fragmentManager, ao1 ao1Var) {
         if (fragmentManager.L0()) {
-            fragmentManager.F(ci1Var.a(), false);
+            fragmentManager.F(ao1Var.a(), false);
         }
     }
 
@@ -764,7 +764,7 @@ public abstract class FragmentManager {
             context = ((ContextWrapper) context).getBaseContext();
         }
         if (fragmentActivity != null) {
-            return fragmentActivity.Z();
+            return fragmentActivity.b0();
         }
         throw new IllegalStateException("View " + view + " is not within a subclass of FragmentActivity.");
     }
@@ -831,7 +831,7 @@ public abstract class FragmentManager {
     }
 
     private androidx.fragment.app.n q0(Fragment fragment) {
-        return this.P.s(fragment);
+        return this.P.l(fragment);
     }
 
     private void q1(Fragment fragment) {
@@ -839,7 +839,7 @@ public abstract class FragmentManager {
         if (s0 == null || fragment.O() + fragment.R() + fragment.e0() + fragment.f0() <= 0) {
             return;
         }
-        int i2 = j12.c;
+        int i2 = ta2.c;
         if (s0.getTag(i2) == null) {
             s0.setTag(i2, fragment);
         }
@@ -848,12 +848,12 @@ public abstract class FragmentManager {
 
     private void r() {
         androidx.fragment.app.j jVar = this.v;
-        if (jVar instanceof gy2 ? this.c.p().w() : jVar.h() instanceof Activity ? !((Activity) this.v.h()).isChangingConfigurations() : true) {
+        if (jVar instanceof yb3 ? this.c.p().p() : jVar.h() instanceof Activity ? !((Activity) this.v.h()).isChangingConfigurations() : true) {
             Iterator it = this.j.values().iterator();
             while (it.hasNext()) {
                 Iterator it2 = ((BackStackState) it.next()).m.iterator();
                 while (it2.hasNext()) {
-                    this.c.p().p((String) it2.next(), false);
+                    this.c.p().i((String) it2.next(), false);
                 }
             }
         }
@@ -952,7 +952,7 @@ public abstract class FragmentManager {
     void A() {
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         R(1);
     }
 
@@ -1003,24 +1003,24 @@ public abstract class FragmentManager {
         r();
         R(-1);
         Object obj = this.v;
-        if (obj instanceof yq1) {
-            ((yq1) obj).o(this.q);
+        if (obj instanceof zy1) {
+            ((zy1) obj).o(this.q);
         }
         Object obj2 = this.v;
-        if (obj2 instanceof jq1) {
-            ((jq1) obj2).z(this.p);
+        if (obj2 instanceof ky1) {
+            ((ky1) obj2).A(this.p);
         }
         Object obj3 = this.v;
-        if (obj3 instanceof rq1) {
-            ((rq1) obj3).C(this.r);
+        if (obj3 instanceof sy1) {
+            ((sy1) obj3).E(this.r);
         }
         Object obj4 = this.v;
-        if (obj4 instanceof sq1) {
-            ((sq1) obj4).B(this.s);
+        if (obj4 instanceof ty1) {
+            ((ty1) obj4).D(this.s);
         }
         Object obj5 = this.v;
-        if ((obj5 instanceof wd1) && this.x == null) {
-            ((wd1) obj5).x(this.t);
+        if ((obj5 instanceof mj1) && this.x == null) {
+            ((mj1) obj5).y(this.t);
         }
         this.v = null;
         this.w = null;
@@ -1029,15 +1029,15 @@ public abstract class FragmentManager {
             this.h.h();
             this.g = null;
         }
-        t3 t3Var = this.D;
-        if (t3Var != null) {
-            t3Var.c();
+        m3 m3Var = this.D;
+        if (m3Var != null) {
+            m3Var.c();
             this.E.c();
             this.F.c();
         }
     }
 
-    public tq0.c C0() {
+    public ru0.c C0() {
         return this.Q;
     }
 
@@ -1046,7 +1046,7 @@ public abstract class FragmentManager {
     }
 
     void E(boolean z) {
-        if (z && (this.v instanceof yq1)) {
+        if (z && (this.v instanceof zy1)) {
             t1(new IllegalStateException("Do not call dispatchLowMemory() on host. Host implements OnTrimMemoryProvider and automatically dispatches low memory callbacks to fragments."));
         }
         for (Fragment fragment : this.c.o()) {
@@ -1059,12 +1059,12 @@ public abstract class FragmentManager {
         }
     }
 
-    fy2 E0(Fragment fragment) {
-        return this.P.v(fragment);
+    xb3 E0(Fragment fragment) {
+        return this.P.o(fragment);
     }
 
     void F(boolean z, boolean z2) {
-        if (z2 && (this.v instanceof rq1)) {
+        if (z2 && (this.v instanceof sy1)) {
             t1(new IllegalStateException("Do not call dispatchMultiWindowModeChanged() on host. Host implements OnMultiWindowModeChangedProvider and automatically dispatches multi-window mode changes to fragments."));
         }
         for (Fragment fragment : this.c.o()) {
@@ -1089,7 +1089,7 @@ public abstract class FragmentManager {
     void G(Fragment fragment) {
         Iterator it = this.o.iterator();
         while (it.hasNext()) {
-            ((oq0) it.next()).a(this, fragment);
+            ((mu0) it.next()).a(this, fragment);
         }
     }
 
@@ -1152,7 +1152,7 @@ public abstract class FragmentManager {
     }
 
     void M(boolean z, boolean z2) {
-        if (z2 && (this.v instanceof sq1)) {
+        if (z2 && (this.v instanceof ty1)) {
             t1(new IllegalStateException("Do not call dispatchPictureInPictureModeChanged() on host. Host implements OnPictureInPictureModeChangedProvider and automatically dispatches picture-in-picture mode changes to fragments."));
         }
         for (Fragment fragment : this.c.o()) {
@@ -1208,7 +1208,7 @@ public abstract class FragmentManager {
     void P() {
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         R(7);
     }
 
@@ -1219,7 +1219,7 @@ public abstract class FragmentManager {
     void Q() {
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         R(5);
     }
 
@@ -1241,7 +1241,7 @@ public abstract class FragmentManager {
 
     void S() {
         this.J = true;
-        this.P.y(true);
+        this.P.r(true);
         R(4);
     }
 
@@ -1271,7 +1271,7 @@ public abstract class FragmentManager {
         }
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         for (Fragment fragment : this.c.o()) {
             if (fragment != null) {
                 fragment.H0();
@@ -1523,7 +1523,6 @@ public abstract class FragmentManager {
     }
 
     boolean g1(ArrayList arrayList, ArrayList arrayList2, String str) {
-        boolean z;
         BackStackState backStackState = (BackStackState) this.j.remove(str);
         if (backStackState == null) {
             return false;
@@ -1551,8 +1550,11 @@ public abstract class FragmentManager {
         }
         Iterator it = backStackState.a(this, hashMap).iterator();
         while (true) {
+            boolean z = false;
             while (it.hasNext()) {
-                z = ((androidx.fragment.app.a) it.next()).a(arrayList, arrayList2) || z;
+                if (((androidx.fragment.app.a) it.next()).a(arrayList, arrayList2) || z) {
+                    z = true;
+                }
             }
             return z;
         }
@@ -1561,7 +1563,7 @@ public abstract class FragmentManager {
     androidx.fragment.app.o h(Fragment fragment) {
         String str = fragment.d0;
         if (str != null) {
-            tq0.f(fragment, str);
+            ru0.f(fragment, str);
         }
         if (J0(2)) {
             Log.v("FragmentManager", "add: " + fragment);
@@ -1621,32 +1623,32 @@ public abstract class FragmentManager {
             i2++;
             Bundle B = this.c.B((String) obj, null);
             if (B != null) {
-                Fragment r = this.P.r(((FragmentState) B.getParcelable("state")).n);
-                if (r != null) {
+                Fragment k2 = this.P.k(((FragmentState) B.getParcelable("state")).n);
+                if (k2 != null) {
                     if (J0(2)) {
-                        Log.v("FragmentManager", "restoreSaveState: re-attaching retained " + r);
+                        Log.v("FragmentManager", "restoreSaveState: re-attaching retained " + k2);
                     }
-                    oVar = new androidx.fragment.app.o(this.n, this.c, r, B);
+                    oVar = new androidx.fragment.app.o(this.n, this.c, k2, B);
                 } else {
                     oVar = new androidx.fragment.app.o(this.n, this.c, this.v.h().getClassLoader(), t0(), B);
                 }
-                Fragment k2 = oVar.k();
-                k2.n = B;
-                k2.F = this;
+                Fragment k3 = oVar.k();
+                k3.n = B;
+                k3.F = this;
                 if (J0(2)) {
-                    Log.v("FragmentManager", "restoreSaveState: active (" + k2.r + "): " + k2);
+                    Log.v("FragmentManager", "restoreSaveState: active (" + k3.r + "): " + k3);
                 }
                 oVar.o(this.v.h().getClassLoader());
                 this.c.r(oVar);
                 oVar.s(this.u);
             }
         }
-        for (Fragment fragment : this.P.u()) {
+        for (Fragment fragment : this.P.n()) {
             if (!this.c.c(fragment.r)) {
                 if (J0(2)) {
                     Log.v("FragmentManager", "Discarding retained Fragment " + fragment + " that was not found in the set of active Fragments " + fragmentManagerState.m);
                 }
-                this.P.x(fragment);
+                this.P.q(fragment);
                 fragment.F = this;
                 androidx.fragment.app.o oVar2 = new androidx.fragment.app.o(this.n, this.c, fragment);
                 oVar2.s(1);
@@ -1693,8 +1695,8 @@ public abstract class FragmentManager {
         this.G = new ArrayDeque(fragmentManagerState.t);
     }
 
-    public void i(oq0 oq0Var) {
-        this.o.add(oq0Var);
+    public void i(mu0 mu0Var) {
+        this.o.add(mu0Var);
     }
 
     Fragment i0(String str) {
@@ -1717,7 +1719,7 @@ public abstract class FragmentManager {
         W();
         Z(true);
         this.I = true;
-        this.P.y(true);
+        this.P.r(true);
         ArrayList y = this.c.y();
         HashMap m2 = this.c.m();
         if (!m2.isEmpty()) {
@@ -1769,46 +1771,46 @@ public abstract class FragmentManager {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    void l(androidx.fragment.app.j jVar, yp0 yp0Var, Fragment fragment) {
+    void l(androidx.fragment.app.j jVar, wt0 wt0Var, Fragment fragment) {
         String str;
         if (this.v != null) {
             throw new IllegalStateException("Already attached");
         }
         this.v = jVar;
-        this.w = yp0Var;
+        this.w = wt0Var;
         this.x = fragment;
         if (fragment != null) {
             i(new g(fragment));
-        } else if (jVar instanceof oq0) {
-            i((oq0) jVar);
+        } else if (jVar instanceof mu0) {
+            i((mu0) jVar);
         }
         if (this.x != null) {
             u1();
         }
-        if (jVar instanceof fq1) {
-            fq1 fq1Var = (fq1) jVar;
-            dq1 b2 = fq1Var.b();
+        if (jVar instanceof gy1) {
+            gy1 gy1Var = (gy1) jVar;
+            ey1 b2 = gy1Var.b();
             this.g = b2;
-            p61 p61Var = fq1Var;
+            ob1 ob1Var = gy1Var;
             if (fragment != null) {
-                p61Var = fragment;
+                ob1Var = fragment;
             }
-            b2.h(p61Var, this.h);
+            b2.h(ob1Var, this.h);
         }
         if (fragment != null) {
             this.P = fragment.F.q0(fragment);
-        } else if (jVar instanceof gy2) {
-            this.P = androidx.fragment.app.n.t(((gy2) jVar).r());
+        } else if (jVar instanceof yb3) {
+            this.P = androidx.fragment.app.n.m(((yb3) jVar).r());
         } else {
             this.P = new androidx.fragment.app.n(false);
         }
-        this.P.y(Q0());
+        this.P.r(Q0());
         this.c.A(this.P);
         Object obj = this.v;
-        if ((obj instanceof u82) && fragment == null) {
-            p82 u = ((u82) obj).u();
-            u.c("android:support:fragments", new p82.b() { // from class: eq0
-                @Override // p82.b
+        if ((obj instanceof kj2) && fragment == null) {
+            fj2 u = ((kj2) obj).u();
+            u.c("android:support:fragments", new fj2.b() { // from class: cu0
+                @Override // fj2.b
                 public final Bundle a() {
                     Bundle j1;
                     j1 = FragmentManager.this.j1();
@@ -1821,37 +1823,37 @@ public abstract class FragmentManager {
             }
         }
         Object obj2 = this.v;
-        if (obj2 instanceof v3) {
-            u3 n2 = ((v3) obj2).n();
+        if (obj2 instanceof o3) {
+            n3 n2 = ((o3) obj2).n();
             if (fragment != null) {
                 str = fragment.r + ":";
             } else {
                 str = "";
             }
             String str2 = "FragmentManager:" + str;
-            this.D = n2.i(str2 + "StartActivityForResult", new r3(), new h());
+            this.D = n2.i(str2 + "StartActivityForResult", new k3(), new h());
             this.E = n2.i(str2 + "StartIntentSenderForResult", new j(), new i());
-            this.F = n2.i(str2 + "RequestPermissions", new p3(), new a());
+            this.F = n2.i(str2 + "RequestPermissions", new i3(), new a());
         }
         Object obj3 = this.v;
-        if (obj3 instanceof jq1) {
-            ((jq1) obj3).y(this.p);
+        if (obj3 instanceof ky1) {
+            ((ky1) obj3).z(this.p);
         }
         Object obj4 = this.v;
-        if (obj4 instanceof yq1) {
-            ((yq1) obj4).m(this.q);
+        if (obj4 instanceof zy1) {
+            ((zy1) obj4).m(this.q);
         }
         Object obj5 = this.v;
-        if (obj5 instanceof rq1) {
-            ((rq1) obj5).l(this.r);
+        if (obj5 instanceof sy1) {
+            ((sy1) obj5).l(this.r);
         }
         Object obj6 = this.v;
-        if (obj6 instanceof sq1) {
-            ((sq1) obj6).k(this.s);
+        if (obj6 instanceof ty1) {
+            ((ty1) obj6).k(this.s);
         }
         Object obj7 = this.v;
-        if ((obj7 instanceof wd1) && fragment == null) {
-            ((wd1) obj7).f(this.t);
+        if ((obj7 instanceof mj1) && fragment == null) {
+            ((mj1) obj7).f(this.t);
         }
     }
 
@@ -1960,7 +1962,7 @@ public abstract class FragmentManager {
         throw new IllegalArgumentException("Fragment " + fragment + " is not an active fragment of FragmentManager " + this);
     }
 
-    yp0 r0() {
+    wt0 r0() {
         return this.w;
     }
 
@@ -2051,7 +2053,7 @@ public abstract class FragmentManager {
     void w() {
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         R(4);
     }
 
@@ -2062,7 +2064,7 @@ public abstract class FragmentManager {
     void x() {
         this.I = false;
         this.J = false;
-        this.P.y(false);
+        this.P.r(false);
         R(0);
     }
 
@@ -2071,7 +2073,7 @@ public abstract class FragmentManager {
     }
 
     void y(Configuration configuration, boolean z) {
-        if (z && (this.v instanceof jq1)) {
+        if (z && (this.v instanceof ky1)) {
             t1(new IllegalStateException("Do not call dispatchConfigurationChanged() on host. Host implements OnConfigurationChangedProvider and automatically dispatches configuration changes to fragments."));
         }
         for (Fragment fragment : this.c.o()) {
@@ -2104,14 +2106,14 @@ public abstract class FragmentManager {
         return this.x;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @SuppressLint({"BanParcelableUsage"})
     static class LaunchedFragmentInfo implements Parcelable {
         public static final Parcelable.Creator<LaunchedFragmentInfo> CREATOR = new a();
         String m;
         int n;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }

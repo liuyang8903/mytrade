@@ -1,56 +1,87 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.content.Intent;
+import android.os.Handler;
+import android.text.TextUtils;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract /* synthetic */ class im2 {
-    public static final int a(String str, int i, int i2, int i3) {
-        return (int) gm2.c(str, i, i2, i3);
+public class im2 {
+    private final mk1 a;
+    private final yo2 b;
+    private final ym1 c;
+    private final y73 d;
+    private final o23 e;
+    private final Handler f = new Handler();
+    private Runnable g = null;
+    private final m23 h;
+
+    public im2(mk1 mk1Var, yo2 yo2Var, ym1 ym1Var, y73 y73Var, o23 o23Var, m23 m23Var) {
+        this.a = mk1Var;
+        this.b = yo2Var;
+        this.c = ym1Var;
+        this.d = y73Var;
+        this.e = o23Var;
+        this.h = m23Var;
     }
 
-    public static final long b(String str, long j, long j2, long j3) {
-        String d = gm2.d(str);
-        if (d == null) {
-            return j;
+    /* JADX INFO: Access modifiers changed from: private */
+    /* renamed from: c, reason: merged with bridge method [inline-methods] */
+    public void h(Context context, boolean z) {
+        if (!f() && !z) {
+            this.b.putInt("GCM.Status", 0);
+            return;
         }
-        Long m = yi2.m(d);
-        if (m == null) {
-            throw new IllegalStateException(("System property '" + str + "' has unrecognized value '" + d + '\'').toString());
-        }
-        long longValue = m.longValue();
-        if (j2 <= longValue && longValue <= j3) {
-            return longValue;
-        }
-        throw new IllegalStateException(("System property '" + str + "' should be in range " + j2 + ".." + j3 + ", but is '" + longValue + '\'').toString());
+        this.b.putString("BIND_LAST_HASH", this.h.b(this.e.b()));
+        i(context);
     }
 
-    public static final String c(String str, String str2) {
-        String d = gm2.d(str);
-        return d == null ? str2 : d;
+    private boolean d() {
+        return !TextUtils.isEmpty(this.c.get());
     }
 
-    public static final boolean d(String str, boolean z) {
-        String d = gm2.d(str);
-        return d != null ? Boolean.parseBoolean(d) : z;
+    private boolean e() {
+        return !TextUtils.isEmpty(this.d.a());
     }
 
-    public static /* synthetic */ int e(String str, int i, int i2, int i3, int i4, Object obj) {
-        if ((i4 & 4) != 0) {
-            i2 = 1;
+    private boolean f() {
+        boolean d = d();
+        if (!g() && d) {
+            return false;
         }
-        if ((i4 & 8) != 0) {
-            i3 = Integer.MAX_VALUE;
-        }
-        return gm2.b(str, i, i2, i3);
+        boolean e = e();
+        boolean a = this.a.a();
+        boolean z = e && !TextUtils.isEmpty(this.e.b());
+        return (!a && z) || (!d && (a && z));
     }
 
-    public static /* synthetic */ long f(String str, long j, long j2, long j3, int i, Object obj) {
-        if ((i & 4) != 0) {
-            j2 = 1;
+    private boolean g() {
+        return !this.h.b(this.e.b()).equals(this.b.getString("BIND_LAST_HASH", null));
+    }
+
+    private void i(Context context) {
+        Intent intent = new Intent("net.metaquotes.channels.intent.BIND");
+        intent.setPackage(context.getPackageName());
+        context.sendBroadcast(intent);
+    }
+
+    public synchronized void b(final Context context, final boolean z) {
+        try {
+            Runnable runnable = this.g;
+            if (runnable != null) {
+                this.f.removeCallbacks(runnable);
+            }
+            Runnable runnable2 = new Runnable() { // from class: hm2
+                @Override // java.lang.Runnable
+                public final void run() {
+                    im2.this.h(context, z);
+                }
+            };
+            this.g = runnable2;
+            this.f.postDelayed(runnable2, 5000L);
+        } catch (Throwable th) {
+            throw th;
         }
-        long j4 = j2;
-        if ((i & 8) != 0) {
-            j3 = Long.MAX_VALUE;
-        }
-        return gm2.c(str, j, j4, j3);
     }
 }

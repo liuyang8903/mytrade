@@ -1,16 +1,9 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
+import android.view.View;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class hc3 extends we3 implements kc3 {
-    public static kc3 g(IBinder iBinder) {
-        if (iBinder == null) {
-            return null;
-        }
-        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.common.internal.IGoogleCertificatesApi");
-        return queryLocalInterface instanceof kc3 ? (kc3) queryLocalInterface : new dc3(iBinder);
-    }
+public interface hc3 {
+    void a(View view);
 }

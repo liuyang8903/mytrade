@@ -1,12 +1,12 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.kw1;
-import defpackage.pc3;
+import defpackage.ts3;
+import defpackage.x42;
 import java.math.BigInteger;
 import java.util.List;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class b3 extends u3 {
     private String c;
@@ -41,6 +41,7 @@ public final class b3 extends u3 {
     
         r11.a.b().r().c("Fetching Google App Id failed with exception. appId", com.google.android.gms.measurement.internal.j3.z(r0), r2);
      */
+    /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Removed duplicated region for block: B:12:0x00d0  */
     /* JADX WARN: Removed duplicated region for block: B:15:0x016b  */
     /* JADX WARN: Removed duplicated region for block: B:19:0x018b  */
@@ -99,7 +100,7 @@ public final class b3 extends u3 {
         */
     final com.google.android.gms.measurement.internal.zzq q(java.lang.String r34) {
         /*
-            Method dump skipped, instructions count: 673
+            Method dump skipped, instructions count: 674
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.b3.q(java.lang.String):com.google.android.gms.measurement.internal.zzq");
@@ -112,14 +113,14 @@ public final class b3 extends u3 {
 
     final String s() {
         i();
-        kw1.l(this.c);
+        x42.l(this.c);
         return this.c;
     }
 
     final String t() {
         h();
         i();
-        kw1.l(this.m);
+        x42.l(this.m);
         return this.m;
     }
 
@@ -130,7 +131,7 @@ public final class b3 extends u3 {
     final void v() {
         String format;
         h();
-        if (this.a.F().q().i(pc3.ANALYTICS_STORAGE)) {
+        if (this.a.F().q().i(ts3.ANALYTICS_STORAGE)) {
             byte[] bArr = new byte[16];
             this.a.N().u().nextBytes(bArr);
             format = String.format(Locale.US, "%032x", new BigInteger(1, bArr));

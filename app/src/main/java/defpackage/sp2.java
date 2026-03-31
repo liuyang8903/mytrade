@@ -1,25 +1,38 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.content.Intent;
+import java.io.File;
+import net.metaquotes.channels.ChatMessage;
+import net.metaquotes.channels.MessageAttachment;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class sp2 implements jl0 {
+public class sp2 {
+    private final Context a;
+    private final v2 b;
+    private final ih0 c;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        private static final sp2 a = new sp2();
+    public sp2(v2 v2Var, Context context, ih0 ih0Var) {
+        this.b = v2Var;
+        this.a = context;
+        this.c = ih0Var;
     }
 
-    public static sp2 a() {
-        return a.a;
-    }
-
-    public static p00 c() {
-        return (p00) jw1.c(qp2.b(), "Cannot return null from a non-@Nullable @Provides method");
-    }
-
-    @Override // defpackage.ny1
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public p00 get() {
-        return c();
+    public void a(ChatMessage chatMessage) {
+        MessageAttachment messageAttachment;
+        File b;
+        if (chatMessage == null || chatMessage.getAttachments().size() != 1 || (b = this.c.b((messageAttachment = chatMessage.getAttachments().get(0)))) == null) {
+            return;
+        }
+        Intent intent = new Intent();
+        intent.setAction("android.intent.action.SEND");
+        intent.putExtra("android.intent.extra.STREAM", g93.a(b, this.a));
+        if (messageAttachment.isImage()) {
+            intent.setType("image/*");
+        } else {
+            intent.setType(bm1.a(b));
+        }
+        this.b.e(Intent.createChooser(intent, this.a.getResources().getText(hb2.P1)));
     }
 }

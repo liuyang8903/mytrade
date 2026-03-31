@@ -3,30 +3,22 @@ package com.google.android.gms.auth.api.identity;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.sa3;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.wq3;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class SignInPassword extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<SignInPassword> CREATOR = new sa3();
+    public static final Parcelable.Creator<SignInPassword> CREATOR = new wq3();
     private final String m;
     private final String n;
 
     public SignInPassword(String str, String str2) {
-        this.m = kw1.g(((String) kw1.m(str, "Account identifier cannot be null")).trim(), "Account identifier cannot be empty");
-        this.n = kw1.f(str2);
-    }
-
-    public String c0() {
-        return this.m;
-    }
-
-    public String d0() {
-        return this.n;
+        this.m = x42.g(((String) x42.m(str, "Account identifier cannot be null")).trim(), "Account identifier cannot be empty");
+        this.n = x42.f(str2);
     }
 
     public boolean equals(Object obj) {
@@ -34,18 +26,26 @@ public class SignInPassword extends AbstractSafeParcelable {
             return false;
         }
         SignInPassword signInPassword = (SignInPassword) obj;
-        return sp1.a(this.m, signInPassword.m) && sp1.a(this.n, signInPassword.n);
+        return rx1.a(this.m, signInPassword.m) && rx1.a(this.n, signInPassword.n);
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n);
+        return rx1.b(this.m, this.n);
+    }
+
+    public String m0() {
+        return this.m;
+    }
+
+    public String n0() {
+        return this.n;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, c0(), false);
-        z72.t(parcel, 2, d0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, m0(), false);
+        pi2.t(parcel, 2, n0(), false);
+        pi2.b(parcel, a);
     }
 }

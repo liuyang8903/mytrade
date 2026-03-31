@@ -4,14 +4,14 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.server.converter.zaa;
 import com.google.android.gms.common.server.response.FastJsonResponse;
-import defpackage.y72;
+import defpackage.oi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class a implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         String str = null;
         String str2 = null;
         zaa zaaVar = null;
@@ -22,41 +22,41 @@ public final class a implements Parcelable.Creator {
         boolean z2 = false;
         int i4 = 0;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            switch (y72.v(C)) {
+            int C = oi2.C(parcel);
+            switch (oi2.v(C)) {
                 case 1:
-                    i = y72.E(parcel, C);
+                    i = oi2.E(parcel, C);
                     break;
                 case 2:
-                    i2 = y72.E(parcel, C);
+                    i2 = oi2.E(parcel, C);
                     break;
                 case 3:
-                    z = y72.w(parcel, C);
+                    z = oi2.w(parcel, C);
                     break;
                 case 4:
-                    i3 = y72.E(parcel, C);
+                    i3 = oi2.E(parcel, C);
                     break;
                 case 5:
-                    z2 = y72.w(parcel, C);
+                    z2 = oi2.w(parcel, C);
                     break;
                 case 6:
-                    str = y72.p(parcel, C);
+                    str = oi2.p(parcel, C);
                     break;
                 case 7:
-                    i4 = y72.E(parcel, C);
+                    i4 = oi2.E(parcel, C);
                     break;
                 case 8:
-                    str2 = y72.p(parcel, C);
+                    str2 = oi2.p(parcel, C);
                     break;
                 case 9:
-                    zaaVar = (zaa) y72.o(parcel, C, zaa.CREATOR);
+                    zaaVar = (zaa) oi2.o(parcel, C, zaa.CREATOR);
                     break;
                 default:
-                    y72.K(parcel, C);
+                    oi2.K(parcel, C);
                     break;
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new FastJsonResponse.Field(i, i2, z, i3, z2, str, i4, str2, zaaVar);
     }
 

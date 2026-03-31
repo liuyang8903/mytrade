@@ -1,40 +1,107 @@
 package defpackage;
 
-import java.util.LinkedHashMap;
-import java.util.Set;
+import android.text.TextUtils;
+import android.view.View;
+import android.widget.RadioButton;
+import android.widget.TextView;
+import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class aa1 {
-    private final LinkedHashMap a;
+public class aa1 extends c71 {
+    private int e;
+    private qy1 f;
 
-    public aa1(int i, float f) {
-        this.a = new LinkedHashMap(i, f, true);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a extends RecyclerView.d0 {
+        TextView u;
+        RadioButton v;
+
+        public a(View view) {
+            super(view);
+            this.u = (TextView) view.findViewById(ma2.e4);
+            this.v = (RadioButton) view.findViewById(ma2.g3);
+        }
+
+        public void O(Boolean bool) {
+            this.v.setChecked(bool.booleanValue());
+        }
+
+        public void P(String str) {
+            this.u.setText(str);
+        }
     }
 
-    public final Object a(Object obj) {
-        v11.e(obj, "key");
-        return this.a.get(obj);
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void X(a aVar, y91 y91Var, View view) {
+        b0((y91) M(aVar.k()));
+        qy1 qy1Var = this.f;
+        if (qy1Var != null) {
+            qy1Var.b(y91Var);
+        }
     }
 
-    public final Set b() {
-        Set entrySet = this.a.entrySet();
-        v11.d(entrySet, "map.entries");
-        return entrySet;
+    @Override // defpackage.c71
+    protected int O(int i) {
+        return za2.V;
     }
 
-    public final boolean c() {
-        return this.a.isEmpty();
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.c71
+    /* renamed from: U, reason: merged with bridge method [inline-methods] */
+    public boolean I(y91 y91Var, y91 y91Var2) {
+        return (y91Var == null || y91Var2 == null || y91Var.a() != y91Var2.a()) ? false : true;
     }
 
-    public final Object d(Object obj, Object obj2) {
-        v11.e(obj, "key");
-        v11.e(obj2, "value");
-        return this.a.put(obj, obj2);
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.c71
+    /* renamed from: V, reason: merged with bridge method [inline-methods] */
+    public boolean J(y91 y91Var, y91 y91Var2) {
+        return (y91Var == null || y91Var2 == null || !TextUtils.equals(y91Var.b(), y91Var2.b())) ? false : true;
     }
 
-    public final Object e(Object obj) {
-        v11.e(obj, "key");
-        return this.a.remove(obj);
+    public int W() {
+        return this.e;
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.c71
+    /* renamed from: Y, reason: merged with bridge method [inline-methods] */
+    public void P(final a aVar, final y91 y91Var) {
+        aVar.P(y91Var.b());
+        aVar.O(Boolean.valueOf(this.e == aVar.k()));
+        aVar.a.setOnClickListener(new View.OnClickListener() { // from class: z91
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                aa1.this.X(aVar, y91Var, view);
+            }
+        });
+    }
+
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.c71
+    /* renamed from: Z, reason: merged with bridge method [inline-methods] */
+    public a R(View view, int i) {
+        return new a(view);
+    }
+
+    public void a0(qy1 qy1Var) {
+        this.f = qy1Var;
+    }
+
+    public void b0(y91 y91Var) {
+        o(this.e);
+        int i = 0;
+        while (true) {
+            if (i >= a()) {
+                break;
+            }
+            if (J((y91) M(i), y91Var)) {
+                this.e = i;
+                break;
+            }
+            i++;
+        }
+        o(this.e);
     }
 }

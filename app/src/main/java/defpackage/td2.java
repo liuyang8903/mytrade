@@ -1,24 +1,7 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Set;
-
-/* JADX INFO: Access modifiers changed from: package-private */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class td2 {
-    public static Set a(Set set) {
-        v11.e(set, "builder");
-        return ((pd2) set).h();
-    }
-
-    public static Set b() {
-        return new pd2();
-    }
-
-    public static Set c(Object obj) {
-        Set singleton = Collections.singleton(obj);
-        v11.d(singleton, "singleton(...)");
-        return singleton;
-    }
+public interface td2 {
+    void accept(Object obj, Object obj2);
 }

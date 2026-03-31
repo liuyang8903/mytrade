@@ -3,14 +3,14 @@ package com.google.android.gms.common.moduleinstall;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.q73;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.un3;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ModuleInstallStatusUpdate extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<ModuleInstallStatusUpdate> CREATOR = new q73();
+    public static final Parcelable.Creator<ModuleInstallStatusUpdate> CREATOR = new un3();
     private final int m;
     private final int n;
     private final Long o;
@@ -18,13 +18,13 @@ public class ModuleInstallStatusUpdate extends AbstractSafeParcelable {
     private final int q;
     private final a r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a {
         private final long a;
         private final long b;
 
         a(long j, long j2) {
-            kw1.o(j2);
+            x42.o(j2);
             this.a = j;
             this.b = j2;
         }
@@ -39,26 +39,26 @@ public class ModuleInstallStatusUpdate extends AbstractSafeParcelable {
         this.r = (l == null || l2 == null || l2.longValue() == 0) ? null : new a(l.longValue(), l2.longValue());
     }
 
-    public int c0() {
+    public int m0() {
         return this.q;
     }
 
-    public int d0() {
+    public int n0() {
         return this.n;
     }
 
-    public int g0() {
+    public int o0() {
         return this.m;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a2 = z72.a(parcel);
-        z72.l(parcel, 1, g0());
-        z72.l(parcel, 2, d0());
-        z72.p(parcel, 3, this.o, false);
-        z72.p(parcel, 4, this.p, false);
-        z72.l(parcel, 5, c0());
-        z72.b(parcel, a2);
+        int a2 = pi2.a(parcel);
+        pi2.l(parcel, 1, o0());
+        pi2.l(parcel, 2, n0());
+        pi2.p(parcel, 3, this.o, false);
+        pi2.p(parcel, 4, this.p, false);
+        pi2.l(parcel, 5, m0());
+        pi2.b(parcel, a2);
     }
 }

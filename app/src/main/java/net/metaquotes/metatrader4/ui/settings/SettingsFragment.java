@@ -1,6 +1,5 @@
 package net.metaquotes.metatrader4.ui.settings;
 
-import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.Intent;
@@ -20,12 +19,13 @@ import android.widget.ExpandableListView;
 import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.df0;
-import defpackage.e62;
-import defpackage.if2;
-import defpackage.of1;
-import defpackage.sy1;
-import defpackage.xc0;
+import defpackage.d82;
+import defpackage.jg2;
+import defpackage.jh0;
+import defpackage.ml1;
+import defpackage.oq2;
+import defpackage.xe0;
+import defpackage.zh1;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
@@ -37,22 +37,22 @@ import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.ui.settings.SettingsFragment;
 import net.metaquotes.metatrader4.ui.settings.e;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b implements ExpandableListView.OnChildClickListener, ExpandableListView.OnGroupClickListener {
-    df0 J0;
-    if2 K0;
-    e62 L0;
+    jh0 J0;
+    oq2 K0;
+    jg2 L0;
     private final Map M0 = new HashMap();
-    private final sy1 N0 = new a();
+    private final d82 N0 = new a();
     private b O0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (SettingsFragment.this.O0 != null) {
                 SettingsFragment.this.O0.notifyDataSetChanged();
@@ -60,7 +60,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends BaseExpandableListAdapter {
         private final LayoutInflater a;
         private final List b;
@@ -117,7 +117,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                     textView2.setText(fVar.a().intValue());
                 }
                 switch (fVar.b()) {
-                    case R.id.settings_MQID /* 2131362961 */:
+                    case R.id.settings_MQID /* 2131363003 */:
                         checkBox.setVisibility(8);
                         String e = Settings.e();
                         if (!TextUtils.isEmpty(e)) {
@@ -127,19 +127,19 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                             textView2.setText(R.string.not_registered);
                             break;
                         }
-                    case R.id.settings_chart_OHCL /* 2131362962 */:
+                    case R.id.settings_chart_OHCL /* 2131363004 */:
                         checkBox.setChecked(r0.historyChartOHLC());
                         break;
-                    case R.id.settings_chart_ask_line /* 2131362963 */:
+                    case R.id.settings_chart_ask_line /* 2131363005 */:
                         checkBox.setChecked(r0.historyChartAskLine());
                         break;
-                    case R.id.settings_chart_colors /* 2131362964 */:
+                    case R.id.settings_chart_colors /* 2131363006 */:
                         checkBox.setVisibility(8);
                         break;
-                    case R.id.settings_chart_data_window /* 2131362965 */:
+                    case R.id.settings_chart_data_window /* 2131363007 */:
                         checkBox.setChecked(r0.historyChartDataWindow());
                         break;
-                    case R.id.settings_chart_independent /* 2131362966 */:
+                    case R.id.settings_chart_independent /* 2131363008 */:
                         textView3.setText(R.string.objects_independent_charts_detail_off);
                         boolean historyChartObjShared = r0.historyChartObjShared();
                         boolean z2 = !historyChartObjShared;
@@ -147,7 +147,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                         textView3.setVisibility(historyChartObjShared ? 0 : 4);
                         checkBox.setChecked(z2);
                         break;
-                    case R.id.settings_chart_line_type /* 2131362967 */:
+                    case R.id.settings_chart_line_type /* 2131363009 */:
                         textView.setText(R.string.chart_line_type);
                         String[] stringArray = resources.getStringArray(R.array.chart_line_types);
                         if (stringArray != null && (i3 = this.d) >= 0 && i3 < stringArray.length) {
@@ -155,16 +155,16 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                         }
                         checkBox.setVisibility(8);
                         break;
-                    case R.id.settings_chart_separators /* 2131362968 */:
+                    case R.id.settings_chart_separators /* 2131363010 */:
                         checkBox.setChecked(r0.historyChartSeparator());
                         break;
-                    case R.id.settings_chart_trade_levels /* 2131362969 */:
+                    case R.id.settings_chart_trade_levels /* 2131363011 */:
                         checkBox.setChecked(r0.historyChartTrade());
                         break;
-                    case R.id.settings_chart_volume /* 2131362970 */:
+                    case R.id.settings_chart_volume /* 2131363012 */:
                         checkBox.setChecked(r0.historyChartVolumes());
                         break;
-                    case R.id.settings_download_policy /* 2131362971 */:
+                    case R.id.settings_download_policy /* 2131363013 */:
                         checkBox.setVisibility(8);
                         String[] stringArray2 = resources.getStringArray(R.array.download_modes);
                         int b = SettingsFragment.this.J0.b();
@@ -173,9 +173,9 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                             break;
                         }
                         break;
-                    case R.id.settings_list /* 2131362972 */:
-                    case R.id.settings_theme /* 2131362978 */:
-                    case R.id.settings_title /* 2131362979 */:
+                    case R.id.settings_list /* 2131363014 */:
+                    case R.id.settings_theme /* 2131363020 */:
+                    case R.id.settings_title /* 2131363021 */:
                     default:
                         e eVar = (e) this.c.get(Integer.valueOf(fVar.b()));
                         if (eVar != null) {
@@ -183,13 +183,13 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                             break;
                         }
                         break;
-                    case R.id.settings_load_news /* 2131362973 */:
+                    case R.id.settings_load_news /* 2131363015 */:
                         checkBox.setChecked(Settings.isNewsEnabled());
                         break;
-                    case R.id.settings_quotes /* 2131362974 */:
+                    case R.id.settings_quotes /* 2131363016 */:
                         checkBox.setChecked(Settings.c("MarketWatch.ViewMode", 1) == 1);
                         break;
-                    case R.id.settings_ringtone /* 2131362975 */:
+                    case R.id.settings_ringtone /* 2131363017 */:
                         checkBox.setVisibility(8);
                         String i4 = Settings.i("C2DM.Sound", Settings.System.DEFAULT_NOTIFICATION_URI.toString());
                         if (!TextUtils.isEmpty(i4)) {
@@ -209,15 +209,15 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
                             textView2.setText(R.string.silent);
                             break;
                         }
-                    case R.id.settings_sound /* 2131362976 */:
+                    case R.id.settings_sound /* 2131363018 */:
                         checkBox.setChecked(net.metaquotes.metatrader4.tools.Settings.a("Trade.Sound", true));
                         checkBox.setVisibility(0);
                         break;
-                    case R.id.settings_tablet /* 2131362977 */:
-                        checkBox.setChecked(SettingsFragment.O2());
+                    case R.id.settings_tablet /* 2131363019 */:
+                        checkBox.setChecked(SettingsFragment.P2());
                         checkBox.setVisibility(0);
                         break;
-                    case R.id.settings_vibration /* 2131362980 */:
+                    case R.id.settings_vibration /* 2131363022 */:
                         checkBox.setVisibility(8);
                         String[] stringArray3 = resources.getStringArray(R.array.vibration_modes);
                         int c = net.metaquotes.metatrader4.tools.Settings.c("C2DM.Vibration", 2);
@@ -275,7 +275,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         }
     }
 
-    private List N2() {
+    private List O2() {
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = new ArrayList();
         arrayList2.add(new f(R.id.settings_quotes, R.string.view_mode_advanced, Integer.valueOf(R.string.view_mode_advanced_summary), R.id.settings_quotes));
@@ -309,12 +309,12 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static boolean O2() {
-        return net.metaquotes.metatrader4.tools.Settings.a("UI.TabletScreen", of1.j());
+    public static boolean P2() {
+        return net.metaquotes.metatrader4.tools.Settings.a("UI.TabletScreen", ml1.j());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void P2(net.metaquotes.metatrader4.terminal.a aVar, DialogInterface dialogInterface, int i) {
+    public /* synthetic */ void Q2(net.metaquotes.metatrader4.terminal.a aVar, DialogInterface dialogInterface, int i) {
         dialogInterface.dismiss();
         this.O0.b(i);
         aVar.historyChartMode(i);
@@ -323,19 +323,19 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Q2() {
+    public /* synthetic */ void R2() {
         this.O0.notifyDataSetInvalidated();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void R2(DialogInterface dialogInterface, int i) {
+    public /* synthetic */ void S2(DialogInterface dialogInterface, int i) {
         dialogInterface.dismiss();
         this.J0.c(i);
         this.O0.notifyDataSetInvalidated();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void S2(DialogInterface dialogInterface, int i) {
+    public /* synthetic */ void T2(DialogInterface dialogInterface, int i) {
         dialogInterface.dismiss();
         if (i < 0) {
             i = 0;
@@ -347,19 +347,19 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         this.O0.notifyDataSetInvalidated();
     }
 
-    private void T2() {
-        AlertDialog.Builder builder = new AlertDialog.Builder(H());
-        builder.setTitle(R.string.download_policy).setSingleChoiceItems(R.array.download_modes, this.J0.b(), new DialogInterface.OnClickListener() { // from class: zd2
+    private void U2() {
+        zh1 zh1Var = new zh1(R1());
+        zh1Var.R(R.string.download_policy).O(R.array.download_modes, this.J0.b(), new DialogInterface.OnClickListener() { // from class: bp2
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i) {
-                SettingsFragment.this.R2(dialogInterface, i);
+                SettingsFragment.this.S2(dialogInterface, i);
             }
         });
-        builder.setNegativeButton(R.string.cancel, (DialogInterface.OnClickListener) null);
-        builder.create().show();
+        zh1Var.I(R.string.cancel, null);
+        zh1Var.a().show();
     }
 
-    private void U2(net.metaquotes.metatrader4.terminal.a aVar) {
+    private void V2(net.metaquotes.metatrader4.terminal.a aVar) {
         if (aVar != null) {
             net.metaquotes.metatrader4.tools.Settings.m("News.LoadEnabled", true ^ net.metaquotes.metatrader4.tools.Settings.a("News.LoadEnabled", true));
             aVar.o(false);
@@ -367,7 +367,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         }
     }
 
-    private void V2(Resources resources) {
+    private void W2(Resources resources) {
         Intent intent = new Intent("android.intent.action.RINGTONE_PICKER");
         String uri = Settings.System.DEFAULT_NOTIFICATION_URI.toString();
         String i = net.metaquotes.metatrader4.tools.Settings.i("C2DM.Sound", uri);
@@ -386,23 +386,23 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         startActivityForResult(intent, 0);
     }
 
-    private void W2() {
-        AlertDialog.Builder builder = new AlertDialog.Builder(H());
-        builder.setTitle(R.string.vibration).setSingleChoiceItems(R.array.vibration_modes, net.metaquotes.metatrader4.tools.Settings.c("C2DM.Vibration", 2), new DialogInterface.OnClickListener() { // from class: ae2
+    private void X2() {
+        zh1 zh1Var = new zh1(R1());
+        zh1Var.R(R.string.vibration).O(R.array.vibration_modes, net.metaquotes.metatrader4.tools.Settings.c("C2DM.Vibration", 2), new DialogInterface.OnClickListener() { // from class: cp2
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i) {
-                SettingsFragment.this.S2(dialogInterface, i);
+                SettingsFragment.this.T2(dialogInterface, i);
             }
         });
-        builder.setNegativeButton(R.string.cancel, (DialogInterface.OnClickListener) null);
-        builder.create().show();
+        zh1Var.I(R.string.cancel, null);
+        zh1Var.a().show();
     }
 
-    private boolean X2() {
-        boolean O2 = O2();
-        boolean z = !O2;
-        of1.l(z);
-        net.metaquotes.metatrader4.tools.Settings.r("UI.DefaultFragmentKey", xc0.b(!O2 ? R.id.nav_tablet_quotes : R.id.nav_quotes));
+    private boolean Y2() {
+        boolean P2 = P2();
+        boolean z = !P2;
+        ml1.l(z);
+        net.metaquotes.metatrader4.tools.Settings.r("UI.DefaultFragmentKey", xe0.b(!P2 ? R.id.nav_tablet_quotes : R.id.nav_quotes));
         return net.metaquotes.metatrader4.tools.Settings.m("UI.TabletScreen", z);
     }
 
@@ -425,7 +425,7 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void O0(Bundle bundle) {
         super.O0(bundle);
         this.M0.put(Integer.valueOf(R.id.settings_theme), new g(R1()));
@@ -445,24 +445,24 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
     @Override // androidx.fragment.app.Fragment
     public void j1() {
         super.j1();
-        z2(R.string.menu_settings);
+        A2(R.string.menu_settings);
         Publisher.subscribe(1009, this.N0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         FragmentActivity H = H();
-        if (H != null && !of1.j()) {
+        if (H != null && !ml1.j()) {
             H.setRequestedOrientation(1);
         }
-        B2();
+        C2();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        this.O0 = new b(R1(), N2(), this.M0);
+        this.O0 = new b(R1(), O2(), this.M0);
         ExpandableListView expandableListView = (ExpandableListView) view.findViewById(R.id.settings_list);
         if (expandableListView != null) {
             expandableListView.setAdapter(this.O0);
@@ -481,87 +481,87 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         if (r0 != null && H != null) {
             int i3 = (int) j;
             switch (i3) {
-                case R.id.settings_MQID /* 2131362961 */:
+                case R.id.settings_MQID /* 2131363003 */:
                     this.K0.c(R1());
                     break;
-                case R.id.settings_chart_OHCL /* 2131362962 */:
+                case R.id.settings_chart_OHCL /* 2131363004 */:
                     r0.historyChartOHLC(!r0.historyChartOHLC());
                     r0.b(3002);
                     break;
-                case R.id.settings_chart_ask_line /* 2131362963 */:
+                case R.id.settings_chart_ask_line /* 2131363005 */:
                     r0.historyChartAskLine(!r0.historyChartAskLine());
                     break;
-                case R.id.settings_chart_colors /* 2131362964 */:
+                case R.id.settings_chart_colors /* 2131363006 */:
                     NavHostFragment.o2(this).K(R.id.nav_chart_settings, null);
                     break;
-                case R.id.settings_chart_data_window /* 2131362965 */:
+                case R.id.settings_chart_data_window /* 2131363007 */:
                     r0.historyChartDataWindow(!r0.historyChartDataWindow());
                     r0.b(3002);
                     break;
-                case R.id.settings_chart_independent /* 2131362966 */:
+                case R.id.settings_chart_independent /* 2131363008 */:
                     r0.historyChartObjShared(!r0.historyChartObjShared());
                     break;
-                case R.id.settings_chart_line_type /* 2131362967 */:
-                    AlertDialog.Builder builder = new AlertDialog.Builder(H);
-                    builder.setTitle(R.string.chart_line_type).setSingleChoiceItems(R.array.chart_line_types, this.O0.a(), new DialogInterface.OnClickListener() { // from class: xd2
+                case R.id.settings_chart_line_type /* 2131363009 */:
+                    zh1 zh1Var = new zh1(H);
+                    zh1Var.R(R.string.chart_line_type).O(R.array.chart_line_types, this.O0.a(), new DialogInterface.OnClickListener() { // from class: zo2
                         @Override // android.content.DialogInterface.OnClickListener
                         public final void onClick(DialogInterface dialogInterface, int i4) {
-                            SettingsFragment.this.P2(r0, dialogInterface, i4);
+                            SettingsFragment.this.Q2(r0, dialogInterface, i4);
                         }
                     });
-                    builder.setNegativeButton(R.string.cancel, (DialogInterface.OnClickListener) null);
-                    builder.create().show();
+                    zh1Var.I(R.string.cancel, null);
+                    zh1Var.a().show();
                     break;
-                case R.id.settings_chart_separators /* 2131362968 */:
+                case R.id.settings_chart_separators /* 2131363010 */:
                     r0.historyChartSeparator(!r0.historyChartSeparator());
                     break;
-                case R.id.settings_chart_trade_levels /* 2131362969 */:
+                case R.id.settings_chart_trade_levels /* 2131363011 */:
                     r0.historyChartTrade(!r0.historyChartTrade());
                     r0.b(3002);
                     break;
-                case R.id.settings_chart_volume /* 2131362970 */:
+                case R.id.settings_chart_volume /* 2131363012 */:
                     r0.historyChartVolumes(!r0.historyChartVolumes());
                     r0.b(3002);
                     break;
-                case R.id.settings_download_policy /* 2131362971 */:
-                    T2();
+                case R.id.settings_download_policy /* 2131363013 */:
+                    U2();
                     break;
-                case R.id.settings_list /* 2131362972 */:
-                case R.id.settings_theme /* 2131362978 */:
-                case R.id.settings_title /* 2131362979 */:
+                case R.id.settings_list /* 2131363014 */:
+                case R.id.settings_theme /* 2131363020 */:
+                case R.id.settings_title /* 2131363021 */:
                 default:
                     e eVar = (e) this.M0.get(Integer.valueOf(i3));
                     if (eVar != null) {
-                        eVar.a(new e.a() { // from class: yd2
+                        eVar.a(new e.a() { // from class: ap2
                             @Override // net.metaquotes.metatrader4.ui.settings.e.a
                             public final void a() {
-                                SettingsFragment.this.Q2();
+                                SettingsFragment.this.R2();
                             }
                         });
                         break;
                     }
                     break;
-                case R.id.settings_load_news /* 2131362973 */:
-                    U2(r0);
+                case R.id.settings_load_news /* 2131363015 */:
+                    V2(r0);
                     break;
-                case R.id.settings_quotes /* 2131362974 */:
+                case R.id.settings_quotes /* 2131363016 */:
                     net.metaquotes.metatrader4.tools.Settings.o("MarketWatch.ViewMode", (net.metaquotes.metatrader4.tools.Settings.c("MarketWatch.ViewMode", 1) == 1 ? 1 : 0) ^ 1);
                     r0.b(32767);
                     break;
-                case R.id.settings_ringtone /* 2131362975 */:
-                    V2(i0());
+                case R.id.settings_ringtone /* 2131363017 */:
+                    W2(i0());
                     break;
-                case R.id.settings_sound /* 2131362976 */:
+                case R.id.settings_sound /* 2131363018 */:
                     net.metaquotes.metatrader4.tools.Settings.m("Trade.Sound", !net.metaquotes.metatrader4.tools.Settings.a("Trade.Sound", true));
                     break;
-                case R.id.settings_tablet /* 2131362977 */:
-                    if (X2()) {
+                case R.id.settings_tablet /* 2131363019 */:
+                    if (Y2()) {
                         MT4Application.j(R1());
                         break;
                     }
                     break;
-                case R.id.settings_vibration /* 2131362980 */:
-                    W2();
+                case R.id.settings_vibration /* 2131363022 */:
+                    X2();
                     break;
             }
             this.O0.notifyDataSetInvalidated();
@@ -576,5 +576,10 @@ public class SettingsFragment extends net.metaquotes.metatrader4.ui.settings.b i
         }
         expandableListView.expandGroup(i);
         return true;
+    }
+
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
     }
 }

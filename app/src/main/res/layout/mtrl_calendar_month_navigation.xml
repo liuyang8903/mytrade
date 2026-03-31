@@ -18,6 +18,7 @@
             android:layout_height="@dimen/mtrl_calendar_navigation_height"
             android:insetTop="0dp"
             android:insetBottom="0dp"
+            android:accessibilityLiveRegion="polite"
             app:icon="@drawable/material_ic_menu_arrow_down_black_24dp"
             app:iconGravity="textEnd"
             app:iconPadding="4dp"

@@ -2,17 +2,17 @@ package com.google.firebase.ktx;
 
 import androidx.annotation.Keep;
 import com.google.firebase.components.ComponentRegistrar;
-import defpackage.j10;
-import defpackage.j61;
-import defpackage.n30;
+import defpackage.ib1;
+import defpackage.j20;
+import defpackage.l40;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public final class FirebaseCommonLegacyRegistrar implements ComponentRegistrar {
     @Override // com.google.firebase.components.ComponentRegistrar
-    public List<n30> getComponents() {
-        return j10.d(j61.b("fire-core-ktx", "21.0.0"));
+    public List<l40> getComponents() {
+        return j20.d(ib1.b("fire-core-ktx", "21.0.0"));
     }
 }

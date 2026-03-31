@@ -1,9 +1,20 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public interface g11 {
-    void a(int i);
+import java.io.IOException;
+import java.net.HttpURLConnection;
+import java.net.URL;
 
-    void b();
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class g11 {
+    public static HttpURLConnection a(URL url) {
+        if (url == null) {
+            return null;
+        }
+        try {
+            return (HttpURLConnection) url.openConnection();
+        } catch (IOException unused) {
+            return null;
+        }
+    }
 }

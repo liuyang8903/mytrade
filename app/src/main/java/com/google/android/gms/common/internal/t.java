@@ -7,9 +7,9 @@ import android.os.RemoteException;
 import android.util.Log;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.internal.b;
-import defpackage.kw1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class t extends m {
     public final IBinder g;
@@ -36,7 +36,7 @@ public final class t extends m {
         b.a aVar2;
         try {
             IBinder iBinder = this.g;
-            kw1.l(iBinder);
+            x42.l(iBinder);
             String interfaceDescriptor = iBinder.getInterfaceDescriptor();
             if (!this.h.D().equals(interfaceDescriptor)) {
                 Log.w("GmsClient", "service descriptor mismatch: " + this.h.D() + " vs. " + interfaceDescriptor);

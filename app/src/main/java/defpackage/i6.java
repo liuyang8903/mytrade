@@ -1,13 +1,13 @@
 package defpackage;
 
-import defpackage.m2;
+import defpackage.f2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface i6 {
-    m2 d(m2.a aVar);
+    f2 d(f2.a aVar);
 
-    void g(m2 m2Var);
+    void g(f2 f2Var);
 
-    void h(m2 m2Var);
+    void h(f2 f2Var);
 }

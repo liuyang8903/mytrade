@@ -1,24 +1,36 @@
 package defpackage;
 
-import androidx.recyclerview.widget.e;
+import java.util.ArrayList;
+import net.metaquotes.metatrader4.terminal.a;
+import net.metaquotes.metatrader4.tools.Settings;
+import net.metaquotes.metatrader4.types.TradeSymbol;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class du1 {
-    private final e.C0036e a;
-    private final boolean b;
-
-    public du1(e.C0036e c0036e, boolean z) {
-        v11.e(c0036e, "diff");
-        this.a = c0036e;
-        this.b = z;
-    }
-
-    public final e.C0036e a() {
-        return this.a;
-    }
-
-    public final boolean b() {
-        return this.b;
+public abstract class du1 {
+    public static String a(a aVar) {
+        String str = null;
+        String i = Settings.i("Trade.SymbolName", null);
+        ArrayList arrayList = new ArrayList();
+        if (aVar != null) {
+            aVar.selectedGetTradable(arrayList);
+        }
+        if (i != null) {
+            int size = arrayList.size();
+            int i2 = 0;
+            while (true) {
+                if (i2 >= size) {
+                    break;
+                }
+                Object obj = arrayList.get(i2);
+                i2++;
+                TradeSymbol tradeSymbol = (TradeSymbol) obj;
+                if (i.equals(tradeSymbol.b)) {
+                    str = tradeSymbol.b;
+                    break;
+                }
+            }
+        }
+        return (str != null || arrayList.size() <= 0) ? str : ((TradeSymbol) arrayList.get(0)).b;
     }
 }

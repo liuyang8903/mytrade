@@ -5,18 +5,18 @@ import android.os.Binder;
 import android.os.Process;
 import android.util.Log;
 import com.google.firebase.messaging.o0;
-import defpackage.bn2;
-import defpackage.iq1;
-import defpackage.rx1;
+import defpackage.gz2;
+import defpackage.jy1;
+import defpackage.v62;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class l0 extends Binder {
     private final a e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface a {
-        bn2 a(Intent intent);
+        gz2 a(Intent intent);
     }
 
     l0(a aVar) {
@@ -30,9 +30,9 @@ class l0 extends Binder {
         if (Log.isLoggable("FirebaseMessaging", 3)) {
             Log.d("FirebaseMessaging", "service received new intent via bind strategy");
         }
-        this.e.a(aVar.a).c(new rx1(), new iq1() { // from class: com.google.firebase.messaging.k0
-            @Override // defpackage.iq1
-            public final void a(bn2 bn2Var) {
+        this.e.a(aVar.a).c(new v62(), new jy1() { // from class: com.google.firebase.messaging.k0
+            @Override // defpackage.jy1
+            public final void a(gz2 gz2Var) {
                 o0.a.this.d();
             }
         });

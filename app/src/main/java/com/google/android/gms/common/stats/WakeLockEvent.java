@@ -3,10 +3,10 @@ package com.google.android.gms.common.stats;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
-import defpackage.z72;
+import defpackage.pi2;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public final class WakeLockEvent extends StatsEvent {
@@ -46,17 +46,17 @@ public final class WakeLockEvent extends StatsEvent {
     }
 
     @Override // com.google.android.gms.common.stats.StatsEvent
-    public final int c0() {
+    public final int m0() {
         return this.o;
     }
 
     @Override // com.google.android.gms.common.stats.StatsEvent
-    public final long d0() {
+    public final long n0() {
         return this.n;
     }
 
     @Override // com.google.android.gms.common.stats.StatsEvent
-    public final String g0() {
+    public final String o0() {
         List list = this.t;
         String join = list == null ? "" : TextUtils.join(",", list);
         int i = this.w;
@@ -97,22 +97,22 @@ public final class WakeLockEvent extends StatsEvent {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, this.m);
-        z72.o(parcel, 2, this.n);
-        z72.t(parcel, 4, this.p, false);
-        z72.l(parcel, 5, this.s);
-        z72.v(parcel, 6, this.t, false);
-        z72.o(parcel, 8, this.v);
-        z72.t(parcel, 10, this.q, false);
-        z72.l(parcel, 11, this.o);
-        z72.t(parcel, 12, this.u, false);
-        z72.t(parcel, 13, this.x, false);
-        z72.l(parcel, 14, this.w);
-        z72.i(parcel, 15, this.y);
-        z72.o(parcel, 16, this.z);
-        z72.t(parcel, 17, this.r, false);
-        z72.c(parcel, 18, this.A);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, this.m);
+        pi2.o(parcel, 2, this.n);
+        pi2.t(parcel, 4, this.p, false);
+        pi2.l(parcel, 5, this.s);
+        pi2.v(parcel, 6, this.t, false);
+        pi2.o(parcel, 8, this.v);
+        pi2.t(parcel, 10, this.q, false);
+        pi2.l(parcel, 11, this.o);
+        pi2.t(parcel, 12, this.u, false);
+        pi2.t(parcel, 13, this.x, false);
+        pi2.l(parcel, 14, this.w);
+        pi2.i(parcel, 15, this.y);
+        pi2.o(parcel, 16, this.z);
+        pi2.t(parcel, 17, this.r, false);
+        pi2.c(parcel, 18, this.A);
+        pi2.b(parcel, a);
     }
 }

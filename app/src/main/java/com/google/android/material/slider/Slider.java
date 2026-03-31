@@ -8,19 +8,34 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.KeyEvent;
 import android.view.MotionEvent;
-import defpackage.c02;
-import defpackage.y41;
+import android.view.accessibility.AccessibilityNodeInfo;
+import defpackage.m92;
+import defpackage.w91;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Slider extends BaseSlider<Slider, Object, Object> {
     public Slider(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.o0);
+        this(context, attributeSet, m92.p0);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
-    public /* bridge */ /* synthetic */ boolean J() {
-        return super.J();
+    protected boolean F0() {
+        if (getActiveThumbIndex() != -1) {
+            return true;
+        }
+        setActiveThumbIndex(0);
+        return true;
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void J0() {
+        super.J0();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ boolean c0() {
+        return super.c0();
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
@@ -34,12 +49,8 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
-    protected boolean f0() {
-        if (getActiveThumbIndex() != -1) {
-            return true;
-        }
-        setActiveThumbIndex(0);
-        return true;
+    public /* bridge */ /* synthetic */ boolean g0() {
+        return super.g0();
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
@@ -143,13 +154,58 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTickVisibilityMode() {
+        return super.getTickVisibilityMode();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ ColorStateList getTrackActiveTintList() {
         return super.getTrackActiveTintList();
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTrackCornerSize() {
+        return super.getTrackCornerSize();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ int getTrackHeight() {
         return super.getTrackHeight();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ ColorStateList getTrackIconActiveColor() {
+        return super.getTrackIconActiveColor();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconActiveEnd() {
+        return super.getTrackIconActiveEnd();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconActiveStart() {
+        return super.getTrackIconActiveStart();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ ColorStateList getTrackIconInactiveColor() {
+        return super.getTrackIconInactiveColor();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconInactiveEnd() {
+        return super.getTrackIconInactiveEnd();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconInactiveStart() {
+        return super.getTrackIconInactiveStart();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTrackIconSize() {
+        return super.getTrackIconSize();
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -196,6 +252,11 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
         return super.getValueTo();
     }
 
+    @Override // com.google.android.material.slider.BaseSlider, android.view.View
+    public /* bridge */ /* synthetic */ void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+    }
+
     @Override // com.google.android.material.slider.BaseSlider, android.view.View, android.view.KeyEvent.Callback
     public /* bridge */ /* synthetic */ boolean onKeyDown(int i, KeyEvent keyEvent) {
         return super.onKeyDown(i, keyEvent);
@@ -209,6 +270,21 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
     public /* bridge */ /* synthetic */ boolean onTouchEvent(MotionEvent motionEvent) {
         return super.onTouchEvent(motionEvent);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider, android.view.View
+    public /* bridge */ /* synthetic */ void onVisibilityAggregated(boolean z) {
+        super.onVisibilityAggregated(z);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ boolean s0() {
+        return super.s0();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setCentered(boolean z) {
+        super.setCentered(z);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -247,8 +323,13 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
-    public /* bridge */ /* synthetic */ void setLabelFormatter(y41 y41Var) {
-        super.setLabelFormatter(y41Var);
+    public /* bridge */ /* synthetic */ void setLabelFormatter(w91 w91Var) {
+        super.setLabelFormatter(w91Var);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setOrientation(int i) {
+        super.setOrientation(i);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -352,6 +433,12 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTickVisibilityMode(int i) {
+        super.setTickVisibilityMode(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    @Deprecated
     public /* bridge */ /* synthetic */ void setTickVisible(boolean z) {
         super.setTickVisible(z);
     }
@@ -362,8 +449,48 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackCornerSize(int i) {
+        super.setTrackCornerSize(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ void setTrackHeight(int i) {
         super.setTrackHeight(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveColor(ColorStateList colorStateList) {
+        super.setTrackIconActiveColor(colorStateList);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveEnd(int i) {
+        super.setTrackIconActiveEnd(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveStart(int i) {
+        super.setTrackIconActiveStart(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveColor(ColorStateList colorStateList) {
+        super.setTrackIconInactiveColor(colorStateList);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveEnd(int i) {
+        super.setTrackIconInactiveEnd(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveStart(int i) {
+        super.setTrackIconInactiveStart(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconSize(int i) {
+        super.setTrackIconSize(i);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -412,5 +539,25 @@ public class Slider extends BaseSlider<Slider, Object, Object> {
     @Override // com.google.android.material.slider.BaseSlider
     public void setCustomThumbDrawable(Drawable drawable) {
         super.setCustomThumbDrawable(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveEnd(Drawable drawable) {
+        super.setTrackIconActiveEnd(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveStart(Drawable drawable) {
+        super.setTrackIconActiveStart(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveEnd(Drawable drawable) {
+        super.setTrackIconInactiveEnd(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveStart(Drawable drawable) {
+        super.setTrackIconInactiveStart(drawable);
     }
 }

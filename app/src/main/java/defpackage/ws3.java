@@ -1,59 +1,95 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ws3 implements js3 {
-    private final ms3 a;
-    private final String b;
-    private final Object[] c;
-    private final int d;
+public abstract class ws3 implements rt3, gt3 {
+    protected final String m;
+    protected final Map n = new HashMap();
 
-    ws3(ms3 ms3Var, String str, Object[] objArr) {
-        this.a = ms3Var;
-        this.b = str;
-        this.c = objArr;
-        char charAt = str.charAt(0);
-        if (charAt < 55296) {
-            this.d = charAt;
-            return;
+    public ws3(String str) {
+        this.m = str;
+    }
+
+    @Override // defpackage.gt3
+    public final boolean a(String str) {
+        return this.n.containsKey(str);
+    }
+
+    public abstract rt3 b(v14 v14Var, List list);
+
+    public final String c() {
+        return this.m;
+    }
+
+    @Override // defpackage.rt3
+    public final Double e() {
+        return Double.valueOf(Double.NaN);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        int i = charAt & 8191;
-        int i2 = 13;
-        int i3 = 1;
-        while (true) {
-            int i4 = i3 + 1;
-            char charAt2 = str.charAt(i3);
-            if (charAt2 < 55296) {
-                this.d = i | (charAt2 << i2);
-                return;
-            } else {
-                i |= (charAt2 & 8191) << i2;
-                i2 += 13;
-                i3 = i4;
-            }
+        if (!(obj instanceof ws3)) {
+            return false;
+        }
+        ws3 ws3Var = (ws3) obj;
+        String str = this.m;
+        if (str != null) {
+            return str.equals(ws3Var.m);
+        }
+        return false;
+    }
+
+    @Override // defpackage.rt3
+    public final String f() {
+        return this.m;
+    }
+
+    @Override // defpackage.rt3
+    public final Boolean h() {
+        return Boolean.TRUE;
+    }
+
+    public final int hashCode() {
+        String str = this.m;
+        if (str != null) {
+            return str.hashCode();
+        }
+        return 0;
+    }
+
+    @Override // defpackage.rt3
+    public final Iterator i() {
+        return bt3.b(this.n);
+    }
+
+    @Override // defpackage.rt3
+    public final rt3 k(String str, v14 v14Var, List list) {
+        return "toString".equals(str) ? new au3(this.m) : bt3.a(this, new au3(str), v14Var, list);
+    }
+
+    @Override // defpackage.gt3
+    public final void m(String str, rt3 rt3Var) {
+        if (rt3Var == null) {
+            this.n.remove(str);
+        } else {
+            this.n.put(str, rt3Var);
         }
     }
 
-    @Override // defpackage.js3
-    public final ms3 a() {
-        return this.a;
+    @Override // defpackage.gt3
+    public final rt3 n(String str) {
+        return this.n.containsKey(str) ? (rt3) this.n.get(str) : rt3.e;
     }
 
-    @Override // defpackage.js3
-    public final boolean b() {
-        return (this.d & 2) == 2;
-    }
-
-    @Override // defpackage.js3
-    public final int c() {
-        return (this.d & 1) == 1 ? 1 : 2;
-    }
-
-    final String d() {
-        return this.b;
-    }
-
-    final Object[] e() {
-        return this.c;
+    @Override // defpackage.rt3
+    public rt3 d() {
+        return this;
     }
 }

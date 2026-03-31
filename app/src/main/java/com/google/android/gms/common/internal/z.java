@@ -4,17 +4,17 @@ import android.content.ComponentName;
 import android.os.Handler;
 import android.os.Message;
 import android.util.Log;
-import defpackage.kw1;
-import defpackage.tw3;
-import defpackage.uu3;
+import defpackage.wc4;
+import defpackage.x42;
+import defpackage.xa4;
 import java.util.HashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class z implements Handler.Callback {
     final /* synthetic */ a0 a;
 
-    /* synthetic */ z(a0 a0Var, tw3 tw3Var) {
+    /* synthetic */ z(a0 a0Var, wc4 wc4Var) {
         this.a = a0Var;
     }
 
@@ -30,15 +30,15 @@ final class z implements Handler.Callback {
             hashMap = this.a.g;
             synchronized (hashMap) {
                 try {
-                    uu3 uu3Var = (uu3) message.obj;
+                    xa4 xa4Var = (xa4) message.obj;
                     hashMap2 = this.a.g;
-                    y yVar = (y) hashMap2.get(uu3Var);
+                    y yVar = (y) hashMap2.get(xa4Var);
                     if (yVar != null && yVar.i()) {
                         if (yVar.j()) {
                             yVar.g("GmsClientSupervisor");
                         }
                         hashMap3 = this.a.g;
-                        hashMap3.remove(uu3Var);
+                        hashMap3.remove(xa4Var);
                     }
                 } finally {
                 }
@@ -51,18 +51,18 @@ final class z implements Handler.Callback {
         hashMap4 = this.a.g;
         synchronized (hashMap4) {
             try {
-                uu3 uu3Var2 = (uu3) message.obj;
+                xa4 xa4Var2 = (xa4) message.obj;
                 hashMap5 = this.a.g;
-                y yVar2 = (y) hashMap5.get(uu3Var2);
+                y yVar2 = (y) hashMap5.get(xa4Var2);
                 if (yVar2 != null && yVar2.a() == 3) {
-                    Log.e("GmsClientSupervisor", "Timeout waiting for ServiceConnection callback " + String.valueOf(uu3Var2), new Exception());
+                    Log.e("GmsClientSupervisor", "Timeout waiting for ServiceConnection callback " + String.valueOf(xa4Var2), new Exception());
                     ComponentName b = yVar2.b();
                     if (b == null) {
-                        b = uu3Var2.a();
+                        b = xa4Var2.a();
                     }
                     if (b == null) {
-                        String c = uu3Var2.c();
-                        kw1.l(c);
+                        String c = xa4Var2.c();
+                        x42.l(c);
                         b = new ComponentName(c, "unknown");
                     }
                     yVar2.onServiceDisconnected(b);

@@ -1,9 +1,12 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.sd0;
+import java.util.Map;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class td0 extends yc2 {
-    public td0(String str, String str2, String str3, String str4) {
-        super(str, str2, str3, str4);
+public abstract class td0 implements x72 {
+    public static sd0.c a(Map map, nb3 nb3Var) {
+        return new sd0.c(map, nb3Var);
     }
 }

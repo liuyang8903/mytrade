@@ -50,6 +50,7 @@
                     <LinearLayout
                         android:gravity="center_vertical"
                         android:orientation="horizontal"
+                        android:id="@+id/open_search_view_text_container"
                         android:layout_width="match_parent"
                         android:layout_height="?attr/materialSearchViewToolbarHeight">
                         <TextView
@@ -66,7 +67,8 @@
                             android:layout_weight="1"
                             android:inputType="textNoSuggestions"
                             android:imeOptions="flagNoExtractUi|actionSearch"
-                            android:textDirection="firstStrong"/>
+                            android:textDirection="firstStrong"
+                            android:importantForAutofill="no"/>
                         <ImageButton
                             android:id="@+id/open_search_view_clear_button"
                             android:background="?attr/actionBarItemBackground"

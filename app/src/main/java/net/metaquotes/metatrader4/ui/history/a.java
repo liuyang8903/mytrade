@@ -16,29 +16,29 @@ import java.util.Calendar;
 import java.util.TimeZone;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class a extends DialogFragment implements View.OnClickListener, DatePicker.OnDateChangedListener {
     private WeakReference m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.metatrader4.ui.history.a$a, reason: collision with other inner class name */
-    public interface InterfaceC0160a {
+    public interface InterfaceC0151a {
         void a(long j, long j2);
 
         void onCancel();
     }
 
-    public void a(InterfaceC0160a interfaceC0160a) {
-        this.m = new WeakReference(interfaceC0160a);
+    public void a(InterfaceC0151a interfaceC0151a) {
+        this.m = new WeakReference(interfaceC0151a);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     @Override // android.app.Fragment
     public void onAttach(Activity activity) {
         super.onAttach(activity);
-        if (activity instanceof InterfaceC0160a) {
-            this.m = new WeakReference((InterfaceC0160a) activity);
+        if (activity instanceof InterfaceC0151a) {
+            this.m = new WeakReference((InterfaceC0151a) activity);
         }
     }
 
@@ -48,13 +48,13 @@ public class a extends DialogFragment implements View.OnClickListener, DatePicke
         long j2;
         View view2 = getView();
         WeakReference weakReference = this.m;
-        InterfaceC0160a interfaceC0160a = weakReference == null ? null : (InterfaceC0160a) weakReference.get();
-        if (view2 == null || interfaceC0160a == null) {
+        InterfaceC0151a interfaceC0151a = weakReference == null ? null : (InterfaceC0151a) weakReference.get();
+        if (view2 == null || interfaceC0151a == null) {
             return;
         }
         int id = view.getId();
         if (id == R.id.button_cancel) {
-            interfaceC0160a.onCancel();
+            interfaceC0151a.onCancel();
             if (getShowsDialog()) {
                 dismiss();
                 return;
@@ -82,7 +82,7 @@ public class a extends DialogFragment implements View.OnClickListener, DatePicke
         if (j == 0 || j2 == 0 || j >= j2) {
             return;
         }
-        interfaceC0160a.a(j, j2);
+        interfaceC0151a.a(j, j2);
         if (getShowsDialog()) {
             dismiss();
         }

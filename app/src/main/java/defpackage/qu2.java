@@ -1,14 +1,26 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class qu2 {
-    public static final qu2 a = new qu2();
+import android.content.Context;
+import android.content.res.Resources;
 
-    private qu2() {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class qu2 {
+    private final Resources a;
+    private final String b;
+
+    public qu2(Context context) {
+        x42.l(context);
+        Resources resources = context.getResources();
+        this.a = resources;
+        this.b = resources.getResourcePackageName(fb2.a);
     }
 
-    public String toString() {
-        return "kotlin.Unit";
+    public String a(String str) {
+        int identifier = this.a.getIdentifier(str, "string", this.b);
+        if (identifier == 0) {
+            return null;
+        }
+        return this.a.getString(identifier);
     }
 }

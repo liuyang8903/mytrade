@@ -1,15 +1,31 @@
 package defpackage;
 
-import java.util.List;
+import android.os.SystemClock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface pc0 {
-    List a(String str);
+public class pc0 implements j10 {
+    private static final pc0 a = new pc0();
 
-    boolean b(String str);
+    private pc0() {
+    }
 
-    void c(lc0 lc0Var);
+    public static j10 d() {
+        return a;
+    }
 
-    boolean d(String str);
+    @Override // defpackage.j10
+    public final long a() {
+        return System.currentTimeMillis();
+    }
+
+    @Override // defpackage.j10
+    public final long b() {
+        return SystemClock.elapsedRealtime();
+    }
+
+    @Override // defpackage.j10
+    public final long c() {
+        return System.nanoTime();
+    }
 }

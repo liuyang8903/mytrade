@@ -6,14 +6,13 @@ import android.view.View;
 import android.view.ViewParent;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.transformation.FabTransformationBehavior;
-import defpackage.ix2;
-import defpackage.og1;
-import defpackage.vz1;
-import defpackage.wv1;
+import defpackage.f92;
+import defpackage.h42;
+import defpackage.pm1;
 import java.util.HashMap;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class FabTransformationSheetBehavior extends FabTransformationBehavior {
@@ -36,11 +35,11 @@ public class FabTransformationSheetBehavior extends FabTransformationBehavior {
                 if (childAt != view && !z2) {
                     if (z) {
                         this.u.put(childAt, Integer.valueOf(childAt.getImportantForAccessibility()));
-                        ix2.A0(childAt, 4);
+                        childAt.setImportantForAccessibility(4);
                     } else {
                         Map map = this.u;
                         if (map != null && map.containsKey(childAt)) {
-                            ix2.A0(childAt, ((Integer) this.u.get(childAt)).intValue());
+                            childAt.setImportantForAccessibility(((Integer) this.u.get(childAt)).intValue());
                         }
                     }
                 }
@@ -60,10 +59,10 @@ public class FabTransformationSheetBehavior extends FabTransformationBehavior {
 
     @Override // com.google.android.material.transformation.FabTransformationBehavior
     protected FabTransformationBehavior.e i0(Context context, boolean z) {
-        int i = z ? vz1.h : vz1.g;
+        int i = z ? f92.h : f92.g;
         FabTransformationBehavior.e eVar = new FabTransformationBehavior.e();
-        eVar.a = og1.d(context, i);
-        eVar.b = new wv1(17, 0.0f, 0.0f);
+        eVar.a = pm1.d(context, i);
+        eVar.b = new h42(17, 0.0f, 0.0f);
         return eVar;
     }
 

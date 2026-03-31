@@ -1,28 +1,54 @@
 package defpackage;
 
-import defpackage.xw1;
+import android.graphics.Matrix;
+import android.graphics.Rect;
+import android.graphics.RectF;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.ViewParent;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ue0 implements m41 {
-    public static final ue0 a = new ue0();
-    private static final fc2 b = new yw1("kotlin.Double", xw1.d.a);
+public abstract class ue0 {
+    private static final ThreadLocal a = new ThreadLocal();
+    private static final ThreadLocal b = new ThreadLocal();
 
-    private ue0() {
+    public static void a(ViewGroup viewGroup, View view, Rect rect) {
+        rect.set(0, 0, view.getWidth(), view.getHeight());
+        c(viewGroup, view, rect);
     }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return b;
+    private static void b(ViewParent viewParent, View view, Matrix matrix) {
+        Object parent = view.getParent();
+        if ((parent instanceof View) && parent != viewParent) {
+            b(viewParent, (View) parent, matrix);
+            matrix.preTranslate(-r0.getScrollX(), -r0.getScrollY());
+        }
+        matrix.preTranslate(view.getLeft(), view.getTop());
+        if (view.getMatrix().isIdentity()) {
+            return;
+        }
+        matrix.preConcat(view.getMatrix());
     }
 
-    @Override // defpackage.sc2
-    public /* bridge */ /* synthetic */ void c(ei0 ei0Var, Object obj) {
-        e(ei0Var, ((Number) obj).doubleValue());
-    }
-
-    public void e(ei0 ei0Var, double d) {
-        v11.e(ei0Var, "encoder");
-        ei0Var.a(d);
+    public static void c(ViewGroup viewGroup, View view, Rect rect) {
+        ThreadLocal threadLocal = a;
+        Matrix matrix = (Matrix) threadLocal.get();
+        if (matrix == null) {
+            matrix = new Matrix();
+            threadLocal.set(matrix);
+        } else {
+            matrix.reset();
+        }
+        b(viewGroup, view, matrix);
+        ThreadLocal threadLocal2 = b;
+        RectF rectF = (RectF) threadLocal2.get();
+        if (rectF == null) {
+            rectF = new RectF();
+            threadLocal2.set(rectF);
+        }
+        rectF.set(rect);
+        matrix.mapRect(rectF);
+        rect.set((int) (rectF.left + 0.5f), (int) (rectF.top + 0.5f), (int) (rectF.right + 0.5f), (int) (rectF.bottom + 0.5f));
     }
 }

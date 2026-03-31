@@ -1,50 +1,64 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Locale;
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import java.io.ByteArrayInputStream;
+import net.metaquotes.channels.ChatDialog;
+import net.metaquotes.channels.ChatUser;
+import net.metaquotes.channels.NativeAvatar;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class en implements Serializable {
-    private final String m;
-    private final String n;
-    private final boolean o;
-    private final List p;
-    private final String q;
-    private final Locale r;
-
-    public en(String str, String str2, boolean z, List list, String str3, Locale locale) {
-        this.m = str;
-        this.n = str2;
-        this.o = z;
-        this.p = list == null ? new ArrayList() : list;
-        this.q = str3;
-        this.r = locale;
+public abstract class en {
+    public static jb a(Context context, e2 e2Var, ChatDialog chatDialog) {
+        if (chatDialog == null) {
+            return new jb(context, "", "", null);
+        }
+        Bitmap Y = e2Var.Y(chatDialog, true);
+        String a = lf0.a(chatDialog);
+        jb jbVar = new jb(context, g53.b(a), a, Y);
+        if (chatDialog.type != 1) {
+            jbVar.c();
+        }
+        return jbVar;
     }
 
-    public String a() {
-        return this.n;
+    public static jb b(Context context, e2 e2Var, ChatUser chatUser) {
+        if (chatUser == null) {
+            return new jb(context, "", "", null);
+        }
+        return new jb(context, lz.e(chatUser), lz.b(chatUser), e2Var.Z(chatUser, true));
     }
 
-    public String b() {
-        return this.q;
-    }
-
-    public Locale c() {
-        return this.r;
-    }
-
-    public List d() {
-        return this.p;
-    }
-
-    public String e() {
-        return this.m;
-    }
-
-    public boolean f() {
-        return this.o;
+    public static synchronized Bitmap c(e2 e2Var, ChatDialog chatDialog) {
+        synchronized (en.class) {
+            Bitmap bitmap = null;
+            if (chatDialog != null) {
+                try {
+                    byte[] bArr = chatDialog.avatarHash;
+                    if (bArr != null) {
+                        int avatar = NativeAvatar.getAvatar(chatDialog.id, bArr, true, null);
+                        if (avatar < 0) {
+                            return null;
+                        }
+                        byte[] bArr2 = avatar == 0 ? null : new byte[avatar];
+                        if (bArr2 != null) {
+                            if (NativeAvatar.getAvatar(chatDialog.id, chatDialog.avatarHash, true, bArr2) < 0) {
+                                return null;
+                            }
+                            bitmap = BitmapFactory.decodeStream(new ByteArrayInputStream(bArr2));
+                        }
+                        if (bitmap != null) {
+                            e2Var.q(chatDialog, bitmap);
+                        }
+                        return bitmap;
+                    }
+                } finally {
+                }
+            }
+            return null;
+        }
     }
 }

@@ -11,12 +11,12 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
-import defpackage.he2;
-import defpackage.ie2;
-import defpackage.xf0;
-import defpackage.z10;
+import defpackage.ai0;
+import defpackage.jp2;
+import defpackage.kp2;
+import defpackage.z20;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class c extends Drawable {
     private final Paint b;
@@ -26,9 +26,9 @@ class c extends Drawable {
     private int k;
     private int l;
     private int m;
-    private he2 o;
+    private jp2 o;
     private ColorStateList p;
-    private final ie2 a = ie2.k();
+    private final kp2 a = kp2.l();
     private final Path c = new Path();
     private final Rect d = new Rect();
     private final RectF e = new RectF();
@@ -36,7 +36,7 @@ class c extends Drawable {
     private final b g = new b();
     private boolean n = true;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends Drawable.ConstantState {
         private b() {
         }
@@ -52,8 +52,8 @@ class c extends Drawable {
         }
     }
 
-    c(he2 he2Var) {
-        this.o = he2Var;
+    c(jp2 jp2Var) {
+        this.o = jp2Var;
         Paint paint = new Paint(1);
         this.b = paint;
         paint.setStyle(Paint.Style.STROKE);
@@ -62,7 +62,7 @@ class c extends Drawable {
     private Shader a() {
         copyBounds(this.d);
         float height = this.h / r1.height();
-        return new LinearGradient(0.0f, r1.top, 0.0f, r1.bottom, new int[]{z10.g(this.i, this.m), z10.g(this.j, this.m), z10.g(z10.k(this.j, 0), this.m), z10.g(z10.k(this.l, 0), this.m), z10.g(this.l, this.m), z10.g(this.k, this.m)}, new float[]{0.0f, height, 0.5f, 0.5f, 1.0f - height, 1.0f}, Shader.TileMode.CLAMP);
+        return new LinearGradient(0.0f, r1.top, 0.0f, r1.bottom, new int[]{z20.g(this.i, this.m), z20.g(this.j, this.m), z20.g(z20.k(this.j, 0), this.m), z20.g(z20.k(this.l, 0), this.m), z20.g(this.l, this.m), z20.g(this.k, this.m)}, new float[]{0.0f, height, 0.5f, 0.5f, 1.0f - height, 1.0f}, Shader.TileMode.CLAMP);
     }
 
     protected RectF b() {
@@ -98,7 +98,7 @@ class c extends Drawable {
         copyBounds(this.d);
         this.e.set(this.d);
         float min = Math.min(this.o.r().a(b()), this.e.width() / 2.0f);
-        if (this.o.u(b())) {
+        if (this.o.v(b())) {
             this.e.inset(strokeWidth, strokeWidth);
             canvas.drawRoundRect(this.e, min, min, this.b);
         }
@@ -111,8 +111,8 @@ class c extends Drawable {
         this.l = i4;
     }
 
-    public void f(he2 he2Var) {
-        this.o = he2Var;
+    public void f(jp2 jp2Var) {
+        this.o = jp2Var;
         invalidateSelf();
     }
 
@@ -128,19 +128,19 @@ class c extends Drawable {
 
     @Override // android.graphics.drawable.Drawable
     public void getOutline(Outline outline) {
-        if (this.o.u(b())) {
+        if (this.o.v(b())) {
             outline.setRoundRect(getBounds(), this.o.r().a(b()));
         } else {
             copyBounds(this.d);
             this.e.set(this.d);
             this.a.e(this.o, 1.0f, this.e, this.c);
-            xf0.l(outline, this.c);
+            ai0.l(outline, this.c);
         }
     }
 
     @Override // android.graphics.drawable.Drawable
     public boolean getPadding(Rect rect) {
-        if (!this.o.u(b())) {
+        if (!this.o.v(b())) {
             return true;
         }
         int round = Math.round(this.h);

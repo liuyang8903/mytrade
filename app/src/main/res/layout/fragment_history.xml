@@ -22,7 +22,6 @@
         <LinearLayout
             android:orientation="vertical"
             android:id="@+id/focus_patch_histoiry"
-            android:background="@color/background"
             android:focusable="true"
             android:focusableInTouchMode="true"
             android:layout_width="match_parent"
@@ -49,6 +48,7 @@
                 android:layout_weight="1">
                 <net.metaquotes.metatrader4.ui.widgets.HeaderListView
                     android:id="@+id/history"
+                    android:clipToPadding="false"
                     android:layout_width="match_parent"
                     android:layout_height="match_parent"
                     android:scrollingCache="true"

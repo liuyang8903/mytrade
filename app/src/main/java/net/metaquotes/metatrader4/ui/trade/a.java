@@ -4,9 +4,9 @@ import android.content.res.Configuration;
 import android.os.Bundle;
 import android.view.View;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.rb2;
-import defpackage.sy1;
+import defpackage.d82;
+import defpackage.jg2;
+import defpackage.qm2;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.terminal.Publisher;
 import net.metaquotes.metatrader4.tools.MQString;
@@ -17,14 +17,14 @@ import net.metaquotes.metatrader4.types.TradeSymbol;
 import net.metaquotes.metatrader4.types.TradeTransaction;
 import net.metaquotes.metatrader4.ui.trade.widgets.TickChartView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class a extends c implements sy1 {
+public class a extends c implements d82 {
     protected TradeTransaction J0;
     protected SelectedRecord K0;
     private View L0;
     private TickChartView M0;
-    e62 N0;
+    jg2 N0;
 
     public a() {
         super(2);
@@ -40,7 +40,7 @@ public class a extends c implements sy1 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    private void L2() {
+    private void M2() {
         /*
             r6 = this;
             r0 = 0
@@ -65,50 +65,50 @@ public class a extends c implements sy1 {
             java.lang.String r2 = "Charts"
             net.metaquotes.metatrader4.tools.Journal.add(r2, r1)
         L30:
-            r1 = 0
+            r1 = r0
         L31:
             android.view.View r2 = r6.s0()
             if (r2 != 0) goto L39
             r2 = 0
             goto L40
         L39:
-            r3 = 2131363000(0x7f0a04b8, float:1.8345796E38)
+            r3 = 2131363046(0x7f0a04e6, float:1.834589E38)
             android.view.View r2 = r2.findViewById(r3)
         L40:
-            boolean r3 = defpackage.of1.j()
-            if (r3 != 0) goto L5f
+            boolean r3 = defpackage.ml1.j()
+            if (r3 != 0) goto L5d
             net.metaquotes.metatrader4.ui.trade.widgets.TickChartView r3 = r6.M0
             r4 = 8
-            if (r3 == 0) goto L55
-            if (r1 == 0) goto L51
-            r5 = 8
-            goto L52
+            if (r3 == 0) goto L54
+            if (r1 == 0) goto L50
+            r5 = r4
+            goto L51
+        L50:
+            r5 = r0
         L51:
-            r5 = 0
-        L52:
             r3.setVisibility(r5)
-        L55:
-            if (r2 == 0) goto L5f
-            if (r1 == 0) goto L5a
-            goto L5c
+        L54:
+            if (r2 == 0) goto L5d
+            if (r1 == 0) goto L59
+            goto L5a
+        L59:
+            r0 = r4
         L5a:
-            r0 = 8
-        L5c:
             r2.setVisibility(r0)
-        L5f:
+        L5d:
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.ui.trade.a.L2():void");
+        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.ui.trade.a.M2():void");
     }
 
-    protected void H2() {
+    protected void I2() {
         TickChartView tickChartView = this.M0;
         if (tickChartView != null) {
             tickChartView.invalidate();
         }
     }
 
-    protected boolean I2(Bundle bundle) {
+    protected boolean J2(Bundle bundle) {
         if (bundle == null) {
             return false;
         }
@@ -178,17 +178,17 @@ public class a extends c implements sy1 {
         return this.K0 != null;
     }
 
-    protected void J2() {
+    protected void K2() {
         if (this.J0 == null) {
             this.N0.g(this);
         }
         Settings.r("Trade.SymbolName", this.J0.o);
         Settings.o("Trade.Volume", this.J0.q);
         Settings.o("Trade.Deviation", this.J0.w);
-        NavHostFragment.o2(this).K(R.id.nav_order_send, new rb2(this.J0).b());
+        NavHostFragment.o2(this).K(R.id.nav_order_send, new qm2(this.J0).b());
     }
 
-    protected void K2(TradeSymbol tradeSymbol) {
+    protected void L2(TradeSymbol tradeSymbol) {
         TickChartView tickChartView = this.M0;
         if (tickChartView == null) {
             return;
@@ -197,14 +197,14 @@ public class a extends c implements sy1 {
         this.M0.b(this.K0);
     }
 
-    protected void M2(SelectedRecord selectedRecord) {
+    protected void N2(SelectedRecord selectedRecord) {
         View view = this.L0;
         if (view != null) {
             view.setTag(selectedRecord);
         }
     }
 
-    @Override // defpackage.sy1
+    @Override // defpackage.d82
     public void a(int i, int i2, Object obj) {
         SelectedRecord selectedRecord;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
@@ -216,7 +216,7 @@ public class a extends c implements sy1 {
             if (tickChartView != null) {
                 tickChartView.b(this.K0);
             }
-            N2(this.J0, this.K0);
+            O2(this.J0, this.K0);
         }
         View view = this.L0;
         if (view != null) {
@@ -236,7 +236,7 @@ public class a extends c implements sy1 {
         Publisher.subscribe(9101, this);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
@@ -245,8 +245,8 @@ public class a extends c implements sy1 {
         }
         r0.tradeCheckTimeout();
         this.L0 = view.findViewById(R.id.quotes);
-        L2();
-        if (!I2(L())) {
+        M2();
+        if (!J2(L())) {
             this.N0.d(R.id.content, R.id.nav_accounts, null);
         }
         TickChartView tickChartView = (TickChartView) view.findViewById(R.id.tick_chart);
@@ -259,7 +259,7 @@ public class a extends c implements sy1 {
     @Override // androidx.fragment.app.Fragment, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        L2();
+        M2();
     }
 
     public a(boolean z) {
@@ -268,6 +268,6 @@ public class a extends c implements sy1 {
         this.M0 = null;
     }
 
-    protected void N2(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
+    protected void O2(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
     }
 }

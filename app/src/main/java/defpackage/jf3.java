@@ -1,20 +1,11 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.view.WindowInsets;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class jf3 implements lf3 {
-    private final rl3 a;
-    private final String b;
-
-    public jf3(rl3 rl3Var, String str) {
-        this.a = rl3Var;
-        this.b = str;
-    }
-
-    @Override // defpackage.lf3
-    public final rl3 a(nd3 nd3Var) {
-        rl3 a = this.a.a();
-        a.e(this.b, nd3Var);
-        return a;
+public abstract /* synthetic */ class jf3 {
+    public static /* synthetic */ WindowInsets.Builder a() {
+        return new WindowInsets.Builder();
     }
 }

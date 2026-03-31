@@ -1,6 +1,6 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.kw1;
+import defpackage.x42;
 import java.lang.Thread;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.Callable;
@@ -11,7 +11,7 @@ import java.util.concurrent.Semaphore;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class l4 extends h5 {
     private static final AtomicLong l = new AtomicLong(Long.MIN_VALUE);
@@ -61,7 +61,7 @@ public final class l4 extends h5 {
 
     public final void A(Runnable runnable) {
         k();
-        kw1.l(runnable);
+        x42.l(runnable);
         D(new j4(this, runnable, true, "Task exception on worker thread"));
     }
 
@@ -107,7 +107,7 @@ public final class l4 extends h5 {
 
     public final Future s(Callable callable) {
         k();
-        kw1.l(callable);
+        x42.l(callable);
         j4 j4Var = new j4(this, callable, false, "Task exception on worker thread");
         if (Thread.currentThread() != this.c) {
             D(j4Var);
@@ -122,7 +122,7 @@ public final class l4 extends h5 {
 
     public final Future t(Callable callable) {
         k();
-        kw1.l(callable);
+        x42.l(callable);
         j4 j4Var = new j4(this, callable, true, "Task exception on worker thread");
         if (Thread.currentThread() == this.c) {
             j4Var.run();
@@ -134,7 +134,7 @@ public final class l4 extends h5 {
 
     public final void y(Runnable runnable) {
         k();
-        kw1.l(runnable);
+        x42.l(runnable);
         j4 j4Var = new j4(this, runnable, false, "Task exception on network thread");
         synchronized (this.i) {
             try {
@@ -156,7 +156,7 @@ public final class l4 extends h5 {
 
     public final void z(Runnable runnable) {
         k();
-        kw1.l(runnable);
+        x42.l(runnable);
         D(new j4(this, runnable, false, "Task exception on worker thread"));
     }
 }

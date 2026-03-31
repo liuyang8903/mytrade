@@ -1,19 +1,23 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ay1 extends cy1 implements k41 {
-    public ay1(Object obj, Class cls, String str, String str2, int i) {
-        super(obj, cls, str, str2, i);
+public final class ay1 extends lj0 {
+    private final lj0 m;
+    private final float n;
+
+    public ay1(lj0 lj0Var, float f) {
+        this.m = lj0Var;
+        this.n = f;
     }
 
-    @Override // defpackage.fi
-    protected b41 d() {
-        return s32.e(this);
+    @Override // defpackage.lj0
+    boolean a() {
+        return this.m.a();
     }
 
-    @Override // defpackage.lr0
-    public Object g(Object obj) {
-        return get(obj);
+    @Override // defpackage.lj0
+    public void d(float f, float f2, float f3, lp2 lp2Var) {
+        this.m.d(f, f2 - this.n, f3, lp2Var);
     }
 }

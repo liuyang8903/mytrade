@@ -1,35 +1,49 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class bn2 {
-    public abstract bn2 a(Executor executor, gq1 gq1Var);
+abstract class bn2 extends zm2 {
 
-    public abstract bn2 b(iq1 iq1Var);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements um2 {
+        final /* synthetic */ Iterator a;
 
-    public abstract bn2 c(Executor executor, iq1 iq1Var);
+        public a(Iterator it) {
+            this.a = it;
+        }
 
-    public abstract bn2 d(Executor executor, nq1 nq1Var);
+        @Override // defpackage.um2
+        public Iterator iterator() {
+            return this.a;
+        }
+    }
 
-    public abstract bn2 e(Executor executor, xq1 xq1Var);
+    public static um2 d(Iterator it) {
+        k61.e(it, "<this>");
+        return e(new a(it));
+    }
 
-    public abstract bn2 f(Executor executor, o70 o70Var);
+    public static um2 e(um2 um2Var) {
+        k61.e(um2Var, "<this>");
+        return um2Var instanceof n60 ? um2Var : new n60(um2Var);
+    }
 
-    public abstract bn2 g(Executor executor, o70 o70Var);
+    public static um2 f(final Object obj, nv0 nv0Var) {
+        k61.e(nv0Var, "nextFunction");
+        return obj == null ? nk0.a : new ex0(new lv0() { // from class: an2
+            @Override // defpackage.lv0
+            public final Object invoke() {
+                Object g;
+                g = bn2.g(obj);
+                return g;
+            }
+        }, nv0Var);
+    }
 
-    public abstract Exception h();
-
-    public abstract Object i();
-
-    public abstract Object j(Class cls);
-
-    public abstract boolean k();
-
-    public abstract boolean l();
-
-    public abstract boolean m();
-
-    public abstract bn2 n(Executor executor, tj2 tj2Var);
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Object g(Object obj) {
+        return obj;
+    }
 }

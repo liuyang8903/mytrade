@@ -12,10 +12,10 @@ import android.os.Bundle;
 import android.util.Log;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.annotation.KeepName;
-import defpackage.kw1;
-import defpackage.vt0;
+import defpackage.x42;
+import defpackage.zx0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @KeepName
 /* loaded from: classes.dex */
 public class GoogleApiActivity extends Activity implements DialogInterface.OnCancelListener {
@@ -45,7 +45,7 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
             return;
         }
         if (pendingIntent == null) {
-            com.google.android.gms.common.a.m().n(this, ((Integer) kw1.l(num)).intValue(), 2, this);
+            com.google.android.gms.common.a.m().n(this, ((Integer) x42.l(num)).intValue(), 2, this);
             this.m = 1;
             return;
         }
@@ -63,7 +63,7 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
         } catch (ActivityNotFoundException e3) {
             e = e3;
             if (extras.getBoolean("notify_manager", true)) {
-                vt0.u(this).D(new ConnectionResult(22, null), getIntent().getIntExtra("failing_client_id", -1));
+                zx0.u(this).D(new ConnectionResult(22, null), getIntent().getIntExtra("failing_client_id", -1));
             } else {
                 String str = "Activity not found while launching " + pendingIntent.toString() + ".";
                 if (Build.FINGERPRINT.contains("generic")) {
@@ -88,7 +88,7 @@ public class GoogleApiActivity extends Activity implements DialogInterface.OnCan
             this.m = 0;
             setResult(i2, intent);
             if (booleanExtra) {
-                vt0 u = vt0.u(this);
+                zx0 u = zx0.u(this);
                 if (i2 == -1) {
                     u.E();
                 } else if (i2 == 0) {

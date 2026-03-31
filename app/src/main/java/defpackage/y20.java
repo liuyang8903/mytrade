@@ -1,165 +1,78 @@
 package defpackage;
 
-import android.os.Handler;
-import java.net.HttpURLConnection;
-import net.metaquotes.channels.ChatDialog;
-import net.metaquotes.channels.ChatUser;
-import net.metaquotes.channels.ComplaintSignature;
-import net.metaquotes.channels.d2;
+import android.content.Context;
+import android.content.SharedPreferences;
+import net.metaquotes.metatrader4.tools.Settings;
+import net.metaquotes.metatrader4.types.ChartColorInfo;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class y20 {
-    private final d2 a;
-    private final uv2 b;
-    private final dp2 c;
-    private final Handler d = new Handler();
+    private final SharedPreferences a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static /* synthetic */ class a {
-        static final /* synthetic */ int[] a;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        private SharedPreferences a;
+        private boolean b = false;
 
-        static {
-            int[] iArr = new int[r20.values().length];
-            a = iArr;
-            try {
-                iArr[r20.m.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
-            }
-            try {
-                a[r20.n.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
-            }
-            try {
-                a[r20.o.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
-            }
+        a(SharedPreferences sharedPreferences) {
+            this.a = sharedPreferences;
         }
-    }
 
-    public y20(d2 d2Var, uv2 uv2Var, dp2 dp2Var) {
-        this.a = d2Var;
-        this.b = uv2Var;
-        this.c = dp2Var;
-    }
-
-    private int i(r20 r20Var) {
-        int i = a.a[r20Var.ordinal()];
-        if (i == 1) {
+        int a(String str) {
+            if (this.b) {
+                return 0;
+            }
+            if (this.a.contains(str)) {
+                return this.a.getInt(str, 0);
+            }
+            this.b = true;
             return 0;
         }
-        if (i != 2) {
-            return i != 3 ? 500 : 2;
-        }
-        return 1;
-    }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void j(ChatDialog chatDialog, r20 r20Var, String str, ChatUser chatUser, ChatUser chatUser2, pi0 pi0Var, final sx0 sx0Var) {
-        String d0 = this.a.d0();
-        long j = chatDialog.id;
-        try {
-            HttpURLConnection c = new jp0("https://www.mql5.com/api/chat/complaint").e(this.b.a()).b("token", d0).a("complaintType", i(r20Var)).b("complaintText", str).b("chatId", ov0.a(yh.a(j))).b("chatLink", xt.a(chatDialog, chatUser.login)).b("chatAuthorLogin", chatUser2.login).b("chatAuthorName", chatUser2.name).b("chatMessage", pi0Var.i()).b("chatMessageAuthorLogin", chatUser.login).b("chatMessageAuthorName", chatUser.name).a("chatUsersCount", chatDialog.totalUsers).a("chatType", chatDialog.type).b("signature", ov0.a(ComplaintSignature.generate(j))).c();
-            final int responseCode = c.getResponseCode();
-            final boolean equalsIgnoreCase = responseCode == 200 ? "error".equalsIgnoreCase(xw0.b(c)) : true;
-            if (sx0Var != null) {
-                this.d.post(new Runnable() { // from class: w20
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        sx0 sx0Var2 = sx0.this;
-                        boolean z = equalsIgnoreCase;
-                        sx0Var2.a(r1 ? r42.a() : r42.i(Integer.valueOf(responseCode)));
-                    }
-                });
-            }
-        } catch (Exception unused) {
-            if (sx0Var != null) {
-                this.d.post(new Runnable() { // from class: x20
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        sx0.this.a(r42.a());
-                    }
-                });
-            }
+        boolean b() {
+            return this.b;
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void k(ChatUser chatUser, r20 r20Var, String str, final sx0 sx0Var) {
-        try {
-            HttpURLConnection c = new jp0("https://www.mql5.com/api/users/complaint").e(this.b.a()).b("token", this.a.d0()).b("signature", ov0.a(ComplaintSignature.generate(chatUser.id))).a("complaintType", i(r20Var)).b("complaintText", str).b("userId", ov0.a(yh.a(chatUser.id))).c();
-            final int responseCode = c.getResponseCode();
-            final boolean equalsIgnoreCase = responseCode == 200 ? "error".equalsIgnoreCase(xw0.b(c)) : true;
-            if (sx0Var != null) {
-                this.d.post(new Runnable() { // from class: u20
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        sx0 sx0Var2 = sx0.this;
-                        boolean z = equalsIgnoreCase;
-                        sx0Var2.a(r1 ? r42.a() : r42.i(Integer.valueOf(responseCode)));
-                    }
-                });
-            }
-        } catch (Exception unused) {
-            if (sx0Var != null) {
-                this.d.post(new Runnable() { // from class: v20
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        sx0.this.a(r42.a());
-                    }
-                });
-            }
-        }
+    public y20(Context context) {
+        this.a = context.getSharedPreferences("mt4_custom_theme", 0);
     }
 
-    public void g(final String str, final r20 r20Var, final pi0 pi0Var, final sx0 sx0Var) {
-        d2 d2Var = this.a;
-        if (d2Var == null) {
-            if (sx0Var != null) {
-                sx0Var.a(r42.a());
-                return;
-            }
+    public static boolean a(Context context) {
+        return context != null && (context.getResources().getConfiguration().uiMode & 48) == 32;
+    }
+
+    public static void c(net.metaquotes.metatrader4.terminal.a aVar, Context context) {
+        if (Settings.a("Theme.changed_on_white", false)) {
             return;
         }
-        final ChatDialog J = d2Var.J(pi0Var.c());
-        if (J == null) {
-            if (sx0Var != null) {
-                sx0Var.a(r42.a());
-                return;
-            }
-            return;
-        }
-        final ChatUser E = this.a.E();
-        if (E == null) {
-            if (sx0Var != null) {
-                sx0Var.a(r42.a());
-                return;
-            }
-            return;
-        }
-        final ChatUser l1 = this.a.l1(pi0Var.a());
-        if (l1 != null) {
-            this.c.execute(new Runnable() { // from class: s20
-                @Override // java.lang.Runnable
-                public final void run() {
-                    y20.this.j(J, r20Var, str, l1, E, pi0Var, sx0Var);
-                }
-            });
-        } else if (sx0Var != null) {
-            sx0Var.a(r42.a());
-        }
+        aVar.historyChartColorScheme(4, a(context));
+        Settings.m("Theme.changed_on_white", true);
     }
 
-    public void h(final String str, final r20 r20Var, final ChatUser chatUser, final sx0 sx0Var) {
-        if (this.a != null && chatUser != null) {
-            this.c.execute(new Runnable() { // from class: t20
-                @Override // java.lang.Runnable
-                public final void run() {
-                    y20.this.k(chatUser, r20Var, str, sx0Var);
-                }
-            });
-        } else if (sx0Var != null) {
-            sx0Var.a(r42.a());
+    public boolean b(ChartColorInfo chartColorInfo) {
+        a aVar = new a(this.a);
+        if (aVar.a("v") == 1) {
+            chartColorInfo.foreground = aVar.a("0");
+            chartColorInfo.grid = aVar.a("1");
+            chartColorInfo.volume = aVar.a("2");
+            chartColorInfo.chartUp = aVar.a("3");
+            chartColorInfo.chartDown = aVar.a("4");
+            chartColorInfo.bullCandle = aVar.a("5");
+            chartColorInfo.bearCandle = aVar.a("6");
+            chartColorInfo.chartLine = aVar.a("7");
+            chartColorInfo.bid = aVar.a("8");
+            chartColorInfo.ask = aVar.a("9");
+            chartColorInfo.last = aVar.a("10");
+            chartColorInfo.stopLevel = aVar.a("11");
+            chartColorInfo.background = aVar.a("12");
+            chartColorInfo.type = aVar.a("13");
         }
+        return !aVar.b();
+    }
+
+    public void d(ChartColorInfo chartColorInfo) {
+        this.a.edit().putInt("v", 1).putInt("0", chartColorInfo.foreground).putInt("1", chartColorInfo.grid).putInt("2", chartColorInfo.volume).putInt("3", chartColorInfo.chartUp).putInt("4", chartColorInfo.chartDown).putInt("5", chartColorInfo.bullCandle).putInt("6", chartColorInfo.bearCandle).putInt("7", chartColorInfo.chartLine).putInt("8", chartColorInfo.bid).putInt("9", chartColorInfo.ask).putInt("10", chartColorInfo.last).putInt("11", chartColorInfo.stopLevel).putInt("12", chartColorInfo.background).putInt("13", chartColorInfo.type).apply();
     }
 }

@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.Set;
 import net.metaquotes.channels.helpers.swipe.SwipeRevealLayout;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class a {
     private Map a = Collections.synchronizedMap(new HashMap());
@@ -17,13 +17,13 @@ public class a {
     private volatile boolean d = false;
     private final Object e = new Object();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.channels.helpers.swipe.a$a, reason: collision with other inner class name */
-    class C0128a implements SwipeRevealLayout.c {
+    class C0118a implements SwipeRevealLayout.c {
         final /* synthetic */ String a;
         final /* synthetic */ SwipeRevealLayout b;
 
-        C0128a(String str, SwipeRevealLayout swipeRevealLayout) {
+        C0118a(String str, SwipeRevealLayout swipeRevealLayout) {
             this.a = str;
             this.b = swipeRevealLayout;
         }
@@ -78,7 +78,7 @@ public class a {
         this.b.values().remove(swipeRevealLayout);
         this.b.put(str, swipeRevealLayout);
         swipeRevealLayout.y();
-        swipeRevealLayout.setDragStateChangeListener(new C0128a(str, swipeRevealLayout));
+        swipeRevealLayout.setDragStateChangeListener(new C0118a(str, swipeRevealLayout));
         if (this.a.containsKey(str)) {
             int intValue = ((Integer) this.a.get(str)).intValue();
             if (intValue == 0 || intValue == 1 || intValue == 4) {

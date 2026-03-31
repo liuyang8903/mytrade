@@ -10,18 +10,18 @@ import android.content.pm.Signature;
 import android.os.Build;
 import android.util.Log;
 import androidx.emoji2.text.e;
-import defpackage.ow1;
-import defpackage.yo0;
+import defpackage.b52;
+import defpackage.qs0;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class c {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a {
         private final b a;
 
@@ -29,11 +29,11 @@ public abstract class c {
             this.a = bVar == null ? e() : bVar;
         }
 
-        private e.c a(Context context, yo0 yo0Var) {
-            if (yo0Var == null) {
+        private e.c a(Context context, qs0 qs0Var) {
+            if (qs0Var == null) {
                 return null;
             }
-            return new i(context, yo0Var);
+            return new i(context, qs0Var);
         }
 
         private List b(Signature[] signatureArr) {
@@ -44,14 +44,14 @@ public abstract class c {
             return Collections.singletonList(arrayList);
         }
 
-        private yo0 d(ProviderInfo providerInfo, PackageManager packageManager) {
+        private qs0 d(ProviderInfo providerInfo, PackageManager packageManager) {
             String str = providerInfo.authority;
             String str2 = providerInfo.packageName;
-            return new yo0(str, str2, "emojicompat-emoji-font", b(this.a.b(packageManager, str2)));
+            return new qs0(str, str2, "emojicompat-emoji-font", b(this.a.b(packageManager, str2)));
         }
 
         private static b e() {
-            return Build.VERSION.SDK_INT >= 28 ? new d() : new C0017c();
+            return Build.VERSION.SDK_INT >= 28 ? new d() : new C0016c();
         }
 
         private boolean f(ProviderInfo providerInfo) {
@@ -74,9 +74,9 @@ public abstract class c {
             return a(context, h(context));
         }
 
-        yo0 h(Context context) {
+        qs0 h(Context context) {
             PackageManager packageManager = context.getPackageManager();
-            ow1.h(packageManager, "Package manager required to locate emoji font provider");
+            b52.h(packageManager, "Package manager required to locate emoji font provider");
             ProviderInfo g = g(packageManager);
             if (g == null) {
                 return null;
@@ -90,7 +90,7 @@ public abstract class c {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b {
         public abstract ProviderInfo a(ResolveInfo resolveInfo);
 
@@ -101,9 +101,9 @@ public abstract class c {
         public abstract List c(PackageManager packageManager, Intent intent, int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.emoji2.text.c$c, reason: collision with other inner class name */
-    public static class C0017c extends b {
+    public static class C0016c extends b {
         @Override // androidx.emoji2.text.c.b
         public ProviderInfo a(ResolveInfo resolveInfo) {
             return resolveInfo.providerInfo;
@@ -115,8 +115,8 @@ public abstract class c {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static class d extends C0017c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class d extends C0016c {
         @Override // androidx.emoji2.text.c.b
         public Signature[] b(PackageManager packageManager, String str) {
             return packageManager.getPackageInfo(str, 64).signatures;

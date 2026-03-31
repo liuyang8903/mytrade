@@ -1,105 +1,37 @@
 package defpackage;
 
-import java.io.ByteArrayOutputStream;
-import java.io.File;
-import java.io.FileInputStream;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import org.json.JSONException;
-import org.json.JSONObject;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class yt1 {
-    private File a;
-    private final km0 b;
+public final class yt1 {
+    public static final yt1 m = new yt1("NOT_REQUIRED", 0);
+    public static final yt1 n = new yt1("CONNECTED", 1);
+    public static final yt1 o = new yt1("UNMETERED", 2);
+    public static final yt1 p = new yt1("NOT_ROAMING", 3);
+    public static final yt1 q = new yt1("METERED", 4);
+    public static final yt1 r = new yt1("TEMPORARILY_UNMETERED", 5);
+    private static final /* synthetic */ yt1[] s;
+    private static final /* synthetic */ ll0 t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum a {
-        ATTEMPT_MIGRATION,
-        NOT_GENERATED,
-        UNREGISTERED,
-        REGISTERED,
-        REGISTER_ERROR
+    static {
+        yt1[] d = d();
+        s = d;
+        t = ml0.a(d);
     }
 
-    public yt1(km0 km0Var) {
-        this.b = km0Var;
+    private yt1(String str, int i) {
     }
 
-    private File a() {
-        if (this.a == null) {
-            synchronized (this) {
-                try {
-                    if (this.a == null) {
-                        this.a = new File(this.b.j().getFilesDir(), "PersistedInstallation." + this.b.n() + ".json");
-                    }
-                } finally {
-                }
-            }
-        }
-        return this.a;
+    private static final /* synthetic */ yt1[] d() {
+        return new yt1[]{m, n, o, p, q, r};
     }
 
-    private JSONObject c() {
-        ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        byte[] bArr = new byte[16384];
-        try {
-            FileInputStream fileInputStream = new FileInputStream(a());
-            while (true) {
-                try {
-                    int read = fileInputStream.read(bArr, 0, 16384);
-                    if (read < 0) {
-                        JSONObject jSONObject = new JSONObject(byteArrayOutputStream.toString());
-                        fileInputStream.close();
-                        return jSONObject;
-                    }
-                    byteArrayOutputStream.write(bArr, 0, read);
-                } catch (Throwable th) {
-                    try {
-                        fileInputStream.close();
-                    } catch (Throwable th2) {
-                        th.addSuppressed(th2);
-                    }
-                    throw th;
-                }
-            }
-        } catch (IOException | JSONException unused) {
-            return new JSONObject();
-        }
+    public static yt1 valueOf(String str) {
+        return (yt1) Enum.valueOf(yt1.class, str);
     }
 
-    public zt1 b(zt1 zt1Var) {
-        File createTempFile;
-        try {
-            JSONObject jSONObject = new JSONObject();
-            jSONObject.put("Fid", zt1Var.d());
-            jSONObject.put("Status", zt1Var.g().ordinal());
-            jSONObject.put("AuthToken", zt1Var.b());
-            jSONObject.put("RefreshToken", zt1Var.f());
-            jSONObject.put("TokenCreationEpochInSecs", zt1Var.h());
-            jSONObject.put("ExpiresInSecs", zt1Var.c());
-            jSONObject.put("FisError", zt1Var.e());
-            createTempFile = File.createTempFile("PersistedInstallation", "tmp", this.b.j().getFilesDir());
-            FileOutputStream fileOutputStream = new FileOutputStream(createTempFile);
-            fileOutputStream.write(jSONObject.toString().getBytes("UTF-8"));
-            fileOutputStream.close();
-        } catch (IOException | JSONException unused) {
-        }
-        if (createTempFile.renameTo(a())) {
-            return zt1Var;
-        }
-        throw new IOException("unable to rename the tmpfile to PersistedInstallation");
-    }
-
-    public zt1 d() {
-        JSONObject c = c();
-        String optString = c.optString("Fid", null);
-        int optInt = c.optInt("Status", a.ATTEMPT_MIGRATION.ordinal());
-        String optString2 = c.optString("AuthToken", null);
-        String optString3 = c.optString("RefreshToken", null);
-        long optLong = c.optLong("TokenCreationEpochInSecs", 0L);
-        long optLong2 = c.optLong("ExpiresInSecs", 0L);
-        return zt1.a().d(optString).g(a.values()[optInt]).b(optString2).f(optString3).h(optLong).c(optLong2).e(c.optString("FisError", null)).a();
+    public static yt1[] values() {
+        return (yt1[]) s.clone();
     }
 }

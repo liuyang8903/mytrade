@@ -1,22 +1,14 @@
 package defpackage;
 
-import java.util.HashSet;
-import java.util.Iterator;
-import java.util.Set;
+import android.content.Context;
+import java.io.File;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class k52 implements a4, zx2 {
-    private final Set a = new HashSet();
-    private boolean b = false;
-
-    public void a() {
-        jp2.a();
-        this.b = true;
-        Iterator it = this.a.iterator();
-        if (it.hasNext()) {
-            g03.a(it.next());
-            throw null;
-        }
+public abstract class k52 {
+    public static final File a(Context context, String str) {
+        k61.e(context, "<this>");
+        k61.e(str, "name");
+        return vb0.a(context, str + ".preferences_pb");
     }
 }

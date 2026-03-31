@@ -4,13 +4,13 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.TextUtils;
-import defpackage.g53;
-import defpackage.hx1;
-import defpackage.kw1;
+import defpackage.il3;
+import defpackage.l62;
+import defpackage.x42;
 import java.lang.reflect.InvocationTargetException;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class g extends g5 {
     private Boolean b;
@@ -38,7 +38,7 @@ public final class g extends g5 {
     private final String j(String str, String str2) {
         try {
             String str3 = (String) Class.forName("android.os.SystemProperties").getMethod("get", String.class, String.class).invoke(null, str, "");
-            kw1.l(str3);
+            x42.l(str3);
             return str3;
         } catch (ClassNotFoundException e) {
             this.a.b().r().b("Could not find SystemProperties class", e);
@@ -104,7 +104,7 @@ public final class g extends g5 {
                 try {
                     if (this.d == null) {
                         ApplicationInfo applicationInfo = this.a.f().getApplicationInfo();
-                        String a = hx1.a();
+                        String a = l62.a();
                         if (applicationInfo != null) {
                             String str = applicationInfo.processName;
                             boolean z = false;
@@ -202,7 +202,7 @@ public final class g extends g5 {
                 this.a.b().r().a("Failed to load metadata: PackageManager is null");
                 return null;
             }
-            ApplicationInfo c = g53.a(this.a.f()).c(this.a.f().getPackageName(), ChatMessage.IS_IMAGE);
+            ApplicationInfo c = il3.a(this.a.f()).c(this.a.f().getPackageName(), ChatMessage.IS_IMAGE);
             if (c != null) {
                 return c.metaData;
             }
@@ -215,7 +215,7 @@ public final class g extends g5 {
     }
 
     final Boolean t(String str) {
-        kw1.f(str);
+        x42.f(str);
         Bundle s = s();
         if (s == null) {
             this.a.b().r().a("Failed to load metadata: Metadata bundle is null");
@@ -253,7 +253,7 @@ public final class g extends g5 {
         /*
             r3 = this;
             java.lang.String r4 = "analytics.safelisted_events"
-            defpackage.kw1.f(r4)
+            defpackage.x42.f(r4)
             android.os.Bundle r0 = r3.s()
             r1 = 0
             if (r0 != 0) goto L1d

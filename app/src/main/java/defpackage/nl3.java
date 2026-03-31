@@ -1,20 +1,24 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.f90;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class nl3 extends zq3 implements ns3 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    /* synthetic */ nl3(defpackage.wk3 r1) {
-        /*
-            r0 = this;
-            ol3 r1 = defpackage.ol3.z()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.nl3.<init>(wk3):void");
+public final class nl3 extends h {
+    public static final a o = new a(null);
+    public boolean n;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements f90.c {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
+    }
+
+    public nl3() {
+        super(o);
     }
 }

@@ -1,35 +1,134 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.gms.auth.api.signin.internal.SignInConfiguration;
+import android.content.res.Resources;
+import android.graphics.PorterDuff;
+import android.graphics.Rect;
+import android.graphics.Region;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class qa3 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        String str = null;
-        GoogleSignInOptions googleSignInOptions = null;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
-            if (v == 2) {
-                str = y72.p(parcel, C);
-            } else if (v != 5) {
-                y72.K(parcel, C);
-            } else {
-                googleSignInOptions = (GoogleSignInOptions) y72.o(parcel, C, GoogleSignInOptions.CREATOR);
-            }
-        }
-        y72.u(parcel, L);
-        return new SignInConfiguration(str, googleSignInOptions);
+abstract class qa3 extends Drawable {
+    Drawable m;
+
+    qa3() {
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new SignInConfiguration[i];
+    @Override // android.graphics.drawable.Drawable
+    public void applyTheme(Resources.Theme theme) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            rh0.a(drawable, theme);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void clearColorFilter() {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            drawable.clearColorFilter();
+        } else {
+            super.clearColorFilter();
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public Drawable getCurrent() {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getCurrent() : super.getCurrent();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public int getMinimumHeight() {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getMinimumHeight() : super.getMinimumHeight();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public int getMinimumWidth() {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getMinimumWidth() : super.getMinimumWidth();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public boolean getPadding(Rect rect) {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getPadding(rect) : super.getPadding(rect);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public int[] getState() {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getState() : super.getState();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public Region getTransparentRegion() {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.getTransparentRegion() : super.getTransparentRegion();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void jumpToCurrentState() {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            rh0.i(drawable);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    protected boolean onLevelChange(int i) {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.setLevel(i) : super.onLevelChange(i);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setChangingConfigurations(int i) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            drawable.setChangingConfigurations(i);
+        } else {
+            super.setChangingConfigurations(i);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setColorFilter(int i, PorterDuff.Mode mode) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            drawable.setColorFilter(i, mode);
+        } else {
+            super.setColorFilter(i, mode);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setFilterBitmap(boolean z) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            drawable.setFilterBitmap(z);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setHotspot(float f, float f2) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            rh0.k(drawable, f, f2);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setHotspotBounds(int i, int i2, int i3, int i4) {
+        Drawable drawable = this.m;
+        if (drawable != null) {
+            rh0.l(drawable, i, i2, i3, i4);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public boolean setState(int[] iArr) {
+        Drawable drawable = this.m;
+        return drawable != null ? drawable.setState(iArr) : super.setState(iArr);
     }
 }

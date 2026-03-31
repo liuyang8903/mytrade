@@ -4,13 +4,13 @@ import android.graphics.Bitmap;
 import android.net.Uri;
 import android.os.SystemClock;
 import com.google.android.gms.common.images.ImageManager;
-import defpackage.g03;
-import defpackage.q8;
+import defpackage.he3;
+import defpackage.n8;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.concurrent.CountDownLatch;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class b implements Runnable {
     private final Uri m;
@@ -28,12 +28,12 @@ final class b implements Runnable {
         Object obj;
         HashSet hashSet;
         ArrayList arrayList;
-        q8.a("OnBitmapLoadedRunnable must be executed in the main thread");
+        n8.a("OnBitmapLoadedRunnable must be executed in the main thread");
         ImageManager.ImageReceiver imageReceiver = (ImageManager.ImageReceiver) ImageManager.g(null).remove(this.m);
         if (imageReceiver != null) {
             arrayList = imageReceiver.n;
             if (arrayList.size() > 0) {
-                g03.a(arrayList.get(0));
+                he3.a(arrayList.get(0));
                 if (this.n != null) {
                     ImageManager.a(null);
                     throw null;

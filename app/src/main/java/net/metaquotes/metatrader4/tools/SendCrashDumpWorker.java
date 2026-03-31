@@ -4,7 +4,7 @@ import android.content.Context;
 import androidx.work.Worker;
 import androidx.work.WorkerParameters;
 import androidx.work.c;
-import defpackage.vw0;
+import defpackage.i11;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.OutputStream;
@@ -13,7 +13,7 @@ import java.net.URL;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SendCrashDumpWorker extends Worker {
     private final String e;
@@ -23,12 +23,12 @@ public class SendCrashDumpWorker extends Worker {
         this.e = "Send Crash Dump";
     }
 
-    private String q() {
-        return vw0.d(vw0.a());
+    private String u() {
+        return i11.d(i11.a());
     }
 
     @Override // androidx.work.Worker
-    public c.a o() {
+    public c.a q() {
         String f = e().f("FILE_PATH");
         if (f == null) {
             return c.a.a();
@@ -38,14 +38,14 @@ public class SendCrashDumpWorker extends Worker {
             return c.a.a();
         }
         try {
-            return r(f, split[0], split[1], q());
+            return v(f, split[0], split[1], u());
         } catch (Exception e) {
             Journal.add("Send Crash Dump", e.getMessage());
             return c.a.a();
         }
     }
 
-    public c.a r(String str, String str2, String str3, String str4) {
+    public c.a v(String str, String str2, String str3, String str4) {
         HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(String.format("https://updates.metaquotes.net/public/crashlogs/%s/%s", str2, str3)).openConnection();
         httpURLConnection.setUseCaches(false);
         httpURLConnection.setDoOutput(true);

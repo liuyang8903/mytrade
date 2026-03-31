@@ -23,7 +23,8 @@
             android:layout_height="match_parent"
             android:layout_marginTop="4dp"
             android:layout_marginBottom="4dp"
-            android:layout_weight="1">
+            android:layout_weight="1"
+            android:layout_marginVertical="4dp">
             <net.metaquotes.common.ui.RobotoTextView
                 android:textSize="14sp"
                 android:textColor="@color/list_item_base_color"

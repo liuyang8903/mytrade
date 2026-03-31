@@ -12,16 +12,16 @@ import android.widget.AbsListView;
 import android.widget.AdapterView;
 import android.widget.ListAdapter;
 import android.widget.ListView;
-import defpackage.d02;
-import defpackage.g71;
-import defpackage.lf0;
-import defpackage.my2;
-import defpackage.zf0;
+import defpackage.ci0;
+import defpackage.dc3;
+import defpackage.kc1;
+import defpackage.n92;
+import defpackage.rh0;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class s extends ListView {
     private final Rect m;
@@ -34,18 +34,18 @@ class s extends ListView {
     private boolean t;
     private boolean u;
     private boolean v;
-    private my2 w;
-    private g71 x;
+    private dc3 w;
+    private kc1 x;
     f y;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static void a(View view, float f, float f2) {
             view.drawableHotspotChanged(f, f2);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         private static Method a;
         private static Method b;
@@ -88,7 +88,7 @@ class s extends ListView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         static boolean a(AbsListView absListView) {
             return absListView.isSelectedChildViewEnabled();
@@ -99,8 +99,8 @@ class s extends ListView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class d extends zf0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class d extends ci0 {
         private boolean n;
 
         d(Drawable drawable) {
@@ -112,28 +112,28 @@ class s extends ListView {
             this.n = z;
         }
 
-        @Override // defpackage.zf0, android.graphics.drawable.Drawable
+        @Override // defpackage.ci0, android.graphics.drawable.Drawable
         public void draw(Canvas canvas) {
             if (this.n) {
                 super.draw(canvas);
             }
         }
 
-        @Override // defpackage.zf0, android.graphics.drawable.Drawable
+        @Override // defpackage.ci0, android.graphics.drawable.Drawable
         public void setHotspot(float f, float f2) {
             if (this.n) {
                 super.setHotspot(f, f2);
             }
         }
 
-        @Override // defpackage.zf0, android.graphics.drawable.Drawable
+        @Override // defpackage.ci0, android.graphics.drawable.Drawable
         public void setHotspotBounds(int i, int i2, int i3, int i4) {
             if (this.n) {
                 super.setHotspotBounds(i, i2, i3, i4);
             }
         }
 
-        @Override // defpackage.zf0, android.graphics.drawable.Drawable
+        @Override // defpackage.ci0, android.graphics.drawable.Drawable
         public boolean setState(int[] iArr) {
             if (this.n) {
                 return super.setState(iArr);
@@ -141,7 +141,7 @@ class s extends ListView {
             return false;
         }
 
-        @Override // defpackage.zf0, android.graphics.drawable.Drawable
+        @Override // defpackage.ci0, android.graphics.drawable.Drawable
         public boolean setVisible(boolean z, boolean z2) {
             if (this.n) {
                 return super.setVisible(z, z2);
@@ -150,7 +150,7 @@ class s extends ListView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class e {
         private static final Field a;
 
@@ -190,7 +190,7 @@ class s extends ListView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f implements Runnable {
         f() {
         }
@@ -214,7 +214,7 @@ class s extends ListView {
     }
 
     s(Context context, boolean z) {
-        super(context, null, d02.z);
+        super(context, null, n92.A);
         this.m = new Rect();
         this.n = 0;
         this.o = 0;
@@ -232,9 +232,9 @@ class s extends ListView {
         if (childAt != null) {
             childAt.setPressed(false);
         }
-        my2 my2Var = this.w;
-        if (my2Var != null) {
-            my2Var.c();
+        dc3 dc3Var = this.w;
+        if (dc3Var != null) {
+            dc3Var.c();
             this.w = null;
         }
     }
@@ -280,7 +280,7 @@ class s extends ListView {
             float exactCenterX = rect.exactCenterX();
             float exactCenterY = rect.exactCenterY();
             selector.setVisible(getVisibility() == 0, false);
-            lf0.k(selector, exactCenterX, exactCenterY);
+            rh0.k(selector, exactCenterX, exactCenterY);
         }
     }
 
@@ -290,7 +290,7 @@ class s extends ListView {
         if (selector == null || i == -1) {
             return;
         }
-        lf0.k(selector, f2, f3);
+        rh0.k(selector, f2, f3);
     }
 
     private void i(View view, int i, float f2, float f3) {
@@ -359,10 +359,10 @@ class s extends ListView {
             dividerHeight = 0;
         }
         int count = adapter.getCount();
-        View view = null;
         int i7 = 0;
         int i8 = 0;
         int i9 = 0;
+        View view = null;
         while (i7 < count) {
             int itemViewType = adapter.getItemViewType(i7);
             if (itemViewType != i8) {
@@ -432,18 +432,18 @@ class s extends ListView {
             r9 = 3
             if (r0 == r9) goto L11
         Le:
-            r9 = 0
-            r3 = 1
+            r3 = r1
+            r9 = r2
             goto L46
         L11:
-            r9 = 0
-            r3 = 0
+            r9 = r2
+            r3 = r9
             goto L46
         L14:
-            r3 = 1
+            r3 = r1
             goto L17
         L16:
-            r3 = 0
+            r3 = r2
         L17:
             int r9 = r8.findPointerIndex(r9)
             if (r9 >= 0) goto L1e
@@ -456,7 +456,7 @@ class s extends ListView {
             int r5 = r7.pointToPosition(r4, r9)
             r6 = -1
             if (r5 != r6) goto L31
-            r9 = 1
+            r9 = r1
             goto L46
         L31:
             int r3 = r7.getFirstVisiblePosition()
@@ -475,19 +475,19 @@ class s extends ListView {
             r7.a()
         L4d:
             if (r3 == 0) goto L65
-            g71 r9 = r7.x
+            kc1 r9 = r7.x
             if (r9 != 0) goto L5a
-            g71 r9 = new g71
+            kc1 r9 = new kc1
             r9.<init>(r7)
             r7.x = r9
         L5a:
-            g71 r9 = r7.x
+            kc1 r9 = r7.x
             r9.m(r1)
-            g71 r9 = r7.x
+            kc1 r9 = r7.x
             r9.onTouch(r7, r8)
             return r3
         L65:
-            g71 r8 = r7.x
+            kc1 r8 = r7.x
             if (r8 == 0) goto L6c
             r8.m(r2)
         L6c:

@@ -15,14 +15,14 @@ import androidx.window.sidecar.SidecarDeviceState;
 import androidx.window.sidecar.SidecarInterface;
 import androidx.window.sidecar.SidecarProvider;
 import androidx.window.sidecar.SidecarWindowLayoutInfo;
-import defpackage.al0;
-import defpackage.d23;
-import defpackage.dx2;
-import defpackage.j10;
-import defpackage.of2;
-import defpackage.qu2;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.b83;
+import defpackage.hg3;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.on0;
+import defpackage.qc0;
+import defpackage.uq2;
+import defpackage.va3;
 import java.lang.ref.WeakReference;
 import java.util.Collection;
 import java.util.LinkedHashMap;
@@ -30,35 +30,35 @@ import java.util.Map;
 import java.util.WeakHashMap;
 import java.util.concurrent.locks.ReentrantLock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class SidecarCompat implements al0 {
+public final class SidecarCompat implements on0 {
     public static final a f = new a(null);
     private final SidecarInterface a;
-    private final of2 b;
+    private final uq2 b;
     private final Map c;
     private final Map d;
-    private al0.a e;
+    private on0.a e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class DistinctSidecarElementCallback implements SidecarInterface.SidecarCallback {
-        private final of2 a;
+        private final uq2 a;
         private final SidecarInterface.SidecarCallback b;
         private final ReentrantLock c;
         private SidecarDeviceState d;
         private final WeakHashMap e;
 
-        public DistinctSidecarElementCallback(of2 of2Var, SidecarInterface.SidecarCallback sidecarCallback) {
-            v11.e(of2Var, "sidecarAdapter");
-            v11.e(sidecarCallback, "callbackInterface");
-            this.a = of2Var;
+        public DistinctSidecarElementCallback(uq2 uq2Var, SidecarInterface.SidecarCallback sidecarCallback) {
+            k61.e(uq2Var, "sidecarAdapter");
+            k61.e(sidecarCallback, "callbackInterface");
+            this.a = uq2Var;
             this.b = sidecarCallback;
             this.c = new ReentrantLock();
             this.e = new WeakHashMap();
         }
 
         public void onDeviceStateChanged(SidecarDeviceState sidecarDeviceState) {
-            v11.e(sidecarDeviceState, "newDeviceState");
+            k61.e(sidecarDeviceState, "newDeviceState");
             ReentrantLock reentrantLock = this.c;
             reentrantLock.lock();
             try {
@@ -67,15 +67,15 @@ public final class SidecarCompat implements al0 {
                 }
                 this.d = sidecarDeviceState;
                 this.b.onDeviceStateChanged(sidecarDeviceState);
-                qu2 qu2Var = qu2.a;
+                b83 b83Var = b83.a;
             } finally {
                 reentrantLock.unlock();
             }
         }
 
         public void onWindowLayoutChanged(IBinder iBinder, SidecarWindowLayoutInfo sidecarWindowLayoutInfo) {
-            v11.e(iBinder, "token");
-            v11.e(sidecarWindowLayoutInfo, "newLayout");
+            k61.e(iBinder, "token");
+            k61.e(sidecarWindowLayoutInfo, "newLayout");
             synchronized (this.c) {
                 if (this.a.d((SidecarWindowLayoutInfo) this.e.get(iBinder), sidecarWindowLayoutInfo)) {
                     return;
@@ -85,19 +85,19 @@ public final class SidecarCompat implements al0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public final class TranslatingCallback implements SidecarInterface.SidecarCallback {
         final /* synthetic */ SidecarCompat a;
 
         public TranslatingCallback(SidecarCompat sidecarCompat) {
-            v11.e(sidecarCompat, "this$0");
+            k61.e(sidecarCompat, "this$0");
             this.a = sidecarCompat;
         }
 
         @SuppressLint({"SyntheticAccessor"})
         public void onDeviceStateChanged(SidecarDeviceState sidecarDeviceState) {
             SidecarInterface g;
-            v11.e(sidecarDeviceState, "newDeviceState");
+            k61.e(sidecarDeviceState, "newDeviceState");
             Collection<Activity> values = this.a.c.values();
             SidecarCompat sidecarCompat = this.a;
             for (Activity activity : values) {
@@ -106,7 +106,7 @@ public final class SidecarCompat implements al0 {
                 if (a != null && (g = sidecarCompat.g()) != null) {
                     sidecarWindowLayoutInfo = g.getWindowLayoutInfo(a);
                 }
-                al0.a aVar = sidecarCompat.e;
+                on0.a aVar = sidecarCompat.e;
                 if (aVar != null) {
                     aVar.a(activity, sidecarCompat.b.e(sidecarWindowLayoutInfo, sidecarDeviceState));
                 }
@@ -115,21 +115,21 @@ public final class SidecarCompat implements al0 {
 
         @SuppressLint({"SyntheticAccessor"})
         public void onWindowLayoutChanged(IBinder iBinder, SidecarWindowLayoutInfo sidecarWindowLayoutInfo) {
-            v11.e(iBinder, "windowToken");
-            v11.e(sidecarWindowLayoutInfo, "newLayout");
+            k61.e(iBinder, "windowToken");
+            k61.e(sidecarWindowLayoutInfo, "newLayout");
             Activity activity = (Activity) this.a.c.get(iBinder);
             if (activity == null) {
                 Log.w("SidecarCompat", "Unable to resolve activity from window token. Missing a call to #onWindowLayoutChangeListenerAdded()?");
                 return;
             }
-            of2 of2Var = this.a.b;
+            uq2 uq2Var = this.a.b;
             SidecarInterface g = this.a.g();
             SidecarDeviceState deviceState = g == null ? null : g.getDeviceState();
             if (deviceState == null) {
                 deviceState = new SidecarDeviceState();
             }
-            d23 e = of2Var.e(sidecarWindowLayoutInfo, deviceState);
-            al0.a aVar = this.a.e;
+            hg3 e = uq2Var.e(sidecarWindowLayoutInfo, deviceState);
+            on0.a aVar = this.a.e;
             if (aVar == null) {
                 return;
             }
@@ -137,9 +137,9 @@ public final class SidecarCompat implements al0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
@@ -153,17 +153,17 @@ public final class SidecarCompat implements al0 {
         }
 
         public final SidecarInterface b(Context context) {
-            v11.e(context, "context");
+            k61.e(context, "context");
             return SidecarProvider.getSidecarImpl(context.getApplicationContext());
         }
 
-        public final dx2 c() {
+        public final va3 c() {
             try {
                 String apiVersion = SidecarProvider.getApiVersion();
                 if (TextUtils.isEmpty(apiVersion)) {
                     return null;
                 }
-                return dx2.r.b(apiVersion);
+                return va3.r.b(apiVersion);
             } catch (NoClassDefFoundError | UnsupportedOperationException unused) {
                 return null;
             }
@@ -173,52 +173,52 @@ public final class SidecarCompat implements al0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class b implements al0.a {
-        private final al0.a a;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class b implements on0.a {
+        private final on0.a a;
         private final ReentrantLock b;
         private final WeakHashMap c;
 
-        public b(al0.a aVar) {
-            v11.e(aVar, "callbackInterface");
+        public b(on0.a aVar) {
+            k61.e(aVar, "callbackInterface");
             this.a = aVar;
             this.b = new ReentrantLock();
             this.c = new WeakHashMap();
         }
 
-        @Override // al0.a
-        public void a(Activity activity, d23 d23Var) {
-            v11.e(activity, "activity");
-            v11.e(d23Var, "newLayout");
+        @Override // on0.a
+        public void a(Activity activity, hg3 hg3Var) {
+            k61.e(activity, "activity");
+            k61.e(hg3Var, "newLayout");
             ReentrantLock reentrantLock = this.b;
             reentrantLock.lock();
             try {
-                if (v11.a(d23Var, (d23) this.c.get(activity))) {
+                if (k61.a(hg3Var, (hg3) this.c.get(activity))) {
                     return;
                 }
                 reentrantLock.unlock();
-                this.a.a(activity, d23Var);
+                this.a.a(activity, hg3Var);
             } finally {
                 reentrantLock.unlock();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class c implements View.OnAttachStateChangeListener {
         private final SidecarCompat m;
         private final WeakReference n;
 
         public c(SidecarCompat sidecarCompat, Activity activity) {
-            v11.e(sidecarCompat, "sidecarCompat");
-            v11.e(activity, "activity");
+            k61.e(sidecarCompat, "sidecarCompat");
+            k61.e(activity, "activity");
             this.m = sidecarCompat;
             this.n = new WeakReference(activity);
         }
 
         @Override // android.view.View.OnAttachStateChangeListener
         public void onViewAttachedToWindow(View view) {
-            v11.e(view, "view");
+            k61.e(view, "view");
             view.removeOnAttachStateChangeListener(this);
             Activity activity = (Activity) this.n.get();
             IBinder a = SidecarCompat.f.a(activity);
@@ -230,14 +230,14 @@ public final class SidecarCompat implements al0 {
 
         @Override // android.view.View.OnAttachStateChangeListener
         public void onViewDetachedFromWindow(View view) {
-            v11.e(view, "view");
+            k61.e(view, "view");
         }
     }
 
-    public SidecarCompat(SidecarInterface sidecarInterface, of2 of2Var) {
-        v11.e(of2Var, "sidecarAdapter");
+    public SidecarCompat(SidecarInterface sidecarInterface, uq2 uq2Var) {
+        k61.e(uq2Var, "sidecarAdapter");
         this.a = sidecarInterface;
-        this.b = of2Var;
+        this.b = uq2Var;
         this.c = new LinkedHashMap();
         this.d = new LinkedHashMap();
     }
@@ -255,9 +255,9 @@ public final class SidecarCompat implements al0 {
         this.d.remove(activity);
     }
 
-    @Override // defpackage.al0
+    @Override // defpackage.on0
     public void a(Activity activity) {
-        v11.e(activity, "activity");
+        k61.e(activity, "activity");
         IBinder a2 = f.a(activity);
         if (a2 != null) {
             i(a2, activity);
@@ -266,10 +266,10 @@ public final class SidecarCompat implements al0 {
         }
     }
 
-    @Override // defpackage.al0
+    @Override // defpackage.on0
     public void b(Activity activity) {
         SidecarInterface sidecarInterface;
-        v11.e(activity, "activity");
+        k61.e(activity, "activity");
         IBinder a2 = f.a(activity);
         if (a2 == null) {
             return;
@@ -287,9 +287,9 @@ public final class SidecarCompat implements al0 {
         sidecarInterface.onDeviceStateListenersChanged(true);
     }
 
-    @Override // defpackage.al0
-    public void c(al0.a aVar) {
-        v11.e(aVar, "extensionCallback");
+    @Override // defpackage.on0
+    public void c(on0.a aVar) {
+        k61.e(aVar, "extensionCallback");
         this.e = new b(aVar);
         SidecarInterface sidecarInterface = this.a;
         if (sidecarInterface == null) {
@@ -302,27 +302,27 @@ public final class SidecarCompat implements al0 {
         return this.a;
     }
 
-    public final d23 h(Activity activity) {
-        v11.e(activity, "activity");
+    public final hg3 h(Activity activity) {
+        k61.e(activity, "activity");
         IBinder a2 = f.a(activity);
         if (a2 == null) {
-            return new d23(j10.h());
+            return new hg3(j20.j());
         }
         SidecarInterface sidecarInterface = this.a;
         SidecarWindowLayoutInfo windowLayoutInfo = sidecarInterface == null ? null : sidecarInterface.getWindowLayoutInfo(a2);
-        of2 of2Var = this.b;
+        uq2 uq2Var = this.b;
         SidecarInterface sidecarInterface2 = this.a;
         SidecarDeviceState deviceState = sidecarInterface2 != null ? sidecarInterface2.getDeviceState() : null;
         if (deviceState == null) {
             deviceState = new SidecarDeviceState();
         }
-        return of2Var.e(windowLayoutInfo, deviceState);
+        return uq2Var.e(windowLayoutInfo, deviceState);
     }
 
     public final void i(IBinder iBinder, Activity activity) {
         SidecarInterface sidecarInterface;
-        v11.e(iBinder, "windowToken");
-        v11.e(activity, "activity");
+        k61.e(iBinder, "windowToken");
+        k61.e(activity, "activity");
         this.c.put(iBinder, activity);
         SidecarInterface sidecarInterface2 = this.a;
         if (sidecarInterface2 != null) {
@@ -331,7 +331,7 @@ public final class SidecarCompat implements al0 {
         if (this.c.size() == 1 && (sidecarInterface = this.a) != null) {
             sidecarInterface.onDeviceStateListenersChanged(false);
         }
-        al0.a aVar = this.e;
+        on0.a aVar = this.e;
         if (aVar != null) {
             aVar.a(activity, h(activity));
         }
@@ -368,11 +368,11 @@ public final class SidecarCompat implements al0 {
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
     public SidecarCompat(Context context) {
-        this(f.b(context), new of2(null, 1, null));
-        v11.e(context, "context");
+        this(f.b(context), new uq2(null, 1, null));
+        k61.e(context, "context");
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class d implements ComponentCallbacks {
         final /* synthetic */ Activity n;
 
@@ -382,8 +382,8 @@ public final class SidecarCompat implements al0 {
 
         @Override // android.content.ComponentCallbacks
         public void onConfigurationChanged(Configuration configuration) {
-            v11.e(configuration, "newConfig");
-            al0.a aVar = SidecarCompat.this.e;
+            k61.e(configuration, "newConfig");
+            on0.a aVar = SidecarCompat.this.e;
             if (aVar == null) {
                 return;
             }

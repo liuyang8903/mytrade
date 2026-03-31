@@ -1,26 +1,32 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.Resources;
+import androidx.lifecycle.x;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ti2 {
-    private final Resources a;
-    private final String b;
+public final class ti2 {
+    private la0 a;
+    private x b;
+    private final boolean c;
 
-    public ti2(Context context) {
-        kw1.l(context);
-        Resources resources = context.getResources();
-        this.a = resources;
-        this.b = resources.getResourcePackageName(v12.a);
+    public ti2(la0 la0Var) {
+        this.c = la0Var != null;
+        this.a = la0Var;
     }
 
-    public String a(String str) {
-        int identifier = this.a.getIdentifier(str, "string", this.b);
-        if (identifier == 0) {
-            return null;
+    public void a() {
+        this.a = null;
+    }
+
+    public boolean b() {
+        return this.b == null && this.a == null;
+    }
+
+    public void c(la0 la0Var) {
+        z42.d(this.c, "setExtras should only be called for an Activity that extends ComponentActivity", new Object[0]);
+        if (this.b != null) {
+            return;
         }
-        return this.a.getString(identifier);
+        this.a = la0Var;
     }
 }

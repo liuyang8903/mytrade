@@ -3,32 +3,23 @@ package com.google.android.material.progressindicator;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ObjectAnimator;
-import android.content.Context;
 import android.util.Property;
-import android.view.animation.Interpolator;
-import com.google.android.material.progressindicator.g;
-import defpackage.f5;
-import defpackage.q5;
-import defpackage.sd1;
-import defpackage.uz1;
-import java.util.Iterator;
+import com.google.android.material.progressindicator.h;
+import defpackage.c5;
+import defpackage.lo0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class l extends h {
-    private static final int[] k = {533, 567, 850, 750};
-    private static final int[] l = {1267, 1000, 333, 0};
-    private static final Property m = new c(Float.class, "animationFraction");
+final class l extends i {
+    private static final Property i = new b(Float.class, "animationFraction");
     private ObjectAnimator c;
-    private ObjectAnimator d;
-    private final Interpolator[] e;
-    private final com.google.android.material.progressindicator.b f;
-    private int g;
-    private boolean h;
-    private float i;
-    f5 j;
+    private lo0 d;
+    private final com.google.android.material.progressindicator.b e;
+    private int f;
+    private boolean g;
+    private float h;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -37,31 +28,14 @@ final class l extends h {
         public void onAnimationRepeat(Animator animator) {
             super.onAnimationRepeat(animator);
             l lVar = l.this;
-            lVar.g = (lVar.g + 1) % l.this.f.c.length;
-            l.this.h = true;
+            lVar.f = (lVar.f + 1) % l.this.e.e.length;
+            l.this.g = true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends AnimatorListenerAdapter {
-        b() {
-        }
-
-        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
-        public void onAnimationEnd(Animator animator) {
-            super.onAnimationEnd(animator);
-            l.this.a();
-            l lVar = l.this;
-            f5 f5Var = lVar.j;
-            if (f5Var != null) {
-                f5Var.b(lVar.a);
-            }
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c extends Property {
-        c(Class cls, String str) {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends Property {
+        b(Class cls, String str) {
             super(cls, str);
         }
 
@@ -78,61 +52,61 @@ final class l extends h {
         }
     }
 
-    public l(Context context, LinearProgressIndicatorSpec linearProgressIndicatorSpec) {
-        super(2);
-        this.g = 0;
-        this.j = null;
-        this.f = linearProgressIndicatorSpec;
-        this.e = new Interpolator[]{q5.a(context, uz1.a), q5.a(context, uz1.b), q5.a(context, uz1.c), q5.a(context, uz1.d)};
+    public l(LinearProgressIndicatorSpec linearProgressIndicatorSpec) {
+        super(3);
+        this.f = 1;
+        this.e = linearProgressIndicatorSpec;
+        this.d = new lo0();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public float n() {
-        return this.i;
+        return this.h;
     }
 
     private void o() {
         if (this.c == null) {
-            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, (Property<l, Float>) m, 0.0f, 1.0f);
+            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, (Property<l, Float>) i, 0.0f, 1.0f);
             this.c = ofFloat;
-            ofFloat.setDuration(1800L);
+            ofFloat.setDuration((long) (this.e.n * 333.0f));
             this.c.setInterpolator(null);
             this.c.setRepeatCount(-1);
             this.c.addListener(new a());
         }
-        if (this.d == null) {
-            ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this, (Property<l, Float>) m, 1.0f);
-            this.d = ofFloat2;
-            ofFloat2.setDuration(1800L);
-            this.d.setInterpolator(null);
-            this.d.addListener(new b());
-        }
     }
 
     private void p() {
-        if (this.h) {
-            Iterator it = this.b.iterator();
-            while (it.hasNext()) {
-                ((g.a) it.next()).c = this.f.c[this.g];
-            }
-            this.h = false;
+        if (!this.g || ((h.a) this.b.get(1)).b >= 1.0f) {
+            return;
         }
+        ((h.a) this.b.get(2)).c = ((h.a) this.b.get(1)).c;
+        ((h.a) this.b.get(1)).c = ((h.a) this.b.get(0)).c;
+        ((h.a) this.b.get(0)).c = this.e.e[this.f];
+        this.g = false;
     }
 
-    private void s(int i) {
-        for (int i2 = 0; i2 < this.b.size(); i2++) {
-            g.a aVar = (g.a) this.b.get(i2);
-            int[] iArr = l;
-            int i3 = i2 * 2;
-            int i4 = iArr[i3];
-            int[] iArr2 = k;
-            aVar.a = sd1.a(this.e[i3].getInterpolation(b(i, i4, iArr2[i3])), 0.0f, 1.0f);
-            int i5 = i3 + 1;
-            aVar.b = sd1.a(this.e[i5].getInterpolation(b(i, iArr[i5], iArr2[i5])), 0.0f, 1.0f);
-        }
+    private void s() {
+        o();
+        this.c.setDuration((long) (this.e.n * 333.0f));
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    private void t(int i2) {
+        ((h.a) this.b.get(0)).a = 0.0f;
+        float b2 = b(i2, 0, 667);
+        h.a aVar = (h.a) this.b.get(0);
+        h.a aVar2 = (h.a) this.b.get(1);
+        float interpolation = this.d.getInterpolation(b2);
+        aVar2.a = interpolation;
+        aVar.b = interpolation;
+        h.a aVar3 = (h.a) this.b.get(1);
+        h.a aVar4 = (h.a) this.b.get(2);
+        float interpolation2 = this.d.getInterpolation(b2 + 0.49925038f);
+        aVar4.a = interpolation2;
+        aVar3.b = interpolation2;
+        ((h.a) this.b.get(2)).b = 1.0f;
+    }
+
+    @Override // com.google.android.material.progressindicator.i
     public void a() {
         ObjectAnimator objectAnimator = this.c;
         if (objectAnimator != null) {
@@ -140,54 +114,45 @@ final class l extends h {
         }
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     public void c() {
+        s();
         q();
     }
 
-    @Override // com.google.android.material.progressindicator.h
-    public void d(f5 f5Var) {
-        this.j = f5Var;
-    }
-
-    @Override // com.google.android.material.progressindicator.h
-    public void f() {
-        ObjectAnimator objectAnimator = this.d;
-        if (objectAnimator == null || objectAnimator.isRunning()) {
-            return;
-        }
-        a();
-        if (this.a.isVisible()) {
-            this.d.setFloatValues(this.i, 1.0f);
-            this.d.setDuration((long) ((1.0f - this.i) * 1800.0f));
-            this.d.start();
-        }
-    }
-
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     public void g() {
         o();
         q();
         this.c.start();
     }
 
-    @Override // com.google.android.material.progressindicator.h
-    public void h() {
-        this.j = null;
-    }
-
     void q() {
-        this.g = 0;
-        Iterator it = this.b.iterator();
-        while (it.hasNext()) {
-            ((g.a) it.next()).c = this.f.c[0];
+        this.g = true;
+        this.f = 1;
+        for (h.a aVar : this.b) {
+            com.google.android.material.progressindicator.b bVar = this.e;
+            aVar.c = bVar.e[0];
+            aVar.d = bVar.i / 2;
         }
     }
 
     void r(float f) {
-        this.i = f;
-        s((int) (f * 1800.0f));
+        this.h = f;
+        t((int) (f * 333.0f));
         p();
         this.a.invalidateSelf();
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void f() {
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void h() {
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void d(c5 c5Var) {
     }
 }

@@ -1,107 +1,113 @@
 package defpackage;
 
-import defpackage.b52;
-import java.util.Arrays;
+import defpackage.j61;
+import java.util.AbstractList;
+import java.util.Collection;
+import java.util.List;
+import java.util.RandomAccess;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class v {
-    private x[] m;
-    private int n;
-    private int o;
-    private sj2 p;
+abstract class v extends AbstractList implements j61.b {
+    private boolean m;
 
-    protected final x g() {
-        x xVar;
-        sj2 sj2Var;
-        synchronized (this) {
-            try {
-                x[] xVarArr = this.m;
-                if (xVarArr == null) {
-                    xVarArr = i(2);
-                    this.m = xVarArr;
-                } else if (this.n >= xVarArr.length) {
-                    Object[] copyOf = Arrays.copyOf(xVarArr, xVarArr.length * 2);
-                    v11.d(copyOf, "copyOf(this, newSize)");
-                    this.m = (x[]) copyOf;
-                    xVarArr = (x[]) copyOf;
-                }
-                int i = this.o;
-                do {
-                    xVar = xVarArr[i];
-                    if (xVar == null) {
-                        xVar = h();
-                        xVarArr[i] = xVar;
-                    }
-                    i++;
-                    if (i >= xVarArr.length) {
-                        i = 0;
-                    }
-                    v11.c(xVar, "null cannot be cast to non-null type kotlinx.coroutines.flow.internal.AbstractSharedFlowSlot<kotlin.Any>");
-                } while (!xVar.a(this));
-                this.o = i;
-                this.n++;
-                sj2Var = this.p;
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-        if (sj2Var != null) {
-            sj2Var.b0(1);
-        }
-        return xVar;
+    v(boolean z) {
+        this.m = z;
     }
 
-    protected abstract x h();
-
-    protected abstract x[] i(int i);
-
-    protected final void k(x xVar) {
-        sj2 sj2Var;
-        int i;
-        n70[] b;
-        synchronized (this) {
-            try {
-                int i2 = this.n - 1;
-                this.n = i2;
-                sj2Var = this.p;
-                if (i2 == 0) {
-                    this.o = 0;
-                }
-                v11.c(xVar, "null cannot be cast to non-null type kotlinx.coroutines.flow.internal.AbstractSharedFlowSlot<kotlin.Any>");
-                b = xVar.b(this);
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-        for (n70 n70Var : b) {
-            if (n70Var != null) {
-                b52.a aVar = b52.m;
-                n70Var.i(b52.a(qu2.a));
-            }
-        }
-        if (sj2Var != null) {
-            sj2Var.b0(-1);
+    protected void a() {
+        if (!this.m) {
+            throw new UnsupportedOperationException();
         }
     }
 
-    protected final int m() {
-        return this.n;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean addAll(Collection collection) {
+        a();
+        return super.addAll(collection);
     }
 
-    public final oh2 n() {
-        sj2 sj2Var;
-        synchronized (this) {
-            sj2Var = this.p;
-            if (sj2Var == null) {
-                sj2Var = new sj2(this.n);
-                this.p = sj2Var;
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public void clear() {
+        a();
+        super.clear();
+    }
+
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof List)) {
+            return false;
+        }
+        if (!(obj instanceof RandomAccess)) {
+            return super.equals(obj);
+        }
+        List list = (List) obj;
+        int size = size();
+        if (size != list.size()) {
+            return false;
+        }
+        for (int i = 0; i < size; i++) {
+            if (!get(i).equals(list.get(i))) {
+                return false;
             }
         }
-        return sj2Var;
+        return true;
     }
 
-    protected final x[] o() {
+    @Override // java.util.AbstractList, java.util.Collection, java.util.List
+    public int hashCode() {
+        int size = size();
+        int i = 1;
+        for (int i2 = 0; i2 < size; i2++) {
+            i = (i * 31) + get(i2).hashCode();
+        }
+        return i;
+    }
+
+    @Override // j61.b
+    public boolean i0() {
         return this.m;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public abstract Object remove(int i);
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean remove(Object obj) {
+        a();
+        int indexOf = indexOf(obj);
+        if (indexOf == -1) {
+            return false;
+        }
+        remove(indexOf);
+        return true;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean removeAll(Collection collection) {
+        a();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean retainAll(Collection collection) {
+        a();
+        return super.retainAll(collection);
+    }
+
+    @Override // j61.b
+    public final void u() {
+        if (this.m) {
+            this.m = false;
+        }
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public boolean addAll(int i, Collection collection) {
+        a();
+        return super.addAll(i, collection);
     }
 }

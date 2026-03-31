@@ -1,20 +1,12 @@
 package defpackage;
 
-import java.util.Set;
-import net.metaquotes.metatrader4.ui.common.MetaTraderBaseActivity;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class if1 {
-    public static void a(MetaTraderBaseActivity metaTraderBaseActivity, Set set) {
-        metaTraderBaseActivity.W = set;
-    }
-
-    public static void b(MetaTraderBaseActivity metaTraderBaseActivity, hs1 hs1Var) {
-        metaTraderBaseActivity.X = hs1Var;
-    }
-
-    public static void c(MetaTraderBaseActivity metaTraderBaseActivity, rq0 rq0Var) {
-        metaTraderBaseActivity.V = rq0Var;
+public class if1 implements jf1 {
+    @Override // defpackage.jf1
+    public String a(Locale locale) {
+        return fd1.j(locale);
     }
 }

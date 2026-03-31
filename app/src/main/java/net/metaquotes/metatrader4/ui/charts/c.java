@@ -1,16 +1,16 @@
 package net.metaquotes.metatrader4.ui.charts;
 
-import defpackage.e62;
-import defpackage.hs1;
+import defpackage.h02;
+import defpackage.jg2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class c {
-    public static void a(ChartsFragment chartsFragment, hs1 hs1Var) {
-        chartsFragment.W0 = hs1Var;
+    public static void a(ChartsFragment chartsFragment, h02 h02Var) {
+        chartsFragment.W0 = h02Var;
     }
 
-    public static void b(ChartsFragment chartsFragment, e62 e62Var) {
-        chartsFragment.V0 = e62Var;
+    public static void b(ChartsFragment chartsFragment, jg2 jg2Var) {
+        chartsFragment.V0 = jg2Var;
     }
 }

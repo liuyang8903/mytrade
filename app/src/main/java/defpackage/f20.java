@@ -1,10 +1,15 @@
 package defpackage;
 
-import net.metaquotes.channels.d2;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class f20 extends d2.f {
-    public long d;
-    public int e;
+public abstract class f20 extends ur1 {
+    public f20(boolean z) {
+        super(z);
+    }
+
+    public abstract Object k();
+
+    public abstract List l(Object obj);
 }

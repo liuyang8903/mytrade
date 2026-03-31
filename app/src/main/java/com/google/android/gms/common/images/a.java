@@ -5,11 +5,11 @@ import android.graphics.BitmapFactory;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
 import android.util.Log;
-import defpackage.q8;
+import defpackage.n8;
 import java.io.IOException;
 import java.util.concurrent.CountDownLatch;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class a implements Runnable {
     private final Uri m;
@@ -22,30 +22,25 @@ final class a implements Runnable {
 
     @Override // java.lang.Runnable
     public final void run() {
-        boolean z;
-        q8.b("LoadBitmapFromDiskRunnable can't be executed in the main thread");
+        n8.b("LoadBitmapFromDiskRunnable can't be executed in the main thread");
         ParcelFileDescriptor parcelFileDescriptor = this.n;
         Bitmap bitmap = null;
-        boolean z2 = false;
+        boolean z = false;
         if (parcelFileDescriptor != null) {
             try {
                 bitmap = BitmapFactory.decodeFileDescriptor(parcelFileDescriptor.getFileDescriptor());
             } catch (OutOfMemoryError e) {
                 Log.e("ImageManager", "OOM while loading bitmap for uri: ".concat(String.valueOf(this.m)), e);
-                z2 = true;
+                z = true;
             }
             try {
                 this.n.close();
             } catch (IOException e2) {
                 Log.e("ImageManager", "closed failed", e2);
             }
-            z = z2;
-        } else {
-            z = false;
         }
-        Bitmap bitmap2 = bitmap;
         CountDownLatch countDownLatch = new CountDownLatch(1);
-        ImageManager.b(null).post(new b(null, this.m, bitmap2, z, countDownLatch));
+        ImageManager.b(null).post(new b(null, this.m, bitmap, z, countDownLatch));
         try {
             countDownLatch.await();
         } catch (InterruptedException unused) {

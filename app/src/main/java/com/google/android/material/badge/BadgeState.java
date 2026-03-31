@@ -7,18 +7,18 @@ import android.os.Build;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.AttributeSet;
-import defpackage.b22;
-import defpackage.j22;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.s12;
-import defpackage.sn2;
-import defpackage.w12;
-import defpackage.xf0;
-import defpackage.xo2;
+import defpackage.ai0;
+import defpackage.cb2;
+import defpackage.gb2;
+import defpackage.lb2;
+import defpackage.tb2;
+import defpackage.wz2;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.z03;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class BadgeState {
     private final State a;
@@ -32,6 +32,7 @@ public final class BadgeState {
     final int i;
     final int j;
     int k;
+    int l;
 
     BadgeState(Context context, int i, int i2, int i3, State state) {
         Locale locale;
@@ -44,25 +45,26 @@ public final class BadgeState {
         }
         TypedArray a = a(context, state.m, i2, i3);
         Resources resources = context.getResources();
-        this.c = a.getDimensionPixelSize(j22.K, -1);
-        this.i = context.getResources().getDimensionPixelSize(o02.k0);
-        this.j = context.getResources().getDimensionPixelSize(o02.m0);
-        this.d = a.getDimensionPixelSize(j22.U, -1);
-        int i4 = j22.S;
-        int i5 = o02.y;
+        this.c = a.getDimensionPixelSize(tb2.v, -1);
+        this.i = context.getResources().getDimensionPixelSize(y92.s0);
+        this.j = context.getResources().getDimensionPixelSize(y92.u0);
+        this.d = a.getDimensionPixelSize(tb2.F, -1);
+        int i4 = tb2.D;
+        int i5 = y92.z;
         this.e = a.getDimension(i4, resources.getDimension(i5));
-        int i6 = j22.X;
-        int i7 = o02.z;
+        int i6 = tb2.I;
+        int i7 = y92.A;
         this.g = a.getDimension(i6, resources.getDimension(i7));
-        this.f = a.getDimension(j22.J, resources.getDimension(i5));
-        this.h = a.getDimension(j22.T, resources.getDimension(i7));
+        this.f = a.getDimension(tb2.u, resources.getDimension(i5));
+        this.h = a.getDimension(tb2.E, resources.getDimension(i7));
         boolean z = true;
-        this.k = a.getInt(j22.e0, 1);
+        this.k = a.getInt(tb2.P, 1);
+        this.l = a.getInt(tb2.s, 0);
         state2.u = state.u == -2 ? 255 : state.u;
         if (state.w != -2) {
             state2.w = state.w;
         } else {
-            int i8 = j22.d0;
+            int i8 = tb2.O;
             if (a.hasValue(i8)) {
                 state2.w = a.getInt(i8, 0);
             } else {
@@ -72,48 +74,48 @@ public final class BadgeState {
         if (state.v != null) {
             state2.v = state.v;
         } else {
-            int i9 = j22.N;
+            int i9 = tb2.y;
             if (a.hasValue(i9)) {
                 state2.v = a.getString(i9);
             }
         }
         state2.A = state.A;
-        state2.B = state.B == null ? context.getString(w12.p) : state.B;
-        state2.C = state.C == 0 ? s12.a : state.C;
-        state2.D = state.D == 0 ? w12.u : state.D;
+        state2.B = state.B == null ? context.getString(gb2.o) : state.B;
+        state2.C = state.C == 0 ? cb2.a : state.C;
+        state2.D = state.D == 0 ? gb2.v : state.D;
         if (state.F != null && !state.F.booleanValue()) {
             z = false;
         }
         state2.F = Boolean.valueOf(z);
-        state2.x = state.x == -2 ? a.getInt(j22.b0, -2) : state.x;
-        state2.y = state.y == -2 ? a.getInt(j22.c0, -2) : state.y;
-        state2.q = Integer.valueOf(state.q == null ? a.getResourceId(j22.L, b22.c) : state.q.intValue());
-        state2.r = Integer.valueOf(state.r == null ? a.getResourceId(j22.M, 0) : state.r.intValue());
-        state2.s = Integer.valueOf(state.s == null ? a.getResourceId(j22.V, b22.c) : state.s.intValue());
-        state2.t = Integer.valueOf(state.t == null ? a.getResourceId(j22.W, 0) : state.t.intValue());
-        state2.n = Integer.valueOf(state.n == null ? H(context, a, j22.H) : state.n.intValue());
-        state2.p = Integer.valueOf(state.p == null ? a.getResourceId(j22.O, b22.g) : state.p.intValue());
+        state2.x = state.x == -2 ? a.getInt(tb2.M, -2) : state.x;
+        state2.y = state.y == -2 ? a.getInt(tb2.N, -2) : state.y;
+        state2.q = Integer.valueOf(state.q == null ? a.getResourceId(tb2.w, lb2.c) : state.q.intValue());
+        state2.r = Integer.valueOf(state.r == null ? a.getResourceId(tb2.x, 0) : state.r.intValue());
+        state2.s = Integer.valueOf(state.s == null ? a.getResourceId(tb2.G, lb2.c) : state.s.intValue());
+        state2.t = Integer.valueOf(state.t == null ? a.getResourceId(tb2.H, 0) : state.t.intValue());
+        state2.n = Integer.valueOf(state.n == null ? H(context, a, tb2.r) : state.n.intValue());
+        state2.p = Integer.valueOf(state.p == null ? a.getResourceId(tb2.z, lb2.f) : state.p.intValue());
         if (state.o != null) {
             state2.o = state.o;
         } else {
-            int i10 = j22.P;
+            int i10 = tb2.A;
             if (a.hasValue(i10)) {
                 state2.o = Integer.valueOf(H(context, a, i10));
             } else {
-                state2.o = Integer.valueOf(new sn2(context, state2.p.intValue()).i().getDefaultColor());
+                state2.o = Integer.valueOf(new wz2(context, state2.p.intValue()).j().getDefaultColor());
             }
         }
-        state2.E = Integer.valueOf(state.E == null ? a.getInt(j22.I, 8388661) : state.E.intValue());
-        state2.G = Integer.valueOf(state.G == null ? a.getDimensionPixelSize(j22.R, resources.getDimensionPixelSize(o02.l0)) : state.G.intValue());
-        state2.H = Integer.valueOf(state.H == null ? a.getDimensionPixelSize(j22.Q, resources.getDimensionPixelSize(o02.A)) : state.H.intValue());
-        state2.I = Integer.valueOf(state.I == null ? a.getDimensionPixelOffset(j22.Y, 0) : state.I.intValue());
-        state2.J = Integer.valueOf(state.J == null ? a.getDimensionPixelOffset(j22.f0, 0) : state.J.intValue());
-        state2.K = Integer.valueOf(state.K == null ? a.getDimensionPixelOffset(j22.Z, state2.I.intValue()) : state.K.intValue());
-        state2.L = Integer.valueOf(state.L == null ? a.getDimensionPixelOffset(j22.g0, state2.J.intValue()) : state.L.intValue());
-        state2.O = Integer.valueOf(state.O == null ? a.getDimensionPixelOffset(j22.a0, 0) : state.O.intValue());
+        state2.E = Integer.valueOf(state.E == null ? a.getInt(tb2.t, 8388661) : state.E.intValue());
+        state2.G = Integer.valueOf(state.G == null ? a.getDimensionPixelSize(tb2.C, resources.getDimensionPixelSize(y92.t0)) : state.G.intValue());
+        state2.H = Integer.valueOf(state.H == null ? a.getDimensionPixelSize(tb2.B, resources.getDimensionPixelSize(y92.B)) : state.H.intValue());
+        state2.I = Integer.valueOf(state.I == null ? a.getDimensionPixelOffset(tb2.J, 0) : state.I.intValue());
+        state2.J = Integer.valueOf(state.J == null ? a.getDimensionPixelOffset(tb2.Q, 0) : state.J.intValue());
+        state2.K = Integer.valueOf(state.K == null ? a.getDimensionPixelOffset(tb2.K, state2.I.intValue()) : state.K.intValue());
+        state2.L = Integer.valueOf(state.L == null ? a.getDimensionPixelOffset(tb2.R, state2.J.intValue()) : state.L.intValue());
+        state2.O = Integer.valueOf(state.O == null ? a.getDimensionPixelOffset(tb2.L, 0) : state.O.intValue());
         state2.M = Integer.valueOf(state.M == null ? 0 : state.M.intValue());
         state2.N = Integer.valueOf(state.N == null ? 0 : state.N.intValue());
-        state2.P = Boolean.valueOf(state.P == null ? a.getBoolean(j22.G, false) : state.P.booleanValue());
+        state2.P = Boolean.valueOf(state.P == null ? a.getBoolean(tb2.q, false) : state.P.booleanValue());
         a.recycle();
         if (state.z == null) {
             if (Build.VERSION.SDK_INT >= 24) {
@@ -130,20 +132,20 @@ public final class BadgeState {
     }
 
     private static int H(Context context, TypedArray typedArray, int i) {
-        return md1.a(context, typedArray, i).getDefaultColor();
+        return xi1.a(context, typedArray, i).getDefaultColor();
     }
 
     private TypedArray a(Context context, int i, int i2, int i3) {
         AttributeSet attributeSet;
         int i4;
         if (i != 0) {
-            attributeSet = xf0.k(context, i, "badge");
+            attributeSet = ai0.k(context, i, "badge");
             i4 = attributeSet.getStyleAttribute();
         } else {
             attributeSet = null;
             i4 = 0;
         }
-        return xo2.i(context, attributeSet, j22.F, i2, i4 == 0 ? i3 : i4, new int[0]);
+        return z03.i(context, attributeSet, tb2.p, i2, i4 == 0 ? i3 : i4, new int[0]);
     }
 
     int A() {
@@ -279,7 +281,7 @@ public final class BadgeState {
         return this.b.v;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class State implements Parcelable {
         public static final Parcelable.Creator<State> CREATOR = new a();
         private CharSequence A;
@@ -298,6 +300,7 @@ public final class BadgeState {
         private Integer N;
         private Integer O;
         private Boolean P;
+        private Integer Q;
         private int m;
         private Integer n;
         private Integer o;
@@ -313,7 +316,7 @@ public final class BadgeState {
         private int y;
         private Locale z;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -377,6 +380,7 @@ public final class BadgeState {
             parcel.writeSerializable(this.F);
             parcel.writeSerializable(this.z);
             parcel.writeSerializable(this.P);
+            parcel.writeSerializable(this.Q);
         }
 
         State(Parcel parcel) {
@@ -414,6 +418,7 @@ public final class BadgeState {
             this.F = (Boolean) parcel.readSerializable();
             this.z = (Locale) parcel.readSerializable();
             this.P = (Boolean) parcel.readSerializable();
+            this.Q = (Integer) parcel.readSerializable();
         }
     }
 }

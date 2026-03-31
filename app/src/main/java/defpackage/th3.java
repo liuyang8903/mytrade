@@ -1,22 +1,43 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class th3 extends ni3 {
-    final /* synthetic */ String q;
-    final /* synthetic */ gj3 r;
+import android.content.Context;
+import androidx.work.impl.WorkDatabase;
+import androidx.work.impl.foreground.a;
+import java.util.UUID;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    th3(gj3 gj3Var, String str) {
-        super(gj3Var, true);
-        this.r = gj3Var;
-        this.q = str;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class th3 implements ft0 {
+    private static final String d = ge1.i("WMFgUpdater");
+    private final kz2 a;
+    final et0 b;
+    final bj3 c;
+
+    public th3(WorkDatabase workDatabase, et0 et0Var, kz2 kz2Var) {
+        this.b = et0Var;
+        this.a = kz2Var;
+        this.c = workDatabase.W();
     }
 
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.r.i;
-        ((eh3) kw1.l(eh3Var)).endAdUnitExposure(this.q, this.n);
+    public static /* synthetic */ Void b(th3 th3Var, UUID uuid, dt0 dt0Var, Context context) {
+        th3Var.getClass();
+        String uuid2 = uuid.toString();
+        aj3 r = th3Var.c.r(uuid2);
+        if (r == null || r.b.e()) {
+            throw new IllegalStateException("Calls to setForegroundAsync() must complete before a ListenableWorker signals completion of work by returning an instance of Result.");
+        }
+        th3Var.b.a(uuid2, dt0Var);
+        context.startService(a.e(context, hk3.a(r), dt0Var));
+        return null;
+    }
+
+    @Override // defpackage.ft0
+    public mc1 a(final Context context, final UUID uuid, final dt0 dt0Var) {
+        return tc1.f(this.a.c(), "setForegroundAsync", new lv0() { // from class: sh3
+            @Override // defpackage.lv0
+            public final Object invoke() {
+                return th3.b(th3.this, uuid, dt0Var, context);
+            }
+        });
     }
 }

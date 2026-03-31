@@ -1,63 +1,42 @@
 package defpackage;
 
-import androidx.work.b;
-import defpackage.z23;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface b43 {
-    int A();
+public interface b43 extends m32 {
 
-    void a(String str);
+    /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+    /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public static final a m = new a("DEFERRED", 0);
+        public static final a n = new a("IMMEDIATE", 1);
+        public static final a o = new a("EXCLUSIVE", 2);
+        private static final /* synthetic */ a[] p;
+        private static final /* synthetic */ ll0 q;
 
-    void b(String str);
+        static {
+            a[] d = d();
+            p = d;
+            q = ml0.a(d);
+        }
 
-    int c(String str, long j);
+        private a(String str, int i) {
+        }
 
-    List d(String str);
+        private static final /* synthetic */ a[] d() {
+            return new a[]{m, n, o};
+        }
 
-    vn0 e();
+        public static a valueOf(String str) {
+            return (a) Enum.valueOf(a.class, str);
+        }
 
-    List f(long j);
+        public static a[] values() {
+            return (a[]) p.clone();
+        }
+    }
 
-    List g(int i);
+    Object a(s80 s80Var);
 
-    void h(String str, int i);
-
-    int i(z23.c cVar, String str);
-
-    List j();
-
-    void k(String str, b bVar);
-
-    void l(String str, long j);
-
-    List m();
-
-    List n(String str);
-
-    List o();
-
-    vn0 p(List list);
-
-    z23.c q(String str);
-
-    a43 r(String str);
-
-    int s(String str);
-
-    void t(a43 a43Var);
-
-    int u(String str);
-
-    List v(String str);
-
-    int w(String str);
-
-    int x();
-
-    void y(String str, int i);
-
-    List z(int i);
+    Object d(a aVar, bw0 bw0Var, s80 s80Var);
 }

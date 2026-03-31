@@ -1,20 +1,42 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class v50 extends RuntimeException {
-    private final String m;
+public final class v50 {
+    private final String a;
+    private final String b;
 
-    public /* synthetic */ v50(String str, int i, sa0 sa0Var) {
-        this((i & 1) != 0 ? null : str);
+    public v50(String str, String str2) {
+        k61.e(str, "countryISO");
+        k61.e(str2, "city");
+        this.a = str;
+        this.b = str2;
     }
 
-    @Override // java.lang.Throwable
-    public String getMessage() {
-        return this.m;
+    public final String a() {
+        return this.b;
     }
 
-    public v50(String str) {
-        this.m = str;
+    public final String b() {
+        return this.a;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof v50)) {
+            return false;
+        }
+        v50 v50Var = (v50) obj;
+        return k61.a(this.a, v50Var.a) && k61.a(this.b, v50Var.b);
+    }
+
+    public int hashCode() {
+        return (this.a.hashCode() * 31) + this.b.hashCode();
+    }
+
+    public String toString() {
+        return "ConfirmGeo(countryISO=" + this.a + ", city=" + this.b + ")";
     }
 }

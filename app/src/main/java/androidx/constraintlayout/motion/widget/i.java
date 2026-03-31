@@ -18,30 +18,33 @@ import android.view.animation.AnticipateInterpolator;
 import android.view.animation.BounceInterpolator;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.Interpolator;
+import android.view.animation.OvershootInterpolator;
 import androidx.constraintlayout.motion.widget.MotionLayout;
-import defpackage.e12;
-import defpackage.ia0;
-import defpackage.o22;
-import defpackage.uh2;
-import defpackage.vg0;
+import defpackage.aj0;
+import defpackage.gc0;
+import defpackage.oa2;
+import defpackage.tt2;
+import defpackage.yb2;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import net.metaquotes.channels.ChatMessage;
+import okio.internal.Buffer;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class i {
     private final MotionLayout a;
     private MotionEvent n;
-    private MotionLayout.f p;
-    private boolean q;
-    float r;
-    float s;
-    uh2 b = null;
+    private MotionLayout.g q;
+    private boolean r;
+    final l s;
+    float t;
+    float u;
+    tt2 b = null;
     b c = null;
     private boolean d = false;
     private ArrayList e = new ArrayList();
@@ -54,13 +57,14 @@ public class i {
     private int l = 400;
     private int m = 0;
     private boolean o = false;
+    private boolean p = false;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Interpolator {
-        final /* synthetic */ vg0 a;
+        final /* synthetic */ aj0 a;
 
-        a(vg0 vg0Var) {
-            this.a = vg0Var;
+        a(aj0 aj0Var) {
+            this.a = aj0Var;
         }
 
         @Override // android.animation.TimeInterpolator
@@ -71,14 +75,15 @@ public class i {
 
     i(Context context, MotionLayout motionLayout, int i) {
         this.a = motionLayout;
-        C(context, i);
+        this.s = new l(motionLayout);
+        K(context, i);
         SparseArray sparseArray = this.h;
-        int i2 = e12.a;
+        int i2 = oa2.a;
         sparseArray.put(i2, new androidx.constraintlayout.widget.c());
         this.i.put("motion_base", Integer.valueOf(i2));
     }
 
-    private boolean A(int i) {
+    private boolean I(int i) {
         int i2 = this.j.get(i);
         int size = this.j.size();
         while (i2 > 0) {
@@ -95,12 +100,12 @@ public class i {
         return false;
     }
 
-    private boolean B() {
-        return this.p != null;
+    private boolean J() {
+        return this.q != null;
     }
 
-    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    private void C(Context context, int i) {
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    private void K(Context context, int i) {
         XmlResourceParser xml = context.getResources().getXml(i);
         try {
             b bVar = null;
@@ -115,18 +120,36 @@ public class i {
                     switch (name.hashCode()) {
                         case -1349929691:
                             if (name.equals("ConstraintSet")) {
-                                D(context, xml);
+                                L(context, xml);
+                                break;
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
                         case -1239391468:
                             if (name.equals("KeyFrameSet")) {
-                                bVar.k.add(new d(context, xml));
+                                c cVar = new c(context, xml);
+                                if (bVar != null) {
+                                    bVar.k.add(cVar);
+                                    break;
+                                } else {
+                                    break;
+                                }
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
+                        case -687739768:
+                            if (!name.equals("Include")) {
+                                break;
+                            }
+                            N(context, xml);
                             break;
+                        case 61998586:
+                            if (name.equals("ViewTransition")) {
+                                this.s.a(new k(context, xml));
+                                break;
+                            } else {
+                                break;
+                            }
                         case 269306229:
                             if (name.equals("Transition")) {
                                 ArrayList arrayList = this.e;
@@ -135,7 +158,7 @@ public class i {
                                 if (this.c == null && !bVar.b) {
                                     this.c = bVar;
                                     if (bVar.l != null) {
-                                        this.c.l.p(this.q);
+                                        this.c.l.w(this.r);
                                     }
                                 }
                                 if (bVar.b) {
@@ -149,43 +172,50 @@ public class i {
                                 } else {
                                     break;
                                 }
-                            }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
-                        case 312750793:
-                            if (name.equals("OnClick")) {
-                                bVar.t(context, xml);
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
+                        case 312750793:
+                            if (name.equals("OnClick") && bVar != null) {
+                                bVar.u(context, xml);
+                                break;
+                            }
                             break;
                         case 327855227:
                             if (name.equals("OnSwipe")) {
                                 if (bVar == null) {
                                     Log.v("MotionScene", " OnSwipe (" + context.getResources().getResourceEntryName(i) + ".xml:" + xml.getLineNumber() + ")");
                                 }
-                                bVar.l = new l(context, this.a, xml);
+                                if (bVar != null) {
+                                    bVar.l = new j(context, this.a, xml);
+                                    break;
+                                } else {
+                                    break;
+                                }
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
                         case 793277014:
                             if (name.equals("MotionScene")) {
-                                E(context, xml);
+                                O(context, xml);
+                                break;
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
                         case 1382829617:
                             if (name.equals("StateSet")) {
-                                this.b = new uh2(context, xml);
+                                this.b = new tt2(context, xml);
+                                break;
+                            } else {
                                 break;
                             }
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
-                        default:
-                            Log.v("MotionScene", "WARNING UNKNOWN ATTRIBUTE " + name);
-                            break;
+                        case 1942574248:
+                            if (name.equals("include")) {
+                                N(context, xml);
+                                break;
+                            } else {
+                                break;
+                            }
                     }
                 }
             }
@@ -196,68 +226,192 @@ public class i {
         }
     }
 
-    private void D(Context context, XmlPullParser xmlPullParser) {
-        androidx.constraintlayout.widget.c cVar = new androidx.constraintlayout.widget.c();
-        cVar.B(false);
-        int attributeCount = xmlPullParser.getAttributeCount();
-        int i = -1;
-        int i2 = -1;
-        for (int i3 = 0; i3 < attributeCount; i3++) {
-            String attributeName = xmlPullParser.getAttributeName(i3);
-            String attributeValue = xmlPullParser.getAttributeValue(i3);
-            if (this.k) {
-                System.out.println("id string = " + attributeValue);
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Code restructure failed: missing block: B:23:0x0053, code lost:
+    
+        if (r8.equals("deriveConstraintsFrom") == false) goto L10;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    private int L(android.content.Context r14, org.xmlpull.v1.XmlPullParser r15) {
+        /*
+            r13 = this;
+            androidx.constraintlayout.widget.c r0 = new androidx.constraintlayout.widget.c
+            r0.<init>()
+            r1 = 0
+            r0.Q(r1)
+            int r2 = r15.getAttributeCount()
+            r3 = -1
+            r4 = r1
+            r5 = r3
+            r6 = r5
+        L11:
+            r7 = 1
+            if (r4 >= r2) goto L8a
+            java.lang.String r8 = r15.getAttributeName(r4)
+            java.lang.String r9 = r15.getAttributeValue(r4)
+            boolean r10 = r13.k
+            if (r10 == 0) goto L36
+            java.io.PrintStream r10 = java.lang.System.out
+            java.lang.StringBuilder r11 = new java.lang.StringBuilder
+            r11.<init>()
+            java.lang.String r12 = "id string = "
+            r11.append(r12)
+            r11.append(r9)
+            java.lang.String r11 = r11.toString()
+            r10.println(r11)
+        L36:
+            r8.getClass()
+            int r10 = r8.hashCode()
+            switch(r10) {
+                case -1995929160: goto L56;
+                case -1496482599: goto L4d;
+                case 3355: goto L42;
+                default: goto L40;
             }
-            attributeName.getClass();
-            if (attributeName.equals("deriveConstraintsFrom")) {
-                i2 = o(context, attributeValue);
-            } else if (attributeName.equals("id")) {
-                i = o(context, attributeValue);
-                this.i.put(P(attributeValue), Integer.valueOf(i));
+        L40:
+            r7 = r3
+            goto L60
+        L42:
+            java.lang.String r7 = "id"
+            boolean r7 = r8.equals(r7)
+            if (r7 != 0) goto L4b
+            goto L40
+        L4b:
+            r7 = 2
+            goto L60
+        L4d:
+            java.lang.String r10 = "deriveConstraintsFrom"
+            boolean r8 = r8.equals(r10)
+            if (r8 != 0) goto L60
+            goto L40
+        L56:
+            java.lang.String r7 = "ConstraintRotate"
+            boolean r7 = r8.equals(r7)
+            if (r7 != 0) goto L5f
+            goto L40
+        L5f:
+            r7 = r1
+        L60:
+            switch(r7) {
+                case 0: goto L81;
+                case 1: goto L7c;
+                case 2: goto L64;
+                default: goto L63;
             }
-        }
-        if (i != -1) {
-            if (this.a.i0 != 0) {
-                cVar.C(true);
+        L63:
+            goto L87
+        L64:
+            int r5 = r13.r(r14, r9)
+            java.util.HashMap r7 = r13.i
+            java.lang.String r8 = a0(r9)
+            java.lang.Integer r9 = java.lang.Integer.valueOf(r5)
+            r7.put(r8, r9)
+            java.lang.String r7 = defpackage.gc0.c(r14, r5)
+            r0.b = r7
+            goto L87
+        L7c:
+            int r6 = r13.r(r14, r9)
+            goto L87
+        L81:
+            int r7 = java.lang.Integer.parseInt(r9)
+            r0.d = r7
+        L87:
+            int r4 = r4 + 1
+            goto L11
+        L8a:
+            if (r5 == r3) goto La4
+            androidx.constraintlayout.motion.widget.MotionLayout r1 = r13.a
+            int r1 = r1.k0
+            if (r1 == 0) goto L95
+            r0.R(r7)
+        L95:
+            r0.D(r14, r15)
+            if (r6 == r3) goto L9f
+            android.util.SparseIntArray r14 = r13.j
+            r14.put(r5, r6)
+        L9f:
+            android.util.SparseArray r14 = r13.h
+            r14.put(r5, r0)
+        La4:
+            return r5
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.motion.widget.i.L(android.content.Context, org.xmlpull.v1.XmlPullParser):int");
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public int M(Context context, int i) {
+        XmlResourceParser xml = context.getResources().getXml(i);
+        try {
+            for (int eventType = xml.getEventType(); eventType != 1; eventType = xml.next()) {
+                String name = xml.getName();
+                if (2 == eventType && "ConstraintSet".equals(name)) {
+                    return L(context, xml);
+                }
             }
-            cVar.w(context, xmlPullParser);
-            if (i2 != -1) {
-                this.j.put(i, i2);
-            }
-            this.h.put(i, cVar);
+            return -1;
+        } catch (IOException e) {
+            e.printStackTrace();
+            return -1;
+        } catch (XmlPullParserException e2) {
+            e2.printStackTrace();
+            return -1;
         }
     }
 
-    private void E(Context context, XmlPullParser xmlPullParser) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), o22.n5);
+    private void N(Context context, XmlPullParser xmlPullParser) {
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.cb);
         int indexCount = obtainStyledAttributes.getIndexCount();
         for (int i = 0; i < indexCount; i++) {
             int index = obtainStyledAttributes.getIndex(i);
-            if (index == o22.o5) {
-                this.l = obtainStyledAttributes.getInt(index, this.l);
-            } else if (index == o22.p5) {
+            if (index == yb2.db) {
+                M(context, obtainStyledAttributes.getResourceId(index, -1));
+            }
+        }
+        obtainStyledAttributes.recycle();
+    }
+
+    private void O(Context context, XmlPullParser xmlPullParser) {
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.f9);
+        int indexCount = obtainStyledAttributes.getIndexCount();
+        for (int i = 0; i < indexCount; i++) {
+            int index = obtainStyledAttributes.getIndex(i);
+            if (index == yb2.g9) {
+                int i2 = obtainStyledAttributes.getInt(index, this.l);
+                this.l = i2;
+                if (i2 < 8) {
+                    this.l = 8;
+                }
+            } else if (index == yb2.h9) {
                 this.m = obtainStyledAttributes.getInteger(index, 0);
             }
         }
         obtainStyledAttributes.recycle();
     }
 
-    private void I(int i) {
+    private void S(int i, MotionLayout motionLayout) {
+        androidx.constraintlayout.widget.c cVar = (androidx.constraintlayout.widget.c) this.h.get(i);
+        cVar.c = cVar.b;
         int i2 = this.j.get(i);
         if (i2 > 0) {
-            I(this.j.get(i));
-            androidx.constraintlayout.widget.c cVar = (androidx.constraintlayout.widget.c) this.h.get(i);
+            S(i2, motionLayout);
             androidx.constraintlayout.widget.c cVar2 = (androidx.constraintlayout.widget.c) this.h.get(i2);
-            if (cVar2 != null) {
-                cVar.A(cVar2);
-                this.j.put(i, -1);
-            } else {
-                Log.e("MotionScene", "ERROR! invalid deriveConstraintsFrom: @id/" + ia0.b(this.a.getContext(), i2));
+            if (cVar2 == null) {
+                Log.e("MotionScene", "ERROR! invalid deriveConstraintsFrom: @id/" + gc0.c(this.a.getContext(), i2));
+                return;
             }
+            cVar.c += "/" + cVar2.c;
+            cVar.L(cVar2);
+        } else {
+            cVar.c += "  layout";
+            cVar.K(motionLayout);
         }
+        cVar.h(cVar);
     }
 
-    public static String P(String str) {
+    public static String a0(String str) {
         if (str == null) {
             return "";
         }
@@ -265,7 +419,7 @@ public class i {
         return indexOf < 0 ? str : str.substring(indexOf + 1);
     }
 
-    private int o(Context context, String str) {
+    private int r(Context context, String str) {
         int i;
         if (str.contains("/")) {
             i = context.getResources().getIdentifier(str.substring(str.indexOf(47) + 1), "id", context.getPackageName());
@@ -284,110 +438,196 @@ public class i {
         return i;
     }
 
-    private int v(int i) {
+    private int y(int i) {
         int c;
-        uh2 uh2Var = this.b;
-        return (uh2Var == null || (c = uh2Var.c(i, -1, -1)) == -1) ? i : c;
+        tt2 tt2Var = this.b;
+        return (tt2Var == null || (c = tt2Var.c(i, -1, -1)) == -1) ? i : c;
     }
 
-    void F(float f, float f2) {
+    float A() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0.0f;
+        }
+        return this.c.l.l();
+    }
+
+    float B() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0.0f;
+        }
+        return this.c.l.m();
+    }
+
+    float C() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0.0f;
+        }
+        return this.c.l.n();
+    }
+
+    float D() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0.0f;
+        }
+        return this.c.l.o();
+    }
+
+    public float E() {
+        b bVar = this.c;
+        if (bVar != null) {
+            return bVar.i;
+        }
+        return 0.0f;
+    }
+
+    int F() {
+        b bVar = this.c;
+        if (bVar == null) {
+            return -1;
+        }
+        return bVar.d;
+    }
+
+    public b G(int i) {
+        ArrayList arrayList = this.e;
+        int size = arrayList.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            b bVar = (b) obj;
+            if (bVar.a == i) {
+                return bVar;
+            }
+        }
+        return null;
+    }
+
+    public List H(int i) {
+        int y = y(i);
+        ArrayList arrayList = new ArrayList();
+        ArrayList arrayList2 = this.e;
+        int size = arrayList2.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList2.get(i2);
+            i2++;
+            b bVar = (b) obj;
+            if (bVar.d == y || bVar.c == y) {
+                arrayList.add(bVar);
+            }
+        }
+        return arrayList;
+    }
+
+    void P(float f, float f2) {
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return;
         }
-        this.c.l.m(f, f2);
+        this.c.l.t(f, f2);
     }
 
-    void G(float f, float f2) {
+    void Q(float f, float f2) {
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return;
         }
-        this.c.l.n(f, f2);
+        this.c.l.u(f, f2);
     }
 
-    void H(MotionEvent motionEvent, int i, MotionLayout motionLayout) {
-        MotionLayout.f fVar;
+    void R(MotionEvent motionEvent, int i, MotionLayout motionLayout) {
+        MotionLayout.g gVar;
         MotionEvent motionEvent2;
         RectF rectF = new RectF();
-        if (this.p == null) {
-            this.p = this.a.j0();
+        if (this.q == null) {
+            this.q = this.a.w0();
         }
-        this.p.b(motionEvent);
+        this.q.b(motionEvent);
         if (i != -1) {
             int action = motionEvent.getAction();
             boolean z = false;
             if (action == 0) {
-                this.r = motionEvent.getRawX();
-                this.s = motionEvent.getRawY();
+                this.t = motionEvent.getRawX();
+                this.u = motionEvent.getRawY();
                 this.n = motionEvent;
+                this.o = false;
                 if (this.c.l != null) {
-                    RectF e = this.c.l.e(this.a, rectF);
-                    if (e != null && !e.contains(this.n.getX(), this.n.getY())) {
+                    RectF f = this.c.l.f(this.a, rectF);
+                    if (f != null && !f.contains(this.n.getX(), this.n.getY())) {
                         this.n = null;
+                        this.o = true;
                         return;
                     }
-                    RectF j = this.c.l.j(this.a, rectF);
-                    if (j == null || j.contains(this.n.getX(), this.n.getY())) {
-                        this.o = false;
+                    RectF p = this.c.l.p(this.a, rectF);
+                    if (p == null || p.contains(this.n.getX(), this.n.getY())) {
+                        this.p = false;
                     } else {
-                        this.o = true;
+                        this.p = true;
                     }
-                    this.c.l.o(this.r, this.s);
+                    this.c.l.v(this.t, this.u);
                     return;
                 }
                 return;
             }
-            if (action == 2) {
-                float rawY = motionEvent.getRawY() - this.s;
-                float rawX = motionEvent.getRawX() - this.r;
+            if (action == 2 && !this.o) {
+                float rawY = motionEvent.getRawY() - this.u;
+                float rawX = motionEvent.getRawX() - this.t;
                 if ((rawX == 0.0d && rawY == 0.0d) || (motionEvent2 = this.n) == null) {
                     return;
                 }
-                b g = g(i, rawX, rawY, motionEvent2);
-                if (g != null) {
-                    motionLayout.setTransition(g);
-                    RectF j2 = this.c.l.j(this.a, rectF);
-                    if (j2 != null && !j2.contains(this.n.getX(), this.n.getY())) {
+                b i2 = i(i, rawX, rawY, motionEvent2);
+                if (i2 != null) {
+                    motionLayout.setTransition(i2);
+                    RectF p2 = this.c.l.p(this.a, rectF);
+                    if (p2 != null && !p2.contains(this.n.getX(), this.n.getY())) {
                         z = true;
                     }
-                    this.o = z;
-                    this.c.l.q(this.r, this.s);
+                    this.p = z;
+                    this.c.l.y(this.t, this.u);
                 }
             }
         }
-        b bVar = this.c;
-        if (bVar != null && bVar.l != null && !this.o) {
-            this.c.l.l(motionEvent, this.p, i, this);
-        }
-        this.r = motionEvent.getRawX();
-        this.s = motionEvent.getRawY();
-        if (motionEvent.getAction() != 1 || (fVar = this.p) == null) {
+        if (this.o) {
             return;
         }
-        fVar.a();
-        this.p = null;
-        int i2 = motionLayout.N;
-        if (i2 != -1) {
-            f(motionLayout, i2);
+        b bVar = this.c;
+        if (bVar != null && bVar.l != null && !this.p) {
+            this.c.l.r(motionEvent, this.q, i, this);
+        }
+        this.t = motionEvent.getRawX();
+        this.u = motionEvent.getRawY();
+        if (motionEvent.getAction() != 1 || (gVar = this.q) == null) {
+            return;
+        }
+        gVar.a();
+        this.q = null;
+        int i3 = motionLayout.P;
+        if (i3 != -1) {
+            h(motionLayout, i3);
         }
     }
 
-    void J(MotionLayout motionLayout) {
+    void T(MotionLayout motionLayout) {
         for (int i = 0; i < this.h.size(); i++) {
             int keyAt = this.h.keyAt(i);
-            if (A(keyAt)) {
+            if (I(keyAt)) {
                 Log.e("MotionScene", "Cannot be derived from yourself");
                 return;
             }
-            I(keyAt);
-        }
-        for (int i2 = 0; i2 < this.h.size(); i2++) {
-            ((androidx.constraintlayout.widget.c) this.h.valueAt(i2)).z(motionLayout);
+            S(keyAt, motionLayout);
         }
     }
 
-    public void K(int i) {
+    public void U(int i, androidx.constraintlayout.widget.c cVar) {
+        this.h.put(i, cVar);
+    }
+
+    public void V(int i) {
         b bVar = this.c;
         if (bVar != null) {
             bVar.E(i);
@@ -396,13 +636,13 @@ public class i {
         }
     }
 
-    public void L(boolean z) {
-        this.q = z;
+    public void W(boolean z) {
+        this.r = z;
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return;
         }
-        this.c.l.p(this.q);
+        this.c.l.w(this.r);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:7:0x0013, code lost:
@@ -413,10 +653,10 @@ public class i {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    void M(int r10, int r11) {
+    void X(int r10, int r11) {
         /*
             r9 = this;
-            uh2 r0 = r9.b
+            tt2 r0 = r9.b
             r1 = -1
             if (r0 == 0) goto L18
             int r0 = r0.c(r10, r1, r1)
@@ -425,7 +665,7 @@ public class i {
         Lc:
             r0 = r10
         Ld:
-            uh2 r2 = r9.b
+            tt2 r2 = r9.b
             int r2 = r2.c(r11, r1, r1)
             if (r2 == r1) goto L16
             goto L1a
@@ -436,80 +676,89 @@ public class i {
             r0 = r10
             goto L16
         L1a:
+            androidx.constraintlayout.motion.widget.i$b r3 = r9.c
+            if (r3 == 0) goto L2d
+            int r3 = androidx.constraintlayout.motion.widget.i.b.a(r3)
+            if (r3 != r11) goto L2d
+            androidx.constraintlayout.motion.widget.i$b r3 = r9.c
+            int r3 = androidx.constraintlayout.motion.widget.i.b.c(r3)
+            if (r3 != r10) goto L2d
+            goto L6c
+        L2d:
             java.util.ArrayList r3 = r9.e
             int r4 = r3.size()
             r5 = 0
-            r6 = 0
-        L22:
-            if (r6 >= r4) goto L5a
+            r6 = r5
+        L35:
+            if (r6 >= r4) goto L6d
             java.lang.Object r7 = r3.get(r6)
             int r6 = r6 + 1
             androidx.constraintlayout.motion.widget.i$b r7 = (androidx.constraintlayout.motion.widget.i.b) r7
             int r8 = androidx.constraintlayout.motion.widget.i.b.a(r7)
-            if (r8 != r2) goto L38
+            if (r8 != r2) goto L4b
             int r8 = androidx.constraintlayout.motion.widget.i.b.c(r7)
-            if (r8 == r0) goto L44
-        L38:
+            if (r8 == r0) goto L57
+        L4b:
             int r8 = androidx.constraintlayout.motion.widget.i.b.a(r7)
-            if (r8 != r11) goto L22
+            if (r8 != r11) goto L35
             int r8 = androidx.constraintlayout.motion.widget.i.b.c(r7)
-            if (r8 != r10) goto L22
-        L44:
+            if (r8 != r10) goto L35
+        L57:
             r9.c = r7
-            if (r7 == 0) goto L59
-            androidx.constraintlayout.motion.widget.l r10 = androidx.constraintlayout.motion.widget.i.b.m(r7)
-            if (r10 == 0) goto L59
+            if (r7 == 0) goto L6c
+            androidx.constraintlayout.motion.widget.j r10 = androidx.constraintlayout.motion.widget.i.b.l(r7)
+            if (r10 == 0) goto L6c
             androidx.constraintlayout.motion.widget.i$b r10 = r9.c
-            androidx.constraintlayout.motion.widget.l r10 = androidx.constraintlayout.motion.widget.i.b.m(r10)
-            boolean r11 = r9.q
-            r10.p(r11)
-        L59:
+            androidx.constraintlayout.motion.widget.j r10 = androidx.constraintlayout.motion.widget.i.b.l(r10)
+            boolean r11 = r9.r
+            r10.w(r11)
+        L6c:
             return
-        L5a:
+        L6d:
             androidx.constraintlayout.motion.widget.i$b r10 = r9.f
             java.util.ArrayList r3 = r9.g
             int r4 = r3.size()
-        L62:
-            if (r5 >= r4) goto L74
+        L75:
+            if (r5 >= r4) goto L87
             java.lang.Object r6 = r3.get(r5)
             int r5 = r5 + 1
             androidx.constraintlayout.motion.widget.i$b r6 = (androidx.constraintlayout.motion.widget.i.b) r6
             int r7 = androidx.constraintlayout.motion.widget.i.b.a(r6)
-            if (r7 != r11) goto L62
+            if (r7 != r11) goto L75
             r10 = r6
-            goto L62
-        L74:
+            goto L75
+        L87:
             androidx.constraintlayout.motion.widget.i$b r11 = new androidx.constraintlayout.motion.widget.i$b
             r11.<init>(r9, r10)
             androidx.constraintlayout.motion.widget.i.b.d(r11, r0)
             androidx.constraintlayout.motion.widget.i.b.b(r11, r2)
-            if (r0 == r1) goto L86
+            if (r0 == r1) goto L99
             java.util.ArrayList r10 = r9.e
             r10.add(r11)
-        L86:
+        L99:
             r9.c = r11
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.motion.widget.i.M(int, int):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.motion.widget.i.X(int, int):void");
     }
 
-    public void N(b bVar) {
+    public void Y(b bVar) {
         this.c = bVar;
         if (bVar == null || bVar.l == null) {
             return;
         }
-        this.c.l.p(this.q);
+        this.c.l.w(this.r);
     }
 
-    void O() {
+    void Z() {
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return;
         }
-        this.c.l.r();
+        this.c.l.z();
     }
 
-    boolean Q() {
+    boolean b0() {
         ArrayList arrayList = this.e;
         int size = arrayList.size();
         int i = 0;
@@ -524,7 +773,7 @@ public class i {
         return (bVar == null || bVar.l == null) ? false : true;
     }
 
-    public void e(MotionLayout motionLayout, int i) {
+    public void f(MotionLayout motionLayout, int i) {
         ArrayList arrayList = this.e;
         int size = arrayList.size();
         int i2 = 0;
@@ -599,8 +848,13 @@ public class i {
         }
     }
 
-    boolean f(MotionLayout motionLayout, int i) {
-        if (B() || this.d) {
+    public boolean g(int i, g gVar) {
+        return this.s.d(i, gVar);
+    }
+
+    boolean h(MotionLayout motionLayout, int i) {
+        b bVar;
+        if (J() || this.d) {
             return false;
         }
         ArrayList arrayList = this.e;
@@ -609,39 +863,41 @@ public class i {
         while (i2 < size) {
             Object obj = arrayList.get(i2);
             i2++;
-            b bVar = (b) obj;
-            if (bVar.n != 0) {
-                if (i == bVar.d && (bVar.n == 4 || bVar.n == 2)) {
-                    MotionLayout.j jVar = MotionLayout.j.FINISHED;
-                    motionLayout.setState(jVar);
-                    motionLayout.setTransition(bVar);
-                    if (bVar.n == 4) {
-                        motionLayout.s0();
-                        motionLayout.setState(MotionLayout.j.SETUP);
-                        motionLayout.setState(MotionLayout.j.MOVING);
+            b bVar2 = (b) obj;
+            if (bVar2.n != 0 && ((bVar = this.c) != bVar2 || !bVar.D(2))) {
+                if (i == bVar2.d && (bVar2.n == 4 || bVar2.n == 2)) {
+                    MotionLayout.k kVar = MotionLayout.k.FINISHED;
+                    motionLayout.setState(kVar);
+                    motionLayout.setTransition(bVar2);
+                    if (bVar2.n == 4) {
+                        motionLayout.G0();
+                        motionLayout.setState(MotionLayout.k.SETUP);
+                        motionLayout.setState(MotionLayout.k.MOVING);
                     } else {
                         motionLayout.setProgress(1.0f);
-                        motionLayout.Z(true);
-                        motionLayout.setState(MotionLayout.j.SETUP);
-                        motionLayout.setState(MotionLayout.j.MOVING);
-                        motionLayout.setState(jVar);
+                        motionLayout.k0(true);
+                        motionLayout.setState(MotionLayout.k.SETUP);
+                        motionLayout.setState(MotionLayout.k.MOVING);
+                        motionLayout.setState(kVar);
+                        motionLayout.x0();
                     }
                     return true;
                 }
-                if (i == bVar.c && (bVar.n == 3 || bVar.n == 1)) {
-                    MotionLayout.j jVar2 = MotionLayout.j.FINISHED;
-                    motionLayout.setState(jVar2);
-                    motionLayout.setTransition(bVar);
-                    if (bVar.n == 3) {
-                        motionLayout.t0();
-                        motionLayout.setState(MotionLayout.j.SETUP);
-                        motionLayout.setState(MotionLayout.j.MOVING);
+                if (i == bVar2.c && (bVar2.n == 3 || bVar2.n == 1)) {
+                    MotionLayout.k kVar2 = MotionLayout.k.FINISHED;
+                    motionLayout.setState(kVar2);
+                    motionLayout.setTransition(bVar2);
+                    if (bVar2.n == 3) {
+                        motionLayout.I0();
+                        motionLayout.setState(MotionLayout.k.SETUP);
+                        motionLayout.setState(MotionLayout.k.MOVING);
                     } else {
                         motionLayout.setProgress(0.0f);
-                        motionLayout.Z(true);
-                        motionLayout.setState(MotionLayout.j.SETUP);
-                        motionLayout.setState(MotionLayout.j.MOVING);
-                        motionLayout.setState(jVar2);
+                        motionLayout.k0(true);
+                        motionLayout.setState(MotionLayout.k.SETUP);
+                        motionLayout.setState(MotionLayout.k.MOVING);
+                        motionLayout.setState(kVar2);
+                        motionLayout.x0();
                     }
                     return true;
                 }
@@ -650,25 +906,29 @@ public class i {
         return false;
     }
 
-    public b g(int i, float f, float f2, MotionEvent motionEvent) {
+    public b i(int i, float f, float f2, MotionEvent motionEvent) {
         if (i == -1) {
             return this.c;
         }
-        List<b> z = z(i);
+        List<b> H = H(i);
         RectF rectF = new RectF();
         float f3 = 0.0f;
         b bVar = null;
-        for (b bVar2 : z) {
+        for (b bVar2 : H) {
             if (!bVar2.o && bVar2.l != null) {
-                bVar2.l.p(this.q);
-                RectF j = bVar2.l.j(this.a, rectF);
-                if (j == null || motionEvent == null || j.contains(motionEvent.getX(), motionEvent.getY())) {
-                    RectF j2 = bVar2.l.j(this.a, rectF);
-                    if (j2 == null || motionEvent == null || j2.contains(motionEvent.getX(), motionEvent.getY())) {
-                        float a2 = bVar2.l.a(f, f2) * (bVar2.c == i ? -1.0f : 1.1f);
-                        if (a2 > f3) {
+                bVar2.l.w(this.r);
+                RectF p = bVar2.l.p(this.a, rectF);
+                if (p == null || motionEvent == null || p.contains(motionEvent.getX(), motionEvent.getY())) {
+                    RectF f4 = bVar2.l.f(this.a, rectF);
+                    if (f4 == null || motionEvent == null || f4.contains(motionEvent.getX(), motionEvent.getY())) {
+                        float a2 = bVar2.l.a(f, f2);
+                        if (bVar2.l.l && motionEvent != null) {
+                            a2 = ((float) (Math.atan2(f2 + r10, f + r9) - Math.atan2(motionEvent.getX() - bVar2.l.i, motionEvent.getY() - bVar2.l.j))) * 10.0f;
+                        }
+                        float f5 = a2 * (bVar2.c == i ? -1.0f : 1.1f);
+                        if (f5 > f3) {
                             bVar = bVar2;
-                            f3 = a2;
+                            f3 = f5;
                         }
                     }
                 }
@@ -677,7 +937,7 @@ public class i {
         return bVar;
     }
 
-    public int h() {
+    public int j() {
         b bVar = this.c;
         if (bVar != null) {
             return bVar.p;
@@ -685,29 +945,37 @@ public class i {
         return -1;
     }
 
-    androidx.constraintlayout.widget.c i(int i) {
-        return j(i, -1, -1);
+    int k() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0;
+        }
+        return this.c.l.d();
     }
 
-    androidx.constraintlayout.widget.c j(int i, int i2, int i3) {
+    androidx.constraintlayout.widget.c l(int i) {
+        return m(i, -1, -1);
+    }
+
+    androidx.constraintlayout.widget.c m(int i, int i2, int i3) {
         int c;
         if (this.k) {
             System.out.println("id " + i);
             System.out.println("size " + this.h.size());
         }
-        uh2 uh2Var = this.b;
-        if (uh2Var != null && (c = uh2Var.c(i, i2, i3)) != -1) {
+        tt2 tt2Var = this.b;
+        if (tt2Var != null && (c = tt2Var.c(i, i2, i3)) != -1) {
             i = c;
         }
         if (this.h.get(i) != null) {
             return (androidx.constraintlayout.widget.c) this.h.get(i);
         }
-        Log.e("MotionScene", "Warning could not find ConstraintSet id/" + ia0.b(this.a.getContext(), i) + " In MotionScene");
+        Log.e("MotionScene", "Warning could not find ConstraintSet id/" + gc0.c(this.a.getContext(), i) + " In MotionScene");
         SparseArray sparseArray = this.h;
         return (androidx.constraintlayout.widget.c) sparseArray.get(sparseArray.keyAt(0));
     }
 
-    public int[] k() {
+    public int[] n() {
         int size = this.h.size();
         int[] iArr = new int[size];
         for (int i = 0; i < size; i++) {
@@ -716,16 +984,16 @@ public class i {
         return iArr;
     }
 
-    public ArrayList l() {
+    public ArrayList o() {
         return this.e;
     }
 
-    public int m() {
+    public int p() {
         b bVar = this.c;
         return bVar != null ? bVar.h : this.l;
     }
 
-    int n() {
+    int q() {
         b bVar = this.c;
         if (bVar == null) {
             return -1;
@@ -733,13 +1001,13 @@ public class i {
         return bVar.c;
     }
 
-    public Interpolator p() {
+    public Interpolator s() {
         int i = this.c.e;
         if (i == -2) {
             return AnimationUtils.loadInterpolator(this.a.getContext(), this.c.g);
         }
         if (i == -1) {
-            return new a(vg0.c(this.c.f));
+            return new a(aj0.c(this.c.f));
         }
         if (i == 0) {
             return new AccelerateDecelerateInterpolator();
@@ -751,15 +1019,18 @@ public class i {
             return new DecelerateInterpolator();
         }
         if (i == 4) {
-            return new AnticipateInterpolator();
+            return new BounceInterpolator();
         }
-        if (i != 5) {
+        if (i == 5) {
+            return new OvershootInterpolator();
+        }
+        if (i != 6) {
             return null;
         }
-        return new BounceInterpolator();
+        return new AnticipateInterpolator();
     }
 
-    public void q(g gVar) {
+    public void t(g gVar) {
         b bVar = this.c;
         int i = 0;
         if (bVar != null) {
@@ -768,7 +1039,7 @@ public class i {
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                ((d) obj).a(gVar);
+                ((c) obj).b(gVar);
             }
             return;
         }
@@ -779,20 +1050,12 @@ public class i {
             while (i < size2) {
                 Object obj2 = arrayList2.get(i);
                 i++;
-                ((d) obj2).a(gVar);
+                ((c) obj2).b(gVar);
             }
         }
     }
 
-    float r() {
-        b bVar = this.c;
-        if (bVar == null || bVar.l == null) {
-            return 0.0f;
-        }
-        return this.c.l.f();
-    }
-
-    float s() {
+    float u() {
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return 0.0f;
@@ -800,71 +1063,39 @@ public class i {
         return this.c.l.g();
     }
 
-    boolean t() {
-        b bVar = this.c;
-        if (bVar == null || bVar.l == null) {
-            return false;
-        }
-        return this.c.l.h();
-    }
-
-    float u(float f, float f2) {
+    float v() {
         b bVar = this.c;
         if (bVar == null || bVar.l == null) {
             return 0.0f;
         }
-        return this.c.l.i(f, f2);
+        return this.c.l.h();
     }
 
-    public float w() {
+    boolean w() {
         b bVar = this.c;
-        if (bVar != null) {
-            return bVar.i;
+        if (bVar == null || bVar.l == null) {
+            return false;
         }
-        return 0.0f;
+        return this.c.l.i();
     }
 
-    int x() {
+    float x(float f, float f2) {
         b bVar = this.c;
-        if (bVar == null) {
-            return -1;
+        if (bVar == null || bVar.l == null) {
+            return 0.0f;
         }
-        return bVar.d;
+        return this.c.l.j(f, f2);
     }
 
-    public b y(int i) {
-        ArrayList arrayList = this.e;
-        int size = arrayList.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList.get(i2);
-            i2++;
-            b bVar = (b) obj;
-            if (bVar.a == i) {
-                return bVar;
-            }
+    int z() {
+        b bVar = this.c;
+        if (bVar == null || bVar.l == null) {
+            return 0;
         }
-        return null;
+        return this.c.l.k();
     }
 
-    public List z(int i) {
-        int v = v(i);
-        ArrayList arrayList = new ArrayList();
-        ArrayList arrayList2 = this.e;
-        int size = arrayList2.size();
-        int i2 = 0;
-        while (i2 < size) {
-            Object obj = arrayList2.get(i2);
-            i2++;
-            b bVar = (b) obj;
-            if (bVar.d == v || bVar.c == v) {
-                arrayList.add(bVar);
-            }
-        }
-        return arrayList;
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b {
         private int a;
         private boolean b;
@@ -877,7 +1108,7 @@ public class i {
         private float i;
         private final i j;
         private ArrayList k;
-        private l l;
+        private j l;
         private ArrayList m;
         private int n;
         private boolean o;
@@ -885,8 +1116,8 @@ public class i {
         private int q;
         private int r;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        static class a implements View.OnClickListener {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static class a implements View.OnClickListener {
             private final b m;
             int n;
             int o;
@@ -895,13 +1126,13 @@ public class i {
                 this.n = -1;
                 this.o = 17;
                 this.m = bVar;
-                TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), o22.u5);
+                TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.m9);
                 int indexCount = obtainStyledAttributes.getIndexCount();
                 for (int i = 0; i < indexCount; i++) {
                     int index = obtainStyledAttributes.getIndex(i);
-                    if (index == o22.w5) {
+                    if (index == yb2.o9) {
                         this.n = obtainStyledAttributes.getResourceId(index, this.n);
-                    } else if (index == o22.v5) {
+                    } else if (index == yb2.n9) {
                         this.o = obtainStyledAttributes.getInt(index, this.o);
                     }
                 }
@@ -929,7 +1160,7 @@ public class i {
                 int i5 = this.o;
                 boolean z = false;
                 boolean z2 = ((i5 & 1) != 0 && i == i3) | ((i5 & 1) != 0 && i == i3) | ((i5 & ChatMessage.NOT_SENT) != 0 && i == i3) | ((i5 & 16) != 0 && i == i4);
-                if ((i5 & 4096) != 0 && i == i4) {
+                if ((i5 & Buffer.SEGMENTING_THRESHOLD) != 0 && i == i4) {
                     z = true;
                 }
                 if (z2 || z) {
@@ -945,9 +1176,9 @@ public class i {
                 int i = bVar2.c;
                 int i2 = this.m.d;
                 if (i2 == -1) {
-                    return motionLayout.N != i;
+                    return motionLayout.P != i;
                 }
-                int i3 = motionLayout.N;
+                int i3 = motionLayout.P;
                 return i3 == i2 || i3 == i;
             }
 
@@ -964,62 +1195,19 @@ public class i {
                 Log.e("MotionScene", " (*)  could not find id " + this.n);
             }
 
+            /* JADX WARN: Removed duplicated region for block: B:34:0x009f  */
+            /* JADX WARN: Removed duplicated region for block: B:56:? A[RETURN, SYNTHETIC] */
             @Override // android.view.View.OnClickListener
-            public void onClick(View view) {
-                MotionLayout motionLayout = this.m.j.a;
-                if (motionLayout.i0()) {
-                    if (this.m.d == -1) {
-                        int currentState = motionLayout.getCurrentState();
-                        if (currentState == -1) {
-                            motionLayout.u0(this.m.c);
-                            return;
-                        }
-                        b bVar = new b(this.m.j, this.m);
-                        bVar.d = currentState;
-                        bVar.c = this.m.c;
-                        motionLayout.setTransition(bVar);
-                        motionLayout.s0();
-                        return;
-                    }
-                    b bVar2 = this.m.j.c;
-                    int i = this.o;
-                    boolean z = false;
-                    boolean z2 = ((i & 1) == 0 && (i & ChatMessage.NOT_SENT) == 0) ? false : true;
-                    boolean z3 = ((i & 16) == 0 && (i & 4096) == 0) ? false : true;
-                    if (z2 && z3) {
-                        b bVar3 = this.m.j.c;
-                        b bVar4 = this.m;
-                        if (bVar3 != bVar4) {
-                            motionLayout.setTransition(bVar4);
-                        }
-                        if (motionLayout.getCurrentState() != motionLayout.getEndState() && motionLayout.getProgress() <= 0.5f) {
-                            z = z2;
-                            z3 = false;
-                        }
-                    } else {
-                        z = z2;
-                    }
-                    if (b(bVar2, motionLayout)) {
-                        if (z && (this.o & 1) != 0) {
-                            motionLayout.setTransition(this.m);
-                            motionLayout.s0();
-                            return;
-                        }
-                        if (z3 && (this.o & 16) != 0) {
-                            motionLayout.setTransition(this.m);
-                            motionLayout.t0();
-                        } else if (z && (this.o & ChatMessage.NOT_SENT) != 0) {
-                            motionLayout.setTransition(this.m);
-                            motionLayout.setProgress(1.0f);
-                        } else {
-                            if (!z3 || (this.o & 4096) == 0) {
-                                return;
-                            }
-                            motionLayout.setTransition(this.m);
-                            motionLayout.setProgress(0.0f);
-                        }
-                    }
-                }
+            /*
+                Code decompiled incorrectly, please refer to instructions dump.
+                To view partially-correct code enable 'Show inconsistent code' option in preferences
+            */
+            public void onClick(android.view.View r8) {
+                /*
+                    Method dump skipped, instructions count: 229
+                    To view this dump change 'Code comments level' option to 'DEBUG'
+                */
+                throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.motion.widget.i.b.a.onClick(android.view.View):void");
             }
         }
 
@@ -1042,6 +1230,7 @@ public class i {
             this.q = 0;
             this.r = 0;
             this.j = iVar;
+            this.h = iVar.l;
             if (bVar != null) {
                 this.p = bVar.p;
                 this.e = bVar.e;
@@ -1058,21 +1247,27 @@ public class i {
             int indexCount = typedArray.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = typedArray.getIndex(i);
-                if (index == o22.t6) {
-                    this.c = typedArray.getResourceId(index, this.c);
-                    if ("layout".equals(context.getResources().getResourceTypeName(this.c))) {
+                if (index == yb2.ua) {
+                    this.c = typedArray.getResourceId(index, -1);
+                    String resourceTypeName = context.getResources().getResourceTypeName(this.c);
+                    if ("layout".equals(resourceTypeName)) {
                         androidx.constraintlayout.widget.c cVar = new androidx.constraintlayout.widget.c();
-                        cVar.v(context, this.c);
+                        cVar.C(context, this.c);
                         iVar.h.append(this.c, cVar);
+                    } else if ("xml".equals(resourceTypeName)) {
+                        this.c = iVar.M(context, this.c);
                     }
-                } else if (index == o22.u6) {
+                } else if (index == yb2.va) {
                     this.d = typedArray.getResourceId(index, this.d);
-                    if ("layout".equals(context.getResources().getResourceTypeName(this.d))) {
+                    String resourceTypeName2 = context.getResources().getResourceTypeName(this.d);
+                    if ("layout".equals(resourceTypeName2)) {
                         androidx.constraintlayout.widget.c cVar2 = new androidx.constraintlayout.widget.c();
-                        cVar2.v(context, this.d);
+                        cVar2.C(context, this.d);
                         iVar.h.append(this.d, cVar2);
+                    } else if ("xml".equals(resourceTypeName2)) {
+                        this.d = iVar.M(context, this.d);
                     }
-                } else if (index == o22.x6) {
+                } else if (index == yb2.ya) {
                     int i2 = typedArray.peekValue(index).type;
                     if (i2 == 1) {
                         int resourceId = typedArray.getResourceId(index, -1);
@@ -1083,30 +1278,36 @@ public class i {
                     } else if (i2 == 3) {
                         String string = typedArray.getString(index);
                         this.f = string;
-                        if (string.indexOf("/") > 0) {
-                            this.g = typedArray.getResourceId(index, -1);
-                            this.e = -2;
-                        } else {
-                            this.e = -1;
+                        if (string != null) {
+                            if (string.indexOf("/") > 0) {
+                                this.g = typedArray.getResourceId(index, -1);
+                                this.e = -2;
+                            } else {
+                                this.e = -1;
+                            }
                         }
                     } else {
                         this.e = typedArray.getInteger(index, this.e);
                     }
-                } else if (index == o22.v6) {
-                    this.h = typedArray.getInt(index, this.h);
-                } else if (index == o22.z6) {
+                } else if (index == yb2.wa) {
+                    int i3 = typedArray.getInt(index, this.h);
+                    this.h = i3;
+                    if (i3 < 8) {
+                        this.h = 8;
+                    }
+                } else if (index == yb2.Aa) {
                     this.i = typedArray.getFloat(index, this.i);
-                } else if (index == o22.s6) {
+                } else if (index == yb2.ta) {
                     this.n = typedArray.getInteger(index, this.n);
-                } else if (index == o22.r6) {
+                } else if (index == yb2.sa) {
                     this.a = typedArray.getResourceId(index, this.a);
-                } else if (index == o22.A6) {
+                } else if (index == yb2.Ba) {
                     this.o = typedArray.getBoolean(index, this.o);
-                } else if (index == o22.y6) {
+                } else if (index == yb2.za) {
                     this.p = typedArray.getInteger(index, -1);
-                } else if (index == o22.w6) {
+                } else if (index == yb2.xa) {
                     this.q = typedArray.getInteger(index, 0);
-                } else if (index == o22.B6) {
+                } else if (index == yb2.Ca) {
                     this.r = typedArray.getInteger(index, 0);
                 }
             }
@@ -1116,7 +1317,7 @@ public class i {
         }
 
         private void w(i iVar, Context context, AttributeSet attributeSet) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o22.q6);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yb2.ra);
             v(iVar, context, obtainStyledAttributes);
             obtainStyledAttributes.recycle();
         }
@@ -1125,7 +1326,7 @@ public class i {
             return this.d;
         }
 
-        public l B() {
+        public j B() {
             return this.l;
         }
 
@@ -1138,23 +1339,36 @@ public class i {
         }
 
         public void E(int i) {
-            this.h = i;
+            this.h = Math.max(i, 8);
         }
 
-        public void t(Context context, XmlPullParser xmlPullParser) {
+        public void F(int i, String str, int i2) {
+            this.e = i;
+            this.f = str;
+            this.g = i2;
+        }
+
+        public void G(int i) {
+            j B = B();
+            if (B != null) {
+                B.x(i);
+            }
+        }
+
+        public void H(int i) {
+            this.p = i;
+        }
+
+        public void t(c cVar) {
+            this.k.add(cVar);
+        }
+
+        public void u(Context context, XmlPullParser xmlPullParser) {
             this.m.add(new a(context, this, xmlPullParser));
         }
 
-        public String u(Context context) {
-            String resourceEntryName = this.d == -1 ? "null" : context.getResources().getResourceEntryName(this.d);
-            if (this.c == -1) {
-                return resourceEntryName + " -> null";
-            }
-            return resourceEntryName + " -> " + context.getResources().getResourceEntryName(this.c);
-        }
-
         public int x() {
-            return this.h;
+            return this.n;
         }
 
         public int y() {
@@ -1163,6 +1377,32 @@ public class i {
 
         public int z() {
             return this.q;
+        }
+
+        public b(int i, i iVar, int i2, int i3) {
+            this.a = -1;
+            this.b = false;
+            this.c = -1;
+            this.d = -1;
+            this.e = 0;
+            this.f = null;
+            this.g = -1;
+            this.h = 400;
+            this.i = 0.0f;
+            this.k = new ArrayList();
+            this.l = null;
+            this.m = new ArrayList();
+            this.n = 0;
+            this.o = false;
+            this.p = -1;
+            this.q = 0;
+            this.r = 0;
+            this.a = i;
+            this.j = iVar;
+            this.d = i2;
+            this.c = i3;
+            this.h = iVar.l;
+            this.q = iVar.m;
         }
 
         b(i iVar, Context context, XmlPullParser xmlPullParser) {

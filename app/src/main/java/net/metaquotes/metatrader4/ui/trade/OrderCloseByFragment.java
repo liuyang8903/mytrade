@@ -11,9 +11,9 @@ import android.widget.BaseAdapter;
 import android.widget.Button;
 import android.widget.SpinnerAdapter;
 import android.widget.TextView;
-import defpackage.kp2;
-import defpackage.sy1;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.d82;
+import defpackage.t13;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -23,19 +23,19 @@ import net.metaquotes.metatrader4.types.TradeRecord;
 import net.metaquotes.metatrader4.types.TradeTransaction;
 import net.metaquotes.metatrader4.ui.trade.CloseByList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a implements AdapterView.OnItemSelectedListener, View.OnClickListener, CloseByList.c {
     private d O0;
     private CloseByList P0;
-    private final sy1 Q0;
+    private final d82 Q0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             View findViewById;
             View s0 = OrderCloseByFragment.this.s0();
@@ -50,7 +50,7 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         public final int a;
         public final String b;
@@ -65,7 +65,7 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends BaseAdapter {
         private final Context m;
         private final ArrayList n = new ArrayList();
@@ -120,7 +120,7 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class d extends BaseAdapter {
         private final Context m;
         private final String n;
@@ -158,7 +158,7 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         }
 
         public boolean g() {
-            kp2.a();
+            t13.a();
             ArrayList arrayList = new ArrayList();
             net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
             this.p.clear();
@@ -248,14 +248,14 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         String str;
         super.l1();
-        C2();
+        D2();
         Resources i0 = i0();
         if (i0 != null && this.J0 != null) {
-            A2(i0.getString(R.string.close_order) + " #" + this.J0.m);
+            B2(i0.getString(R.string.close_order) + " #" + this.J0.m);
         }
         TradeTransaction tradeTransaction = this.J0;
         if (tradeTransaction == null || (str = tradeTransaction.o) == null) {
@@ -266,14 +266,14 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         sb.append(", ");
         sb.append(TradeRecord.c(this.J0.s));
         sb.append(" ");
-        yn2.u(sb, this.J0.q, true);
+        c03.u(sb, this.J0.q, true);
         sb.append(" at ");
         TradeTransaction tradeTransaction2 = this.J0;
-        yn2.o(sb, tradeTransaction2.v, tradeTransaction2.p, 0);
-        y2(sb.toString());
+        c03.o(sb, tradeTransaction2.v, tradeTransaction2.p, 0);
+        z2(sb.toString());
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.a, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // net.metaquotes.metatrader4.ui.trade.a, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         if (this.J0 == null || this.K0 == null) {
@@ -308,9 +308,9 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         if (findViewById != null) {
             findViewById.setOnClickListener(this);
         }
-        M2(this.K0);
+        N2(this.K0);
         if (r0 != null) {
-            K2(r0.selectedGetTradable(this.K0.a));
+            L2(r0.selectedGetTradable(this.K0.a));
         }
     }
 
@@ -330,7 +330,7 @@ public class OrderCloseByFragment extends net.metaquotes.metatrader4.ui.trade.a 
         } else {
             this.J0.n = closeByList.getSelectedOrder();
         }
-        J2();
+        K2();
     }
 
     @Override // android.widget.AdapterView.OnItemSelectedListener

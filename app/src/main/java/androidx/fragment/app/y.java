@@ -5,13 +5,13 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.fragment.app.y;
-import defpackage.bj;
-import defpackage.ix2;
-import defpackage.j10;
-import defpackage.j12;
-import defpackage.qu2;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.ab3;
+import defpackage.b83;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.qc0;
+import defpackage.sj;
+import defpackage.ta2;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class y {
     public static final a f = new a(null);
@@ -29,30 +29,30 @@ public abstract class y {
     private boolean d;
     private boolean e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
         public final y a(ViewGroup viewGroup, FragmentManager fragmentManager) {
-            v11.e(viewGroup, "container");
-            v11.e(fragmentManager, "fragmentManager");
+            k61.e(viewGroup, "container");
+            k61.e(fragmentManager, "fragmentManager");
             z B0 = fragmentManager.B0();
-            v11.d(B0, "fragmentManager.specialEffectsControllerFactory");
+            k61.d(B0, "fragmentManager.specialEffectsControllerFactory");
             return b(viewGroup, B0);
         }
 
         public final y b(ViewGroup viewGroup, z zVar) {
-            v11.e(viewGroup, "container");
-            v11.e(zVar, "factory");
-            int i = j12.b;
+            k61.e(viewGroup, "container");
+            k61.e(zVar, "factory");
+            int i = ta2.b;
             Object tag = viewGroup.getTag(i);
             if (tag instanceof y) {
                 return (y) tag;
             }
             y a = zVar.a(viewGroup);
-            v11.d(a, "factory.createController(container)");
+            k61.d(a, "factory.createController(container)");
             viewGroup.setTag(i, a);
             return a;
         }
@@ -62,7 +62,7 @@ public abstract class y {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class b extends c {
         private final o h;
 
@@ -71,25 +71,25 @@ public abstract class y {
             Code decompiled incorrectly, please refer to instructions dump.
             To view partially-correct code enable 'Show inconsistent code' option in preferences
         */
-        public b(androidx.fragment.app.y.c.b r3, androidx.fragment.app.y.c.a r4, androidx.fragment.app.o r5, defpackage.bj r6) {
+        public b(androidx.fragment.app.y.c.b r3, androidx.fragment.app.y.c.a r4, androidx.fragment.app.o r5, defpackage.sj r6) {
             /*
                 r2 = this;
                 java.lang.String r0 = "finalState"
-                defpackage.v11.e(r3, r0)
+                defpackage.k61.e(r3, r0)
                 java.lang.String r0 = "lifecycleImpact"
-                defpackage.v11.e(r4, r0)
+                defpackage.k61.e(r4, r0)
                 java.lang.String r0 = "fragmentStateManager"
-                defpackage.v11.e(r5, r0)
+                defpackage.k61.e(r5, r0)
                 java.lang.String r0 = "cancellationSignal"
-                defpackage.v11.e(r6, r0)
+                defpackage.k61.e(r6, r0)
                 androidx.fragment.app.Fragment r0 = r5.k()
                 java.lang.String r1 = "fragmentStateManager.fragment"
-                defpackage.v11.d(r0, r1)
+                defpackage.k61.d(r0, r1)
                 r2.<init>(r3, r4, r0, r6)
                 r2.h = r5
                 return
             */
-            throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.y.b.<init>(androidx.fragment.app.y$c$b, androidx.fragment.app.y$c$a, androidx.fragment.app.o, bj):void");
+            throw new UnsupportedOperationException("Method not decompiled: androidx.fragment.app.y.b.<init>(androidx.fragment.app.y$c$b, androidx.fragment.app.y$c$a, androidx.fragment.app.o, sj):void");
         }
 
         @Override // androidx.fragment.app.y.c
@@ -103,9 +103,9 @@ public abstract class y {
             if (i() != c.a.ADDING) {
                 if (i() == c.a.REMOVING) {
                     Fragment k = this.h.k();
-                    v11.d(k, "fragmentStateManager.fragment");
+                    k61.d(k, "fragmentStateManager.fragment");
                     View S1 = k.S1();
-                    v11.d(S1, "fragment.requireView()");
+                    k61.d(S1, "fragment.requireView()");
                     if (FragmentManager.J0(2)) {
                         Log.v("FragmentManager", "Clearing focus " + S1.findFocus() + " on view " + S1 + " for Fragment " + k);
                     }
@@ -115,7 +115,7 @@ public abstract class y {
                 return;
             }
             Fragment k2 = this.h.k();
-            v11.d(k2, "fragmentStateManager.fragment");
+            k61.d(k2, "fragmentStateManager.fragment");
             View findFocus = k2.U.findFocus();
             if (findFocus != null) {
                 k2.Y1(findFocus);
@@ -124,7 +124,7 @@ public abstract class y {
                 }
             }
             View S12 = h().S1();
-            v11.d(S12, "this.fragment.requireView()");
+            k61.d(S12, "this.fragment.requireView()");
             if (S12.getParent() == null) {
                 this.h.b();
                 S12.setAlpha(0.0f);
@@ -136,7 +136,7 @@ public abstract class y {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class c {
         private b a;
         private a b;
@@ -146,14 +146,14 @@ public abstract class y {
         private boolean f;
         private boolean g;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public enum a {
             NONE,
             ADDING,
             REMOVING
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public enum b {
             REMOVED,
             VISIBLE,
@@ -162,14 +162,14 @@ public abstract class y {
 
             public static final a m = new a(null);
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             public static final class a {
-                public /* synthetic */ a(sa0 sa0Var) {
+                public /* synthetic */ a(qc0 qc0Var) {
                     this();
                 }
 
                 public final b a(View view) {
-                    v11.e(view, "<this>");
+                    k61.e(view, "<this>");
                     return (view.getAlpha() == 0.0f && view.getVisibility() == 0) ? b.INVISIBLE : b(view.getVisibility());
                 }
 
@@ -190,9 +190,9 @@ public abstract class y {
                 }
             }
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             /* renamed from: androidx.fragment.app.y$c$b$b, reason: collision with other inner class name */
-            public /* synthetic */ class C0021b {
+            public /* synthetic */ class C0020b {
                 public static final /* synthetic */ int[] a;
 
                 static {
@@ -217,13 +217,13 @@ public abstract class y {
                 }
             }
 
-            public static final b c(int i) {
+            public static final b f(int i) {
                 return m.b(i);
             }
 
-            public final void b(View view) {
-                v11.e(view, "view");
-                int i = C0021b.a[ordinal()];
+            public final void e(View view) {
+                k61.e(view, "view");
+                int i = C0020b.a[ordinal()];
                 if (i == 1) {
                     ViewParent parent = view.getParent();
                     ViewGroup viewGroup = parent instanceof ViewGroup ? (ViewGroup) parent : null;
@@ -260,9 +260,9 @@ public abstract class y {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.fragment.app.y$c$c, reason: collision with other inner class name */
-        public /* synthetic */ class C0022c {
+        public /* synthetic */ class C0021c {
             public static final /* synthetic */ int[] a;
 
             static {
@@ -283,18 +283,18 @@ public abstract class y {
             }
         }
 
-        public c(b bVar, a aVar, Fragment fragment, bj bjVar) {
-            v11.e(bVar, "finalState");
-            v11.e(aVar, "lifecycleImpact");
-            v11.e(fragment, "fragment");
-            v11.e(bjVar, "cancellationSignal");
+        public c(b bVar, a aVar, Fragment fragment, sj sjVar) {
+            k61.e(bVar, "finalState");
+            k61.e(aVar, "lifecycleImpact");
+            k61.e(fragment, "fragment");
+            k61.e(sjVar, "cancellationSignal");
             this.a = bVar;
             this.b = aVar;
             this.c = fragment;
             this.d = new ArrayList();
             this.e = new LinkedHashSet();
-            bjVar.b(new bj.a() { // from class: xg2
-                @Override // bj.a
+            sjVar.b(new sj.a() { // from class: fs2
+                @Override // sj.a
                 public final void onCancel() {
                     y.c.b(y.c.this);
                 }
@@ -303,12 +303,12 @@ public abstract class y {
 
         /* JADX INFO: Access modifiers changed from: private */
         public static final void b(c cVar) {
-            v11.e(cVar, "this$0");
+            k61.e(cVar, "this$0");
             cVar.d();
         }
 
         public final void c(Runnable runnable) {
-            v11.e(runnable, "listener");
+            k61.e(runnable, "listener");
             this.d.add(runnable);
         }
 
@@ -321,9 +321,9 @@ public abstract class y {
                 e();
                 return;
             }
-            Iterator it = j10.s0(this.e).iterator();
+            Iterator it = j20.z0(this.e).iterator();
             while (it.hasNext()) {
-                ((bj) it.next()).a();
+                ((sj) it.next()).a();
             }
         }
 
@@ -341,9 +341,9 @@ public abstract class y {
             }
         }
 
-        public final void f(bj bjVar) {
-            v11.e(bjVar, "signal");
-            if (this.e.remove(bjVar) && this.e.isEmpty()) {
+        public final void f(sj sjVar) {
+            k61.e(sjVar, "signal");
+            if (this.e.remove(sjVar) && this.e.isEmpty()) {
                 e();
             }
         }
@@ -368,16 +368,16 @@ public abstract class y {
             return this.g;
         }
 
-        public final void l(bj bjVar) {
-            v11.e(bjVar, "signal");
+        public final void l(sj sjVar) {
+            k61.e(sjVar, "signal");
             n();
-            this.e.add(bjVar);
+            this.e.add(sjVar);
         }
 
         public final void m(b bVar, a aVar) {
-            v11.e(bVar, "finalState");
-            v11.e(aVar, "lifecycleImpact");
-            int i = C0022c.a[aVar.ordinal()];
+            k61.e(bVar, "finalState");
+            k61.e(aVar, "lifecycleImpact");
+            int i = C0021c.a[aVar.ordinal()];
             if (i == 1) {
                 if (this.a == b.REMOVED) {
                     if (FragmentManager.J0(2)) {
@@ -412,7 +412,7 @@ public abstract class y {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public /* synthetic */ class d {
         public static final /* synthetic */ int[] a;
 
@@ -427,7 +427,7 @@ public abstract class y {
     }
 
     public y(ViewGroup viewGroup) {
-        v11.e(viewGroup, "container");
+        k61.e(viewGroup, "container");
         this.a = viewGroup;
         this.b = new ArrayList();
         this.c = new ArrayList();
@@ -435,15 +435,15 @@ public abstract class y {
 
     private final void c(c.b bVar, c.a aVar, o oVar) {
         synchronized (this.b) {
-            bj bjVar = new bj();
+            sj sjVar = new sj();
             Fragment k = oVar.k();
-            v11.d(k, "fragmentStateManager.fragment");
+            k61.d(k, "fragmentStateManager.fragment");
             c l = l(k);
             if (l != null) {
                 l.m(bVar, aVar);
                 return;
             }
-            final b bVar2 = new b(bVar, aVar, oVar, bjVar);
+            final b bVar2 = new b(bVar, aVar, oVar, sjVar);
             this.b.add(bVar2);
             bVar2.c(new Runnable() { // from class: androidx.fragment.app.w
                 @Override // java.lang.Runnable
@@ -457,26 +457,26 @@ public abstract class y {
                     y.e(y.this, bVar2);
                 }
             });
-            qu2 qu2Var = qu2.a;
+            b83 b83Var = b83.a;
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void d(y yVar, b bVar) {
-        v11.e(yVar, "this$0");
-        v11.e(bVar, "$operation");
+        k61.e(yVar, "this$0");
+        k61.e(bVar, "$operation");
         if (yVar.b.contains(bVar)) {
             c.b g = bVar.g();
             View view = bVar.h().U;
-            v11.d(view, "operation.fragment.mView");
-            g.b(view);
+            k61.d(view, "operation.fragment.mView");
+            g.e(view);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void e(y yVar, b bVar) {
-        v11.e(yVar, "this$0");
-        v11.e(bVar, "$operation");
+        k61.e(yVar, "this$0");
+        k61.e(bVar, "$operation");
         yVar.b.remove(bVar);
         yVar.c.remove(bVar);
     }
@@ -491,7 +491,7 @@ public abstract class y {
             }
             obj = it.next();
             c cVar = (c) obj;
-            if (v11.a(cVar.h(), fragment) && !cVar.j()) {
+            if (k61.a(cVar.h(), fragment) && !cVar.j()) {
                 break;
             }
         }
@@ -508,7 +508,7 @@ public abstract class y {
             }
             obj = it.next();
             c cVar = (c) obj;
-            if (v11.a(cVar.h(), fragment) && !cVar.j()) {
+            if (k61.a(cVar.h(), fragment) && !cVar.j()) {
                 break;
             }
         }
@@ -527,15 +527,15 @@ public abstract class y {
         for (c cVar : this.b) {
             if (cVar.i() == c.a.ADDING) {
                 View S1 = cVar.h().S1();
-                v11.d(S1, "fragment.requireView()");
+                k61.d(S1, "fragment.requireView()");
                 cVar.m(c.b.m.b(S1.getVisibility()), c.a.NONE);
             }
         }
     }
 
     public final void f(c.b bVar, o oVar) {
-        v11.e(bVar, "finalState");
-        v11.e(oVar, "fragmentStateManager");
+        k61.e(bVar, "finalState");
+        k61.e(oVar, "fragmentStateManager");
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Enqueuing add operation for fragment " + oVar.k());
         }
@@ -543,7 +543,7 @@ public abstract class y {
     }
 
     public final void g(o oVar) {
-        v11.e(oVar, "fragmentStateManager");
+        k61.e(oVar, "fragmentStateManager");
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Enqueuing hide operation for fragment " + oVar.k());
         }
@@ -551,7 +551,7 @@ public abstract class y {
     }
 
     public final void h(o oVar) {
-        v11.e(oVar, "fragmentStateManager");
+        k61.e(oVar, "fragmentStateManager");
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Enqueuing remove operation for fragment " + oVar.k());
         }
@@ -559,7 +559,7 @@ public abstract class y {
     }
 
     public final void i(o oVar) {
-        v11.e(oVar, "fragmentStateManager");
+        k61.e(oVar, "fragmentStateManager");
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Enqueuing show operation for fragment " + oVar.k());
         }
@@ -572,7 +572,7 @@ public abstract class y {
         if (this.e) {
             return;
         }
-        if (!ix2.U(this.a)) {
+        if (!ab3.O(this.a)) {
             n();
             this.d = false;
             return;
@@ -580,9 +580,9 @@ public abstract class y {
         synchronized (this.b) {
             try {
                 if (!this.b.isEmpty()) {
-                    List<c> r0 = j10.r0(this.c);
+                    List<c> y0 = j20.y0(this.c);
                     this.c.clear();
-                    for (c cVar : r0) {
+                    for (c cVar : y0) {
                         if (FragmentManager.J0(2)) {
                             Log.v("FragmentManager", "SpecialEffectsController: Cancelling operation " + cVar);
                         }
@@ -592,23 +592,23 @@ public abstract class y {
                         }
                     }
                     u();
-                    List r02 = j10.r0(this.b);
+                    List y02 = j20.y0(this.b);
                     this.b.clear();
-                    this.c.addAll(r02);
+                    this.c.addAll(y02);
                     if (FragmentManager.J0(2)) {
                         Log.v("FragmentManager", "SpecialEffectsController: Executing pending operations");
                     }
-                    Iterator it = r02.iterator();
+                    Iterator it = y02.iterator();
                     while (it.hasNext()) {
                         ((c) it.next()).n();
                     }
-                    j(r02, this.d);
+                    j(y02, this.d);
                     this.d = false;
                     if (FragmentManager.J0(2)) {
                         Log.v("FragmentManager", "SpecialEffectsController: Finished executing pending operations");
                     }
                 }
-                qu2 qu2Var = qu2.a;
+                b83 b83Var = b83.a;
             } catch (Throwable th) {
                 throw th;
             }
@@ -619,7 +619,7 @@ public abstract class y {
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "SpecialEffectsController: Forcing all operations to complete");
         }
-        boolean U = ix2.U(this.a);
+        boolean O = ab3.O(this.a);
         synchronized (this.b) {
             try {
                 u();
@@ -627,19 +627,19 @@ public abstract class y {
                 while (it.hasNext()) {
                     ((c) it.next()).n();
                 }
-                for (c cVar : j10.r0(this.c)) {
+                for (c cVar : j20.y0(this.c)) {
                     if (FragmentManager.J0(2)) {
-                        Log.v("FragmentManager", "SpecialEffectsController: " + (U ? "" : "Container " + this.a + " is not attached to window. ") + "Cancelling running operation " + cVar);
+                        Log.v("FragmentManager", "SpecialEffectsController: " + (O ? "" : "Container " + this.a + " is not attached to window. ") + "Cancelling running operation " + cVar);
                     }
                     cVar.d();
                 }
-                for (c cVar2 : j10.r0(this.b)) {
+                for (c cVar2 : j20.y0(this.b)) {
                     if (FragmentManager.J0(2)) {
-                        Log.v("FragmentManager", "SpecialEffectsController: " + (U ? "" : "Container " + this.a + " is not attached to window. ") + "Cancelling pending operation " + cVar2);
+                        Log.v("FragmentManager", "SpecialEffectsController: " + (O ? "" : "Container " + this.a + " is not attached to window. ") + "Cancelling pending operation " + cVar2);
                     }
                     cVar2.d();
                 }
-                qu2 qu2Var = qu2.a;
+                b83 b83Var = b83.a;
             } catch (Throwable th) {
                 throw th;
             }
@@ -657,9 +657,9 @@ public abstract class y {
     }
 
     public final c.a p(o oVar) {
-        v11.e(oVar, "fragmentStateManager");
+        k61.e(oVar, "fragmentStateManager");
         Fragment k = oVar.k();
-        v11.d(k, "fragmentStateManager.fragment");
+        k61.d(k, "fragmentStateManager.fragment");
         c l = l(k);
         c.a i = l != null ? l.i() : null;
         c m = m(k);
@@ -688,7 +688,7 @@ public abstract class y {
                     c cVar = (c) obj;
                     c.b.a aVar = c.b.m;
                     View view = cVar.h().U;
-                    v11.d(view, "operation.fragment.mView");
+                    k61.d(view, "operation.fragment.mView");
                     c.b a2 = aVar.a(view);
                     c.b g = cVar.g();
                     c.b bVar = c.b.VISIBLE;
@@ -699,7 +699,7 @@ public abstract class y {
                 c cVar2 = (c) obj;
                 Fragment h = cVar2 != null ? cVar2.h() : null;
                 this.e = h != null ? h.D0() : false;
-                qu2 qu2Var = qu2.a;
+                b83 b83Var = b83.a;
             } catch (Throwable th) {
                 throw th;
             }

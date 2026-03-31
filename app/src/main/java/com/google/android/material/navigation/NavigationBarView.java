@@ -1,50 +1,38 @@
 package com.google.android.material.navigation;
 
-import android.R;
 import android.content.Context;
 import android.content.res.ColorStateList;
-import android.content.res.TypedArray;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import android.util.AttributeSet;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
+import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.appcompat.view.menu.e;
 import androidx.appcompat.view.menu.k;
-import androidx.appcompat.widget.e0;
 import androidx.customview.view.AbsSavedState;
-import defpackage.ak2;
-import defpackage.he2;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.lf0;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.o02;
-import defpackage.od1;
-import defpackage.qd1;
-import defpackage.wl1;
-import defpackage.xf0;
-import defpackage.xo2;
+import defpackage.fs1;
+import defpackage.jp2;
+import defpackage.zi1;
+import defpackage.zv2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class NavigationBarView extends FrameLayout {
-    private final wl1 m;
-    private final com.google.android.material.navigation.b n;
+    private final fs1 m;
+    private final e n;
     private final NavigationBarPresenter o;
     private MenuInflater p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         Bundle o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -88,101 +76,27 @@ public abstract class NavigationBarView extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
     }
 
-    public NavigationBarView(Context context, AttributeSet attributeSet, int i, int i2) {
-        super(qd1.c(context, attributeSet, i, i2), attributeSet, i);
-        NavigationBarPresenter navigationBarPresenter = new NavigationBarPresenter();
-        this.o = navigationBarPresenter;
-        Context context2 = getContext();
-        int[] iArr = j22.a7;
-        int i3 = j22.n7;
-        int i4 = j22.l7;
-        e0 j = xo2.j(context2, attributeSet, iArr, i, i2, i3, i4);
-        wl1 wl1Var = new wl1(context2, getClass(), getMaxItemCount());
-        this.m = wl1Var;
-        com.google.android.material.navigation.b c2 = c(context2);
-        this.n = c2;
-        navigationBarPresenter.h(c2);
-        navigationBarPresenter.a(1);
-        c2.setPresenter(navigationBarPresenter);
-        wl1Var.b(navigationBarPresenter);
-        navigationBarPresenter.i(getContext(), wl1Var);
-        int i5 = j22.h7;
-        if (j.s(i5)) {
-            c2.setIconTintList(j.c(i5));
-        } else {
-            c2.setIconTintList(c2.e(R.attr.textColorSecondary));
-        }
-        setItemIconSize(j.f(j22.g7, getResources().getDimensionPixelSize(o02.F0)));
-        if (j.s(i3)) {
-            setItemTextAppearanceInactive(j.n(i3, 0));
-        }
-        if (j.s(i4)) {
-            setItemTextAppearanceActive(j.n(i4, 0));
-        }
-        setItemTextAppearanceActiveBoldEnabled(j.a(j22.m7, true));
-        int i6 = j22.o7;
-        if (j.s(i6)) {
-            setItemTextColor(j.c(i6));
-        }
-        Drawable background = getBackground();
-        ColorStateList g = xf0.g(background);
-        if (background == null || g != null) {
-            nd1 nd1Var = new nd1(he2.e(context2, attributeSet, i, i2).m());
-            if (g != null) {
-                nd1Var.b0(g);
-            }
-            nd1Var.Q(context2);
-            ix2.u0(this, nd1Var);
-        }
-        int i7 = j22.j7;
-        if (j.s(i7)) {
-            setItemPaddingTop(j.f(i7, 0));
-        }
-        int i8 = j22.i7;
-        if (j.s(i8)) {
-            setItemPaddingBottom(j.f(i8, 0));
-        }
-        int i9 = j22.b7;
-        if (j.s(i9)) {
-            setActiveIndicatorLabelPadding(j.f(i9, 0));
-        }
-        if (j.s(j22.d7)) {
-            setElevation(j.f(r10, 0));
-        }
-        lf0.o(getBackground().mutate(), md1.b(context2, j, j22.c7));
-        setLabelVisibilityMode(j.l(j22.p7, -1));
-        int n = j.n(j22.f7, 0);
-        if (n != 0) {
-            c2.setItemBackgroundRes(n);
-        } else {
-            setItemRippleColor(md1.b(context2, j, j22.k7));
-        }
-        int n2 = j.n(j22.e7, 0);
-        if (n2 != 0) {
-            setItemActiveIndicatorEnabled(true);
-            TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(n2, j22.U6);
-            setItemActiveIndicatorWidth(obtainStyledAttributes.getDimensionPixelSize(j22.W6, 0));
-            setItemActiveIndicatorHeight(obtainStyledAttributes.getDimensionPixelSize(j22.V6, 0));
-            setItemActiveIndicatorMarginHorizontal(obtainStyledAttributes.getDimensionPixelOffset(j22.Y6, 0));
-            setItemActiveIndicatorColor(md1.a(context2, obtainStyledAttributes, j22.X6));
-            setItemActiveIndicatorShapeAppearance(he2.b(context2, obtainStyledAttributes.getResourceId(j22.Z6, 0), 0).m());
-            obtainStyledAttributes.recycle();
-        }
-        int i10 = j22.q7;
-        if (j.s(i10)) {
-            d(j.n(i10, 0));
-        }
-        j.x();
-        addView(c2);
-        wl1Var.W(new a());
+    /* JADX WARN: Removed duplicated region for block: B:51:0x022c  */
+    /* JADX WARN: Removed duplicated region for block: B:54:0x023c  */
+    /* JADX WARN: Removed duplicated region for block: B:56:0x022e  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public NavigationBarView(android.content.Context r11, android.util.AttributeSet r12, int r13, int r14) {
+        /*
+            Method dump skipped, instructions count: 647
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.navigation.NavigationBarView.<init>(android.content.Context, android.util.AttributeSet, int, int):void");
     }
 
     static /* synthetic */ b a(NavigationBarView navigationBarView) {
@@ -197,12 +111,16 @@ public abstract class NavigationBarView extends FrameLayout {
 
     private MenuInflater getMenuInflater() {
         if (this.p == null) {
-            this.p = new ak2(getContext());
+            this.p = new zv2(getContext());
         }
         return this.p;
     }
 
-    protected abstract com.google.android.material.navigation.b c(Context context);
+    private void setMeasureBottomPaddingFromLabelBaseline(boolean z) {
+        this.n.setMeasurePaddingFromLabelBaseline(z);
+    }
+
+    protected abstract e c(Context context);
 
     public void d(int i) {
         this.o.k(true);
@@ -211,12 +129,52 @@ public abstract class NavigationBarView extends FrameLayout {
         this.o.c(true);
     }
 
+    protected boolean e() {
+        return false;
+    }
+
+    public void f(int i, int i2, int i3, int i4) {
+        this.n.o(i, i2, i3, i4);
+    }
+
+    public boolean g() {
+        return false;
+    }
+
     public int getActiveIndicatorLabelPadding() {
         return this.n.getActiveIndicatorLabelPadding();
     }
 
+    public int getCollapsedMaxItemCount() {
+        return getMaxItemCount();
+    }
+
+    public int getHorizontalItemTextAppearanceActive() {
+        return this.n.getHorizontalItemTextAppearanceActive();
+    }
+
+    public int getHorizontalItemTextAppearanceInactive() {
+        return this.n.getHorizontalItemTextAppearanceInactive();
+    }
+
+    public int getIconLabelHorizontalSpacing() {
+        return this.n.getIconLabelHorizontalSpacing();
+    }
+
     public ColorStateList getItemActiveIndicatorColor() {
         return this.n.getItemActiveIndicatorColor();
+    }
+
+    public int getItemActiveIndicatorExpandedHeight() {
+        return this.n.getItemActiveIndicatorExpandedHeight();
+    }
+
+    public int getItemActiveIndicatorExpandedMarginHorizontal() {
+        return this.n.getItemActiveIndicatorExpandedMarginHorizontal();
+    }
+
+    public int getItemActiveIndicatorExpandedWidth() {
+        return this.n.getItemActiveIndicatorExpandedWidth();
     }
 
     public int getItemActiveIndicatorHeight() {
@@ -227,7 +185,7 @@ public abstract class NavigationBarView extends FrameLayout {
         return this.n.getItemActiveIndicatorMarginHorizontal();
     }
 
-    public he2 getItemActiveIndicatorShapeAppearance() {
+    public jp2 getItemActiveIndicatorShapeAppearance() {
         return this.n.getItemActiveIndicatorShapeAppearance();
     }
 
@@ -242,6 +200,14 @@ public abstract class NavigationBarView extends FrameLayout {
     @Deprecated
     public int getItemBackgroundResource() {
         return this.n.getItemBackgroundRes();
+    }
+
+    public int getItemGravity() {
+        return this.n.getItemGravity();
+    }
+
+    public int getItemIconGravity() {
+        return this.n.getItemIconGravity();
     }
 
     public int getItemIconSize() {
@@ -290,8 +256,16 @@ public abstract class NavigationBarView extends FrameLayout {
         return this.n;
     }
 
+    public ViewGroup getMenuViewGroup() {
+        return this.n;
+    }
+
     public NavigationBarPresenter getPresenter() {
         return this.o;
+    }
+
+    public boolean getScaleLabelTextWithFont() {
+        return this.n.getScaleLabelTextWithFont();
     }
 
     public int getSelectedItemId() {
@@ -301,7 +275,7 @@ public abstract class NavigationBarView extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
     }
 
     @Override // android.view.View
@@ -331,7 +305,19 @@ public abstract class NavigationBarView extends FrameLayout {
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        od1.d(this, f);
+        zi1.d(this, f);
+    }
+
+    public void setHorizontalItemTextAppearanceActive(int i) {
+        this.n.setHorizontalItemTextAppearanceActive(i);
+    }
+
+    public void setHorizontalItemTextAppearanceInactive(int i) {
+        this.n.setHorizontalItemTextAppearanceInactive(i);
+    }
+
+    public void setIconLabelHorizontalSpacing(int i) {
+        this.n.setIconLabelHorizontalSpacing(i);
     }
 
     public void setItemActiveIndicatorColor(ColorStateList colorStateList) {
@@ -342,6 +328,18 @@ public abstract class NavigationBarView extends FrameLayout {
         this.n.setItemActiveIndicatorEnabled(z);
     }
 
+    public void setItemActiveIndicatorExpandedHeight(int i) {
+        this.n.setItemActiveIndicatorExpandedHeight(i);
+    }
+
+    public void setItemActiveIndicatorExpandedMarginHorizontal(int i) {
+        this.n.setItemActiveIndicatorExpandedMarginHorizontal(i);
+    }
+
+    public void setItemActiveIndicatorExpandedWidth(int i) {
+        this.n.setItemActiveIndicatorExpandedWidth(i);
+    }
+
     public void setItemActiveIndicatorHeight(int i) {
         this.n.setItemActiveIndicatorHeight(i);
     }
@@ -350,8 +348,8 @@ public abstract class NavigationBarView extends FrameLayout {
         this.n.setItemActiveIndicatorMarginHorizontal(i);
     }
 
-    public void setItemActiveIndicatorShapeAppearance(he2 he2Var) {
-        this.n.setItemActiveIndicatorShapeAppearance(he2Var);
+    public void setItemActiveIndicatorShapeAppearance(jp2 jp2Var) {
+        this.n.setItemActiveIndicatorShapeAppearance(jp2Var);
     }
 
     public void setItemActiveIndicatorWidth(int i) {
@@ -364,6 +362,20 @@ public abstract class NavigationBarView extends FrameLayout {
 
     public void setItemBackgroundResource(int i) {
         this.n.setItemBackgroundRes(i);
+    }
+
+    public void setItemGravity(int i) {
+        if (this.n.getItemGravity() != i) {
+            this.n.setItemGravity(i);
+            this.o.c(false);
+        }
+    }
+
+    public void setItemIconGravity(int i) {
+        if (this.n.getItemIconGravity() != i) {
+            this.n.setItemIconGravity(i);
+            this.o.c(false);
+        }
     }
 
     public void setItemIconSize(int i) {
@@ -406,6 +418,14 @@ public abstract class NavigationBarView extends FrameLayout {
         this.n.setItemTextColor(colorStateList);
     }
 
+    public void setLabelFontScalingEnabled(boolean z) {
+        this.n.setLabelFontScalingEnabled(z);
+    }
+
+    public void setLabelMaxLines(int i) {
+        this.n.setLabelMaxLines(i);
+    }
+
     public void setLabelVisibilityMode(int i) {
         if (this.n.getLabelVisibilityMode() != i) {
             this.n.setLabelVisibilityMode(i);
@@ -415,26 +435,30 @@ public abstract class NavigationBarView extends FrameLayout {
 
     public void setSelectedItemId(int i) {
         MenuItem findItem = this.m.findItem(i);
-        if (findItem == null || this.m.P(findItem, this.o, 0)) {
-            return;
+        if (findItem != null) {
+            boolean P = this.m.P(findItem, this.o, 0);
+            if (findItem.isCheckable()) {
+                if (!P || findItem.isChecked()) {
+                    this.n.setCheckedItem(findItem);
+                }
+            }
         }
-        findItem.setChecked(true);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements e.a {
         a() {
         }
 
         @Override // androidx.appcompat.view.menu.e.a
-        public boolean a(e eVar, MenuItem menuItem) {
+        public boolean a(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
             NavigationBarView.a(NavigationBarView.this);
             NavigationBarView.b(NavigationBarView.this);
             return false;
         }
 
         @Override // androidx.appcompat.view.menu.e.a
-        public void b(e eVar) {
+        public void b(androidx.appcompat.view.menu.e eVar) {
         }
     }
 

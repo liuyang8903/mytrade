@@ -1,107 +1,50 @@
 package defpackage;
 
-import android.text.TextUtils;
-import android.view.View;
-import android.widget.RadioButton;
-import android.widget.TextView;
-import androidx.recyclerview.widget.RecyclerView;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class c51 extends m21 {
-    private int e;
-    private pq1 f;
+public final class c51 extends x22 {
+    private final boolean l;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class a extends RecyclerView.d0 {
-        TextView u;
-        RadioButton v;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c51(String str, cx0 cx0Var) {
+        super(str, cx0Var, 1);
+        k61.e(str, "name");
+        k61.e(cx0Var, "generatedSerializer");
+        this.l = true;
+    }
 
-        public a(View view) {
-            super(view);
-            this.u = (TextView) view.findViewById(c12.k4);
-            this.v = (RadioButton) view.findViewById(c12.l3);
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-
-        public void O(Boolean bool) {
-            this.v.setChecked(bool.booleanValue());
+        if (!(obj instanceof c51)) {
+            return false;
         }
-
-        public void P(String str) {
-            this.u.setText(str);
+        gn2 gn2Var = (gn2) obj;
+        if (!k61.a(a(), gn2Var.a())) {
+            return false;
         }
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void X(a aVar, a51 a51Var, View view) {
-        b0((a51) M(aVar.k()));
-        pq1 pq1Var = this.f;
-        if (pq1Var != null) {
-            pq1Var.b(a51Var);
+        c51 c51Var = (c51) obj;
+        if (!c51Var.v() || !Arrays.equals(r(), c51Var.r()) || d() != gn2Var.d()) {
+            return false;
         }
-    }
-
-    @Override // defpackage.m21
-    protected int O(int i) {
-        return p12.W;
-    }
-
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
-    /* renamed from: U, reason: merged with bridge method [inline-methods] */
-    public boolean I(a51 a51Var, a51 a51Var2) {
-        return (a51Var == null || a51Var2 == null || a51Var.a() != a51Var2.a()) ? false : true;
-    }
-
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
-    /* renamed from: V, reason: merged with bridge method [inline-methods] */
-    public boolean J(a51 a51Var, a51 a51Var2) {
-        return (a51Var == null || a51Var2 == null || !TextUtils.equals(a51Var.b(), a51Var2.b())) ? false : true;
-    }
-
-    public int W() {
-        return this.e;
-    }
-
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
-    /* renamed from: Y, reason: merged with bridge method [inline-methods] */
-    public void P(final a aVar, final a51 a51Var) {
-        aVar.P(a51Var.b());
-        aVar.O(Boolean.valueOf(this.e == aVar.k()));
-        aVar.a.setOnClickListener(new View.OnClickListener() { // from class: b51
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                c51.this.X(aVar, a51Var, view);
+        int d = d();
+        for (int i = 0; i < d; i++) {
+            if (!k61.a(f(i).a(), gn2Var.f(i).a()) || !k61.a(f(i).c(), gn2Var.f(i).c())) {
+                return false;
             }
-        });
-    }
-
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
-    /* renamed from: Z, reason: merged with bridge method [inline-methods] */
-    public a R(View view, int i) {
-        return new a(view);
-    }
-
-    public void a0(pq1 pq1Var) {
-        this.f = pq1Var;
-    }
-
-    public void b0(a51 a51Var) {
-        o(this.e);
-        int i = 0;
-        while (true) {
-            if (i >= a()) {
-                break;
-            }
-            if (J((a51) M(i), a51Var)) {
-                this.e = i;
-                break;
-            }
-            i++;
         }
-        o(this.e);
+        return true;
+    }
+
+    @Override // defpackage.x22
+    public int hashCode() {
+        return super.hashCode() * 31;
+    }
+
+    public boolean v() {
+        return this.l;
     }
 }

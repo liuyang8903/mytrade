@@ -1,207 +1,383 @@
 package defpackage;
 
-import android.view.View;
-import android.view.ViewParent;
+import java.lang.reflect.Array;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class km1 {
-    private ViewParent a;
-    private ViewParent b;
-    private final View c;
-    private boolean d;
-    private int[] e;
+public class km1 extends ra0 {
+    private double[] a;
+    private double[][] b;
+    private double[][] c;
+    private boolean d = true;
+    double[] e;
 
-    public km1(View view) {
-        this.c = view;
-    }
-
-    private boolean g(int i, int i2, int i3, int i4, int[] iArr, int i5, int[] iArr2) {
-        ViewParent h;
-        int i6;
-        int i7;
-        int[] iArr3;
-        if (!l() || (h = h(i5)) == null) {
-            return false;
-        }
-        if (i == 0 && i2 == 0 && i3 == 0 && i4 == 0) {
-            if (iArr != null) {
-                iArr[0] = 0;
-                iArr[1] = 0;
+    public km1(double[] dArr, double[][] dArr2) {
+        int length = dArr.length;
+        int length2 = dArr2[0].length;
+        this.e = new double[length2];
+        int i = length - 1;
+        Class cls = Double.TYPE;
+        double[][] dArr3 = (double[][]) Array.newInstance((Class<?>) cls, i, length2);
+        double[][] dArr4 = (double[][]) Array.newInstance((Class<?>) cls, length, length2);
+        for (int i2 = 0; i2 < length2; i2++) {
+            int i3 = 0;
+            while (i3 < i) {
+                int i4 = i3 + 1;
+                double d = dArr[i4] - dArr[i3];
+                double[] dArr5 = dArr3[i3];
+                double d2 = (dArr2[i4][i2] - dArr2[i3][i2]) / d;
+                dArr5[i2] = d2;
+                if (i3 == 0) {
+                    dArr4[i3][i2] = d2;
+                } else {
+                    dArr4[i3][i2] = (dArr3[i3 - 1][i2] + d2) * 0.5d;
+                }
+                i3 = i4;
             }
-            return false;
+            dArr4[i][i2] = dArr3[length - 2][i2];
         }
-        if (iArr != null) {
-            this.c.getLocationInWindow(iArr);
-            i6 = iArr[0];
-            i7 = iArr[1];
-        } else {
-            i6 = 0;
-            i7 = 0;
+        for (int i5 = 0; i5 < i; i5++) {
+            for (int i6 = 0; i6 < length2; i6++) {
+                double d3 = dArr3[i5][i6];
+                if (d3 == 0.0d) {
+                    dArr4[i5][i6] = 0.0d;
+                    dArr4[i5 + 1][i6] = 0.0d;
+                } else {
+                    double d4 = dArr4[i5][i6] / d3;
+                    int i7 = i5 + 1;
+                    double d5 = dArr4[i7][i6] / d3;
+                    double hypot = Math.hypot(d4, d5);
+                    if (hypot > 9.0d) {
+                        double d6 = 3.0d / hypot;
+                        double[] dArr6 = dArr4[i5];
+                        double[] dArr7 = dArr3[i5];
+                        dArr6[i6] = d4 * d6 * dArr7[i6];
+                        dArr4[i7][i6] = d6 * d5 * dArr7[i6];
+                    }
+                }
+            }
         }
-        if (iArr2 == null) {
-            int[] i8 = i();
-            i8[0] = 0;
-            i8[1] = 0;
-            iArr3 = i8;
-        } else {
-            iArr3 = iArr2;
-        }
-        ky2.d(h, this.c, i, i2, i3, i4, i5, iArr3);
-        if (iArr != null) {
-            this.c.getLocationInWindow(iArr);
-            iArr[0] = iArr[0] - i6;
-            iArr[1] = iArr[1] - i7;
-        }
-        return true;
+        this.a = dArr;
+        this.b = dArr2;
+        this.c = dArr4;
     }
 
-    private ViewParent h(int i) {
-        if (i == 0) {
-            return this.a;
+    public static km1 i(String str) {
+        double[] dArr = new double[str.length() / 2];
+        int indexOf = str.indexOf(40) + 1;
+        int indexOf2 = str.indexOf(44, indexOf);
+        int i = 0;
+        while (indexOf2 != -1) {
+            dArr[i] = Double.parseDouble(str.substring(indexOf, indexOf2).trim());
+            indexOf = indexOf2 + 1;
+            indexOf2 = str.indexOf(44, indexOf);
+            i++;
         }
-        if (i != 1) {
-            return null;
-        }
-        return this.b;
+        dArr[i] = Double.parseDouble(str.substring(indexOf, str.indexOf(41, indexOf)).trim());
+        return j(Arrays.copyOf(dArr, i + 1));
     }
 
-    private int[] i() {
-        if (this.e == null) {
-            this.e = new int[2];
+    private static km1 j(double[] dArr) {
+        int length = (dArr.length * 3) - 2;
+        int length2 = dArr.length - 1;
+        double d = 1.0d / length2;
+        double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, length, 1);
+        double[] dArr3 = new double[length];
+        for (int i = 0; i < dArr.length; i++) {
+            double d2 = dArr[i];
+            int i2 = i + length2;
+            dArr2[i2][0] = d2;
+            double d3 = i * d;
+            dArr3[i2] = d3;
+            if (i > 0) {
+                int i3 = (length2 * 2) + i;
+                dArr2[i3][0] = d2 + 1.0d;
+                dArr3[i3] = d3 + 1.0d;
+                int i4 = i - 1;
+                dArr2[i4][0] = (d2 - 1.0d) - d;
+                dArr3[i4] = (d3 - 1.0d) - d;
+            }
         }
-        return this.e;
+        return new km1(dArr3, dArr2);
     }
 
-    private void n(int i, ViewParent viewParent) {
-        if (i == 0) {
-            this.a = viewParent;
-        } else {
-            if (i != 1) {
+    private static double k(double d, double d2, double d3, double d4, double d5, double d6) {
+        double d7 = d2 * d2;
+        double d8 = d2 * 6.0d;
+        double d9 = (((((-6.0d) * d7) * d4) + (d8 * d4)) + ((6.0d * d7) * d3)) - (d8 * d3);
+        double d10 = 3.0d * d;
+        return ((((d9 + ((d10 * d6) * d7)) + ((d10 * d5) * d7)) - (((2.0d * d) * d6) * d2)) - (((4.0d * d) * d5) * d2)) + (d * d5);
+    }
+
+    private static double l(double d, double d2, double d3, double d4, double d5, double d6) {
+        double d7 = d2 * d2;
+        double d8 = d7 * d2;
+        double d9 = 3.0d * d7;
+        double d10 = ((((((-2.0d) * d8) * d4) + (d9 * d4)) + ((d8 * 2.0d) * d3)) - (d9 * d3)) + d3;
+        double d11 = d * d6;
+        double d12 = d * d5;
+        return ((((d10 + (d11 * d8)) + (d8 * d12)) - (d11 * d7)) - (((d * 2.0d) * d5) * d7)) + (d12 * d2);
+    }
+
+    @Override // defpackage.ra0
+    public double c(double d, int i) {
+        double d2;
+        double d3;
+        double f;
+        double[] dArr = this.a;
+        int length = dArr.length;
+        int i2 = 0;
+        if (this.d) {
+            double d4 = dArr[0];
+            if (d <= d4) {
+                d2 = this.b[0][i];
+                d3 = d - d4;
+                f = f(d4, i);
+            } else {
+                int i3 = length - 1;
+                double d5 = dArr[i3];
+                if (d >= d5) {
+                    d2 = this.b[i3][i];
+                    d3 = d - d5;
+                    f = f(d5, i);
+                }
+            }
+            return d2 + (d3 * f);
+        }
+        if (d <= dArr[0]) {
+            return this.b[0][i];
+        }
+        int i4 = length - 1;
+        if (d >= dArr[i4]) {
+            return this.b[i4][i];
+        }
+        while (i2 < length - 1) {
+            double[] dArr2 = this.a;
+            double d6 = dArr2[i2];
+            if (d == d6) {
+                return this.b[i2][i];
+            }
+            int i5 = i2 + 1;
+            double d7 = dArr2[i5];
+            if (d < d7) {
+                double d8 = d7 - d6;
+                double d9 = (d - d6) / d8;
+                double[][] dArr3 = this.b;
+                double d10 = dArr3[i2][i];
+                double d11 = dArr3[i5][i];
+                double[][] dArr4 = this.c;
+                return l(d8, d9, d10, d11, dArr4[i2][i], dArr4[i5][i]);
+            }
+            i2 = i5;
+        }
+        return 0.0d;
+    }
+
+    @Override // defpackage.ra0
+    public void d(double d, double[] dArr) {
+        double[] dArr2 = this.a;
+        int length = dArr2.length;
+        int i = 0;
+        int length2 = this.b[0].length;
+        if (this.d) {
+            double d2 = dArr2[0];
+            if (d <= d2) {
+                g(d2, this.e);
+                for (int i2 = 0; i2 < length2; i2++) {
+                    dArr[i2] = this.b[0][i2] + ((d - this.a[0]) * this.e[i2]);
+                }
                 return;
             }
-            this.b = viewParent;
-        }
-    }
-
-    public boolean a(float f, float f2, boolean z) {
-        ViewParent h;
-        if (!l() || (h = h(0)) == null) {
-            return false;
-        }
-        return ky2.a(h, this.c, f, f2, z);
-    }
-
-    public boolean b(float f, float f2) {
-        ViewParent h;
-        if (!l() || (h = h(0)) == null) {
-            return false;
-        }
-        return ky2.b(h, this.c, f, f2);
-    }
-
-    public boolean c(int i, int i2, int[] iArr, int[] iArr2) {
-        return d(i, i2, iArr, iArr2, 0);
-    }
-
-    public boolean d(int i, int i2, int[] iArr, int[] iArr2, int i3) {
-        ViewParent h;
-        int i4;
-        int i5;
-        if (!l() || (h = h(i3)) == null) {
-            return false;
-        }
-        if (i == 0 && i2 == 0) {
-            if (iArr2 != null) {
-                iArr2[0] = 0;
-                iArr2[1] = 0;
+            int i3 = length - 1;
+            double d3 = dArr2[i3];
+            if (d >= d3) {
+                g(d3, this.e);
+                while (i < length2) {
+                    dArr[i] = this.b[i3][i] + ((d - this.a[i3]) * this.e[i]);
+                    i++;
+                }
+                return;
             }
-            return false;
-        }
-        if (iArr2 != null) {
-            this.c.getLocationInWindow(iArr2);
-            i4 = iArr2[0];
-            i5 = iArr2[1];
         } else {
-            i4 = 0;
-            i5 = 0;
+            if (d <= dArr2[0]) {
+                for (int i4 = 0; i4 < length2; i4++) {
+                    dArr[i4] = this.b[0][i4];
+                }
+                return;
+            }
+            int i5 = length - 1;
+            if (d >= dArr2[i5]) {
+                while (i < length2) {
+                    dArr[i] = this.b[i5][i];
+                    i++;
+                }
+                return;
+            }
         }
-        if (iArr == null) {
-            iArr = i();
+        int i6 = 0;
+        while (i6 < length - 1) {
+            if (d == this.a[i6]) {
+                for (int i7 = 0; i7 < length2; i7++) {
+                    dArr[i7] = this.b[i6][i7];
+                }
+            }
+            double[] dArr3 = this.a;
+            int i8 = i6 + 1;
+            double d4 = dArr3[i8];
+            if (d < d4) {
+                double d5 = dArr3[i6];
+                double d6 = d4 - d5;
+                double d7 = (d - d5) / d6;
+                while (i < length2) {
+                    double[][] dArr4 = this.b;
+                    double d8 = dArr4[i6][i];
+                    double d9 = dArr4[i8][i];
+                    double[][] dArr5 = this.c;
+                    dArr[i] = l(d6, d7, d8, d9, dArr5[i6][i], dArr5[i8][i]);
+                    i++;
+                }
+                return;
+            }
+            i6 = i8;
         }
-        int[] iArr3 = iArr;
-        iArr3[0] = 0;
-        iArr3[1] = 0;
-        ky2.c(h, this.c, i, i2, iArr3, i3);
-        if (iArr2 != null) {
-            this.c.getLocationInWindow(iArr2);
-            iArr2[0] = iArr2[0] - i4;
-            iArr2[1] = iArr2[1] - i5;
-        }
-        return (iArr3[0] == 0 && iArr3[1] == 0) ? false : true;
     }
 
-    public void e(int i, int i2, int i3, int i4, int[] iArr, int i5, int[] iArr2) {
-        g(i, i2, i3, i4, iArr, i5, iArr2);
-    }
-
-    public boolean f(int i, int i2, int i3, int i4, int[] iArr) {
-        return g(i, i2, i3, i4, iArr, 0, null);
-    }
-
-    public boolean j() {
-        return k(0);
-    }
-
-    public boolean k(int i) {
-        return h(i) != null;
-    }
-
-    public boolean l() {
-        return this.d;
-    }
-
-    public void m(boolean z) {
+    @Override // defpackage.ra0
+    public void e(double d, float[] fArr) {
+        double[] dArr = this.a;
+        int length = dArr.length;
+        int i = 0;
+        int length2 = this.b[0].length;
         if (this.d) {
-            ix2.P0(this.c);
-        }
-        this.d = z;
-    }
-
-    public boolean o(int i) {
-        return p(i, 0);
-    }
-
-    public boolean p(int i, int i2) {
-        if (k(i2)) {
-            return true;
-        }
-        if (!l()) {
-            return false;
-        }
-        View view = this.c;
-        for (ViewParent parent = this.c.getParent(); parent != null; parent = parent.getParent()) {
-            if (ky2.f(parent, view, this.c, i, i2)) {
-                n(i2, parent);
-                ky2.e(parent, view, this.c, i, i2);
-                return true;
+            double d2 = dArr[0];
+            if (d <= d2) {
+                g(d2, this.e);
+                for (int i2 = 0; i2 < length2; i2++) {
+                    fArr[i2] = (float) (this.b[0][i2] + ((d - this.a[0]) * this.e[i2]));
+                }
+                return;
             }
-            if (parent instanceof View) {
-                view = (View) parent;
+            int i3 = length - 1;
+            double d3 = dArr[i3];
+            if (d >= d3) {
+                g(d3, this.e);
+                while (i < length2) {
+                    fArr[i] = (float) (this.b[i3][i] + ((d - this.a[i3]) * this.e[i]));
+                    i++;
+                }
+                return;
+            }
+        } else {
+            if (d <= dArr[0]) {
+                for (int i4 = 0; i4 < length2; i4++) {
+                    fArr[i4] = (float) this.b[0][i4];
+                }
+                return;
+            }
+            int i5 = length - 1;
+            if (d >= dArr[i5]) {
+                while (i < length2) {
+                    fArr[i] = (float) this.b[i5][i];
+                    i++;
+                }
+                return;
             }
         }
-        return false;
-    }
-
-    public void q() {
-        r(0);
-    }
-
-    public void r(int i) {
-        ViewParent h = h(i);
-        if (h != null) {
-            ky2.g(h, this.c, i);
-            n(i, null);
+        int i6 = 0;
+        while (i6 < length - 1) {
+            if (d == this.a[i6]) {
+                for (int i7 = 0; i7 < length2; i7++) {
+                    fArr[i7] = (float) this.b[i6][i7];
+                }
+            }
+            double[] dArr2 = this.a;
+            int i8 = i6 + 1;
+            double d4 = dArr2[i8];
+            if (d < d4) {
+                double d5 = dArr2[i6];
+                double d6 = d4 - d5;
+                double d7 = (d - d5) / d6;
+                while (i < length2) {
+                    double[][] dArr3 = this.b;
+                    double d8 = dArr3[i6][i];
+                    double d9 = dArr3[i8][i];
+                    double[][] dArr4 = this.c;
+                    fArr[i] = (float) l(d6, d7, d8, d9, dArr4[i6][i], dArr4[i8][i]);
+                    i++;
+                }
+                return;
+            }
+            i6 = i8;
         }
+    }
+
+    @Override // defpackage.ra0
+    public double f(double d, int i) {
+        double[] dArr = this.a;
+        int length = dArr.length;
+        int i2 = 0;
+        double d2 = dArr[0];
+        if (d >= d2) {
+            d2 = dArr[length - 1];
+            if (d < d2) {
+                d2 = d;
+            }
+        }
+        while (i2 < length - 1) {
+            double[] dArr2 = this.a;
+            int i3 = i2 + 1;
+            double d3 = dArr2[i3];
+            if (d2 <= d3) {
+                double d4 = dArr2[i2];
+                double d5 = d3 - d4;
+                double[][] dArr3 = this.b;
+                double d6 = dArr3[i2][i];
+                double d7 = dArr3[i3][i];
+                double[][] dArr4 = this.c;
+                return k(d5, (d2 - d4) / d5, d6, d7, dArr4[i2][i], dArr4[i3][i]) / d5;
+            }
+            i2 = i3;
+        }
+        return 0.0d;
+    }
+
+    @Override // defpackage.ra0
+    public void g(double d, double[] dArr) {
+        double[] dArr2 = this.a;
+        int length = dArr2.length;
+        int length2 = this.b[0].length;
+        double d2 = dArr2[0];
+        if (d > d2) {
+            d2 = dArr2[length - 1];
+            if (d < d2) {
+                d2 = d;
+            }
+        }
+        int i = 0;
+        while (i < length - 1) {
+            double[] dArr3 = this.a;
+            int i2 = i + 1;
+            double d3 = dArr3[i2];
+            if (d2 <= d3) {
+                double d4 = dArr3[i];
+                double d5 = d3 - d4;
+                double d6 = (d2 - d4) / d5;
+                for (int i3 = 0; i3 < length2; i3++) {
+                    double[][] dArr4 = this.b;
+                    double d7 = dArr4[i][i3];
+                    double d8 = dArr4[i2][i3];
+                    double[][] dArr5 = this.c;
+                    dArr[i3] = k(d5, d6, d7, d8, dArr5[i][i3], dArr5[i2][i3]) / d5;
+                }
+                return;
+            }
+            i = i2;
+        }
+    }
+
+    @Override // defpackage.ra0
+    public double[] h() {
+        return this.a;
     }
 }

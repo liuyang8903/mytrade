@@ -6,14 +6,14 @@ import android.os.Parcelable;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.c52;
-import defpackage.l20;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.l30;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.xe2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class Status extends AbstractSafeParcelable implements c52, ReflectedParcelable {
+public final class Status extends AbstractSafeParcelable implements xe2, ReflectedParcelable {
     private final int m;
     private final String n;
     private final PendingIntent o;
@@ -35,58 +35,58 @@ public final class Status extends AbstractSafeParcelable implements c52, Reflect
         this.p = connectionResult;
     }
 
-    public ConnectionResult c0() {
-        return this.p;
-    }
-
-    public int d0() {
-        return this.m;
-    }
-
     public boolean equals(Object obj) {
         if (!(obj instanceof Status)) {
             return false;
         }
         Status status = (Status) obj;
-        return this.m == status.m && sp1.a(this.n, status.n) && sp1.a(this.o, status.o) && sp1.a(this.p, status.p);
-    }
-
-    public String g0() {
-        return this.n;
-    }
-
-    public boolean h0() {
-        return this.o != null;
+        return this.m == status.m && rx1.a(this.n, status.n) && rx1.a(this.o, status.o) && rx1.a(this.p, status.p);
     }
 
     public int hashCode() {
-        return sp1.b(Integer.valueOf(this.m), this.n, this.o, this.p);
+        return rx1.b(Integer.valueOf(this.m), this.n, this.o, this.p);
     }
 
-    public boolean i0() {
+    public ConnectionResult m0() {
+        return this.p;
+    }
+
+    public int n0() {
+        return this.m;
+    }
+
+    public String o0() {
+        return this.n;
+    }
+
+    public boolean p0() {
+        return this.o != null;
+    }
+
+    public boolean q0() {
         return this.m <= 0;
     }
 
-    public final String j0() {
+    public final String r0() {
         String str = this.n;
-        return str != null ? str : l20.a(this.m);
+        return str != null ? str : l30.a(this.m);
     }
 
     public String toString() {
-        sp1.a c = sp1.c(this);
-        c.a("statusCode", j0());
+        rx1.a c = rx1.c(this);
+        c.a("statusCode", r0());
         c.a("resolution", this.o);
         return c.toString();
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, d0());
-        z72.t(parcel, 2, g0(), false);
-        z72.r(parcel, 3, this.o, i, false);
-        z72.r(parcel, 4, c0(), i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, n0());
+        pi2.t(parcel, 2, o0(), false);
+        pi2.r(parcel, 3, this.o, i, false);
+        pi2.r(parcel, 4, m0(), i, false);
+        pi2.b(parcel, a);
     }
 
     public Status(int i) {
@@ -102,15 +102,15 @@ public final class Status extends AbstractSafeParcelable implements c52, Reflect
     }
 
     public Status(ConnectionResult connectionResult, String str, int i) {
-        this(i, str, connectionResult.g0(), connectionResult);
+        this(i, str, connectionResult.o0(), connectionResult);
     }
 
     public Status(int i, String str, PendingIntent pendingIntent) {
         this(i, str, pendingIntent, null);
     }
 
-    @Override // defpackage.c52
-    public Status W() {
+    @Override // defpackage.xe2
+    public Status c0() {
         return this;
     }
 }

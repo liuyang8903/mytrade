@@ -7,10 +7,10 @@ import android.text.Editable;
 import android.view.KeyEvent;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
-import defpackage.bt2;
-import defpackage.e8;
-import defpackage.mh0;
-import defpackage.ow1;
+import defpackage.b52;
+import defpackage.b8;
+import defpackage.j63;
+import defpackage.zj0;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
@@ -19,7 +19,7 @@ import java.util.Set;
 import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class e {
     private static final Object o = new Object();
@@ -35,20 +35,20 @@ public class e {
     private final boolean k;
     private final int l;
     private final int m;
-    private final InterfaceC0019e n;
+    private final InterfaceC0018e n;
     private final ReadWriteLock a = new ReentrantReadWriteLock();
     private volatile int c = 3;
     private final Handler d = new Handler(Looper.getMainLooper());
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a extends b {
         private volatile androidx.emoji2.text.h b;
         private volatile l c;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.emoji2.text.e$a$a, reason: collision with other inner class name */
-        class C0018a extends i {
-            C0018a() {
+        class C0017a extends i {
+            C0017a() {
             }
 
             @Override // androidx.emoji2.text.e.i
@@ -69,7 +69,7 @@ public class e {
         @Override // androidx.emoji2.text.e.b
         void a() {
             try {
-                this.a.f.a(new C0018a());
+                this.a.f.a(new C0017a());
             } catch (Throwable th) {
                 this.a.n(th);
             }
@@ -94,14 +94,14 @@ public class e {
             this.c = lVar;
             l lVar2 = this.c;
             j jVar = this.a.g;
-            InterfaceC0019e interfaceC0019e = this.a.n;
+            InterfaceC0018e interfaceC0018e = this.a.n;
             e eVar = this.a;
-            this.b = new androidx.emoji2.text.h(lVar2, jVar, interfaceC0019e, eVar.i, eVar.j, androidx.emoji2.text.g.a());
+            this.b = new androidx.emoji2.text.h(lVar2, jVar, interfaceC0018e, eVar.i, eVar.j, androidx.emoji2.text.g.a());
             this.a.o();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         final e a;
 
@@ -116,7 +116,7 @@ public class e {
         abstract void c(EditorInfo editorInfo);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class c {
         final h a;
         j b;
@@ -127,10 +127,10 @@ public class e {
         boolean g;
         int h = -16711936;
         int i = 0;
-        InterfaceC0019e j = new androidx.emoji2.text.d();
+        InterfaceC0018e j = new androidx.emoji2.text.d();
 
         protected c(h hVar) {
-            ow1.h(hVar, "metadataLoader cannot be null.");
+            b52.h(hVar, "metadataLoader cannot be null.");
             this.a = hVar;
         }
 
@@ -144,28 +144,28 @@ public class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class d implements j {
         @Override // androidx.emoji2.text.e.j
-        public mh0 a(m mVar) {
-            return new bt2(mVar);
+        public zj0 a(m mVar) {
+            return new j63(mVar);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.emoji2.text.e$e, reason: collision with other inner class name */
-    public interface InterfaceC0019e {
+    public interface InterfaceC0018e {
         boolean a(CharSequence charSequence, int i, int i2, int i3);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class g implements Runnable {
         private final List m;
         private final Throwable n;
         private final int o;
 
         g(f fVar, int i) {
-            this(Arrays.asList((f) ow1.h(fVar, "initCallback cannot be null")), i, null);
+            this(Arrays.asList((f) b52.h(fVar, "initCallback cannot be null")), i, null);
         }
 
         @Override // java.lang.Runnable
@@ -190,28 +190,28 @@ public class e {
         }
 
         g(Collection collection, int i, Throwable th) {
-            ow1.h(collection, "initCallbacks cannot be null");
+            b52.h(collection, "initCallbacks cannot be null");
             this.m = new ArrayList(collection);
             this.o = i;
             this.n = th;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface h {
         void a(i iVar);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class i {
         public abstract void a(Throwable th);
 
         public abstract void b(l lVar);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface j {
-        mh0 a(m mVar);
+        zj0 a(m mVar);
     }
 
     private e(c cVar) {
@@ -223,13 +223,13 @@ public class e {
         this.f = cVar.a;
         this.m = cVar.i;
         this.n = cVar.j;
-        e8 e8Var = new e8();
-        this.b = e8Var;
+        b8 b8Var = new b8();
+        this.b = b8Var;
         j jVar = cVar.b;
         this.g = jVar == null ? new d() : jVar;
         Set set = cVar.f;
         if (set != null && !set.isEmpty()) {
-            e8Var.addAll(cVar.f);
+            b8Var.addAll(cVar.f);
         }
         this.e = new a(this);
         m();
@@ -239,7 +239,7 @@ public class e {
         e eVar;
         synchronized (o) {
             eVar = q;
-            ow1.i(eVar != null, "EmojiCompat is not initialized.\n\nYou must initialize EmojiCompat prior to referencing the EmojiCompat instance.\n\nThe most likely cause of this error is disabling the EmojiCompatInitializer\neither explicitly in AndroidManifest.xml, or by including\nandroidx.emoji2:emoji2-bundled.\n\nAutomatic initialization is typically performed by EmojiCompatInitializer. If\nyou are not expecting to initialize EmojiCompat manually in your application,\nplease check to ensure it has not been removed from your APK's manifest. You can\ndo this in Android Studio using Build > Analyze APK.\n\nIn the APK Analyzer, ensure that the startup entry for\nEmojiCompatInitializer and InitializationProvider is present in\n AndroidManifest.xml. If it is missing or contains tools:node=\"remove\", and you\nintend to use automatic configuration, verify:\n\n  1. Your application does not include emoji2-bundled\n  2. All modules do not contain an exclusion manifest rule for\n     EmojiCompatInitializer or InitializationProvider. For more information\n     about manifest exclusions see the documentation for the androidx startup\n     library.\n\nIf you intend to use emoji2-bundled, please call EmojiCompat.init. You can\nlearn more in the documentation for BundledEmojiCompatConfig.\n\nIf you intended to perform manual configuration, it is recommended that you call\nEmojiCompat.init immediately on application startup.\n\nIf you still cannot resolve this issue, please open a bug with your specific\nconfiguration to help improve error message.");
+            b52.i(eVar != null, "EmojiCompat is not initialized.\n\nYou must initialize EmojiCompat prior to referencing the EmojiCompat instance.\n\nThe most likely cause of this error is disabling the EmojiCompatInitializer\neither explicitly in AndroidManifest.xml, or by including\nandroidx.emoji2:emoji2-bundled.\n\nAutomatic initialization is typically performed by EmojiCompatInitializer. If\nyou are not expecting to initialize EmojiCompat manually in your application,\nplease check to ensure it has not been removed from your APK's manifest. You can\ndo this in Android Studio using Build > Analyze APK.\n\nIn the APK Analyzer, ensure that the startup entry for\nEmojiCompatInitializer and InitializationProvider is present in\n AndroidManifest.xml. If it is missing or contains tools:node=\"remove\", and you\nintend to use automatic configuration, verify:\n\n  1. Your application does not include emoji2-bundled\n  2. All modules do not contain an exclusion manifest rule for\n     EmojiCompatInitializer or InitializationProvider. For more information\n     about manifest exclusions see the documentation for the androidx startup\n     library.\n\nIf you intend to use emoji2-bundled, please call EmojiCompat.init. You can\nlearn more in the documentation for BundledEmojiCompatConfig.\n\nIf you intended to perform manual configuration, it is recommended that you call\nEmojiCompat.init immediately on application startup.\n\nIf you still cannot resolve this issue, please open a bug with your specific\nconfiguration to help improve error message.");
         }
         return eVar;
     }
@@ -314,7 +314,7 @@ public class e {
     }
 
     public void l() {
-        ow1.i(this.m == 1, "Set metadataLoadStrategy to LOAD_STRATEGY_MANUAL to execute manual loading");
+        b52.i(this.m == 1, "Set metadataLoadStrategy to LOAD_STRATEGY_MANUAL to execute manual loading");
         if (k()) {
             return;
         }
@@ -374,24 +374,30 @@ public class e {
     }
 
     public CharSequence s(CharSequence charSequence, int i2, int i3, int i4, int i5) {
-        ow1.i(k(), "Not initialized yet");
-        ow1.e(i2, "start cannot be negative");
-        ow1.e(i3, "end cannot be negative");
-        ow1.e(i4, "maxEmojiCount cannot be negative");
-        ow1.b(i2 <= i3, "start should be <= than end");
+        boolean z;
+        b52.i(k(), "Not initialized yet");
+        b52.e(i2, "start cannot be negative");
+        b52.e(i3, "end cannot be negative");
+        b52.e(i4, "maxEmojiCount cannot be negative");
+        b52.b(i2 <= i3, "start should be <= than end");
         if (charSequence == null) {
             return null;
         }
-        ow1.b(i2 <= charSequence.length(), "start should be < than charSequence length");
-        ow1.b(i3 <= charSequence.length(), "end should be < than charSequence length");
+        b52.b(i2 <= charSequence.length(), "start should be < than charSequence length");
+        b52.b(i3 <= charSequence.length(), "end should be < than charSequence length");
         if (charSequence.length() == 0 || i2 == i3) {
             return charSequence;
         }
-        return this.e.b(charSequence, i2, i3, i4, i5 != 1 ? i5 != 2 ? this.h : false : true);
+        if (i5 != 1) {
+            z = i5 != 2 ? this.h : false;
+        } else {
+            z = true;
+        }
+        return this.e.b(charSequence, i2, i3, i4, z);
     }
 
     public void t(f fVar) {
-        ow1.h(fVar, "initCallback cannot be null");
+        b52.h(fVar, "initCallback cannot be null");
         this.a.writeLock().lock();
         try {
             if (this.c != 1 && this.c != 2) {
@@ -407,7 +413,7 @@ public class e {
     }
 
     public void u(f fVar) {
-        ow1.h(fVar, "initCallback cannot be null");
+        b52.h(fVar, "initCallback cannot be null");
         this.a.writeLock().lock();
         try {
             this.b.remove(fVar);
@@ -426,7 +432,7 @@ public class e {
         this.e.c(editorInfo);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class f {
         public void b() {
         }

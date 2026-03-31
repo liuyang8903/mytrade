@@ -6,7 +6,8 @@
     android:paddingBottom="@dimen/chat_quote_padding_vrt"
     android:visibility="gone"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content">
+    android:layout_height="wrap_content"
+    android:paddingVertical="@dimen/chat_quote_padding_vrt">
     <androidx.appcompat.widget.AppCompatImageView
         android:layout_width="2dp"
         android:layout_height="0dp"
@@ -64,6 +65,7 @@
         android:src="@drawable/ic_close_button"
         android:contentDescription="@string/content_desc_chat_quote_close"
         android:layout_marginEnd="8dp"
+        android:paddingHorizontal="@dimen/chat_quote_close_icon_padding_hrz"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>
 </androidx.constraintlayout.widget.ConstraintLayout>

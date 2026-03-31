@@ -1,11 +1,14 @@
 package defpackage;
 
-import android.graphics.Typeface;
+import java.io.InputStream;
+import java.io.OutputStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class un2 {
-    public abstract void a(int i);
+public interface un2 {
+    Object a();
 
-    public abstract void b(Typeface typeface, boolean z);
+    Object b(Object obj, OutputStream outputStream, s80 s80Var);
+
+    Object c(InputStream inputStream, s80 s80Var);
 }

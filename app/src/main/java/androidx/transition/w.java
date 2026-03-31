@@ -3,11 +3,11 @@ package androidx.transition;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewTreeObserver;
-import defpackage.c8;
+import defpackage.z7;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class w {
     private static Transition a = new AutoTransition();
@@ -28,15 +28,15 @@ public abstract class w {
         c(viewGroup, clone);
     }
 
-    static c8 b() {
-        c8 c8Var;
+    static z7 b() {
+        z7 z7Var;
         WeakReference weakReference = (WeakReference) b.get();
-        if (weakReference != null && (c8Var = (c8) weakReference.get()) != null) {
-            return c8Var;
+        if (weakReference != null && (z7Var = (z7) weakReference.get()) != null) {
+            return z7Var;
         }
-        c8 c8Var2 = new c8();
-        b.set(new WeakReference(c8Var2));
-        return c8Var2;
+        z7 z7Var2 = new z7();
+        b.set(new WeakReference(z7Var2));
+        return z7Var2;
     }
 
     private static void c(ViewGroup viewGroup, Transition transition) {
@@ -56,33 +56,33 @@ public abstract class w {
             while (i < size) {
                 Object obj = arrayList.get(i);
                 i++;
-                ((Transition) obj).Y(viewGroup);
+                ((Transition) obj).d0(viewGroup);
             }
         }
         if (transition != null) {
-            transition.p(viewGroup, true);
+            transition.q(viewGroup, true);
         }
         n.a(viewGroup);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a implements ViewTreeObserver.OnPreDrawListener, View.OnAttachStateChangeListener {
         Transition m;
         ViewGroup n;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.transition.w$a$a, reason: collision with other inner class name */
-        class C0052a extends v {
-            final /* synthetic */ c8 a;
+        class C0051a extends v {
+            final /* synthetic */ z7 a;
 
-            C0052a(c8 c8Var) {
-                this.a = c8Var;
+            C0051a(z7 z7Var) {
+                this.a = z7Var;
             }
 
-            @Override // androidx.transition.Transition.f
+            @Override // androidx.transition.Transition.g
             public void d(Transition transition) {
                 ((ArrayList) this.a.get(a.this.n)).remove(transition);
-                transition.a0(this);
+                transition.f0(this);
             }
         }
 
@@ -102,7 +102,7 @@ public abstract class w {
             if (!w.c.remove(this.n)) {
                 return true;
             }
-            c8 b = w.b();
+            z7 b = w.b();
             ArrayList arrayList = (ArrayList) b.get(this.n);
             ArrayList arrayList2 = null;
             if (arrayList == null) {
@@ -112,18 +112,18 @@ public abstract class w {
                 arrayList2 = new ArrayList(arrayList);
             }
             arrayList.add(this.m);
-            this.m.b(new C0052a(b));
+            this.m.a(new C0051a(b));
             int i = 0;
-            this.m.p(this.n, false);
+            this.m.q(this.n, false);
             if (arrayList2 != null) {
                 int size = arrayList2.size();
                 while (i < size) {
                     Object obj = arrayList2.get(i);
                     i++;
-                    ((Transition) obj).c0(this.n);
+                    ((Transition) obj).h0(this.n);
                 }
             }
-            this.m.Z(this.n);
+            this.m.e0(this.n);
             return true;
         }
 
@@ -138,10 +138,10 @@ public abstract class w {
                 while (i < size) {
                     Object obj = arrayList.get(i);
                     i++;
-                    ((Transition) obj).c0(this.n);
+                    ((Transition) obj).h0(this.n);
                 }
             }
-            this.m.q(true);
+            this.m.r(true);
         }
 
         @Override // android.view.View.OnAttachStateChangeListener

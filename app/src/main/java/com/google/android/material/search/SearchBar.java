@@ -10,12 +10,12 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import android.util.AttributeSet;
-import android.view.Menu;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.accessibility.AccessibilityManager;
+import android.view.ViewParent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.EditText;
+import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.appcompat.widget.ActionMenuView;
@@ -23,47 +23,53 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.customview.view.AbsSavedState;
 import com.google.android.material.appbar.AppBarLayout;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.d0;
-import defpackage.gd1;
-import defpackage.he2;
-import defpackage.ix2;
-import defpackage.jc1;
-import defpackage.lf0;
-import defpackage.mq2;
-import defpackage.nd1;
-import defpackage.o02;
-import defpackage.od1;
-import defpackage.so2;
-import defpackage.t02;
+import defpackage.da2;
+import defpackage.jp2;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.n92;
+import defpackage.pi1;
+import defpackage.rh0;
+import defpackage.v03;
+import defpackage.y23;
+import defpackage.y92;
+import defpackage.yi1;
+import defpackage.zi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SearchBar extends Toolbar {
-    private static final int x0 = b22.v;
+    private static final int F0 = lb2.y;
+    private boolean A0;
+    private int B0;
+    private ActionMenuView C0;
+    private ImageButton D0;
+    private final AppBarLayout.e E0;
     private final TextView i0;
-    private final boolean j0;
-    private final boolean k0;
-    private final com.google.android.material.search.a l0;
-    private final Drawable m0;
-    private final boolean n0;
+    private final TextView j0;
+    private final FrameLayout k0;
+    private final int l0;
+    private boolean m0;
+    private final ColorStateList n0;
     private final boolean o0;
-    private View p0;
-    private Integer q0;
-    private Drawable r0;
-    private int s0;
-    private boolean t0;
-    private nd1 u0;
-    private final AccessibilityManager v0;
-    private final d0.a w0;
+    private final boolean p0;
+    private final com.google.android.material.search.a q0;
+    private final Drawable r0;
+    private final boolean s0;
+    private final boolean t0;
+    private View u0;
+    private Integer v0;
+    private Drawable w0;
+    private int x0;
+    private boolean y0;
+    private yi1 z0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         String o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -107,126 +113,185 @@ public class SearchBar extends Toolbar {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements View.OnAttachStateChangeListener {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends AppBarLayout.e {
         a() {
         }
 
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewAttachedToWindow(View view) {
-            d0.a(SearchBar.this.v0, SearchBar.this.w0);
-        }
-
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewDetachedFromWindow(View view) {
-            d0.b(SearchBar.this.v0, SearchBar.this.w0);
+        @Override // com.google.android.material.appbar.AppBarLayout.e
+        public void a(float f, int i, float f2) {
+            if (SearchBar.this.n0 != null) {
+                SearchBar.this.z0.i0(ColorStateList.valueOf(pi1.j(SearchBar.this.l0, SearchBar.this.n0.getDefaultColor(), f2)));
+            }
         }
     }
 
     public SearchBar(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.R);
+        this(context, attributeSet, m92.O);
     }
 
-    private int W(int i, int i2) {
+    private void W() {
+        AppBarLayout appBarLayoutParentIfExists = getAppBarLayoutParentIfExists();
+        if (appBarLayoutParentIfExists == null || this.n0 == null) {
+            return;
+        }
+        appBarLayoutParentIfExists.c(this.E0);
+    }
+
+    private int X(int i, int i2) {
         return i == 0 ? i2 : i;
     }
 
-    private void X(he2 he2Var, int i, float f, float f2, int i2) {
-        nd1 nd1Var = new nd1(he2Var);
-        this.u0 = nd1Var;
-        nd1Var.Q(getContext());
-        this.u0.a0(f);
-        if (f2 >= 0.0f) {
-            this.u0.j0(f2, i2);
+    private ActionMenuView Y() {
+        if (this.C0 == null) {
+            this.C0 = y23.a(this);
         }
-        int d = gd1.d(this, c02.p);
-        this.u0.b0(ColorStateList.valueOf(i));
-        ColorStateList valueOf = ColorStateList.valueOf(d);
-        nd1 nd1Var2 = this.u0;
-        ix2.u0(this, new RippleDrawable(valueOf, nd1Var2, nd1Var2));
+        return this.C0;
     }
 
-    private void Y() {
-        setNavigationIcon(getNavigationIcon() == null ? this.m0 : getNavigationIcon());
+    private ImageButton Z() {
+        if (this.D0 == null) {
+            this.D0 = y23.d(this);
+        }
+        return this.D0;
+    }
+
+    private void a0(jp2 jp2Var, int i, float f, float f2, int i2) {
+        yi1 yi1Var = new yi1(jp2Var);
+        this.z0 = yi1Var;
+        yi1Var.W(getContext());
+        this.z0.h0(f);
+        if (f2 >= 0.0f) {
+            this.z0.s0(f2, i2);
+        }
+        int d = pi1.d(this, n92.t);
+        this.z0.i0(ColorStateList.valueOf(i));
+        ColorStateList valueOf = ColorStateList.valueOf(d);
+        yi1 yi1Var2 = this.z0;
+        setBackground(new RippleDrawable(valueOf, yi1Var2, yi1Var2));
+    }
+
+    private void b0() {
+        setNavigationIcon(getNavigationIcon() == null ? this.r0 : getNavigationIcon());
         setNavigationIconDecorative(true);
     }
 
-    private void Z(int i, String str, String str2) {
+    private void c0(int i, String str, String str2) {
         if (i != -1) {
-            so2.r(this.i0, i);
+            v03.o(this.i0, i);
+            v03.o(this.j0, i);
         }
         setText(str);
         setHint(str2);
-        if (getNavigationIcon() == null) {
-            jc1.d((ViewGroup.MarginLayoutParams) this.i0.getLayoutParams(), getResources().getDimensionPixelSize(o02.N));
-        }
+        setTextCentered(this.A0);
     }
 
-    private void a0() {
-        View view = this.p0;
-        if (view == null) {
-            return;
-        }
-        int measuredWidth = view.getMeasuredWidth();
-        int measuredWidth2 = (getMeasuredWidth() / 2) - (measuredWidth / 2);
-        int i = measuredWidth2 + measuredWidth;
-        int measuredHeight = this.p0.getMeasuredHeight();
-        int measuredHeight2 = (getMeasuredHeight() / 2) - (measuredHeight / 2);
-        b0(this.p0, measuredWidth2, measuredHeight2, i, measuredHeight2 + measuredHeight);
-    }
-
-    private void b0(View view, int i, int i2, int i3, int i4) {
-        if (ix2.C(this) == 1) {
+    private void d0(View view, int i, int i2, int i3, int i4) {
+        if (getLayoutDirection() == 1) {
             view.layout(getMeasuredWidth() - i3, i2, getMeasuredWidth() - i, i4);
         } else {
             view.layout(i, i2, i3, i4);
         }
     }
 
-    private Drawable c0(Drawable drawable) {
+    private void e0() {
+        int measuredWidth = (getMeasuredWidth() / 2) - (this.k0.getMeasuredWidth() / 2);
+        int measuredWidth2 = this.k0.getMeasuredWidth() + measuredWidth;
+        int measuredHeight = (getMeasuredHeight() / 2) - (this.k0.getMeasuredHeight() / 2);
+        int measuredHeight2 = this.k0.getMeasuredHeight() + measuredHeight;
+        boolean z = getLayoutDirection() == 1;
+        ActionMenuView Y = Y();
+        ImageButton Z = Z();
+        int measuredWidth3 = (this.k0.getMeasuredWidth() / 2) - (this.i0.getMeasuredWidth() / 2);
+        int measuredWidth4 = this.i0.getMeasuredWidth() + measuredWidth3;
+        int i = measuredWidth3 + measuredWidth;
+        int i2 = measuredWidth4 + measuredWidth;
+        ActionMenuView actionMenuView = z ? Y : Z;
+        if (z) {
+            Y = Z;
+        }
+        int max = actionMenuView != null ? Math.max(actionMenuView.getRight() - i, 0) : 0;
+        int i3 = i + max;
+        int i4 = i2 + max;
+        int max2 = Y != null ? Math.max(i4 - Y.getLeft(), 0) : 0;
+        int i5 = i3 - max2;
+        int i6 = i4 - max2;
+        int max3 = ((max - max2) + Math.max(Math.max(getPaddingLeft() - i5, getContentInsetLeft() - i5), 0)) - Math.max(Math.max(i6 - (getMeasuredWidth() - getPaddingRight()), i6 - (getMeasuredWidth() - getContentInsetRight())), 0);
+        this.k0.layout(measuredWidth + max3, measuredHeight, measuredWidth2 + max3, measuredHeight2);
+    }
+
+    private void f0(View view) {
+        if (view == null) {
+            return;
+        }
+        int measuredWidth = view.getMeasuredWidth();
+        int measuredWidth2 = (getMeasuredWidth() / 2) - (measuredWidth / 2);
+        int i = measuredWidth2 + measuredWidth;
+        int measuredHeight = view.getMeasuredHeight();
+        int measuredHeight2 = (getMeasuredHeight() / 2) - (measuredHeight / 2);
+        d0(view, measuredWidth2, measuredHeight2, i, measuredHeight2 + measuredHeight);
+    }
+
+    private Drawable g0(Drawable drawable) {
         int d;
-        if (!this.n0 || drawable == null) {
+        if (!this.s0 || drawable == null) {
             return drawable;
         }
-        Integer num = this.q0;
+        Integer num = this.v0;
         if (num != null) {
             d = num.intValue();
         } else {
-            d = gd1.d(this, drawable == this.m0 ? c02.t : c02.s);
+            d = pi1.d(this, drawable == this.r0 ? m92.n : m92.m);
         }
-        Drawable r = lf0.r(drawable.mutate());
-        lf0.n(r, d);
+        Drawable r = rh0.r(drawable.mutate());
+        r.setTint(d);
         return r;
     }
 
-    private void d0(int i, int i2) {
-        View view = this.p0;
+    private AppBarLayout getAppBarLayoutParentIfExists() {
+        for (ViewParent parent = getParent(); parent != null; parent = parent.getParent()) {
+            if (parent instanceof AppBarLayout) {
+                return (AppBarLayout) parent;
+            }
+        }
+        return null;
+    }
+
+    private void h0(int i, int i2) {
+        View view = this.u0;
         if (view != null) {
             view.measure(i, i2);
         }
     }
 
-    private void e0() {
-        if (this.k0 && (getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) {
-            Resources resources = getResources();
-            int dimensionPixelSize = resources.getDimensionPixelSize(o02.L);
-            int dimensionPixelSize2 = resources.getDimensionPixelSize(getDefaultMarginVerticalResource());
-            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) getLayoutParams();
-            marginLayoutParams.leftMargin = W(marginLayoutParams.leftMargin, dimensionPixelSize);
-            marginLayoutParams.topMargin = W(marginLayoutParams.topMargin, dimensionPixelSize2);
-            marginLayoutParams.rightMargin = W(marginLayoutParams.rightMargin, dimensionPixelSize);
-            marginLayoutParams.bottomMargin = W(marginLayoutParams.bottomMargin, dimensionPixelSize2);
+    private void i0() {
+        AppBarLayout appBarLayoutParentIfExists = getAppBarLayoutParentIfExists();
+        if (appBarLayoutParentIfExists != null) {
+            appBarLayoutParentIfExists.y(this.E0);
         }
     }
 
-    private void f0() {
+    private void j0() {
+        if (this.p0 && (getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) {
+            Resources resources = getResources();
+            int dimensionPixelSize = resources.getDimensionPixelSize(y92.T);
+            int dimensionPixelSize2 = resources.getDimensionPixelSize(getDefaultMarginVerticalResource());
+            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) getLayoutParams();
+            marginLayoutParams.leftMargin = X(marginLayoutParams.leftMargin, dimensionPixelSize);
+            marginLayoutParams.topMargin = X(marginLayoutParams.topMargin, dimensionPixelSize2);
+            marginLayoutParams.rightMargin = X(marginLayoutParams.rightMargin, dimensionPixelSize);
+            marginLayoutParams.bottomMargin = X(marginLayoutParams.bottomMargin, dimensionPixelSize2);
+        }
+    }
+
+    private void k0() {
         if (Build.VERSION.SDK_INT < 34) {
             return;
         }
         boolean z = getLayoutDirection() == 1;
-        ImageButton d = mq2.d(this);
+        ImageButton d = y23.d(this);
         int width = (d == null || !d.isClickable()) ? 0 : z ? getWidth() - d.getLeft() : d.getRight();
-        ActionMenuView a2 = mq2.a(this);
+        ActionMenuView a2 = y23.a(this);
         int right = a2 != null ? z ? a2.getRight() : getWidth() - a2.getLeft() : 0;
         float f = -(z ? right : width);
         if (!z) {
@@ -235,10 +300,10 @@ public class SearchBar extends Toolbar {
         setHandwritingBoundsOffsets(f, 0.0f, -width, 0.0f);
     }
 
-    private void g0() {
+    private void l0() {
         if (getLayoutParams() instanceof AppBarLayout.LayoutParams) {
             AppBarLayout.LayoutParams layoutParams = (AppBarLayout.LayoutParams) getLayoutParams();
-            if (this.t0) {
+            if (this.y0) {
                 if (layoutParams.c() == 0) {
                     layoutParams.g(53);
                 }
@@ -248,17 +313,7 @@ public class SearchBar extends Toolbar {
         }
     }
 
-    private void h0() {
-        AccessibilityManager accessibilityManager = this.v0;
-        if (accessibilityManager != null) {
-            if (accessibilityManager.isEnabled() && this.v0.isTouchExplorationEnabled()) {
-                setFocusableInTouchMode(true);
-            }
-            addOnAttachStateChangeListener(new a());
-        }
-    }
-
-    private void j0(AttributeSet attributeSet) {
+    private void n0(AttributeSet attributeSet) {
         if (attributeSet == null) {
             return;
         }
@@ -271,7 +326,7 @@ public class SearchBar extends Toolbar {
     }
 
     private void setNavigationIconDecorative(boolean z) {
-        ImageButton d = mq2.d(this);
+        ImageButton d = y23.d(this);
         if (d == null) {
             return;
         }
@@ -279,87 +334,107 @@ public class SearchBar extends Toolbar {
         d.setFocusable(!z);
         Drawable background = d.getBackground();
         if (background != null) {
-            this.r0 = background;
+            this.w0 = background;
         }
-        d.setBackgroundDrawable(z ? null : this.r0);
-        f0();
+        d.setBackgroundDrawable(z ? null : this.w0);
+        k0();
     }
 
     @Override // android.view.ViewGroup
     public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
-        if (this.j0 && this.p0 == null && !(view instanceof ActionMenuView)) {
-            this.p0 = view;
+        if (this.o0 && this.u0 == null && !(view instanceof ActionMenuView)) {
+            this.u0 = view;
             view.setAlpha(0.0f);
         }
         super.addView(view, i, layoutParams);
     }
 
     public View getCenterView() {
-        return this.p0;
+        return this.u0;
     }
 
     float getCompatElevation() {
-        nd1 nd1Var = this.u0;
-        return nd1Var != null ? nd1Var.w() : ix2.w(this);
+        yi1 yi1Var = this.z0;
+        return yi1Var != null ? yi1Var.C() : getElevation();
     }
 
     public float getCornerSize() {
-        return this.u0.J();
+        return this.z0.P();
     }
 
     protected int getDefaultMarginVerticalResource() {
-        return o02.M;
+        return y92.U;
     }
 
     protected int getDefaultNavigationIconResource() {
-        return t02.c;
+        return da2.d;
     }
 
     public CharSequence getHint() {
         return this.i0.getHint();
     }
 
+    public int getMaxWidth() {
+        return this.B0;
+    }
+
     int getMenuResId() {
-        return this.s0;
+        return this.x0;
+    }
+
+    TextView getPlaceholderTextView() {
+        return this.j0;
     }
 
     public int getStrokeColor() {
-        return this.u0.F().getDefaultColor();
+        return this.z0.L().getDefaultColor();
     }
 
     public float getStrokeWidth() {
-        return this.u0.H();
+        return this.z0.N();
     }
 
     public CharSequence getText() {
         return this.i0.getText();
     }
 
+    public boolean getTextCentered() {
+        return this.A0;
+    }
+
     public TextView getTextView() {
         return this.i0;
     }
 
-    public void i0() {
-        this.l0.b(this);
+    public void m0() {
+        this.q0.b(this);
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.f(this, this.u0);
-        e0();
-        g0();
+        zi1.f(this, this.z0);
+        j0();
+        l0();
+        if (this.m0) {
+            W();
+        }
+    }
+
+    @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
+    protected void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        i0();
     }
 
     @Override // android.view.View
     public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
         accessibilityNodeInfo.setClassName(EditText.class.getCanonicalName());
-        int i = Build.VERSION.SDK_INT;
         accessibilityNodeInfo.setEditable(isEnabled());
         CharSequence text = getText();
         boolean isEmpty = TextUtils.isEmpty(text);
-        if (i >= 26) {
+        if (Build.VERSION.SDK_INT >= 26) {
             accessibilityNodeInfo.setHintText(getHint());
             accessibilityNodeInfo.setShowingHintText(isEmpty);
         }
@@ -372,14 +447,25 @@ public class SearchBar extends Toolbar {
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
     protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
-        a0();
-        f0();
+        View view = this.u0;
+        if (view != null) {
+            f0(view);
+        }
+        k0();
+        if (this.i0 == null || !this.A0) {
+            return;
+        }
+        e0();
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.View
     protected void onMeasure(int i, int i2) {
+        int i3 = this.B0;
+        if (i3 >= 0 && i3 < View.MeasureSpec.getSize(i)) {
+            i = View.MeasureSpec.makeMeasureSpec(this.B0, View.MeasureSpec.getMode(i));
+        }
         super.onMeasure(i, i2);
-        d0(i, i2);
+        h0(i, i2);
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.View
@@ -402,10 +488,10 @@ public class SearchBar extends Toolbar {
     }
 
     public void setCenterView(View view) {
-        View view2 = this.p0;
+        View view2 = this.u0;
         if (view2 != null) {
             removeView(view2);
-            this.p0 = null;
+            this.u0 = null;
         }
         if (view != null) {
             addView(view);
@@ -413,16 +499,16 @@ public class SearchBar extends Toolbar {
     }
 
     public void setDefaultScrollFlagsEnabled(boolean z) {
-        this.t0 = z;
-        g0();
+        this.y0 = z;
+        l0();
     }
 
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        nd1 nd1Var = this.u0;
-        if (nd1Var != null) {
-            nd1Var.a0(f);
+        yi1 yi1Var = this.z0;
+        if (yi1Var != null) {
+            yi1Var.h0(f);
         }
     }
 
@@ -430,14 +516,30 @@ public class SearchBar extends Toolbar {
         this.i0.setHint(charSequence);
     }
 
+    public void setLiftOnScroll(boolean z) {
+        this.m0 = z;
+        if (z) {
+            W();
+        } else {
+            i0();
+        }
+    }
+
+    public void setMaxWidth(int i) {
+        if (this.B0 != i) {
+            this.B0 = i;
+            requestLayout();
+        }
+    }
+
     @Override // androidx.appcompat.widget.Toolbar
     public void setNavigationIcon(Drawable drawable) {
-        super.setNavigationIcon(c0(drawable));
+        super.setNavigationIcon(g0(drawable));
     }
 
     @Override // androidx.appcompat.widget.Toolbar
     public void setNavigationOnClickListener(View.OnClickListener onClickListener) {
-        if (this.o0) {
+        if (this.t0) {
             return;
         }
         super.setNavigationOnClickListener(onClickListener);
@@ -445,40 +547,55 @@ public class SearchBar extends Toolbar {
     }
 
     public void setOnLoadAnimationFadeInEnabled(boolean z) {
-        this.l0.a(z);
+        this.q0.a(z);
+    }
+
+    void setPlaceholderText(String str) {
+        this.j0.setText(str);
     }
 
     public void setStrokeColor(int i) {
         if (getStrokeColor() != i) {
-            this.u0.l0(ColorStateList.valueOf(i));
+            this.z0.u0(ColorStateList.valueOf(i));
         }
     }
 
     public void setStrokeWidth(float f) {
         if (getStrokeWidth() != f) {
-            this.u0.m0(f);
+            this.z0.v0(f);
         }
     }
 
     public void setText(CharSequence charSequence) {
         this.i0.setText(charSequence);
+        this.j0.setText(charSequence);
+    }
+
+    public void setTextCentered(boolean z) {
+        this.A0 = z;
+        TextView textView = this.i0;
+        if (textView == null) {
+            return;
+        }
+        FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) textView.getLayoutParams();
+        if (z) {
+            layoutParams.gravity = 1;
+            this.i0.setGravity(1);
+        } else {
+            layoutParams.gravity = 0;
+            this.i0.setGravity(0);
+        }
+        this.i0.setLayoutParams(layoutParams);
+        this.j0.setLayoutParams(layoutParams);
     }
 
     @Override // androidx.appcompat.widget.Toolbar
     public void z(int i) {
-        Menu menu = getMenu();
-        boolean z = menu instanceof androidx.appcompat.view.menu.e;
-        if (z) {
-            ((androidx.appcompat.view.menu.e) menu).i0();
-        }
         super.z(i);
-        this.s0 = i;
-        if (z) {
-            ((androidx.appcompat.view.menu.e) menu).h0();
-        }
+        this.x0 = i;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class ScrollingViewBehavior extends AppBarLayout.ScrollingViewBehavior {
         private boolean t;
 
@@ -488,11 +605,7 @@ public class SearchBar extends Toolbar {
 
         private void Y(AppBarLayout appBarLayout) {
             appBarLayout.setBackgroundColor(0);
-            if (Build.VERSION.SDK_INT == 21) {
-                appBarLayout.setOutlineProvider(null);
-            } else {
-                appBarLayout.setTargetElevation(0.0f);
-            }
+            appBarLayout.setTargetElevation(0.0f);
         }
 
         @Override // com.google.android.material.appbar.HeaderScrollingViewBehavior
@@ -521,96 +634,10 @@ public class SearchBar extends Toolbar {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public SearchBar(android.content.Context r14, android.util.AttributeSet r15, int r16) {
+    public SearchBar(android.content.Context r17, android.util.AttributeSet r18, int r19) {
         /*
-            r13 = this;
-            r3 = r16
-            int r4 = com.google.android.material.search.SearchBar.x0
-            android.content.Context r14 = defpackage.qd1.c(r14, r15, r3, r4)
-            r13.<init>(r14, r15, r3)
-            r14 = -1
-            r13.s0 = r14
-            w92 r0 = new w92
-            r0.<init>()
-            r13.w0 = r0
-            android.content.Context r0 = r13.getContext()
-            r13.j0(r15)
-            int r2 = r13.getDefaultNavigationIconResource()
-            android.graphics.drawable.Drawable r2 = defpackage.a7.b(r0, r2)
-            r13.m0 = r2
-            com.google.android.material.search.a r2 = new com.google.android.material.search.a
-            r2.<init>()
-            r13.l0 = r2
-            int[] r2 = defpackage.j22.x8
-            r6 = 0
-            int[] r5 = new int[r6]
-            r1 = r15
-            android.content.res.TypedArray r2 = defpackage.xo2.i(r0, r1, r2, r3, r4, r5)
-            he2$b r1 = defpackage.he2.e(r0, r15, r3, r4)
-            he2 r8 = r1.m()
-            int r1 = defpackage.j22.B8
-            int r9 = r2.getColor(r1, r6)
-            int r1 = defpackage.j22.E8
-            r3 = 0
-            float r10 = r2.getDimension(r1, r3)
-            int r1 = defpackage.j22.C8
-            r3 = 1
-            boolean r1 = r2.getBoolean(r1, r3)
-            r13.k0 = r1
-            int r1 = defpackage.j22.D8
-            boolean r1 = r2.getBoolean(r1, r3)
-            r13.t0 = r1
-            int r1 = defpackage.j22.G8
-            boolean r1 = r2.getBoolean(r1, r6)
-            int r4 = defpackage.j22.F8
-            boolean r4 = r2.getBoolean(r4, r6)
-            r13.o0 = r4
-            int r4 = defpackage.j22.K8
-            boolean r4 = r2.getBoolean(r4, r3)
-            r13.n0 = r4
-            int r4 = defpackage.j22.H8
-            boolean r5 = r2.hasValue(r4)
-            if (r5 == 0) goto L85
-            int r4 = r2.getColor(r4, r14)
-            java.lang.Integer r4 = java.lang.Integer.valueOf(r4)
-            r13.q0 = r4
-        L85:
-            int r4 = defpackage.j22.y8
-            int r14 = r2.getResourceId(r4, r14)
-            int r4 = defpackage.j22.z8
-            java.lang.String r4 = r2.getString(r4)
-            int r5 = defpackage.j22.A8
-            java.lang.String r5 = r2.getString(r5)
-            int r7 = defpackage.j22.J8
-            r11 = -1082130432(0xffffffffbf800000, float:-1.0)
-            float r11 = r2.getDimension(r7, r11)
-            int r7 = defpackage.j22.I8
-            int r12 = r2.getColor(r7, r6)
-            r2.recycle()
-            if (r1 != 0) goto Lad
-            r13.Y()
-        Lad:
-            r13.setClickable(r3)
-            r13.setFocusable(r3)
-            android.view.LayoutInflater r0 = android.view.LayoutInflater.from(r0)
-            int r1 = defpackage.o12.E
-            r0.inflate(r1, r13)
-            r13.j0 = r3
-            int r0 = defpackage.b12.T
-            android.view.View r0 = r13.findViewById(r0)
-            android.widget.TextView r0 = (android.widget.TextView) r0
-            r13.i0 = r0
-            defpackage.ix2.y0(r13, r10)
-            r13.Z(r14, r4, r5)
-            r7 = r13
-            r7.X(r8, r9, r10, r11, r12)
-            android.content.Context r14 = r13.getContext()
-            java.lang.String r0 = "accessibility"
-            java.lang.Object r14 = r14.getSystemService(r0)
-            android.view.accessibility.AccessibilityManager r14 = (android.view.accessibility.AccessibilityManager) r14
-            r13.v0 = r14
-            r13.h0()
-            return
+            Method dump skipped, instructions count: 274
+            To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.search.SearchBar.<init>(android.content.Context, android.util.AttributeSet, int):void");
     }
@@ -621,6 +648,7 @@ public class SearchBar extends Toolbar {
 
     public void setText(int i) {
         this.i0.setText(i);
+        this.j0.setText(i);
     }
 
     @Override // androidx.appcompat.widget.Toolbar

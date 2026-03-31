@@ -17,12 +17,12 @@ import android.widget.CompoundButton;
 import android.widget.EditText;
 import android.widget.SpinnerAdapter;
 import android.widget.TableLayout;
-import defpackage.d01;
-import defpackage.e62;
-import defpackage.mz0;
-import defpackage.u10;
-import defpackage.w10;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.jg2;
+import defpackage.m41;
+import defpackage.u20;
+import defpackage.v31;
+import defpackage.w20;
 import java.util.List;
 import net.metaquotes.common.ui.MetaTraderSpinner;
 import net.metaquotes.metatrader4.R;
@@ -31,7 +31,7 @@ import net.metaquotes.metatrader4.ui.indicators.IndicatorLevelsFragment;
 import net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet;
 import net.metaquotes.metatrader4.ui.indicators.view.LineStyleView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indicators.a implements View.OnClickListener {
     private ViewGroup N0;
@@ -39,9 +39,9 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
     private int P0;
     private int Q0;
     private int R0;
-    e62 S0;
+    jg2 S0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements AdapterView.OnItemSelectedListener {
         c() {
         }
@@ -69,7 +69,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d implements InputFilter {
         @Override // android.text.InputFilter
         public CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
@@ -94,7 +94,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         this.R0 = 1;
     }
 
-    private View U2(ViewGroup viewGroup) {
+    private View V2(ViewGroup viewGroup) {
         int i;
         LayoutInflater layoutInflater = (LayoutInflater) R1().getSystemService("layout_inflater");
         if (layoutInflater == null || this.O0 == null) {
@@ -119,13 +119,13 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
                 i2++;
             }
             lineStyleView.setColor(this.P0);
-            lineStyleView.setOnClickListener(new View.OnClickListener() { // from class: iz0
+            lineStyleView.setOnClickListener(new View.OnClickListener() { // from class: r31
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    IndicatorLevelsFragment.this.W2(lineStyleView, view);
+                    IndicatorLevelsFragment.this.X2(lineStyleView, view);
                 }
             });
-            MetaTraderSpinner.a k = d01.k(H());
+            MetaTraderSpinner.a k = m41.k(H());
             k.a(R.string.style);
             metaTraderSpinner.setAdapter((SpinnerAdapter) k);
             for (int i3 = 0; i3 < this.O0.levels.size(); i3++) {
@@ -144,17 +144,17 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void W2(LineStyleView lineStyleView, View view) {
-        Z2(lineStyleView);
+    public /* synthetic */ void X2(LineStyleView lineStyleView, View view) {
+        a3(lineStyleView);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void X2(int i, CompoundButton compoundButton, boolean z) {
-        K2(i);
+    public /* synthetic */ void Y2(int i, CompoundButton compoundButton, boolean z) {
+        L2(i);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Y2(LineStyleView lineStyleView, w10 w10Var, int i) {
+    public /* synthetic */ void Z2(LineStyleView lineStyleView, w20 w20Var, int i) {
         if (this.O0 == null) {
             return;
         }
@@ -166,22 +166,22 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         }
         this.P0 = i;
         lineStyleView.setColor(i);
-        w10Var.n2();
+        w20Var.n2();
     }
 
-    private void Z2(final LineStyleView lineStyleView) {
-        final w10 w10Var = new w10();
-        w10Var.C2(this.P0);
-        w10Var.B2(M(), "");
-        w10Var.D2(new ColorsPallet.a() { // from class: jz0
+    private void a3(final LineStyleView lineStyleView) {
+        final w20 w20Var = new w20();
+        w20Var.B2(this.P0);
+        w20Var.A2(M(), "");
+        w20Var.C2(new ColorsPallet.a() { // from class: s31
             @Override // net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet.a
             public final void a(int i) {
-                IndicatorLevelsFragment.this.Y2(lineStyleView, w10Var, i);
+                IndicatorLevelsFragment.this.Z2(lineStyleView, w20Var, i);
             }
         });
     }
 
-    private void a3() {
+    private void b3() {
         ViewGroup viewGroup = this.N0;
         if (viewGroup == null || this.O0 == null) {
             return;
@@ -190,19 +190,19 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         IndicatorInfo indicatorInfo = this.O0;
         int size = indicatorInfo == null ? 0 : indicatorInfo.levels.size();
         for (int i = 0; i < size; i++) {
-            View V2 = V2(i, this.N0);
-            if (V2 != null) {
-                this.N0.addView(V2, new TableLayout.LayoutParams(-1, -2));
+            View W2 = W2(i, this.N0);
+            if (W2 != null) {
+                this.N0.addView(W2, new TableLayout.LayoutParams(-1, -2));
             }
         }
-        View U2 = U2(this.N0);
-        if (U2 != null) {
-            this.N0.addView(U2, new TableLayout.LayoutParams(-1, -2));
+        View V2 = V2(this.N0);
+        if (V2 != null) {
+            this.N0.addView(V2, new TableLayout.LayoutParams(-1, -2));
         }
     }
 
-    @Override // defpackage.nc
-    protected void H2() {
+    @Override // defpackage.sc
+    protected void I2() {
         IndicatorInfo indicatorInfo = this.O0;
         if (indicatorInfo == null) {
             return;
@@ -214,37 +214,37 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
             }
         }
         this.G0.clear();
-        a3();
+        b3();
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         IndicatorInfo indicatorInfo = this.O0;
         return (indicatorInfo == null ? 0 : indicatorInfo.levels.size()) == this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         if (this.G0 == null) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             this.G0.clear();
         } else {
             for (int size = this.O0.levels.size() - 1; size >= 0; size--) {
                 this.G0.add(Long.valueOf(size));
             }
         }
-        a3();
+        b3();
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (!super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (!super.O2(z)) {
             return false;
         }
         this.G0.clear();
-        a3();
+        b3();
         return true;
     }
 
@@ -253,7 +253,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         return layoutInflater.inflate(R.layout.fragment_indicator_params, viewGroup, false);
     }
 
-    public View V2(final int i, ViewGroup viewGroup) {
+    public View W2(final int i, ViewGroup viewGroup) {
         View inflate = ((LayoutInflater) R1().getSystemService("layout_inflater")).inflate(R.layout.record_indicator_level_edit, viewGroup, false);
         IndicatorInfo.LevelInfo levelInfo = this.O0.levels.get(i);
         if (levelInfo == null) {
@@ -262,7 +262,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         EditText editText = (EditText) inflate.findViewById(R.id.level);
         EditText editText2 = (EditText) inflate.findViewById(R.id.description);
         if (editText != null) {
-            editText.setText(yn2.g(levelInfo.level, 6, true));
+            editText.setText(c03.g(levelInfo.level, 6, true));
             editText.addTextChangedListener(new a(levelInfo));
         }
         if (editText2 != null) {
@@ -272,14 +272,14 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         }
         CheckBox checkBox = (CheckBox) inflate.findViewById(R.id.check);
         if (checkBox != null) {
-            if (I2()) {
+            if (J2()) {
                 checkBox.setVisibility(0);
                 checkBox.setOnCheckedChangeListener(null);
                 checkBox.setChecked(this.G0.contains(Long.valueOf(i)));
-                checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: hz0
+                checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: q31
                     @Override // android.widget.CompoundButton.OnCheckedChangeListener
                     public final void onCheckedChanged(CompoundButton compoundButton, boolean z) {
-                        IndicatorLevelsFragment.this.X2(i, compoundButton, z);
+                        IndicatorLevelsFragment.this.Y2(i, compoundButton, z);
                     }
                 });
                 return inflate;
@@ -289,7 +289,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         return inflate;
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem == null || menuItem.getItemId() != R.id.menu_add_level) {
             return super.c1(menuItem);
@@ -299,28 +299,28 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
             return true;
         }
         indicatorInfo.levels.add(new IndicatorInfo.LevelInfo("", 0.0d, this.P0, this.Q0, 0));
-        u2();
-        a3();
+        v2();
+        b3();
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        A2(o0(R.string.levels) + " " + new mz0(L()).m());
-        C2();
+        B2(o0(R.string.levels) + " " + new v31(L()).m());
+        D2();
         if (this.O0 == null) {
             this.S0.g(this);
             return;
         }
-        a3();
+        b3();
         try {
             Q1().getWindow().setSoftInputMode(32);
         } catch (NullPointerException unused) {
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         this.N0 = (ViewGroup) view.findViewById(R.id.levels);
@@ -336,16 +336,16 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         if (findViewById3 != null) {
             findViewById3.setOnClickListener(this);
         }
-        this.O0 = new mz0(L()).l();
+        this.O0 = new v31(L()).l();
     }
 
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
         net.metaquotes.metatrader4.terminal.a r0;
         if (view.getId() == R.id.reset && (r0 = net.metaquotes.metatrader4.terminal.a.r0()) != null) {
-            mz0 mz0Var = new mz0(L());
-            int n = mz0Var.n();
-            int k = mz0Var.k();
+            v31 v31Var = new v31(L());
+            int n = v31Var.n();
+            int k = v31Var.k();
             if (n == -1 || k == -1) {
                 if (!r0.historyIndicatorLevelsDefault() || !r0.historyIndicatorInfo(this.O0)) {
                     return;
@@ -356,25 +356,25 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
             if (this.O0 == null) {
                 return;
             }
-            a3();
+            b3();
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         MenuItem add = menu.add(0, R.id.menu_add_level, 0, R.string.menu_add);
         if (add != null) {
             add.setShowAsAction(2);
-            add.setIcon(new u10(R1()).d(R.drawable.ic_menu_add));
+            add.setIcon(new u20(R1()).d(R.drawable.ic_menu_add));
             IndicatorInfo indicatorInfo = this.O0;
             if (indicatorInfo != null) {
                 add.setEnabled(indicatorInfo.levels.size() < 32);
             }
-            super.w2(menu, menuInflater);
+            super.x2(menu, menuInflater);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements TextWatcher {
         final /* synthetic */ IndicatorInfo.LevelInfo m;
 
@@ -406,7 +406,7 @@ public class IndicatorLevelsFragment extends net.metaquotes.metatrader4.ui.indic
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements TextWatcher {
         final /* synthetic */ IndicatorInfo.LevelInfo m;
 

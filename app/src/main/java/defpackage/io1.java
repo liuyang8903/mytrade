@@ -1,63 +1,82 @@
 package defpackage;
 
-import defpackage.oj2;
+import defpackage.yc1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class io1 implements fc2 {
-    public static final io1 a = new io1();
-    private static final oc2 b = oj2.c.a;
-    private static final String c = "kotlin.Nothing";
+public final class io1 {
+    private yc1 a;
+    private yc1 b;
+    private yc1 c;
 
-    private io1() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public /* synthetic */ class a {
+        public static final /* synthetic */ int[] a;
+
+        static {
+            int[] iArr = new int[bd1.values().length];
+            try {
+                iArr[bd1.REFRESH.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[bd1.APPEND.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[bd1.PREPEND.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            a = iArr;
+        }
     }
 
-    private final Void b() {
-        throw new IllegalStateException("Descriptor for type `kotlin.Nothing` does not have elements");
+    public io1() {
+        yc1.c.a aVar = yc1.c.b;
+        this.a = aVar.b();
+        this.b = aVar.b();
+        this.c = aVar.b();
     }
 
-    @Override // defpackage.fc2
-    public String a() {
-        return c;
+    public final yc1 a(bd1 bd1Var) {
+        k61.e(bd1Var, "loadType");
+        int i = a.a[bd1Var.ordinal()];
+        if (i == 1) {
+            return this.a;
+        }
+        if (i == 2) {
+            return this.c;
+        }
+        if (i == 3) {
+            return this.b;
+        }
+        throw new yv1();
     }
 
-    @Override // defpackage.fc2
-    public oc2 c() {
-        return b;
+    public final void b(ad1 ad1Var) {
+        k61.e(ad1Var, "states");
+        this.a = ad1Var.f();
+        this.c = ad1Var.d();
+        this.b = ad1Var.e();
     }
 
-    @Override // defpackage.fc2
-    public int d() {
-        return 0;
+    public final void c(bd1 bd1Var, yc1 yc1Var) {
+        k61.e(bd1Var, "type");
+        k61.e(yc1Var, "state");
+        int i = a.a[bd1Var.ordinal()];
+        if (i == 1) {
+            this.a = yc1Var;
+        } else if (i == 2) {
+            this.c = yc1Var;
+        } else {
+            if (i != 3) {
+                throw new yv1();
+            }
+            this.b = yc1Var;
+        }
     }
 
-    @Override // defpackage.fc2
-    public String e(int i) {
-        b();
-        throw new u41();
-    }
-
-    public boolean equals(Object obj) {
-        return this == obj;
-    }
-
-    @Override // defpackage.fc2
-    public fc2 f(int i) {
-        b();
-        throw new u41();
-    }
-
-    @Override // defpackage.fc2
-    public boolean g(int i) {
-        b();
-        throw new u41();
-    }
-
-    public int hashCode() {
-        return a().hashCode() + (c().hashCode() * 31);
-    }
-
-    public String toString() {
-        return "NothingSerialDescriptor";
+    public final ad1 d() {
+        return new ad1(this.a, this.b, this.c);
     }
 }

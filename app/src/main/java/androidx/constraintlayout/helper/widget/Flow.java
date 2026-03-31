@@ -8,222 +8,223 @@ import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.constraintlayout.widget.VirtualLayout;
 import androidx.constraintlayout.widget.c;
-import defpackage.lv0;
-import defpackage.nz2;
-import defpackage.o22;
-import defpackage.o50;
-import defpackage.un0;
+import defpackage.id3;
+import defpackage.mr0;
+import defpackage.v60;
+import defpackage.yb2;
+import defpackage.yz0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Flow extends VirtualLayout {
-    private un0 w;
+    private mr0 x;
 
     public Flow(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
     }
 
     @Override // androidx.constraintlayout.widget.VirtualLayout, androidx.constraintlayout.widget.ConstraintHelper
-    protected void l(AttributeSet attributeSet) {
-        super.l(attributeSet);
-        this.w = new un0();
+    protected void n(AttributeSet attributeSet) {
+        super.n(attributeSet);
+        this.x = new mr0();
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.a1);
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.w1);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.b1) {
-                    this.w.T1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.c1) {
-                    this.w.Z0(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.m1) {
-                    this.w.e1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.n1) {
-                    this.w.b1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.d1) {
-                    this.w.c1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.e1) {
-                    this.w.f1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.f1) {
-                    this.w.d1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.g1) {
-                    this.w.a1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.L1) {
-                    this.w.Y1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.B1) {
-                    this.w.N1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.K1) {
-                    this.w.X1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.v1) {
-                    this.w.H1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.D1) {
-                    this.w.P1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.x1) {
-                    this.w.J1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.F1) {
-                    this.w.R1(obtainStyledAttributes.getInt(index, 0));
-                } else if (index == o22.z1) {
-                    this.w.L1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.u1) {
-                    this.w.G1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.C1) {
-                    this.w.O1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.w1) {
-                    this.w.I1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.E1) {
-                    this.w.Q1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.I1) {
-                    this.w.V1(obtainStyledAttributes.getFloat(index, 0.5f));
-                } else if (index == o22.y1) {
-                    this.w.K1(obtainStyledAttributes.getInt(index, 2));
-                } else if (index == o22.H1) {
-                    this.w.U1(obtainStyledAttributes.getInt(index, 2));
-                } else if (index == o22.A1) {
-                    this.w.M1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.J1) {
-                    this.w.W1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
-                } else if (index == o22.G1) {
-                    this.w.S1(obtainStyledAttributes.getInt(index, -1));
+                if (index == yb2.x1) {
+                    this.x.x2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.y1) {
+                    this.x.D1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.I1) {
+                    this.x.I1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.J1) {
+                    this.x.F1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.z1) {
+                    this.x.G1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.A1) {
+                    this.x.J1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.B1) {
+                    this.x.H1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.C1) {
+                    this.x.E1(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.n2) {
+                    this.x.C2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.d2) {
+                    this.x.r2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.m2) {
+                    this.x.B2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.X1) {
+                    this.x.l2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.f2) {
+                    this.x.t2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.Z1) {
+                    this.x.n2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.h2) {
+                    this.x.v2(obtainStyledAttributes.getInt(index, 0));
+                } else if (index == yb2.b2) {
+                    this.x.p2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.W1) {
+                    this.x.k2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.e2) {
+                    this.x.s2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.Y1) {
+                    this.x.m2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.g2) {
+                    this.x.u2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.k2) {
+                    this.x.z2(obtainStyledAttributes.getFloat(index, 0.5f));
+                } else if (index == yb2.a2) {
+                    this.x.o2(obtainStyledAttributes.getInt(index, 2));
+                } else if (index == yb2.j2) {
+                    this.x.y2(obtainStyledAttributes.getInt(index, 2));
+                } else if (index == yb2.c2) {
+                    this.x.q2(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.l2) {
+                    this.x.A2(obtainStyledAttributes.getDimensionPixelSize(index, 0));
+                } else if (index == yb2.i2) {
+                    this.x.w2(obtainStyledAttributes.getInt(index, -1));
                 }
             }
+            obtainStyledAttributes.recycle();
         }
-        this.p = this.w;
-        t();
+        this.p = this.x;
+        v();
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper
-    public void m(c.a aVar, lv0 lv0Var, ConstraintLayout.LayoutParams layoutParams, SparseArray sparseArray) {
-        super.m(aVar, lv0Var, layoutParams, sparseArray);
-        if (lv0Var instanceof un0) {
-            un0 un0Var = (un0) lv0Var;
-            int i = layoutParams.S;
+    public void o(c.a aVar, yz0 yz0Var, ConstraintLayout.LayoutParams layoutParams, SparseArray sparseArray) {
+        super.o(aVar, yz0Var, layoutParams, sparseArray);
+        if (yz0Var instanceof mr0) {
+            mr0 mr0Var = (mr0) yz0Var;
+            int i = layoutParams.Y;
             if (i != -1) {
-                un0Var.T1(i);
+                mr0Var.x2(i);
             }
         }
-    }
-
-    @Override // androidx.constraintlayout.widget.ConstraintHelper
-    public void n(o50 o50Var, boolean z) {
-        this.w.L0(z);
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper, android.view.View
     protected void onMeasure(int i, int i2) {
-        u(this.w, i, i2);
+        w(this.x, i, i2);
+    }
+
+    @Override // androidx.constraintlayout.widget.ConstraintHelper
+    public void p(v60 v60Var, boolean z) {
+        this.x.o1(z);
     }
 
     public void setFirstHorizontalBias(float f) {
-        this.w.G1(f);
+        this.x.k2(f);
         requestLayout();
     }
 
     public void setFirstHorizontalStyle(int i) {
-        this.w.H1(i);
+        this.x.l2(i);
         requestLayout();
     }
 
     public void setFirstVerticalBias(float f) {
-        this.w.I1(f);
+        this.x.m2(f);
         requestLayout();
     }
 
     public void setFirstVerticalStyle(int i) {
-        this.w.J1(i);
+        this.x.n2(i);
         requestLayout();
     }
 
     public void setHorizontalAlign(int i) {
-        this.w.K1(i);
+        this.x.o2(i);
         requestLayout();
     }
 
     public void setHorizontalBias(float f) {
-        this.w.L1(f);
+        this.x.p2(f);
         requestLayout();
     }
 
     public void setHorizontalGap(int i) {
-        this.w.M1(i);
+        this.x.q2(i);
         requestLayout();
     }
 
     public void setHorizontalStyle(int i) {
-        this.w.N1(i);
+        this.x.r2(i);
         requestLayout();
     }
 
     public void setMaxElementsWrap(int i) {
-        this.w.S1(i);
+        this.x.w2(i);
         requestLayout();
     }
 
     public void setOrientation(int i) {
-        this.w.T1(i);
+        this.x.x2(i);
         requestLayout();
     }
 
     public void setPadding(int i) {
-        this.w.Z0(i);
+        this.x.D1(i);
         requestLayout();
     }
 
     public void setPaddingBottom(int i) {
-        this.w.a1(i);
+        this.x.E1(i);
         requestLayout();
     }
 
     public void setPaddingLeft(int i) {
-        this.w.c1(i);
+        this.x.G1(i);
         requestLayout();
     }
 
     public void setPaddingRight(int i) {
-        this.w.d1(i);
+        this.x.H1(i);
         requestLayout();
     }
 
     public void setPaddingTop(int i) {
-        this.w.f1(i);
+        this.x.J1(i);
         requestLayout();
     }
 
     public void setVerticalAlign(int i) {
-        this.w.U1(i);
+        this.x.y2(i);
         requestLayout();
     }
 
     public void setVerticalBias(float f) {
-        this.w.V1(f);
+        this.x.z2(f);
         requestLayout();
     }
 
     public void setVerticalGap(int i) {
-        this.w.W1(i);
+        this.x.A2(i);
         requestLayout();
     }
 
     public void setVerticalStyle(int i) {
-        this.w.X1(i);
+        this.x.B2(i);
         requestLayout();
     }
 
     public void setWrapMode(int i) {
-        this.w.Y1(i);
+        this.x.C2(i);
         requestLayout();
     }
 
     @Override // androidx.constraintlayout.widget.VirtualLayout
-    public void u(nz2 nz2Var, int i, int i2) {
+    public void w(id3 id3Var, int i, int i2) {
         int mode = View.MeasureSpec.getMode(i);
         int size = View.MeasureSpec.getSize(i);
         int mode2 = View.MeasureSpec.getMode(i2);
         int size2 = View.MeasureSpec.getSize(i2);
-        if (nz2Var == null) {
+        if (id3Var == null) {
             setMeasuredDimension(0, 0);
         } else {
-            nz2Var.T0(mode, size, mode2, size2);
-            setMeasuredDimension(nz2Var.O0(), nz2Var.N0());
+            id3Var.x1(mode, size, mode2, size2);
+            setMeasuredDimension(id3Var.s1(), id3Var.r1());
         }
     }
 

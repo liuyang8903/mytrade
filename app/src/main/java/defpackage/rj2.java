@@ -1,11 +1,7 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface rj2 {
-    void a(Class cls, Executor executor, jj0 jj0Var);
-
-    void b(Class cls, jj0 jj0Var);
+    void a(p43 p43Var, xl0 xl0Var, b53 b53Var);
 }

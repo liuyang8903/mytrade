@@ -1,12 +1,13 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-class nc3 {
-    String a;
-    Object b;
-    nc3 c;
+import android.view.View;
 
-    /* synthetic */ nc3(ic3 ic3Var) {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class nc3 {
+    public static final void a(View view, kv0 kv0Var) {
+        k61.e(view, "<this>");
+        k61.e(kv0Var, "fullyDrawnReporterOwner");
+        view.setTag(wa2.a, kv0Var);
     }
 }

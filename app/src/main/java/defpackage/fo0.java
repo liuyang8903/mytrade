@@ -1,60 +1,30 @@
 package defpackage;
 
-import defpackage.ns0;
+import android.animation.ValueAnimator;
+import android.view.View;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract /* synthetic */ class fo0 {
-    public static final vn0 a(vn0 vn0Var, int i, jh jhVar) {
-        int i2;
-        if (i < 0 && i != -2 && i != -1) {
-            throw new IllegalArgumentException(("Buffer size should be non-negative, BUFFERED, or CONFLATED, but was " + i).toString());
-        }
-        if (i == -1 && jhVar != jh.SUSPEND) {
-            throw new IllegalArgumentException("CONFLATED capacity cannot be used with non-default onBufferOverflow");
-        }
-        if (i == -1) {
-            jhVar = jh.DROP_OLDEST;
-            i2 = 0;
-        } else {
-            i2 = i;
-        }
-        jh jhVar2 = jhVar;
-        if (vn0Var instanceof ns0) {
-            return ns0.a.a((ns0) vn0Var, null, i2, jhVar2, 1, null);
-        }
-        return new uj(vn0Var, null, i2, jhVar2, 2, null);
+public class fo0 implements ValueAnimator.AnimatorUpdateListener {
+    private final View a;
+    private final View b;
+    private final float[] c = new float[2];
+
+    public fo0(View view, View view2) {
+        this.a = view;
+        this.b = view2;
     }
 
-    public static /* synthetic */ vn0 b(vn0 vn0Var, int i, jh jhVar, int i2, Object obj) {
-        if ((i2 & 1) != 0) {
-            i = -2;
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public void onAnimationUpdate(ValueAnimator valueAnimator) {
+        go0.a(((Float) valueAnimator.getAnimatedValue()).floatValue(), this.c);
+        View view = this.a;
+        if (view != null) {
+            view.setAlpha(this.c[0]);
         }
-        if ((i2 & 2) != 0) {
-            jhVar = jh.SUSPEND;
+        View view2 = this.b;
+        if (view2 != null) {
+            view2.setAlpha(this.c[1]);
         }
-        return bo0.c(vn0Var, i, jhVar);
-    }
-
-    private static final void c(z70 z70Var) {
-        if (z70Var.b(t21.d) == null) {
-            return;
-        }
-        throw new IllegalArgumentException(("Flow context cannot contain job in it. Had " + z70Var).toString());
-    }
-
-    public static final vn0 d(vn0 vn0Var) {
-        return b(vn0Var, -1, null, 2, null);
-    }
-
-    public static final vn0 e(vn0 vn0Var, z70 z70Var) {
-        c(z70Var);
-        if (v11.a(z70Var, sh0.m)) {
-            return vn0Var;
-        }
-        if (vn0Var instanceof ns0) {
-            return ns0.a.a((ns0) vn0Var, z70Var, 0, null, 6, null);
-        }
-        return new uj(vn0Var, z70Var, 0, null, 12, null);
     }
 }

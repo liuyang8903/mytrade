@@ -1,76 +1,50 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Bundle;
-import java.util.Map;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.Executor;
+import android.os.Build;
+import java.lang.Thread;
+import java.lang.reflect.Method;
+import java.lang.reflect.Modifier;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class t4 implements s4 {
-    private static volatile s4 c;
-    final k7 a;
-    final Map b;
+public final class t4 extends h implements n90 {
+    private volatile Object _preHandler;
 
-    t4(k7 k7Var) {
-        kw1.l(k7Var);
-        this.a = k7Var;
-        this.b = new ConcurrentHashMap();
+    public t4() {
+        super(n90.c);
+        this._preHandler = this;
     }
 
-    public static s4 c(km0 km0Var, Context context, rj2 rj2Var) {
-        kw1.l(km0Var);
-        kw1.l(context);
-        kw1.l(rj2Var);
-        kw1.l(context.getApplicationContext());
-        if (c == null) {
-            synchronized (t4.class) {
-                try {
-                    if (c == null) {
-                        Bundle bundle = new Bundle(1);
-                        if (km0Var.t()) {
-                            rj2Var.a(y90.class, new Executor() { // from class: ya3
-                                @Override // java.util.concurrent.Executor
-                                public final void execute(Runnable runnable) {
-                                    runnable.run();
-                                }
-                            }, new jj0() { // from class: pe3
-                                @Override // defpackage.jj0
-                                public final void a(fj0 fj0Var) {
-                                    t4.d(fj0Var);
-                                }
-                            });
-                            bundle.putBoolean("dataCollectionDefaultEnabled", km0Var.s());
-                        }
-                        c = new t4(gj3.q(context, null, null, null, bundle).n());
-                    }
-                } finally {
+    private final Method m0() {
+        Object obj = this._preHandler;
+        if (obj != this) {
+            return (Method) obj;
+        }
+        Method method = null;
+        try {
+            Method declaredMethod = Thread.class.getDeclaredMethod("getUncaughtExceptionPreHandler", null);
+            if (Modifier.isPublic(declaredMethod.getModifiers())) {
+                if (Modifier.isStatic(declaredMethod.getModifiers())) {
+                    method = declaredMethod;
                 }
             }
+        } catch (Throwable unused) {
         }
-        return c;
+        this._preHandler = method;
+        return method;
     }
 
-    static /* synthetic */ void d(fj0 fj0Var) {
-        throw null;
-    }
-
-    @Override // defpackage.s4
-    public void a(String str, String str2, Bundle bundle) {
-        if (bundle == null) {
-            bundle = new Bundle();
+    @Override // defpackage.n90
+    public void u(f90 f90Var, Throwable th) {
+        int i = Build.VERSION.SDK_INT;
+        if (26 > i || i >= 28) {
+            return;
         }
-        if (rg3.d(str) && rg3.c(str2, bundle) && rg3.b(str, str2, bundle)) {
-            rg3.a(str, str2, bundle);
-            this.a.a(str, str2, bundle);
-        }
-    }
-
-    @Override // defpackage.s4
-    public void b(String str, String str2, Object obj) {
-        if (rg3.d(str) && rg3.e(str, str2)) {
-            this.a.b(str, str2, obj);
+        Method m0 = m0();
+        Object invoke = m0 != null ? m0.invoke(null, null) : null;
+        Thread.UncaughtExceptionHandler uncaughtExceptionHandler = invoke instanceof Thread.UncaughtExceptionHandler ? (Thread.UncaughtExceptionHandler) invoke : null;
+        if (uncaughtExceptionHandler != null) {
+            uncaughtExceptionHandler.uncaughtException(Thread.currentThread(), th);
         }
     }
 }

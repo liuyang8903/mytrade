@@ -1,7 +1,7 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.p61;
+import defpackage.ob1;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -9,20 +9,20 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class a {
     static a c = new a();
     private final Map a = new HashMap();
     private final Map b = new HashMap();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.lifecycle.a$a, reason: collision with other inner class name */
-    static class C0023a {
+    static class C0022a {
         final Map a = new HashMap();
         final Map b;
 
-        C0023a(Map map) {
+        C0022a(Map map) {
             this.b = map;
             for (Map.Entry entry : map.entrySet()) {
                 i.a aVar = (i.a) entry.getValue();
@@ -35,21 +35,21 @@ final class a {
             }
         }
 
-        private static void b(List list, p61 p61Var, i.a aVar, Object obj) {
+        private static void b(List list, ob1 ob1Var, i.a aVar, Object obj) {
             if (list != null) {
                 for (int size = list.size() - 1; size >= 0; size--) {
-                    ((b) list.get(size)).a(p61Var, aVar, obj);
+                    ((b) list.get(size)).a(ob1Var, aVar, obj);
                 }
             }
         }
 
-        void a(p61 p61Var, i.a aVar, Object obj) {
-            b((List) this.a.get(aVar), p61Var, aVar, obj);
-            b((List) this.a.get(i.a.ON_ANY), p61Var, aVar, obj);
+        void a(ob1 ob1Var, i.a aVar, Object obj) {
+            b((List) this.a.get(aVar), ob1Var, aVar, obj);
+            b((List) this.a.get(i.a.ON_ANY), ob1Var, aVar, obj);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class b {
         final int a;
         final Method b;
@@ -60,18 +60,18 @@ final class a {
             method.setAccessible(true);
         }
 
-        void a(p61 p61Var, i.a aVar, Object obj) {
+        void a(ob1 ob1Var, i.a aVar, Object obj) {
             try {
                 int i = this.a;
                 if (i == 0) {
                     this.b.invoke(obj, null);
                 } else if (i == 1) {
-                    this.b.invoke(obj, p61Var);
+                    this.b.invoke(obj, ob1Var);
                 } else {
                     if (i != 2) {
                         return;
                     }
-                    this.b.invoke(obj, p61Var, aVar);
+                    this.b.invoke(obj, ob1Var, aVar);
                 }
             } catch (IllegalAccessException e) {
                 throw new RuntimeException(e);
@@ -99,9 +99,9 @@ final class a {
     a() {
     }
 
-    private C0023a a(Class cls, Method[] methodArr) {
+    private C0022a a(Class cls, Method[] methodArr) {
         int i;
-        C0023a c2;
+        C0022a c2;
         Class superclass = cls.getSuperclass();
         HashMap hashMap = new HashMap();
         if (superclass != null && (c2 = c(superclass)) != null) {
@@ -123,7 +123,7 @@ final class a {
                 if (parameterTypes.length <= 0) {
                     i = 0;
                 } else {
-                    if (!p61.class.isAssignableFrom(parameterTypes[0])) {
+                    if (!ob1.class.isAssignableFrom(parameterTypes[0])) {
                         throw new IllegalArgumentException("invalid parameter type. Must be one and instanceof LifecycleOwner");
                     }
                     i = 1;
@@ -145,10 +145,10 @@ final class a {
                 z = true;
             }
         }
-        C0023a c0023a = new C0023a(hashMap);
-        this.a.put(cls, c0023a);
+        C0022a c0022a = new C0022a(hashMap);
+        this.a.put(cls, c0022a);
         this.b.put(cls, Boolean.valueOf(z));
-        return c0023a;
+        return c0022a;
     }
 
     private Method[] b(Class cls) {
@@ -171,9 +171,9 @@ final class a {
         throw new IllegalArgumentException("Method " + bVar.b.getName() + " in " + cls.getName() + " already declared with different @OnLifecycleEvent value: previous value " + aVar2 + ", new value " + aVar);
     }
 
-    C0023a c(Class cls) {
-        C0023a c0023a = (C0023a) this.a.get(cls);
-        return c0023a != null ? c0023a : a(cls, null);
+    C0022a c(Class cls) {
+        C0022a c0022a = (C0022a) this.a.get(cls);
+        return c0022a != null ? c0022a : a(cls, null);
     }
 
     boolean d(Class cls) {

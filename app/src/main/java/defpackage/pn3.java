@@ -1,24 +1,34 @@
 package defpackage;
 
-import android.net.Uri;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.moduleinstall.ModuleInstallResponse;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class pn3 {
-    private final uf2 a;
-
-    pn3(uf2 uf2Var) {
-        this.a = uf2Var;
+public final class pn3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        int i = 0;
+        boolean z = false;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                i = oi2.E(parcel, C);
+            } else if (v != 2) {
+                oi2.K(parcel, C);
+            } else {
+                z = oi2.w(parcel, C);
+            }
+        }
+        oi2.u(parcel, L);
+        return new ModuleInstallResponse(i, z);
     }
 
-    public final String a(Uri uri, String str, String str2, String str3) {
-        if (uri == null) {
-            return null;
-        }
-        uf2 uf2Var = (uf2) this.a.get(uri.toString());
-        if (uf2Var == null) {
-            return null;
-        }
-        return (String) uf2Var.get("".concat(String.valueOf(str3)));
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new ModuleInstallResponse[i];
     }
 }

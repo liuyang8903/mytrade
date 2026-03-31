@@ -19,15 +19,15 @@ import android.widget.LinearLayout;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.PopupWindow;
-import defpackage.d02;
-import defpackage.jf2;
-import defpackage.v22;
-import defpackage.vv1;
+import defpackage.fc2;
+import defpackage.g42;
+import defpackage.n92;
+import defpackage.pq2;
 import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ListPopupWindow implements jf2 {
+public class ListPopupWindow implements pq2 {
     private static Method S;
     private static Method T;
     private static Method U;
@@ -64,7 +64,7 @@ public class ListPopupWindow implements jf2 {
     private boolean y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -79,14 +79,14 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         static int a(PopupWindow popupWindow, View view, int i, boolean z) {
             return popupWindow.getMaxAvailableHeight(view, i, z);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d {
         static void a(PopupWindow popupWindow, Rect rect) {
             popupWindow.setEpicenterBounds(rect);
@@ -97,7 +97,7 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class e implements Runnable {
         e() {
         }
@@ -108,7 +108,7 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f extends DataSetObserver {
         f() {
         }
@@ -126,7 +126,7 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class h implements View.OnTouchListener {
         h() {
         }
@@ -151,7 +151,7 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class i implements Runnable {
         i() {
         }
@@ -196,7 +196,7 @@ public class ListPopupWindow implements jf2 {
     }
 
     public ListPopupWindow(Context context) {
-        this(context, null, d02.D);
+        this(context, null, n92.E);
     }
 
     private void C() {
@@ -420,7 +420,7 @@ public class ListPopupWindow implements jf2 {
         this.q = i2;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public boolean a() {
         return this.R.isShowing();
     }
@@ -433,7 +433,7 @@ public class ListPopupWindow implements jf2 {
         return this.r;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void dismiss() {
         this.R.dismiss();
         C();
@@ -446,11 +446,11 @@ public class ListPopupWindow implements jf2 {
         this.r = i2;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void h() {
         int q = q();
         boolean A = A();
-        vv1.b(this.R, this.t);
+        g42.b(this.R, this.t);
         if (this.R.isShowing()) {
             if (t().isAttachedToWindow()) {
                 int i2 = this.q;
@@ -498,7 +498,7 @@ public class ListPopupWindow implements jf2 {
         this.R.setOutsideTouchable((this.z || this.y) ? false : true);
         this.R.setTouchInterceptor(this.J);
         if (this.w) {
-            vv1.a(this.R, this.v);
+            g42.a(this.R, this.v);
         }
         if (Build.VERSION.SDK_INT <= 28) {
             Method method = U;
@@ -512,7 +512,7 @@ public class ListPopupWindow implements jf2 {
         } else {
             d.a(this.R, this.P);
         }
-        vv1.c(this.R, t(), this.r, this.s, this.x);
+        g42.c(this.R, t(), this.r, this.s, this.x);
         this.o.setSelection(-1);
         if (!this.Q || this.o.isInTouchMode()) {
             r();
@@ -527,7 +527,7 @@ public class ListPopupWindow implements jf2 {
         return this.R.getBackground();
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public ListView k() {
         return this.o;
     }
@@ -613,7 +613,7 @@ public class ListPopupWindow implements jf2 {
     }
 
     public ListPopupWindow(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.D);
+        this(context, attributeSet, n92.E);
     }
 
     public ListPopupWindow(Context context, AttributeSet attributeSet, int i2) {
@@ -636,9 +636,9 @@ public class ListPopupWindow implements jf2 {
         this.O = new Rect();
         this.m = context;
         this.N = new Handler(context.getMainLooper());
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.v1, i2, i3);
-        this.r = obtainStyledAttributes.getDimensionPixelOffset(v22.w1, 0);
-        int dimensionPixelOffset = obtainStyledAttributes.getDimensionPixelOffset(v22.x1, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.v1, i2, i3);
+        this.r = obtainStyledAttributes.getDimensionPixelOffset(fc2.w1, 0);
+        int dimensionPixelOffset = obtainStyledAttributes.getDimensionPixelOffset(fc2.x1, 0);
         this.s = dimensionPixelOffset;
         if (dimensionPixelOffset != 0) {
             this.u = true;
@@ -649,7 +649,7 @@ public class ListPopupWindow implements jf2 {
         appCompatPopupWindow.setInputMethodMode(1);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements AdapterView.OnItemSelectedListener {
         b() {
         }
@@ -668,7 +668,7 @@ public class ListPopupWindow implements jf2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class g implements AbsListView.OnScrollListener {
         g() {
         }

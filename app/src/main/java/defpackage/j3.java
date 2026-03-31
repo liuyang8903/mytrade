@@ -2,30 +2,52 @@ package defpackage;
 
 import android.content.Context;
 import android.content.Intent;
+import defpackage.c3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class j3 {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
-        private final Object a;
-
-        public a(Object obj) {
-            this.a = obj;
-        }
-
-        public final Object a() {
-            return this.a;
-        }
+public final class j3 extends c3 {
+    @Override // defpackage.c3
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
+    public Intent a(Context context, String str) {
+        k61.e(context, "context");
+        k61.e(str, "input");
+        return i3.a.a(new String[]{str});
     }
 
-    public abstract Intent a(Context context, Object obj);
-
-    public a b(Context context, Object obj) {
-        v11.e(context, "context");
+    @Override // defpackage.c3
+    /* renamed from: e, reason: merged with bridge method [inline-methods] */
+    public c3.a b(Context context, String str) {
+        k61.e(context, "context");
+        k61.e(str, "input");
+        if (i80.a(context, str) == 0) {
+            return new c3.a(Boolean.TRUE);
+        }
         return null;
     }
 
-    public abstract Object c(int i, Intent intent);
+    @Override // defpackage.c3
+    /* renamed from: f, reason: merged with bridge method [inline-methods] */
+    public Boolean c(int i, Intent intent) {
+        if (intent == null || i != -1) {
+            return Boolean.FALSE;
+        }
+        int[] intArrayExtra = intent.getIntArrayExtra("androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS");
+        boolean z = false;
+        if (intArrayExtra != null) {
+            int length = intArrayExtra.length;
+            int i2 = 0;
+            while (true) {
+                if (i2 >= length) {
+                    break;
+                }
+                if (intArrayExtra[i2] == 0) {
+                    z = true;
+                    break;
+                }
+                i2++;
+            }
+        }
+        return Boolean.valueOf(z);
+    }
 }

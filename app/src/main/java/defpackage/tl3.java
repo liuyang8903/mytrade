@@ -1,12 +1,34 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.ClientIdentity;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class tl3 {
-    public static /* synthetic */ boolean a(Object obj, Object obj2) {
-        if (obj != obj2) {
-            return obj != null && obj.equals(obj2);
+public final class tl3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        String str = null;
+        int i = 0;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                i = oi2.E(parcel, C);
+            } else if (v != 2) {
+                oi2.K(parcel, C);
+            } else {
+                str = oi2.p(parcel, C);
+            }
         }
-        return true;
+        oi2.u(parcel, L);
+        return new ClientIdentity(i, str);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new ClientIdentity[i];
     }
 }

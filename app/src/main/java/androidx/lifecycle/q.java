@@ -1,19 +1,19 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.p61;
-import defpackage.u7;
-import defpackage.w72;
-import defpackage.yp1;
+import defpackage.mi2;
+import defpackage.ob1;
+import defpackage.r7;
+import defpackage.zx1;
 import java.util.Iterator;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class q {
     static final Object k = new Object();
     final Object a;
-    private w72 b;
+    private mi2 b;
     int c;
     private boolean d;
     private volatile Object e;
@@ -23,7 +23,7 @@ public abstract class q {
     private boolean i;
     private final Runnable j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -39,61 +39,61 @@ public abstract class q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends d {
-        b(yp1 yp1Var) {
-            super(yp1Var);
+        b(zx1 zx1Var) {
+            super(zx1Var);
         }
 
         @Override // androidx.lifecycle.q.d
-        boolean i() {
+        boolean h() {
             return true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends d implements l {
-        final p61 q;
+        final ob1 q;
 
-        c(p61 p61Var, yp1 yp1Var) {
-            super(yp1Var);
-            this.q = p61Var;
+        c(ob1 ob1Var, zx1 zx1Var) {
+            super(zx1Var);
+            this.q = ob1Var;
         }
 
         @Override // androidx.lifecycle.l
-        public void b(p61 p61Var, i.a aVar) {
-            i.b b = this.q.E().b();
+        public void b(ob1 ob1Var, i.a aVar) {
+            i.b b = this.q.G().b();
             if (b == i.b.m) {
                 q.this.o(this.m);
                 return;
             }
             i.b bVar = null;
             while (bVar != b) {
-                a(i());
+                a(h());
                 bVar = b;
-                b = this.q.E().b();
+                b = this.q.G().b();
             }
         }
 
         @Override // androidx.lifecycle.q.d
-        void f() {
-            this.q.E().d(this);
+        void d() {
+            this.q.G().d(this);
         }
 
         @Override // androidx.lifecycle.q.d
-        boolean h(p61 p61Var) {
-            return this.q == p61Var;
+        boolean f(ob1 ob1Var) {
+            return this.q == ob1Var;
         }
 
         @Override // androidx.lifecycle.q.d
-        boolean i() {
-            return this.q.E().b().b(i.b.p);
+        boolean h() {
+            return this.q.G().b().e(i.b.p);
         }
     }
 
     public q(Object obj) {
         this.a = new Object();
-        this.b = new w72();
+        this.b = new mi2();
         this.c = 0;
         this.f = k;
         this.j = new a();
@@ -102,7 +102,7 @@ public abstract class q {
     }
 
     static void b(String str) {
-        if (u7.g().b()) {
+        if (r7.g().b()) {
             return;
         }
         throw new IllegalStateException("Cannot invoke " + str + " on a background thread");
@@ -110,7 +110,7 @@ public abstract class q {
 
     private void d(d dVar) {
         if (dVar.n) {
-            if (!dVar.i()) {
+            if (!dVar.h()) {
                 dVar.a(false);
                 return;
             }
@@ -165,9 +165,9 @@ public abstract class q {
                 d(dVar);
                 dVar = null;
             } else {
-                w72.d h = this.b.h();
-                while (h.hasNext()) {
-                    d((d) ((Map.Entry) h.next()).getValue());
+                mi2.d f = this.b.f();
+                while (f.hasNext()) {
+                    d((d) ((Map.Entry) f.next()).getValue());
                     if (this.i) {
                         break;
                     }
@@ -197,26 +197,26 @@ public abstract class q {
         return this.e != k;
     }
 
-    public void j(p61 p61Var, yp1 yp1Var) {
+    public void j(ob1 ob1Var, zx1 zx1Var) {
         b("observe");
-        if (p61Var.E().b() == i.b.m) {
+        if (ob1Var.G().b() == i.b.m) {
             return;
         }
-        c cVar = new c(p61Var, yp1Var);
-        d dVar = (d) this.b.l(yp1Var, cVar);
-        if (dVar != null && !dVar.h(p61Var)) {
+        c cVar = new c(ob1Var, zx1Var);
+        d dVar = (d) this.b.k(zx1Var, cVar);
+        if (dVar != null && !dVar.f(ob1Var)) {
             throw new IllegalArgumentException("Cannot add the same observer with different lifecycles");
         }
         if (dVar != null) {
             return;
         }
-        p61Var.E().a(cVar);
+        ob1Var.G().a(cVar);
     }
 
-    public void k(yp1 yp1Var) {
+    public void k(zx1 zx1Var) {
         b("observeForever");
-        b bVar = new b(yp1Var);
-        d dVar = (d) this.b.l(yp1Var, bVar);
+        b bVar = new b(zx1Var);
+        d dVar = (d) this.b.k(zx1Var, bVar);
         if (dVar instanceof c) {
             throw new IllegalArgumentException("Cannot add the same observer with different lifecycles");
         }
@@ -233,27 +233,27 @@ public abstract class q {
             this.f = obj;
         }
         if (z) {
-            u7.g().c(this.j);
+            r7.g().c(this.j);
         }
     }
 
-    public void o(yp1 yp1Var) {
+    public void o(zx1 zx1Var) {
         b("removeObserver");
-        d dVar = (d) this.b.m(yp1Var);
+        d dVar = (d) this.b.m(zx1Var);
         if (dVar == null) {
             return;
         }
-        dVar.f();
+        dVar.d();
         dVar.a(false);
     }
 
-    public void p(p61 p61Var) {
+    public void p(ob1 ob1Var) {
         b("removeObservers");
         Iterator it = this.b.iterator();
         while (it.hasNext()) {
             Map.Entry entry = (Map.Entry) it.next();
-            if (((d) entry.getValue()).h(p61Var)) {
-                o((yp1) entry.getKey());
+            if (((d) entry.getValue()).f(ob1Var)) {
+                o((zx1) entry.getKey());
             }
         }
     }
@@ -267,7 +267,7 @@ public abstract class q {
 
     public q() {
         this.a = new Object();
-        this.b = new w72();
+        this.b = new mi2();
         this.c = 0;
         Object obj = k;
         this.f = obj;
@@ -276,14 +276,14 @@ public abstract class q {
         this.g = -1;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private abstract class d {
-        final yp1 m;
+        final zx1 m;
         boolean n;
         int o = -1;
 
-        d(yp1 yp1Var) {
-            this.m = yp1Var;
+        d(zx1 zx1Var) {
+            this.m = zx1Var;
         }
 
         void a(boolean z) {
@@ -297,13 +297,13 @@ public abstract class q {
             }
         }
 
-        boolean h(p61 p61Var) {
+        boolean f(ob1 ob1Var) {
             return false;
         }
 
-        abstract boolean i();
+        abstract boolean h();
 
-        void f() {
+        void d() {
         }
     }
 

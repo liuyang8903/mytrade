@@ -1,12 +1,7 @@
 package defpackage;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class nh {
-    public static final t21 a(l80 l80Var, z70 z70Var, p80 p80Var, zr0 zr0Var) {
-        return oh.a(l80Var, z70Var, p80Var, zr0Var);
-    }
-
-    public static final Object c(z70 z70Var, zr0 zr0Var, n70 n70Var) {
-        return oh.c(z70Var, zr0Var, n70Var);
-    }
+    public static String a = "net.metaquotes.metatrader4.ui.accounts.h";
 }

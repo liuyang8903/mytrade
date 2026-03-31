@@ -1,37 +1,34 @@
 package defpackage;
 
-import defpackage.z70;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ju2 implements z70.b, z70.c {
-    public static final ju2 m = new ju2();
+public final class ju2 extends gc {
+    private final int b;
 
-    private ju2() {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ju2(s60 s60Var) {
+        super(s60Var);
+        k61.e(s60Var, "tracker");
+        this.b = 9;
     }
 
-    @Override // defpackage.z70
-    public z70 N(z70 z70Var) {
-        return z70.b.a.d(this, z70Var);
+    @Override // defpackage.p60
+    public boolean c(aj3 aj3Var) {
+        k61.e(aj3Var, "workSpec");
+        return aj3Var.j.k();
     }
 
-    @Override // z70.b, defpackage.z70
-    public z70.b b(z70.c cVar) {
-        return z70.b.a.b(this, cVar);
+    @Override // defpackage.gc
+    protected int e() {
+        return this.b;
     }
 
-    @Override // defpackage.z70
-    public Object s(Object obj, zr0 zr0Var) {
-        return z70.b.a.a(this, obj, zr0Var);
+    @Override // defpackage.gc
+    public /* bridge */ /* synthetic */ boolean f(Object obj) {
+        return g(((Boolean) obj).booleanValue());
     }
 
-    @Override // defpackage.z70
-    public z70 v(z70.c cVar) {
-        return z70.b.a.c(this, cVar);
-    }
-
-    @Override // z70.b
-    public z70.c getKey() {
-        return this;
+    protected boolean g(boolean z) {
+        return !z;
     }
 }

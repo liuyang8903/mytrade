@@ -19,12 +19,14 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.o;
-import defpackage.h22;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.m1;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.f1;
+import defpackage.rb2;
+import okio.Segment;
+import okio.internal.Buffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ViewPager2 extends ViewGroup {
     static boolean G = true;
@@ -49,7 +51,7 @@ public final class ViewPager2 extends ViewGroup {
     private androidx.viewpager2.widget.b y;
     private androidx.viewpager2.widget.c z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends g {
         a() {
             super(null);
@@ -63,7 +65,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends i {
         b() {
         }
@@ -85,7 +87,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends i {
         c() {
         }
@@ -99,7 +101,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private abstract class e {
         private e() {
         }
@@ -164,7 +166,7 @@ public final class ViewPager2 extends ViewGroup {
         void i(AccessibilityNodeInfo accessibilityNodeInfo) {
         }
 
-        void j(j1 j1Var) {
+        void j(c1 c1Var) {
         }
 
         void o(AccessibilityEvent accessibilityEvent) {
@@ -174,7 +176,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends e {
         f() {
             super(ViewPager2.this, null);
@@ -191,13 +193,13 @@ public final class ViewPager2 extends ViewGroup {
         }
 
         @Override // androidx.viewpager2.widget.ViewPager2.e
-        public void j(j1 j1Var) {
+        public void j(c1 c1Var) {
             if (ViewPager2.this.e()) {
                 return;
             }
-            j1Var.f0(j1.a.r);
-            j1Var.f0(j1.a.q);
-            j1Var.L0(false);
+            c1Var.l0(c1.a.r);
+            c1Var.l0(c1.a.q);
+            c1Var.R0(false);
         }
 
         @Override // androidx.viewpager2.widget.ViewPager2.e
@@ -217,7 +219,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class g extends RecyclerView.j {
         private g() {
         }
@@ -255,7 +257,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class h extends LinearLayoutManager {
         h(Context context) {
             super(context);
@@ -274,9 +276,9 @@ public final class ViewPager2 extends ViewGroup {
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.p
-        public void T0(RecyclerView.v vVar, RecyclerView.a0 a0Var, j1 j1Var) {
-            super.T0(vVar, a0Var, j1Var);
-            ViewPager2.this.F.j(j1Var);
+        public void T0(RecyclerView.v vVar, RecyclerView.a0 a0Var, c1 c1Var) {
+            super.T0(vVar, a0Var, c1Var);
+            ViewPager2.this.F.j(c1Var);
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.p
@@ -290,37 +292,37 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class j extends e {
-        private final m1 b;
-        private final m1 c;
+        private final f1 b;
+        private final f1 c;
         private RecyclerView.j d;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a implements m1 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class a implements f1 {
             a() {
             }
 
-            @Override // defpackage.m1
-            public boolean a(View view, m1.a aVar) {
+            @Override // defpackage.f1
+            public boolean a(View view, f1.a aVar) {
                 j.this.v(((ViewPager2) view).getCurrentItem() + 1);
                 return true;
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class b implements m1 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class b implements f1 {
             b() {
             }
 
-            @Override // defpackage.m1
-            public boolean a(View view, m1.a aVar) {
+            @Override // defpackage.f1
+            public boolean a(View view, f1.a aVar) {
                 j.this.v(((ViewPager2) view).getCurrentItem() - 1);
                 return true;
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class c extends g {
             c() {
                 super(null);
@@ -343,16 +345,15 @@ public final class ViewPager2 extends ViewGroup {
             int i2;
             if (ViewPager2.this.getAdapter() == null) {
                 i = 0;
-            } else {
-                if (ViewPager2.this.getOrientation() != 1) {
-                    i2 = ViewPager2.this.getAdapter().a();
-                    i = 0;
-                    j1.V0(accessibilityNodeInfo).q0(j1.e.b(i, i2, false, 0));
-                }
+                i2 = 0;
+            } else if (ViewPager2.this.getOrientation() == 1) {
                 i = ViewPager2.this.getAdapter().a();
+                i2 = 0;
+            } else {
+                i2 = ViewPager2.this.getAdapter().a();
+                i = 0;
             }
-            i2 = 0;
-            j1.V0(accessibilityNodeInfo).q0(j1.e.b(i, i2, false, 0));
+            c1.b1(accessibilityNodeInfo).w0(c1.f.b(i, i2, false, 0));
         }
 
         private void u(AccessibilityNodeInfo accessibilityNodeInfo) {
@@ -362,10 +363,10 @@ public final class ViewPager2 extends ViewGroup {
                 return;
             }
             if (ViewPager2.this.p > 0) {
-                accessibilityNodeInfo.addAction(8192);
+                accessibilityNodeInfo.addAction(Segment.SIZE);
             }
             if (ViewPager2.this.p < a2 - 1) {
-                accessibilityNodeInfo.addAction(4096);
+                accessibilityNodeInfo.addAction(Buffer.SEGMENTING_THRESHOLD);
             }
             accessibilityNodeInfo.setScrollable(true);
         }
@@ -405,10 +406,10 @@ public final class ViewPager2 extends ViewGroup {
 
         @Override // androidx.viewpager2.widget.ViewPager2.e
         public void h(androidx.viewpager2.widget.b bVar, RecyclerView recyclerView) {
-            ix2.A0(recyclerView, 2);
+            ab3.q0(recyclerView, 2);
             this.d = new c();
-            if (ix2.A(ViewPager2.this) == 0) {
-                ix2.A0(ViewPager2.this, 1);
+            if (ab3.x(ViewPager2.this) == 0) {
+                ab3.q0(ViewPager2.this, 1);
             }
         }
 
@@ -468,42 +469,42 @@ public final class ViewPager2 extends ViewGroup {
             int a2;
             ViewPager2 viewPager2 = ViewPager2.this;
             int i = R.id.accessibilityActionPageLeft;
-            ix2.k0(viewPager2, R.id.accessibilityActionPageLeft);
-            ix2.k0(viewPager2, R.id.accessibilityActionPageRight);
-            ix2.k0(viewPager2, R.id.accessibilityActionPageUp);
-            ix2.k0(viewPager2, R.id.accessibilityActionPageDown);
+            ab3.d0(viewPager2, R.id.accessibilityActionPageLeft);
+            ab3.d0(viewPager2, R.id.accessibilityActionPageRight);
+            ab3.d0(viewPager2, R.id.accessibilityActionPageUp);
+            ab3.d0(viewPager2, R.id.accessibilityActionPageDown);
             if (ViewPager2.this.getAdapter() == null || (a2 = ViewPager2.this.getAdapter().a()) == 0 || !ViewPager2.this.e()) {
                 return;
             }
             if (ViewPager2.this.getOrientation() != 0) {
                 if (ViewPager2.this.p < a2 - 1) {
-                    ix2.m0(viewPager2, new j1.a(R.id.accessibilityActionPageDown, null), null, this.b);
+                    ab3.f0(viewPager2, new c1.a(R.id.accessibilityActionPageDown, null), null, this.b);
                 }
                 if (ViewPager2.this.p > 0) {
-                    ix2.m0(viewPager2, new j1.a(R.id.accessibilityActionPageUp, null), null, this.c);
+                    ab3.f0(viewPager2, new c1.a(R.id.accessibilityActionPageUp, null), null, this.c);
                     return;
                 }
                 return;
             }
             boolean d = ViewPager2.this.d();
-            int i2 = d ? R.id.accessibilityActionPageLeft : R.id.accessibilityActionPageRight;
+            int i2 = d ? 16908360 : 16908361;
             if (d) {
-                i = R.id.accessibilityActionPageRight;
+                i = 16908361;
             }
             if (ViewPager2.this.p < a2 - 1) {
-                ix2.m0(viewPager2, new j1.a(i2, null), null, this.b);
+                ab3.f0(viewPager2, new c1.a(i2, null), null, this.b);
             }
             if (ViewPager2.this.p > 0) {
-                ix2.m0(viewPager2, new j1.a(i, null), null, this.c);
+                ab3.f0(viewPager2, new c1.a(i, null), null, this.c);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface k {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class l extends o {
         l() {
         }
@@ -517,7 +518,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class m extends RecyclerView {
         m(Context context) {
             super(context);
@@ -547,7 +548,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class n implements Runnable {
         private final int m;
         private final RecyclerView n;
@@ -586,7 +587,7 @@ public final class ViewPager2 extends ViewGroup {
         this.F = G ? new j() : new f();
         m mVar = new m(context);
         this.v = mVar;
-        mVar.setId(ix2.m());
+        mVar.setId(ab3.k());
         this.v.setDescendantFocusability(131072);
         h hVar = new h(context);
         this.s = hVar;
@@ -640,13 +641,13 @@ public final class ViewPager2 extends ViewGroup {
     }
 
     private void k(Context context, AttributeSet attributeSet) {
-        int[] iArr = h22.g;
+        int[] iArr = rb2.g;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
         if (Build.VERSION.SDK_INT >= 29) {
             saveAttributeDataForStyleable(context, iArr, attributeSet, obtainStyledAttributes, 0, 0);
         }
         try {
-            setOrientation(obtainStyledAttributes.getInt(h22.h, 0));
+            setOrientation(obtainStyledAttributes.getInt(rb2.h, 0));
         } finally {
             obtainStyledAttributes.recycle();
         }
@@ -936,14 +937,14 @@ public final class ViewPager2 extends ViewGroup {
         this.F.s();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         int m;
         int n;
         Parcelable o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         static class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -1011,7 +1012,7 @@ public final class ViewPager2 extends ViewGroup {
         b(context, attributeSet);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements RecyclerView.q {
         d() {
         }
@@ -1029,7 +1030,7 @@ public final class ViewPager2 extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class i {
         public abstract void c(int i);
 

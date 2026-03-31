@@ -5,19 +5,18 @@ import android.os.Handler;
 import android.os.Looper;
 import android.text.TextUtils;
 import android.widget.Toast;
-import defpackage.ct0;
-import defpackage.gh;
-import defpackage.ih;
-import defpackage.j10;
-import defpackage.ji2;
-import defpackage.n70;
-import defpackage.p70;
-import defpackage.qi2;
-import defpackage.qu2;
-import defpackage.sa0;
-import defpackage.uw1;
-import defpackage.v11;
-import defpackage.va1;
+import defpackage.eu2;
+import defpackage.gx0;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.nu2;
+import defpackage.qc0;
+import defpackage.qh;
+import defpackage.s80;
+import defpackage.sh;
+import defpackage.u80;
+import defpackage.xf1;
+import defpackage.y52;
 import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import java.nio.ByteBuffer;
@@ -40,21 +39,22 @@ import net.metaquotes.metatrader4.network.a;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.tools.BrokerSignature;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class WhiteLabelsLoader {
     public static final a a = new a(null);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public final void b(List list) {
-            List d = uw1.d();
+            List d = y52.d();
             if (d == null || d.isEmpty() || list == null) {
                 return;
             }
@@ -64,11 +64,11 @@ public final class WhiteLabelsLoader {
                 Iterator it = list.iterator();
                 boolean z = false;
                 while (it.hasNext()) {
-                    Iterator<gh> it2 = ((BrokerInfo) it.next()).getServers().iterator();
+                    Iterator<qh> it2 = ((BrokerInfo) it.next()).getServers().iterator();
                     while (true) {
                         if (!it2.hasNext()) {
                             break;
-                        } else if (v11.a(str, it2.next().f())) {
+                        } else if (k61.a(str, it2.next().f())) {
                             z = true;
                             break;
                         }
@@ -78,139 +78,159 @@ public final class WhiteLabelsLoader {
                     listIterator.remove();
                 }
             }
-            uw1.h(d);
+            y52.h(d);
         }
 
         private a() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends p70 {
-        Object p;
-        boolean q;
-        /* synthetic */ Object r;
-        int t;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends u80 {
+        Object m;
+        boolean n;
+        /* synthetic */ Object o;
+        int q;
 
-        b(n70 n70Var) {
-            super(n70Var);
+        b(s80 s80Var) {
+            super(s80Var);
         }
 
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            this.r = obj;
-            this.t |= Integer.MIN_VALUE;
-            return WhiteLabelsLoader.this.f(null, false, this);
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            this.o = obj;
+            this.q |= Integer.MIN_VALUE;
+            return WhiteLabelsLoader.this.g(null, false, this);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class c extends p70 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class c extends u80 {
+        Object m;
+        Object n;
+        Object o;
         Object p;
         Object q;
         Object r;
         Object s;
-        Object t;
-        Object u;
-        Object v;
-        Object w;
-        /* synthetic */ Object x;
-        int z;
+        /* synthetic */ Object t;
+        int v;
 
-        c(n70 n70Var) {
-            super(n70Var);
+        c(s80 s80Var) {
+            super(s80Var);
         }
 
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            this.x = obj;
-            this.z |= Integer.MIN_VALUE;
-            return WhiteLabelsLoader.this.l(null, this);
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            this.t = obj;
+            this.v |= Integer.MIN_VALUE;
+            return WhiteLabelsLoader.this.m(null, this);
         }
     }
 
-    private final void b(List list) {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class d extends u80 {
+        Object m;
+        Object n;
+        Object o;
+        Object p;
+        Object q;
+        /* synthetic */ Object r;
+        int t;
+
+        d(s80 s80Var) {
+            super(s80Var);
+        }
+
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            this.r = obj;
+            this.t |= Integer.MIN_VALUE;
+            return WhiteLabelsLoader.this.n(null, null, null, this);
+        }
+    }
+
+    private final void c(List list) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         String p = r0 != null ? r0.p() : null;
-        if (j(list, p)) {
+        if (k(list, p)) {
             return;
         }
-        final Context d = MT4Application.d();
-        if (d != null) {
-            final String string = d.getString(R.string.temporary_connection_warning, p);
-            v11.d(string, "getString(...)");
+        final Context a2 = MT4Application.s.a();
+        if (a2 != null) {
+            final String string = a2.getString(R.string.temporary_connection_warning, p);
+            k61.d(string, "getString(...)");
             Journal.add("WhiteLabel", string);
             try {
-                new Handler(Looper.getMainLooper()).post(new Runnable() { // from class: zz2
+                new Handler(Looper.getMainLooper()).post(new Runnable() { // from class: ud3
                     @Override // java.lang.Runnable
                     public final void run() {
-                        WhiteLabelsLoader.c(d, string);
+                        WhiteLabelsLoader.d(a2, string);
                     }
                 });
             } catch (Exception e) {
                 e.printStackTrace();
-                qu2 qu2Var = qu2.a;
             }
         }
-        uw1.a(j10.d(p));
+        y52.a(j20.d(p));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final void c(Context context, String str) {
+    public static final void d(Context context, String str) {
         Toast.makeText(context, str, 1).show();
     }
 
-    private final void d() {
-        StringBuilder j = ji2.j();
-        if (j == null) {
+    private final void e() {
+        StringBuilder i = eu2.i();
+        if (i == null) {
             Journal.add("WhiteLabel", "Can't obtain terminal object. Labels loading scheduled");
             return;
         }
         Journal.add("WhiteLabel", "No actual servers, clearing...");
-        uw1.c(true);
+        y52.c(true);
         ByteBuffer allocateDirect = ByteBuffer.allocateDirect(524288);
-        if (processLabels(allocateDirect, allocateDirect.position(), j.toString(), Settings.a("Preferential.LoadInternal", false), null)) {
+        if (processLabels(allocateDirect, allocateDirect.position(), i.toString(), Settings.a("Preferential.LoadInternal", false), null)) {
             Settings.p("Labels.LastUpdateTime", System.currentTimeMillis());
             Settings.p("Labels.Backoff", 10000L);
         }
     }
 
-    private final ih e(List list) {
-        ih ihVar = (ih) j10.Q(list);
+    private final sh f(List list) {
+        sh shVar = (sh) j20.V(list);
         ArrayList arrayList = new ArrayList();
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            List list2 = ((ih) it.next()).a;
-            v11.d(list2, "brokers");
+            List list2 = ((sh) it.next()).a;
+            k61.d(list2, "brokers");
             arrayList.addAll(list2);
         }
-        ih ihVar2 = new ih();
-        ihVar2.b = ihVar != null ? ihVar.b : null;
-        ihVar2.a = arrayList;
-        return ihVar2;
+        sh shVar2 = new sh();
+        shVar2.b = shVar != null ? shVar.b : null;
+        shVar2.a = arrayList;
+        return shVar2;
     }
 
-    private final String g(Set set) {
-        String X = j10.X(set, ",", null, null, 0, null, null, 62, null);
-        qi2 qi2Var = qi2.a;
-        String format = String.format("servers=%s&code=mt4", Arrays.copyOf(new Object[]{X}, 1));
-        v11.d(format, "format(...)");
+    private final String h(Set set) {
+        String c0 = j20.c0(set, ",", null, null, 0, null, null, 62, null);
+        nu2 nu2Var = nu2.a;
+        String format = String.format("servers=%s&code=mt4", Arrays.copyOf(new Object[]{c0}, 1));
+        k61.d(format, "format(...)");
         String a2 = new BrokerSignature().a(format);
         try {
-            X = URLEncoder.encode(X, "UTF-8");
+            c0 = URLEncoder.encode(c0, "UTF-8");
         } catch (UnsupportedEncodingException unused) {
         }
-        qi2 qi2Var2 = qi2.a;
-        String format2 = String.format("servers=%s&signature=%s", Arrays.copyOf(new Object[]{X, a2}, 2));
-        v11.d(format2, "format(...)");
+        nu2 nu2Var2 = nu2.a;
+        String format2 = String.format("servers=%s&signature=%s", Arrays.copyOf(new Object[]{c0, a2}, 2));
+        k61.d(format2, "format(...)");
         return format2;
     }
 
-    private final long h() {
+    private final long i() {
         return System.currentTimeMillis() - Settings.d("Labels.LastUpdateTime", 0L);
     }
 
-    private final boolean i(int i) {
+    private final boolean j(int i) {
         Journal.debug("WhiteLabels: Request failed [" + i + "]", new Object[0]);
         if (i == 304) {
             Journal.debug("WhiteLabels: All labels up to date", new Object[0]);
@@ -225,11 +245,11 @@ public final class WhiteLabelsLoader {
         if (p != null) {
             Journal.add("WhiteLabel", "Server " + p + " no longer exists");
         }
-        d();
+        e();
         return true;
     }
 
-    private final boolean j(List list, String str) {
+    private final boolean k(List list, String str) {
         boolean z = false;
         if (list == null) {
             return false;
@@ -239,13 +259,13 @@ public final class WhiteLabelsLoader {
         }
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            Iterator<gh> it2 = ((BrokerInfo) it.next()).getServers().iterator();
+            Iterator<qh> it2 = ((BrokerInfo) it.next()).getServers().iterator();
             while (true) {
                 if (!it2.hasNext()) {
                     break;
                 }
-                gh next = it2.next();
-                if (next != null && v11.a(str, next.f())) {
+                qh next = it2.next();
+                if (next != null && k61.a(str, next.f())) {
                     z = true;
                     break;
                 }
@@ -254,11 +274,37 @@ public final class WhiteLabelsLoader {
         return z;
     }
 
-    private final boolean k() {
-        return h() > 86400000;
+    private final boolean l() {
+        return i() > 86400000;
     }
 
-    private final List m(Collection collection, int i) {
+    /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Can't find top splitter block for handler:B:28:0x0093
+        	at jadx.core.utils.BlockUtils.getTopSplitterForHandler(BlockUtils.java:1179)
+        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.collectHandlerRegions(ExcHandlersRegionMaker.java:53)
+        	at jadx.core.dex.visitors.regions.maker.ExcHandlersRegionMaker.process(ExcHandlersRegionMaker.java:38)
+        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:27)
+        */
+    /* JADX INFO: Access modifiers changed from: private */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:25:0x008e A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:26:0x008f A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:41:0x0055  */
+    /* JADX WARN: Removed duplicated region for block: B:9:0x0028  */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:32:0x00b5 -> B:20:0x00d7). Please report as a decompilation issue!!! */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final java.lang.Object n(defpackage.wm1 r12, java.lang.String r13, java.lang.String r14, defpackage.s80 r15) {
+        /*
+            Method dump skipped, instructions count: 271
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.network.WhiteLabelsLoader.n(wm1, java.lang.String, java.lang.String, s80):java.lang.Object");
+    }
+
+    private final List o(Collection collection, int i) {
         if (collection == null || collection.isEmpty()) {
             return new ArrayList();
         }
@@ -284,11 +330,11 @@ public final class WhiteLabelsLoader {
         return arrayList;
     }
 
-    static /* synthetic */ List n(WhiteLabelsLoader whiteLabelsLoader, Collection collection, int i, int i2, Object obj) {
+    static /* synthetic */ List p(WhiteLabelsLoader whiteLabelsLoader, Collection collection, int i, int i2, Object obj) {
         if ((i2 & 2) != 0) {
-            i = 1024;
+            i = Segment.SHARE_MINIMUM;
         }
-        return whiteLabelsLoader.m(collection, i);
+        return whiteLabelsLoader.o(collection, i);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:12:0x0055  */
@@ -299,33 +345,33 @@ public final class WhiteLabelsLoader {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public final java.lang.Object f(java.util.Set r5, boolean r6, defpackage.n70 r7) {
+    public final java.lang.Object g(java.util.Set r5, boolean r6, defpackage.s80 r7) {
         /*
             r4 = this;
             boolean r0 = r7 instanceof net.metaquotes.metatrader4.network.WhiteLabelsLoader.b
             if (r0 == 0) goto L13
             r0 = r7
             net.metaquotes.metatrader4.network.WhiteLabelsLoader$b r0 = (net.metaquotes.metatrader4.network.WhiteLabelsLoader.b) r0
-            int r1 = r0.t
+            int r1 = r0.q
             r2 = -2147483648(0xffffffff80000000, float:-0.0)
             r3 = r1 & r2
             if (r3 == 0) goto L13
             int r1 = r1 - r2
-            r0.t = r1
+            r0.q = r1
             goto L18
         L13:
             net.metaquotes.metatrader4.network.WhiteLabelsLoader$b r0 = new net.metaquotes.metatrader4.network.WhiteLabelsLoader$b
             r0.<init>(r7)
         L18:
-            java.lang.Object r7 = r0.r
-            java.lang.Object r1 = defpackage.w11.c()
-            int r2 = r0.t
+            java.lang.Object r7 = r0.o
+            java.lang.Object r1 = defpackage.l61.e()
+            int r2 = r0.q
             r3 = 1
             if (r2 == 0) goto L35
             if (r2 != r3) goto L2d
-            java.lang.Object r5 = r0.p
+            java.lang.Object r5 = r0.m
             java.util.Set r5 = (java.util.Set) r5
-            defpackage.g52.b(r7)
+            defpackage.bf2.b(r7)
             goto L51
         L2d:
             java.lang.IllegalStateException r5 = new java.lang.IllegalStateException
@@ -333,83 +379,81 @@ public final class WhiteLabelsLoader {
             r5.<init>(r6)
             throw r5
         L35:
-            defpackage.g52.b(r7)
+            defpackage.bf2.b(r7)
             if (r6 != 0) goto L40
-            boolean r7 = r4.k()
+            boolean r7 = r4.l()
             if (r7 == 0) goto L68
         L40:
-            java.lang.Object r7 = defpackage.zg2.a(r5)
-            r0.p = r7
-            r0.q = r6
-            r0.t = r3
-            java.lang.Object r7 = r4.l(r5, r0)
+            java.lang.Object r7 = defpackage.hs2.a(r5)
+            r0.m = r7
+            r0.n = r6
+            r0.q = r3
+            java.lang.Object r7 = r4.m(r5, r0)
             if (r7 != r1) goto L51
             return r1
         L51:
             java.util.List r7 = (java.util.List) r7
             if (r7 != 0) goto L58
-            qu2 r5 = defpackage.qu2.a
+            b83 r5 = defpackage.b83.a
             return r5
         L58:
-            ih r5 = r4.e(r7)
-            ct0 r6 = r5.b
+            sh r5 = r4.f(r7)
+            gx0 r6 = r5.b
             java.util.List r5 = r5.a
             java.lang.String r7 = "brokers"
-            defpackage.v11.d(r5, r7)
-            r4.o(r6, r5)
+            defpackage.k61.d(r5, r7)
+            r4.q(r6, r5)
         L68:
-            qu2 r5 = defpackage.qu2.a
+            b83 r5 = defpackage.b83.a
             return r5
         */
-        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.network.WhiteLabelsLoader.f(java.util.Set, boolean, n70):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.network.WhiteLabelsLoader.g(java.util.Set, boolean, s80):java.lang.Object");
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0140  */
-    /* JADX WARN: Removed duplicated region for block: B:26:0x008d  */
-    /* JADX WARN: Removed duplicated region for block: B:34:0x0183 A[RETURN] */
-    /* JADX WARN: Removed duplicated region for block: B:37:0x00fa A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:63:0x0068  */
-    /* JADX WARN: Removed duplicated region for block: B:8:0x002a  */
-    /* JADX WARN: Type inference failed for: r8v6, types: [java.util.List] */
-    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:32:0x00f1 -> B:13:0x00f4). Please report as a decompilation issue!!! */
+    /* JADX WARN: Removed duplicated region for block: B:12:0x00b8 A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x00b9  */
+    /* JADX WARN: Removed duplicated region for block: B:24:0x007b  */
+    /* JADX WARN: Removed duplicated region for block: B:28:0x011d A[RETURN] */
+    /* JADX WARN: Removed duplicated region for block: B:43:0x004f  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0024  */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:27:0x00b1 -> B:10:0x00b4). Please report as a decompilation issue!!! */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public final java.lang.Object l(java.util.Set r18, defpackage.n70 r19) {
+    public final java.lang.Object m(java.util.Set r13, defpackage.s80 r14) {
         /*
-            Method dump skipped, instructions count: 388
+            Method dump skipped, instructions count: 286
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.network.WhiteLabelsLoader.l(java.util.Set, n70):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.network.WhiteLabelsLoader.m(java.util.Set, s80):java.lang.Object");
     }
 
-    public final void o(ct0 ct0Var, List list) {
-        v11.e(list, "infos");
+    public final native boolean processLabels(ByteBuffer byteBuffer, int i, String str, boolean z, Map<String, String> map);
+
+    public final void q(gx0 gx0Var, List list) {
+        k61.e(list, "infos");
         Journal.debug("WhiteLabel: Processing labels", new Object[0]);
-        if (ct0Var != null) {
-            net.metaquotes.metatrader4.terminal.a.t0(ct0Var.b);
+        if (gx0Var != null) {
+            net.metaquotes.metatrader4.terminal.a.t0(gx0Var.b);
         }
-        a.C0136a b2 = new net.metaquotes.metatrader4.network.a().b(list);
+        a.C0126a b2 = new net.metaquotes.metatrader4.network.a().b(list);
         List a2 = new net.metaquotes.metatrader4.network.a().a(b2.a());
         a.b(a2);
         if (b2.b().isEmpty()) {
-            b(a2);
+            c(a2);
         }
-        String a3 = new va1().a(a2);
+        String a3 = new xf1().a(a2);
         ByteBuffer allocateDirect = ByteBuffer.allocateDirect(524288);
         Charset charset = StandardCharsets.UTF_8;
-        v11.d(charset, "UTF_8");
+        k61.d(charset, "UTF_8");
         byte[] bytes = a3.getBytes(charset);
-        v11.d(bytes, "getBytes(...)");
+        k61.d(bytes, "getBytes(...)");
         allocateDirect.put(bytes);
-        if (processLabels(allocateDirect, allocateDirect.position(), String.valueOf(ji2.j()), Settings.a("Preferential.LoadInternal", false), b2.b())) {
+        if (processLabels(allocateDirect, allocateDirect.position(), String.valueOf(eu2.i()), Settings.a("Preferential.LoadInternal", false), b2.b())) {
             Settings.p("Labels.LastUpdateTime", System.currentTimeMillis());
             Settings.p("Labels.Backoff", 10000L);
         }
         Journal.add("WhiteLabel", "Labels request finished");
     }
-
-    public final native boolean processLabels(ByteBuffer byteBuffer, int i, String str, boolean z, Map<String, String> map);
 }

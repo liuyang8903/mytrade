@@ -1,28 +1,30 @@
 package defpackage;
 
-import defpackage.xw1;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class sn0 implements m41 {
-    public static final sn0 a = new sn0();
-    private static final fc2 b = new yw1("kotlin.Float", xw1.e.a);
-
-    private sn0() {
+abstract class sn0 {
+    sn0() {
     }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return b;
-    }
+    abstract int a(Map.Entry entry);
 
-    @Override // defpackage.sc2
-    public /* bridge */ /* synthetic */ void c(ei0 ei0Var, Object obj) {
-        e(ei0Var, ((Number) obj).floatValue());
-    }
+    abstract Object b(rn0 rn0Var, dk1 dk1Var, int i);
 
-    public void e(ei0 ei0Var, float f) {
-        v11.e(ei0Var, "encoder");
-        ei0Var.h(f);
-    }
+    abstract vo0 c(Object obj);
+
+    abstract vo0 d(Object obj);
+
+    abstract boolean e(dk1 dk1Var);
+
+    abstract void f(Object obj);
+
+    abstract Object g(Object obj, wc2 wc2Var, Object obj2, rn0 rn0Var, vo0 vo0Var, Object obj3, d83 d83Var);
+
+    abstract void h(wc2 wc2Var, Object obj, rn0 rn0Var, vo0 vo0Var);
+
+    abstract void i(ni niVar, Object obj, rn0 rn0Var, vo0 vo0Var);
+
+    abstract void j(kl3 kl3Var, Map.Entry entry);
 }

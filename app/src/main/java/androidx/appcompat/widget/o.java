@@ -3,15 +3,15 @@ package androidx.appcompat.widget;
 import android.view.textclassifier.TextClassificationManager;
 import android.view.textclassifier.TextClassifier;
 import android.widget.TextView;
-import defpackage.ow1;
+import defpackage.b52;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class o {
     private TextView a;
     private TextClassifier b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         static TextClassifier a(TextView textView) {
             TextClassificationManager textClassificationManager = (TextClassificationManager) textView.getContext().getSystemService(TextClassificationManager.class);
@@ -20,7 +20,7 @@ final class o {
     }
 
     o(TextView textView) {
-        this.a = (TextView) ow1.g(textView);
+        this.a = (TextView) b52.g(textView);
     }
 
     public TextClassifier a() {

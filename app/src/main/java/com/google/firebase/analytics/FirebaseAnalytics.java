@@ -5,23 +5,23 @@ import android.content.Context;
 import android.os.Bundle;
 import androidx.annotation.Keep;
 import com.google.firebase.installations.c;
-import defpackage.gj3;
-import defpackage.kw1;
-import defpackage.mn2;
-import defpackage.vo3;
+import defpackage.kz3;
+import defpackage.pz2;
+import defpackage.x42;
+import defpackage.y44;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class FirebaseAnalytics {
     private static volatile FirebaseAnalytics b;
-    private final gj3 a;
+    private final kz3 a;
 
-    public FirebaseAnalytics(gj3 gj3Var) {
-        kw1.l(gj3Var);
-        this.a = gj3Var;
+    public FirebaseAnalytics(kz3 kz3Var) {
+        x42.l(kz3Var);
+        this.a = kz3Var;
     }
 
     @Keep
@@ -30,7 +30,7 @@ public final class FirebaseAnalytics {
             synchronized (FirebaseAnalytics.class) {
                 try {
                     if (b == null) {
-                        b = new FirebaseAnalytics(gj3.q(context, null, null, null, null));
+                        b = new FirebaseAnalytics(kz3.q(context, null, null, null, null));
                     }
                 } finally {
                 }
@@ -40,8 +40,8 @@ public final class FirebaseAnalytics {
     }
 
     @Keep
-    public static vo3 getScionFrontendApiImplementation(Context context, Bundle bundle) {
-        gj3 q = gj3.q(context, null, null, null, bundle);
+    public static y44 getScionFrontendApiImplementation(Context context, Bundle bundle) {
+        kz3 q = kz3.q(context, null, null, null, bundle);
         if (q == null) {
             return null;
         }
@@ -51,7 +51,7 @@ public final class FirebaseAnalytics {
     @Keep
     public String getFirebaseInstanceId() {
         try {
-            return (String) mn2.b(c.p().getId(), 30000L, TimeUnit.MILLISECONDS);
+            return (String) pz2.b(c.p().getId(), 30000L, TimeUnit.MILLISECONDS);
         } catch (InterruptedException e) {
             throw new IllegalStateException(e);
         } catch (ExecutionException e2) {

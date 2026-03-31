@@ -1,114 +1,95 @@
 package defpackage;
 
-import android.net.ConnectivityManager;
-import android.net.Network;
-import android.net.NetworkCapabilities;
-import android.net.NetworkRequest;
-import defpackage.s50;
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import androidx.lifecycle.f0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class n01 extends ConnectivityManager.NetworkCallback {
-    public static final a b = new a(null);
-    private final lr0 a;
+abstract class n01 extends lg implements zw0 {
+    private ContextWrapper H0;
+    private volatile vt0 J0;
+    private boolean I0 = false;
+    private final Object K0 = new Object();
+    private boolean L0 = false;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
+    n01() {
+    }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        /* renamed from: n01$a$a, reason: collision with other inner class name */
-        static final class C0121a extends z41 implements jr0 {
-            final /* synthetic */ n32 n;
-            final /* synthetic */ ConnectivityManager o;
-            final /* synthetic */ n01 p;
+    private void V2() {
+        if (this.H0 == null) {
+            this.H0 = vt0.b(super.N(), this);
+            this.I0 = xt0.a(super.N());
+        }
+    }
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-            C0121a(n32 n32Var, ConnectivityManager connectivityManager, n01 n01Var) {
-                super(0);
-                this.n = n32Var;
-                this.o = connectivityManager;
-                this.p = n01Var;
-            }
+    @Override // androidx.fragment.app.Fragment
+    public void K0(Activity activity) {
+        super.K0(activity);
+        ContextWrapper contextWrapper = this.H0;
+        z42.d(contextWrapper == null || vt0.d(contextWrapper) == activity, "onAttach called multiple times with different Context! Hilt Fragments should not be retained.", new Object[0]);
+        V2();
+        W2();
+    }
 
-            public final void a() {
-                String str;
-                if (this.n.m) {
-                    e91 e = e91.e();
-                    str = m23.a;
-                    e.a(str, "NetworkRequestConstraintController unregister callback");
-                    this.o.unregisterNetworkCallback(this.p);
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public void L0(Context context) {
+        super.L0(context);
+        V2();
+        W2();
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public Context N() {
+        if (super.N() == null && !this.I0) {
+            return null;
+        }
+        V2();
+        return this.H0;
+    }
+
+    public final vt0 T2() {
+        if (this.J0 == null) {
+            synchronized (this.K0) {
+                try {
+                    if (this.J0 == null) {
+                        this.J0 = U2();
+                    }
+                } finally {
                 }
             }
-
-            @Override // defpackage.jr0
-            public /* bridge */ /* synthetic */ Object b() {
-                a();
-                return qu2.a;
-            }
         }
-
-        public /* synthetic */ a(sa0 sa0Var) {
-            this();
-        }
-
-        public final jr0 a(ConnectivityManager connectivityManager, NetworkRequest networkRequest, lr0 lr0Var) {
-            String str;
-            String str2;
-            v11.e(connectivityManager, "connManager");
-            v11.e(networkRequest, "networkRequest");
-            v11.e(lr0Var, "onConstraintState");
-            n01 n01Var = new n01(lr0Var, null);
-            n32 n32Var = new n32();
-            try {
-                e91 e = e91.e();
-                str2 = m23.a;
-                e.a(str2, "NetworkRequestConstraintController register callback");
-                connectivityManager.registerNetworkCallback(networkRequest, n01Var);
-                n32Var.m = true;
-            } catch (RuntimeException e2) {
-                String name = e2.getClass().getName();
-                v11.d(name, "ex.javaClass.name");
-                if (!yi2.q(name, "TooManyRequestsException", false, 2, null)) {
-                    throw e2;
-                }
-                e91 e3 = e91.e();
-                str = m23.a;
-                e3.b(str, "NetworkRequestConstraintController couldn't register callback", e2);
-                lr0Var.g(new s50.b(7));
-            }
-            return new C0121a(n32Var, connectivityManager, n01Var);
-        }
-
-        private a() {
-        }
+        return this.J0;
     }
 
-    public /* synthetic */ n01(lr0 lr0Var, sa0 sa0Var) {
-        this(lr0Var);
+    protected vt0 U2() {
+        return new vt0(this);
     }
 
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public void onCapabilitiesChanged(Network network, NetworkCapabilities networkCapabilities) {
-        String str;
-        v11.e(network, "network");
-        v11.e(networkCapabilities, "networkCapabilities");
-        e91 e = e91.e();
-        str = m23.a;
-        e.a(str, "NetworkRequestConstraintController onCapabilitiesChanged callback");
-        this.a.g(s50.a.a);
+    protected void W2() {
+        if (this.L0) {
+            return;
+        }
+        this.L0 = true;
+        ((mu) e()).f0((lu) l83.a(this));
     }
 
-    @Override // android.net.ConnectivityManager.NetworkCallback
-    public void onLost(Network network) {
-        String str;
-        v11.e(network, "network");
-        e91 e = e91.e();
-        str = m23.a;
-        e.a(str, "NetworkRequestConstraintController onLost callback");
-        this.a.g(new s50.b(7));
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public LayoutInflater X0(Bundle bundle) {
+        LayoutInflater X0 = super.X0(bundle);
+        return X0.cloneInContext(vt0.c(X0, this));
     }
 
-    private n01(lr0 lr0Var) {
-        this.a = lr0Var;
+    @Override // defpackage.yw0
+    public final Object e() {
+        return T2().e();
+    }
+
+    @Override // androidx.fragment.app.Fragment, androidx.lifecycle.g
+    public f0.c i() {
+        return sd0.b(this, super.i());
     }
 }

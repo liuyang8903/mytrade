@@ -9,21 +9,21 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.navigation.fragment.NavHostFragment;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.e62;
-import defpackage.of1;
-import defpackage.tl0;
-import defpackage.u10;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.no0;
+import defpackage.u20;
 import java.util.ArrayList;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.ObjectInfoLight;
 import net.metaquotes.metatrader4.ui.objects.ObjectsFragment;
 import net.metaquotes.metatrader4.ui.objects.i;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ObjectsFragment extends d {
     private final i N0;
-    e62 O0;
+    jg2 O0;
 
     public ObjectsFragment() {
         super(2);
@@ -31,12 +31,12 @@ public class ObjectsFragment extends d {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void R2(int i, ObjectInfoLight objectInfoLight) {
+    public void S2(int i, ObjectInfoLight objectInfoLight) {
         if (i == 0) {
             return;
         }
-        if (I2()) {
-            K2(i);
+        if (J2()) {
+            L2(i);
         } else if (objectInfoLight != null) {
             Bundle bundle = new Bundle();
             bundle.putString("EXTRA_OBJECT_NAME", objectInfoLight.b);
@@ -44,7 +44,7 @@ public class ObjectsFragment extends d {
         }
     }
 
-    private void S2(i iVar) {
+    private void T2(i iVar) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || iVar == null) {
             return;
@@ -55,7 +55,7 @@ public class ObjectsFragment extends d {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void T2(int i) {
+    public void U2(int i) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
             return;
@@ -63,17 +63,17 @@ public class ObjectsFragment extends d {
         if (!r0.objectSelect(i)) {
             throw new IllegalStateException("Illegal type of object: " + i);
         }
-        tl0.a(i);
+        no0.a(i);
         r0.historyChartCursorMode(1000);
-        if (of1.j()) {
+        if (ml1.j()) {
             this.O0.c(this);
         } else {
             this.O0.i(R.id.nav_chart, false);
         }
     }
 
-    @Override // defpackage.nc
-    protected void H2() {
+    @Override // defpackage.sc
+    protected void I2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 != null) {
             for (ObjectInfoLight objectInfoLight : this.N0.L()) {
@@ -83,30 +83,30 @@ public class ObjectsFragment extends d {
             }
             r0.b(3002);
         }
-        S2(this.N0);
+        T2(this.N0);
         this.N0.Q(i.c.NORMAL);
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         return this.N0.a() != this.N0.L().size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         if (this.N0.a() == 0) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             this.N0.J();
         } else {
             this.N0.K();
         }
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (!super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (!super.O2(z)) {
             return false;
         }
         this.N0.Q(z ? i.c.DELETE : i.c.NORMAL);
@@ -118,7 +118,7 @@ public class ObjectsFragment extends d {
         return layoutInflater.inflate(R.layout.fragment_object, viewGroup, false);
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem != null && menuItem.getItemId() == R.id.add_object) {
             NavHostFragment.o2(this).J(R.id.nav_object_add);
@@ -131,39 +131,45 @@ public class ObjectsFragment extends d {
         return c1;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.objects_title);
-        C2();
-        S2(this.N0);
+        A2(R.string.objects_title);
+        D2();
+        T2(this.N0);
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        this.N0.P(new i.f() { // from class: up1
+        this.N0.P(new i.f() { // from class: tx1
             @Override // net.metaquotes.metatrader4.ui.objects.i.f
             public final void a(int i, ObjectInfoLight objectInfoLight) {
-                ObjectsFragment.this.R2(i, objectInfoLight);
+                ObjectsFragment.this.S2(i, objectInfoLight);
             }
         });
-        this.N0.O(new i.e() { // from class: vp1
+        this.N0.O(new i.e() { // from class: ux1
             @Override // net.metaquotes.metatrader4.ui.objects.i.e
             public final void a(int i) {
-                ObjectsFragment.this.T2(i);
+                ObjectsFragment.this.U2(i);
             }
         });
         RecyclerView recyclerView = (RecyclerView) view.findViewById(R.id.recycler_view);
         recyclerView.setAdapter(this.N0);
+        net.metaquotes.metatrader4.ui.a.l(recyclerView).c().a();
         recyclerView.h(new androidx.recyclerview.widget.f(recyclerView.getContext(), 1));
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        super.w2(menu, menuInflater);
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        super.x2(menu, menuInflater);
         MenuItem add = menu.add(0, R.id.add_object, 0, R.string.object_add_title);
-        add.setIcon(new u10(R1()).d(R.drawable.ic_menu_add));
+        add.setIcon(new u20(R1()).d(R.drawable.ic_menu_add));
         add.setShowAsAction(2);
     }
 }

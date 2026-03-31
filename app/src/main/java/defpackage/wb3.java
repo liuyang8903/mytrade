@@ -1,31 +1,10 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.NoSuchElementException;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class wb3 implements Iterator {
-    private int m = 0;
-    final /* synthetic */ bc3 n;
-
-    wb3(bc3 bc3Var) {
-        this.n = bc3Var;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        return this.m < this.n.r();
-    }
-
-    @Override // java.util.Iterator
-    public final /* bridge */ /* synthetic */ Object next() {
-        if (this.m < this.n.r()) {
-            bc3 bc3Var = this.n;
-            int i = this.m;
-            this.m = i + 1;
-            return bc3Var.s(i);
-        }
-        throw new NoSuchElementException("Out of bounds index: " + this.m);
+public abstract class wb3 {
+    public static final String a(w81 w81Var) {
+        k61.e(w81Var, "<this>");
+        return w81Var.a();
     }
 }

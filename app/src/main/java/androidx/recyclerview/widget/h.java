@@ -1,14 +1,14 @@
 package androidx.recyclerview.widget;
 
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.xq2;
+import defpackage.j33;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class h implements Runnable {
     static final ThreadLocal q = new ThreadLocal();
@@ -18,7 +18,7 @@ final class h implements Runnable {
     ArrayList m = new ArrayList();
     private ArrayList p = new ArrayList();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Comparator {
         a() {
         }
@@ -46,7 +46,7 @@ final class h implements Runnable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b implements RecyclerView.p.c {
         int a;
         int b;
@@ -133,7 +133,7 @@ final class h implements Runnable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         public boolean a;
         public int b;
@@ -236,13 +236,13 @@ final class h implements Runnable {
         bVar.c(recyclerView, true);
         if (bVar.d != 0) {
             try {
-                xq2.a("RV Nested Prefetch");
+                j33.a("RV Nested Prefetch");
                 recyclerView.t0.f(recyclerView.x);
                 for (int i = 0; i < bVar.d * 2; i += 2) {
                     i(recyclerView, bVar.c[i], j);
                 }
             } finally {
-                xq2.b();
+                j33.b();
             }
         }
     }
@@ -294,7 +294,7 @@ final class h implements Runnable {
     @Override // java.lang.Runnable
     public void run() {
         try {
-            xq2.a("RV Prefetch");
+            j33.a("RV Prefetch");
             if (!this.m.isEmpty()) {
                 int size = this.m.size();
                 long j = 0;
@@ -310,7 +310,7 @@ final class h implements Runnable {
             }
         } finally {
             this.n = 0L;
-            xq2.b();
+            j33.b();
         }
     }
 }

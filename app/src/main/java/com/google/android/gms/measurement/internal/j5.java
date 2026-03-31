@@ -1,12 +1,12 @@
 package com.google.android.gms.measurement.internal;
 
 import android.text.TextUtils;
-import defpackage.kw1;
-import defpackage.tl3;
+import defpackage.x14;
+import defpackage.x42;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class j5 {
     private long A;
@@ -42,8 +42,8 @@ final class j5 {
     private long z;
 
     j5(n4 n4Var, String str) {
-        kw1.l(n4Var);
-        kw1.f(str);
+        x42.l(n4Var);
+        x42.f(str);
         this.a = n4Var;
         this.b = str;
         n4Var.a().h();
@@ -55,7 +55,7 @@ final class j5 {
     }
 
     public final void B(long j) {
-        kw1.a(j >= 0);
+        x42.a(j >= 0);
         this.a.a().h();
         this.C |= this.g != j;
         this.g = j;
@@ -75,19 +75,19 @@ final class j5 {
 
     public final void E(Boolean bool) {
         this.a.a().h();
-        this.C |= !tl3.a(this.r, bool);
+        this.C |= !x14.a(this.r, bool);
         this.r = bool;
     }
 
     public final void F(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.e, str);
+        this.C |= !x14.a(this.e, str);
         this.e = str;
     }
 
     public final void G(List list) {
         this.a.a().h();
-        if (tl3.a(this.t, list)) {
+        if (x14.a(this.t, list)) {
             return;
         }
         this.C = true;
@@ -96,7 +96,7 @@ final class j5 {
 
     public final void H(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.u, str);
+        this.C |= !x14.a(this.u, str);
         this.u = str;
     }
 
@@ -253,7 +253,7 @@ final class j5 {
         if (true == TextUtils.isEmpty(str)) {
             str = null;
         }
-        this.C |= true ^ tl3.a(this.q, str);
+        this.C |= true ^ x14.a(this.q, str);
         this.q = str;
     }
 
@@ -275,7 +275,7 @@ final class j5 {
 
     public final void h(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.c, str);
+        this.C |= !x14.a(this.c, str);
         this.c = str;
     }
 
@@ -286,7 +286,7 @@ final class j5 {
 
     public final void i(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.l, str);
+        this.C |= !x14.a(this.l, str);
         this.l = str;
     }
 
@@ -297,7 +297,7 @@ final class j5 {
 
     public final void j(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.j, str);
+        this.C |= !x14.a(this.j, str);
         this.j = str;
     }
 
@@ -374,7 +374,7 @@ final class j5 {
 
     public final void v(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.f, str);
+        this.C |= !x14.a(this.f, str);
         this.f = str;
     }
 
@@ -383,7 +383,7 @@ final class j5 {
         if (true == TextUtils.isEmpty(str)) {
             str = null;
         }
-        this.C |= true ^ tl3.a(this.d, str);
+        this.C |= true ^ x14.a(this.d, str);
         this.d = str;
     }
 
@@ -395,7 +395,7 @@ final class j5 {
 
     public final void y(String str) {
         this.a.a().h();
-        this.C |= !tl3.a(this.B, str);
+        this.C |= !x14.a(this.B, str);
         this.B = str;
     }
 

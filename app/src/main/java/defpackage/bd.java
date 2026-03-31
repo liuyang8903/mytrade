@@ -1,409 +1,87 @@
 package defpackage;
 
-import android.text.SpannableStringBuilder;
-import java.util.Locale;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class bd {
-    static final vn2 d;
-    private static final String e;
-    private static final String f;
-    static final bd g;
-    static final bd h;
-    private final boolean a;
-    private final int b;
-    private final vn2 c;
+public class bd implements jc1 {
+    final jc1 a;
+    int b = 0;
+    int c = -1;
+    int d = -1;
+    Object e = null;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
-        private boolean a;
-        private int b;
-        private vn2 c;
+    public bd(jc1 jc1Var) {
+        this.a = jc1Var;
+    }
 
-        public a() {
-            c(bd.e(Locale.getDefault()));
+    @Override // defpackage.jc1
+    public void a(int i, int i2) {
+        e();
+        this.a.a(i, i2);
+    }
+
+    @Override // defpackage.jc1
+    public void b(int i, int i2) {
+        int i3;
+        if (this.b == 1 && i >= (i3 = this.c)) {
+            int i4 = this.d;
+            if (i <= i3 + i4) {
+                this.d = i4 + i2;
+                this.c = Math.min(i, i3);
+                return;
+            }
         }
+        e();
+        this.c = i;
+        this.d = i2;
+        this.b = 1;
+    }
 
-        private static bd b(boolean z) {
-            return z ? bd.h : bd.g;
-        }
-
-        private void c(boolean z) {
-            this.a = z;
-            this.c = bd.d;
+    @Override // defpackage.jc1
+    public void c(int i, int i2) {
+        int i3;
+        if (this.b == 2 && (i3 = this.c) >= i && i3 <= i + i2) {
+            this.d += i2;
+            this.c = i;
+        } else {
+            e();
+            this.c = i;
+            this.d = i2;
             this.b = 2;
         }
-
-        public bd a() {
-            return (this.b == 2 && this.c == bd.d) ? b(this.a) : new bd(this.a, this.b, this.c);
-        }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class b {
-        private static final byte[] f = new byte[1792];
-        private final CharSequence a;
-        private final boolean b;
-        private final int c;
-        private int d;
-        private char e;
-
-        static {
-            for (int i = 0; i < 1792; i++) {
-                f[i] = Character.getDirectionality(i);
+    @Override // defpackage.jc1
+    public void d(int i, int i2, Object obj) {
+        int i3;
+        if (this.b == 3) {
+            int i4 = this.c;
+            int i5 = this.d;
+            if (i <= i4 + i5 && (i3 = i + i2) >= i4 && this.e == obj) {
+                this.c = Math.min(i, i4);
+                this.d = Math.max(i5 + i4, i3) - this.c;
+                return;
             }
         }
-
-        b(CharSequence charSequence, boolean z) {
-            this.a = charSequence;
-            this.b = z;
-            this.c = charSequence.length();
-        }
-
-        private static byte c(char c) {
-            return c < 1792 ? f[c] : Character.getDirectionality(c);
-        }
-
-        private byte f() {
-            char charAt;
-            int i = this.d;
-            do {
-                int i2 = this.d;
-                if (i2 <= 0) {
-                    break;
-                }
-                CharSequence charSequence = this.a;
-                int i3 = i2 - 1;
-                this.d = i3;
-                charAt = charSequence.charAt(i3);
-                this.e = charAt;
-                if (charAt == '&') {
-                    return (byte) 12;
-                }
-            } while (charAt != ';');
-            this.d = i;
-            this.e = ';';
-            return (byte) 13;
-        }
-
-        private byte g() {
-            char charAt;
-            do {
-                int i = this.d;
-                if (i >= this.c) {
-                    return (byte) 12;
-                }
-                CharSequence charSequence = this.a;
-                this.d = i + 1;
-                charAt = charSequence.charAt(i);
-                this.e = charAt;
-            } while (charAt != ';');
-            return (byte) 12;
-        }
-
-        private byte h() {
-            char charAt;
-            int i = this.d;
-            while (true) {
-                int i2 = this.d;
-                if (i2 <= 0) {
-                    break;
-                }
-                CharSequence charSequence = this.a;
-                int i3 = i2 - 1;
-                this.d = i3;
-                char charAt2 = charSequence.charAt(i3);
-                this.e = charAt2;
-                if (charAt2 == '<') {
-                    return (byte) 12;
-                }
-                if (charAt2 == '>') {
-                    break;
-                }
-                if (charAt2 == '\"' || charAt2 == '\'') {
-                    do {
-                        int i4 = this.d;
-                        if (i4 > 0) {
-                            CharSequence charSequence2 = this.a;
-                            int i5 = i4 - 1;
-                            this.d = i5;
-                            charAt = charSequence2.charAt(i5);
-                            this.e = charAt;
-                        }
-                    } while (charAt != charAt2);
-                }
-            }
-            this.d = i;
-            this.e = '>';
-            return (byte) 13;
-        }
-
-        private byte i() {
-            char charAt;
-            int i = this.d;
-            while (true) {
-                int i2 = this.d;
-                if (i2 >= this.c) {
-                    this.d = i;
-                    this.e = '<';
-                    return (byte) 13;
-                }
-                CharSequence charSequence = this.a;
-                this.d = i2 + 1;
-                char charAt2 = charSequence.charAt(i2);
-                this.e = charAt2;
-                if (charAt2 == '>') {
-                    return (byte) 12;
-                }
-                if (charAt2 == '\"' || charAt2 == '\'') {
-                    do {
-                        int i3 = this.d;
-                        if (i3 < this.c) {
-                            CharSequence charSequence2 = this.a;
-                            this.d = i3 + 1;
-                            charAt = charSequence2.charAt(i3);
-                            this.e = charAt;
-                        }
-                    } while (charAt != charAt2);
-                }
-            }
-        }
-
-        byte a() {
-            char charAt = this.a.charAt(this.d - 1);
-            this.e = charAt;
-            if (Character.isLowSurrogate(charAt)) {
-                int codePointBefore = Character.codePointBefore(this.a, this.d);
-                this.d -= Character.charCount(codePointBefore);
-                return Character.getDirectionality(codePointBefore);
-            }
-            this.d--;
-            byte c = c(this.e);
-            if (!this.b) {
-                return c;
-            }
-            char c2 = this.e;
-            return c2 == '>' ? h() : c2 == ';' ? f() : c;
-        }
-
-        byte b() {
-            char charAt = this.a.charAt(this.d);
-            this.e = charAt;
-            if (Character.isHighSurrogate(charAt)) {
-                int codePointAt = Character.codePointAt(this.a, this.d);
-                this.d += Character.charCount(codePointAt);
-                return Character.getDirectionality(codePointAt);
-            }
-            this.d++;
-            byte c = c(this.e);
-            if (!this.b) {
-                return c;
-            }
-            char c2 = this.e;
-            return c2 == '<' ? i() : c2 == '&' ? g() : c;
-        }
-
-        int d() {
-            this.d = 0;
-            int i = 0;
-            int i2 = 0;
-            int i3 = 0;
-            while (this.d < this.c && i == 0) {
-                byte b = b();
-                if (b != 0) {
-                    if (b == 1 || b == 2) {
-                        if (i3 == 0) {
-                            return 1;
-                        }
-                    } else if (b != 9) {
-                        switch (b) {
-                            case 14:
-                            case 15:
-                                i3++;
-                                i2 = -1;
-                                continue;
-                            case 16:
-                            case 17:
-                                i3++;
-                                i2 = 1;
-                                continue;
-                            case 18:
-                                i3--;
-                                i2 = 0;
-                                continue;
-                        }
-                    }
-                } else if (i3 == 0) {
-                    return -1;
-                }
-                i = i3;
-            }
-            if (i == 0) {
-                return 0;
-            }
-            if (i2 != 0) {
-                return i2;
-            }
-            while (this.d > 0) {
-                switch (a()) {
-                    case 14:
-                    case 15:
-                        if (i == i3) {
-                            return -1;
-                        }
-                        break;
-                    case 16:
-                    case 17:
-                        if (i == i3) {
-                            return 1;
-                        }
-                        break;
-                    case 18:
-                        i3++;
-                        continue;
-                }
-                i3--;
-            }
-            return 0;
-        }
-
-        int e() {
-            this.d = this.c;
-            int i = 0;
-            int i2 = 0;
-            while (this.d > 0) {
-                byte a = a();
-                if (a != 0) {
-                    if (a == 1 || a == 2) {
-                        if (i == 0) {
-                            return 1;
-                        }
-                        if (i2 == 0) {
-                            i2 = i;
-                        }
-                    } else if (a != 9) {
-                        switch (a) {
-                            case 14:
-                            case 15:
-                                if (i2 == i) {
-                                    return -1;
-                                }
-                                i--;
-                                break;
-                            case 16:
-                            case 17:
-                                if (i2 == i) {
-                                    return 1;
-                                }
-                                i--;
-                                break;
-                            case 18:
-                                i++;
-                                break;
-                            default:
-                                if (i2 != 0) {
-                                    break;
-                                } else {
-                                    i2 = i;
-                                    break;
-                                }
-                        }
-                    } else {
-                        continue;
-                    }
-                } else {
-                    if (i == 0) {
-                        return -1;
-                    }
-                    if (i2 == 0) {
-                        i2 = i;
-                    }
-                }
-            }
-            return 0;
-        }
+        e();
+        this.c = i;
+        this.d = i2;
+        this.e = obj;
+        this.b = 3;
     }
 
-    static {
-        vn2 vn2Var = wn2.c;
-        d = vn2Var;
-        e = Character.toString((char) 8206);
-        f = Character.toString((char) 8207);
-        g = new bd(false, 2, vn2Var);
-        h = new bd(true, 2, vn2Var);
-    }
-
-    bd(boolean z, int i, vn2 vn2Var) {
-        this.a = z;
-        this.b = i;
-        this.c = vn2Var;
-    }
-
-    private static int a(CharSequence charSequence) {
-        return new b(charSequence, false).d();
-    }
-
-    private static int b(CharSequence charSequence) {
-        return new b(charSequence, false).e();
-    }
-
-    public static bd c() {
-        return new a().a();
-    }
-
-    static boolean e(Locale locale) {
-        return po2.a(locale) == 1;
-    }
-
-    private String f(CharSequence charSequence, vn2 vn2Var) {
-        boolean isRtl = vn2Var.isRtl(charSequence, 0, charSequence.length());
-        return (this.a || !(isRtl || b(charSequence) == 1)) ? this.a ? (!isRtl || b(charSequence) == -1) ? f : "" : "" : e;
-    }
-
-    private String g(CharSequence charSequence, vn2 vn2Var) {
-        boolean isRtl = vn2Var.isRtl(charSequence, 0, charSequence.length());
-        return (this.a || !(isRtl || a(charSequence) == 1)) ? this.a ? (!isRtl || a(charSequence) == -1) ? f : "" : "" : e;
-    }
-
-    public boolean d() {
-        return (this.b & 2) != 0;
-    }
-
-    public CharSequence h(CharSequence charSequence) {
-        return i(charSequence, this.c, true);
-    }
-
-    public CharSequence i(CharSequence charSequence, vn2 vn2Var, boolean z) {
-        if (charSequence == null) {
-            return null;
+    public void e() {
+        int i = this.b;
+        if (i == 0) {
+            return;
         }
-        boolean isRtl = vn2Var.isRtl(charSequence, 0, charSequence.length());
-        SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
-        if (d() && z) {
-            spannableStringBuilder.append((CharSequence) g(charSequence, isRtl ? wn2.b : wn2.a));
+        if (i == 1) {
+            this.a.b(this.c, this.d);
+        } else if (i == 2) {
+            this.a.c(this.c, this.d);
+        } else if (i == 3) {
+            this.a.d(this.c, this.d, this.e);
         }
-        if (isRtl != this.a) {
-            spannableStringBuilder.append(isRtl ? (char) 8235 : (char) 8234);
-            spannableStringBuilder.append(charSequence);
-            spannableStringBuilder.append((char) 8236);
-        } else {
-            spannableStringBuilder.append(charSequence);
-        }
-        if (z) {
-            spannableStringBuilder.append((CharSequence) f(charSequence, isRtl ? wn2.b : wn2.a));
-        }
-        return spannableStringBuilder;
-    }
-
-    public String j(String str) {
-        return k(str, this.c, true);
-    }
-
-    public String k(String str, vn2 vn2Var, boolean z) {
-        if (str == null) {
-            return null;
-        }
-        return i(str, vn2Var, z).toString();
+        this.e = null;
+        this.b = 0;
     }
 }

@@ -5,16 +5,16 @@ import android.text.Editable;
 import android.text.TextUtils;
 import android.view.View;
 import com.google.android.material.textfield.TextInputLayout;
-import defpackage.w12;
-import defpackage.wo2;
+import defpackage.gb2;
+import defpackage.y03;
 import java.text.DateFormat;
 import java.text.ParseException;
 import java.util.Date;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class e extends wo2 {
+abstract class e extends y03 {
     private final TextInputLayout m;
     private final String n;
     private final DateFormat o;
@@ -29,7 +29,7 @@ abstract class e extends wo2 {
         this.o = dateFormat;
         this.m = textInputLayout;
         this.p = calendarConstraints;
-        this.q = textInputLayout.getContext().getString(w12.J);
+        this.q = textInputLayout.getContext().getString(gb2.K);
         this.r = new Runnable() { // from class: com.google.android.material.datepicker.c
             @Override // java.lang.Runnable
             public final void run() {
@@ -48,7 +48,7 @@ abstract class e extends wo2 {
         TextInputLayout textInputLayout = eVar.m;
         DateFormat dateFormat = eVar.o;
         Context context = textInputLayout.getContext();
-        textInputLayout.setError(context.getString(w12.D) + "\n" + String.format(context.getString(w12.F), eVar.g(str)) + "\n" + String.format(context.getString(w12.E), eVar.g(dateFormat.format(new Date(p.p().getTimeInMillis())))));
+        textInputLayout.setError(context.getString(gb2.E) + "\n" + String.format(context.getString(gb2.G), eVar.g(str)) + "\n" + String.format(context.getString(gb2.F), eVar.g(dateFormat.format(new Date(p.p().getTimeInMillis())))));
         eVar.d();
     }
 
@@ -76,7 +76,7 @@ abstract class e extends wo2 {
         }
     }
 
-    @Override // defpackage.wo2, android.text.TextWatcher
+    @Override // defpackage.y03, android.text.TextWatcher
     public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
         this.t = charSequence.length();
     }
@@ -89,7 +89,7 @@ abstract class e extends wo2 {
         view.post(runnable);
     }
 
-    @Override // defpackage.wo2, android.text.TextWatcher
+    @Override // defpackage.y03, android.text.TextWatcher
     public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
         this.m.removeCallbacks(this.r);
         this.m.removeCallbacks(this.s);
@@ -102,7 +102,7 @@ abstract class e extends wo2 {
             Date parse = this.o.parse(charSequence.toString());
             this.m.setError(null);
             long time = parse.getTime();
-            if (this.p.h().M(time) && this.p.o(time)) {
+            if (this.p.g().T(time) && this.p.n(time)) {
                 e(Long.valueOf(parse.getTime()));
                 return;
             }

@@ -1,11 +1,22 @@
 package defpackage;
 
-import dalvik.system.DelegateLastClassLoader;
+import java.util.concurrent.Future;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class ng0 {
-    public static /* synthetic */ DelegateLastClassLoader a(String str, ClassLoader classLoader) {
-        return new DelegateLastClassLoader(str, classLoader);
+final class ng0 implements og0 {
+    private final Future m;
+
+    public ng0(Future future) {
+        this.m = future;
+    }
+
+    @Override // defpackage.og0
+    public void f() {
+        this.m.cancel(false);
+    }
+
+    public String toString() {
+        return "DisposableFutureHandle[" + this.m + ']';
     }
 }

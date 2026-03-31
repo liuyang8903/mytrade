@@ -6,20 +6,20 @@ import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteException;
 import android.text.TextUtils;
-import defpackage.gl3;
-import defpackage.hl3;
-import defpackage.kw1;
-import defpackage.mu3;
-import defpackage.xl3;
-import defpackage.yl3;
-import defpackage.yv3;
+import defpackage.b24;
+import defpackage.bc4;
+import defpackage.c24;
+import defpackage.k14;
+import defpackage.l14;
+import defpackage.pa4;
+import defpackage.x42;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class k extends t8 {
     private static final String[] f = {"last_bundled_timestamp", "ALTER TABLE events ADD COLUMN last_bundled_timestamp INTEGER;", "last_bundled_day", "ALTER TABLE events ADD COLUMN last_bundled_day INTEGER;", "last_sampled_complex_event_id", "ALTER TABLE events ADD COLUMN last_sampled_complex_event_id INTEGER;", "last_sampling_rate", "ALTER TABLE events ADD COLUMN last_sampling_rate INTEGER;", "last_exempt_from_sampling", "ALTER TABLE events ADD COLUMN last_exempt_from_sampling INTEGER;", "current_session_count", "ALTER TABLE events ADD COLUMN current_session_count INTEGER;"};
@@ -41,8 +41,8 @@ final class k extends t8 {
     }
 
     static final void H(ContentValues contentValues, String str, Object obj) {
-        kw1.f("value");
-        kw1.l(obj);
+        x42.f("value");
+        x42.l(obj);
         if (obj instanceof String) {
             contentValues.put("value", (String) obj);
         } else if (obj instanceof Long) {
@@ -124,7 +124,7 @@ final class k extends t8 {
         String string;
         String str3;
         String[] strArr;
-        kw1.l(b9Var);
+        x42.l(b9Var);
         h();
         i();
         Cursor cursor = null;
@@ -167,13 +167,13 @@ final class k extends t8 {
                                 return;
                             }
                             try {
-                                yl3 yl3Var = (yl3) ((xl3) g9.C(yl3.K1(), query.getBlob(0))).q();
+                                c24 c24Var = (c24) ((b24) g9.C(c24.K1(), query.getBlob(0))).r();
                                 if (query.moveToNext()) {
                                     this.a.b().w().b("Get multiple raw event metadata records, expected one. appId", j3.z(str4));
                                 }
                                 query.close();
-                                kw1.l(yl3Var);
-                                b9Var.a = yl3Var;
+                                x42.l(c24Var);
+                                b9Var.a = c24Var;
                                 if (j3 != -1) {
                                     str3 = "app_id = ? and metadata_fingerprint = ? and rowid <= ?";
                                     strArr = new String[]{str4, string, String.valueOf(j3)};
@@ -191,10 +191,10 @@ final class k extends t8 {
                                     do {
                                         long j4 = query2.getLong(0);
                                         try {
-                                            gl3 gl3Var = (gl3) g9.C(hl3.D(), query2.getBlob(3));
-                                            gl3Var.B(query2.getString(1));
-                                            gl3Var.F(query2.getLong(2));
-                                            if (!b9Var.a(j4, (hl3) gl3Var.q())) {
+                                            k14 k14Var = (k14) g9.C(l14.D(), query2.getBlob(3));
+                                            k14Var.C(query2.getString(1));
+                                            k14Var.G(query2.getLong(2));
+                                            if (!b9Var.a(j4, (l14) k14Var.r())) {
                                                 query2.close();
                                                 return;
                                             }
@@ -252,8 +252,8 @@ final class k extends t8 {
     }
 
     public final int J(String str, String str2) {
-        kw1.f(str);
-        kw1.f(str2);
+        x42.f(str);
+        x42.f(str2);
         h();
         i();
         try {
@@ -265,53 +265,49 @@ final class k extends t8 {
     }
 
     protected final long L(String str, String str2) {
-        kw1.f(str);
-        kw1.f("first_open_count");
+        SQLiteException e;
+        long j2;
+        x42.f(str);
+        x42.f("first_open_count");
         h();
         i();
         SQLiteDatabase P = P();
         P.beginTransaction();
-        long j2 = 0;
         try {
             try {
-                long K = K("select first_open_count from app2 where app_id=?", new String[]{str}, -1L);
-                if (K == -1) {
+                j2 = K("select first_open_count from app2 where app_id=?", new String[]{str}, -1L);
+                if (j2 == -1) {
                     ContentValues contentValues = new ContentValues();
                     contentValues.put("app_id", str);
                     contentValues.put("first_open_count", (Integer) 0);
                     contentValues.put("previous_install_count", (Integer) 0);
                     if (P.insertWithOnConflict("app2", null, contentValues, 5) == -1) {
                         this.a.b().r().c("Failed to insert column (got -1). appId", j3.z(str), "first_open_count");
-                        P.endTransaction();
                         return -1L;
                     }
-                    K = 0;
+                    j2 = 0;
                 }
                 try {
                     ContentValues contentValues2 = new ContentValues();
                     contentValues2.put("app_id", str);
-                    contentValues2.put("first_open_count", Long.valueOf(1 + K));
+                    contentValues2.put("first_open_count", Long.valueOf(1 + j2));
                     if (P.update("app2", contentValues2, "app_id = ?", new String[]{str}) == 0) {
                         this.a.b().r().c("Failed to update column (got 0). appId", j3.z(str), "first_open_count");
-                        P.endTransaction();
                         return -1L;
                     }
                     P.setTransactionSuccessful();
-                    P.endTransaction();
-                    return K;
-                } catch (SQLiteException e) {
-                    e = e;
-                    j2 = K;
+                    return j2;
+                } catch (SQLiteException e2) {
+                    e = e2;
                     this.a.b().r().d("Error inserting column. appId", j3.z(str), "first_open_count", e);
-                    P.endTransaction();
                     return j2;
                 }
-            } catch (Throwable th) {
+            } finally {
                 P.endTransaction();
-                throw th;
             }
-        } catch (SQLiteException e2) {
-            e = e2;
+        } catch (SQLiteException e3) {
+            e = e3;
+            j2 = 0;
         }
     }
 
@@ -324,7 +320,7 @@ final class k extends t8 {
     }
 
     public final long O(String str) {
-        kw1.f(str);
+        x42.f(str);
         return K("select count(1) from events where app_id=? and name not like '!_%' escape '!'", new String[]{str}, 0L);
     }
 
@@ -372,11 +368,11 @@ final class k extends t8 {
         L34:
             r2 = 0
             byte[] r2 = r1.getBlob(r2)     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
-            gl3 r3 = defpackage.hl3.D()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
-            ls3 r2 = com.google.android.gms.measurement.internal.g9.C(r3, r2)     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
-            gl3 r2 = (defpackage.gl3) r2     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
-            br3 r2 = r2.q()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
-            hl3 r2 = (defpackage.hl3) r2     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
+            k14 r3 = defpackage.l14.D()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
+            o84 r2 = com.google.android.gms.measurement.internal.g9.C(r3, r2)     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
+            k14 r2 = (defpackage.k14) r2     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
+            e74 r2 = r2.r()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
+            l14 r2 = (defpackage.l14) r2     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31 java.io.IOException -> La7
             com.google.android.gms.measurement.internal.d9 r8 = r7.b     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             r8.g0()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             java.util.List r8 = r2.H()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
@@ -387,7 +383,7 @@ final class k extends t8 {
             boolean r3 = r8.hasNext()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             if (r3 == 0) goto La3
             java.lang.Object r3 = r8.next()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
-            ml3 r3 = (defpackage.ml3) r3     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
+            q14 r3 = (defpackage.q14) r3     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             java.lang.String r4 = r3.F()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             boolean r5 = r3.S()     // Catch: java.lang.Throwable -> L2e android.database.sqlite.SQLiteException -> L31
             if (r5 == 0) goto L79
@@ -456,7 +452,7 @@ final class k extends t8 {
     public final j5 R(String str) {
         String str2;
         Cursor cursor;
-        kw1.f(str);
+        x42.f(str);
         h();
         i();
         Cursor cursor2 = null;
@@ -499,7 +495,7 @@ final class k extends t8 {
                         if (!cursor.isNull(26)) {
                             j5Var.G(Arrays.asList(cursor.getString(26).split(",", -1)));
                         }
-                        yv3.c();
+                        bc4.c();
                         if (this.a.z().B(null, z2.t0)) {
                             j5Var.H(cursor.getString(28));
                         }
@@ -556,7 +552,7 @@ final class k extends t8 {
     }
 
     public final i U(long j2, String str, long j3, boolean z, boolean z2, boolean z3, boolean z4, boolean z5) {
-        kw1.f(str);
+        x42.f(str);
         h();
         i();
         String[] strArr = {str};
@@ -634,8 +630,8 @@ final class k extends t8 {
         String str4;
         SQLiteException sQLiteException;
         Cursor cursor;
-        kw1.f(str);
-        kw1.f(str2);
+        x42.f(str);
+        x42.f(str2);
         h();
         i();
         Cursor cursor2 = null;
@@ -781,7 +777,7 @@ final class k extends t8 {
     }
 
     public final List a0(String str, String str2, String str3) {
-        kw1.f(str);
+        x42.f(str);
         h();
         i();
         ArrayList arrayList = new ArrayList(3);
@@ -818,7 +814,7 @@ final class k extends t8 {
 
     public final List c0(String str) {
         String str2;
-        kw1.f(str);
+        x42.f(str);
         h();
         i();
         ArrayList arrayList = new ArrayList();
@@ -908,8 +904,8 @@ final class k extends t8 {
     final void g0(List list) {
         h();
         i();
-        kw1.l(list);
-        kw1.n(list.size());
+        x42.l(list);
+        x42.n(list.size());
         if (u()) {
             String str = "(" + TextUtils.join(",", list) + ")";
             if (I("SELECT COUNT(1) FROM queue WHERE rowid IN " + str + " AND retry_count =  2147483647 LIMIT 1", null) > 0) {
@@ -954,8 +950,8 @@ final class k extends t8 {
     }
 
     public final void m(String str, String str2) {
-        kw1.f(str);
-        kw1.f(str2);
+        x42.f(str);
+        x42.f(str2);
         h();
         i();
         try {
@@ -973,7 +969,7 @@ final class k extends t8 {
     
         i();
         h();
-        defpackage.kw1.f(r23);
+        defpackage.x42.f(r23);
         r0 = P();
         r0.delete("property_filters", "app_id=? and audience_id=?", new java.lang.String[]{r23, java.lang.String.valueOf(r10)});
         r0.delete("event_filters", "app_id=? and audience_id=?", new java.lang.String[]{r23, java.lang.String.valueOf(r10)});
@@ -1036,11 +1032,11 @@ final class k extends t8 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:121:0x02ac, code lost:
     
-        r7 = (defpackage.wj3) r3.next();
+        r7 = (defpackage.a04) r3.next();
         i();
         h();
-        defpackage.kw1.f(r23);
-        defpackage.kw1.l(r7);
+        defpackage.x42.f(r23);
+        defpackage.x42.l(r7);
      */
     /* JADX WARN: Code restructure failed: missing block: B:122:0x02c6, code lost:
     
@@ -1142,7 +1138,7 @@ final class k extends t8 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:69:0x018e, code lost:
     
-        if (((defpackage.wj3) r11.next()).I() != false) goto L177;
+        if (((defpackage.a04) r11.next()).I() != false) goto L177;
      */
     /* JADX WARN: Code restructure failed: missing block: B:71:0x0190, code lost:
     
@@ -1163,11 +1159,11 @@ final class k extends t8 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:79:0x01c5, code lost:
     
-        r12 = (defpackage.mj3) r11.next();
+        r12 = (defpackage.qz3) r11.next();
         i();
         h();
-        defpackage.kw1.f(r23);
-        defpackage.kw1.l(r12);
+        defpackage.x42.f(r23);
+        defpackage.x42.l(r12);
      */
     /* JADX WARN: Code restructure failed: missing block: B:80:0x01df, code lost:
     
@@ -1248,11 +1244,11 @@ final class k extends t8 {
     }
 
     public final void p(j5 j5Var) {
-        kw1.l(j5Var);
+        x42.l(j5Var);
         h();
         i();
         String d0 = j5Var.d0();
-        kw1.l(d0);
+        x42.l(d0);
         ContentValues contentValues = new ContentValues();
         contentValues.put("app_id", d0);
         contentValues.put("app_instance_id", j5Var.e0());
@@ -1291,7 +1287,7 @@ final class k extends t8 {
                 contentValues.put("safelisted_events", TextUtils.join(",", c));
             }
         }
-        mu3.c();
+        pa4.c();
         if (this.a.z().B(null, z2.k0) && !contentValues.containsKey("safelisted_events")) {
             contentValues.put("safelisted_events", (String) null);
         }
@@ -1306,7 +1302,7 @@ final class k extends t8 {
     }
 
     public final void q(q qVar) {
-        kw1.l(qVar);
+        x42.l(qVar);
         h();
         i();
         ContentValues contentValues = new ContentValues();
@@ -1349,13 +1345,13 @@ final class k extends t8 {
         return f2.getDatabasePath("google_app_measurement.db").exists();
     }
 
-    public final boolean v(String str, Long l2, long j2, hl3 hl3Var) {
+    public final boolean v(String str, Long l2, long j2, l14 l14Var) {
         h();
         i();
-        kw1.l(hl3Var);
-        kw1.f(str);
-        kw1.l(l2);
-        byte[] m2 = hl3Var.m();
+        x42.l(l14Var);
+        x42.f(str);
+        x42.l(l2);
+        byte[] m2 = l14Var.m();
         this.a.b().v().c("Saving complex main event, appId, data size", this.a.D().d(str), Integer.valueOf(m2.length));
         ContentValues contentValues = new ContentValues();
         contentValues.put("app_id", str);
@@ -1375,11 +1371,11 @@ final class k extends t8 {
     }
 
     public final boolean w(zzac zzacVar) {
-        kw1.l(zzacVar);
+        x42.l(zzacVar);
         h();
         i();
         String str = zzacVar.m;
-        kw1.l(str);
+        x42.l(str);
         if (X(str, zzacVar.o.n) == null) {
             long I = I("SELECT COUNT(1) FROM conditional_properties WHERE app_id=?", new String[]{str});
             this.a.z();
@@ -1391,7 +1387,7 @@ final class k extends t8 {
         contentValues.put("app_id", str);
         contentValues.put("origin", zzacVar.n);
         contentValues.put("name", zzacVar.o.n);
-        H(contentValues, "value", kw1.l(zzacVar.o.c0()));
+        H(contentValues, "value", x42.l(zzacVar.o.m0()));
         contentValues.put("active", Boolean.valueOf(zzacVar.q));
         contentValues.put("trigger_event_name", zzacVar.r);
         contentValues.put("trigger_timeout", Long.valueOf(zzacVar.t));
@@ -1414,7 +1410,7 @@ final class k extends t8 {
     }
 
     public final boolean x(i9 i9Var) {
-        kw1.l(i9Var);
+        x42.l(i9Var);
         h();
         i();
         if (X(i9Var.a, i9Var.c) == null) {

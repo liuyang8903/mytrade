@@ -13,16 +13,16 @@ import android.widget.HeaderViewListAdapter;
 import android.widget.ListAdapter;
 import android.widget.PopupWindow;
 import androidx.appcompat.view.menu.ListMenuItemView;
-import defpackage.zd1;
+import defpackage.pj1;
 import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class u extends ListPopupWindow implements zd1 {
+public class u extends ListPopupWindow implements pj1 {
     private static Method W;
-    private zd1 V;
+    private pj1 V;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static void a(PopupWindow popupWindow, Transition transition) {
             popupWindow.setEnterTransition(transition);
@@ -33,17 +33,17 @@ public class u extends ListPopupWindow implements zd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         static void a(PopupWindow popupWindow, boolean z) {
             popupWindow.setTouchModal(z);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class c extends s {
         final int A;
-        private zd1 B;
+        private pj1 B;
         private MenuItem C;
         final int z;
 
@@ -143,8 +143,8 @@ public class u extends ListPopupWindow implements zd1 {
             return super.onTouchEvent(motionEvent);
         }
 
-        public void setHoverListener(zd1 zd1Var) {
-            this.B = zd1Var;
+        public void setHoverListener(pj1 pj1Var) {
+            this.B = pj1Var;
         }
 
         @Override // androidx.appcompat.widget.s, android.widget.AbsListView
@@ -168,19 +168,15 @@ public class u extends ListPopupWindow implements zd1 {
     }
 
     public void S(Object obj) {
-        if (Build.VERSION.SDK_INT >= 23) {
-            a.a(this.R, (Transition) obj);
-        }
+        a.a(this.R, (Transition) obj);
     }
 
     public void T(Object obj) {
-        if (Build.VERSION.SDK_INT >= 23) {
-            a.b(this.R, (Transition) obj);
-        }
+        a.b(this.R, (Transition) obj);
     }
 
-    public void U(zd1 zd1Var) {
-        this.V = zd1Var;
+    public void U(pj1 pj1Var) {
+        this.V = pj1Var;
     }
 
     public void V(boolean z) {
@@ -198,19 +194,19 @@ public class u extends ListPopupWindow implements zd1 {
         }
     }
 
-    @Override // defpackage.zd1
+    @Override // defpackage.pj1
     public void d(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
-        zd1 zd1Var = this.V;
-        if (zd1Var != null) {
-            zd1Var.d(eVar, menuItem);
+        pj1 pj1Var = this.V;
+        if (pj1Var != null) {
+            pj1Var.d(eVar, menuItem);
         }
     }
 
-    @Override // defpackage.zd1
+    @Override // defpackage.pj1
     public void g(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
-        zd1 zd1Var = this.V;
-        if (zd1Var != null) {
-            zd1Var.g(eVar, menuItem);
+        pj1 pj1Var = this.V;
+        if (pj1Var != null) {
+            pj1Var.g(eVar, menuItem);
         }
     }
 

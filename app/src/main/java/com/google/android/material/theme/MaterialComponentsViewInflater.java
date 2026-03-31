@@ -12,32 +12,32 @@ import com.google.android.material.checkbox.MaterialCheckBox;
 import com.google.android.material.radiobutton.MaterialRadioButton;
 import com.google.android.material.textfield.MaterialAutoCompleteTextView;
 import com.google.android.material.textview.MaterialTextView;
-import defpackage.g7;
+import defpackage.d7;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class MaterialComponentsViewInflater extends g7 {
-    @Override // defpackage.g7
+public class MaterialComponentsViewInflater extends d7 {
+    @Override // defpackage.d7
     protected AppCompatAutoCompleteTextView c(Context context, AttributeSet attributeSet) {
         return new MaterialAutoCompleteTextView(context, attributeSet);
     }
 
-    @Override // defpackage.g7
+    @Override // defpackage.d7
     protected AppCompatButton d(Context context, AttributeSet attributeSet) {
         return new MaterialButton(context, attributeSet);
     }
 
-    @Override // defpackage.g7
+    @Override // defpackage.d7
     protected AppCompatCheckBox e(Context context, AttributeSet attributeSet) {
         return new MaterialCheckBox(context, attributeSet);
     }
 
-    @Override // defpackage.g7
+    @Override // defpackage.d7
     protected AppCompatRadioButton k(Context context, AttributeSet attributeSet) {
         return new MaterialRadioButton(context, attributeSet);
     }
 
-    @Override // defpackage.g7
+    @Override // defpackage.d7
     protected AppCompatTextView o(Context context, AttributeSet attributeSet) {
         return new MaterialTextView(context, attributeSet);
     }

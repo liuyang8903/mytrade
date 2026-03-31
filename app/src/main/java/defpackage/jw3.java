@@ -1,17 +1,13 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Build;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class jw3 implements iw3 {
-    public static final qo3 a = new go3(yn3.a("com.google.android.gms.measurement")).a().f("measurement.integration.disable_firebase_instance_id", false);
+public abstract class jw3 {
+    public static final int a;
 
-    @Override // defpackage.iw3
-    public final boolean a() {
-        return true;
-    }
-
-    @Override // defpackage.iw3
-    public final boolean b() {
-        return ((Boolean) a.b()).booleanValue();
+    static {
+        a = Build.VERSION.SDK_INT >= 31 ? 33554432 : 0;
     }
 }

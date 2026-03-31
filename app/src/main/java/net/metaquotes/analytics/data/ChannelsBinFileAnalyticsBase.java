@@ -1,23 +1,23 @@
 package net.metaquotes.analytics.data;
 
-import defpackage.dk;
+import defpackage.vk;
 import net.metaquotes.analytics.ChannelsAnalyticsTrackInfo;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChannelsBinFileAnalyticsBase implements dk {
+public class ChannelsBinFileAnalyticsBase implements vk {
     public ChannelsBinFileAnalyticsBase(String str) {
         baseInitialize(str);
     }
 
-    @Override // defpackage.dk
+    @Override // defpackage.vk
     public ChannelsAnalyticsTrackInfo a(String str) {
         return getInfoByKey(str);
     }
 
     public native boolean addTrackInfo(String str, long j);
 
-    @Override // defpackage.dk
+    @Override // defpackage.vk
     public boolean b(ChannelsAnalyticsTrackInfo channelsAnalyticsTrackInfo) {
         String a = channelsAnalyticsTrackInfo.a();
         return a(a) == null ? addTrackInfo(a, channelsAnalyticsTrackInfo.b()) : updateTrackInfo(a, channelsAnalyticsTrackInfo.b());

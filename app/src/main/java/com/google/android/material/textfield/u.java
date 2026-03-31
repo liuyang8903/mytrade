@@ -18,19 +18,18 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
-import defpackage.b12;
-import defpackage.c02;
-import defpackage.ix2;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.p5;
-import defpackage.qg1;
-import defpackage.so2;
-import defpackage.t5;
+import defpackage.la2;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
+import defpackage.u5;
+import defpackage.v03;
+import defpackage.xi1;
+import defpackage.y92;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class u {
     private ColorStateList A;
@@ -62,7 +61,7 @@ final class u {
     private TextView y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         final /* synthetic */ int a;
         final /* synthetic */ TextView b;
@@ -104,7 +103,7 @@ final class u {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends View.AccessibilityDelegate {
         b() {
         }
@@ -123,16 +122,16 @@ final class u {
         Context context = textInputLayout.getContext();
         this.g = context;
         this.h = textInputLayout;
-        this.m = context.getResources().getDimensionPixelSize(o02.q);
-        int i = c02.c0;
-        this.a = qg1.f(context, i, 217);
-        this.b = qg1.f(context, c02.Y, 167);
-        this.c = qg1.f(context, i, 167);
-        int i2 = c02.e0;
-        this.d = qg1.g(context, i2, p5.d);
-        TimeInterpolator timeInterpolator = p5.a;
-        this.e = qg1.g(context, i2, timeInterpolator);
-        this.f = qg1.g(context, c02.g0, timeInterpolator);
+        this.m = context.getResources().getDimensionPixelSize(y92.r);
+        int i = m92.c0;
+        this.a = rm1.f(context, i, 217);
+        this.b = rm1.f(context, m92.Y, 167);
+        this.c = rm1.f(context, i, 167);
+        int i2 = m92.e0;
+        this.d = rm1.g(context, i2, q5.d);
+        TimeInterpolator timeInterpolator = q5.a;
+        this.e = rm1.g(context, i2, timeInterpolator);
+        this.f = rm1.g(context, m92.g0, timeInterpolator);
     }
 
     private void D(int i, int i2) {
@@ -167,7 +166,7 @@ final class u {
     }
 
     private boolean P(TextView textView, CharSequence charSequence) {
-        if (ix2.V(this.h) && this.h.isEnabled()) {
+        if (this.h.isLaidOut() && this.h.isEnabled()) {
             return (this.o == this.n && textView != null && TextUtils.equals(textView.getText(), charSequence)) ? false : true;
         }
         return false;
@@ -185,16 +184,16 @@ final class u {
             uVar = this;
             uVar.i(arrayList, this.x, this.y, 2, i, i2);
             uVar.i(arrayList, uVar.q, uVar.r, 1, i, i2);
-            t5.a(animatorSet, arrayList);
+            u5.a(animatorSet, arrayList);
             animatorSet.addListener(uVar.new a(i2, m(i), i, m(i2)));
             animatorSet.start();
         } else {
             uVar = this;
             D(i, i2);
         }
-        uVar.h.n0();
-        uVar.h.s0(z);
-        uVar.h.y0();
+        uVar.h.q0();
+        uVar.h.w0(z);
+        uVar.h.C0();
     }
 
     private boolean g() {
@@ -279,7 +278,7 @@ final class u {
         this.t = i;
         TextView textView = this.r;
         if (textView != null) {
-            ix2.s0(textView, i);
+            textView.setAccessibilityLiveRegion(i);
         }
     }
 
@@ -299,7 +298,7 @@ final class u {
         if (z) {
             AppCompatTextView appCompatTextView = new AppCompatTextView(this.g);
             this.r = appCompatTextView;
-            appCompatTextView.setId(b12.o0);
+            appCompatTextView.setId(la2.t0);
             this.r.setTextAlignment(5);
             Typeface typeface = this.B;
             if (typeface != null) {
@@ -315,8 +314,8 @@ final class u {
             w();
             C(this.r, 0);
             this.r = null;
-            this.h.n0();
-            this.h.y0();
+            this.h.q0();
+            this.h.C0();
         }
         this.q = z;
     }
@@ -325,7 +324,7 @@ final class u {
         this.u = i;
         TextView textView = this.r;
         if (textView != null) {
-            this.h.a0(textView, i);
+            this.h.c0(textView, i);
         }
     }
 
@@ -342,7 +341,7 @@ final class u {
         this.z = i;
         TextView textView = this.y;
         if (textView != null) {
-            so2.r(textView, i);
+            v03.o(textView, i);
         }
     }
 
@@ -354,14 +353,14 @@ final class u {
         if (z) {
             AppCompatTextView appCompatTextView = new AppCompatTextView(this.g);
             this.y = appCompatTextView;
-            appCompatTextView.setId(b12.p0);
+            appCompatTextView.setId(la2.u0);
             this.y.setTextAlignment(5);
             Typeface typeface = this.B;
             if (typeface != null) {
                 this.y.setTypeface(typeface);
             }
             this.y.setVisibility(4);
-            ix2.s0(this.y, 1);
+            this.y.setAccessibilityLiveRegion(1);
             J(this.z);
             L(this.A);
             e(this.y, 1);
@@ -370,8 +369,8 @@ final class u {
             x();
             C(this.y, 1);
             this.y = null;
-            this.h.n0();
-            this.h.y0();
+            this.h.q0();
+            this.h.C0();
         }
         this.x = z;
     }
@@ -440,10 +439,10 @@ final class u {
     void f() {
         if (g()) {
             EditText editText = this.h.getEditText();
-            boolean j = md1.j(this.g);
+            boolean k = xi1.k(this.g);
             LinearLayout linearLayout = this.i;
-            int i = o02.b0;
-            ix2.F0(linearLayout, v(j, i, ix2.H(editText)), v(j, o02.c0, this.g.getResources().getDimensionPixelSize(o02.a0)), v(j, i, ix2.G(editText)), 0);
+            int i = y92.j0;
+            linearLayout.setPaddingRelative(v(k, i, editText.getPaddingStart()), v(k, y92.k0, this.g.getResources().getDimensionPixelSize(y92.i0)), v(k, i, editText.getPaddingEnd()), 0);
         }
     }
 

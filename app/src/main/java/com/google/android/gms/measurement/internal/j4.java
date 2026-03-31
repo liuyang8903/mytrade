@@ -1,11 +1,11 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.kw1;
+import defpackage.x42;
 import java.util.concurrent.Callable;
 import java.util.concurrent.FutureTask;
 import java.util.concurrent.atomic.AtomicLong;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class j4 extends FutureTask implements Comparable {
     private final long m;
@@ -18,7 +18,7 @@ final class j4 extends FutureTask implements Comparable {
         super(runnable, null);
         AtomicLong atomicLong;
         this.p = l4Var;
-        kw1.l(str);
+        x42.l(str);
         atomicLong = l4.l;
         long andIncrement = atomicLong.getAndIncrement();
         this.m = andIncrement;
@@ -59,7 +59,7 @@ final class j4 extends FutureTask implements Comparable {
         super(callable);
         AtomicLong atomicLong;
         this.p = l4Var;
-        kw1.l("Task exception on worker thread");
+        x42.l("Task exception on worker thread");
         atomicLong = l4.l;
         long andIncrement = atomicLong.getAndIncrement();
         this.m = andIncrement;

@@ -1,11 +1,27 @@
 package defpackage;
 
-import android.os.Bundle;
+import android.os.Looper;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface s4 {
-    void a(String str, String str2, Bundle bundle);
+public final class s4 implements mg1 {
+    @Override // defpackage.mg1
+    public String a() {
+        return "For tests Dispatchers.setMain from kotlinx-coroutines-test module can be used";
+    }
 
-    void b(String str, String str2, Object obj);
+    @Override // defpackage.mg1
+    public lg1 b(List list) {
+        Looper mainLooper = Looper.getMainLooper();
+        if (mainLooper != null) {
+            return new zy0(bz0.a(mainLooper, true), null, 2, null);
+        }
+        throw new IllegalStateException("The main looper is not available");
+    }
+
+    @Override // defpackage.mg1
+    public int c() {
+        return 1073741823;
+    }
 }

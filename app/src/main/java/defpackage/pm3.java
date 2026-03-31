@@ -1,20 +1,23 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.v5;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class pm3 extends zq3 implements ns3 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    /* synthetic */ pm3(defpackage.im3 r1) {
-        /*
-            r0 = this;
-            xm3 r1 = defpackage.xm3.A()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.pm3.<init>(im3):void");
+final class pm3 implements Runnable {
+    final /* synthetic */ qm3 m;
+
+    pm3(qm3 qm3Var) {
+        this.m = qm3Var;
+    }
+
+    @Override // java.lang.Runnable
+    public final void run() {
+        v5.f fVar;
+        v5.f fVar2;
+        rm3 rm3Var = this.m.a;
+        fVar = rm3Var.f;
+        fVar2 = rm3Var.f;
+        fVar.d(fVar2.getClass().getName().concat(" disconnecting because it was signed out."));
     }
 }

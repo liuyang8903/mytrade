@@ -1,25 +1,12 @@
 package defpackage;
 
-import android.view.View;
+import android.content.Intent;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class hq1 implements View.OnClickListener {
-    final a m;
-    final int n;
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface a {
-        void c(int i, View view);
-    }
-
-    public hq1(a aVar, int i) {
-        this.m = aVar;
-        this.n = i;
-    }
-
-    @Override // android.view.View.OnClickListener
-    public void onClick(View view) {
-        this.m.c(this.n, view);
+abstract /* synthetic */ class hq1 {
+    public static final yq1 a(Intent intent) {
+        k61.e(intent, "intent");
+        return new yq1(intent.getData(), intent.getAction(), intent.getType());
     }
 }

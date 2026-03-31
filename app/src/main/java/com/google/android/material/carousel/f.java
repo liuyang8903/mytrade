@@ -1,292 +1,363 @@
 package com.google.android.material.carousel;
 
-import defpackage.p5;
+import com.google.android.material.carousel.c;
+import com.google.android.material.carousel.e;
+import defpackage.gj1;
+import defpackage.q5;
+import defpackage.vj;
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.Iterator;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class f {
-    private final float a;
+public class f {
+    private final e a;
     private final List b;
-    private final int c;
-    private final int d;
+    private final List c;
+    private final float[] d;
+    private final float[] e;
+    private final float f;
+    private final float g;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b {
-        private final float a;
-        private final float b;
-        private c d;
-        private c e;
-        private final List c = new ArrayList();
-        private int f = -1;
-        private int g = -1;
-        private float h = 0.0f;
-        private int i = -1;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static /* synthetic */ class a {
+        static final /* synthetic */ int[] a;
 
-        b(float f, float f2) {
-            this.a = f;
-            this.b = f2;
-        }
-
-        private static float j(float f, float f2, int i, int i2) {
-            return (f - (i * f2)) + (i2 * f2);
-        }
-
-        b a(float f, float f2, float f3) {
-            return d(f, f2, f3, false, true);
-        }
-
-        b b(float f, float f2, float f3) {
-            return c(f, f2, f3, false);
-        }
-
-        b c(float f, float f2, float f3, boolean z) {
-            return d(f, f2, f3, z, false);
-        }
-
-        b d(float f, float f2, float f3, boolean z, boolean z2) {
-            b bVar;
-            float f4;
-            float f5;
-            float f6;
-            boolean z3;
-            boolean z4;
-            float f7;
-            float abs;
-            float f8 = f3 / 2.0f;
-            float f9 = f - f8;
-            float f10 = f8 + f;
-            float f11 = this.b;
-            if (f10 > f11) {
-                abs = Math.abs(f10 - Math.max(f10 - f3, f11));
-            } else {
-                if (f9 >= 0.0f) {
-                    bVar = this;
-                    f4 = f;
-                    f5 = f2;
-                    f6 = f3;
-                    z3 = z;
-                    z4 = z2;
-                    f7 = 0.0f;
-                    return bVar.e(f4, f5, f6, z3, z4, f7);
-                }
-                abs = Math.abs(f9 - Math.min(f9 + f3, 0.0f));
+        static {
+            int[] iArr = new int[c.a.values().length];
+            a = iArr;
+            try {
+                iArr[c.a.CONTAINED.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
             }
-            bVar = this;
-            f4 = f;
-            f5 = f2;
-            f6 = f3;
-            z3 = z;
-            z4 = z2;
-            f7 = abs;
-            return bVar.e(f4, f5, f6, z3, z4, f7);
-        }
-
-        b e(float f, float f2, float f3, boolean z, boolean z2, float f4) {
-            return f(f, f2, f3, z, z2, f4, 0.0f, 0.0f);
-        }
-
-        b f(float f, float f2, float f3, boolean z, boolean z2, float f4, float f5, float f6) {
-            if (f3 <= 0.0f) {
-                return this;
-            }
-            if (z2) {
-                if (z) {
-                    throw new IllegalArgumentException("Anchor keylines cannot be focal.");
-                }
-                int i = this.i;
-                if (i != -1 && i != 0) {
-                    throw new IllegalArgumentException("Anchor keylines must be either the first or last keyline.");
-                }
-                this.i = this.c.size();
-            }
-            c cVar = new c(Float.MIN_VALUE, f, f2, f3, z2, f4, f5, f6);
-            if (z) {
-                if (this.d == null) {
-                    this.d = cVar;
-                    this.f = this.c.size();
-                }
-                if (this.g != -1 && this.c.size() - this.g > 1) {
-                    throw new IllegalArgumentException("Keylines marked as focal must be placed next to each other. There cannot be non-focal keylines between focal keylines.");
-                }
-                if (f3 != this.d.d) {
-                    throw new IllegalArgumentException("Keylines that are marked as focal must all have the same masked item size.");
-                }
-                this.e = cVar;
-                this.g = this.c.size();
-            } else {
-                if (this.d == null && cVar.d < this.h) {
-                    throw new IllegalArgumentException("Keylines before the first focal keyline must be ordered by incrementing masked item size.");
-                }
-                if (this.e != null && cVar.d > this.h) {
-                    throw new IllegalArgumentException("Keylines after the last focal keyline must be ordered by decreasing masked item size.");
-                }
-            }
-            this.h = cVar.d;
-            this.c.add(cVar);
-            return this;
-        }
-
-        b g(float f, float f2, float f3, int i) {
-            return h(f, f2, f3, i, false);
-        }
-
-        b h(float f, float f2, float f3, int i, boolean z) {
-            if (i > 0 && f3 > 0.0f) {
-                for (int i2 = 0; i2 < i; i2++) {
-                    c((i2 * f3) + f, f2, f3, z);
-                }
-            }
-            return this;
-        }
-
-        f i() {
-            if (this.d == null) {
-                throw new IllegalStateException("There must be a keyline marked as focal.");
-            }
-            ArrayList arrayList = new ArrayList();
-            for (int i = 0; i < this.c.size(); i++) {
-                c cVar = (c) this.c.get(i);
-                arrayList.add(new c(j(this.d.b, this.a, this.f, i), cVar.b, cVar.c, cVar.d, cVar.e, cVar.f, cVar.g, cVar.h));
-            }
-            return new f(this.a, arrayList, this.f, this.g);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class c {
-        final float a;
-        final float b;
-        final float c;
-        final float d;
-        final boolean e;
-        final float f;
-        final float g;
-        final float h;
-
-        c(float f, float f2, float f3, float f4) {
-            this(f, f2, f3, f4, false, 0.0f, 0.0f, 0.0f);
-        }
-
-        static c a(c cVar, c cVar2, float f) {
-            return new c(p5.a(cVar.a, cVar2.a, f), p5.a(cVar.b, cVar2.b, f), p5.a(cVar.c, cVar2.c, f), p5.a(cVar.d, cVar2.d, f));
-        }
-
-        c(float f, float f2, float f3, float f4, boolean z, float f5, float f6, float f7) {
-            this.a = f;
-            this.b = f2;
-            this.c = f3;
-            this.d = f4;
-            this.e = z;
-            this.f = f5;
-            this.g = f6;
-            this.h = f7;
-        }
+    private f(e eVar, List list, List list2) {
+        this.a = eVar;
+        this.b = Collections.unmodifiableList(list);
+        this.c = Collections.unmodifiableList(list2);
+        float f = ((e) list.get(list.size() - 1)).d().a - eVar.d().a;
+        this.f = f;
+        float f2 = eVar.k().a - ((e) list2.get(list2.size() - 1)).k().a;
+        this.g = f2;
+        this.d = m(f, list, true);
+        this.e = m(f2, list2, false);
     }
 
-    static f m(f fVar, f fVar2, float f) {
-        if (fVar.f() != fVar2.f()) {
-            throw new IllegalArgumentException("Keylines being linearly interpolated must have the same item size.");
+    private e a(List list, float f, float[] fArr) {
+        float[] o = o(list, f, fArr);
+        return o[0] >= 0.5f ? (e) list.get((int) o[2]) : (e) list.get((int) o[1]);
+    }
+
+    private static int b(e eVar, float f) {
+        for (int j = eVar.j(); j < eVar.h().size(); j++) {
+            if (f == ((e.c) eVar.h().get(j)).c) {
+                return j;
+            }
         }
-        List g = fVar.g();
-        List g2 = fVar2.g();
-        if (g.size() != g2.size()) {
-            throw new IllegalArgumentException("Keylines being linearly interpolated must have the same number of keylines.");
+        return eVar.h().size() - 1;
+    }
+
+    private static int c(e eVar) {
+        for (int i = 0; i < eVar.h().size(); i++) {
+            if (!((e.c) eVar.h().get(i)).e) {
+                return i;
+            }
         }
+        return -1;
+    }
+
+    private static int d(e eVar, float f) {
+        for (int c = eVar.c() - 1; c >= 0; c--) {
+            if (f == ((e.c) eVar.h().get(c)).c) {
+                return c;
+            }
+        }
+        return 0;
+    }
+
+    private static int e(e eVar) {
+        for (int size = eVar.h().size() - 1; size >= 0; size--) {
+            if (!((e.c) eVar.h().get(size)).e) {
+                return size;
+            }
+        }
+        return -1;
+    }
+
+    static f f(vj vjVar, e eVar, float f, float f2, float f3, c.a aVar) {
+        return new f(eVar, p(vjVar, eVar, f, f2, aVar), n(vjVar, eVar, f, f3, aVar));
+    }
+
+    private static float[] m(float f, List list, boolean z) {
+        int size = list.size();
+        float[] fArr = new float[size];
+        int i = 1;
+        while (i < size) {
+            int i2 = i - 1;
+            e eVar = (e) list.get(i2);
+            e eVar2 = (e) list.get(i);
+            fArr[i] = i == size + (-1) ? 1.0f : fArr[i2] + ((z ? eVar2.d().a - eVar.d().a : eVar.k().a - eVar2.k().a) / f);
+            i++;
+        }
+        return fArr;
+    }
+
+    private static List n(vj vjVar, e eVar, float f, float f2, c.a aVar) {
         ArrayList arrayList = new ArrayList();
-        for (int i = 0; i < fVar.g().size(); i++) {
-            arrayList.add(c.a((c) g.get(i), (c) g2.get(i), f));
+        arrayList.add(eVar);
+        int e = e(eVar);
+        int b = vjVar.g() ? vjVar.b() : vjVar.c();
+        if (!r(vjVar, eVar) && e != -1) {
+            int j = e - eVar.j();
+            float f3 = eVar.d().b - (eVar.d().d / 2.0f);
+            if (j <= 0 && eVar.i().f > 0.0f) {
+                arrayList.add(x(eVar, (f3 - eVar.i().f) - f2, b));
+                return arrayList;
+            }
+            float f4 = 0.0f;
+            int i = 0;
+            while (i < j) {
+                e eVar2 = (e) arrayList.get(arrayList.size() - 1);
+                int i2 = e - i;
+                float f5 = f4 + ((e.c) eVar.h().get(i2)).f;
+                int i3 = i2 + 1;
+                int i4 = b;
+                e t = t(eVar2, e, i3 < eVar.h().size() ? d(eVar2, ((e.c) eVar.h().get(i3)).c) + 1 : 0, f3 - f5, eVar.c() + i + 1, eVar.j() + i + 1, i4);
+                if (i == j - 1 && f2 > 0.0f) {
+                    t = u(t, f2, i4, false, f, aVar);
+                    i4 = i4;
+                }
+                arrayList.add(t);
+                i++;
+                b = i4;
+                f4 = f5;
+            }
+        } else if (f2 > 0.0f) {
+            arrayList.add(u(eVar, f2, b, false, f, aVar));
         }
-        return new f(fVar.f(), arrayList, p5.c(fVar.b(), fVar2.b(), f), p5.c(fVar.i(), fVar2.i(), f));
+        return arrayList;
     }
 
-    static f n(f fVar, float f) {
-        b bVar = new b(fVar.f(), f);
-        float f2 = (f - fVar.j().b) - (fVar.j().d / 2.0f);
-        int size = fVar.g().size() - 1;
-        while (size >= 0) {
-            c cVar = (c) fVar.g().get(size);
-            bVar.d((cVar.d / 2.0f) + f2, cVar.c, cVar.d, size >= fVar.b() && size <= fVar.i(), cVar.e);
-            f2 += cVar.d;
-            size--;
+    private static float[] o(List list, float f, float[] fArr) {
+        int size = list.size();
+        float f2 = fArr[0];
+        int i = 1;
+        while (i < size) {
+            float f3 = fArr[i];
+            if (f <= f3) {
+                return new float[]{q5.b(0.0f, 1.0f, f2, f3, f), i - 1, i};
+            }
+            i++;
+            f2 = f3;
+        }
+        return new float[]{0.0f, 0.0f, 0.0f};
+    }
+
+    private static List p(vj vjVar, e eVar, float f, float f2, c.a aVar) {
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(eVar);
+        int c = c(eVar);
+        int b = vjVar.g() ? vjVar.b() : vjVar.c();
+        if (!q(eVar) && c != -1) {
+            int c2 = eVar.c() - c;
+            float f3 = eVar.d().b - (eVar.d().d / 2.0f);
+            if (c2 <= 0 && eVar.b().f > 0.0f) {
+                arrayList.add(x(eVar, f3 + eVar.b().f + f2, b));
+                return arrayList;
+            }
+            float f4 = 0.0f;
+            for (int i = 0; i < c2; i++) {
+                e eVar2 = (e) arrayList.get(arrayList.size() - 1);
+                int i2 = c + i;
+                int size = eVar.h().size() - 1;
+                f4 += ((e.c) eVar.h().get(i2)).f;
+                int i3 = i2 - 1;
+                if (i3 >= 0) {
+                    size = b(eVar2, ((e.c) eVar.h().get(i3)).c) - 1;
+                }
+                int i4 = b;
+                e t = t(eVar2, c, size, f3 + f4, (eVar.c() - i) - 1, (eVar.j() - i) - 1, i4);
+                b = i4;
+                if (i == c2 - 1 && f2 > 0.0f) {
+                    t = u(t, f2, b, true, f, aVar);
+                }
+                arrayList.add(t);
+            }
+        } else if (f2 > 0.0f) {
+            arrayList.add(u(eVar, f2, b, true, f, aVar));
+        }
+        return arrayList;
+    }
+
+    private static boolean q(e eVar) {
+        return eVar.b().b - (eVar.b().d / 2.0f) >= 0.0f && eVar.b() == eVar.e();
+    }
+
+    private static boolean r(vj vjVar, e eVar) {
+        int c = vjVar.c();
+        if (vjVar.g()) {
+            c = vjVar.b();
+        }
+        return eVar.i().b + (eVar.i().d / 2.0f) <= ((float) c) && eVar.i() == eVar.l();
+    }
+
+    private static e s(List list, float f, float[] fArr) {
+        float[] o = o(list, f, fArr);
+        return e.o((e) list.get((int) o[1]), (e) list.get((int) o[2]), o[0]);
+    }
+
+    private static e t(e eVar, int i, int i2, float f, int i3, int i4, int i5) {
+        ArrayList arrayList = new ArrayList(eVar.h());
+        arrayList.add(i2, (e.c) arrayList.remove(i));
+        e.b bVar = new e.b(eVar.g(), i5);
+        int i6 = 0;
+        while (i6 < arrayList.size()) {
+            e.c cVar = (e.c) arrayList.get(i6);
+            float f2 = cVar.d;
+            bVar.e(f + (f2 / 2.0f), cVar.c, f2, i6 >= i3 && i6 <= i4, cVar.e, cVar.f);
+            f += cVar.d;
+            i6++;
         }
         return bVar.i();
     }
 
-    c a() {
-        return (c) this.b.get(this.c);
+    private static e u(e eVar, float f, int i, boolean z, float f2, c.a aVar) {
+        return a.a[aVar.ordinal()] != 1 ? w(eVar, f, i, z) : v(eVar, f, i, z, f2);
     }
 
-    int b() {
-        return this.c;
-    }
-
-    c c() {
-        return (c) this.b.get(0);
-    }
-
-    c d() {
-        for (int i = 0; i < this.b.size(); i++) {
-            c cVar = (c) this.b.get(i);
-            if (!cVar.e) {
-                return cVar;
+    private static e v(e eVar, float f, int i, boolean z, float f2) {
+        ArrayList arrayList = new ArrayList(eVar.h());
+        e.b bVar = new e.b(eVar.g(), i);
+        float m = f / eVar.m();
+        float f3 = z ? f : 0.0f;
+        int i2 = 0;
+        while (i2 < arrayList.size()) {
+            e.c cVar = (e.c) arrayList.get(i2);
+            if (cVar.e) {
+                bVar.e(cVar.b, cVar.c, cVar.d, false, true, cVar.f);
+            } else {
+                boolean z2 = i2 >= eVar.c() && i2 <= eVar.j();
+                float f4 = cVar.d - m;
+                float b = c.b(f4, eVar.g(), f2);
+                float f5 = (f4 / 2.0f) + f3;
+                float abs = Math.abs(f5 - cVar.b);
+                bVar.f(f5, b, f4, z2, false, cVar.f, z ? abs : 0.0f, z ? 0.0f : abs);
+                f3 += f4;
             }
+            i2++;
         }
-        return null;
+        return bVar.i();
     }
 
-    List e() {
-        return this.b.subList(this.c, this.d + 1);
+    private static e w(e eVar, float f, int i, boolean z) {
+        ArrayList arrayList = new ArrayList(eVar.h());
+        e.b bVar = new e.b(eVar.g(), i);
+        boolean z2 = true;
+        int size = z ? 0 : arrayList.size() - 1;
+        int i2 = 0;
+        while (i2 < arrayList.size()) {
+            e.c cVar = (e.c) arrayList.get(i2);
+            if (cVar.e && i2 == size) {
+                bVar.e(cVar.b, cVar.c, cVar.d, false, true, cVar.f);
+            } else {
+                float f2 = cVar.b;
+                float f3 = z ? f2 + f : f2 - f;
+                float f4 = z ? f : 0.0f;
+                float f5 = z ? 0.0f : f;
+                boolean z3 = (i2 < eVar.c() || i2 > eVar.j()) ? false : z2;
+                float f6 = f3;
+                float f7 = cVar.c;
+                float f8 = cVar.d;
+                bVar.f(f6, f7, f8, z3, cVar.e, Math.abs(z ? Math.max(0.0f, ((f8 / 2.0f) + f6) - i) : Math.min(0.0f, f6 - (f8 / 2.0f))), f4, f5);
+            }
+            i2++;
+            z2 = true;
+        }
+        return bVar.i();
     }
 
-    float f() {
+    private static e x(e eVar, float f, int i) {
+        return t(eVar, 0, 0, f, eVar.c(), eVar.j(), i);
+    }
+
+    e g() {
         return this.a;
     }
 
-    List g() {
-        return this.b;
+    e h() {
+        return (e) this.c.get(r0.size() - 1);
     }
 
-    c h() {
-        return (c) this.b.get(this.d);
-    }
-
-    int i() {
-        return this.d;
-    }
-
-    c j() {
-        return (c) this.b.get(r0.size() - 1);
-    }
-
-    c k() {
-        for (int size = this.b.size() - 1; size >= 0; size--) {
-            c cVar = (c) this.b.get(size);
-            if (!cVar.e) {
-                return cVar;
+    Map i(int i, int i2, int i3, boolean z) {
+        float g = this.a.g();
+        HashMap hashMap = new HashMap();
+        int i4 = 0;
+        int i5 = 0;
+        while (true) {
+            if (i4 >= i) {
+                break;
+            }
+            int i6 = z ? (i - i4) - 1 : i4;
+            if (i6 * g * (z ? -1 : 1) > i3 - this.g || i4 >= i - this.c.size()) {
+                Integer valueOf = Integer.valueOf(i6);
+                List list = this.c;
+                hashMap.put(valueOf, (e) list.get(gj1.b(i5, 0, list.size() - 1)));
+                i5++;
+            }
+            i4++;
+        }
+        int i7 = 0;
+        for (int i8 = i - 1; i8 >= 0; i8--) {
+            int i9 = z ? (i - i8) - 1 : i8;
+            if (i9 * g * (z ? -1 : 1) < i2 + this.f || i8 < this.b.size()) {
+                Integer valueOf2 = Integer.valueOf(i9);
+                List list2 = this.b;
+                hashMap.put(valueOf2, (e) list2.get(gj1.b(i7, 0, list2.size() - 1)));
+                i7++;
             }
         }
-        return null;
+        return hashMap;
     }
 
-    int l() {
-        Iterator it = this.b.iterator();
-        int i = 0;
-        while (it.hasNext()) {
-            if (((c) it.next()).e) {
-                i++;
-            }
+    public e j(float f, float f2, float f3) {
+        return k(f, f2, f3, false);
+    }
+
+    e k(float f, float f2, float f3, boolean z) {
+        float b;
+        List list;
+        float[] fArr;
+        float f4 = this.f + f2;
+        float f5 = f3 - this.g;
+        float f6 = l().b().g;
+        float f7 = h().b().h;
+        if (this.f == f6) {
+            f4 += f6;
         }
-        return this.b.size() - i;
+        if (this.g == f7) {
+            f5 -= f7;
+        }
+        if (f < f4) {
+            b = q5.b(1.0f, 0.0f, f2, f4, f);
+            list = this.b;
+            fArr = this.d;
+        } else {
+            if (f <= f5) {
+                return this.a;
+            }
+            b = q5.b(0.0f, 1.0f, f5, f3, f);
+            list = this.c;
+            fArr = this.e;
+        }
+        return z ? a(list, b, fArr) : s(list, b, fArr);
     }
 
-    private f(float f, List list, int i, int i2) {
-        this.a = f;
-        this.b = Collections.unmodifiableList(list);
-        this.c = i;
-        this.d = i2;
+    e l() {
+        return (e) this.b.get(r0.size() - 1);
     }
 }

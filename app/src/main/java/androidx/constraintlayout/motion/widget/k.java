@@ -1,486 +1,570 @@
 package androidx.constraintlayout.motion.widget;
 
-import android.util.Log;
-import android.util.SparseArray;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.graphics.Rect;
+import android.util.Xml;
 import android.view.View;
-import defpackage.e90;
-import java.lang.reflect.Array;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import java.text.DecimalFormat;
+import android.view.animation.AccelerateDecelerateInterpolator;
+import android.view.animation.AccelerateInterpolator;
+import android.view.animation.AnimationUtils;
+import android.view.animation.AnticipateInterpolator;
+import android.view.animation.BounceInterpolator;
+import android.view.animation.DecelerateInterpolator;
+import android.view.animation.Interpolator;
+import android.view.animation.OvershootInterpolator;
+import androidx.constraintlayout.motion.widget.i;
+import androidx.constraintlayout.motion.widget.k;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.constraintlayout.widget.c;
+import defpackage.aj0;
+import defpackage.gc0;
+import defpackage.k91;
+import defpackage.oa2;
+import defpackage.yb2;
+import java.util.ArrayList;
+import org.xmlpull.v1.XmlPullParser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class k {
-    private static float k = 6.2831855f;
-    protected e90 a;
-    private int e;
-    private String f;
-    long i;
-    protected int b = 0;
-    protected int[] c = new int[10];
-    protected float[][] d = (float[][]) Array.newInstance((Class<?>) Float.TYPE, 10, 3);
-    private float[] g = new float[3];
-    protected boolean h = false;
-    float j = Float.NaN;
+public class k {
+    private static String w = "ViewTransition";
+    private int a;
+    int e;
+    c f;
+    c.a g;
+    private int j;
+    private String k;
+    Context o;
+    private int b = -1;
+    private boolean c = false;
+    private int d = 0;
+    private int h = -1;
+    private int i = -1;
+    private int l = 0;
+    private String m = null;
+    private int n = -1;
+    private int p = -1;
+    private int q = -1;
+    private int r = -1;
+    private int s = -1;
+    private int t = -1;
+    private int u = -1;
+    private int v = -1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class a extends k {
-        a() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements Interpolator {
+        final /* synthetic */ aj0 a;
+
+        a(aj0 aj0Var) {
+            this.a = aj0Var;
         }
 
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setAlpha(b(f, j, view, bVar));
-            return this.h;
+        @Override // android.animation.TimeInterpolator
+        public float getInterpolation(float f) {
+            return (float) this.a.a(f);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class b extends k {
-        String l;
-        SparseArray m;
-        SparseArray n = new SparseArray();
-        float[] o;
-        float[] p;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class b {
+        private final int a;
+        private final int b;
+        long c;
+        g d;
+        int e;
+        int f;
+        l h;
+        Interpolator i;
+        float k;
+        float l;
+        long m;
+        boolean o;
+        k91 g = new k91();
+        boolean j = false;
+        Rect n = new Rect();
 
-        public b(String str, SparseArray sparseArray) {
-            this.l = str.split(",")[1];
-            this.m = sparseArray;
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            this.a.e(f, this.o);
-            float[] fArr = this.o;
-            float f2 = fArr[fArr.length - 2];
-            float f3 = fArr[fArr.length - 1];
-            float f4 = (float) ((this.j + (((j - this.i) * 1.0E-9d) * f2)) % 1.0d);
-            this.j = f4;
-            this.i = j;
-            float a = a(f4);
-            this.h = false;
-            int i = 0;
-            while (true) {
-                float[] fArr2 = this.p;
-                if (i >= fArr2.length) {
-                    break;
-                }
-                boolean z = this.h;
-                float f5 = this.o[i];
-                this.h = z | (((double) f5) != 0.0d);
-                fArr2[i] = (f5 * a) + f3;
-                i++;
+        b(l lVar, g gVar, int i, int i2, int i3, Interpolator interpolator, int i4, int i5) {
+            this.o = false;
+            this.h = lVar;
+            this.d = gVar;
+            this.e = i;
+            this.f = i2;
+            long nanoTime = System.nanoTime();
+            this.c = nanoTime;
+            this.m = nanoTime;
+            this.h.b(this);
+            this.i = interpolator;
+            this.a = i4;
+            this.b = i5;
+            if (i3 == 3) {
+                this.o = true;
             }
-            ((androidx.constraintlayout.widget.a) this.m.valueAt(0)).i(view, this.p);
-            if (f2 != 0.0f) {
-                this.h = true;
-            }
-            return this.h;
+            this.l = i == 0 ? Float.MAX_VALUE : 1.0f / i;
+            a();
         }
 
-        @Override // androidx.constraintlayout.motion.widget.k
-        public void h(int i) {
-            int size = this.m.size();
-            int f = ((androidx.constraintlayout.widget.a) this.m.valueAt(0)).f();
-            double[] dArr = new double[size];
-            int i2 = f + 2;
-            this.o = new float[i2];
-            this.p = new float[f];
-            double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, size, i2);
-            for (int i3 = 0; i3 < size; i3++) {
-                int keyAt = this.m.keyAt(i3);
-                androidx.constraintlayout.widget.a aVar = (androidx.constraintlayout.widget.a) this.m.valueAt(i3);
-                float[] fArr = (float[]) this.n.valueAt(i3);
-                dArr[i3] = keyAt * 0.01d;
-                aVar.e(this.o);
-                int i4 = 0;
-                while (true) {
-                    if (i4 < this.o.length) {
-                        dArr2[i3][i4] = r8[i4];
-                        i4++;
-                    }
-                }
-                double[] dArr3 = dArr2[i3];
-                dArr3[f] = fArr[0];
-                dArr3[f + 1] = fArr[1];
-            }
-            this.a = e90.a(i, dArr, dArr2);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class c extends k {
-        c() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setElevation(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class d extends k {
-        d() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            return this.h;
-        }
-
-        public boolean i(View view, androidx.constraintlayout.motion.widget.b bVar, float f, long j, double d, double d2) {
-            view.setRotation(b(f, j, view, bVar) + ((float) Math.toDegrees(Math.atan2(d2, d))));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class e extends k {
-        boolean l = false;
-
-        e() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            e eVar;
-            Method method;
-            if (view instanceof MotionLayout) {
-                eVar = this;
-                ((MotionLayout) view).setProgress(b(f, j, view, bVar));
+        void a() {
+            if (this.j) {
+                c();
             } else {
-                eVar = this;
-                if (eVar.l) {
-                    return false;
+                b();
+            }
+        }
+
+        void b() {
+            long nanoTime = System.nanoTime();
+            long j = nanoTime - this.m;
+            this.m = nanoTime;
+            float f = this.k + (((float) (j * 1.0E-6d)) * this.l);
+            this.k = f;
+            if (f >= 1.0f) {
+                this.k = 1.0f;
+            }
+            Interpolator interpolator = this.i;
+            float interpolation = interpolator == null ? this.k : interpolator.getInterpolation(this.k);
+            g gVar = this.d;
+            boolean x = gVar.x(gVar.b, interpolation, nanoTime, this.g);
+            if (this.k >= 1.0f) {
+                if (this.a != -1) {
+                    this.d.v().setTag(this.a, Long.valueOf(System.nanoTime()));
                 }
-                try {
-                    method = view.getClass().getMethod("setProgress", Float.TYPE);
-                } catch (NoSuchMethodException unused) {
-                    eVar.l = true;
-                    method = null;
+                if (this.b != -1) {
+                    this.d.v().setTag(this.b, null);
                 }
-                if (method != null) {
-                    try {
-                        method.invoke(view, Float.valueOf(eVar.b(f, j, view, bVar)));
-                    } catch (IllegalAccessException e) {
-                        Log.e("SplineSet", "unable to setProgress", e);
-                    } catch (InvocationTargetException e2) {
-                        Log.e("SplineSet", "unable to setProgress", e2);
+                if (!this.o) {
+                    this.h.g(this);
+                }
+            }
+            if (this.k < 1.0f || x) {
+                this.h.e();
+            }
+        }
+
+        void c() {
+            long nanoTime = System.nanoTime();
+            long j = nanoTime - this.m;
+            this.m = nanoTime;
+            float f = this.k - (((float) (j * 1.0E-6d)) * this.l);
+            this.k = f;
+            if (f < 0.0f) {
+                this.k = 0.0f;
+            }
+            Interpolator interpolator = this.i;
+            float interpolation = interpolator == null ? this.k : interpolator.getInterpolation(this.k);
+            g gVar = this.d;
+            boolean x = gVar.x(gVar.b, interpolation, nanoTime, this.g);
+            if (this.k <= 0.0f) {
+                if (this.a != -1) {
+                    this.d.v().setTag(this.a, Long.valueOf(System.nanoTime()));
+                }
+                if (this.b != -1) {
+                    this.d.v().setTag(this.b, null);
+                }
+                this.h.g(this);
+            }
+            if (this.k > 0.0f || x) {
+                this.h.e();
+            }
+        }
+
+        public void d(int i, float f, float f2) {
+            if (i == 1) {
+                if (this.j) {
+                    return;
+                }
+                e(true);
+            } else {
+                if (i != 2) {
+                    return;
+                }
+                this.d.v().getHitRect(this.n);
+                if (this.n.contains((int) f, (int) f2) || this.j) {
+                    return;
+                }
+                e(true);
+            }
+        }
+
+        void e(boolean z) {
+            int i;
+            this.j = z;
+            if (z && (i = this.f) != -1) {
+                this.l = i == 0 ? Float.MAX_VALUE : 1.0f / i;
+            }
+            this.h.e();
+            this.m = System.nanoTime();
+        }
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:31:0x0064, code lost:
+    
+        if (r0.equals("CustomMethod") != false) goto L26;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    k(android.content.Context r5, org.xmlpull.v1.XmlPullParser r6) {
+        /*
+            r4 = this;
+            r4.<init>()
+            r0 = -1
+            r4.b = r0
+            r1 = 0
+            r4.c = r1
+            r4.d = r1
+            r4.h = r0
+            r4.i = r0
+            r4.l = r1
+            r1 = 0
+            r4.m = r1
+            r4.n = r0
+            r4.p = r0
+            r4.q = r0
+            r4.r = r0
+            r4.s = r0
+            r4.t = r0
+            r4.u = r0
+            r4.v = r0
+            r4.o = r5
+            int r0 = r6.getEventType()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+        L2a:
+            r1 = 1
+            if (r0 == r1) goto Ldb
+            r1 = 2
+            java.lang.String r2 = "ViewTransition"
+            if (r0 == r1) goto L49
+            r1 = 3
+            if (r0 == r1) goto L37
+            goto Lce
+        L37:
+            java.lang.String r0 = r6.getName()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            boolean r0 = r2.equals(r0)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r0 == 0) goto Lce
+            goto Ldb
+        L43:
+            r5 = move-exception
+            goto Ld4
+        L46:
+            r5 = move-exception
+            goto Ld8
+        L49:
+            java.lang.String r0 = r6.getName()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            int r1 = r0.hashCode()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            switch(r1) {
+                case -1962203927: goto L88;
+                case -1239391468: goto L78;
+                case 61998586: goto L6e;
+                case 366511058: goto L5e;
+                case 1791837707: goto L55;
+                default: goto L54;
+            }     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+        L54:
+            goto L97
+        L55:
+            java.lang.String r1 = "CustomAttribute"
+            boolean r1 = r0.equals(r1)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r1 == 0) goto L97
+            goto L66
+        L5e:
+            java.lang.String r1 = "CustomMethod"
+            boolean r1 = r0.equals(r1)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r1 == 0) goto L97
+        L66:
+            androidx.constraintlayout.widget.c$a r0 = r4.g     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.util.HashMap r0 = r0.g     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            androidx.constraintlayout.widget.a.g(r5, r6, r0)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            goto Lce
+        L6e:
+            boolean r1 = r0.equals(r2)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r1 == 0) goto L97
+            r4.k(r5, r6)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            goto Lce
+        L78:
+            java.lang.String r1 = "KeyFrameSet"
+            boolean r1 = r0.equals(r1)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r1 == 0) goto L97
+            androidx.constraintlayout.motion.widget.c r0 = new androidx.constraintlayout.motion.widget.c     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r0.<init>(r5, r6)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r4.f = r0     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            goto Lce
+        L88:
+            java.lang.String r1 = "ConstraintOverride"
+            boolean r1 = r0.equals(r1)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            if (r1 == 0) goto L97
+            androidx.constraintlayout.widget.c$a r0 = androidx.constraintlayout.widget.c.m(r5, r6)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r4.g = r0     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            goto Lce
+        L97:
+            java.lang.String r1 = androidx.constraintlayout.motion.widget.k.w     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.StringBuilder r2 = new java.lang.StringBuilder     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r2.<init>()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r3 = defpackage.gc0.a()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r2.append(r3)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r3 = " unknown tag "
+            r2.append(r3)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r2.append(r0)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r0 = r2.toString()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            android.util.Log.e(r1, r0)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r0 = androidx.constraintlayout.motion.widget.k.w     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.StringBuilder r1 = new java.lang.StringBuilder     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r1.<init>()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r2 = ".xml:"
+            r1.append(r2)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            int r2 = r6.getLineNumber()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            r1.append(r2)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            java.lang.String r1 = r1.toString()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            android.util.Log.e(r0, r1)     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+        Lce:
+            int r0 = r6.next()     // Catch: java.io.IOException -> L43 org.xmlpull.v1.XmlPullParserException -> L46
+            goto L2a
+        Ld4:
+            r5.printStackTrace()
+            goto Ldb
+        Ld8:
+            r5.printStackTrace()
+        Ldb:
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.motion.widget.k.<init>(android.content.Context, org.xmlpull.v1.XmlPullParser):void");
+    }
+
+    public static /* synthetic */ void a(k kVar, View[] viewArr) {
+        if (kVar.p != -1) {
+            for (View view : viewArr) {
+                view.setTag(kVar.p, Long.valueOf(System.nanoTime()));
+            }
+        }
+        if (kVar.q != -1) {
+            for (View view2 : viewArr) {
+                view2.setTag(kVar.q, null);
+            }
+        }
+    }
+
+    private void k(Context context, XmlPullParser xmlPullParser) {
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.Ma);
+        int indexCount = obtainStyledAttributes.getIndexCount();
+        for (int i = 0; i < indexCount; i++) {
+            int index = obtainStyledAttributes.getIndex(i);
+            if (index == yb2.Na) {
+                this.a = obtainStyledAttributes.getResourceId(index, this.a);
+            } else if (index == yb2.Va) {
+                if (MotionLayout.o1) {
+                    int resourceId = obtainStyledAttributes.getResourceId(index, this.j);
+                    this.j = resourceId;
+                    if (resourceId == -1) {
+                        this.k = obtainStyledAttributes.getString(index);
                     }
-                }
-            }
-            return eVar.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class f extends k {
-        f() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setRotation(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class g extends k {
-        g() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setRotationX(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class h extends k {
-        h() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setRotationY(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class i extends k {
-        i() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setScaleX(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class j extends k {
-        j() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setScaleY(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    /* renamed from: androidx.constraintlayout.motion.widget.k$k, reason: collision with other inner class name */
-    private static class C0012k {
-        static void a(int[] iArr, float[][] fArr, int i, int i2) {
-            int[] iArr2 = new int[iArr.length + 10];
-            iArr2[0] = i2;
-            iArr2[1] = i;
-            int i3 = 2;
-            while (i3 > 0) {
-                int i4 = iArr2[i3 - 1];
-                int i5 = i3 - 2;
-                int i6 = iArr2[i5];
-                if (i4 < i6) {
-                    int b = b(iArr, fArr, i4, i6);
-                    iArr2[i5] = b - 1;
-                    iArr2[i3 - 1] = i4;
-                    int i7 = i3 + 1;
-                    iArr2[i3] = i6;
-                    i3 += 2;
-                    iArr2[i7] = b + 1;
+                } else if (obtainStyledAttributes.peekValue(index).type == 3) {
+                    this.k = obtainStyledAttributes.getString(index);
                 } else {
-                    i3 = i5;
+                    this.j = obtainStyledAttributes.getResourceId(index, this.j);
                 }
-            }
-        }
-
-        private static int b(int[] iArr, float[][] fArr, int i, int i2) {
-            int i3 = iArr[i2];
-            int i4 = i;
-            while (i < i2) {
-                if (iArr[i] <= i3) {
-                    c(iArr, fArr, i4, i);
-                    i4++;
+            } else if (index == yb2.Wa) {
+                this.b = obtainStyledAttributes.getInt(index, this.b);
+            } else if (index == yb2.Za) {
+                this.c = obtainStyledAttributes.getBoolean(index, this.c);
+            } else if (index == yb2.Xa) {
+                this.d = obtainStyledAttributes.getInt(index, this.d);
+            } else if (index == yb2.Ra) {
+                this.h = obtainStyledAttributes.getInt(index, this.h);
+            } else if (index == yb2.ab) {
+                this.i = obtainStyledAttributes.getInt(index, this.i);
+            } else if (index == yb2.bb) {
+                this.e = obtainStyledAttributes.getInt(index, this.e);
+            } else if (index == yb2.Ua) {
+                int i2 = obtainStyledAttributes.peekValue(index).type;
+                if (i2 == 1) {
+                    int resourceId2 = obtainStyledAttributes.getResourceId(index, -1);
+                    this.n = resourceId2;
+                    if (resourceId2 != -1) {
+                        this.l = -2;
+                    }
+                } else if (i2 == 3) {
+                    String string = obtainStyledAttributes.getString(index);
+                    this.m = string;
+                    if (string == null || string.indexOf("/") <= 0) {
+                        this.l = -1;
+                    } else {
+                        this.n = obtainStyledAttributes.getResourceId(index, -1);
+                        this.l = -2;
+                    }
+                } else {
+                    this.l = obtainStyledAttributes.getInteger(index, this.l);
                 }
-                i++;
-            }
-            c(iArr, fArr, i4, i2);
-            return i4;
-        }
-
-        private static void c(int[] iArr, float[][] fArr, int i, int i2) {
-            int i3 = iArr[i];
-            iArr[i] = iArr[i2];
-            iArr[i2] = i3;
-            float[] fArr2 = fArr[i];
-            fArr[i] = fArr[i2];
-            fArr[i2] = fArr2;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class l extends k {
-        l() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setTranslationX(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class m extends k {
-        m() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setTranslationY(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class n extends k {
-        n() {
-        }
-
-        @Override // androidx.constraintlayout.motion.widget.k
-        public boolean e(View view, float f, long j, androidx.constraintlayout.motion.widget.b bVar) {
-            view.setTranslationZ(b(f, j, view, bVar));
-            return this.h;
-        }
-    }
-
-    static k c(String str, SparseArray sparseArray) {
-        return new b(str, sparseArray);
-    }
-
-    static k d(String str, long j2) {
-        k gVar;
-        str.getClass();
-        switch (str) {
-            case "rotationX":
-                gVar = new g();
-                break;
-            case "rotationY":
-                gVar = new h();
-                break;
-            case "translationX":
-                gVar = new l();
-                break;
-            case "translationY":
-                gVar = new m();
-                break;
-            case "translationZ":
-                gVar = new n();
-                break;
-            case "progress":
-                gVar = new e();
-                break;
-            case "scaleX":
-                gVar = new i();
-                break;
-            case "scaleY":
-                gVar = new j();
-                break;
-            case "rotation":
-                gVar = new f();
-                break;
-            case "elevation":
-                gVar = new c();
-                break;
-            case "transitionPathRotate":
-                gVar = new d();
-                break;
-            case "alpha":
-                gVar = new a();
-                break;
-            default:
-                return null;
-        }
-        gVar.f(j2);
-        return gVar;
-    }
-
-    protected float a(float f2) {
-        float abs;
-        switch (this.b) {
-            case 1:
-                return Math.signum(f2 * k);
-            case 2:
-                abs = Math.abs(f2);
-                break;
-            case 3:
-                return (((f2 * 2.0f) + 1.0f) % 2.0f) - 1.0f;
-            case 4:
-                abs = ((f2 * 2.0f) + 1.0f) % 2.0f;
-                break;
-            case 5:
-                return (float) Math.cos(f2 * k);
-            case 6:
-                float abs2 = 1.0f - Math.abs(((f2 * 4.0f) % 4.0f) - 2.0f);
-                abs = abs2 * abs2;
-                break;
-            default:
-                return (float) Math.sin(f2 * k);
-        }
-        return 1.0f - abs;
-    }
-
-    public float b(float f2, long j2, View view, androidx.constraintlayout.motion.widget.b bVar) {
-        this.a.e(f2, this.g);
-        float[] fArr = this.g;
-        float f3 = fArr[1];
-        if (f3 == 0.0f) {
-            this.h = false;
-            return fArr[2];
-        }
-        if (Float.isNaN(this.j)) {
-            float a2 = bVar.a(view, this.f, 0);
-            this.j = a2;
-            if (Float.isNaN(a2)) {
-                this.j = 0.0f;
+            } else if (index == yb2.Ya) {
+                this.p = obtainStyledAttributes.getResourceId(index, this.p);
+            } else if (index == yb2.Qa) {
+                this.q = obtainStyledAttributes.getResourceId(index, this.q);
+            } else if (index == yb2.Ta) {
+                this.r = obtainStyledAttributes.getResourceId(index, this.r);
+            } else if (index == yb2.Sa) {
+                this.s = obtainStyledAttributes.getResourceId(index, this.s);
+            } else if (index == yb2.Pa) {
+                this.u = obtainStyledAttributes.getResourceId(index, this.u);
+            } else if (index == yb2.Oa) {
+                this.t = obtainStyledAttributes.getInteger(index, this.t);
             }
         }
-        float f4 = (float) ((this.j + (((j2 - this.i) * 1.0E-9d) * f3)) % 1.0d);
-        this.j = f4;
-        bVar.b(view, this.f, 0, f4);
-        this.i = j2;
-        float f5 = this.g[0];
-        float a3 = (a(this.j) * f5) + this.g[2];
-        this.h = (f5 == 0.0f && f3 == 0.0f) ? false : true;
-        return a3;
+        obtainStyledAttributes.recycle();
     }
 
-    public abstract boolean e(View view, float f2, long j2, androidx.constraintlayout.motion.widget.b bVar);
-
-    protected void f(long j2) {
-        this.i = j2;
+    private void m(i.b bVar, View view) {
+        int i = this.h;
+        if (i != -1) {
+            bVar.E(i);
+        }
+        bVar.H(this.d);
+        bVar.F(this.l, this.m, this.n);
+        int id = view.getId();
+        c cVar = this.f;
+        if (cVar != null) {
+            ArrayList d = cVar.d(-1);
+            c cVar2 = new c();
+            int size = d.size();
+            int i2 = 0;
+            while (i2 < size) {
+                Object obj = d.get(i2);
+                i2++;
+                cVar2.c(((androidx.constraintlayout.motion.widget.a) obj).clone().i(id));
+            }
+            bVar.t(cVar2);
+        }
     }
 
-    public void g(String str) {
-        this.f = str;
+    void b(l lVar, MotionLayout motionLayout, View view) {
+        g gVar = new g(view);
+        gVar.A(view);
+        this.f.a(gVar);
+        gVar.H(motionLayout.getWidth(), motionLayout.getHeight(), this.h, System.nanoTime());
+        new b(lVar, gVar, this.h, this.i, this.b, f(motionLayout.getContext()), this.p, this.q);
     }
 
-    public void h(int i2) {
-        int i3;
-        int i4 = this.e;
-        if (i4 == 0) {
-            Log.e("SplineSet", "Error no points added to " + this.f);
+    void c(l lVar, MotionLayout motionLayout, int i, androidx.constraintlayout.widget.c cVar, final View... viewArr) {
+        if (this.c) {
             return;
         }
-        C0012k.a(this.c, this.d, 0, i4 - 1);
-        int i5 = 1;
-        int i6 = 0;
-        while (true) {
-            int[] iArr = this.c;
-            if (i5 >= iArr.length) {
-                break;
-            }
-            if (iArr[i5] != iArr[i5 - 1]) {
-                i6++;
-            }
-            i5++;
+        int i2 = this.e;
+        if (i2 == 2) {
+            b(lVar, motionLayout, viewArr[0]);
+            return;
         }
-        if (i6 == 0) {
-            i6 = 1;
-        }
-        double[] dArr = new double[i6];
-        double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, i6, 3);
-        int i7 = 0;
-        while (i3 < this.e) {
-            if (i3 > 0) {
-                int[] iArr2 = this.c;
-                i3 = iArr2[i3] == iArr2[i3 + (-1)] ? i3 + 1 : 0;
+        if (i2 == 1) {
+            for (int i3 : motionLayout.getConstraintSetIds()) {
+                if (i3 != i) {
+                    androidx.constraintlayout.widget.c p0 = motionLayout.p0(i3);
+                    for (View view : viewArr) {
+                        c.a v = p0.v(view.getId());
+                        c.a aVar = this.g;
+                        if (aVar != null) {
+                            aVar.d(v);
+                            v.g.putAll(this.g.g);
+                        }
+                    }
+                }
             }
-            dArr[i7] = this.c[i3] * 0.01d;
-            double[] dArr3 = dArr2[i7];
-            float[] fArr = this.d[i3];
-            dArr3[0] = fArr[0];
-            dArr3[1] = fArr[1];
-            dArr3[2] = fArr[2];
-            i7++;
         }
-        this.a = e90.a(i2, dArr, dArr2);
+        androidx.constraintlayout.widget.c cVar2 = new androidx.constraintlayout.widget.c();
+        cVar2.p(cVar);
+        for (View view2 : viewArr) {
+            c.a v2 = cVar2.v(view2.getId());
+            c.a aVar2 = this.g;
+            if (aVar2 != null) {
+                aVar2.d(v2);
+                v2.g.putAll(this.g.g);
+            }
+        }
+        motionLayout.N0(i, cVar2);
+        int i4 = oa2.b;
+        motionLayout.N0(i4, cVar);
+        motionLayout.B0(i4, -1, -1);
+        i.b bVar = new i.b(-1, motionLayout.K, i4, i);
+        for (View view3 : viewArr) {
+            m(bVar, view3);
+        }
+        motionLayout.setTransition(bVar);
+        motionLayout.H0(new Runnable() { // from class: lc3
+            @Override // java.lang.Runnable
+            public final void run() {
+                k.a(k.this, viewArr);
+            }
+        });
+    }
+
+    boolean d(View view) {
+        int i = this.r;
+        boolean z = i == -1 || view.getTag(i) != null;
+        int i2 = this.s;
+        return z && (i2 == -1 || view.getTag(i2) == null);
+    }
+
+    int e() {
+        return this.a;
+    }
+
+    Interpolator f(Context context) {
+        int i = this.l;
+        if (i == -2) {
+            return AnimationUtils.loadInterpolator(context, this.n);
+        }
+        if (i == -1) {
+            return new a(aj0.c(this.m));
+        }
+        if (i == 0) {
+            return new AccelerateDecelerateInterpolator();
+        }
+        if (i == 1) {
+            return new AccelerateInterpolator();
+        }
+        if (i == 2) {
+            return new DecelerateInterpolator();
+        }
+        if (i == 4) {
+            return new BounceInterpolator();
+        }
+        if (i == 5) {
+            return new OvershootInterpolator();
+        }
+        if (i != 6) {
+            return null;
+        }
+        return new AnticipateInterpolator();
+    }
+
+    public int g() {
+        return this.t;
+    }
+
+    public int h() {
+        return this.u;
+    }
+
+    public int i() {
+        return this.b;
+    }
+
+    boolean j(View view) {
+        String str;
+        if (view == null) {
+            return false;
+        }
+        if ((this.j == -1 && this.k == null) || !d(view)) {
+            return false;
+        }
+        if (view.getId() == this.j) {
+            return true;
+        }
+        return this.k != null && (view.getLayoutParams() instanceof ConstraintLayout.LayoutParams) && (str = ((ConstraintLayout.LayoutParams) view.getLayoutParams()).b0) != null && str.matches(this.k);
+    }
+
+    boolean l(int i) {
+        int i2 = this.b;
+        return i2 == 1 ? i == 0 : i2 == 2 ? i == 1 : i2 == 3 && i == 0;
     }
 
     public String toString() {
-        String str = this.f;
-        DecimalFormat decimalFormat = new DecimalFormat("##.##");
-        for (int i2 = 0; i2 < this.e; i2++) {
-            str = str + "[" + this.c[i2] + " , " + decimalFormat.format(this.d[i2]) + "] ";
-        }
-        return str;
+        return "ViewTransition(" + gc0.c(this.o, this.a) + ")";
     }
 }

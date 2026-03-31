@@ -21,17 +21,17 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.PopupWindow;
 import android.widget.TextView;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.jf2;
-import defpackage.o2;
-import defpackage.q02;
-import defpackage.q12;
-import defpackage.v22;
-import defpackage.y12;
+import defpackage.aa2;
+import defpackage.ab2;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.fc2;
+import defpackage.h2;
+import defpackage.ib2;
+import defpackage.na2;
+import defpackage.pq2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ActivityChooserView extends ViewGroup {
     boolean A;
@@ -47,13 +47,13 @@ public class ActivityChooserView extends ViewGroup {
     final FrameLayout s;
     private final ImageView t;
     private final int u;
-    o2 v;
+    h2 v;
     final DataSetObserver w;
     private final ViewTreeObserver.OnGlobalLayoutListener x;
     private ListPopupWindow y;
     PopupWindow.OnDismissListener z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class InnerLayout extends LinearLayout {
         private static final int[] m = {R.attr.background};
 
@@ -65,7 +65,7 @@ public class ActivityChooserView extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends DataSetObserver {
         a() {
         }
@@ -83,7 +83,7 @@ public class ActivityChooserView extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements ViewTreeObserver.OnGlobalLayoutListener {
         b() {
         }
@@ -96,15 +96,15 @@ public class ActivityChooserView extends ViewGroup {
                     return;
                 }
                 ActivityChooserView.this.getListPopupWindow().h();
-                o2 o2Var = ActivityChooserView.this.v;
-                if (o2Var != null) {
-                    o2Var.j(true);
+                h2 h2Var = ActivityChooserView.this.v;
+                if (h2Var != null) {
+                    h2Var.j(true);
                 }
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends View.AccessibilityDelegate {
         c() {
         }
@@ -112,18 +112,18 @@ public class ActivityChooserView extends ViewGroup {
         @Override // android.view.View.AccessibilityDelegate
         public void onInitializeAccessibilityNodeInfo(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
             super.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-            j1.V0(accessibilityNodeInfo).l0(true);
+            c1.b1(accessibilityNodeInfo).r0(true);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends t {
         d(View view) {
             super(view);
         }
 
         @Override // androidx.appcompat.widget.t
-        public jf2 b() {
+        public pq2 b() {
             return ActivityChooserView.this.getListPopupWindow();
         }
 
@@ -140,7 +140,7 @@ public class ActivityChooserView extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends DataSetObserver {
         e() {
         }
@@ -152,7 +152,7 @@ public class ActivityChooserView extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f extends BaseAdapter {
         private int m = 4;
         private boolean n;
@@ -222,19 +222,19 @@ public class ActivityChooserView extends ViewGroup {
                 if (view != null && view.getId() == 1) {
                     return view;
                 }
-                View inflate = LayoutInflater.from(ActivityChooserView.this.getContext()).inflate(q12.f, viewGroup, false);
+                View inflate = LayoutInflater.from(ActivityChooserView.this.getContext()).inflate(ab2.f, viewGroup, false);
                 inflate.setId(1);
-                ((TextView) inflate.findViewById(d12.S)).setText(ActivityChooserView.this.getContext().getString(y12.b));
+                ((TextView) inflate.findViewById(na2.S)).setText(ActivityChooserView.this.getContext().getString(ib2.b));
                 return inflate;
             }
-            if (view == null || view.getId() != d12.x) {
-                view = LayoutInflater.from(ActivityChooserView.this.getContext()).inflate(q12.f, viewGroup, false);
+            if (view == null || view.getId() != na2.x) {
+                view = LayoutInflater.from(ActivityChooserView.this.getContext()).inflate(ab2.f, viewGroup, false);
             }
             PackageManager packageManager = ActivityChooserView.this.getContext().getPackageManager();
-            ImageView imageView = (ImageView) view.findViewById(d12.v);
+            ImageView imageView = (ImageView) view.findViewById(na2.v);
             ResolveInfo resolveInfo = (ResolveInfo) getItem(i);
             imageView.setImageDrawable(resolveInfo.loadIcon(packageManager));
-            ((TextView) view.findViewById(d12.S)).setText(resolveInfo.loadLabel(packageManager));
+            ((TextView) view.findViewById(na2.S)).setText(resolveInfo.loadLabel(packageManager));
             if (this.n && i == 0 && this.o) {
                 view.setActivated(true);
                 return view;
@@ -254,7 +254,7 @@ public class ActivityChooserView extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class g implements AdapterView.OnItemClickListener, View.OnClickListener, View.OnLongClickListener, PopupWindow.OnDismissListener {
         g() {
         }
@@ -285,9 +285,9 @@ public class ActivityChooserView extends ViewGroup {
         @Override // android.widget.PopupWindow.OnDismissListener
         public void onDismiss() {
             a();
-            o2 o2Var = ActivityChooserView.this.v;
-            if (o2Var != null) {
-                o2Var.j(false);
+            h2 h2Var = ActivityChooserView.this.v;
+            if (h2Var != null) {
+                h2Var.j(false);
             }
         }
 
@@ -477,8 +477,8 @@ public class ActivityChooserView extends ViewGroup {
         this.z = onDismissListener;
     }
 
-    public void setProvider(o2 o2Var) {
-        this.v = o2Var;
+    public void setProvider(h2 h2Var) {
+        this.v = h2Var;
     }
 
     public ActivityChooserView(Context context, AttributeSet attributeSet, int i) {
@@ -486,25 +486,25 @@ public class ActivityChooserView extends ViewGroup {
         this.w = new a();
         this.x = new b();
         this.B = 4;
-        int[] iArr = v22.E;
+        int[] iArr = fc2.E;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, i, 0);
-        ix2.o0(this, context, iArr, attributeSet, obtainStyledAttributes, i, 0);
-        this.B = obtainStyledAttributes.getInt(v22.G, 4);
-        Drawable drawable = obtainStyledAttributes.getDrawable(v22.F);
+        ab3.h0(this, context, iArr, attributeSet, obtainStyledAttributes, i, 0);
+        this.B = obtainStyledAttributes.getInt(fc2.G, 4);
+        Drawable drawable = obtainStyledAttributes.getDrawable(fc2.F);
         obtainStyledAttributes.recycle();
-        LayoutInflater.from(getContext()).inflate(q12.e, (ViewGroup) this, true);
+        LayoutInflater.from(getContext()).inflate(ab2.e, (ViewGroup) this, true);
         g gVar = new g();
         this.n = gVar;
-        View findViewById = findViewById(d12.j);
+        View findViewById = findViewById(na2.j);
         this.o = findViewById;
         this.p = findViewById.getBackground();
-        FrameLayout frameLayout = (FrameLayout) findViewById(d12.r);
+        FrameLayout frameLayout = (FrameLayout) findViewById(na2.r);
         this.s = frameLayout;
         frameLayout.setOnClickListener(gVar);
         frameLayout.setOnLongClickListener(gVar);
-        int i2 = d12.w;
+        int i2 = na2.w;
         this.t = (ImageView) frameLayout.findViewById(i2);
-        FrameLayout frameLayout2 = (FrameLayout) findViewById(d12.t);
+        FrameLayout frameLayout2 = (FrameLayout) findViewById(na2.t);
         frameLayout2.setOnClickListener(gVar);
         frameLayout2.setAccessibilityDelegate(new c());
         frameLayout2.setOnTouchListener(new d(frameLayout2));
@@ -516,6 +516,6 @@ public class ActivityChooserView extends ViewGroup {
         this.m = fVar;
         fVar.registerDataSetObserver(new e());
         Resources resources = context.getResources();
-        this.u = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(q02.b));
+        this.u = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(aa2.b));
     }
 }

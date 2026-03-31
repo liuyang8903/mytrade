@@ -1,272 +1,220 @@
 package defpackage;
 
-import android.R;
 import android.content.Context;
-import android.content.res.ColorStateList;
-import android.content.res.TypedArray;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.util.AttributeSet;
-import android.util.TypedValue;
+import android.content.res.Configuration;
+import android.os.Bundle;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.view.ViewParent;
-import android.view.inputmethod.InputMethodManager;
-import defpackage.z03;
+import android.widget.ListView;
+import androidx.constraintlayout.widget.Guideline;
+import androidx.fragment.app.Fragment;
+import defpackage.vy0;
+import java.util.UUID;
+import net.metaquotes.channels.NotificationsBase;
+import net.metaquotes.channels.e2;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.terminal.Publisher;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class az2 {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements d {
-        final /* synthetic */ boolean a;
-        final /* synthetic */ boolean b;
-        final /* synthetic */ boolean c;
-        final /* synthetic */ d d;
-
-        a(boolean z, boolean z2, boolean z3, d dVar) {
-            this.a = z;
-            this.b = z2;
-            this.c = z3;
-            this.d = dVar;
+public abstract class az2 extends q01 {
+    private jn0 A0;
+    private is1 B0;
+    private final d82 C0 = new d82() { // from class: zy2
+        @Override // defpackage.d82
+        public final void a(int i, int i2, Object obj) {
+            az2.C2(az2.this, i, i2, obj);
         }
+    };
+    public jg2 u0;
+    public tn1 v0;
+    public NotificationsBase w0;
+    public e2 x0;
+    public h93 y0;
+    private js1 z0;
 
-        @Override // az2.d
-        public z03 a(View view, z03 z03Var, e eVar) {
-            if (this.a) {
-                eVar.d += z03Var.i();
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void A2(View view, az2 az2Var, vy0 vy0Var) {
+        float b = ml1.b(56.0f) / view.getMeasuredWidth();
+        jn0 jn0Var = az2Var.A0;
+        if (jn0Var != null) {
+            jn0Var.k(b);
+        }
+        if (vy0Var instanceof vy0.b) {
+            jn0 jn0Var2 = az2Var.A0;
+            if (jn0Var2 != null) {
+                jn0Var2.h((b / 2) + 0.5f);
+                return;
             }
-            boolean o = az2.o(view);
-            if (this.b) {
-                if (o) {
-                    eVar.c += z03Var.j();
-                } else {
-                    eVar.a += z03Var.j();
+            return;
+        }
+        jn0 jn0Var3 = az2Var.A0;
+        if (jn0Var3 != null) {
+            to2.b(jn0Var3, vy0Var, 0.0f, 2, null);
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void C2(az2 az2Var, int i, int i2, Object obj) {
+        az2Var.B2(i);
+    }
+
+    private final void z2(final View view, final vy0 vy0Var) {
+        if (view != null) {
+            view.post(new Runnable() { // from class: yy2
+                @Override // java.lang.Runnable
+                public final void run() {
+                    az2.A2(view, this, vy0Var);
                 }
-            }
-            if (this.c) {
-                if (o) {
-                    eVar.a += z03Var.k();
-                } else {
-                    eVar.c += z03Var.k();
-                }
-            }
-            eVar.a(view);
-            d dVar = this.d;
-            return dVar != null ? dVar.a(view, z03Var, eVar) : z03Var;
+            });
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements aq1 {
-        final /* synthetic */ d a;
-        final /* synthetic */ e b;
+    @Override // androidx.fragment.app.Fragment
+    public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
+        k61.e(layoutInflater, "inflater");
+        View inflate = layoutInflater.inflate(R.layout.tablet_two_panels, viewGroup, false);
+        k61.d(inflate, "inflate(...)");
+        return inflate;
+    }
 
-        b(d dVar, e eVar) {
-            this.a = dVar;
-            this.b = eVar;
+    @Override // androidx.fragment.app.Fragment
+    public void V0() {
+        super.V0();
+        Publisher.unsubscribe(12000, this.C0);
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void l1() {
+        super.l1();
+        w2().k(this.z0);
+        uy0 uy0Var = new uy0();
+        vy0 a = uy0Var.a(x2());
+        jn0 jn0Var = this.A0;
+        if (jn0Var != null) {
+            jn0Var.k(uy0Var.b(x2()));
         }
+        jn0 jn0Var2 = this.A0;
+        if (jn0Var2 != null) {
+            to2.b(jn0Var2, a, 0.0f, 2, null);
+        }
+        z2(s0(), a);
+    }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
-            return this.a.a(view, z03Var, new e(this.b));
+    @Override // androidx.fragment.app.Fragment
+    public void m1() {
+        super.m1();
+        w2().h(this.z0);
+        uy0 uy0Var = new uy0();
+        jn0 jn0Var = this.A0;
+        vy0 b = jn0Var != null ? jn0Var.b() : null;
+        if (b != null) {
+            uy0Var.e(x2(), b);
+        }
+        jn0 jn0Var2 = this.A0;
+        Float valueOf = jn0Var2 != null ? Float.valueOf(jn0Var2.e()) : null;
+        if (valueOf != null) {
+            uy0Var.f(x2(), valueOf.floatValue());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface d {
-        z03 a(View view, z03 z03Var, e eVar);
-    }
-
-    public static Rect b(View view, View view2) {
-        int[] iArr = new int[2];
-        view2.getLocationOnScreen(iArr);
-        int i = iArr[0];
-        int i2 = iArr[1];
-        int[] iArr2 = new int[2];
-        view.getLocationOnScreen(iArr2);
-        int i3 = i - iArr2[0];
-        int i4 = i2 - iArr2[1];
-        return new Rect(i3, i4, view2.getWidth() + i3, view2.getHeight() + i4);
-    }
-
-    public static Rect c(View view) {
-        return d(view, 0);
-    }
-
-    public static Rect d(View view, int i) {
-        return new Rect(view.getLeft(), view.getTop() + i, view.getRight(), view.getBottom() + i);
-    }
-
-    public static void e(View view, d dVar) {
-        ix2.E0(view, new b(dVar, new e(ix2.H(view), view.getPaddingTop(), ix2.G(view), view.getPaddingBottom())));
-        q(view);
-    }
-
-    public static void f(View view, AttributeSet attributeSet, int i, int i2, d dVar) {
-        TypedArray obtainStyledAttributes = view.getContext().obtainStyledAttributes(attributeSet, j22.e4, i, i2);
-        boolean z = obtainStyledAttributes.getBoolean(j22.f4, false);
-        boolean z2 = obtainStyledAttributes.getBoolean(j22.g4, false);
-        boolean z3 = obtainStyledAttributes.getBoolean(j22.h4, false);
-        obtainStyledAttributes.recycle();
-        e(view, new a(z, z2, z3, dVar));
-    }
-
-    public static float g(Context context, int i) {
-        return TypedValue.applyDimension(1, i, context.getResources().getDisplayMetrics());
-    }
-
-    public static Integer h(View view) {
-        ColorStateList g = xf0.g(view.getBackground());
-        if (g != null) {
-            return Integer.valueOf(g.getDefaultColor());
+    @Override // androidx.fragment.app.Fragment
+    public void n1(View view, Bundle bundle) {
+        k61.e(view, "view");
+        super.n1(view, bundle);
+        js1 u2 = u2();
+        if (u2 == null) {
+            return;
         }
+        this.z0 = u2;
+        Guideline guideline = (Guideline) view.findViewById(R.id.guideline);
+        View findViewById = view.findViewById(R.id.drag_indicator);
+        k61.b(guideline);
+        jn0 jn0Var = new jn0(guideline, view, false);
+        this.A0 = jn0Var;
+        jn0Var.k(0.1f);
+        jn0 jn0Var2 = this.A0;
+        if (jn0Var2 != null) {
+            jn0Var2.j(0.9f);
+        }
+        findViewById.setOnTouchListener(this.A0);
+        k83 k83Var = new k83(t2(), v2());
+        View findViewById2 = view.findViewById(R.id.menu_list);
+        k61.d(findViewById2, "findViewById(...)");
+        jg2 w2 = w2();
+        Context R1 = R1();
+        k61.d(R1, "requireContext(...)");
+        this.B0 = new xy2((ListView) findViewById2, w2, R1, y2(), k83Var);
+        Publisher.subscribe(12000, this.C0);
+    }
+
+    @Override // androidx.fragment.app.Fragment, android.content.ComponentCallbacks
+    public void onConfigurationChanged(Configuration configuration) {
+        k61.e(configuration, "newConfig");
+        super.onConfigurationChanged(configuration);
+        z2(s0(), new uy0().a(x2()));
+    }
+
+    protected final is1 q2() {
+        return this.B0;
+    }
+
+    public abstract ir1 r2();
+
+    protected final jn0 s2() {
+        return this.A0;
+    }
+
+    public final e2 t2() {
+        e2 e2Var = this.x0;
+        if (e2Var != null) {
+            return e2Var;
+        }
+        k61.r("mql5Chat");
         return null;
     }
 
-    public static ViewGroup i(View view) {
-        if (view == null) {
+    public js1 u2() {
+        Fragment g0 = M().g0(R.id.content);
+        Fragment g02 = M().g0(R.id.content_right);
+        if (g0 == null || g02 == null) {
             return null;
         }
-        View rootView = view.getRootView();
-        ViewGroup viewGroup = (ViewGroup) rootView.findViewById(R.id.content);
-        if (viewGroup != null) {
-            return viewGroup;
-        }
-        if (rootView == view || !(rootView instanceof ViewGroup)) {
-            return null;
-        }
-        return (ViewGroup) rootView;
+        i53 i53Var = new i53(g0, g02, r2());
+        i53.c(i53Var, null, null, 3, null);
+        return i53Var;
     }
 
-    public static iy2 j(View view) {
-        return l(i(view));
+    public final NotificationsBase v2() {
+        NotificationsBase notificationsBase = this.w0;
+        if (notificationsBase != null) {
+            return notificationsBase;
+        }
+        k61.r("notificationsBase");
+        return null;
     }
 
-    private static InputMethodManager k(View view) {
-        return (InputMethodManager) c70.j(view.getContext(), InputMethodManager.class);
+    public final jg2 w2() {
+        jg2 jg2Var = this.u0;
+        if (jg2Var != null) {
+            return jg2Var;
+        }
+        k61.r("router");
+        return null;
     }
 
-    public static iy2 l(View view) {
-        if (view == null) {
-            return null;
+    protected abstract UUID x2();
+
+    public final h93 y2() {
+        h93 h93Var = this.y0;
+        if (h93Var != null) {
+            return h93Var;
         }
-        return new hy2(view);
+        k61.r("urlManager");
+        return null;
     }
 
-    public static float m(View view) {
-        float f = 0.0f;
-        for (ViewParent parent = view.getParent(); parent instanceof View; parent = parent.getParent()) {
-            f += ix2.w((View) parent);
-        }
-        return f;
-    }
-
-    public static void n(View view, boolean z) {
-        z13 N;
-        if (z && (N = ix2.N(view)) != null) {
-            N.a(z03.m.a());
-            return;
-        }
-        InputMethodManager k = k(view);
-        if (k != null) {
-            k.hideSoftInputFromWindow(view.getWindowToken(), 0);
-        }
-    }
-
-    public static boolean o(View view) {
-        return ix2.C(view) == 1;
-    }
-
-    public static PorterDuff.Mode p(int i, PorterDuff.Mode mode) {
-        if (i == 3) {
-            return PorterDuff.Mode.SRC_OVER;
-        }
-        if (i == 5) {
-            return PorterDuff.Mode.SRC_IN;
-        }
-        if (i == 9) {
-            return PorterDuff.Mode.SRC_ATOP;
-        }
-        switch (i) {
-            case 14:
-                return PorterDuff.Mode.MULTIPLY;
-            case 15:
-                return PorterDuff.Mode.SCREEN;
-            case 16:
-                return PorterDuff.Mode.ADD;
-            default:
-                return mode;
-        }
-    }
-
-    public static void q(View view) {
-        if (ix2.U(view)) {
-            ix2.n0(view);
-        } else {
-            view.addOnAttachStateChangeListener(new c());
-        }
-    }
-
-    public static void r(final View view, final boolean z) {
-        view.requestFocus();
-        view.post(new Runnable() { // from class: zy2
-            @Override // java.lang.Runnable
-            public final void run() {
-                az2.s(view, z);
-            }
-        });
-    }
-
-    public static void s(View view, boolean z) {
-        z13 N;
-        if (!z || (N = ix2.N(view)) == null) {
-            k(view).showSoftInput(view, 1);
-        } else {
-            N.e(z03.m.a());
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static class e {
-        public int a;
-        public int b;
-        public int c;
-        public int d;
-
-        public e(int i, int i2, int i3, int i4) {
-            this.a = i;
-            this.b = i2;
-            this.c = i3;
-            this.d = i4;
-        }
-
-        public void a(View view) {
-            ix2.F0(view, this.a, this.b, this.c, this.d);
-        }
-
-        public e(e eVar) {
-            this.a = eVar.a;
-            this.b = eVar.b;
-            this.c = eVar.c;
-            this.d = eVar.d;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements View.OnAttachStateChangeListener {
-        c() {
-        }
-
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewAttachedToWindow(View view) {
-            view.removeOnAttachStateChangeListener(this);
-            ix2.n0(view);
-        }
-
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewDetachedFromWindow(View view) {
-        }
+    protected void B2(int i) {
     }
 }

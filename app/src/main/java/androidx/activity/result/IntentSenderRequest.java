@@ -5,10 +5,10 @@ import android.content.Intent;
 import android.content.IntentSender;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.k61;
+import defpackage.qc0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"BanParcelableUsage"})
 /* loaded from: classes.dex */
 public final class IntentSenderRequest implements Parcelable {
@@ -19,7 +19,7 @@ public final class IntentSenderRequest implements Parcelable {
     public static final c q = new c(null);
     public static final Parcelable.Creator<IntentSenderRequest> CREATOR = new b();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
         private final IntentSender a;
         private Intent b;
@@ -27,7 +27,7 @@ public final class IntentSenderRequest implements Parcelable {
         private int d;
 
         public a(IntentSender intentSender) {
-            v11.e(intentSender, "intentSender");
+            k61.e(intentSender, "intentSender");
             this.a = intentSender;
         }
 
@@ -47,7 +47,7 @@ public final class IntentSenderRequest implements Parcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b implements Parcelable.Creator {
         b() {
         }
@@ -55,7 +55,7 @@ public final class IntentSenderRequest implements Parcelable {
         @Override // android.os.Parcelable.Creator
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
         public IntentSenderRequest createFromParcel(Parcel parcel) {
-            v11.e(parcel, "inParcel");
+            k61.e(parcel, "inParcel");
             return new IntentSenderRequest(parcel);
         }
 
@@ -66,9 +66,9 @@ public final class IntentSenderRequest implements Parcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class c {
-        public /* synthetic */ c(sa0 sa0Var) {
+        public /* synthetic */ c(qc0 qc0Var) {
             this();
         }
 
@@ -77,7 +77,7 @@ public final class IntentSenderRequest implements Parcelable {
     }
 
     public IntentSenderRequest(IntentSender intentSender, Intent intent, int i, int i2) {
-        v11.e(intentSender, "intentSender");
+        k61.e(intentSender, "intentSender");
         this.m = intentSender;
         this.n = intent;
         this.o = i;
@@ -96,18 +96,18 @@ public final class IntentSenderRequest implements Parcelable {
         return this.p;
     }
 
+    public final IntentSender d() {
+        return this.m;
+    }
+
     @Override // android.os.Parcelable
     public int describeContents() {
         return 0;
     }
 
-    public final IntentSender e() {
-        return this.m;
-    }
-
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        v11.e(parcel, "dest");
+        k61.e(parcel, "dest");
         parcel.writeParcelable(this.m, i);
         parcel.writeParcelable(this.n, i);
         parcel.writeInt(this.o);
@@ -123,11 +123,11 @@ public final class IntentSenderRequest implements Parcelable {
         /*
             r3 = this;
             java.lang.String r0 = "parcel"
-            defpackage.v11.e(r4, r0)
+            defpackage.k61.e(r4, r0)
             java.lang.Class<android.content.IntentSender> r0 = android.content.IntentSender.class
             java.lang.ClassLoader r0 = r0.getClassLoader()
             android.os.Parcelable r0 = r4.readParcelable(r0)
-            defpackage.v11.b(r0)
+            defpackage.k61.b(r0)
             android.content.IntentSender r0 = (android.content.IntentSender) r0
             java.lang.Class<android.content.Intent> r1 = android.content.Intent.class
             java.lang.ClassLoader r1 = r1.getClassLoader()

@@ -1,47 +1,48 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class u21 extends CancellationException {
-    public final transient t21 m;
+public abstract class u21 implements Iterator, b91 {
+    private int m;
+    private int n;
+    private boolean o;
 
-    public u21(String str, Throwable th, t21 t21Var) {
-        super(str);
-        this.m = t21Var;
-        if (th != null) {
-            initCause(th);
+    public u21(int i) {
+        this.m = i;
+    }
+
+    protected abstract Object c(int i);
+
+    protected abstract void e(int i);
+
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.n < this.m;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        if (!hasNext()) {
+            throw new NoSuchElementException();
         }
+        Object c = c(this.n);
+        this.n++;
+        this.o = true;
+        return c;
     }
 
-    public boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    @Override // java.util.Iterator
+    public void remove() {
+        if (!this.o) {
+            throw new IllegalStateException("Call next() before removing an element.");
         }
-        if (!(obj instanceof u21)) {
-            return false;
-        }
-        u21 u21Var = (u21) obj;
-        return v11.a(u21Var.getMessage(), getMessage()) && v11.a(u21Var.m, this.m) && v11.a(u21Var.getCause(), getCause());
-    }
-
-    @Override // java.lang.Throwable
-    public Throwable fillInStackTrace() {
-        setStackTrace(new StackTraceElement[0]);
-        return this;
-    }
-
-    public int hashCode() {
-        String message = getMessage();
-        v11.b(message);
-        int hashCode = ((message.hashCode() * 31) + this.m.hashCode()) * 31;
-        Throwable cause = getCause();
-        return hashCode + (cause != null ? cause.hashCode() : 0);
-    }
-
-    @Override // java.lang.Throwable
-    public String toString() {
-        return super.toString() + "; job=" + this.m;
+        int i = this.n - 1;
+        this.n = i;
+        e(i);
+        this.m--;
+        this.o = false;
     }
 }

@@ -17,13 +17,13 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.appcompat.view.menu.j;
 import androidx.appcompat.widget.u;
-import defpackage.q02;
-import defpackage.q12;
+import defpackage.aa2;
+import defpackage.ab2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class l extends h implements PopupWindow.OnDismissListener, AdapterView.OnItemClickListener, j, View.OnKeyListener {
-    private static final int H = q12.o;
+    private static final int H = ab2.o;
     private j.a A;
     ViewTreeObserver B;
     private boolean C;
@@ -45,7 +45,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
     private final View.OnAttachStateChangeListener w = new b();
     private int F = 0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ViewTreeObserver.OnGlobalLayoutListener {
         a() {
         }
@@ -72,7 +72,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         this.s = i;
         this.t = i2;
         Resources resources = context.getResources();
-        this.r = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(q02.b));
+        this.r = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(aa2.b));
         this.y = view;
         this.u = new u(context, null, i, i2);
         eVar.c(this, context);
@@ -111,7 +111,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         ListView k = this.u.k();
         k.setOnKeyListener(this);
         if (this.G && this.o.z() != null) {
-            FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(this.n).inflate(q12.n, (ViewGroup) k, false);
+            FrameLayout frameLayout = (FrameLayout) LayoutInflater.from(this.n).inflate(ab2.n, (ViewGroup) k, false);
             TextView textView = (TextView) frameLayout.findViewById(R.id.title);
             if (textView != null) {
                 textView.setText(this.o.z());
@@ -124,7 +124,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         return true;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public boolean a() {
         return !this.C && this.u.a();
     }
@@ -155,7 +155,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         return false;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void dismiss() {
         if (a()) {
             this.u.dismiss();
@@ -167,14 +167,14 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         this.A = aVar;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void h() {
         if (!B()) {
             throw new IllegalStateException("StandardMenuPopup cannot be used without an anchor");
         }
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public ListView k() {
         return this.u.k();
     }
@@ -273,7 +273,7 @@ final class l extends h implements PopupWindow.OnDismissListener, AdapterView.On
         this.u.l(i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnAttachStateChangeListener {
         b() {
         }

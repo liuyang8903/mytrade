@@ -9,39 +9,39 @@ import android.view.ContextThemeWrapper;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.d02;
-import defpackage.ix2;
-import defpackage.my2;
-import defpackage.oy2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.dc3;
+import defpackage.fc2;
+import defpackage.fc3;
+import defpackage.n92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class a extends ViewGroup {
-    protected final C0009a m;
+    protected final C0010a m;
     protected final Context n;
     protected ActionMenuView o;
     protected ActionMenuPresenter p;
     protected int q;
-    protected my2 r;
+    protected dc3 r;
     private boolean s;
     private boolean t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.appcompat.widget.a$a, reason: collision with other inner class name */
-    protected class C0009a implements oy2 {
+    protected class C0010a implements fc3 {
         private boolean a = false;
         int b;
 
-        protected C0009a() {
+        protected C0010a() {
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void a(View view) {
             this.a = true;
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void b(View view) {
             if (this.a) {
                 return;
@@ -51,14 +51,14 @@ abstract class a extends ViewGroup {
             a.super.setVisibility(this.b);
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void c(View view) {
             a.super.setVisibility(0);
             this.a = false;
         }
 
-        public C0009a d(my2 my2Var, int i) {
-            a.this.r = my2Var;
+        public C0010a d(dc3 dc3Var, int i) {
+            a.this.r = dc3Var;
             this.b = i;
             return this;
         }
@@ -66,9 +66,9 @@ abstract class a extends ViewGroup {
 
     a(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        this.m = new C0009a();
+        this.m = new C0010a();
         TypedValue typedValue = new TypedValue();
-        if (!context.getTheme().resolveAttribute(d02.a, typedValue, true) || typedValue.resourceId == 0) {
+        if (!context.getTheme().resolveAttribute(n92.a, typedValue, true) || typedValue.resourceId == 0) {
             this.n = context;
         } else {
             this.n = new ContextThemeWrapper(context, typedValue.resourceId);
@@ -96,13 +96,13 @@ abstract class a extends ViewGroup {
         return z ? -measuredWidth : measuredWidth;
     }
 
-    public my2 f(int i, long j) {
-        my2 my2Var = this.r;
-        if (my2Var != null) {
-            my2Var.c();
+    public dc3 f(int i, long j) {
+        dc3 dc3Var = this.r;
+        if (dc3Var != null) {
+            dc3Var.c();
         }
         if (i != 0) {
-            my2 b = ix2.e(this).b(0.0f);
+            dc3 b = ab3.e(this).b(0.0f);
             b.e(j);
             b.g(this.m.d(b, i));
             return b;
@@ -110,7 +110,7 @@ abstract class a extends ViewGroup {
         if (getVisibility() != 0) {
             setAlpha(0.0f);
         }
-        my2 b2 = ix2.e(this).b(1.0f);
+        dc3 b2 = ab3.e(this).b(1.0f);
         b2.e(j);
         b2.g(this.m.d(b2, i));
         return b2;
@@ -127,8 +127,8 @@ abstract class a extends ViewGroup {
     @Override // android.view.View
     protected void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(null, v22.a, d02.c, 0);
-        setContentHeight(obtainStyledAttributes.getLayoutDimension(v22.j, 0));
+        TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(null, fc2.a, n92.c, 0);
+        setContentHeight(obtainStyledAttributes.getLayoutDimension(fc2.j, 0));
         obtainStyledAttributes.recycle();
         ActionMenuPresenter actionMenuPresenter = this.p;
         if (actionMenuPresenter != null) {
@@ -177,9 +177,9 @@ abstract class a extends ViewGroup {
     @Override // android.view.View
     public void setVisibility(int i) {
         if (i != getVisibility()) {
-            my2 my2Var = this.r;
-            if (my2Var != null) {
-                my2Var.c();
+            dc3 dc3Var = this.r;
+            if (dc3Var != null) {
+                dc3Var.c();
             }
             super.setVisibility(i);
         }

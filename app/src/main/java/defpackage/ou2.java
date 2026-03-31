@@ -1,82 +1,85 @@
 package defpackage;
 
-import android.content.Context;
-import net.metaquotes.metatrader4.MT4Application;
+import android.os.Bundle;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ou2 {
-    private static final Object a = new Object();
+public final class ou2 extends f20 {
+    public ou2() {
+        super(true);
+    }
 
-    public static long a(String str) {
-        if (str == null) {
-            return 0L;
+    @Override // defpackage.ur1
+    public String b() {
+        return "List<String>";
+    }
+
+    @Override // defpackage.f20
+    /* renamed from: m, reason: merged with bridge method [inline-methods] */
+    public List k() {
+        return j20.j();
+    }
+
+    @Override // defpackage.ur1
+    /* renamed from: n, reason: merged with bridge method [inline-methods] */
+    public List a(Bundle bundle, String str) {
+        k61.e(bundle, "bundle");
+        k61.e(str, "key");
+        Bundle a = bj2.a(bundle);
+        if (!bj2.b(a, str) || bj2.w(a, str)) {
+            return null;
         }
-        try {
-            return Long.parseLong(str);
-        } catch (NumberFormatException unused) {
-            return 0L;
+        return f8.i0(bj2.s(a, str));
+    }
+
+    @Override // defpackage.ur1
+    /* renamed from: o, reason: merged with bridge method [inline-methods] */
+    public List l(String str) {
+        k61.e(str, "value");
+        return j20.d(str);
+    }
+
+    @Override // defpackage.ur1
+    /* renamed from: p, reason: merged with bridge method [inline-methods] */
+    public List g(String str, List list) {
+        List i0;
+        k61.e(str, "value");
+        return (list == null || (i0 = j20.i0(list, l(str))) == null) ? l(str) : i0;
+    }
+
+    @Override // defpackage.ur1
+    /* renamed from: q, reason: merged with bridge method [inline-methods] */
+    public void h(Bundle bundle, String str, List list) {
+        k61.e(bundle, "bundle");
+        k61.e(str, "key");
+        Bundle a = mj2.a(bundle);
+        if (list != null) {
+            mj2.q(a, str, (String[]) list.toArray(new String[0]));
+        } else {
+            mj2.k(a, str);
         }
     }
 
-    public static String b(Context context) {
-        return new tw1(context).e();
+    @Override // defpackage.f20
+    /* renamed from: r, reason: merged with bridge method [inline-methods] */
+    public List l(List list) {
+        if (list == null) {
+            return j20.j();
+        }
+        ArrayList arrayList = new ArrayList(j20.t(list, 10));
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            arrayList.add(xr1.c(xr1.a, (String) it.next(), null, 2, null));
+        }
+        return arrayList;
     }
 
-    public static synchronized void c(Context context, String str) {
-        synchronized (ou2.class) {
-            if (context == null || str == null) {
-                return;
-            }
-            try {
-                if (!new pu2().b(str)) {
-                    throw new z11(str);
-                }
-                synchronized (a) {
-                    try {
-                        tw1 tw1Var = new tw1(context);
-                        if (!tw1Var.f()) {
-                            tw1Var.p(str, true);
-                            MT4Application.k(str);
-                        }
-                    } finally {
-                    }
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-    }
-
-    public static void d(Context context) {
-        if (context == null) {
-            return;
-        }
-        new tw1(context).o();
-    }
-
-    public static void e(Context context) {
-        new tw1(context).n();
-    }
-
-    public static void f(Context context) {
-        if (context == null) {
-            return;
-        }
-        synchronized (a) {
-            try {
-                tw1 tw1Var = new tw1(context);
-                if (tw1Var.f()) {
-                    return;
-                }
-                if (tw1Var.g() && tw1Var.h()) {
-                    String b = new mu2().b(context);
-                    tw1Var.p(b, false);
-                    MT4Application.k(b);
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
+    @Override // defpackage.ur1
+    /* renamed from: s, reason: merged with bridge method [inline-methods] */
+    public boolean j(List list, List list2) {
+        return f8.d(list != null ? (String[]) list.toArray(new String[0]) : null, list2 != null ? (String[]) list2.toArray(new String[0]) : null);
     }
 }

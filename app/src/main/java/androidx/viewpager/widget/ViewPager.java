@@ -24,20 +24,22 @@ import android.view.animation.Interpolator;
 import android.widget.EdgeEffect;
 import android.widget.Scroller;
 import androidx.customview.view.AbsSavedState;
-import defpackage.aq1;
-import defpackage.b0;
-import defpackage.c70;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.i80;
 import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
+import okio.Segment;
+import okio.internal.Buffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ViewPager extends ViewGroup {
     static final int[] r0 = {R.attr.layout_gravity};
@@ -99,14 +101,14 @@ public class ViewPager extends ViewGroup {
     private int y;
     private Drawable z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         int o;
         Parcelable p;
         ClassLoader q;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         static class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -154,7 +156,7 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a implements Comparator {
         a() {
         }
@@ -166,7 +168,7 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b implements Interpolator {
         b() {
         }
@@ -178,7 +180,7 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Runnable {
         c() {
         }
@@ -190,42 +192,42 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d implements aq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class d implements by1 {
         private final Rect a = new Rect();
 
         d() {
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
-            z03 c0 = ix2.c0(view, z03Var);
-            if (c0.p()) {
-                return c0;
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
+            bf3 V = ab3.V(view, bf3Var);
+            if (V.q()) {
+                return V;
             }
             Rect rect = this.a;
-            rect.left = c0.j();
-            rect.top = c0.l();
-            rect.right = c0.k();
-            rect.bottom = c0.i();
+            rect.left = V.k();
+            rect.top = V.m();
+            rect.right = V.l();
+            rect.bottom = V.j();
             int childCount = ViewPager.this.getChildCount();
             for (int i = 0; i < childCount; i++) {
-                z03 i2 = ix2.i(ViewPager.this.getChildAt(i), c0);
-                rect.left = Math.min(i2.j(), rect.left);
-                rect.top = Math.min(i2.l(), rect.top);
-                rect.right = Math.min(i2.k(), rect.right);
-                rect.bottom = Math.min(i2.i(), rect.bottom);
+                bf3 g = ab3.g(ViewPager.this.getChildAt(i), V);
+                rect.left = Math.min(g.k(), rect.left);
+                rect.top = Math.min(g.m(), rect.top);
+                rect.right = Math.min(g.l(), rect.right);
+                rect.bottom = Math.min(g.j(), rect.bottom);
             }
-            return c0.r(rect.left, rect.top, rect.right, rect.bottom);
+            return V.s(rect.left, rect.top, rect.right, rect.bottom);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @Retention(RetentionPolicy.RUNTIME)
     public @interface e {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class f {
         Object a;
         int b;
@@ -237,8 +239,8 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class g extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class g extends e0 {
         g() {
         }
 
@@ -247,7 +249,7 @@ public class ViewPager extends ViewGroup {
             return aVar != null && aVar.d() > 1;
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public void f(View view, AccessibilityEvent accessibilityEvent) {
             androidx.viewpager.widget.a aVar;
             super.f(view, accessibilityEvent);
@@ -261,20 +263,20 @@ public class ViewPager extends ViewGroup {
             accessibilityEvent.setToIndex(ViewPager.this.r);
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.o0(ViewPager.class.getName());
-            j1Var.L0(n());
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.u0(ViewPager.class.getName());
+            c1Var.R0(n());
             if (ViewPager.this.canScrollHorizontally(1)) {
-                j1Var.a(4096);
+                c1Var.a(Buffer.SEGMENTING_THRESHOLD);
             }
             if (ViewPager.this.canScrollHorizontally(-1)) {
-                j1Var.a(8192);
+                c1Var.a(Segment.SIZE);
             }
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public boolean j(View view, int i, Bundle bundle) {
             if (super.j(view, i, bundle)) {
                 return true;
@@ -296,12 +298,12 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface h {
         void b(ViewPager viewPager, androidx.viewpager.widget.a aVar, androidx.viewpager.widget.a aVar2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface i {
         void a(int i, float f, int i2);
 
@@ -310,7 +312,7 @@ public class ViewPager extends ViewGroup {
         void d(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class j extends DataSetObserver {
         j() {
         }
@@ -326,7 +328,7 @@ public class ViewPager extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class k implements Comparator {
         k() {
         }
@@ -648,7 +650,7 @@ public class ViewPager extends ViewGroup {
         }
         if (z2) {
             if (z) {
-                ix2.i0(this, this.p0);
+                ab3.b0(this, this.p0);
             } else {
                 this.p0.run();
             }
@@ -774,19 +776,19 @@ public class ViewPager extends ViewGroup {
         float f2 = 0.0f;
         float scrollX = clientWidth > 0 ? getScrollX() / clientWidth : 0.0f;
         float f3 = clientWidth > 0 ? this.y / clientWidth : 0.0f;
-        f fVar = null;
-        float f4 = 0.0f;
-        int i3 = -1;
-        int i4 = 0;
+        int i3 = 0;
         boolean z = true;
-        while (i4 < this.n.size()) {
-            f fVar2 = (f) this.n.get(i4);
-            if (!z && fVar2.b != (i2 = i3 + 1)) {
+        f fVar = null;
+        int i4 = -1;
+        float f4 = 0.0f;
+        while (i3 < this.n.size()) {
+            f fVar2 = (f) this.n.get(i3);
+            if (!z && fVar2.b != (i2 = i4 + 1)) {
                 fVar2 = this.o;
                 fVar2.e = f2 + f4 + f3;
                 fVar2.b = i2;
                 fVar2.d = this.q.g(i2);
-                i4--;
+                i3--;
             }
             f fVar3 = fVar2;
             f2 = fVar3.e;
@@ -794,13 +796,13 @@ public class ViewPager extends ViewGroup {
             if (!z && scrollX < f2) {
                 break;
             }
-            if (scrollX < f5 || i4 == this.n.size() - 1) {
+            if (scrollX < f5 || i3 == this.n.size() - 1) {
                 return fVar3;
             }
             int i5 = fVar3.b;
             float f6 = fVar3.d;
-            i4++;
-            i3 = i5;
+            i3++;
+            i4 = i5;
             f4 = f6;
             fVar = fVar3;
             z = false;
@@ -970,7 +972,7 @@ public class ViewPager extends ViewGroup {
         int min = Math.min(abs > 0 ? Math.round(Math.abs(m / abs) * 1000.0f) * 4 : (int) (((Math.abs(i6) / ((f2 * this.q.g(this.r)) + this.y)) + 1.0f) * 100.0f), 600);
         this.w = false;
         this.v.startScroll(i5, scrollY, i6, i7, min);
-        ix2.h0(this);
+        ab3.a0(this);
     }
 
     f a(int i2, int i3) {
@@ -1084,7 +1086,7 @@ public class ViewPager extends ViewGroup {
                 scrollTo(0, currY);
             }
         }
-        ix2.h0(this);
+        ab3.a0(this);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:13:0x00cc  */
@@ -1257,7 +1259,7 @@ public class ViewPager extends ViewGroup {
             this.e0.finish();
         }
         if (z) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 
@@ -1536,7 +1538,7 @@ public class ViewPager extends ViewGroup {
                     this.L = true;
                 }
                 if (this.K && C(x2)) {
-                    ix2.h0(this);
+                    ab3.a0(this);
                 }
             }
         } else if (action == 6) {
@@ -1558,29 +1560,83 @@ public class ViewPager extends ViewGroup {
     */
     protected void onLayout(boolean r19, int r20, int r21, int r22, int r23) {
         /*
-            Method dump skipped, instructions count: 288
+            Method dump skipped, instructions count: 286
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.viewpager.widget.ViewPager.onLayout(boolean, int, int, int, int):void");
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:26:0x0081  */
-    /* JADX WARN: Removed duplicated region for block: B:30:0x008d  */
-    /* JADX WARN: Removed duplicated region for block: B:34:0x00a1  */
-    /* JADX WARN: Removed duplicated region for block: B:37:0x00a7  */
-    /* JADX WARN: Removed duplicated region for block: B:41:0x0092  */
-    /* JADX WARN: Removed duplicated region for block: B:43:0x0088  */
     @Override // android.view.View
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    protected void onMeasure(int r14, int r15) {
-        /*
-            Method dump skipped, instructions count: 243
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.viewpager.widget.ViewPager.onMeasure(int, int):void");
+    protected void onMeasure(int i2, int i3) {
+        LayoutParams layoutParams;
+        LayoutParams layoutParams2;
+        int i4;
+        setMeasuredDimension(View.getDefaultSize(0, i2), View.getDefaultSize(0, i3));
+        int measuredWidth = getMeasuredWidth();
+        this.N = Math.min(measuredWidth / 10, this.M);
+        int paddingLeft = (measuredWidth - getPaddingLeft()) - getPaddingRight();
+        int measuredHeight = (getMeasuredHeight() - getPaddingTop()) - getPaddingBottom();
+        int childCount = getChildCount();
+        int i5 = 0;
+        while (true) {
+            boolean z = true;
+            int i6 = 1073741824;
+            if (i5 >= childCount) {
+                break;
+            }
+            View childAt = getChildAt(i5);
+            if (childAt.getVisibility() != 8 && (layoutParams2 = (LayoutParams) childAt.getLayoutParams()) != null && layoutParams2.a) {
+                int i7 = layoutParams2.b;
+                int i8 = i7 & 7;
+                int i9 = i7 & 112;
+                boolean z2 = i9 == 48 || i9 == 80;
+                if (i8 != 3 && i8 != 5) {
+                    z = false;
+                }
+                int i10 = Integer.MIN_VALUE;
+                if (z2) {
+                    i4 = Integer.MIN_VALUE;
+                    i10 = 1073741824;
+                } else {
+                    i4 = z ? 1073741824 : Integer.MIN_VALUE;
+                }
+                int i11 = ((ViewGroup.LayoutParams) layoutParams2).width;
+                if (i11 != -2) {
+                    if (i11 == -1) {
+                        i11 = paddingLeft;
+                    }
+                    i10 = 1073741824;
+                } else {
+                    i11 = paddingLeft;
+                }
+                int i12 = ((ViewGroup.LayoutParams) layoutParams2).height;
+                if (i12 == -2) {
+                    i12 = measuredHeight;
+                    i6 = i4;
+                } else if (i12 == -1) {
+                    i12 = measuredHeight;
+                }
+                childAt.measure(View.MeasureSpec.makeMeasureSpec(i11, i10), View.MeasureSpec.makeMeasureSpec(i12, i6));
+                if (z2) {
+                    measuredHeight -= childAt.getMeasuredHeight();
+                } else if (z) {
+                    paddingLeft -= childAt.getMeasuredWidth();
+                }
+            }
+            i5++;
+        }
+        this.E = View.MeasureSpec.makeMeasureSpec(paddingLeft, 1073741824);
+        this.F = View.MeasureSpec.makeMeasureSpec(measuredHeight, 1073741824);
+        this.G = true;
+        D();
+        this.G = false;
+        int childCount2 = getChildCount();
+        for (int i13 = 0; i13 < childCount2; i13++) {
+            View childAt2 = getChildAt(i13);
+            if (childAt2.getVisibility() != 8 && ((layoutParams = (LayoutParams) childAt2.getLayoutParams()) == null || !layoutParams.a)) {
+                childAt2.measure(View.MeasureSpec.makeMeasureSpec((int) (paddingLeft * layoutParams.c), 1073741824), this.F);
+            }
+        }
     }
 
     @Override // android.view.ViewGroup
@@ -1729,7 +1785,7 @@ public class ViewPager extends ViewGroup {
             z = K();
         }
         if (z) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
         return true;
     }
@@ -1887,11 +1943,11 @@ public class ViewPager extends ViewGroup {
         this.a0 = (int) (25.0f * f2);
         this.b0 = (int) (2.0f * f2);
         this.M = (int) (f2 * 16.0f);
-        ix2.q0(this, new g());
-        if (ix2.A(this) == 0) {
-            ix2.A0(this, 1);
+        ab3.j0(this, new g());
+        if (ab3.x(this) == 0) {
+            ab3.q0(this, 1);
         }
-        ix2.E0(this, new d());
+        ab3.t0(this, new d());
     }
 
     @Override // android.view.View
@@ -1983,7 +2039,7 @@ public class ViewPager extends ViewGroup {
         return true;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.LayoutParams {
         public boolean a;
         public int b;
@@ -2012,6 +2068,6 @@ public class ViewPager extends ViewGroup {
     }
 
     public void setPageMarginDrawable(int i2) {
-        setPageMarginDrawable(c70.e(getContext(), i2));
+        setPageMarginDrawable(i80.e(getContext(), i2));
     }
 }

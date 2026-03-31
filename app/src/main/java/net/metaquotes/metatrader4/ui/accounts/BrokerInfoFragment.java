@@ -9,15 +9,15 @@ import android.widget.Button;
 import android.widget.TextView;
 import android.widget.ViewFlipper;
 import androidx.lifecycle.f0;
-import defpackage.c81;
-import defpackage.yg;
-import defpackage.yp1;
-import defpackage.yz2;
+import defpackage.fd1;
+import defpackage.gh;
+import defpackage.td3;
+import defpackage.zx1;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.ui.accounts.BrokerInfoFragment;
 import net.metaquotes.metatrader4.ui.accounts.h;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class BrokerInfoFragment extends o {
     private ViewFlipper J0;
@@ -40,45 +40,45 @@ public class BrokerInfoFragment extends o {
     private TextView a1;
     private Button b1;
     private h c1;
-    yz2 d1;
+    td3 d1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class a {
         static final /* synthetic */ int[] a;
 
         static {
-            int[] iArr = new int[h.b.values().length];
+            int[] iArr = new int[h.c.values().length];
             a = iArr;
             try {
-                iArr[h.b.NOT_FOUND.ordinal()] = 1;
+                iArr[h.c.NOT_FOUND.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                a[h.b.LOADING.ordinal()] = 2;
+                a[h.c.LOADING.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                a[h.b.SUCCESS.ordinal()] = 3;
+                a[h.c.SUCCESS.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
             try {
-                a[h.b.ERROR.ordinal()] = 4;
+                a[h.c.ERROR.ordinal()] = 4;
             } catch (NoSuchFieldError unused4) {
             }
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void T2(View view) {
-        String D = this.c1.D();
-        if (TextUtils.isEmpty(D)) {
+    public /* synthetic */ void U2(View view) {
+        String w = this.c1.w();
+        if (TextUtils.isEmpty(w)) {
             return;
         }
-        this.d1.a(N(), D);
+        this.d1.a(N(), w);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void U2(boolean z) {
+    public void V2(boolean z) {
         Button button = this.b1;
         if (button != null) {
             button.setVisibility(z ? 0 : 8);
@@ -86,26 +86,21 @@ public class BrokerInfoFragment extends o {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void V2(String str) {
+    public void W2(String str) {
         this.W0.setVisibility(TextUtils.isEmpty(str) ? 8 : 0);
         this.X0.setText(str);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void W2(String str) {
+    public void X2(String str) {
         this.M0.setVisibility(TextUtils.isEmpty(str) ? 8 : 0);
         this.N0.setText(str);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void X2(String str) {
+    public void Y2(String str) {
         this.U0.setVisibility(TextUtils.isEmpty(str) ? 8 : 0);
         this.V0.setText(str);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public void Y2(String str) {
-        this.a1.setText(!TextUtils.isEmpty(str) ? c81.b(str) : o0(R.string.no));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -134,10 +129,26 @@ public class BrokerInfoFragment extends o {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void d3(h.b bVar) {
+        if (bVar == null || TextUtils.isEmpty(bVar.f()) || TextUtils.isEmpty(bVar.e())) {
+            this.a1.setText(o0(R.string.non_regulated));
+            return;
+        }
+        String b = fd1.b(bVar.e());
+        if (bVar.d()) {
+            this.a1.setText(p0(R.string.regulated_in, b));
+        } else if (bVar.c()) {
+            this.a1.setText(p0(R.string.authorized_in, b));
+        } else {
+            this.a1.setText(o0(R.string.non_regulated));
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void e3(h.c cVar) {
         if (this.J0 == null) {
             return;
         }
-        int i = a.a[bVar.ordinal()];
+        int i = a.a[cVar.ordinal()];
         if (i == 1) {
             this.J0.setDisplayedChild(2);
             return;
@@ -150,12 +161,12 @@ public class BrokerInfoFragment extends o {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void e3(String str) {
+    public void f3(String str) {
         this.S0.setVisibility(TextUtils.isEmpty(str) ? 8 : 0);
         this.T0.setText(str);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void O0(Bundle bundle) {
         super.O0(bundle);
         this.c1 = (h) new f0(this).b(h.class);
@@ -166,13 +177,14 @@ public class BrokerInfoFragment extends o {
         return layoutInflater.inflate(R.layout.fragment_broker_info, viewGroup, false);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.broker_info);
+        A2(R.string.broker_info);
+        D2();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         this.J0 = (ViewFlipper) view.findViewById(R.id.view_flipper);
@@ -196,78 +208,78 @@ public class BrokerInfoFragment extends o {
         this.a1 = (TextView) view.findViewById(R.id.regulation_value);
         Button button = (Button) view.findViewById(R.id.broker_report_button);
         this.b1 = button;
-        button.setOnClickListener(new View.OnClickListener() { // from class: lg
+        button.setOnClickListener(new View.OnClickListener() { // from class: tg
             @Override // android.view.View.OnClickListener
             public final void onClick(View view2) {
-                BrokerInfoFragment.this.T2(view2);
+                BrokerInfoFragment.this.U2(view2);
             }
         });
-        this.c1.L().j(t0(), new yp1() { // from class: qg
-            @Override // defpackage.yp1
+        this.c1.E().j(t0(), new zx1() { // from class: yg
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                BrokerInfoFragment.this.d3((h.b) obj);
+                BrokerInfoFragment.this.e3((h.c) obj);
             }
         });
-        this.c1.K().j(t0(), new yp1() { // from class: rg
-            @Override // defpackage.yp1
+        this.c1.C().j(t0(), new zx1() { // from class: zg
+            @Override // defpackage.zx1
             public final void d(Object obj) {
                 BrokerInfoFragment.this.c3((String) obj);
             }
         });
-        this.c1.E().j(t0(), new yp1() { // from class: sg
-            @Override // defpackage.yp1
-            public final void d(Object obj) {
-                BrokerInfoFragment.this.W2((String) obj);
-            }
-        });
-        this.c1.J().j(t0(), new yp1() { // from class: tg
-            @Override // defpackage.yp1
-            public final void d(Object obj) {
-                BrokerInfoFragment.this.b3((String) obj);
-            }
-        });
-        this.c1.H().j(t0(), new yp1() { // from class: ug
-            @Override // defpackage.yp1
-            public final void d(Object obj) {
-                BrokerInfoFragment.this.Z2((String) obj);
-            }
-        });
-        this.c1.M().j(t0(), new yp1() { // from class: vg
-            @Override // defpackage.yp1
-            public final void d(Object obj) {
-                BrokerInfoFragment.this.e3((String) obj);
-            }
-        });
-        this.c1.F().j(t0(), new yp1() { // from class: wg
-            @Override // defpackage.yp1
+        this.c1.x().j(t0(), new zx1() { // from class: ah
+            @Override // defpackage.zx1
             public final void d(Object obj) {
                 BrokerInfoFragment.this.X2((String) obj);
             }
         });
-        this.c1.C().j(t0(), new yp1() { // from class: mg
-            @Override // defpackage.yp1
+        this.c1.B().j(t0(), new zx1() { // from class: bh
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                BrokerInfoFragment.this.V2((String) obj);
+                BrokerInfoFragment.this.b3((String) obj);
             }
         });
-        this.c1.I().j(t0(), new yp1() { // from class: ng
-            @Override // defpackage.yp1
+        this.c1.z().j(t0(), new zx1() { // from class: ch
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                BrokerInfoFragment.this.a3((String) obj);
+                BrokerInfoFragment.this.Z2((String) obj);
             }
         });
-        this.c1.G().j(t0(), new yp1() { // from class: og
-            @Override // defpackage.yp1
+        this.c1.F().j(t0(), new zx1() { // from class: dh
+            @Override // defpackage.zx1
+            public final void d(Object obj) {
+                BrokerInfoFragment.this.f3((String) obj);
+            }
+        });
+        this.c1.y().j(t0(), new zx1() { // from class: eh
+            @Override // defpackage.zx1
             public final void d(Object obj) {
                 BrokerInfoFragment.this.Y2((String) obj);
             }
         });
-        this.c1.N().j(t0(), new yp1() { // from class: pg
-            @Override // defpackage.yp1
+        this.c1.v().j(t0(), new zx1() { // from class: ug
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                BrokerInfoFragment.this.U2(((Boolean) obj).booleanValue());
+                BrokerInfoFragment.this.W2((String) obj);
             }
         });
-        this.c1.P(new yg(L()).k());
+        this.c1.A().j(t0(), new zx1() { // from class: vg
+            @Override // defpackage.zx1
+            public final void d(Object obj) {
+                BrokerInfoFragment.this.a3((String) obj);
+            }
+        });
+        this.c1.D().j(t0(), new zx1() { // from class: wg
+            @Override // defpackage.zx1
+            public final void d(Object obj) {
+                BrokerInfoFragment.this.d3((h.b) obj);
+            }
+        });
+        this.c1.G().j(t0(), new zx1() { // from class: xg
+            @Override // defpackage.zx1
+            public final void d(Object obj) {
+                BrokerInfoFragment.this.V2(((Boolean) obj).booleanValue());
+            }
+        });
+        this.c1.I(new gh(L()).k());
     }
 }

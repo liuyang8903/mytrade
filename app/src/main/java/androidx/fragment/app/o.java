@@ -12,12 +12,12 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.fragment.app.y;
 import androidx.lifecycle.i;
-import defpackage.gy2;
-import defpackage.ix2;
-import defpackage.j12;
-import defpackage.tq0;
+import defpackage.ab3;
+import defpackage.ru0;
+import defpackage.ta2;
+import defpackage.yb3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class o {
     private final l a;
@@ -26,7 +26,7 @@ class o {
     private boolean d = false;
     private int e = -1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class b {
         static final /* synthetic */ int[] a;
 
@@ -85,7 +85,7 @@ class o {
         Fragment b0 = this.c.b0();
         if (k0 != null && !k0.equals(b0)) {
             Fragment fragment = this.c;
-            tq0.j(fragment, k0, fragment.K);
+            ru0.j(fragment, k0, fragment.K);
         }
         int j = this.b.j(this.c);
         Fragment fragment2 = this.c;
@@ -225,7 +225,7 @@ class o {
                         throw new IllegalArgumentException("No view found for id 0x" + Integer.toHexString(this.c.K) + " (" + str + ") for fragment " + this.c);
                     }
                 } else if (!(viewGroup instanceof FragmentContainerView)) {
-                    tq0.i(this.c, viewGroup);
+                    ru0.i(this.c, viewGroup);
                 }
             }
         }
@@ -238,7 +238,7 @@ class o {
             }
             this.c.U.setSaveFromParentEnabled(false);
             Fragment fragment4 = this.c;
-            fragment4.U.setTag(j12.a, fragment4);
+            fragment4.U.setTag(ta2.a, fragment4);
             if (viewGroup != null) {
                 b();
             }
@@ -246,8 +246,8 @@ class o {
             if (fragment5.M) {
                 fragment5.U.setVisibility(8);
             }
-            if (ix2.U(this.c.U)) {
-                ix2.n0(this.c.U);
+            if (ab3.O(this.c.U)) {
+                ab3.g0(this.c.U);
             } else {
                 View view = this.c.U;
                 view.addOnAttachStateChangeListener(new a(view));
@@ -287,7 +287,7 @@ class o {
                 this.b.B(fragment2.r, null);
             }
         }
-        if (!z2 && !this.b.p().z(this.c)) {
+        if (!z2 && !this.b.p().s(this.c)) {
             String str = this.c.u;
             if (str != null && (f = this.b.f(str)) != null && f.O) {
                 this.c.t = f;
@@ -296,13 +296,13 @@ class o {
             return;
         }
         j jVar = this.c.G;
-        if (jVar instanceof gy2) {
-            z = this.b.p().w();
+        if (jVar instanceof yb3) {
+            z = this.b.p().p();
         } else if (jVar.h() instanceof Activity) {
             z = true ^ ((Activity) jVar.h()).isChangingConfigurations();
         }
         if ((z2 && !this.c.z) || z) {
-            this.b.p().o(this.c, false);
+            this.b.p().h(this.c, false);
         }
         this.c.w1();
         this.a.d(this.c, false);
@@ -354,7 +354,7 @@ class o {
         fragment.G = null;
         fragment.I = null;
         fragment.F = null;
-        if ((!fragment.y || fragment.B0()) && !this.b.p().z(this.c)) {
+        if ((!fragment.y || fragment.B0()) && !this.b.p().s(this.c)) {
             return;
         }
         if (FragmentManager.J0(3)) {
@@ -377,7 +377,7 @@ class o {
             if (view != null) {
                 view.setSaveFromParentEnabled(false);
                 Fragment fragment3 = this.c;
-                fragment3.U.setTag(j12.a, fragment3);
+                fragment3.U.setTag(ta2.a, fragment3);
                 Fragment fragment4 = this.c;
                 if (fragment4.M) {
                     fragment4.U.setVisibility(8);
@@ -418,7 +418,7 @@ class o {
                         if (FragmentManager.J0(3)) {
                             Log.d("FragmentManager", "Cleaning up state of never attached fragment: " + this.c);
                         }
-                        this.b.p().o(this.c, true);
+                        this.b.p().h(this.c, true);
                         this.b.s(this);
                         if (FragmentManager.J0(3)) {
                             Log.d("FragmentManager", "initState called for fragment: " + this.c);
@@ -510,7 +510,7 @@ class o {
                             break;
                         case 4:
                             if (fragment.U != null && (viewGroup3 = fragment.T) != null) {
-                                y.r(viewGroup3, fragment.c0()).f(y.c.b.c(this.c.U.getVisibility()), this);
+                                y.r(viewGroup3, fragment.c0()).f(y.c.b.f(this.c.U.getVisibility()), this);
                             }
                             this.c.m = 4;
                             break;
@@ -703,7 +703,7 @@ class o {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnAttachStateChangeListener {
         final /* synthetic */ View m;
 
@@ -714,7 +714,7 @@ class o {
         @Override // android.view.View.OnAttachStateChangeListener
         public void onViewAttachedToWindow(View view) {
             this.m.removeOnAttachStateChangeListener(this);
-            ix2.n0(this.m);
+            ab3.g0(this.m);
         }
 
         @Override // android.view.View.OnAttachStateChangeListener

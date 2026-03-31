@@ -1,57 +1,111 @@
 package defpackage;
 
-import android.view.View;
-import androidx.transition.y;
+import android.app.Activity;
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.os.Bundle;
+import android.util.Log;
+import java.util.ArrayList;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class oz2 extends ur2 {
-    private static final String[] a = {"android:visibilityPropagation:visibility", "android:visibilityPropagation:center"};
+public final class oz2 implements Iterable {
+    private final ArrayList m = new ArrayList();
+    private final Context n;
 
-    private static int d(y yVar, int i) {
-        int[] iArr;
-        if (yVar == null || (iArr = (int[]) yVar.a.get("android:visibilityPropagation:center")) == null) {
-            return -1;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface a {
+        Intent q();
+    }
+
+    private oz2(Context context) {
+        this.n = context;
+    }
+
+    public static oz2 i(Context context) {
+        return new oz2(context);
+    }
+
+    public oz2 a(Intent intent) {
+        this.m.add(intent);
+        return this;
+    }
+
+    public oz2 d(Intent intent) {
+        ComponentName component = intent.getComponent();
+        if (component == null) {
+            component = intent.resolveActivity(this.n.getPackageManager());
         }
-        return iArr[i];
-    }
-
-    @Override // defpackage.ur2
-    public void a(y yVar) {
-        View view = yVar.b;
-        Integer num = (Integer) yVar.a.get("android:visibility:visibility");
-        if (num == null) {
-            num = Integer.valueOf(view.getVisibility());
+        if (component != null) {
+            h(component);
         }
-        yVar.a.put("android:visibilityPropagation:visibility", num);
-        int[] iArr = {r4, 0};
-        view.getLocationOnScreen(iArr);
-        int round = iArr[0] + Math.round(view.getTranslationX());
-        iArr[0] = round + (view.getWidth() / 2);
-        int round2 = iArr[1] + Math.round(view.getTranslationY());
-        iArr[1] = round2;
-        iArr[1] = round2 + (view.getHeight() / 2);
-        yVar.a.put("android:visibilityPropagation:center", iArr);
+        a(intent);
+        return this;
     }
 
-    @Override // defpackage.ur2
-    public String[] b() {
-        return a;
-    }
-
-    public int e(y yVar) {
-        Integer num;
-        if (yVar == null || (num = (Integer) yVar.a.get("android:visibilityPropagation:visibility")) == null) {
-            return 8;
+    /* JADX WARN: Multi-variable type inference failed */
+    public oz2 f(Activity activity) {
+        Intent q = activity instanceof a ? ((a) activity).q() : null;
+        if (q == null) {
+            q = yr1.a(activity);
         }
-        return num.intValue();
+        if (q != null) {
+            ComponentName component = q.getComponent();
+            if (component == null) {
+                component = q.resolveActivity(this.n.getPackageManager());
+            }
+            h(component);
+            a(q);
+        }
+        return this;
     }
 
-    public int f(y yVar) {
-        return d(yVar, 0);
+    public oz2 h(ComponentName componentName) {
+        int size = this.m.size();
+        try {
+            Intent b = yr1.b(this.n, componentName);
+            while (b != null) {
+                this.m.add(size, b);
+                b = yr1.b(this.n, b.getComponent());
+            }
+            return this;
+        } catch (PackageManager.NameNotFoundException e) {
+            Log.e("TaskStackBuilder", "Bad ComponentName while traversing activity parent metadata");
+            throw new IllegalArgumentException(e);
+        }
     }
 
-    public int g(y yVar) {
-        return d(yVar, 1);
+    @Override // java.lang.Iterable
+    public Iterator iterator() {
+        return this.m.iterator();
+    }
+
+    public Intent k(int i) {
+        return (Intent) this.m.get(i);
+    }
+
+    public int m() {
+        return this.m.size();
+    }
+
+    public void n() {
+        o(null);
+    }
+
+    public void o(Bundle bundle) {
+        if (this.m.isEmpty()) {
+            throw new IllegalStateException("No intents added to TaskStackBuilder; cannot startActivities");
+        }
+        Intent[] intentArr = (Intent[]) this.m.toArray(new Intent[0]);
+        intentArr[0] = new Intent(intentArr[0]).addFlags(268484608);
+        if (i80.k(this.n, intentArr, bundle)) {
+            return;
+        }
+        Intent intent = new Intent(intentArr[intentArr.length - 1]);
+        intent.addFlags(268435456);
+        this.n.startActivity(intent);
     }
 }

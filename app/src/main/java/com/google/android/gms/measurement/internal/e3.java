@@ -1,32 +1,32 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.Bundle;
-import defpackage.kj3;
-import defpackage.kw1;
-import defpackage.sm3;
-import defpackage.um3;
-import defpackage.wm3;
+import defpackage.a34;
+import defpackage.oz3;
+import defpackage.w24;
+import defpackage.x42;
+import defpackage.y24;
 import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class e3 {
     protected static final AtomicReference b = new AtomicReference();
     protected static final AtomicReference c = new AtomicReference();
     protected static final AtomicReference d = new AtomicReference();
-    private final kj3 a;
+    private final oz3 a;
 
-    public e3(kj3 kj3Var) {
-        this.a = kj3Var;
+    public e3(oz3 oz3Var) {
+        this.a = oz3Var;
     }
 
     private static final String g(String str, String[] strArr, String[] strArr2, AtomicReference atomicReference) {
         String str2;
-        kw1.l(strArr);
-        kw1.l(strArr2);
-        kw1.l(atomicReference);
-        kw1.a(strArr.length == strArr2.length);
+        x42.l(strArr);
+        x42.l(strArr2);
+        x42.l(atomicReference);
+        x42.a(strArr.length == strArr2.length);
         for (int i = 0; i < strArr.length; i++) {
             Object obj = strArr[i];
             if (str == obj || str.equals(obj)) {
@@ -104,7 +104,7 @@ public final class e3 {
         sb.append(d(zzawVar.m));
         sb.append(",params=");
         zzau zzauVar = zzawVar.n;
-        sb.append(zzauVar == null ? null : !this.a.a() ? zzauVar.toString() : b(zzauVar.g0()));
+        sb.append(zzauVar == null ? null : !this.a.a() ? zzauVar.toString() : b(zzauVar.o0()));
         return sb.toString();
     }
 
@@ -112,14 +112,14 @@ public final class e3 {
         if (str == null) {
             return null;
         }
-        return !this.a.a() ? str : g(str, sm3.c, sm3.a, b);
+        return !this.a.a() ? str : g(str, w24.c, w24.a, b);
     }
 
     protected final String e(String str) {
         if (str == null) {
             return null;
         }
-        return !this.a.a() ? str : g(str, um3.b, um3.a, c);
+        return !this.a.a() ? str : g(str, y24.b, y24.a, c);
     }
 
     protected final String f(String str) {
@@ -130,7 +130,7 @@ public final class e3 {
             return str;
         }
         if (!str.startsWith("_exp_")) {
-            return g(str, wm3.b, wm3.a, d);
+            return g(str, a34.b, a34.a, d);
         }
         return "experiment_id(" + str + ")";
     }

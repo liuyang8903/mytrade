@@ -1,15 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class c73 {
-    public final d83 a;
-    public final int b;
-    public final ot0 c;
+public abstract class c73 implements Comparable {
+    public static final a m = new a(null);
 
-    public c73(d83 d83Var, int i, ot0 ot0Var) {
-        this.a = d83Var;
-        this.b = i;
-        this.c = ot0Var;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
     }
 }

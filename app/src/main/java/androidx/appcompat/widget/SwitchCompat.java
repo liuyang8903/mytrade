@@ -29,17 +29,17 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.CompoundButton;
 import androidx.emoji2.text.e;
 import defpackage.a7;
-import defpackage.d02;
-import defpackage.i4;
-import defpackage.ix2;
-import defpackage.lf0;
-import defpackage.so2;
-import defpackage.v22;
-import defpackage.y12;
+import defpackage.ab3;
+import defpackage.c4;
+import defpackage.fc2;
+import defpackage.ib2;
+import defpackage.n92;
+import defpackage.rh0;
+import defpackage.v03;
 import java.lang.ref.Reference;
 import java.lang.ref.WeakReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SwitchCompat extends CompoundButton {
     private static final Property h0 = new a(Float.class, "thumbPos");
@@ -89,7 +89,7 @@ public class SwitchCompat extends CompoundButton {
     private int y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends Property {
         a(Class cls, String str) {
             super(cls, str);
@@ -108,7 +108,7 @@ public class SwitchCompat extends CompoundButton {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b extends e.f {
         private final Reference a;
 
@@ -134,7 +134,7 @@ public class SwitchCompat extends CompoundButton {
     }
 
     public SwitchCompat(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.K);
+        this(context, attributeSet, n92.L);
     }
 
     private void a(boolean z) {
@@ -149,13 +149,13 @@ public class SwitchCompat extends CompoundButton {
         Drawable drawable = this.m;
         if (drawable != null) {
             if (this.p || this.q) {
-                Drawable mutate = lf0.r(drawable).mutate();
+                Drawable mutate = rh0.r(drawable).mutate();
                 this.m = mutate;
                 if (this.p) {
-                    lf0.o(mutate, this.n);
+                    rh0.o(mutate, this.n);
                 }
                 if (this.q) {
-                    lf0.p(this.m, this.o);
+                    rh0.p(this.m, this.o);
                 }
                 if (this.m.isStateful()) {
                     this.m.setState(getDrawableState());
@@ -168,13 +168,13 @@ public class SwitchCompat extends CompoundButton {
         Drawable drawable = this.r;
         if (drawable != null) {
             if (this.u || this.v) {
-                Drawable mutate = lf0.r(drawable).mutate();
+                Drawable mutate = rh0.r(drawable).mutate();
                 this.r = mutate;
                 if (this.u) {
-                    lf0.o(mutate, this.s);
+                    rh0.o(mutate, this.s);
                 }
                 if (this.v) {
-                    lf0.p(this.r, this.t);
+                    rh0.p(this.r, this.t);
                 }
                 if (this.r.isStateful()) {
                     this.r.setState(getDrawableState());
@@ -256,9 +256,9 @@ public class SwitchCompat extends CompoundButton {
         if (Build.VERSION.SDK_INT >= 30) {
             CharSequence charSequence = this.C;
             if (charSequence == null) {
-                charSequence = getResources().getString(y12.c);
+                charSequence = getResources().getString(ib2.c);
             }
-            ix2.J0(this, charSequence);
+            ab3.x0(this, charSequence);
         }
     }
 
@@ -266,9 +266,9 @@ public class SwitchCompat extends CompoundButton {
         if (Build.VERSION.SDK_INT >= 30) {
             CharSequence charSequence = this.A;
             if (charSequence == null) {
-                charSequence = getResources().getString(y12.d);
+                charSequence = getResources().getString(ib2.d);
             }
-            ix2.J0(this, charSequence);
+            ab3.x0(this, charSequence);
         }
     }
 
@@ -379,7 +379,7 @@ public class SwitchCompat extends CompoundButton {
             this.m.setBounds(i15, i4, i16, i6);
             Drawable background = getBackground();
             if (background != null) {
-                lf0.l(background, i15, i4, i16, i6);
+                rh0.l(background, i15, i4, i16, i6);
             }
         }
         super.draw(canvas);
@@ -390,11 +390,11 @@ public class SwitchCompat extends CompoundButton {
         super.drawableHotspotChanged(f, f2);
         Drawable drawable = this.m;
         if (drawable != null) {
-            lf0.k(drawable, f, f2);
+            rh0.k(drawable, f, f2);
         }
         Drawable drawable2 = this.r;
         if (drawable2 != null) {
-            lf0.k(drawable2, f, f2);
+            rh0.k(drawable2, f, f2);
         }
     }
 
@@ -433,7 +433,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return so2.t(super.getCustomSelectionActionModeCallback());
+        return v03.q(super.getCustomSelectionActionModeCallback());
     }
 
     public boolean getShowText() {
@@ -518,14 +518,14 @@ public class SwitchCompat extends CompoundButton {
     }
 
     public void m(Context context, int i) {
-        e0 t = e0.t(context, i, v22.c3);
-        ColorStateList c = t.c(v22.g3);
+        e0 t = e0.t(context, i, fc2.c3);
+        ColorStateList c = t.c(fc2.g3);
         if (c != null) {
             this.V = c;
         } else {
             this.V = getTextColors();
         }
-        int f = t.f(v22.d3, 0);
+        int f = t.f(fc2.d3, 0);
         if (f != 0) {
             float f2 = f;
             if (f2 != this.U.getTextSize()) {
@@ -533,9 +533,9 @@ public class SwitchCompat extends CompoundButton {
                 requestLayout();
             }
         }
-        o(t.k(v22.e3, -1), t.k(v22.f3, -1));
-        if (t.a(v22.n3, false)) {
-            this.b0 = new i4(getContext());
+        o(t.k(fc2.e3, -1), t.k(fc2.f3, -1));
+        if (t.a(fc2.r3, false)) {
+            this.b0 = new c4(getContext());
         } else {
             this.b0 = null;
         }
@@ -778,18 +778,18 @@ public class SwitchCompat extends CompoundButton {
             r0.addMovement(r7)
             int r0 = r7.getActionMasked()
             r1 = 1
-            if (r0 == 0) goto L9f
+            if (r0 == 0) goto L9d
             r2 = 2
-            if (r0 == r1) goto L8b
+            if (r0 == r1) goto L89
             if (r0 == r2) goto L16
             r3 = 3
-            if (r0 == r3) goto L8b
-            goto Lb9
+            if (r0 == r3) goto L89
+            goto Lb7
         L16:
             int r0 = r6.F
-            if (r0 == r1) goto L57
+            if (r0 == r1) goto L55
             if (r0 == r2) goto L1e
-            goto Lb9
+            goto Lb7
         L1e:
             float r7 = r7.getX()
             int r0 = r6.getThumbScrollRange()
@@ -800,31 +800,31 @@ public class SwitchCompat extends CompoundButton {
             if (r0 == 0) goto L32
             float r0 = (float) r0
             float r2 = r2 / r0
-            goto L3d
+            goto L3b
         L32:
             int r0 = (r2 > r4 ? 1 : (r2 == r4 ? 0 : -1))
-            if (r0 <= 0) goto L39
-            r2 = 1065353216(0x3f800000, float:1.0)
-            goto L3d
-        L39:
+            if (r0 <= 0) goto L38
+            r2 = r3
+            goto L3b
+        L38:
             r0 = -1082130432(0xffffffffbf800000, float:-1.0)
-            r2 = -1082130432(0xffffffffbf800000, float:-1.0)
-        L3d:
+            r2 = r0
+        L3b:
             boolean r0 = androidx.appcompat.widget.h0.b(r6)
-            if (r0 == 0) goto L44
+            if (r0 == 0) goto L42
             float r2 = -r2
-        L44:
+        L42:
             float r0 = r6.L
             float r0 = r0 + r2
             float r0 = f(r0, r4, r3)
             float r2 = r6.L
             int r2 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
-            if (r2 == 0) goto L56
+            if (r2 == 0) goto L54
             r6.H = r7
             r6.setThumbPosition(r0)
-        L56:
+        L54:
             return r1
-        L57:
+        L55:
             float r0 = r7.getX()
             float r3 = r7.getY()
             float r4 = r6.H
@@ -833,44 +833,44 @@ public class SwitchCompat extends CompoundButton {
             int r5 = r6.G
             float r5 = (float) r5
             int r4 = (r4 > r5 ? 1 : (r4 == r5 ? 0 : -1))
-            if (r4 > 0) goto L7d
+            if (r4 > 0) goto L7b
             float r4 = r6.I
             float r4 = r3 - r4
             float r4 = java.lang.Math.abs(r4)
             int r5 = r6.G
             float r5 = (float) r5
             int r4 = (r4 > r5 ? 1 : (r4 == r5 ? 0 : -1))
-            if (r4 <= 0) goto Lb9
-        L7d:
+            if (r4 <= 0) goto Lb7
+        L7b:
             r6.F = r2
             android.view.ViewParent r7 = r6.getParent()
             r7.requestDisallowInterceptTouchEvent(r1)
             r6.H = r0
             r6.I = r3
             return r1
-        L8b:
+        L89:
             int r0 = r6.F
-            if (r0 != r2) goto L96
+            if (r0 != r2) goto L94
             r6.q(r7)
             super.onTouchEvent(r7)
             return r1
-        L96:
+        L94:
             r0 = 0
             r6.F = r0
             android.view.VelocityTracker r0 = r6.J
             r0.clear()
-            goto Lb9
-        L9f:
+            goto Lb7
+        L9d:
             float r0 = r7.getX()
             float r2 = r7.getY()
             boolean r3 = r6.isEnabled()
-            if (r3 == 0) goto Lb9
+            if (r3 == 0) goto Lb7
             boolean r3 = r6.h(r0, r2)
-            if (r3 == 0) goto Lb9
+            if (r3 == 0) goto Lb7
             r6.F = r1
             r6.H = r0
             r6.I = r2
-        Lb9:
+        Lb7:
             boolean r7 = super.onTouchEvent(r7)
             return r7
         */
@@ -902,7 +902,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(so2.u(this, callback));
+        super.setCustomSelectionActionModeCallback(v03.r(this, callback));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -1066,32 +1066,32 @@ public class SwitchCompat extends CompoundButton {
         TextPaint textPaint = new TextPaint(1);
         this.U = textPaint;
         textPaint.density = getResources().getDisplayMetrics().density;
-        int[] iArr = v22.N2;
+        int[] iArr = fc2.N2;
         e0 v = e0.v(context, attributeSet, iArr, i, 0);
-        ix2.o0(this, context, iArr, attributeSet, v.r(), i, 0);
-        Drawable g = v.g(v22.Q2);
+        ab3.h0(this, context, iArr, attributeSet, v.r(), i, 0);
+        Drawable g = v.g(fc2.Q2);
         this.m = g;
         if (g != null) {
             g.setCallback(this);
         }
-        Drawable g2 = v.g(v22.Z2);
+        Drawable g2 = v.g(fc2.Z2);
         this.r = g2;
         if (g2 != null) {
             g2.setCallback(this);
         }
-        setTextOnInternal(v.p(v22.O2));
-        setTextOffInternal(v.p(v22.P2));
-        this.E = v.a(v22.R2, true);
-        this.w = v.f(v22.W2, 0);
-        this.x = v.f(v22.T2, 0);
-        this.y = v.f(v22.U2, 0);
-        this.z = v.a(v22.S2, false);
-        ColorStateList c = v.c(v22.X2);
+        setTextOnInternal(v.p(fc2.O2));
+        setTextOffInternal(v.p(fc2.P2));
+        this.E = v.a(fc2.R2, true);
+        this.w = v.f(fc2.W2, 0);
+        this.x = v.f(fc2.T2, 0);
+        this.y = v.f(fc2.U2, 0);
+        this.z = v.a(fc2.S2, false);
+        ColorStateList c = v.c(fc2.X2);
         if (c != null) {
             this.n = c;
             this.p = true;
         }
-        PorterDuff.Mode e = r.e(v.k(v22.Y2, -1), null);
+        PorterDuff.Mode e = r.e(v.k(fc2.Y2, -1), null);
         if (this.o != e) {
             this.o = e;
             this.q = true;
@@ -1099,12 +1099,12 @@ public class SwitchCompat extends CompoundButton {
         if (this.p || this.q) {
             b();
         }
-        ColorStateList c2 = v.c(v22.a3);
+        ColorStateList c2 = v.c(fc2.a3);
         if (c2 != null) {
             this.s = c2;
             this.u = true;
         }
-        PorterDuff.Mode e2 = r.e(v.k(v22.b3, -1), null);
+        PorterDuff.Mode e2 = r.e(v.k(fc2.b3, -1), null);
         if (this.t != e2) {
             this.t = e2;
             this.v = true;
@@ -1112,7 +1112,7 @@ public class SwitchCompat extends CompoundButton {
         if (this.u || this.v) {
             c();
         }
-        int n = v.n(v22.V2, 0);
+        int n = v.n(fc2.V2, 0);
         if (n != 0) {
             m(context, n);
         }

@@ -3,22 +3,22 @@ package androidx.lifecycle;
 import android.app.Service;
 import android.content.Intent;
 import android.os.IBinder;
-import defpackage.p61;
-import defpackage.v11;
+import defpackage.k61;
+import defpackage.ob1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class LifecycleService extends Service implements p61 {
+public class LifecycleService extends Service implements ob1 {
     private final c0 m = new c0(this);
 
-    @Override // defpackage.p61
-    public i E() {
+    @Override // defpackage.ob1
+    public i G() {
         return this.m.a();
     }
 
     @Override // android.app.Service
     public IBinder onBind(Intent intent) {
-        v11.e(intent, "intent");
+        k61.e(intent, "intent");
         this.m.b();
         return null;
     }

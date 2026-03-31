@@ -1,18 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import com.google.android.gms.common.internal.MethodInvocation;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class fn3 {
-    private static final xi3 a;
-    private static volatile xi3 b;
+final class fn3 {
+    final MethodInvocation a;
+    final int b;
+    final long c;
+    final int d;
 
-    static {
-        sl3 sl3Var = new sl3(null);
-        a = sl3Var;
-        b = sl3Var;
-    }
-
-    public static xi3 a() {
-        return b;
+    fn3(MethodInvocation methodInvocation, int i, long j, int i2) {
+        this.a = methodInvocation;
+        this.b = i;
+        this.c = j;
+        this.d = i2;
     }
 }

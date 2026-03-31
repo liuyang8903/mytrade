@@ -5,70 +5,98 @@ import android.content.Context;
 import android.content.ContextWrapper;
 import android.os.Bundle;
 import android.view.LayoutInflater;
-import defpackage.ac;
-import defpackage.mw1;
-import defpackage.xp0;
-import defpackage.xs0;
-import defpackage.xu2;
-import defpackage.zp0;
+import androidx.lifecycle.f0;
+import defpackage.cc;
+import defpackage.l83;
+import defpackage.sd0;
+import defpackage.vt0;
+import defpackage.xt0;
+import defpackage.z42;
+import defpackage.zw0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class g1 extends p {
-    private ContextWrapper M0;
-    private boolean N0;
-    private boolean O0;
+abstract class g1 extends androidx.fragment.app.f implements zw0 {
+    private ContextWrapper F0;
+    private volatile vt0 H0;
+    private boolean G0 = false;
+    private final Object I0 = new Object();
+    private boolean J0 = false;
 
-    g1(int i) {
-        super(i);
-        this.N0 = false;
-        this.O0 = false;
+    g1() {
     }
 
-    private void m2() {
-        if (this.M0 == null) {
-            this.M0 = xp0.b(super.N(), this);
-            this.N0 = zp0.a(super.N());
+    private void D2() {
+        if (this.F0 == null) {
+            this.F0 = vt0.b(super.N(), this);
+            this.G0 = xt0.a(super.N());
         }
     }
 
-    @Override // net.metaquotes.channels.h1, androidx.fragment.app.Fragment
-    public void K0(Activity activity) {
-        super.K0(activity);
-        ContextWrapper contextWrapper = this.M0;
-        mw1.d(contextWrapper == null || xp0.d(contextWrapper) == activity, "onAttach called multiple times with different Context! Hilt Fragments should not be retained.", new Object[0]);
-        m2();
-        n2();
-    }
-
-    @Override // net.metaquotes.channels.h1, androidx.fragment.app.Fragment
-    public void L0(Context context) {
-        super.L0(context);
-        m2();
-        n2();
-    }
-
-    @Override // net.metaquotes.channels.h1, androidx.fragment.app.Fragment
-    public Context N() {
-        if (super.N() == null && !this.N0) {
-            return null;
+    public final vt0 B2() {
+        if (this.H0 == null) {
+            synchronized (this.I0) {
+                try {
+                    if (this.H0 == null) {
+                        this.H0 = C2();
+                    }
+                } finally {
+                }
+            }
         }
-        m2();
-        return this.M0;
+        return this.H0;
     }
 
-    @Override // net.metaquotes.channels.h1, androidx.fragment.app.Fragment
-    public LayoutInflater X0(Bundle bundle) {
-        LayoutInflater X0 = super.X0(bundle);
-        return X0.cloneInContext(xp0.c(X0, this));
+    protected vt0 C2() {
+        return new vt0(this);
     }
 
-    @Override // net.metaquotes.channels.h1
-    protected void n2() {
-        if (this.O0) {
+    protected void E2() {
+        if (this.J0) {
             return;
         }
-        this.O0 = true;
-        ((ac) ((xs0) xu2.a(this)).e()).r((l) xu2.a(this));
+        this.J0 = true;
+        ((cc) e()).p((i) l83.a(this));
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public void K0(Activity activity) {
+        super.K0(activity);
+        ContextWrapper contextWrapper = this.F0;
+        z42.d(contextWrapper == null || vt0.d(contextWrapper) == activity, "onAttach called multiple times with different Context! Hilt Fragments should not be retained.", new Object[0]);
+        D2();
+        E2();
+    }
+
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public void L0(Context context) {
+        super.L0(context);
+        D2();
+        E2();
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public Context N() {
+        if (super.N() == null && !this.G0) {
+            return null;
+        }
+        D2();
+        return this.F0;
+    }
+
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public LayoutInflater X0(Bundle bundle) {
+        LayoutInflater X0 = super.X0(bundle);
+        return X0.cloneInContext(vt0.c(X0, this));
+    }
+
+    @Override // defpackage.yw0
+    public final Object e() {
+        return B2().e();
+    }
+
+    @Override // androidx.fragment.app.Fragment, androidx.lifecycle.g
+    public f0.c i() {
+        return sd0.b(this, super.i());
     }
 }

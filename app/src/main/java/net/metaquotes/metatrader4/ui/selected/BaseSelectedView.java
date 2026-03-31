@@ -8,13 +8,13 @@ import android.graphics.Path;
 import android.text.TextPaint;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.of1;
-import defpackage.ro0;
+import defpackage.ml1;
+import defpackage.ms0;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.SelectedInfo;
 import net.metaquotes.metatrader4.types.SelectedRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class BaseSelectedView extends View {
     protected static float A = 0.0f;
@@ -63,9 +63,9 @@ public abstract class BaseSelectedView extends View {
         if (resources == null) {
             return;
         }
-        z = of1.b(16.0f);
-        y = of1.b(8.0f);
-        A = of1.b(110.0f);
+        z = ml1.b(16.0f);
+        y = ml1.b(8.0f);
+        A = ml1.b(110.0f);
         Paint paint = v;
         paint.setAntiAlias(true);
         p = resources.getColor(R.color.market_watch_normal);
@@ -73,8 +73,8 @@ public abstract class BaseSelectedView extends View {
         r = resources.getColor(R.color.market_watch);
         t = resources.getColor(R.color.trade_symbol);
         s = p;
-        paint.setTypeface(ro0.a(2, getContext()));
-        int b = (int) of1.b(16.0f);
+        paint.setTypeface(ms0.a(2, getContext()));
+        int b = (int) ml1.b(16.0f);
         Path path = x;
         path.moveTo(0.0f, 0.0f);
         float f = b;

@@ -4,14 +4,14 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.common.server.response.FastJsonResponse;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.x42;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zan extends AbstractSafeParcelable {
     public static final Parcelable.Creator<zan> CREATOR = new c();
@@ -27,7 +27,7 @@ public final class zan extends AbstractSafeParcelable {
             zal zalVar = (zal) arrayList.get(i2);
             String str2 = zalVar.n;
             HashMap hashMap2 = new HashMap();
-            int size2 = ((ArrayList) kw1.l(zalVar.o)).size();
+            int size2 = ((ArrayList) x42.l(zalVar.o)).size();
             for (int i3 = 0; i3 < size2; i3++) {
                 zam zamVar = (zam) zalVar.o.get(i3);
                 hashMap2.put(zamVar.n, zamVar.o);
@@ -35,25 +35,25 @@ public final class zan extends AbstractSafeParcelable {
             hashMap.put(str2, hashMap2);
         }
         this.n = hashMap;
-        this.o = (String) kw1.l(str);
-        g0();
+        this.o = (String) x42.l(str);
+        o0();
     }
 
-    public final String c0() {
+    public final String m0() {
         return this.o;
     }
 
-    public final Map d0(String str) {
+    public final Map n0(String str) {
         return (Map) this.n.get(str);
     }
 
-    public final void g0() {
+    public final void o0() {
         Iterator it = this.n.keySet().iterator();
         while (it.hasNext()) {
             Map map = (Map) this.n.get((String) it.next());
             Iterator it2 = map.keySet().iterator();
             while (it2.hasNext()) {
-                ((FastJsonResponse.Field) map.get((String) it2.next())).q0(this);
+                ((FastJsonResponse.Field) map.get((String) it2.next())).y0(this);
             }
         }
     }
@@ -76,14 +76,14 @@ public final class zan extends AbstractSafeParcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, this.m);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, this.m);
         ArrayList arrayList = new ArrayList();
         for (String str : this.n.keySet()) {
             arrayList.add(new zal(str, (Map) this.n.get(str)));
         }
-        z72.x(parcel, 2, arrayList, false);
-        z72.t(parcel, 3, this.o, false);
-        z72.b(parcel, a);
+        pi2.x(parcel, 2, arrayList, false);
+        pi2.t(parcel, 3, this.o, false);
+        pi2.b(parcel, a);
     }
 }

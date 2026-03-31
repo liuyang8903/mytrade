@@ -6,18 +6,18 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.cz1;
-import defpackage.ha0;
-import defpackage.lx0;
-import defpackage.m21;
-import defpackage.nk2;
-import defpackage.nm;
-import defpackage.p12;
-import defpackage.pq1;
-import defpackage.u02;
-import defpackage.uo2;
-import defpackage.x12;
+import defpackage.c71;
+import defpackage.ea2;
+import defpackage.fc0;
+import defpackage.fn;
+import defpackage.hb2;
+import defpackage.ma2;
+import defpackage.n82;
+import defpackage.ow2;
+import defpackage.qy1;
+import defpackage.w03;
+import defpackage.x11;
+import defpackage.za2;
 import java.util.Date;
 import java.util.List;
 import java.util.Locale;
@@ -25,20 +25,20 @@ import net.metaquotes.channels.helpers.swipe.SwipeRevealLayout;
 import net.metaquotes.channels.w;
 import net.metaquotes.channels.z;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class z extends m21 {
-    private final d2 e;
+public class z extends c71 {
+    private final e2 e;
     private final NotificationsBase f;
     private final net.metaquotes.channels.helpers.swipe.a g;
-    private nk2 h;
-    private pq1 i;
-    private lx0 j;
+    private ow2 h;
+    private qy1 i;
+    private x11 j;
     private w k;
     private boolean l;
     private boolean m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class a extends e {
         public a(View view) {
             super(view);
@@ -53,18 +53,18 @@ public class z extends m21 {
             this.D.setVisibility(aVar.o() ? 8 : 0);
             if (aVar.o()) {
                 this.C.setVisibility(0);
-                this.C.setText(!TextUtils.isEmpty(aVar.c()) ? aVar.c() : this.a.getContext().getString(x12.U));
+                this.C.setText(!TextUtils.isEmpty(aVar.c()) ? aVar.c() : this.a.getContext().getString(hb2.U));
                 this.E.setText(X(aVar.k()));
             } else {
-                uo2.c(this.C, aVar.f());
+                w03.c(this.C, aVar.f());
                 if (aVar.l() == 2 && !TextUtils.isEmpty(aVar.j()) && !TextUtils.isEmpty(aVar.f()) && aVar.i() == 0) {
-                    uo2.c(this.B, aVar.j() + ": ");
+                    w03.c(this.B, aVar.j() + ": ");
                 }
                 Q(aVar.g());
             }
             b0(aVar.d());
             e0(aVar);
-            this.a.setId(!aVar.o() ? c12.G4 : c12.H4);
+            this.a.setId(!aVar.o() ? ma2.A4 : ma2.B4);
         }
 
         private boolean W(w.a aVar, List list) {
@@ -122,7 +122,7 @@ public class z extends m21 {
         }
 
         private void b0(ChatDialog chatDialog) {
-            nm.b(chatDialog).c(this.w).e();
+            fn.b(chatDialog).c(this.w).e();
         }
 
         private void d0(final w.a aVar) {
@@ -138,19 +138,19 @@ public class z extends m21 {
                 i = 0;
             }
             frameLayout.setVisibility(i);
-            this.x.setOnClickListener(new View.OnClickListener() { // from class: rr
+            this.x.setOnClickListener(new View.OnClickListener() { // from class: js
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     z.a.this.Y(aVar, view);
                 }
             });
-            this.z.setOnClickListener(new View.OnClickListener() { // from class: sr
+            this.z.setOnClickListener(new View.OnClickListener() { // from class: ks
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     z.a.this.Z(aVar, view);
                 }
             });
-            this.y.setOnClickListener(new View.OnClickListener() { // from class: tr
+            this.y.setOnClickListener(new View.OnClickListener() { // from class: ls
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     z.a.this.a0(aVar, view);
@@ -181,7 +181,7 @@ public class z extends m21 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public enum b {
         ICON,
         USER,
@@ -189,7 +189,7 @@ public class z extends m21 {
         SELECT
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class c extends e {
         public c(View view) {
             super(view);
@@ -223,7 +223,7 @@ public class z extends m21 {
             this.x.setVisibility(8);
             this.y.setVisibility(8);
             this.z.setVisibility(z.this.h.a() ? 0 : 8);
-            this.z.setOnClickListener(new View.OnClickListener() { // from class: ur
+            this.z.setOnClickListener(new View.OnClickListener() { // from class: ms
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     z.c.this.V(bVar, view);
@@ -244,17 +244,17 @@ public class z extends m21 {
         public void T(w.b bVar) {
             X(bVar);
             this.u.setSelected(z.this.j0(bVar));
-            uo2.c(this.A, bVar.f());
-            uo2.a(this.A, null);
-            uo2.c(this.C, bVar.e().getText());
+            w03.c(this.A, bVar.f());
+            w03.a(this.A, null);
+            w03.c(this.C, bVar.e().getText());
             this.B.setVisibility(8);
             this.F.setVisibility(8);
             this.G.setVisibility(8);
             this.E.setVisibility(8);
-            nm.a(cz1.a(bVar.c())).c(this.w).e();
+            fn.a(n82.a(bVar.c())).c(this.w).e();
             Y(bVar);
             Q(bVar.e().getTs());
-            this.a.setId(c12.G4);
+            this.a.setId(ma2.A4);
         }
 
         public void W(w.b bVar) {
@@ -266,18 +266,18 @@ public class z extends m21 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class d extends e {
         private final TextView H;
 
         public d(View view) {
             super(view);
-            this.H = (TextView) view.findViewById(c12.k4);
-            view.setId(c12.I4);
+            this.H = (TextView) view.findViewById(ma2.e4);
+            view.setId(ma2.C4);
         }
 
         private void S(w.c cVar) {
-            uo2.b(this.H, Integer.valueOf(cVar.c()));
+            w03.b(this.H, Integer.valueOf(cVar.c()));
         }
 
         @Override // net.metaquotes.channels.z.e
@@ -291,7 +291,7 @@ public class z extends m21 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class e extends RecyclerView.d0 {
         protected final TextView A;
         protected final TextView B;
@@ -309,19 +309,19 @@ public class z extends m21 {
 
         public e(View view) {
             super(view);
-            this.u = view.findViewById(c12.r1);
-            this.w = (ImageView) view.findViewById(c12.D1);
-            this.A = (TextView) view.findViewById(c12.k4);
-            this.B = (TextView) view.findViewById(c12.l);
-            this.C = (TextView) view.findViewById(c12.e4);
-            this.D = (TextView) view.findViewById(c12.i4);
-            this.E = (TextView) view.findViewById(c12.U3);
-            this.v = (ChatDialogStateView) view.findViewById(c12.l2);
-            this.F = (ImageView) view.findViewById(c12.B1);
-            this.G = (ImageView) view.findViewById(c12.C1);
-            this.x = (FrameLayout) view.findViewById(c12.u4);
-            this.y = (FrameLayout) view.findViewById(c12.D2);
-            this.z = (FrameLayout) view.findViewById(c12.G0);
+            this.u = view.findViewById(ma2.m1);
+            this.w = (ImageView) view.findViewById(ma2.y1);
+            this.A = (TextView) view.findViewById(ma2.e4);
+            this.B = (TextView) view.findViewById(ma2.l);
+            this.C = (TextView) view.findViewById(ma2.Y3);
+            this.D = (TextView) view.findViewById(ma2.c4);
+            this.E = (TextView) view.findViewById(ma2.O3);
+            this.v = (ChatDialogStateView) view.findViewById(ma2.g2);
+            this.F = (ImageView) view.findViewById(ma2.w1);
+            this.G = (ImageView) view.findViewById(ma2.x1);
+            this.x = (FrameLayout) view.findViewById(ma2.o4);
+            this.y = (FrameLayout) view.findViewById(ma2.y2);
+            this.z = (FrameLayout) view.findViewById(ma2.D0);
         }
 
         public abstract void O(w wVar);
@@ -332,24 +332,24 @@ public class z extends m21 {
             this.D.setVisibility(j > 0 ? 0 : 8);
             if (j > 0) {
                 Date date = new Date(j);
-                this.D.setText(ha0.l(date) ? ha0.b(this.a.getContext(), j) : ha0.j(date) ? ha0.c(this.a.getContext(), j) : ha0.k(date) ? ha0.d(j) : ha0.a(j));
+                this.D.setText(fc0.l(date) ? fc0.b(this.a.getContext(), j) : fc0.j(date) ? fc0.c(this.a.getContext(), j) : fc0.k(date) ? fc0.d(j) : fc0.a(j));
             }
         }
 
         public void R(w.a aVar) {
             this.F.setVisibility(aVar.n() ? 0 : 8);
             this.G.setVisibility(aVar.q() ? 0 : 8);
-            uo2.a(this.A, (aVar.p() && aVar.m()) ? Integer.valueOf(u02.v) : null);
-            uo2.c(this.A, aVar.h());
+            w03.a(this.A, (aVar.p() && aVar.m()) ? Integer.valueOf(ea2.u) : null);
+            w03.c(this.A, aVar.h());
         }
     }
 
-    public z(d2 d2Var, NotificationsBase notificationsBase) {
+    public z(e2 e2Var, NotificationsBase notificationsBase) {
         net.metaquotes.channels.helpers.swipe.a aVar = new net.metaquotes.channels.helpers.swipe.a();
         this.g = aVar;
         this.l = true;
         this.m = true;
-        this.e = d2Var;
+        this.e = e2Var;
         this.f = notificationsBase;
         aVar.h(true);
     }
@@ -363,9 +363,9 @@ public class z extends m21 {
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void k0(w wVar, View view) {
         o0(wVar);
-        pq1 pq1Var = this.i;
-        if (pq1Var != null) {
-            pq1Var.b(wVar);
+        qy1 qy1Var = this.i;
+        if (qy1Var != null) {
+            qy1Var.b(wVar);
         }
     }
 
@@ -381,20 +381,20 @@ public class z extends m21 {
         }
     }
 
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     protected int O(int i) {
-        return i == 1 ? p12.h0 : p12.g0;
+        return i == 1 ? za2.g0 : za2.f0;
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: b0, reason: merged with bridge method [inline-methods] */
     public boolean I(w wVar, w wVar2) {
         return wVar != null && wVar.a(wVar2);
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: c0, reason: merged with bridge method [inline-methods] */
     public boolean J(w wVar, w wVar2) {
         return wVar != null && wVar.b(wVar2);
@@ -482,11 +482,11 @@ public class z extends m21 {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: l0, reason: merged with bridge method [inline-methods] */
     public void P(e eVar, final w wVar) {
         eVar.O(wVar);
-        eVar.a.findViewById(c12.r1).setOnClickListener(new View.OnClickListener() { // from class: qr
+        eVar.a.findViewById(ma2.m1).setOnClickListener(new View.OnClickListener() { // from class: is
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
                 z.this.k0(wVar, view);
@@ -495,7 +495,7 @@ public class z extends m21 {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: m0, reason: merged with bridge method [inline-methods] */
     public boolean Q(e eVar, w wVar, List list) {
         if (list.isEmpty()) {
@@ -505,7 +505,7 @@ public class z extends m21 {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: n0, reason: merged with bridge method [inline-methods] */
     public e R(View view, int i) {
         if (i == 1) {
@@ -520,12 +520,12 @@ public class z extends m21 {
         throw new IllegalArgumentException("Can't create ViewHolder. Unknown view type: " + i);
     }
 
-    public void p0(pq1 pq1Var) {
-        this.i = pq1Var;
+    public void p0(qy1 qy1Var) {
+        this.i = qy1Var;
     }
 
-    public void q0(nk2 nk2Var, lx0 lx0Var) {
-        this.h = nk2Var;
-        this.j = lx0Var;
+    public void q0(ow2 ow2Var, x11 x11Var) {
+        this.h = ow2Var;
+        this.j = x11Var;
     }
 }

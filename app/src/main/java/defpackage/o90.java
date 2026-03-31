@@ -1,15 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public class o90 extends x70 {
-    float a = -1.0f;
+import java.util.Collection;
+import java.util.ServiceLoader;
 
-    @Override // defpackage.x70
-    public void a(je2 je2Var, float f, float f2, float f3) {
-        je2Var.o(0.0f, f3 * f2, 180.0f, 180.0f - f);
-        double d = f3;
-        double d2 = f2;
-        je2Var.m((float) (Math.sin(Math.toRadians(f)) * d * d2), (float) (Math.sin(Math.toRadians(90.0f - f)) * d * d2));
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class o90 {
+    private static final Collection a = xm2.w(xm2.d(ServiceLoader.load(n90.class, n90.class.getClassLoader()).iterator()));
+
+    public static final Collection a() {
+        return a;
+    }
+
+    public static final void b(Throwable th) {
+        Thread currentThread = Thread.currentThread();
+        currentThread.getUncaughtExceptionHandler().uncaughtException(currentThread, th);
     }
 }

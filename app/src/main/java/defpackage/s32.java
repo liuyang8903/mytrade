@@ -1,49 +1,31 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class s32 {
-    private static final t32 a;
-    private static final c41[] b;
+public class s32 extends q32 {
+    private final Object c;
 
-    static {
-        t32 t32Var = null;
-        try {
-            t32Var = (t32) Class.forName("kotlin.reflect.jvm.internal.ReflectionFactoryImpl").newInstance();
-        } catch (ClassCastException | ClassNotFoundException | IllegalAccessException | InstantiationException unused) {
+    public s32(int i) {
+        super(i);
+        this.c = new Object();
+    }
+
+    @Override // defpackage.q32, defpackage.o32
+    public boolean a(Object obj) {
+        boolean a;
+        k61.e(obj, "instance");
+        synchronized (this.c) {
+            a = super.a(obj);
         }
-        if (t32Var == null) {
-            t32Var = new t32();
+        return a;
+    }
+
+    @Override // defpackage.q32, defpackage.o32
+    public Object b() {
+        Object b;
+        synchronized (this.c) {
+            b = super.b();
         }
-        a = t32Var;
-        b = new c41[0];
-    }
-
-    public static e41 a(ls0 ls0Var) {
-        return a.a(ls0Var);
-    }
-
-    public static c41 b(Class cls) {
-        return a.b(cls);
-    }
-
-    public static d41 c(Class cls) {
-        return a.c(cls, "");
-    }
-
-    public static j41 d(yx1 yx1Var) {
-        return a.d(yx1Var);
-    }
-
-    public static k41 e(ay1 ay1Var) {
-        return a.e(ay1Var);
-    }
-
-    public static String f(ks0 ks0Var) {
-        return a.f(ks0Var);
-    }
-
-    public static String g(z41 z41Var) {
-        return a.g(z41Var);
+        return b;
     }
 }

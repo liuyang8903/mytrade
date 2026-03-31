@@ -21,24 +21,21 @@ import androidx.appcompat.widget.e0;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.textfield.TextInputLayout;
 import defpackage.a7;
-import defpackage.az2;
-import defpackage.b12;
-import defpackage.d0;
-import defpackage.g03;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.jc1;
-import defpackage.lf0;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.so2;
-import defpackage.w12;
-import defpackage.wo2;
+import defpackage.gb2;
+import defpackage.he3;
+import defpackage.la2;
+import defpackage.rh0;
+import defpackage.tb2;
+import defpackage.v03;
+import defpackage.vc3;
+import defpackage.xi1;
+import defpackage.y03;
+import defpackage.y92;
+import defpackage.ya2;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class r extends LinearLayout {
     private View.OnLongClickListener A;
@@ -47,9 +44,9 @@ class r extends LinearLayout {
     private boolean D;
     private EditText E;
     private final AccessibilityManager F;
-    private d0.a G;
+    private AccessibilityManager.TouchExplorationStateChangeListener G;
     private final TextWatcher H;
-    private final TextInputLayout.f I;
+    private final TextInputLayout.g I;
     final TextInputLayout m;
     private final FrameLayout n;
     private final CheckableImageButton o;
@@ -65,8 +62,8 @@ class r extends LinearLayout {
     private int y;
     private ImageView.ScaleType z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends wo2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends y03 {
         a() {
         }
 
@@ -75,18 +72,18 @@ class r extends LinearLayout {
             r.this.m().a(editable);
         }
 
-        @Override // defpackage.wo2, android.text.TextWatcher
+        @Override // defpackage.y03, android.text.TextWatcher
         public void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
             r.this.m().b(charSequence, i, i2, i3);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements TextInputLayout.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements TextInputLayout.g {
         b() {
         }
 
-        @Override // com.google.android.material.textfield.TextInputLayout.f
+        @Override // com.google.android.material.textfield.TextInputLayout.g
         public void a(TextInputLayout textInputLayout) {
             if (r.this.E == textInputLayout.getEditText()) {
                 return;
@@ -107,7 +104,7 @@ class r extends LinearLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements View.OnAttachStateChangeListener {
         c() {
         }
@@ -123,7 +120,7 @@ class r extends LinearLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d {
         private final SparseArray a = new SparseArray();
         private final r b;
@@ -132,8 +129,8 @@ class r extends LinearLayout {
 
         d(r rVar, e0 e0Var) {
             this.b = rVar;
-            this.c = e0Var.n(j22.Wb, 0);
-            this.d = e0Var.n(j22.uc, 0);
+            this.c = e0Var.n(tb2.fc, 0);
+            this.d = e0Var.n(tb2.Ec, 0);
         }
 
         private s b(int i) {
@@ -183,9 +180,9 @@ class r extends LinearLayout {
         frameLayout.setVisibility(8);
         frameLayout.setLayoutParams(new LinearLayout.LayoutParams(-2, -1));
         LayoutInflater from = LayoutInflater.from(getContext());
-        CheckableImageButton i = i(this, from, b12.m0);
+        CheckableImageButton i = i(this, from, la2.r0);
         this.o = i;
-        CheckableImageButton i2 = i(frameLayout, from, b12.l0);
+        CheckableImageButton i2 = i(frameLayout, from, la2.q0);
         this.s = i2;
         this.t = new d(this, e0Var);
         AppCompatTextView appCompatTextView = new AppCompatTextView(getContext());
@@ -197,98 +194,99 @@ class r extends LinearLayout {
         addView(appCompatTextView);
         addView(frameLayout);
         addView(i);
-        textInputLayout.i(bVar);
+        textInputLayout.j(bVar);
         addOnAttachStateChangeListener(new c());
     }
 
     private void B(e0 e0Var) {
-        int i = j22.vc;
+        int i = tb2.Fc;
         if (!e0Var.s(i)) {
-            int i2 = j22.ac;
+            int i2 = tb2.jc;
             if (e0Var.s(i2)) {
-                this.w = md1.b(getContext(), e0Var, i2);
+                this.w = xi1.b(getContext(), e0Var, i2);
             }
-            int i3 = j22.bc;
+            int i3 = tb2.kc;
             if (e0Var.s(i3)) {
-                this.x = az2.p(e0Var.k(i3, -1), null);
+                this.x = vc3.n(e0Var.k(i3, -1), null);
             }
         }
-        int i4 = j22.Yb;
+        int i4 = tb2.hc;
         if (e0Var.s(i4)) {
             U(e0Var.k(i4, 0));
-            int i5 = j22.Vb;
+            int i5 = tb2.ec;
             if (e0Var.s(i5)) {
                 Q(e0Var.p(i5));
             }
-            O(e0Var.a(j22.Ub, true));
+            O(e0Var.a(tb2.dc, true));
         } else if (e0Var.s(i)) {
-            int i6 = j22.wc;
+            int i6 = tb2.Gc;
             if (e0Var.s(i6)) {
-                this.w = md1.b(getContext(), e0Var, i6);
+                this.w = xi1.b(getContext(), e0Var, i6);
             }
-            int i7 = j22.xc;
+            int i7 = tb2.Hc;
             if (e0Var.s(i7)) {
-                this.x = az2.p(e0Var.k(i7, -1), null);
+                this.x = vc3.n(e0Var.k(i7, -1), null);
             }
             U(e0Var.a(i, false) ? 1 : 0);
-            Q(e0Var.p(j22.tc));
+            Q(e0Var.p(tb2.Dc));
         }
-        T(e0Var.f(j22.Xb, getResources().getDimensionPixelSize(o02.E0)));
-        int i8 = j22.Zb;
+        T(e0Var.f(tb2.gc, getResources().getDimensionPixelSize(y92.M0)));
+        int i8 = tb2.ic;
         if (e0Var.s(i8)) {
             X(t.b(e0Var.k(i8, -1)));
         }
     }
 
     private void C(e0 e0Var) {
-        int i = j22.gc;
+        int i = tb2.pc;
         if (e0Var.s(i)) {
-            this.p = md1.b(getContext(), e0Var, i);
+            this.p = xi1.b(getContext(), e0Var, i);
         }
-        int i2 = j22.hc;
+        int i2 = tb2.qc;
         if (e0Var.s(i2)) {
-            this.q = az2.p(e0Var.k(i2, -1), null);
+            this.q = vc3.n(e0Var.k(i2, -1), null);
         }
-        int i3 = j22.fc;
+        int i3 = tb2.oc;
         if (e0Var.s(i3)) {
             c0(e0Var.g(i3));
         }
-        this.o.setContentDescription(getResources().getText(w12.i));
-        ix2.A0(this.o, 2);
+        this.o.setContentDescription(getResources().getText(gb2.h));
+        this.o.setImportantForAccessibility(2);
         this.o.setClickable(false);
         this.o.setPressable(false);
+        this.o.setCheckable(false);
         this.o.setFocusable(false);
     }
 
     private void D(e0 e0Var) {
         this.C.setVisibility(8);
-        this.C.setId(b12.s0);
+        this.C.setId(la2.x0);
         this.C.setLayoutParams(new LinearLayout.LayoutParams(-2, -2, 80.0f));
-        ix2.s0(this.C, 1);
-        q0(e0Var.n(j22.Mc, 0));
-        int i = j22.Nc;
+        this.C.setAccessibilityLiveRegion(1);
+        q0(e0Var.n(tb2.Wc, 0));
+        int i = tb2.Xc;
         if (e0Var.s(i)) {
             r0(e0Var.c(i));
         }
-        p0(e0Var.p(j22.Lc));
+        p0(e0Var.p(tb2.Vc));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void M() {
         AccessibilityManager accessibilityManager;
-        d0.a aVar = this.G;
-        if (aVar == null || (accessibilityManager = this.F) == null) {
+        AccessibilityManager.TouchExplorationStateChangeListener touchExplorationStateChangeListener = this.G;
+        if (touchExplorationStateChangeListener == null || (accessibilityManager = this.F) == null) {
             return;
         }
-        d0.b(accessibilityManager, aVar);
+        accessibilityManager.removeTouchExplorationStateChangeListener(touchExplorationStateChangeListener);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void g() {
-        if (this.G == null || this.F == null || !ix2.U(this)) {
+        if (this.G == null || this.F == null || !isAttachedToWindow()) {
             return;
         }
-        d0.a(this.F, this.G);
+        this.F.addTouchExplorationStateChangeListener(this.G);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -305,11 +303,11 @@ class r extends LinearLayout {
     }
 
     private CheckableImageButton i(ViewGroup viewGroup, LayoutInflater layoutInflater, int i) {
-        CheckableImageButton checkableImageButton = (CheckableImageButton) layoutInflater.inflate(o12.k, viewGroup, false);
+        CheckableImageButton checkableImageButton = (CheckableImageButton) layoutInflater.inflate(ya2.k, viewGroup, false);
         checkableImageButton.setId(i);
         t.e(checkableImageButton);
-        if (md1.j(getContext())) {
-            jc1.d((ViewGroup.MarginLayoutParams) checkableImageButton.getLayoutParams(), 0);
+        if (xi1.k(getContext())) {
+            ((ViewGroup.MarginLayoutParams) checkableImageButton.getLayoutParams()).setMarginStart(0);
         }
         return checkableImageButton;
     }
@@ -317,7 +315,7 @@ class r extends LinearLayout {
     private void j(int i) {
         Iterator it = this.v.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
     }
@@ -344,24 +342,24 @@ class r extends LinearLayout {
             t.a(this.m, this.s, this.w, this.x);
             return;
         }
-        Drawable mutate = lf0.r(n()).mutate();
-        lf0.n(mutate, this.m.getErrorCurrentTextColors());
+        Drawable mutate = rh0.r(n()).mutate();
+        mutate.setTint(this.m.getErrorCurrentTextColors());
         this.s.setImageDrawable(mutate);
     }
 
     private void v0() {
         this.n.setVisibility((this.s.getVisibility() != 0 || G()) ? 8 : 0);
-        setVisibility((F() || G() || ((this.B == null || this.D) ? '\b' : (char) 0) == 0) ? 0 : 8);
+        setVisibility((F() || G() || !((this.B == null || this.D) ? 8 : false)) ? 0 : 8);
     }
 
     private void w0() {
-        this.o.setVisibility(s() != null && this.m.N() && this.m.b0() ? 0 : 8);
+        this.o.setVisibility(s() != null && this.m.O() && this.m.d0() ? 0 : 8);
         v0();
         x0();
         if (A()) {
             return;
         }
-        this.m.m0();
+        this.m.p0();
     }
 
     private void y0() {
@@ -372,7 +370,7 @@ class r extends LinearLayout {
         }
         v0();
         this.C.setVisibility(i);
-        this.m.m0();
+        this.m.p0();
     }
 
     boolean A() {
@@ -401,7 +399,7 @@ class r extends LinearLayout {
         K();
         J();
         if (m().t()) {
-            u0(this.m.b0());
+            u0(this.m.d0());
         }
     }
 
@@ -537,7 +535,7 @@ class r extends LinearLayout {
             this.s.setVisibility(z ? 0 : 8);
             v0();
             x0();
-            this.m.m0();
+            this.m.p0();
         }
     }
 
@@ -658,7 +656,7 @@ class r extends LinearLayout {
     }
 
     void q0(int i) {
-        so2.r(this.C, i);
+        v03.o(this.C, i);
     }
 
     CheckableImageButton r() {
@@ -690,14 +688,14 @@ class r extends LinearLayout {
     }
 
     void x0() {
-        if (this.m.p == null) {
+        if (this.m.q == null) {
             return;
         }
-        ix2.F0(this.C, getContext().getResources().getDimensionPixelSize(o02.d0), this.m.p.getPaddingTop(), (F() || G()) ? 0 : ix2.G(this.m.p), this.m.p.getPaddingBottom());
+        this.C.setPaddingRelative(getContext().getResources().getDimensionPixelSize(y92.l0), this.m.q.getPaddingTop(), (F() || G()) ? 0 : this.m.q.getPaddingEnd(), this.m.q.getPaddingBottom());
     }
 
     int y() {
-        return ix2.G(this) + ix2.G(this.C) + ((F() || G()) ? this.s.getMeasuredWidth() + jc1.b((ViewGroup.MarginLayoutParams) this.s.getLayoutParams()) : 0);
+        return getPaddingEnd() + this.C.getPaddingEnd() + ((F() || G()) ? this.s.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) this.s.getLayoutParams()).getMarginStart() : 0);
     }
 
     TextView z() {

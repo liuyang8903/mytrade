@@ -71,6 +71,7 @@
     <string name="auth_ban">Xac thuc khong thanh cong: bi cam</string>
     <string name="auth_failed">Xac thuc khong thanh cong</string>
     <string name="auth_invalid_password">Xac thuc khong thanh cong: sai mat khau</string>
+    <string name="authorized_in">Authorized broker: %1$s</string>
     <string name="auto_demo_account_desc">Tai khoan an danh se duoc tao cho ban</string>
     <string name="auto_demo_account_title">Bat dau khong can dang ky</string>
     <string name="auto_demo_wait_desc">May chu dang tai, tai khoan se duoc tao ngay sau do</string>
@@ -78,7 +79,6 @@
     <string name="bottomsheet_action_collapse">Thu gọn bảng dưới cùng</string>
     <string name="bottomsheet_action_expand">Mở rộng bảng dưới cùng</string>
     <string name="bottomsheet_action_expand_halfway">Mở rộng một nửa</string>
-    <string name="bottomsheet_drag_handle_clicked">Đã nhấn đúp nút kéo</string>
     <string name="bottomsheet_drag_handle_content_description">Nút kéo</string>
     <string name="broker_info">Thông tin Broker</string>
     <string name="broker_info_abuse_email">Báo cáo email vi phạm</string>
@@ -486,6 +486,7 @@
     <string name="logout">Thoat ra</string>
     <string name="low">Thap</string>
     <string name="lower_band">Band duoi</string>
+    <string name="m3_loading_indicator_content_description">Đang tải</string>
     <string name="macd_sma">MACD SMA:</string>
     <string name="mail_create">Soan thu</string>
     <string name="mail_delete">Xoa email</string>
@@ -514,6 +515,9 @@
     <string name="material_hour_suffix">%1$s giờ</string>
     <string name="material_minute_selection">Chọn phút</string>
     <string name="material_minute_suffix">%1$s phút</string>
+    <string name="material_slider_range_end">Điểm kết thúc phạm vi</string>
+    <string name="material_slider_range_start">Điểm bắt đầu phạm vi</string>
+    <string name="material_slider_value">Giá trị</string>
     <string name="material_timepicker_am">SA</string>
     <string name="material_timepicker_clock_mode_description">Chuyển sang chế độ đồng hồ để nhập thời gian.</string>
     <string name="material_timepicker_hour">Giờ</string>
@@ -612,9 +616,11 @@
     <string name="mtrl_picker_text_input_year_abbr">y</string>
     <string name="mtrl_picker_today_description">Hôm nay %1$s</string>
     <string name="mtrl_picker_toggle_to_calendar_input_mode">Chuyển sang chế độ nhập lịch</string>
-    <string name="mtrl_picker_toggle_to_day_selection">Nhấn để chuyển sang chế độ xem theo lịch</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Chuyển sang chế độ xem theo Lịch</string>
     <string name="mtrl_picker_toggle_to_text_input_mode">Chuyển sang chế độ nhập văn bản</string>
-    <string name="mtrl_picker_toggle_to_year_selection">Nhấn để chuyển sang chế độ xem theo năm</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Chuyển sang chế độ xem theo năm</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Đã chuyển sang chế độ xem Lịch</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Đã chuyển sang chế độ xem năm</string>
     <string name="mtrl_timepicker_cancel">Huỷ</string>
     <string name="mtrl_timepicker_confirm">OK</string>
     <string name="my_id">ID cua toi: %1$s</string>
@@ -648,6 +654,7 @@
     <string name="no_messages_title">MetaQuotes ID duoc dung de nhan thong bao tu cac dich vu cua MetaQuotes den thiet bi di dong MetaTrader 5. \nCac thong bao duoc gui den ngay tuc thi, va khong bao gio bi lac khi dang di chuyen den cac thiet bi di dong duoc cai dat tren dien thoai cua ban.</string>
     <string name="no_positions">Khong co lenh nao co trang thai va lenh cho</string>
     <string name="no_tradable_symbols">Khong co lenh nao tren bang gia san sang de giao dich</string>
+    <string name="non_regulated">Non-regulated</string>
     <string name="not_registered">Chua dang ky</string>
     <string name="object_add_limit">Khong the them nhieu hon %1$d doi tuong vao trong cua so bieu do</string>
     <string name="object_add_title">Them doi tuong</string>
@@ -830,6 +837,8 @@
     <string name="register">Dang ky</string>
     <string name="register_failed">Dang ky that bai</string>
     <string name="registration_button">Dang ky</string>
+    <string name="regulated_in">Regulation: %1$s</string>
+    <string name="regulation_status">Trạng thái</string>
     <string name="regulator_info">Luat le</string>
     <string name="reject">Tu choi</string>
     <string name="remove">Xoa</string>

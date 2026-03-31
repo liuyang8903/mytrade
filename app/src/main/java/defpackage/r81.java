@@ -1,58 +1,54 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import android.text.TextUtils;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class r81 {
-    private static final AtomicReferenceFieldUpdater a = AtomicReferenceFieldUpdater.newUpdater(r81.class, Object.class, "_cur");
-    private volatile Object _cur;
+public abstract class r81 {
+    private static final Pattern a = Pattern.compile("\\\\.");
+    private static final Pattern b = Pattern.compile("[\\\\\"/\b\f\n\r\t]");
 
-    public r81(boolean z) {
-        this._cur = new s81(8, z);
-    }
-
-    public final boolean a(Object obj) {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
-        while (true) {
-            s81 s81Var = (s81) atomicReferenceFieldUpdater.get(this);
-            int a2 = s81Var.a(obj);
-            if (a2 == 0) {
-                return true;
-            }
-            if (a2 == 1) {
-                u.a(a, this, s81Var, s81Var.i());
-            } else if (a2 == 2) {
-                return false;
-            }
+    public static String a(String str) {
+        if (TextUtils.isEmpty(str)) {
+            return str;
         }
-    }
-
-    public final void b() {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
-        while (true) {
-            s81 s81Var = (s81) atomicReferenceFieldUpdater.get(this);
-            if (s81Var.d()) {
-                return;
+        Matcher matcher = b.matcher(str);
+        StringBuffer stringBuffer = null;
+        while (matcher.find()) {
+            if (stringBuffer == null) {
+                stringBuffer = new StringBuffer();
+            }
+            char charAt = matcher.group().charAt(0);
+            if (charAt == '\f') {
+                matcher.appendReplacement(stringBuffer, "\\\\f");
+            } else if (charAt == '\r') {
+                matcher.appendReplacement(stringBuffer, "\\\\r");
+            } else if (charAt == '\"') {
+                matcher.appendReplacement(stringBuffer, "\\\\\\\"");
+            } else if (charAt == '/') {
+                matcher.appendReplacement(stringBuffer, "\\\\/");
+            } else if (charAt != '\\') {
+                switch (charAt) {
+                    case '\b':
+                        matcher.appendReplacement(stringBuffer, "\\\\b");
+                        break;
+                    case '\t':
+                        matcher.appendReplacement(stringBuffer, "\\\\t");
+                        break;
+                    case '\n':
+                        matcher.appendReplacement(stringBuffer, "\\\\n");
+                        break;
+                }
             } else {
-                u.a(a, this, s81Var, s81Var.i());
+                matcher.appendReplacement(stringBuffer, "\\\\\\\\");
             }
         }
-    }
-
-    public final int c() {
-        return ((s81) a.get(this)).f();
-    }
-
-    public final Object d() {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
-        while (true) {
-            s81 s81Var = (s81) atomicReferenceFieldUpdater.get(this);
-            Object j = s81Var.j();
-            if (j != s81.h) {
-                return j;
-            }
-            u.a(a, this, s81Var, s81Var.i());
+        if (stringBuffer == null) {
+            return str;
         }
+        matcher.appendTail(stringBuffer);
+        return stringBuffer.toString();
     }
 }

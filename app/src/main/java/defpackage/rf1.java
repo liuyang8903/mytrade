@@ -1,15 +1,10 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.po2;
+import defpackage.r3;
+import defpackage.xt0;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class rf1 {
-    public final int a;
-    public final int b;
-
-    public rf1(int i, int i2) {
-        this.a = i;
-        this.b = i2;
-    }
-
-    public abstract void a(hk2 hk2Var);
+public abstract class rf1 implements xt0.a, r3.b, po2.a, xw0, l82, mf1, ya0 {
 }

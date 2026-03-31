@@ -8,9 +8,9 @@ import android.graphics.Paint;
 import android.graphics.Rect;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.o22;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MockView extends View {
     private Paint m;
@@ -43,24 +43,25 @@ public class MockView extends View {
 
     private void a(Context context, AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o22.P4);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yb2.W7);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.R4) {
+                if (index == yb2.Y7) {
                     this.r = obtainStyledAttributes.getString(index);
-                } else if (index == o22.U4) {
+                } else if (index == yb2.b8) {
                     this.p = obtainStyledAttributes.getBoolean(index, this.p);
-                } else if (index == o22.Q4) {
+                } else if (index == yb2.X7) {
                     this.t = obtainStyledAttributes.getColor(index, this.t);
-                } else if (index == o22.S4) {
+                } else if (index == yb2.Z7) {
                     this.v = obtainStyledAttributes.getColor(index, this.v);
-                } else if (index == o22.T4) {
+                } else if (index == yb2.a8) {
                     this.u = obtainStyledAttributes.getColor(index, this.u);
-                } else if (index == o22.V4) {
+                } else if (index == yb2.c8) {
                     this.q = obtainStyledAttributes.getBoolean(index, this.q);
                 }
             }
+            obtainStyledAttributes.recycle();
         }
         if (this.r == null) {
             try {

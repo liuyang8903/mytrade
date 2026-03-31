@@ -5,11 +5,11 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
+import defpackage.na2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ButtonBarLayout extends LinearLayout {
     private boolean m;
@@ -19,10 +19,10 @@ public class ButtonBarLayout extends LinearLayout {
     public ButtonBarLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.o = -1;
-        int[] iArr = v22.P0;
+        int[] iArr = fc2.P0;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
-        ix2.o0(this, context, iArr, attributeSet, obtainStyledAttributes, 0, 0);
-        this.m = obtainStyledAttributes.getBoolean(v22.Q0, true);
+        ab3.h0(this, context, iArr, attributeSet, obtainStyledAttributes, 0, 0);
+        this.m = obtainStyledAttributes.getBoolean(fc2.Q0, true);
         obtainStyledAttributes.recycle();
         if (getOrientation() == 1) {
             setStacked(this.m);
@@ -50,7 +50,7 @@ public class ButtonBarLayout extends LinearLayout {
                 this.n = z;
                 setOrientation(z ? 1 : 0);
                 setGravity(z ? 8388613 : 80);
-                View findViewById = findViewById(d12.M);
+                View findViewById = findViewById(na2.M);
                 if (findViewById != null) {
                     findViewById.setVisibility(z ? 8 : 4);
                 }
@@ -103,7 +103,7 @@ public class ButtonBarLayout extends LinearLayout {
                 i4 = paddingTop + getPaddingBottom();
             }
         }
-        if (ix2.D(this) != i4) {
+        if (ab3.A(this) != i4) {
             setMinimumHeight(i4);
             if (i2 == 0) {
                 super.onMeasure(i, i2);

@@ -9,10 +9,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.animation.AccelerateInterpolator;
 import android.view.animation.DecelerateInterpolator;
-import defpackage.a12;
-import defpackage.d00;
+import defpackage.ka2;
+import defpackage.w00;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Explode extends Visibility {
     private static final TimeInterpolator c0 = new DecelerateInterpolator();
@@ -22,40 +22,31 @@ public class Explode extends Visibility {
     public Explode(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.b0 = new int[2];
-        k0(new d00());
+        p0(new w00());
     }
 
-    private void o0(y yVar) {
-        View view = yVar.b;
-        view.getLocationOnScreen(this.b0);
-        int[] iArr = this.b0;
-        int i = iArr[0];
-        int i2 = iArr[1];
-        yVar.a.put("android:explode:screenBounds", new Rect(i, i2, view.getWidth() + i, view.getHeight() + i2));
-    }
-
-    private static float w0(float f, float f2) {
+    private static float B0(float f, float f2) {
         return (float) Math.sqrt((f * f) + (f2 * f2));
     }
 
-    private static float x0(View view, int i, int i2) {
-        return w0(Math.max(i, view.getWidth() - i), Math.max(i2, view.getHeight() - i2));
+    private static float C0(View view, int i, int i2) {
+        return B0(Math.max(i, view.getWidth() - i), Math.max(i2, view.getHeight() - i2));
     }
 
-    private void y0(View view, Rect rect, int[] iArr) {
+    private void D0(View view, Rect rect, int[] iArr) {
         int centerY;
         int i;
         view.getLocationOnScreen(this.b0);
         int[] iArr2 = this.b0;
         int i2 = iArr2[0];
         int i3 = iArr2[1];
-        Rect w = w();
-        if (w == null) {
+        Rect B = B();
+        if (B == null) {
             i = (view.getWidth() / 2) + i2 + Math.round(view.getTranslationX());
             centerY = (view.getHeight() / 2) + i3 + Math.round(view.getTranslationY());
         } else {
-            int centerX = w.centerX();
-            centerY = w.centerY();
+            int centerX = B.centerX();
+            centerY = B.centerY();
             i = centerX;
         }
         float centerX2 = rect.centerX() - i;
@@ -64,39 +55,48 @@ public class Explode extends Visibility {
             centerX2 = ((float) (Math.random() * 2.0d)) - 1.0f;
             centerY2 = ((float) (Math.random() * 2.0d)) - 1.0f;
         }
-        float w0 = w0(centerX2, centerY2);
-        float x0 = x0(view, i - i2, centerY - i3);
-        iArr[0] = Math.round((centerX2 / w0) * x0);
-        iArr[1] = Math.round(x0 * (centerY2 / w0));
+        float B0 = B0(centerX2, centerY2);
+        float C0 = C0(view, i - i2, centerY - i3);
+        iArr[0] = Math.round((centerX2 / B0) * C0);
+        iArr[1] = Math.round(C0 * (centerY2 / B0));
+    }
+
+    private void t0(y yVar) {
+        View view = yVar.b;
+        view.getLocationOnScreen(this.b0);
+        int[] iArr = this.b0;
+        int i = iArr[0];
+        int i2 = iArr[1];
+        yVar.a.put("android:explode:screenBounds", new Rect(i, i2, view.getWidth() + i, view.getHeight() + i2));
     }
 
     @Override // androidx.transition.Visibility, androidx.transition.Transition
-    public void l(y yVar) {
-        super.l(yVar);
-        o0(yVar);
+    public void m(y yVar) {
+        super.m(yVar);
+        t0(yVar);
     }
 
     @Override // androidx.transition.Visibility, androidx.transition.Transition
-    public void o(y yVar) {
-        super.o(yVar);
-        o0(yVar);
+    public void p(y yVar) {
+        super.p(yVar);
+        t0(yVar);
     }
 
     @Override // androidx.transition.Visibility
-    public Animator r0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator w0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         if (yVar2 == null) {
             return null;
         }
         Rect rect = (Rect) yVar2.a.get("android:explode:screenBounds");
         float translationX = view.getTranslationX();
         float translationY = view.getTranslationY();
-        y0(viewGroup, rect, this.b0);
+        D0(viewGroup, rect, this.b0);
         int[] iArr = this.b0;
         return a0.a(view, yVar2, rect.left, rect.top, translationX + iArr[0], translationY + iArr[1], translationX, translationY, c0, this);
     }
 
     @Override // androidx.transition.Visibility
-    public Animator t0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator y0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         float f;
         float f2;
         if (yVar == null) {
@@ -107,7 +107,7 @@ public class Explode extends Visibility {
         int i2 = rect.top;
         float translationX = view.getTranslationX();
         float translationY = view.getTranslationY();
-        int[] iArr = (int[]) yVar.b.getTag(a12.i);
+        int[] iArr = (int[]) yVar.b.getTag(ka2.i);
         if (iArr != null) {
             f = (r7 - rect.left) + translationX;
             f2 = (r0 - rect.top) + translationY;
@@ -116,7 +116,7 @@ public class Explode extends Visibility {
             f = translationX;
             f2 = translationY;
         }
-        y0(viewGroup, rect, this.b0);
+        D0(viewGroup, rect, this.b0);
         int[] iArr2 = this.b0;
         return a0.a(view, yVar, i, i2, translationX, translationY, f + iArr2[0], f2 + iArr2[1], d0, this);
     }

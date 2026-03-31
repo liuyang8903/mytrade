@@ -1,33 +1,28 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class yc2 {
-    private final String a;
-    private final String b;
-    private final String c;
-    private final String d;
+final class yc2 implements lt2, nr0, pw0 {
+    private final /* synthetic */ lt2 m;
+    private final p71 n;
 
-    public yc2(String str, String str2, String str3, String str4) {
-        this.a = str;
-        this.b = str2;
-        this.c = str3;
-        this.d = str4;
+    public yc2(lt2 lt2Var, p71 p71Var) {
+        this.m = lt2Var;
+        this.n = p71Var;
     }
 
-    public String a() {
-        return this.b;
+    @Override // defpackage.up2, defpackage.nr0
+    public Object b(or0 or0Var, s80 s80Var) {
+        return this.m.b(or0Var, s80Var);
     }
 
-    public String b() {
-        return this.d;
+    @Override // defpackage.pw0
+    public nr0 d(f90 f90Var, int i, th thVar) {
+        return nt2.d(this, f90Var, i, thVar);
     }
 
-    public String c() {
-        return this.a;
-    }
-
-    public String d() {
-        return this.c;
+    @Override // defpackage.lt2
+    public Object getValue() {
+        return this.m.getValue();
     }
 }

@@ -1,53 +1,25 @@
 package defpackage;
 
-import defpackage.ra;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class u81 {
+public final class u81 {
+    public static final u81 a = new u81();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a {
-        public abstract u81 a();
-
-        public abstract a b(Integer num);
-
-        public abstract a c(long j);
-
-        public abstract a d(long j);
-
-        public abstract a e(sm1 sm1Var);
-
-        abstract a f(byte[] bArr);
-
-        abstract a g(String str);
-
-        public abstract a h(long j);
+    private u81() {
     }
 
-    private static a a() {
-        return new ra.b();
+    public final lb3 a(Class cls) {
+        k61.e(cls, "modelClass");
+        try {
+            Object newInstance = cls.getDeclaredConstructor(null).newInstance(null);
+            k61.b(newInstance);
+            return (lb3) newInstance;
+        } catch (IllegalAccessException e) {
+            throw new RuntimeException("Cannot create an instance of " + cls, e);
+        } catch (InstantiationException e2) {
+            throw new RuntimeException("Cannot create an instance of " + cls, e2);
+        } catch (NoSuchMethodException e3) {
+            throw new RuntimeException("Cannot create an instance of " + cls, e3);
+        }
     }
-
-    public static a i(String str) {
-        return a().g(str);
-    }
-
-    public static a j(byte[] bArr) {
-        return a().f(bArr);
-    }
-
-    public abstract Integer b();
-
-    public abstract long c();
-
-    public abstract long d();
-
-    public abstract sm1 e();
-
-    public abstract byte[] f();
-
-    public abstract String g();
-
-    public abstract long h();
 }

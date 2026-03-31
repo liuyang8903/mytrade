@@ -1,42 +1,45 @@
 package defpackage;
 
-import android.os.Build;
-import android.os.Handler;
-import android.os.Looper;
-import android.view.Choreographer;
-import defpackage.b52;
+import androidx.fragment.app.Fragment;
+import androidx.lifecycle.e0;
+import androidx.lifecycle.f0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class uu0 {
-    public static final tu0 a;
-    private static volatile Choreographer choreographer;
 
-    static {
-        Object a2;
-        try {
-            b52.a aVar = b52.m;
-            a2 = b52.a(new su0(a(Looper.getMainLooper(), true), null, 2, null));
-        } catch (Throwable th) {
-            b52.a aVar2 = b52.m;
-            a2 = b52.a(g52.a(th));
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends x91 implements lv0 {
+        final /* synthetic */ Fragment m;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        a(Fragment fragment) {
+            super(0);
+            this.m = fragment;
         }
-        a = (tu0) (b52.c(a2) ? null : a2);
+
+        @Override // defpackage.lv0
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public final f0.c invoke() {
+            f0.c i = this.m.i();
+            k61.d(i, "defaultViewModelProviderFactory");
+            return i;
+        }
     }
 
-    public static final Handler a(Looper looper, boolean z) {
-        if (!z) {
-            return new Handler(looper);
+    public static final ra1 b(Fragment fragment, w81 w81Var, lv0 lv0Var, lv0 lv0Var2, lv0 lv0Var3) {
+        k61.e(fragment, "<this>");
+        k61.e(w81Var, "viewModelClass");
+        k61.e(lv0Var, "storeProducer");
+        k61.e(lv0Var2, "extrasProducer");
+        if (lv0Var3 == null) {
+            lv0Var3 = new a(fragment);
         }
-        if (Build.VERSION.SDK_INT < 28) {
-            try {
-                return (Handler) Handler.class.getDeclaredConstructor(Looper.class, Handler.Callback.class, Boolean.TYPE).newInstance(looper, null, Boolean.TRUE);
-            } catch (NoSuchMethodException unused) {
-                return new Handler(looper);
-            }
-        }
-        Object invoke = Handler.class.getDeclaredMethod("createAsync", Looper.class).invoke(null, looper);
-        v11.c(invoke, "null cannot be cast to non-null type android.os.Handler");
-        return (Handler) invoke;
+        return new e0(w81Var, lv0Var, lv0Var3, lv0Var2);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final yb3 c(ra1 ra1Var) {
+        return (yb3) ra1Var.getValue();
     }
 }

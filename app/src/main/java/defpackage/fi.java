@@ -1,63 +1,21 @@
 package defpackage;
 
-import java.io.Serializable;
+import android.os.Build;
+import android.os.Bundle;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class fi implements b41, Serializable {
-    public static final Object s = a.m;
-    private transient b41 m;
-    protected final Object n;
-    private final Class o;
-    private final String p;
-    private final String q;
-    private final boolean r;
+public abstract class fi {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a implements Serializable {
-        private static final a m = new a();
-
-        private a() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a {
+        static ArrayList a(Bundle bundle, String str, Class cls) {
+            return bundle.getParcelableArrayList(str, cls);
         }
     }
 
-    protected fi(Object obj, Class cls, String str, String str2, boolean z) {
-        this.n = obj;
-        this.o = cls;
-        this.p = str;
-        this.q = str2;
-        this.r = z;
-    }
-
-    public b41 a() {
-        b41 b41Var = this.m;
-        if (b41Var != null) {
-            return b41Var;
-        }
-        b41 d = d();
-        this.m = d;
-        return d;
-    }
-
-    protected abstract b41 d();
-
-    public Object e() {
-        return this.n;
-    }
-
-    public String h() {
-        return this.p;
-    }
-
-    public d41 i() {
-        Class cls = this.o;
-        if (cls == null) {
-            return null;
-        }
-        return this.r ? s32.c(cls) : s32.b(cls);
-    }
-
-    public String j() {
-        return this.q;
+    public static ArrayList a(Bundle bundle, String str, Class cls) {
+        return Build.VERSION.SDK_INT >= 34 ? a.a(bundle, str, cls) : bundle.getParcelableArrayList(str);
     }
 }

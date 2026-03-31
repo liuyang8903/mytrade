@@ -7,11 +7,11 @@ import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.widget.SeekBar;
-import defpackage.ix2;
-import defpackage.lf0;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
+import defpackage.rh0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class n extends l {
     private final SeekBar d;
@@ -34,13 +34,13 @@ class n extends l {
         Drawable drawable = this.e;
         if (drawable != null) {
             if (this.h || this.i) {
-                Drawable r = lf0.r(drawable.mutate());
+                Drawable r = rh0.r(drawable.mutate());
                 this.e = r;
                 if (this.h) {
-                    lf0.o(r, this.f);
+                    rh0.o(r, this.f);
                 }
                 if (this.i) {
-                    lf0.p(this.e, this.g);
+                    rh0.p(this.e, this.g);
                 }
                 if (this.e.isStateful()) {
                     this.e.setState(this.d.getDrawableState());
@@ -53,21 +53,21 @@ class n extends l {
     void c(AttributeSet attributeSet, int i) {
         super.c(attributeSet, i);
         Context context = this.d.getContext();
-        int[] iArr = v22.V;
+        int[] iArr = fc2.V;
         e0 v = e0.v(context, attributeSet, iArr, i, 0);
         SeekBar seekBar = this.d;
-        ix2.o0(seekBar, seekBar.getContext(), iArr, attributeSet, v.r(), i, 0);
-        Drawable h = v.h(v22.W);
+        ab3.h0(seekBar, seekBar.getContext(), iArr, attributeSet, v.r(), i, 0);
+        Drawable h = v.h(fc2.W);
         if (h != null) {
             this.d.setThumb(h);
         }
-        j(v.g(v22.X));
-        int i2 = v22.Z;
+        j(v.g(fc2.X));
+        int i2 = fc2.Z;
         if (v.s(i2)) {
             this.g = r.e(v.k(i2, -1), this.g);
             this.i = true;
         }
-        int i3 = v22.Y;
+        int i3 = fc2.Y;
         if (v.s(i3)) {
             this.f = v.c(i3);
             this.h = true;
@@ -119,7 +119,7 @@ class n extends l {
         this.e = drawable;
         if (drawable != null) {
             drawable.setCallback(this.d);
-            lf0.m(drawable, this.d.getLayoutDirection());
+            rh0.m(drawable, this.d.getLayoutDirection());
             if (drawable.isStateful()) {
                 drawable.setState(this.d.getDrawableState());
             }

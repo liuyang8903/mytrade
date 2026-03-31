@@ -1,110 +1,52 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
+import java.util.List;
+import java.util.concurrent.locks.ReentrantLock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class t61 extends c80 implements ac0 {
-    private static final AtomicIntegerFieldUpdater t = AtomicIntegerFieldUpdater.newUpdater(t61.class, "runningWorkers");
-    private final c80 o;
-    private final int p;
-    private final /* synthetic */ ac0 q;
-    private final r81 r;
-    private volatile int runningWorkers;
-    private final Object s;
+public final class t61 implements lv0 {
+    private final lv0 m;
+    private final ReentrantLock n;
+    private List o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private final class a implements Runnable {
-        private Runnable m;
+    public t61(lv0 lv0Var) {
+        k61.e(lv0Var, "pagingSourceFactory");
+        this.m = lv0Var;
+        this.n = new ReentrantLock();
+        this.o = j20.j();
+    }
 
-        public a(Runnable runnable) {
-            this.m = runnable;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            int i = 0;
-            while (true) {
-                try {
-                    this.m.run();
-                } catch (Throwable th) {
-                    g80.a(sh0.m, th);
-                }
-                Runnable l0 = t61.this.l0();
-                if (l0 == null) {
-                    return;
-                }
-                this.m = l0;
-                i++;
-                if (i >= 16 && t61.this.o.h0(t61.this)) {
-                    t61.this.o.X(t61.this, this);
-                    return;
+    public final void a() {
+        ReentrantLock reentrantLock = this.n;
+        try {
+            reentrantLock.lock();
+            List<f12> list = this.o;
+            this.o = j20.j();
+            reentrantLock.unlock();
+            for (f12 f12Var : list) {
+                if (!f12Var.a()) {
+                    f12Var.e();
                 }
             }
+        } catch (Throwable th) {
+            reentrantLock.unlock();
+            throw th;
         }
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public t61(c80 c80Var, int i) {
-        this.o = c80Var;
-        this.p = i;
-        ac0 ac0Var = c80Var instanceof ac0 ? (ac0) c80Var : null;
-        this.q = ac0Var == null ? ua0.a() : ac0Var;
-        this.r = new r81(false);
-        this.s = new Object();
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public final Runnable l0() {
-        while (true) {
-            Runnable runnable = (Runnable) this.r.d();
-            if (runnable != null) {
-                return runnable;
-            }
-            synchronized (this.s) {
-                AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = t;
-                atomicIntegerFieldUpdater.decrementAndGet(this);
-                if (this.r.c() == 0) {
-                    return null;
-                }
-                atomicIntegerFieldUpdater.incrementAndGet(this);
-            }
+    @Override // defpackage.lv0
+    /* renamed from: c, reason: merged with bridge method [inline-methods] */
+    public f12 invoke() {
+        f12 f12Var = (f12) this.m.invoke();
+        ReentrantLock reentrantLock = this.n;
+        try {
+            reentrantLock.lock();
+            this.o = j20.j0(this.o, f12Var);
+            b83 b83Var = b83.a;
+            return f12Var;
+        } finally {
+            reentrantLock.unlock();
         }
-    }
-
-    private final boolean m0() {
-        synchronized (this.s) {
-            AtomicIntegerFieldUpdater atomicIntegerFieldUpdater = t;
-            if (atomicIntegerFieldUpdater.get(this) >= this.p) {
-                return false;
-            }
-            atomicIntegerFieldUpdater.incrementAndGet(this);
-            return true;
-        }
-    }
-
-    @Override // defpackage.c80
-    public void X(z70 z70Var, Runnable runnable) {
-        Runnable l0;
-        this.r.a(runnable);
-        if (t.get(this) >= this.p || !m0() || (l0 = l0()) == null) {
-            return;
-        }
-        this.o.X(this, new a(l0));
-    }
-
-    @Override // defpackage.c80
-    public void g0(z70 z70Var, Runnable runnable) {
-        Runnable l0;
-        this.r.a(runnable);
-        if (t.get(this) >= this.p || !m0() || (l0 = l0()) == null) {
-            return;
-        }
-        this.o.g0(this, new a(l0));
-    }
-
-    @Override // defpackage.ac0
-    public void x(long j, wi wiVar) {
-        this.q.x(j, wiVar);
     }
 }

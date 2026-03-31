@@ -1,61 +1,85 @@
 package defpackage;
 
-import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.List;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.Map;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ob3 {
-    private lb3 a;
-    private lb3 b;
-    private final List c;
+    private final kx2 a = new kx2();
+    private final Map b = new LinkedHashMap();
+    private final Set c = new LinkedHashSet();
+    private volatile boolean d;
 
-    public ob3() {
-        this.a = new lb3("", 0L, null);
-        this.b = new lb3("", 0L, null);
-        this.c = new ArrayList();
-    }
-
-    public final lb3 a() {
-        return this.a;
-    }
-
-    public final lb3 b() {
-        return this.b;
-    }
-
-    public final List c() {
-        return this.c;
-    }
-
-    public final /* bridge */ /* synthetic */ Object clone() {
-        ob3 ob3Var = new ob3(this.a.clone());
-        Iterator it = this.c.iterator();
-        while (it.hasNext()) {
-            ob3Var.c.add(((lb3) it.next()).clone());
+    /* JADX INFO: Access modifiers changed from: private */
+    public final void g(AutoCloseable autoCloseable) {
+        if (autoCloseable != null) {
+            try {
+                us0.a(autoCloseable);
+            } catch (Exception e) {
+                throw new RuntimeException(e);
+            }
         }
-        return ob3Var;
     }
 
-    public final void d(lb3 lb3Var) {
-        this.a = lb3Var;
-        this.b = lb3Var.clone();
-        this.c.clear();
+    public final void d(AutoCloseable autoCloseable) {
+        k61.e(autoCloseable, "closeable");
+        if (this.d) {
+            g(autoCloseable);
+            return;
+        }
+        synchronized (this.a) {
+            this.c.add(autoCloseable);
+            b83 b83Var = b83.a;
+        }
     }
 
-    public final void e(String str, long j, Map map) {
-        this.c.add(new lb3(str, j, map));
+    public final void e(String str, AutoCloseable autoCloseable) {
+        AutoCloseable autoCloseable2;
+        k61.e(str, "key");
+        k61.e(autoCloseable, "closeable");
+        if (this.d) {
+            g(autoCloseable);
+            return;
+        }
+        synchronized (this.a) {
+            autoCloseable2 = (AutoCloseable) this.b.put(str, autoCloseable);
+        }
+        g(autoCloseable2);
     }
 
-    public final void f(lb3 lb3Var) {
-        this.b = lb3Var;
+    public final void f() {
+        if (this.d) {
+            return;
+        }
+        this.d = true;
+        synchronized (this.a) {
+            try {
+                Iterator it = this.b.values().iterator();
+                while (it.hasNext()) {
+                    g((AutoCloseable) it.next());
+                }
+                Iterator it2 = this.c.iterator();
+                while (it2.hasNext()) {
+                    g((AutoCloseable) it2.next());
+                }
+                this.c.clear();
+                b83 b83Var = b83.a;
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
     }
 
-    public ob3(lb3 lb3Var) {
-        this.a = lb3Var;
-        this.b = lb3Var.clone();
-        this.c = new ArrayList();
+    public final AutoCloseable h(String str) {
+        AutoCloseable autoCloseable;
+        k61.e(str, "key");
+        synchronized (this.a) {
+            autoCloseable = (AutoCloseable) this.b.get(str);
+        }
+        return autoCloseable;
     }
 }

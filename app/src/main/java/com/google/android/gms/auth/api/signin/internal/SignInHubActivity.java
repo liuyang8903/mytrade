@@ -10,9 +10,9 @@ import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
 import com.google.android.gms.auth.api.signin.SignInAccount;
 import com.google.android.gms.common.annotation.KeepName;
 import com.google.android.gms.common.api.Status;
-import defpackage.ia3;
+import defpackage.mq3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @KeepName
 /* loaded from: classes.dex */
 public class SignInHubActivity extends FragmentActivity {
@@ -23,7 +23,7 @@ public class SignInHubActivity extends FragmentActivity {
     private int P;
     private Intent Q;
 
-    private final void i0(String str) {
+    private final void k0(String str) {
         Intent intent = new Intent(str);
         if (str.equals("com.google.android.gms.auth.GOOGLE_SIGN_IN")) {
             intent.setPackage("com.google.android.gms");
@@ -36,16 +36,16 @@ public class SignInHubActivity extends FragmentActivity {
         } catch (ActivityNotFoundException unused) {
             this.M = true;
             Log.w("AuthSignInClient", "Could not launch sign in Intent. Google Play Service is probably being updated...");
-            k0(17);
+            m0(17);
         }
     }
 
-    private final void j0() {
-        a0().c(0, null, new b(this, null));
+    private final void l0() {
+        c0().c(0, null, new b(this, null));
         R = false;
     }
 
-    private final void k0(int i) {
+    private final void m0(int i) {
         Status status = new Status(i);
         Intent intent = new Intent();
         intent.putExtra("googleSignInStatus", status);
@@ -59,11 +59,11 @@ public class SignInHubActivity extends FragmentActivity {
         return true;
     }
 
-    final /* synthetic */ int g0() {
+    final /* synthetic */ int i0() {
         return this.P;
     }
 
-    final /* synthetic */ Intent h0() {
+    final /* synthetic */ Intent j0() {
         return this.Q;
     }
 
@@ -78,20 +78,20 @@ public class SignInHubActivity extends FragmentActivity {
         }
         if (intent != null) {
             SignInAccount signInAccount = (SignInAccount) intent.getParcelableExtra("signInAccount");
-            if (signInAccount != null && signInAccount.c0() != null) {
-                GoogleSignInAccount c0 = signInAccount.c0();
-                if (c0 == null) {
+            if (signInAccount != null && signInAccount.m0() != null) {
+                GoogleSignInAccount m0 = signInAccount.m0();
+                if (m0 == null) {
                     Log.e("AuthSignInClient", "Google account is null");
-                    k0(12500);
+                    m0(12500);
                     return;
                 }
-                ia3.a(this).c(this.N.c0(), c0);
+                mq3.a(this).c(this.N.m0(), m0);
                 intent.removeExtra("signInAccount");
-                intent.putExtra("googleSignInAccount", c0);
+                intent.putExtra("googleSignInAccount", m0);
                 this.O = true;
                 this.P = i2;
                 this.Q = intent;
-                j0();
+                l0();
                 return;
             }
             if (intent.hasExtra("errorCode")) {
@@ -99,11 +99,11 @@ public class SignInHubActivity extends FragmentActivity {
                 if (intExtra == 13) {
                     intExtra = 12501;
                 }
-                k0(intExtra);
+                m0(intExtra);
                 return;
             }
         }
-        k0(8);
+        m0(8);
     }
 
     @Override // androidx.fragment.app.FragmentActivity, androidx.activity.ComponentActivity, androidx.core.app.ComponentActivity, android.app.Activity
@@ -113,12 +113,12 @@ public class SignInHubActivity extends FragmentActivity {
         String action = intent.getAction();
         if (action == null) {
             Log.e("AuthSignInClient", "Null action");
-            k0(12500);
+            m0(12500);
             return;
         }
         if (action.equals("com.google.android.gms.auth.NO_IMPL")) {
             Log.e("AuthSignInClient", "Action not implemented");
-            k0(12500);
+            m0(12500);
             return;
         }
         if (!action.equals("com.google.android.gms.auth.GOOGLE_SIGN_IN") && !action.equals("com.google.android.gms.auth.APPAUTH_SIGN_IN")) {
@@ -144,11 +144,11 @@ public class SignInHubActivity extends FragmentActivity {
         if (bundle == null) {
             if (R) {
                 setResult(0);
-                k0(12502);
+                m0(12502);
                 return;
             } else {
                 R = true;
-                i0(action);
+                k0(action);
                 return;
             }
         }
@@ -159,7 +159,7 @@ public class SignInHubActivity extends FragmentActivity {
             Intent intent2 = (Intent) bundle.getParcelable("signInResultData");
             if (intent2 != null) {
                 this.Q = intent2;
-                j0();
+                l0();
             } else {
                 Log.e("AuthSignInClient", "Sign in result data cannot be null");
                 setResult(0);

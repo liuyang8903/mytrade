@@ -4,13 +4,18 @@ import android.app.Dialog;
 import android.os.Bundle;
 import androidx.fragment.app.f;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class z6 extends f {
     @Override // androidx.fragment.app.f
-    public void A2(Dialog dialog, int i) {
+    public Dialog s2(Bundle bundle) {
+        return new y6(N(), r2());
+    }
+
+    @Override // androidx.fragment.app.f
+    public void z2(Dialog dialog, int i) {
         if (!(dialog instanceof y6)) {
-            super.A2(dialog, i);
+            super.z2(dialog, i);
             return;
         }
         y6 y6Var = (y6) dialog;
@@ -22,10 +27,5 @@ public class z6 extends f {
             }
         }
         y6Var.l(1);
-    }
-
-    @Override // androidx.fragment.app.f
-    public Dialog s2(Bundle bundle) {
-        return new y6(N(), r2());
     }
 }

@@ -1,47 +1,47 @@
 package defpackage;
 
-import java.util.Arrays;
-import java.util.Objects;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ni0 {
-    private final int a;
-    private final int b;
-    private final byte[] c;
-
-    public ni0(int i, int i2, byte[] bArr) {
-        this.a = i;
-        this.b = i2;
-        this.c = bArr;
+public abstract class ni0 {
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long g(long j) {
+        return li0.e((j << 1) + 1);
     }
 
-    public byte[] a() {
-        return this.c;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long h(long j) {
+        return (-4611686018426L > j || j >= 4611686018427L) ? g(jc2.h(j, -4611686018427387903L, 4611686018427387903L)) : i(k(j));
     }
 
-    public int b() {
-        return this.b;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long i(long j) {
+        return li0.e(j << 1);
     }
 
-    public int c() {
-        return this.a;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long j(long j) {
+        return (-4611686018426999999L > j || j >= 4611686018427000000L) ? g(l(j)) : i(j);
     }
 
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && getClass() == obj.getClass()) {
-            ni0 ni0Var = (ni0) obj;
-            if (this.a == ni0Var.a && this.b == ni0Var.b && Arrays.equals(this.c, ni0Var.c)) {
-                return true;
-            }
-        }
-        return false;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long k(long j) {
+        return j * 1000000;
     }
 
-    public int hashCode() {
-        return (Objects.hash(Integer.valueOf(this.a), Integer.valueOf(this.b)) * 31) + Arrays.hashCode(this.c);
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long l(long j) {
+        return j / 1000000;
+    }
+
+    public static final long m(int i, pi0 pi0Var) {
+        k61.e(pi0Var, "unit");
+        return pi0Var.compareTo(pi0.q) <= 0 ? i(qi0.b(i, pi0Var, pi0.n)) : n(i, pi0Var);
+    }
+
+    public static final long n(long j, pi0 pi0Var) {
+        k61.e(pi0Var, "unit");
+        pi0 pi0Var2 = pi0.n;
+        long b = qi0.b(4611686018426999999L, pi0Var2, pi0Var);
+        return ((-b) > j || j > b) ? g(jc2.h(qi0.a(j, pi0Var, pi0.p), -4611686018427387903L, 4611686018427387903L)) : i(qi0.b(j, pi0Var, pi0Var2));
     }
 }

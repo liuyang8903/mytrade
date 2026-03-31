@@ -1,49 +1,31 @@
 package defpackage;
 
-import java.lang.reflect.Field;
+import android.content.Context;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ka0 {
-    private static final void a(int i, int i2) {
-        if (i2 <= i) {
-            return;
-        }
-        throw new IllegalStateException(("Debug metadata version mismatch. Expected: " + i + ", got " + i2 + ". Please update the Kotlin standard library.").toString());
+public final class ka0 implements do0 {
+    private final y72 a;
+    private final y72 b;
+    private final y72 c;
+
+    public ka0(y72 y72Var, y72 y72Var2, y72 y72Var3) {
+        this.a = y72Var;
+        this.b = y72Var2;
+        this.c = y72Var3;
     }
 
-    private static final ja0 b(cc ccVar) {
-        return (ja0) ccVar.getClass().getAnnotation(ja0.class);
+    public static ka0 a(y72 y72Var, y72 y72Var2, y72 y72Var3) {
+        return new ka0(y72Var, y72Var2, y72Var3);
     }
 
-    private static final int c(cc ccVar) {
-        try {
-            Field declaredField = ccVar.getClass().getDeclaredField("label");
-            declaredField.setAccessible(true);
-            Object obj = declaredField.get(ccVar);
-            Integer num = obj instanceof Integer ? (Integer) obj : null;
-            return (num != null ? num.intValue() : 0) - 1;
-        } catch (Exception unused) {
-            return -1;
-        }
+    public static ja0 c(Context context, i10 i10Var, i10 i10Var2) {
+        return new ja0(context, i10Var, i10Var2);
     }
 
-    public static final StackTraceElement d(cc ccVar) {
-        String str;
-        v11.e(ccVar, "<this>");
-        ja0 b = b(ccVar);
-        if (b == null) {
-            return null;
-        }
-        a(1, b.v());
-        int c = c(ccVar);
-        int i = c < 0 ? -1 : b.l()[c];
-        String b2 = kg1.a.b(ccVar);
-        if (b2 == null) {
-            str = b.c();
-        } else {
-            str = b2 + '/' + b.c();
-        }
-        return new StackTraceElement(str, b.m(), b.f(), i);
+    @Override // defpackage.y72
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public ja0 get() {
+        return c((Context) this.a.get(), (i10) this.b.get(), (i10) this.c.get());
     }
 }

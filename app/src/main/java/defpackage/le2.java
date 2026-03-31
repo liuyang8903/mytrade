@@ -1,78 +1,63 @@
 package defpackage;
 
-import android.graphics.Canvas;
-import android.graphics.Path;
-import android.graphics.RectF;
-import android.os.Build;
-import android.view.View;
-import defpackage.dj;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class le2 {
-    he2 c;
-    boolean a = false;
-    boolean b = false;
-    RectF d = new RectF();
-    final Path e = new Path();
+public class le2 {
+    private a a;
+    private Object b;
+    private String c;
 
-    public static le2 a(View view) {
-        int i = Build.VERSION.SDK_INT;
-        return i >= 33 ? new oe2(view) : i >= 22 ? new ne2(view) : new me2();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum a {
+        LOADING,
+        SUCCESS,
+        ERROR,
+        NOT_MODIFIED
     }
 
-    private boolean d() {
-        RectF rectF = this.d;
-        return rectF.left <= rectF.right && rectF.top <= rectF.bottom;
+    private le2(a aVar, Object obj, String str) {
+        this.a = aVar;
+        this.b = obj;
+        this.c = str;
     }
 
-    private void k() {
-        if (!d() || this.c == null) {
-            return;
-        }
-        ie2.k().e(this.c, 1.0f, this.d, this.e);
+    public static le2 a() {
+        return b(null);
     }
 
-    abstract void b(View view);
+    public static le2 b(String str) {
+        return c(str, null);
+    }
 
-    public boolean c() {
+    public static le2 c(String str, Object obj) {
+        return new le2(a.ERROR, obj, str);
+    }
+
+    public static le2 g() {
+        return h(null);
+    }
+
+    public static le2 h(Object obj) {
+        return new le2(a.LOADING, obj, null);
+    }
+
+    public static le2 i(Object obj) {
+        return new le2(a.SUCCESS, obj, null);
+    }
+
+    public Object d() {
+        return this.b;
+    }
+
+    public String e() {
+        return this.c;
+    }
+
+    public a f() {
         return this.a;
     }
 
-    public void e(Canvas canvas, dj.a aVar) {
-        if (!j() || this.e.isEmpty()) {
-            aVar.a(canvas);
-            return;
-        }
-        canvas.save();
-        canvas.clipPath(this.e);
-        aVar.a(canvas);
-        canvas.restore();
+    public String toString() {
+        return "Resource{status=" + this.a + ", data=" + this.b + ", error=" + this.c + '}';
     }
-
-    public void f(View view, RectF rectF) {
-        this.d = rectF;
-        k();
-        b(view);
-    }
-
-    public void g(View view, he2 he2Var) {
-        this.c = he2Var;
-        k();
-        b(view);
-    }
-
-    public void h(View view, boolean z) {
-        if (z != this.a) {
-            this.a = z;
-            b(view);
-        }
-    }
-
-    public void i(View view, boolean z) {
-        this.b = z;
-        b(view);
-    }
-
-    abstract boolean j();
 }

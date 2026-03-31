@@ -1,25 +1,108 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Iterator;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class kn2 extends an2 {
-    public final Runnable o;
+public abstract class kn2 {
 
-    public kn2(Runnable runnable, long j, en2 en2Var) {
-        super(j, en2Var);
-        this.o = runnable;
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements Iterator, b91 {
+        private int m;
+        final /* synthetic */ gn2 n;
 
-    @Override // java.lang.Runnable
-    public void run() {
-        try {
-            this.o.run();
-        } finally {
-            this.n.a();
+        a(gn2 gn2Var) {
+            this.n = gn2Var;
+            this.m = gn2Var.d();
+        }
+
+        @Override // java.util.Iterator
+        /* renamed from: c, reason: merged with bridge method [inline-methods] */
+        public gn2 next() {
+            gn2 gn2Var = this.n;
+            int d = gn2Var.d();
+            int i = this.m;
+            this.m = i - 1;
+            return gn2Var.f(d - i);
+        }
+
+        @Override // java.util.Iterator
+        public boolean hasNext() {
+            return this.m > 0;
+        }
+
+        @Override // java.util.Iterator
+        public void remove() {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
         }
     }
 
-    public String toString() {
-        return "Task[" + ma0.a(this.o) + '@' + ma0.b(this.o) + ", " + this.m + ", " + this.n + ']';
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b implements Iterator, b91 {
+        private int m;
+        final /* synthetic */ gn2 n;
+
+        b(gn2 gn2Var) {
+            this.n = gn2Var;
+            this.m = gn2Var.d();
+        }
+
+        @Override // java.util.Iterator
+        /* renamed from: c, reason: merged with bridge method [inline-methods] */
+        public String next() {
+            gn2 gn2Var = this.n;
+            int d = gn2Var.d();
+            int i = this.m;
+            this.m = i - 1;
+            return gn2Var.e(d - i);
+        }
+
+        @Override // java.util.Iterator
+        public boolean hasNext() {
+            return this.m > 0;
+        }
+
+        @Override // java.util.Iterator
+        public void remove() {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class c implements Iterable, b91 {
+        final /* synthetic */ gn2 m;
+
+        public c(gn2 gn2Var) {
+            this.m = gn2Var;
+        }
+
+        @Override // java.lang.Iterable
+        public Iterator iterator() {
+            return new a(this.m);
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class d implements Iterable, b91 {
+        final /* synthetic */ gn2 m;
+
+        public d(gn2 gn2Var) {
+            this.m = gn2Var;
+        }
+
+        @Override // java.lang.Iterable
+        public Iterator iterator() {
+            return new b(this.m);
+        }
+    }
+
+    public static final Iterable a(gn2 gn2Var) {
+        k61.e(gn2Var, "<this>");
+        return new c(gn2Var);
+    }
+
+    public static final Iterable b(gn2 gn2Var) {
+        k61.e(gn2Var, "<this>");
+        return new d(gn2Var);
     }
 }

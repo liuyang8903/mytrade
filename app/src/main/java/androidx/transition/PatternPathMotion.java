@@ -6,11 +6,11 @@ import android.graphics.Matrix;
 import android.graphics.Path;
 import android.graphics.PathMeasure;
 import android.util.AttributeSet;
-import defpackage.nt1;
-import defpackage.rs2;
+import defpackage.k53;
+import defpackage.p12;
 import org.xmlpull.v1.XmlPullParser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class PatternPathMotion extends PathMotion {
     private Path a;
@@ -20,11 +20,11 @@ public class PatternPathMotion extends PathMotion {
     public PatternPathMotion(Context context, AttributeSet attributeSet) {
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.k);
         try {
-            String i = rs2.i(obtainStyledAttributes, (XmlPullParser) attributeSet, "patternPathData", 0);
+            String i = k53.i(obtainStyledAttributes, (XmlPullParser) attributeSet, "patternPathData", 0);
             if (i == null) {
                 throw new RuntimeException("pathData must be supplied for patternPathMotion");
             }
-            c(nt1.e(i));
+            c(p12.e(i));
         } finally {
             obtainStyledAttributes.recycle();
         }

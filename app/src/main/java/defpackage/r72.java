@@ -1,33 +1,120 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.AbstractList;
+import java.util.Arrays;
+import java.util.RandomAccess;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class r72 implements jl0 {
-    private final ny1 a;
-    private final ny1 b;
-    private final ny1 c;
-    private final ny1 d;
-    private final ny1 e;
+final class r72 extends v implements RandomAccess {
+    private static final r72 p = new r72(new Object[0], 0, false);
+    private Object[] n;
+    private int o;
 
-    public r72(ny1 ny1Var, ny1 ny1Var2, ny1 ny1Var3, ny1 ny1Var4, ny1 ny1Var5) {
-        this.a = ny1Var;
-        this.b = ny1Var2;
-        this.c = ny1Var3;
-        this.d = ny1Var4;
-        this.e = ny1Var5;
+    private r72(Object[] objArr, int i, boolean z) {
+        super(z);
+        this.n = objArr;
+        this.o = i;
     }
 
-    public static r72 a(ny1 ny1Var, ny1 ny1Var2, ny1 ny1Var3, ny1 ny1Var4, ny1 ny1Var5) {
-        return new r72(ny1Var, ny1Var2, ny1Var3, ny1Var4, ny1Var5);
+    private static Object[] d(int i) {
+        return new Object[i];
     }
 
-    public static q72 c(p00 p00Var, p00 p00Var2, Object obj, Object obj2, ny1 ny1Var) {
-        return new q72(p00Var, p00Var2, (sj0) obj, (q92) obj2, ny1Var);
+    public static r72 f() {
+        return p;
     }
 
-    @Override // defpackage.ny1
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public q72 get() {
-        return c((p00) this.a.get(), (p00) this.b.get(), this.c.get(), this.d.get(), this.e);
+    private void h(int i) {
+        if (i < 0 || i >= this.o) {
+            throw new IndexOutOfBoundsException(i(i));
+        }
+    }
+
+    private String i(int i) {
+        return "Index:" + i + ", Size:" + this.o;
+    }
+
+    @Override // java.util.AbstractList, java.util.AbstractCollection, java.util.Collection, java.util.List
+    public boolean add(Object obj) {
+        a();
+        int i = this.o;
+        Object[] objArr = this.n;
+        if (i == objArr.length) {
+            this.n = Arrays.copyOf(objArr, ((i * 3) / 2) + 1);
+        }
+        Object[] objArr2 = this.n;
+        int i2 = this.o;
+        this.o = i2 + 1;
+        objArr2[i2] = obj;
+        ((AbstractList) this).modCount++;
+        return true;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public Object get(int i) {
+        h(i);
+        return this.n[i];
+    }
+
+    @Override // j61.b
+    /* renamed from: k, reason: merged with bridge method [inline-methods] */
+    public r72 A(int i) {
+        if (i >= this.o) {
+            return new r72(Arrays.copyOf(this.n, i), this.o, true);
+        }
+        throw new IllegalArgumentException();
+    }
+
+    @Override // defpackage.v, java.util.AbstractList, java.util.List
+    public Object remove(int i) {
+        a();
+        h(i);
+        Object[] objArr = this.n;
+        Object obj = objArr[i];
+        if (i < this.o - 1) {
+            System.arraycopy(objArr, i + 1, objArr, i, (r2 - i) - 1);
+        }
+        this.o--;
+        ((AbstractList) this).modCount++;
+        return obj;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public Object set(int i, Object obj) {
+        a();
+        h(i);
+        Object[] objArr = this.n;
+        Object obj2 = objArr[i];
+        objArr[i] = obj;
+        ((AbstractList) this).modCount++;
+        return obj2;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public int size() {
+        return this.o;
+    }
+
+    @Override // java.util.AbstractList, java.util.List
+    public void add(int i, Object obj) {
+        int i2;
+        a();
+        if (i >= 0 && i <= (i2 = this.o)) {
+            Object[] objArr = this.n;
+            if (i2 < objArr.length) {
+                System.arraycopy(objArr, i, objArr, i + 1, i2 - i);
+            } else {
+                Object[] d = d(((i2 * 3) / 2) + 1);
+                System.arraycopy(this.n, 0, d, 0, i);
+                System.arraycopy(this.n, i, d, i + 1, this.o - i);
+                this.n = d;
+            }
+            this.n[i] = obj;
+            this.o++;
+            ((AbstractList) this).modCount++;
+            return;
+        }
+        throw new IndexOutOfBoundsException(i(i));
     }
 }

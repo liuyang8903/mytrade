@@ -16,9 +16,9 @@ import android.widget.EditText;
 import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.of1;
-import defpackage.u10;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.u20;
 import net.metaquotes.common.ui.MetaTraderSpinner;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.MQString;
@@ -26,17 +26,17 @@ import net.metaquotes.metatrader4.types.MailAddress;
 import net.metaquotes.metatrader4.types.MailMessage;
 import net.metaquotes.metatrader4.ui.mail.SendMailFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SendMailFragment extends c implements TextWatcher {
     private MailMessage K0;
-    e62 O0;
+    jg2 O0;
     private long J0 = 0;
     private TextView L0 = null;
     private EditText M0 = null;
     private EditText N0 = null;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends BaseAdapter {
         final Context m;
         private int n;
@@ -105,7 +105,7 @@ public class SendMailFragment extends c implements TextWatcher {
         }
     }
 
-    private MQString I2(EditText editText) {
+    private MQString J2(EditText editText) {
         Editable text;
         if (editText == null || (text = editText.getText()) == null) {
             return null;
@@ -116,11 +116,11 @@ public class SendMailFragment extends c implements TextWatcher {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void J2(View view) {
+    public /* synthetic */ void K2(View view) {
         this.M0.requestFocus();
     }
 
-    private boolean K2() {
+    private boolean L2() {
         EditText editText;
         View s0 = s0();
         if (s0 == null) {
@@ -130,31 +130,31 @@ public class SendMailFragment extends c implements TextWatcher {
         if (this.M0 == null || (editText = this.N0) == null || metaTraderSpinner == null) {
             return false;
         }
-        MQString I2 = I2(editText);
-        MQString I22 = I2(this.M0);
-        if (TextUtils.isEmpty(I2)) {
+        MQString J2 = J2(editText);
+        MQString J22 = J2(this.M0);
+        if (TextUtils.isEmpty(J2)) {
             this.N0.requestFocus();
-            I2.e();
-            I22.e();
+            J2.e();
+            J22.e();
             return false;
         }
-        if (TextUtils.isEmpty(I22)) {
+        if (TextUtils.isEmpty(J22)) {
             this.M0.requestFocus();
-            I2.e();
-            I22.e();
+            J2.e();
+            J22.e();
             return false;
         }
         MailAddress mailAddress = (MailAddress) metaTraderSpinner.getSelectedItem();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        if (r0 != null && mailAddress != null && I22 != null && I2 != null && r0.mailSend(mailAddress.a, I22, I22.toString(), I2, I2.length())) {
+        if (r0 != null && mailAddress != null && J22 != null && J2 != null && r0.mailSend(mailAddress.a, J22, J22.toString(), J2, J2.length())) {
             NavHostFragment.o2(this).P();
         }
-        I2.e();
-        I22.e();
+        J2.e();
+        J22.e();
         return true;
     }
 
-    private void L2(MetaTraderSpinner metaTraderSpinner, a aVar) {
+    private void M2(MetaTraderSpinner metaTraderSpinner, a aVar) {
         if (this.K0 != null) {
             for (int i = 0; i < aVar.getCount(); i++) {
                 MailAddress mailAddress = (MailAddress) aVar.getItem(i);
@@ -175,13 +175,13 @@ public class SendMailFragment extends c implements TextWatcher {
         }
     }
 
-    private void M2() {
-        u2();
+    private void N2() {
+        v2();
     }
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        if (!of1.j()) {
+        if (!ml1.j()) {
             Z1(true);
         }
         Bundle L = L();
@@ -197,22 +197,22 @@ public class SendMailFragment extends c implements TextWatcher {
 
     @Override // android.text.TextWatcher
     public void afterTextChanged(Editable editable) {
-        M2();
+        N2();
     }
 
     @Override // androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
-        return menuItem.getItemId() == R.id.menu_mail_send ? K2() : super.c1(menuItem);
+        return menuItem.getItemId() == R.id.menu_mail_send ? L2() : super.c1(menuItem);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        C2();
-        z2(R.string.menu_mail);
+        D2();
+        A2(R.string.menu_mail);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         MailMessage mailMessage;
         String str;
@@ -224,10 +224,10 @@ public class SendMailFragment extends c implements TextWatcher {
         this.M0 = (EditText) view.findViewById(R.id.param_subject);
         TextView textView = this.L0;
         if (textView != null) {
-            textView.setOnClickListener(new View.OnClickListener() { // from class: nb2
+            textView.setOnClickListener(new View.OnClickListener() { // from class: mm2
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) {
-                    SendMailFragment.this.J2(view2);
+                    SendMailFragment.this.K2(view2);
                 }
             });
         }
@@ -241,7 +241,7 @@ public class SendMailFragment extends c implements TextWatcher {
         }
         if (metaTraderSpinner != null) {
             metaTraderSpinner.setAdapter((SpinnerAdapter) aVar);
-            L2(metaTraderSpinner, aVar);
+            M2(metaTraderSpinner, aVar);
         }
         EditText editText3 = (EditText) view.findViewById(R.id.param_subject);
         if (editText3 != null && (mailMessage = this.K0) != null && (str = mailMessage.b) != null) {
@@ -261,17 +261,17 @@ public class SendMailFragment extends c implements TextWatcher {
                 editText3.setText("Re: " + this.K0.b);
             }
         }
-        if (of1.j()) {
-            M2();
+        if (ml1.j()) {
+            N2();
         }
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        super.w2(menu, menuInflater);
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        super.x2(menu, menuInflater);
         boolean z = false;
         MenuItem add = menu.add(0, R.id.menu_mail_send, 0, R.string.mail_send);
-        add.setIcon(new u10(N()).d(R.drawable.ic_send_mail));
+        add.setIcon(new u20(N()).d(R.drawable.ic_send_mail));
         add.setShowAsAction(2);
         EditText editText = this.N0;
         if (editText == null || this.M0 == null) {

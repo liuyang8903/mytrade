@@ -3,17 +3,17 @@ package androidx.emoji2.text;
 import android.os.Build;
 import android.text.Spannable;
 import android.text.SpannableString;
-import defpackage.iw1;
-import defpackage.vu2;
+import defpackage.j83;
+import defpackage.v42;
 import java.util.stream.IntStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class n implements Spannable {
     private boolean m = false;
     private Spannable n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         static IntStream a(CharSequence charSequence) {
             IntStream chars;
@@ -28,24 +28,24 @@ class n implements Spannable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         b() {
         }
 
         boolean a(CharSequence charSequence) {
-            return charSequence instanceof iw1;
+            return charSequence instanceof v42;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c extends b {
         c() {
         }
 
         @Override // androidx.emoji2.text.n.b
         boolean a(CharSequence charSequence) {
-            return vu2.a(charSequence) || (charSequence instanceof iw1);
+            return j83.a(charSequence) || (charSequence instanceof v42);
         }
     }
 

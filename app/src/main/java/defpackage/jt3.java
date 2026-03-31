@@ -1,64 +1,100 @@
 package defpackage;
 
-import java.util.ListIterator;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class jt3 implements ListIterator {
-    final ListIterator m;
-    final /* synthetic */ int n;
-    final /* synthetic */ lt3 o;
+public class jt3 implements rt3, gt3 {
+    final Map m = new HashMap();
 
-    jt3(lt3 lt3Var, int i) {
-        nr3 nr3Var;
-        this.o = lt3Var;
-        this.n = i;
-        nr3Var = lt3Var.m;
-        this.m = nr3Var.listIterator(i);
+    @Override // defpackage.gt3
+    public final boolean a(String str) {
+        return this.m.containsKey(str);
     }
 
-    @Override // java.util.ListIterator
-    public final /* synthetic */ void add(Object obj) {
-        throw new UnsupportedOperationException();
+    public final List b() {
+        return new ArrayList(this.m.keySet());
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final boolean hasNext() {
-        return this.m.hasNext();
+    @Override // defpackage.rt3
+    public final rt3 d() {
+        jt3 jt3Var = new jt3();
+        for (Map.Entry entry : this.m.entrySet()) {
+            if (entry.getValue() instanceof gt3) {
+                jt3Var.m.put((String) entry.getKey(), (rt3) entry.getValue());
+            } else {
+                jt3Var.m.put((String) entry.getKey(), ((rt3) entry.getValue()).d());
+            }
+        }
+        return jt3Var;
     }
 
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.m.hasPrevious();
+    @Override // defpackage.rt3
+    public final Double e() {
+        return Double.valueOf(Double.NaN);
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final /* bridge */ /* synthetic */ Object next() {
-        return (String) this.m.next();
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof jt3) {
+            return this.m.equals(((jt3) obj).m);
+        }
+        return false;
     }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.m.nextIndex();
+    @Override // defpackage.rt3
+    public final String f() {
+        return "[object Object]";
     }
 
-    @Override // java.util.ListIterator
-    public final /* bridge */ /* synthetic */ Object previous() {
-        return (String) this.m.previous();
+    @Override // defpackage.rt3
+    public final Boolean h() {
+        return Boolean.TRUE;
     }
 
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.m.previousIndex();
+    public final int hashCode() {
+        return this.m.hashCode();
     }
 
-    @Override // java.util.ListIterator, java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException();
+    @Override // defpackage.rt3
+    public final Iterator i() {
+        return bt3.b(this.m);
     }
 
-    @Override // java.util.ListIterator
-    public final /* synthetic */ void set(Object obj) {
-        throw new UnsupportedOperationException();
+    @Override // defpackage.rt3
+    public rt3 k(String str, v14 v14Var, List list) {
+        return "toString".equals(str) ? new au3(toString()) : bt3.a(this, new au3(str), v14Var, list);
+    }
+
+    @Override // defpackage.gt3
+    public final void m(String str, rt3 rt3Var) {
+        if (rt3Var == null) {
+            this.m.remove(str);
+        } else {
+            this.m.put(str, rt3Var);
+        }
+    }
+
+    @Override // defpackage.gt3
+    public final rt3 n(String str) {
+        return this.m.containsKey(str) ? (rt3) this.m.get(str) : rt3.e;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("{");
+        if (!this.m.isEmpty()) {
+            for (String str : this.m.keySet()) {
+                sb.append(String.format("%s: %s,", str, this.m.get(str)));
+            }
+            sb.deleteCharAt(sb.lastIndexOf(","));
+        }
+        sb.append("}");
+        return sb.toString();
     }
 }

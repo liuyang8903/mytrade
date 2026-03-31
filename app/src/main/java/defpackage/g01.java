@@ -1,43 +1,96 @@
 package defpackage;
 
+import android.app.Activity;
 import android.content.Context;
-import java.nio.ByteBuffer;
-import net.metaquotes.metatrader4.R;
+import android.content.ContextWrapper;
+import android.os.Bundle;
+import android.view.LayoutInflater;
+import androidx.fragment.app.f;
+import androidx.lifecycle.f0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class g01 extends xy0 {
-    public g01(Context context) {
-        super(context);
+abstract class g01 extends f implements zw0 {
+    private ContextWrapper F0;
+    private volatile vt0 H0;
+    private boolean G0 = false;
+    private final Object I0 = new Object();
+    private boolean J0 = false;
+
+    g01() {
     }
 
-    @Override // d01.c
-    public int a(int i) {
-        return R.string.period;
+    private void D2() {
+        if (this.F0 == null) {
+            this.F0 = vt0.b(super.N(), this);
+            this.G0 = xt0.a(super.N());
+        }
     }
 
-    @Override // d01.c
-    public int getCount() {
-        return 1;
+    public final vt0 B2() {
+        if (this.H0 == null) {
+            synchronized (this.I0) {
+                try {
+                    if (this.H0 == null) {
+                        this.H0 = C2();
+                    }
+                } finally {
+                }
+            }
+        }
+        return this.H0;
     }
 
-    @Override // d01.c
-    public int getType(int i) {
-        return 1;
+    protected vt0 C2() {
+        return new vt0(this);
     }
 
-    @Override // defpackage.xy0, d01.c
-    public String j(Context context, int i) {
-        return i == 0 ? context.getString(R.string.rvi_style) : context.getString(R.string.signal_line_style);
+    protected void E2() {
+        if (this.J0) {
+            return;
+        }
+        this.J0 = true;
+        ((g4) e()).v0((f4) l83.a(this));
     }
 
-    @Override // defpackage.xy0
-    public void k(int i, Object obj, ByteBuffer byteBuffer) {
-        byteBuffer.asIntBuffer().put(((Integer) obj).intValue());
+    @Override // androidx.fragment.app.Fragment
+    public void K0(Activity activity) {
+        super.K0(activity);
+        ContextWrapper contextWrapper = this.F0;
+        z42.d(contextWrapper == null || vt0.d(contextWrapper) == activity, "onAttach called multiple times with different Context! Hilt Fragments should not be retained.", new Object[0]);
+        D2();
+        E2();
     }
 
-    @Override // defpackage.xy0
-    public String r(int i, ByteBuffer byteBuffer) {
-        return String.valueOf(byteBuffer.asIntBuffer().get());
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public void L0(Context context) {
+        super.L0(context);
+        D2();
+        E2();
+    }
+
+    @Override // androidx.fragment.app.Fragment
+    public Context N() {
+        if (super.N() == null && !this.G0) {
+            return null;
+        }
+        D2();
+        return this.F0;
+    }
+
+    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
+    public LayoutInflater X0(Bundle bundle) {
+        LayoutInflater X0 = super.X0(bundle);
+        return X0.cloneInContext(vt0.c(X0, this));
+    }
+
+    @Override // defpackage.yw0
+    public final Object e() {
+        return B2().e();
+    }
+
+    @Override // androidx.fragment.app.Fragment, androidx.lifecycle.g
+    public f0.c i() {
+        return sd0.b(this, super.i());
     }
 }

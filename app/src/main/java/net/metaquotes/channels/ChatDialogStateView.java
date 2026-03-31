@@ -7,11 +7,11 @@ import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.j02;
-import defpackage.pf1;
-import defpackage.u02;
+import defpackage.ea2;
+import defpackage.nl1;
+import defpackage.t92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChatDialogStateView extends View {
     private static RectF s = new RectF();
@@ -38,13 +38,13 @@ public class ChatDialogStateView extends View {
     }
 
     private void setupUi(Context context) {
-        this.m = context.getResources().getColor(j02.c);
-        Drawable drawable = context.getDrawable(u02.m);
+        this.m = context.getResources().getColor(t92.c);
+        Drawable drawable = context.getDrawable(ea2.m);
         this.q = drawable;
         if (drawable != null) {
             this.q = drawable.mutate();
         }
-        Drawable drawable2 = context.getDrawable(u02.l);
+        Drawable drawable2 = context.getDrawable(ea2.l);
         this.r = drawable2;
         if (drawable2 != null) {
             this.r = drawable2.mutate();
@@ -88,30 +88,30 @@ public class ChatDialogStateView extends View {
             int r0 = r5.unreadCount
             r4.n = r0
             long r0 = r5.titleUser
-            r2 = 0
-            int r3 = (r0 > r6 ? 1 : (r0 == r6 ? 0 : -1))
-            if (r3 != 0) goto L14
+            int r0 = (r0 > r6 ? 1 : (r0 == r6 ? 0 : -1))
+            r1 = 0
+            if (r0 != 0) goto L14
             int r0 = r5.totalUsers
-            r1 = 1
-            if (r0 <= r1) goto L14
+            r2 = 1
+            if (r0 <= r2) goto L14
             goto L15
         L14:
-            r1 = 0
+            r2 = r1
         L15:
-            r4.o = r1
+            r4.o = r2
             boolean r0 = r5.isUnseen()
             r4.p = r0
             if (r8 == 0) goto L2a
             int r8 = r4.n
             if (r8 > 0) goto L2c
-            long r0 = r5.titleUser
-            int r5 = (r0 > r6 ? 1 : (r0 == r6 ? 0 : -1))
+            long r2 = r5.titleUser
+            int r5 = (r2 > r6 ? 1 : (r2 == r6 ? 0 : -1))
             if (r5 != 0) goto L2a
             goto L2c
         L2a:
-            r2 = 8
+            r1 = 8
         L2c:
-            r4.setVisibility(r2)
+            r4.setVisibility(r1)
             r4.invalidate()
             return
         */
@@ -133,7 +133,7 @@ public class ChatDialogStateView extends View {
             return;
         }
         t.setColor(this.m);
-        int b = (int) pf1.b(8.0f);
+        int b = (int) nl1.b(8.0f);
         int min = Math.min(getWidth(), getHeight());
         if (min <= b) {
             b = min;

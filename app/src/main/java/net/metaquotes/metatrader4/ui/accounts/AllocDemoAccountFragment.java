@@ -14,52 +14,52 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.e62;
-import defpackage.jl1;
-import defpackage.n1;
-import defpackage.of1;
-import defpackage.sg2;
-import defpackage.sy1;
-import defpackage.u10;
-import defpackage.ug1;
-import defpackage.yn2;
+import defpackage.as2;
+import defpackage.c03;
+import defpackage.d82;
+import defpackage.g1;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.rr1;
+import defpackage.u20;
+import defpackage.vm1;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.types.DemoResultRecord;
 import net.metaquotes.metatrader4.types.ServerRecord;
 import net.metaquotes.metatrader4.ui.accounts.AllocDemoAccountFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AllocDemoAccountFragment extends n implements View.OnClickListener {
-    e62 L0;
+    jg2 L0;
     private DemoResultRecord J0 = null;
     private ServerRecord K0 = null;
-    private final sy1 M0 = new sy1() { // from class: o4
-        @Override // defpackage.sy1
+    private final d82 M0 = new d82() { // from class: i4
+        @Override // defpackage.d82
         public final void a(int i, int i2, Object obj) {
-            AllocDemoAccountFragment.this.J2(i, i2, obj);
+            AllocDemoAccountFragment.this.K2(i, i2, obj);
         }
     };
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void J2(int i, int i2, Object obj) {
-        n1 w = n1.w();
+    public /* synthetic */ void K2(int i, int i2, Object obj) {
+        g1 w = g1.w();
         if (this.J0 == null) {
             this.J0 = w.q();
         }
-        Q2();
+        R2();
     }
 
-    private void K2() {
-        if (of1.j()) {
+    private void L2() {
+        if (ml1.j()) {
             this.L0.c(this);
         } else {
-            this.L0.b(R.id.content, R.id.nav_accounts, null, new jl1.a().g(R.id.nav_accounts, true).a());
+            this.L0.b(R.id.content, R.id.nav_accounts, null, new rr1.a().g(R.id.nav_accounts, true).a());
         }
     }
 
-    private void P2(View view, ServerRecord serverRecord) {
+    private void Q2(View view, ServerRecord serverRecord) {
         if (serverRecord == null || view == null) {
             return;
         }
@@ -71,11 +71,11 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         if (textView2 != null) {
             textView2.setText(serverRecord.n);
         }
-        ug1.E((ImageView) view.findViewById(R.id.icon), serverRecord, false);
+        vm1.F((ImageView) view.findViewById(R.id.icon), serverRecord, false);
     }
 
-    private void Q2() {
-        n1 w = n1.w();
+    private void R2() {
+        g1 w = g1.w();
         if (w == null) {
             return;
         }
@@ -86,28 +86,28 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
             if (p != 0) {
                 if (p != 1) {
                     if (p != 2) {
-                        if (p == 3 && w.Q() == n1.e.IDLE) {
-                            sg2.b(3, H());
-                            O2(R.string.cant_alloc_demo);
+                        if (p == 3 && w.Q() == g1.e.IDLE) {
+                            as2.b(3, H());
+                            P2(R.string.cant_alloc_demo);
                         }
                     } else if (this.J0 != null) {
                         this.K0 = w.r();
                         DemoResultRecord demoResultRecord = this.J0;
-                        I2(p, demoResultRecord.a, demoResultRecord.b, demoResultRecord.c);
+                        J2(p, demoResultRecord.a, demoResultRecord.b, demoResultRecord.c);
                     }
                 }
             } else if (r != null) {
-                N2(i0.getString(R.string.connecting_to, r.m));
+                O2(i0.getString(R.string.connecting_to, r.m));
             }
-            S2();
-            u2();
+            T2();
+            v2();
         }
-        M2(R.string.allocating_account);
-        S2();
-        u2();
+        N2(R.string.allocating_account);
+        T2();
+        v2();
     }
 
-    private void R2(int i) {
+    private void S2(int i) {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -141,8 +141,8 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         }
     }
 
-    private void S2() {
-        n1 w = n1.w();
+    private void T2() {
+        g1 w = g1.w();
         if (w == null) {
             return;
         }
@@ -155,7 +155,7 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         if (s0 == null) {
             return;
         }
-        P2(s0, r);
+        Q2(s0, r);
         TextView textView = (TextView) s0.findViewById(R.id.name);
         if (textView != null) {
             textView.setText(t);
@@ -170,8 +170,8 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         }
     }
 
-    public void I2(int i, long j, String str, String str2) {
-        R2(i);
+    public void J2(int i, long j, String str, String str2) {
+        S2(i);
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -195,16 +195,16 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         Settings.m("Registration.FirstRun", false);
     }
 
-    @Override // net.metaquotes.metatrader4.ui.accounts.n, defpackage.vv0, androidx.fragment.app.Fragment
+    @Override // net.metaquotes.metatrader4.ui.accounts.n, defpackage.i01, androidx.fragment.app.Fragment
     public void L0(Context context) {
         super.L0(context);
-        if (of1.j()) {
+        if (ml1.j()) {
             return;
         }
         Z1(true);
     }
 
-    void L2(int i) {
+    void M2(int i) {
         DemoResultRecord demoResultRecord;
         Toast makeText;
         FragmentActivity H = H();
@@ -213,29 +213,29 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
             if (r0 != null && (demoResultRecord = this.J0) != null) {
                 r0.k(demoResultRecord.a);
             }
-            K2();
+            L2();
             return;
         }
         if (i == 1) {
-            O2(R.string.allocation_terminated);
-            n1 w = n1.w();
+            P2(R.string.allocation_terminated);
+            g1 w = g1.w();
             if (w != null) {
                 w.n();
             }
-            K2();
+            L2();
             return;
         }
         if (i != 3 || this.J0 == null || this.K0 == null) {
             return;
         }
-        yn2.b(H(), "Server: " + this.K0.m + "\r\nCompany: " + this.K0.n + "\r\nLogin: " + this.J0.a + "\r\nPassword: " + this.J0.b + "\r\nInvestor: " + this.J0.c + "\r\n");
+        c03.b(H(), "Server: " + this.K0.m + "\r\nCompany: " + this.K0.n + "\r\nLogin: " + this.J0.a + "\r\nPassword: " + this.J0.b + "\r\nInvestor: " + this.J0.c + "\r\n");
         if (H == null || (makeText = Toast.makeText(H(), R.string.account_info_was_copied, 1)) == null) {
             return;
         }
         makeText.show();
     }
 
-    public void M2(int i) {
+    public void N2(int i) {
         TextView textView;
         View s0 = s0();
         if (s0 == null || (textView = (TextView) s0.findViewById(R.id.connection_status)) == null) {
@@ -244,7 +244,7 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         textView.setText(i);
     }
 
-    public void N2(CharSequence charSequence) {
+    public void O2(CharSequence charSequence) {
         TextView textView;
         View s0 = s0();
         if (s0 == null || (textView = (TextView) s0.findViewById(R.id.connection_status)) == null) {
@@ -253,7 +253,7 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         textView.setText(charSequence);
     }
 
-    public void O2(int i) {
+    public void P2(int i) {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -278,24 +278,24 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         if (menuItem.getItemId() != R.id.menu_copy) {
             return super.c1(menuItem);
         }
-        L2(3);
+        M2(3);
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        D2();
-        z2(R.string.open_demo_account_title);
-        y2(o0(R.string.demo_account_request));
+        E2();
+        A2(R.string.open_demo_account_title);
+        z2(o0(R.string.demo_account_request));
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        n1 w = n1.w();
+        g1 w = g1.w();
         if (r0 == null || w == null) {
             return;
         }
         r0.e((short) 32758, this.M0);
         w.N();
-        Q2();
+        R2();
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -308,10 +308,10 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         r0.f((short) 32758, this.M0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        S2();
+        T2();
         View findViewById = view.findViewById(R.id.cancel_button);
         if (findViewById != null) {
             findViewById.setOnClickListener(this);
@@ -326,14 +326,14 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
     public void onClick(View view) {
         int id = view.getId();
         if (id == R.id.ready_button) {
-            L2(0);
+            M2(0);
         } else if (id == R.id.cancel_button) {
-            L2(1);
+            M2(1);
         }
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         FragmentActivity H = H();
         if (H == null || H.getResources() == null) {
             return;
@@ -341,7 +341,7 @@ public class AllocDemoAccountFragment extends n implements View.OnClickListener 
         MenuItem add = menu.add(0, R.id.menu_copy, 0, R.string.copy_to_clipboard);
         if (add != null) {
             add.setShowAsAction(2);
-            add.setIcon(new u10(N()).d(R.drawable.ic_copy));
+            add.setIcon(new u20(N()).d(R.drawable.ic_copy));
             add.setEnabled(this.J0 != null);
         }
     }

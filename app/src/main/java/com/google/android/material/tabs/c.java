@@ -4,10 +4,10 @@ import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.view.View;
 import com.google.android.material.tabs.TabLayout;
-import defpackage.az2;
-import defpackage.p5;
+import defpackage.q5;
+import defpackage.vc3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class c {
     c() {
@@ -20,7 +20,7 @@ class c {
     static RectF b(TabLayout.i iVar, int i) {
         int contentWidth = iVar.getContentWidth();
         int contentHeight = iVar.getContentHeight();
-        int g = (int) az2.g(iVar.getContext(), i);
+        int g = (int) vc3.g(iVar.getContext(), i);
         if (contentWidth < g) {
             contentWidth = g;
         }
@@ -38,6 +38,6 @@ class c {
     void d(TabLayout tabLayout, View view, View view2, float f, Drawable drawable) {
         RectF a = a(tabLayout, view);
         RectF a2 = a(tabLayout, view2);
-        drawable.setBounds(p5.c((int) a.left, (int) a2.left, f), drawable.getBounds().top, p5.c((int) a.right, (int) a2.right, f), drawable.getBounds().bottom);
+        drawable.setBounds(q5.c((int) a.left, (int) a2.left, f), drawable.getBounds().top, q5.c((int) a.right, (int) a2.right, f), drawable.getBounds().bottom);
     }
 }

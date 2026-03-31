@@ -16,9 +16,9 @@ import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 import androidx.fragment.app.Fragment;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.jc;
-import defpackage.w10;
-import defpackage.y10;
+import defpackage.oc;
+import defpackage.w20;
+import defpackage.y20;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.common.ui.MetaTraderSpinner;
@@ -28,18 +28,18 @@ import net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet;
 import net.metaquotes.metatrader4.ui.indicators.view.LineStyleView;
 import net.metaquotes.metatrader4.ui.settings.ChartSettingsFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChartSettingsFragment extends jc {
+public class ChartSettingsFragment extends oc {
     private net.metaquotes.metatrader4.terminal.a G0;
     private ChartColorInfo H0;
-    private y10 I0;
+    private y20 I0;
     private MetaTraderSpinner J0;
     private f K0;
     private boolean L0 = false;
     private final d M0 = new a(this);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends d {
         a(Fragment fragment) {
             super(fragment);
@@ -91,26 +91,26 @@ public class ChartSettingsFragment extends jc {
             ChartSettingsFragment.this.H0.type = 3;
             d(ChartSettingsFragment.this.H0, i, i2);
             ChartSettingsFragment.this.L0 = true;
-            ChartSettingsFragment.this.J0.setSelection(g.d(ChartSettingsFragment.this.H0.type).ordinal());
+            ChartSettingsFragment.this.J0.setSelection(g.g(ChartSettingsFragment.this.H0.type).ordinal());
             f fVar = ChartSettingsFragment.this.K0;
             ChartSettingsFragment chartSettingsFragment = ChartSettingsFragment.this;
-            fVar.a(chartSettingsFragment.S2(chartSettingsFragment.H0));
+            fVar.a(chartSettingsFragment.T2(chartSettingsFragment.H0));
             ChartSettingsFragment.this.K0.notifyDataSetChanged();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends e {
         b() {
             super();
         }
 
         private void b(int i) {
-            boolean a = y10.a(ChartSettingsFragment.this.q2());
-            int e = g.e(i);
-            if (e != 3) {
+            boolean a = y20.a(ChartSettingsFragment.this.r2());
+            int i2 = g.i(i);
+            if (i2 != 3) {
                 ChartSettingsFragment chartSettingsFragment = ChartSettingsFragment.this;
-                chartSettingsFragment.H0 = chartSettingsFragment.G0.historyChartGetDefaultColors(e, a);
+                chartSettingsFragment.H0 = chartSettingsFragment.G0.historyChartGetDefaultColors(i2, a);
             } else if (!ChartSettingsFragment.this.I0.b(ChartSettingsFragment.this.H0)) {
                 ChartSettingsFragment chartSettingsFragment2 = ChartSettingsFragment.this;
                 chartSettingsFragment2.H0 = chartSettingsFragment2.G0.historyChartGetCurrentColors();
@@ -118,7 +118,7 @@ public class ChartSettingsFragment extends jc {
             }
             f fVar = ChartSettingsFragment.this.K0;
             ChartSettingsFragment chartSettingsFragment3 = ChartSettingsFragment.this;
-            fVar.a(chartSettingsFragment3.S2(chartSettingsFragment3.H0));
+            fVar.a(chartSettingsFragment3.T2(chartSettingsFragment3.H0));
             ChartSettingsFragment.this.K0.notifyDataSetChanged();
         }
 
@@ -133,7 +133,7 @@ public class ChartSettingsFragment extends jc {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         int a;
         int b;
@@ -147,7 +147,7 @@ public class ChartSettingsFragment extends jc {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static abstract class d implements AdapterView.OnItemClickListener {
         private final Fragment m;
 
@@ -156,9 +156,9 @@ public class ChartSettingsFragment extends jc {
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public /* synthetic */ void b(c cVar, w10 w10Var, int i) {
+        public /* synthetic */ void b(c cVar, w20 w20Var, int i) {
             c(cVar.a, i);
-            w10Var.n2();
+            w20Var.n2();
         }
 
         public abstract void c(int i, int i2);
@@ -166,19 +166,19 @@ public class ChartSettingsFragment extends jc {
         @Override // android.widget.AdapterView.OnItemClickListener
         public void onItemClick(AdapterView adapterView, View view, int i, long j) {
             final c cVar = (c) adapterView.getItemAtPosition(i);
-            final w10 w10Var = new w10();
-            w10Var.C2(cVar.b);
-            w10Var.B2(this.m.M(), "");
-            w10Var.D2(new ColorsPallet.a() { // from class: net.metaquotes.metatrader4.ui.settings.a
+            final w20 w20Var = new w20();
+            w20Var.B2(cVar.b);
+            w20Var.A2(this.m.M(), "");
+            w20Var.C2(new ColorsPallet.a() { // from class: net.metaquotes.metatrader4.ui.settings.a
                 @Override // net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet.a
                 public final void a(int i2) {
-                    ChartSettingsFragment.d.this.b(cVar, w10Var, i2);
+                    ChartSettingsFragment.d.this.b(cVar, w20Var, i2);
                 }
             });
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class e implements AdapterView.OnItemSelectedListener {
         abstract void a(int i);
 
@@ -195,7 +195,7 @@ public class ChartSettingsFragment extends jc {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class f extends BaseAdapter {
         private final LayoutInflater m;
         private final List n = new ArrayList();
@@ -238,25 +238,25 @@ public class ChartSettingsFragment extends jc {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private enum g {
         COLOR_ON_WHITE,
         GREEN_ON_BLACK,
         BLACK_ON_WHITE,
         CUSTOM;
 
-        static int c(g gVar) {
+        static int f(g gVar) {
             int ordinal = gVar.ordinal();
             return ordinal != 0 ? ordinal != 1 ? ordinal != 2 ? R.string.chart_color_scheme_custom : R.string.chart_color_scheme_white : R.string.chart_color_scheme_black : R.string.chart_color_scheme_light;
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public static g d(int i) {
+        public static g g(int i) {
             return i != 1 ? i != 2 ? i != 3 ? i != 4 ? CUSTOM : COLOR_ON_WHITE : CUSTOM : BLACK_ON_WHITE : GREEN_ON_BLACK;
         }
 
-        static int e(int i) {
-            int ordinal = g(i).ordinal();
+        static int i(int i) {
+            int ordinal = k(i).ordinal();
             if (ordinal == 0) {
                 return 4;
             }
@@ -270,23 +270,23 @@ public class ChartSettingsFragment extends jc {
             return i2;
         }
 
-        static String[] f(Context context) {
+        static String[] j(Context context) {
             g[] values = values();
             String[] strArr = new String[values.length];
             for (int i = 0; i < values.length; i++) {
-                strArr[i] = context.getString(c(values[i]));
+                strArr[i] = context.getString(f(values[i]));
             }
             return strArr;
         }
 
-        static g g(int i) {
+        static g k(int i) {
             g[] values = values();
             return (i < 0 || i >= values.length) ? CUSTOM : values[i];
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public List S2(ChartColorInfo chartColorInfo) {
+    public List T2(ChartColorInfo chartColorInfo) {
         ArrayList arrayList = new ArrayList();
         if (chartColorInfo.type == 3) {
             arrayList.add(new c(0, chartColorInfo.background, R.string.chart_color_background));
@@ -306,36 +306,36 @@ public class ChartSettingsFragment extends jc {
         return arrayList;
     }
 
-    public void R2() {
-        ChartColorInfo chartColorInfo = this.H0;
-        if (chartColorInfo.type == 3) {
-            this.I0.d(chartColorInfo);
-        }
-        this.G0.historyChartColorScheme(this.H0, y10.a(q2()));
-        this.G0.b(3002);
-    }
-
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         return layoutInflater.inflate(R.layout.fragment_chart_settings, viewGroup, false);
     }
 
+    public void S2() {
+        ChartColorInfo chartColorInfo = this.H0;
+        if (chartColorInfo.type == 3) {
+            this.I0.d(chartColorInfo);
+        }
+        this.G0.historyChartColorScheme(this.H0, y20.a(r2()));
+        this.G0.b(3002);
+    }
+
     @Override // androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem.getItemId() == R.id.menu_done) {
-            R2();
+            S2();
             NavHostFragment.o2(this).P();
         }
         return super.c1(menuItem);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.chart_color_settings);
+        A2(R.string.chart_color_settings);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
@@ -345,26 +345,32 @@ public class ChartSettingsFragment extends jc {
         }
         Context context = view.getContext();
         ListView listView = (ListView) view.findViewById(R.id.settings_list);
-        this.I0 = new y10(context);
+        this.I0 = new y20(context);
         this.H0 = this.G0.historyChartGetCurrentColors();
         f fVar = new f(context);
         this.K0 = fVar;
-        fVar.a(S2(this.H0));
+        fVar.a(T2(this.H0));
         listView.setAdapter((ListAdapter) this.K0);
         listView.setOnItemClickListener(this.M0);
+        net.metaquotes.metatrader4.ui.a.l(listView).c().a();
         MetaTraderSpinner.a aVar = new MetaTraderSpinner.a(context, R.layout.record_param_spinner, R.id.param_title);
         aVar.setDropDownViewResource(R.layout.record_param_spinner_dropdown);
         aVar.a(R.string.chart_color_scheme);
-        aVar.addAll(g.f(context));
+        aVar.addAll(g.j(context));
         MetaTraderSpinner metaTraderSpinner = (MetaTraderSpinner) view.findViewById(R.id.scheme_type);
         this.J0 = metaTraderSpinner;
         metaTraderSpinner.setAdapter((SpinnerAdapter) aVar);
         this.J0.setOnItemSelectedListener(new b());
-        this.J0.setSelectionInternal(g.d(this.H0.type).ordinal());
+        this.J0.setSelectionInternal(g.g(this.H0.type).ordinal());
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         MenuItem add = menu.add(0, R.id.menu_done, 0, R.string.button_done);
         if (add != null) {
             add.setShowAsAction(6);

@@ -8,9 +8,9 @@ import android.graphics.Paint;
 import android.util.AttributeSet;
 import android.view.ViewParent;
 import androidx.constraintlayout.motion.widget.MotionLayout;
-import defpackage.o22;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MotionTelltales extends MockView {
     Matrix A;
@@ -34,18 +34,19 @@ public class MotionTelltales extends MockView {
 
     private void a(Context context, AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o22.q5);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yb2.i9);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.r5) {
+                if (index == yb2.j9) {
                     this.C = obtainStyledAttributes.getColor(index, this.C);
-                } else if (index == o22.t5) {
+                } else if (index == yb2.l9) {
                     this.B = obtainStyledAttributes.getInt(index, this.B);
-                } else if (index == o22.s5) {
+                } else if (index == yb2.k9) {
                     this.D = obtainStyledAttributes.getFloat(index, this.D);
                 }
             }
+            obtainStyledAttributes.recycle();
         }
         this.x.setColor(this.C);
         this.x.setStrokeWidth(5.0f);
@@ -75,7 +76,7 @@ public class MotionTelltales extends MockView {
             float f = fArr[i];
             for (int i2 = 0; i2 < 5; i2++) {
                 float f2 = fArr[i2];
-                this.y.f0(this, f2, f, this.z, this.B);
+                this.y.s0(this, f2, f, this.z, this.B);
                 this.A.mapVectors(this.z);
                 float f3 = width * f2;
                 float f4 = height * f;

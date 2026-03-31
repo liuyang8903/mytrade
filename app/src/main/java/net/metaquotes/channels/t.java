@@ -1,44 +1,44 @@
 package net.metaquotes.channels;
 
-import defpackage.ax0;
-import defpackage.dz;
-import defpackage.gm1;
-import defpackage.kt2;
-import defpackage.n31;
-import defpackage.t92;
+import defpackage.h81;
+import defpackage.m11;
+import defpackage.pk2;
+import defpackage.s63;
+import defpackage.ss1;
+import defpackage.vz;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class t {
-    public static void a(ChatCreateFragmentNew chatCreateFragmentNew, ax0 ax0Var) {
-        chatCreateFragmentNew.M0 = ax0Var;
+    public static void a(ChatCreateFragmentNew chatCreateFragmentNew, m11 m11Var) {
+        chatCreateFragmentNew.M0 = m11Var;
     }
 
-    public static void b(ChatCreateFragmentNew chatCreateFragmentNew, n31 n31Var) {
-        chatCreateFragmentNew.P0 = n31Var;
+    public static void b(ChatCreateFragmentNew chatCreateFragmentNew, h81 h81Var) {
+        chatCreateFragmentNew.P0 = h81Var;
     }
 
-    public static void c(ChatCreateFragmentNew chatCreateFragmentNew, d2 d2Var) {
-        chatCreateFragmentNew.O0 = d2Var;
+    public static void c(ChatCreateFragmentNew chatCreateFragmentNew, e2 e2Var) {
+        chatCreateFragmentNew.O0 = e2Var;
     }
 
-    public static void d(ChatCreateFragmentNew chatCreateFragmentNew, gm1 gm1Var) {
-        chatCreateFragmentNew.L0 = gm1Var;
+    public static void d(ChatCreateFragmentNew chatCreateFragmentNew, ss1 ss1Var) {
+        chatCreateFragmentNew.L0 = ss1Var;
     }
 
-    public static void e(ChatCreateFragmentNew chatCreateFragmentNew, dz dzVar) {
-        chatCreateFragmentNew.S0 = dzVar;
+    public static void e(ChatCreateFragmentNew chatCreateFragmentNew, vz vzVar) {
+        chatCreateFragmentNew.S0 = vzVar;
     }
 
-    public static void f(ChatCreateFragmentNew chatCreateFragmentNew, t92 t92Var) {
-        chatCreateFragmentNew.N0 = t92Var;
+    public static void f(ChatCreateFragmentNew chatCreateFragmentNew, pk2 pk2Var) {
+        chatCreateFragmentNew.N0 = pk2Var;
     }
 
     public static void g(ChatCreateFragmentNew chatCreateFragmentNew, k2 k2Var) {
         chatCreateFragmentNew.R0 = k2Var;
     }
 
-    public static void h(ChatCreateFragmentNew chatCreateFragmentNew, kt2 kt2Var) {
-        chatCreateFragmentNew.Q0 = kt2Var;
+    public static void h(ChatCreateFragmentNew chatCreateFragmentNew, s63 s63Var) {
+        chatCreateFragmentNew.Q0 = s63Var;
     }
 }

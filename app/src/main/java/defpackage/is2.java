@@ -1,66 +1,128 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.Collections;
-import java.util.Set;
+import java.lang.reflect.Array;
+import java.text.DecimalFormat;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class is2 implements es2 {
-    private static volatile js2 e;
-    private final p00 a;
-    private final p00 b;
-    private final a92 c;
-    private final nv2 d;
+public abstract class is2 {
+    protected ra0 a;
+    protected int[] b = new int[10];
+    protected float[] c = new float[10];
+    private int d;
+    private String e;
 
-    is2(p00 p00Var, p00 p00Var2, a92 a92Var, nv2 nv2Var, c33 c33Var) {
-        this.a = p00Var;
-        this.b = p00Var2;
-        this.c = a92Var;
-        this.d = nv2Var;
-        c33Var.c();
-    }
-
-    private kj0 b(sb2 sb2Var) {
-        return kj0.a().i(this.a.a()).k(this.b.a()).j(sb2Var.g()).h(new di0(sb2Var.b(), sb2Var.d())).g(sb2Var.c().a()).d();
-    }
-
-    public static is2 c() {
-        js2 js2Var = e;
-        if (js2Var != null) {
-            return js2Var.b();
-        }
-        throw new IllegalStateException("Not initialized!");
-    }
-
-    private static Set d(wc0 wc0Var) {
-        return wc0Var instanceof ci0 ? Collections.unmodifiableSet(((ci0) wc0Var).a()) : Collections.singleton(gi0.b("proto"));
-    }
-
-    public static void f(Context context) {
-        if (e == null) {
-            synchronized (is2.class) {
-                try {
-                    if (e == null) {
-                        e = u90.c().a(context).build();
-                    }
-                } catch (Throwable th) {
-                    throw th;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        static void a(int[] iArr, float[] fArr, int i, int i2) {
+            int[] iArr2 = new int[iArr.length + 10];
+            iArr2[0] = i2;
+            iArr2[1] = i;
+            int i3 = 2;
+            while (i3 > 0) {
+                int i4 = iArr2[i3 - 1];
+                int i5 = i3 - 2;
+                int i6 = iArr2[i5];
+                if (i4 < i6) {
+                    int b = b(iArr, fArr, i4, i6);
+                    iArr2[i5] = b - 1;
+                    iArr2[i3 - 1] = i4;
+                    int i7 = i3 + 1;
+                    iArr2[i3] = i6;
+                    i3 += 2;
+                    iArr2[i7] = b + 1;
+                } else {
+                    i3 = i5;
                 }
             }
         }
+
+        private static int b(int[] iArr, float[] fArr, int i, int i2) {
+            int i3 = iArr[i2];
+            int i4 = i;
+            while (i < i2) {
+                if (iArr[i] <= i3) {
+                    c(iArr, fArr, i4, i);
+                    i4++;
+                }
+                i++;
+            }
+            c(iArr, fArr, i4, i2);
+            return i4;
+        }
+
+        private static void c(int[] iArr, float[] fArr, int i, int i2) {
+            int i3 = iArr[i];
+            iArr[i] = iArr[i2];
+            iArr[i2] = i3;
+            float f = fArr[i];
+            fArr[i] = fArr[i2];
+            fArr[i2] = f;
+        }
     }
 
-    @Override // defpackage.es2
-    public void a(sb2 sb2Var, ls2 ls2Var) {
-        this.c.a(sb2Var.f().f(sb2Var.c().c()), b(sb2Var), ls2Var);
+    public float a(float f) {
+        return (float) this.a.c(f, 0);
     }
 
-    public nv2 e() {
-        return this.d;
+    public float b(float f) {
+        return (float) this.a.f(f, 0);
     }
 
-    public as2 g(wc0 wc0Var) {
-        return new bs2(d(wc0Var), zr2.a().b(wc0Var.getName()).c(wc0Var.getExtras()).a(), this);
+    public void c(int i, float f) {
+        int[] iArr = this.b;
+        if (iArr.length < this.d + 1) {
+            this.b = Arrays.copyOf(iArr, iArr.length * 2);
+            float[] fArr = this.c;
+            this.c = Arrays.copyOf(fArr, fArr.length * 2);
+        }
+        int[] iArr2 = this.b;
+        int i2 = this.d;
+        iArr2[i2] = i;
+        this.c[i2] = f;
+        this.d = i2 + 1;
+    }
+
+    public void d(String str) {
+        this.e = str;
+    }
+
+    public void e(int i) {
+        int i2;
+        int i3 = this.d;
+        if (i3 == 0) {
+            return;
+        }
+        a.a(this.b, this.c, 0, i3 - 1);
+        int i4 = 1;
+        for (int i5 = 1; i5 < this.d; i5++) {
+            int[] iArr = this.b;
+            if (iArr[i5 - 1] != iArr[i5]) {
+                i4++;
+            }
+        }
+        double[] dArr = new double[i4];
+        double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, i4, 1);
+        int i6 = 0;
+        for (0; i2 < this.d; i2 + 1) {
+            if (i2 > 0) {
+                int[] iArr2 = this.b;
+                i2 = iArr2[i2] == iArr2[i2 - 1] ? i2 + 1 : 0;
+            }
+            dArr[i6] = this.b[i2] * 0.01d;
+            dArr2[i6][0] = this.c[i2];
+            i6++;
+        }
+        this.a = ra0.a(i, dArr, dArr2);
+    }
+
+    public String toString() {
+        String str = this.e;
+        DecimalFormat decimalFormat = new DecimalFormat("##.##");
+        for (int i = 0; i < this.d; i++) {
+            str = str + "[" + this.b[i] + " , " + decimalFormat.format(this.c[i]) + "] ";
+        }
+        return str;
     }
 }

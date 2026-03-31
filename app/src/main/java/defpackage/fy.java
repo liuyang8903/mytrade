@@ -1,20 +1,15 @@
 package defpackage;
 
-import android.graphics.Bitmap;
-import androidx.lifecycle.q;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class fy extends a90 {
-    private final gi1 n = new gi1();
-
-    @Override // defpackage.a90
-    public q m() {
-        return this.n;
+public abstract class fy {
+    public static void a(dy dyVar, wb wbVar) {
+        dyVar.N0 = wbVar;
     }
 
-    @Override // defpackage.a90
-    public void o(Bitmap bitmap) {
-        this.n.q(bitmap);
+    public static void b(dy dyVar, e2 e2Var) {
+        dyVar.M0 = e2Var;
     }
 }

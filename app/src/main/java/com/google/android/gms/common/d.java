@@ -9,17 +9,18 @@ import android.content.res.Resources;
 import android.os.Bundle;
 import android.os.UserManager;
 import android.util.Log;
-import defpackage.ad0;
-import defpackage.cb3;
-import defpackage.cu2;
-import defpackage.g53;
-import defpackage.kw1;
-import defpackage.qc3;
-import defpackage.v12;
+import defpackage.cf0;
+import defpackage.fb2;
+import defpackage.gr3;
+import defpackage.il3;
+import defpackage.k73;
+import defpackage.us3;
+import defpackage.x42;
 import java.util.Iterator;
 import java.util.concurrent.atomic.AtomicBoolean;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class d {
     public static final int a = 12451000;
@@ -38,7 +39,7 @@ public abstract class d {
     }
 
     public static String b(int i) {
-        return ConnectionResult.j0(i);
+        return ConnectionResult.r0(i);
     }
 
     public static Context c(Context context) {
@@ -61,7 +62,7 @@ public abstract class d {
         try {
             if (!d) {
                 try {
-                    PackageInfo e2 = g53.a(context).e("com.google.android.gms", 64);
+                    PackageInfo e2 = il3.a(context).e("com.google.android.gms", 64);
                     e.a(context);
                     if (e2 == null || e.e(e2, false) || !e.e(e2, true)) {
                         c = false;
@@ -74,7 +75,7 @@ public abstract class d {
                     d = true;
                 }
             }
-            return c || !ad0.b();
+            return c || !cf0.b();
         } catch (Throwable th) {
             d = true;
             throw th;
@@ -84,12 +85,12 @@ public abstract class d {
     public static int f(Context context, int i) {
         PackageInfo packageInfo;
         try {
-            context.getResources().getString(v12.a);
+            context.getResources().getString(fb2.a);
         } catch (Throwable unused) {
             Log.e("GooglePlayServicesUtil", "The Google Play services resources were not found. Check your project configuration to ensure that the resources are included.");
         }
         if (!"com.google.android.gms".equals(context.getPackageName()) && !e.get()) {
-            int a2 = qc3.a(context);
+            int a2 = us3.a(context);
             if (a2 == 0) {
                 throw new GooglePlayServicesMissingManifestValueException();
             }
@@ -97,8 +98,8 @@ public abstract class d {
                 throw new GooglePlayServicesIncorrectManifestValueException(a2);
             }
         }
-        boolean z = (ad0.d(context) || ad0.f(context)) ? false : true;
-        kw1.a(i >= 0);
+        boolean z = (cf0.d(context) || cf0.f(context)) ? false : true;
+        x42.a(i >= 0);
         String packageName = context.getPackageName();
         PackageManager packageManager = context.getPackageManager();
         if (z) {
@@ -115,13 +116,13 @@ public abstract class d {
             e.a(context);
             if (e.e(packageInfo2, true)) {
                 if (z) {
-                    kw1.l(packageInfo);
+                    x42.l(packageInfo);
                     if (!e.e(packageInfo, true)) {
                         Log.w("GooglePlayServicesUtil", String.valueOf(packageName).concat(" requires Google Play Store, but its signature is invalid."));
                     }
                 }
                 if (!z || packageInfo == null || packageInfo.signatures[0].equals(packageInfo2.signatures[0])) {
-                    if (cb3.a(packageInfo2.versionCode) >= cb3.a(i)) {
+                    if (gr3.a(packageInfo2.versionCode) >= gr3.a(i)) {
                         ApplicationInfo applicationInfo = packageInfo2.applicationInfo;
                         if (applicationInfo == null) {
                             try {
@@ -159,7 +160,7 @@ public abstract class d {
 
     public static boolean h(Context context) {
         Object systemService = context.getSystemService("user");
-        kw1.l(systemService);
+        x42.l(systemService);
         Bundle applicationRestrictions = ((UserManager) systemService).getApplicationRestrictions(context.getPackageName());
         return applicationRestrictions != null && "true".equals(applicationRestrictions.getString("restricted_profile"));
     }
@@ -169,7 +170,7 @@ public abstract class d {
     }
 
     public static boolean j(Context context, int i, String str) {
-        return cu2.b(context, i, str);
+        return k73.b(context, i, str);
     }
 
     static boolean k(Context context, String str) {
@@ -182,7 +183,7 @@ public abstract class d {
                     return true;
                 }
             }
-            applicationInfo = context.getPackageManager().getApplicationInfo(str, 8192);
+            applicationInfo = context.getPackageManager().getApplicationInfo(str, Segment.SIZE);
         } catch (PackageManager.NameNotFoundException | Exception unused) {
         }
         return equals ? applicationInfo.enabled : applicationInfo.enabled && !h(context);

@@ -4,12 +4,12 @@ import android.content.Context;
 import android.text.Editable;
 import android.view.View;
 import android.view.accessibility.AccessibilityEvent;
+import android.view.accessibility.AccessibilityManager;
 import android.widget.EditText;
 import com.google.android.material.internal.CheckableImageButton;
-import defpackage.d0;
-import defpackage.j1;
+import defpackage.c1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class s {
     final TextInputLayout a;
@@ -44,7 +44,7 @@ abstract class s {
         return null;
     }
 
-    d0.a h() {
+    AccessibilityManager.TouchExplorationStateChangeListener h() {
         return null;
     }
 
@@ -91,7 +91,7 @@ abstract class s {
     void q(boolean z) {
     }
 
-    void o(View view, j1 j1Var) {
+    void o(View view, c1 c1Var) {
     }
 
     void p(View view, AccessibilityEvent accessibilityEvent) {

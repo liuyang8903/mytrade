@@ -1,39 +1,141 @@
 package com.google.android.material.progressindicator;
 
-import com.google.android.material.progressindicator.g;
-import defpackage.f5;
-import java.util.ArrayList;
-import java.util.List;
+import android.graphics.Canvas;
+import android.graphics.Matrix;
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.graphics.PathMeasure;
+import android.graphics.Rect;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class h {
-    protected i a;
-    protected final List b = new ArrayList();
+public abstract class h {
+    com.google.android.material.progressindicator.b a;
+    final Path b;
+    final Path c;
+    final PathMeasure d;
+    final Matrix e;
 
-    protected h(int i) {
-        for (int i2 = 0; i2 < i; i2++) {
-            this.b.add(new g.a());
+    /* JADX INFO: Access modifiers changed from: protected */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class a {
+        float a;
+        float b;
+        int c;
+        int d;
+        float e = 1.0f;
+        float f;
+        float g;
+        boolean h;
+
+        protected a() {
         }
     }
 
-    abstract void a();
-
-    protected float b(int i, int i2, int i3) {
-        return (i - i2) / i3;
+    public h(com.google.android.material.progressindicator.b bVar) {
+        Path path = new Path();
+        this.b = path;
+        this.c = new Path();
+        this.d = new PathMeasure(path, false);
+        this.a = bVar;
+        this.e = new Matrix();
     }
 
-    public abstract void c();
+    abstract void a(Canvas canvas, Rect rect, float f, boolean z, boolean z2);
 
-    public abstract void d(f5 f5Var);
+    abstract void b(Canvas canvas, Paint paint, int i, int i2);
 
-    protected void e(i iVar) {
-        this.a = iVar;
-    }
+    abstract void c(Canvas canvas, Paint paint, a aVar, int i);
 
-    abstract void f();
+    abstract void d(Canvas canvas, Paint paint, float f, float f2, int i, int i2, int i3);
+
+    abstract int e();
+
+    abstract int f();
 
     abstract void g();
 
-    public abstract void h();
+    void h(Canvas canvas, Rect rect, float f, boolean z, boolean z2) {
+        this.a.h();
+        a(canvas, rect, f, z, z2);
+    }
+
+    float i(float[] fArr) {
+        return (float) Math.toDegrees(Math.atan2(fArr[1], fArr[0]));
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    protected class b {
+        float[] a;
+        float[] b;
+        final Matrix c;
+
+        public b() {
+            this.a = new float[2];
+            this.b = new float[]{1.0f, 0.0f};
+            this.c = new Matrix();
+        }
+
+        void a(float f) {
+            float[] fArr = this.b;
+            float atan2 = (float) (Math.atan2(fArr[1], fArr[0]) + 1.5707963267948966d);
+            double d = f;
+            double d2 = atan2;
+            this.a[0] = (float) (r2[0] + (Math.cos(d2) * d));
+            this.a[1] = (float) (r14[1] + (d * Math.sin(d2)));
+        }
+
+        void b(float f) {
+            float[] fArr = this.b;
+            float atan2 = (float) Math.atan2(fArr[1], fArr[0]);
+            double d = f;
+            double d2 = atan2;
+            this.a[0] = (float) (r2[0] + (Math.cos(d2) * d));
+            this.a[1] = (float) (r14[1] + (d * Math.sin(d2)));
+        }
+
+        public void c() {
+            Arrays.fill(this.a, 0.0f);
+            Arrays.fill(this.b, 0.0f);
+            this.b[0] = 1.0f;
+            this.c.reset();
+        }
+
+        public void d(float f) {
+            this.c.reset();
+            this.c.setRotate(f);
+            this.c.mapPoints(this.a);
+            this.c.mapPoints(this.b);
+        }
+
+        void e(float f, float f2) {
+            float[] fArr = this.a;
+            fArr[0] = fArr[0] * f;
+            fArr[1] = fArr[1] * f2;
+            float[] fArr2 = this.b;
+            fArr2[0] = fArr2[0] * f;
+            fArr2[1] = fArr2[1] * f2;
+        }
+
+        void f(float f, float f2) {
+            float[] fArr = this.a;
+            fArr[0] = fArr[0] + f;
+            fArr[1] = fArr[1] + f2;
+        }
+
+        public b(h hVar, b bVar) {
+            this(bVar.a, bVar.b);
+        }
+
+        public b(float[] fArr, float[] fArr2) {
+            float[] fArr3 = new float[2];
+            this.a = fArr3;
+            this.b = new float[2];
+            System.arraycopy(fArr, 0, fArr3, 0, 2);
+            System.arraycopy(fArr2, 0, this.b, 0, 2);
+            this.c = new Matrix();
+        }
+    }
 }

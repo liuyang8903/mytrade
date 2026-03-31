@@ -6,10 +6,10 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import defpackage.c12;
-import defpackage.p12;
+import defpackage.ma2;
+import defpackage.za2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChatTimeSpacer extends FrameLayout {
     private TextView m;
@@ -33,11 +33,11 @@ public class ChatTimeSpacer extends FrameLayout {
     }
 
     private void b() {
-        View.inflate(getContext(), p12.a0, this);
-        this.n = (TextView) findViewById(c12.e4);
-        this.m = (TextView) findViewById(c12.v4);
-        this.o = findViewById(c12.t0);
-        this.p = findViewById(c12.O3);
+        View.inflate(getContext(), za2.Z, this);
+        this.n = (TextView) findViewById(ma2.Y3);
+        this.m = (TextView) findViewById(ma2.p4);
+        this.o = findViewById(ma2.q0);
+        this.p = findViewById(ma2.I3);
     }
 
     public void c(long j) {

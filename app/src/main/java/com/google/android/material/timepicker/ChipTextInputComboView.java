@@ -17,13 +17,12 @@ import android.widget.FrameLayout;
 import android.widget.TextView;
 import com.google.android.material.chip.Chip;
 import com.google.android.material.textfield.TextInputLayout;
-import defpackage.az2;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.o12;
-import defpackage.wo2;
+import defpackage.la2;
+import defpackage.vc3;
+import defpackage.y03;
+import defpackage.ya2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class ChipTextInputComboView extends FrameLayout implements Checkable {
     private final Chip m;
@@ -32,8 +31,8 @@ class ChipTextInputComboView extends FrameLayout implements Checkable {
     private TextWatcher p;
     private TextView q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class b extends wo2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class b extends y03 {
         private b() {
         }
 
@@ -86,7 +85,7 @@ class ChipTextInputComboView extends FrameLayout implements Checkable {
         this.o.setVisibility(z ? 0 : 4);
         this.m.setVisibility(z ? 8 : 0);
         if (isChecked()) {
-            az2.r(this.o, false);
+            vc3.p(this.o, false);
         }
     }
 
@@ -108,10 +107,10 @@ class ChipTextInputComboView extends FrameLayout implements Checkable {
     public ChipTextInputComboView(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
         LayoutInflater from = LayoutInflater.from(context);
-        Chip chip = (Chip) from.inflate(o12.p, (ViewGroup) this, false);
+        Chip chip = (Chip) from.inflate(ya2.r, (ViewGroup) this, false);
         this.m = chip;
         chip.setAccessibilityClassName("android.view.View");
-        TextInputLayout textInputLayout = (TextInputLayout) from.inflate(o12.q, (ViewGroup) this, false);
+        TextInputLayout textInputLayout = (TextInputLayout) from.inflate(ya2.s, (ViewGroup) this, false);
         this.n = textInputLayout;
         EditText editText = textInputLayout.getEditText();
         this.o = editText;
@@ -122,9 +121,9 @@ class ChipTextInputComboView extends FrameLayout implements Checkable {
         d();
         addView(chip);
         addView(textInputLayout);
-        this.q = (TextView) findViewById(b12.p);
-        editText.setId(ix2.m());
-        ix2.D0(this.q, editText.getId());
+        this.q = (TextView) findViewById(la2.p);
+        editText.setId(View.generateViewId());
+        this.q.setLabelFor(editText.getId());
         editText.setSaveEnabled(false);
         editText.setLongClickable(false);
     }

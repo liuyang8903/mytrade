@@ -1,35 +1,33 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class r20 {
-    public static final r20 m = new r20("SPAM", 0);
-    public static final r20 n = new r20("ABUSE", 1);
-    public static final r20 o = new r20("ADVERT", 2);
-    public static final r20 p = new r20("OTHER", 3);
-    private static final /* synthetic */ r20[] q;
-    private static final /* synthetic */ yi0 r;
-
-    static {
-        r20[] a = a();
-        q = a;
-        r = zi0.a(a);
+abstract class r20 extends q20 {
+    public static List K(List list) {
+        k61.e(list, "<this>");
+        return new jf2(list);
     }
 
-    private r20(String str, int i) {
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int L(List list, int i) {
+        if (i >= 0 && i <= l20.l(list)) {
+            return l20.l(list) - i;
+        }
+        throw new IndexOutOfBoundsException("Element index " + i + " must be in range [" + new e61(0, l20.l(list)) + "].");
     }
 
-    private static final /* synthetic */ r20[] a() {
-        return new r20[]{m, n, o, p};
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int M(List list, int i) {
+        return l20.l(list) - i;
     }
 
-    public static r20 valueOf(String str) {
-        return (r20) Enum.valueOf(r20.class, str);
-    }
-
-    public static r20[] values() {
-        return (r20[]) q.clone();
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int N(List list, int i) {
+        if (i >= 0 && i <= list.size()) {
+            return list.size() - i;
+        }
+        throw new IndexOutOfBoundsException("Position index " + i + " must be in range [" + new e61(0, list.size()) + "].");
     }
 }

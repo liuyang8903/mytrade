@@ -1,13 +1,48 @@
 package defpackage;
 
-import android.view.View;
+import java.nio.ByteBuffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface oy2 {
-    void a(View view);
+public abstract class oy2 {
+    protected int a;
+    protected ByteBuffer b;
+    private int c;
+    private int d;
+    ba3 e = ba3.a();
 
-    void b(View view);
+    protected int a(int i) {
+        return i + this.b.getInt(i);
+    }
 
-    void c(View view);
+    protected int b(int i) {
+        if (i < this.d) {
+            return this.b.getShort(this.c + i);
+        }
+        return 0;
+    }
+
+    protected void c(int i, ByteBuffer byteBuffer) {
+        this.b = byteBuffer;
+        if (byteBuffer == null) {
+            this.a = 0;
+            this.c = 0;
+            this.d = 0;
+        } else {
+            this.a = i;
+            int i2 = i - byteBuffer.getInt(i);
+            this.c = i2;
+            this.d = this.b.getShort(i2);
+        }
+    }
+
+    protected int d(int i) {
+        int i2 = i + this.a;
+        return i2 + this.b.getInt(i2) + 4;
+    }
+
+    protected int e(int i) {
+        int i2 = i + this.a;
+        return this.b.getInt(i2 + this.b.getInt(i2));
+    }
 }

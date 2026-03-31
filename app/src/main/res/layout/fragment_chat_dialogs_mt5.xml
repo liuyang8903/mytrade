@@ -14,8 +14,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         app:barrierDirection="bottom"
-        app:constraint_referenced_ids="toolbar_stub, toolbar"
-        app:layout_constraintTop_toBottomOf="@+id/toolbar_stub"/>
+        app:constraint_referenced_ids="toolbar_stub, toolbar"/>
     <include
         android:layout_width="match_parent"
         android:layout_height="0dp"
@@ -26,10 +25,12 @@
         layout="@layout/block_dialogs_search"/>
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recycler"
+        android:clipToPadding="false"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="0dp"
         android:overScrollMode="never"
         app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintBottom_toTopOf="@+id/bottom_panel"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/toolbar_barrier"/>
@@ -52,7 +53,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:src="@drawable/ic_background_messages"
-            android:tint="@color/chat_no_messages_icon"/>
+            android:tint="?attr/channelsColorBorder"/>
         <TextView
             android:textSize="14sp"
             android:textColor="@color/trade_hint"
@@ -84,7 +85,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/old_client"/>
-            <net.metaquotes.channels.CardView
+            <com.google.android.material.card.MaterialCardView
                 android:gravity="center"
                 android:id="@+id/update_application"
                 android:layout_width="wrap_content"
@@ -104,7 +105,7 @@
                     android:layout_height="wrap_content"
                     android:text="@string/update_app"
                     android:textAllCaps="true"/>
-            </net.metaquotes.channels.CardView>
+            </com.google.android.material.card.MaterialCardView>
         </LinearLayout>
         <LinearLayout
             android:gravity="center"

@@ -1,38 +1,21 @@
 package defpackage;
 
-import android.content.Context;
-import java.nio.ByteBuffer;
-import net.metaquotes.metatrader4.R;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Objects;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class pz0 extends xy0 {
-    public pz0(Context context) {
-        super(context);
-    }
-
-    @Override // d01.c
-    public int a(int i) {
-        return R.string.period;
-    }
-
-    @Override // d01.c
-    public int getCount() {
-        return 1;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        return 1;
-    }
-
-    @Override // defpackage.xy0
-    public void k(int i, Object obj, ByteBuffer byteBuffer) {
-        byteBuffer.asIntBuffer().put(((Integer) obj).intValue());
-    }
-
-    @Override // defpackage.xy0
-    public String r(int i, ByteBuffer byteBuffer) {
-        return String.valueOf(byteBuffer.asIntBuffer().get());
+public abstract /* synthetic */ class pz0 {
+    public static /* synthetic */ Set a(Object[] objArr) {
+        HashSet hashSet = new HashSet(objArr.length);
+        for (Object obj : objArr) {
+            Objects.requireNonNull(obj);
+            if (!hashSet.add(obj)) {
+                throw new IllegalArgumentException("duplicate element: " + obj);
+            }
+        }
+        return Collections.unmodifiableSet(hashSet);
     }
 }

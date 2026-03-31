@@ -1,30 +1,34 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class iv3 implements hv3 {
-    public static final qo3 a;
-    public static final qo3 b;
-    public static final qo3 c;
-    public static final qo3 d;
-    public static final qo3 e;
-
-    static {
-        go3 a2 = new go3(yn3.a("com.google.android.gms.measurement")).b().a();
-        a = a2.f("measurement.client.global_params", true);
-        b = a2.f("measurement.service.global_params_in_payload", true);
-        c = a2.f("measurement.service.clear_global_params_on_uninstall", true);
-        d = a2.f("measurement.service.global_params", true);
-        e = a2.d("measurement.id.service.global_params", 0L);
+public final class iv3 extends hu3 {
+    protected iv3() {
+        this.a.add(cw3.AND);
+        this.a.add(cw3.NOT);
+        this.a.add(cw3.OR);
     }
 
-    @Override // defpackage.hv3
-    public final boolean a() {
-        return true;
-    }
-
-    @Override // defpackage.hv3
-    public final boolean b() {
-        return ((Boolean) c.b()).booleanValue();
+    @Override // defpackage.hu3
+    public final rt3 a(String str, v14 v14Var, List list) {
+        cw3 cw3Var = cw3.ADD;
+        int ordinal = i34.e(str).ordinal();
+        if (ordinal == 1) {
+            i34.h(cw3.AND.name(), 2, list);
+            rt3 b = v14Var.b((rt3) list.get(0));
+            return !b.h().booleanValue() ? b : v14Var.b((rt3) list.get(1));
+        }
+        if (ordinal == 47) {
+            i34.h(cw3.NOT.name(), 1, list);
+            return new ks3(Boolean.valueOf(!v14Var.b((rt3) list.get(0)).h().booleanValue()));
+        }
+        if (ordinal != 50) {
+            return super.b(str);
+        }
+        i34.h(cw3.OR.name(), 2, list);
+        rt3 b2 = v14Var.b((rt3) list.get(0));
+        return b2.h().booleanValue() ? b2 : v14Var.b((rt3) list.get(1));
     }
 }

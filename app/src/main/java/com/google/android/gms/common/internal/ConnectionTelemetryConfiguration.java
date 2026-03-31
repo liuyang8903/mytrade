@@ -3,13 +3,13 @@ package com.google.android.gms.common.internal;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.at3;
-import defpackage.z72;
+import defpackage.d94;
+import defpackage.pi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ConnectionTelemetryConfiguration extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<ConnectionTelemetryConfiguration> CREATOR = new at3();
+    public static final Parcelable.Creator<ConnectionTelemetryConfiguration> CREATOR = new d94();
     private final RootTelemetryConfiguration m;
     private final boolean n;
     private final boolean o;
@@ -26,39 +26,39 @@ public class ConnectionTelemetryConfiguration extends AbstractSafeParcelable {
         this.r = iArr2;
     }
 
-    public int c0() {
+    public int m0() {
         return this.q;
     }
 
-    public int[] d0() {
+    public int[] n0() {
         return this.p;
     }
 
-    public int[] g0() {
+    public int[] o0() {
         return this.r;
     }
 
-    public boolean h0() {
+    public boolean p0() {
         return this.n;
     }
 
-    public boolean i0() {
+    public boolean q0() {
         return this.o;
     }
 
-    public final RootTelemetryConfiguration j0() {
+    public final RootTelemetryConfiguration r0() {
         return this.m;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.r(parcel, 1, this.m, i, false);
-        z72.c(parcel, 2, h0());
-        z72.c(parcel, 3, i0());
-        z72.m(parcel, 4, d0(), false);
-        z72.l(parcel, 5, c0());
-        z72.m(parcel, 6, g0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.r(parcel, 1, this.m, i, false);
+        pi2.c(parcel, 2, p0());
+        pi2.c(parcel, 3, q0());
+        pi2.m(parcel, 4, n0(), false);
+        pi2.l(parcel, 5, m0());
+        pi2.m(parcel, 6, o0(), false);
+        pi2.b(parcel, a);
     }
 }

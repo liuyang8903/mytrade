@@ -1,242 +1,86 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.SurfaceTexture;
-import android.view.TextureView;
-import java.util.concurrent.atomic.AtomicBoolean;
-import java.util.concurrent.atomic.AtomicInteger;
-import javax.microedition.khronos.opengles.GL10;
-import net.metaquotes.metatrader4.terminal.ChartRenderer;
+import android.util.Base64;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class qs0 extends TextureView implements os0, TextureView.SurfaceTextureListener, Runnable {
-    private final ChartRenderer m;
-    private final ps0 n;
-    private boolean o;
-    private SurfaceTexture p;
-    private int q;
-    private int r;
-    private final int[] s;
-    private final AtomicInteger t;
-    private final eb2 u;
-    private volatile boolean v;
-    private volatile boolean w;
-    private final AtomicBoolean x;
-    private Thread y;
+public final class qs0 {
+    private final String a;
+    private final String b;
+    private final String c;
+    private final List d;
+    private final int e;
+    private final String f;
+    private final String g;
+    private final String h;
 
-    public qs0(Context context, ChartRenderer chartRenderer) {
-        super(context);
-        this.n = new ps0();
-        this.p = null;
-        this.q = 0;
-        this.r = 0;
-        this.s = new int[]{0, 0};
-        this.t = new AtomicInteger(0);
-        this.u = new eb2();
-        this.v = false;
-        this.w = false;
-        this.x = new AtomicBoolean(false);
-        this.m = chartRenderer;
-        setSurfaceTextureListener(this);
+    public qs0(String str, String str2, String str3, List list) {
+        this(str, str2, str3, list, null, null);
     }
 
-    private void d() {
-        Thread thread = this.y;
-        if (thread == null || !thread.isAlive()) {
-            Thread thread2 = this.y;
-            if (thread2 != null) {
-                thread2.interrupt();
+    private String a(String str, String str2, String str3, String str4, String str5) {
+        return str + "-" + str2 + "-" + str3 + "-" + str4 + "-" + str5;
+    }
+
+    public List b() {
+        return this.d;
+    }
+
+    public int c() {
+        return this.e;
+    }
+
+    String d() {
+        return this.h;
+    }
+
+    public String e() {
+        return this.a;
+    }
+
+    public String f() {
+        return this.b;
+    }
+
+    public String g() {
+        return this.c;
+    }
+
+    public String h() {
+        return this.f;
+    }
+
+    public String i() {
+        return this.g;
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append("FontRequest {mProviderAuthority: " + this.a + ", mProviderPackage: " + this.b + ", mQuery: " + this.c + ", mSystemFont: " + this.f + ", mVariationSettings: " + this.g + ", mCertificates:");
+        for (int i = 0; i < this.d.size(); i++) {
+            sb.append(" [");
+            List list = (List) this.d.get(i);
+            for (int i2 = 0; i2 < list.size(); i2++) {
+                sb.append(" \"");
+                sb.append(Base64.encodeToString((byte[]) list.get(i2), 0));
+                sb.append("\"");
             }
-            Thread thread3 = new Thread(this, "ChartRenderer");
-            this.y = thread3;
-            thread3.start();
+            sb.append(" ]");
         }
+        sb.append("}");
+        sb.append("mCertificatesArray: " + this.e);
+        return sb.toString();
     }
 
-    private void e(boolean z) {
-        if (z || !this.x.get()) {
-            this.t.incrementAndGet();
-            this.u.b();
-        }
-    }
-
-    @Override // defpackage.os0
-    public void a() {
-        this.x.set(false);
-        this.o = true;
-        d();
-    }
-
-    @Override // defpackage.os0
-    public void b() {
-        e(false);
-    }
-
-    @Override // defpackage.os0
-    public void c() {
-        this.x.set(true);
-    }
-
-    @Override // android.view.TextureView, android.view.View
-    protected void onAttachedToWindow() {
-        super.onAttachedToWindow();
-        this.o = true;
-        d();
-    }
-
-    @Override // android.view.View
-    protected void onDetachedFromWindow() {
-        super.onDetachedFromWindow();
-        synchronized (this.u) {
-            this.o = false;
-            this.u.b();
-        }
-    }
-
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public void onSurfaceTextureAvailable(SurfaceTexture surfaceTexture, int i, int i2) {
-        synchronized (this.u) {
-            this.p = surfaceTexture;
-            this.q = i;
-            this.r = i2;
-            this.v = true;
-        }
-        e(true);
-    }
-
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public boolean onSurfaceTextureDestroyed(SurfaceTexture surfaceTexture) {
-        synchronized (this.u) {
-            this.p = null;
-            this.q = 0;
-            this.r = 0;
-            this.v = true;
-            this.n.e();
-        }
-        return true;
-    }
-
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public void onSurfaceTextureSizeChanged(SurfaceTexture surfaceTexture, int i, int i2) {
-        synchronized (this.u) {
-            try {
-                SurfaceTexture surfaceTexture2 = this.p;
-                if (surfaceTexture2 != null && !surfaceTexture2.equals(surfaceTexture)) {
-                    this.p = surfaceTexture;
-                    this.v = true;
-                    this.n.e();
-                }
-                if (this.q != i || this.r != i2) {
-                    this.q = i;
-                    this.r = i2;
-                    this.w = true;
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-        e(true);
-    }
-
-    @Override // java.lang.Runnable
-    public void run() {
-        boolean z;
-        boolean c;
-        GL10 gl10;
-        boolean z2;
-        int[] iArr;
-        int i;
-        this.n.j();
-        this.t.set(1);
-        SurfaceTexture surfaceTexture = null;
-        GL10 gl102 = null;
-        loop0: while (true) {
-            boolean z3 = true;
-            while (this.o) {
-                try {
-                    synchronized (this.u) {
-                        try {
-                            if (this.t.get() > 0) {
-                                this.t.set(1);
-                                if (z3) {
-                                    this.n.b();
-                                    z3 = false;
-                                    z = true;
-                                } else {
-                                    z = false;
-                                }
-                                if (surfaceTexture != null && !this.v) {
-                                    z2 = z;
-                                    gl10 = gl102;
-                                    c = true;
-                                    if (surfaceTexture == null && c) {
-                                        if (gl10 == null) {
-                                            gl102 = this.n.h();
-                                            if (gl102 == null) {
-                                            }
-                                        } else {
-                                            gl102 = gl10;
-                                        }
-                                        if (this.n.l()) {
-                                            if (z2) {
-                                                this.m.onSurfaceCreated(gl102, null);
-                                            }
-                                            int[] iArr2 = this.s;
-                                            iArr2[0] = this.q;
-                                            iArr2[1] = this.r;
-                                            if (this.n.i(iArr2) && ((i = (iArr = this.s)[0]) != this.q || iArr[1] != this.r)) {
-                                                this.q = i;
-                                                this.r = iArr[1];
-                                                this.w = true;
-                                            }
-                                            if (this.w) {
-                                                this.m.onSurfaceChanged(gl102, this.q, this.r);
-                                            }
-                                            this.m.onDrawFrame(gl102);
-                                            int f = this.n.f();
-                                            if (f != -1) {
-                                                if (f == 12288) {
-                                                    if (!this.w) {
-                                                        this.t.decrementAndGet();
-                                                    }
-                                                    this.w = false;
-                                                } else if (f != 12302) {
-                                                    this.o = false;
-                                                }
-                                            }
-                                        }
-                                    } else {
-                                        gl102 = gl10;
-                                    }
-                                }
-                                surfaceTexture = this.p;
-                                this.v = false;
-                                c = this.n.c(surfaceTexture);
-                                this.w = true;
-                                gl10 = null;
-                                z2 = true;
-                                if (surfaceTexture == null) {
-                                }
-                                gl102 = gl10;
-                            }
-                            this.u.a();
-                        } finally {
-                        }
-                    }
-                    surfaceTexture = null;
-                } catch (InterruptedException unused) {
-                }
-            }
-            break loop0;
-        }
-        synchronized (this.u) {
-            this.m.shutdownGl();
-            this.n.k();
-        }
-    }
-
-    @Override // android.view.TextureView.SurfaceTextureListener
-    public void onSurfaceTextureUpdated(SurfaceTexture surfaceTexture) {
+    public qs0(String str, String str2, String str3, List list, String str4, String str5) {
+        this.a = (String) b52.g(str);
+        this.b = (String) b52.g(str2);
+        this.c = (String) b52.g(str3);
+        this.d = (List) b52.g(list);
+        this.e = 0;
+        this.f = str4;
+        this.g = str5;
+        this.h = a(str, str2, str3, str4, str5);
     }
 }

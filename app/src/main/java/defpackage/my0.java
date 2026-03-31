@@ -1,42 +1,16 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.graphics.Rect;
+import android.view.Gravity;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class my0 {
-    private final int a;
-    private final Object b;
-
-    public my0(int i, Object obj) {
-        this.a = i;
-        this.b = obj;
+public abstract class my0 {
+    public static void a(int i, int i2, int i3, Rect rect, Rect rect2, int i4) {
+        Gravity.apply(i, i2, i3, rect, rect2, i4);
     }
 
-    public final int a() {
-        return this.a;
-    }
-
-    public final Object b() {
-        return this.b;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof my0)) {
-            return false;
-        }
-        my0 my0Var = (my0) obj;
-        return this.a == my0Var.a && v11.a(this.b, my0Var.b);
-    }
-
-    public int hashCode() {
-        int i = this.a * 31;
-        Object obj = this.b;
-        return i + (obj == null ? 0 : obj.hashCode());
-    }
-
-    public String toString() {
-        return "IndexedValue(index=" + this.a + ", value=" + this.b + ')';
+    public static int b(int i, int i2) {
+        return Gravity.getAbsoluteGravity(i, i2);
     }
 }

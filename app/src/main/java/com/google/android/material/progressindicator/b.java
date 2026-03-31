@@ -4,77 +4,119 @@ import android.R;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
-import defpackage.c02;
-import defpackage.gd1;
-import defpackage.j22;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.xo2;
+import android.util.TypedValue;
+import defpackage.n92;
+import defpackage.pi1;
+import defpackage.tb2;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.z03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class b {
     public int a;
     public int b;
-    public int[] c = new int[0];
-    public int d;
-    public int e;
+    public float c;
+    public boolean d;
+    public int[] e = new int[0];
     public int f;
     public int g;
+    public int h;
+    public int i;
+    public int j;
+    public int k;
+    public int l;
+    public int m;
+    public float n;
 
     protected b(Context context, AttributeSet attributeSet, int i, int i2) {
-        int dimensionPixelSize = context.getResources().getDimensionPixelSize(o02.L0);
-        TypedArray i3 = xo2.i(context, attributeSet, j22.h0, i, i2, new int[0]);
-        this.a = md1.d(context, i3, j22.q0, dimensionPixelSize);
-        this.b = Math.min(md1.d(context, i3, j22.p0, 0), this.a / 2);
-        this.e = i3.getInt(j22.m0, 0);
-        this.f = i3.getInt(j22.i0, 0);
-        this.g = i3.getDimensionPixelSize(j22.k0, 0);
-        c(context, i3);
-        d(context, i3);
+        int dimensionPixelSize = context.getResources().getDimensionPixelSize(y92.T0);
+        TypedArray i3 = z03.i(context, attributeSet, tb2.S, i, i2, new int[0]);
+        this.a = xi1.d(context, i3, tb2.c0, dimensionPixelSize);
+        TypedValue peekValue = i3.peekValue(tb2.b0);
+        if (peekValue != null) {
+            int i4 = peekValue.type;
+            if (i4 == 5) {
+                this.b = Math.min(TypedValue.complexToDimensionPixelSize(peekValue.data, i3.getResources().getDisplayMetrics()), this.a / 2);
+                this.d = false;
+            } else if (i4 == 6) {
+                this.c = Math.min(peekValue.getFraction(1.0f, 1.0f), 0.5f);
+                this.d = true;
+            }
+        }
+        this.g = i3.getInt(tb2.Y, 0);
+        this.h = i3.getInt(tb2.T, 0);
+        this.i = i3.getDimensionPixelSize(tb2.W, 0);
+        int abs = Math.abs(i3.getDimensionPixelSize(tb2.f0, 0));
+        this.j = Math.abs(i3.getDimensionPixelSize(tb2.g0, abs));
+        this.k = Math.abs(i3.getDimensionPixelSize(tb2.h0, abs));
+        this.l = Math.abs(i3.getDimensionPixelSize(tb2.d0, 0));
+        this.m = i3.getDimensionPixelSize(tb2.e0, 0);
+        this.n = i3.getFloat(tb2.U, 1.0f);
+        e(context, i3);
+        f(context, i3);
         i3.recycle();
     }
 
-    private void c(Context context, TypedArray typedArray) {
-        int i = j22.j0;
+    private void e(Context context, TypedArray typedArray) {
+        int i = tb2.V;
         if (!typedArray.hasValue(i)) {
-            this.c = new int[]{gd1.b(context, c02.u, -1)};
+            this.e = new int[]{pi1.b(context, n92.w, -1)};
             return;
         }
         if (typedArray.peekValue(i).type != 1) {
-            this.c = new int[]{typedArray.getColor(i, -1)};
+            this.e = new int[]{typedArray.getColor(i, -1)};
             return;
         }
         int[] intArray = context.getResources().getIntArray(typedArray.getResourceId(i, -1));
-        this.c = intArray;
+        this.e = intArray;
         if (intArray.length == 0) {
             throw new IllegalArgumentException("indicatorColors cannot be empty when indicatorColor is not used.");
         }
     }
 
-    private void d(Context context, TypedArray typedArray) {
-        int i = j22.o0;
+    private void f(Context context, TypedArray typedArray) {
+        int i = tb2.a0;
         if (typedArray.hasValue(i)) {
-            this.d = typedArray.getColor(i, -1);
+            this.f = typedArray.getColor(i, -1);
             return;
         }
-        this.d = this.c[0];
+        this.f = this.e[0];
         TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(new int[]{R.attr.disabledAlpha});
         float f = obtainStyledAttributes.getFloat(0, 0.2f);
         obtainStyledAttributes.recycle();
-        this.d = gd1.a(this.d, (int) (f * 255.0f));
+        this.f = pi1.a(this.f, (int) (f * 255.0f));
     }
 
-    public boolean a() {
-        return this.f != 0;
+    public int a() {
+        return this.d ? (int) (this.a * this.c) : this.b;
     }
 
-    public boolean b() {
-        return this.e != 0;
+    public boolean b(boolean z) {
+        if (this.l <= 0) {
+            return false;
+        }
+        if (z || this.k <= 0) {
+            return z && this.j > 0;
+        }
+        return true;
     }
 
-    void e() {
-        if (this.g < 0) {
+    public boolean c() {
+        return this.h != 0;
+    }
+
+    public boolean d() {
+        return this.g != 0;
+    }
+
+    public boolean g() {
+        return this.d && this.c == 0.5f;
+    }
+
+    void h() {
+        if (this.i < 0) {
             throw new IllegalArgumentException("indicatorTrackGapSize must be >= 0.");
         }
     }

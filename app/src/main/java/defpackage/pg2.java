@@ -1,129 +1,144 @@
 package defpackage;
 
-import java.util.Arrays;
-import java.util.HashSet;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class pg2 {
-    private static int o = 1;
-    public boolean a;
-    private String b;
-    public float f;
-    a j;
-    public int c = -1;
-    int d = -1;
-    public int e = 0;
-    public boolean g = false;
-    float[] h = new float[9];
-    float[] i = new float[9];
-    d8[] k = new d8[16];
-    int l = 0;
-    public int m = 0;
-    HashSet n = null;
+public abstract class pg2 {
+    private final no1 a = to1.b(false, 1, null);
+    private final z30 b = b40.b(null, 1, null);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum a {
-        UNRESTRICTED,
-        CONSTANT,
-        SLACK,
-        ERROR,
-        UNKNOWN
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends u80 {
+        Object m;
+        Object n;
+        /* synthetic */ Object o;
+        int q;
 
-    public pg2(a aVar, String str) {
-        this.j = aVar;
-    }
+        a(s80 s80Var) {
+            super(s80Var);
+        }
 
-    static void b() {
-        o++;
-    }
-
-    public final void a(d8 d8Var) {
-        int i = 0;
-        while (true) {
-            int i2 = this.l;
-            if (i >= i2) {
-                d8[] d8VarArr = this.k;
-                if (i2 >= d8VarArr.length) {
-                    this.k = (d8[]) Arrays.copyOf(d8VarArr, d8VarArr.length * 2);
-                }
-                d8[] d8VarArr2 = this.k;
-                int i3 = this.l;
-                d8VarArr2[i3] = d8Var;
-                this.l = i3 + 1;
-                return;
-            }
-            if (this.k[i] == d8Var) {
-                return;
-            } else {
-                i++;
-            }
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            this.o = obj;
+            this.q |= Integer.MIN_VALUE;
+            return pg2.this.c(this);
         }
     }
 
-    public final void c(d8 d8Var) {
-        int i = this.l;
-        int i2 = 0;
-        while (i2 < i) {
-            if (this.k[i2] == d8Var) {
-                while (i2 < i - 1) {
-                    d8[] d8VarArr = this.k;
-                    int i3 = i2 + 1;
-                    d8VarArr[i2] = d8VarArr[i3];
-                    i2 = i3;
-                }
-                this.l--;
-                return;
-            }
-            i2++;
-        }
+    public final Object a(s80 s80Var) {
+        Object c0 = this.b.c0(s80Var);
+        return c0 == l61.e() ? c0 : b83.a;
     }
 
-    public void d() {
-        this.b = null;
-        this.j = a.UNKNOWN;
-        this.e = 0;
-        this.c = -1;
-        this.d = -1;
-        this.f = 0.0f;
-        this.g = false;
-        int i = this.l;
-        for (int i2 = 0; i2 < i; i2++) {
-            this.k[i2] = null;
-        }
-        this.l = 0;
-        this.m = 0;
-        this.a = false;
-        Arrays.fill(this.i, 0.0f);
-    }
+    protected abstract Object b(s80 s80Var);
 
-    public void e(y61 y61Var, float f) {
-        this.f = f;
-        this.g = true;
-        int i = this.l;
-        for (int i2 = 0; i2 < i; i2++) {
-            this.k[i2].B(y61Var, this, false);
-        }
-        this.l = 0;
-    }
-
-    public void f(a aVar, String str) {
-        this.j = aVar;
-    }
-
-    public final void g(d8 d8Var) {
-        int i = this.l;
-        for (int i2 = 0; i2 < i; i2++) {
-            this.k[i2].C(d8Var, false);
-        }
-        this.l = 0;
-    }
-
-    public String toString() {
-        if (this.b != null) {
-            return "" + this.b;
-        }
-        return "" + this.c;
+    /* JADX WARN: Removed duplicated region for block: B:27:0x0072 A[Catch: all -> 0x0078, TRY_LEAVE, TryCatch #1 {all -> 0x0078, blocks: (B:25:0x006a, B:27:0x0072, B:30:0x007c), top: B:24:0x006a }] */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x007c A[Catch: all -> 0x0078, TRY_ENTER, TRY_LEAVE, TryCatch #1 {all -> 0x0078, blocks: (B:25:0x006a, B:27:0x0072, B:30:0x007c), top: B:24:0x006a }] */
+    /* JADX WARN: Removed duplicated region for block: B:36:0x004c  */
+    /* JADX WARN: Removed duplicated region for block: B:8:0x0025  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final java.lang.Object c(defpackage.s80 r7) {
+        /*
+            r6 = this;
+            boolean r0 = r7 instanceof pg2.a
+            if (r0 == 0) goto L13
+            r0 = r7
+            pg2$a r0 = (pg2.a) r0
+            int r1 = r0.q
+            r2 = -2147483648(0xffffffff80000000, float:-0.0)
+            r3 = r1 & r2
+            if (r3 == 0) goto L13
+            int r1 = r1 - r2
+            r0.q = r1
+            goto L18
+        L13:
+            pg2$a r0 = new pg2$a
+            r0.<init>(r7)
+        L18:
+            java.lang.Object r7 = r0.o
+            java.lang.Object r1 = defpackage.l61.e()
+            int r2 = r0.q
+            r3 = 2
+            r4 = 1
+            r5 = 0
+            if (r2 == 0) goto L4c
+            if (r2 == r4) goto L3f
+            if (r2 != r3) goto L37
+            java.lang.Object r1 = r0.n
+            no1 r1 = (defpackage.no1) r1
+            java.lang.Object r0 = r0.m
+            pg2 r0 = (defpackage.pg2) r0
+            defpackage.bf2.b(r7)     // Catch: java.lang.Throwable -> L35
+            goto L8b
+        L35:
+            r7 = move-exception
+            goto L96
+        L37:
+            java.lang.IllegalStateException r7 = new java.lang.IllegalStateException
+            java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
+            r7.<init>(r0)
+            throw r7
+        L3f:
+            java.lang.Object r2 = r0.n
+            no1 r2 = (defpackage.no1) r2
+            java.lang.Object r4 = r0.m
+            pg2 r4 = (defpackage.pg2) r4
+            defpackage.bf2.b(r7)
+            r7 = r2
+            goto L6a
+        L4c:
+            defpackage.bf2.b(r7)
+            z30 r7 = r6.b
+            boolean r7 = r7.d0()
+            if (r7 == 0) goto L5a
+            b83 r7 = defpackage.b83.a
+            return r7
+        L5a:
+            no1 r7 = r6.a
+            r0.m = r6
+            r0.n = r7
+            r0.q = r4
+            java.lang.Object r2 = r7.g(r5, r0)
+            if (r2 != r1) goto L69
+            goto L88
+        L69:
+            r4 = r6
+        L6a:
+            z30 r2 = r4.b     // Catch: java.lang.Throwable -> L78
+            boolean r2 = r2.d0()     // Catch: java.lang.Throwable -> L78
+            if (r2 == 0) goto L7c
+            b83 r0 = defpackage.b83.a     // Catch: java.lang.Throwable -> L78
+            r7.e(r5)
+            return r0
+        L78:
+            r0 = move-exception
+            r1 = r7
+            r7 = r0
+            goto L96
+        L7c:
+            r0.m = r4     // Catch: java.lang.Throwable -> L78
+            r0.n = r7     // Catch: java.lang.Throwable -> L78
+            r0.q = r3     // Catch: java.lang.Throwable -> L78
+            java.lang.Object r0 = r4.b(r0)     // Catch: java.lang.Throwable -> L78
+            if (r0 != r1) goto L89
+        L88:
+            return r1
+        L89:
+            r1 = r7
+            r0 = r4
+        L8b:
+            z30 r7 = r0.b     // Catch: java.lang.Throwable -> L35
+            b83 r0 = defpackage.b83.a     // Catch: java.lang.Throwable -> L35
+            r7.V(r0)     // Catch: java.lang.Throwable -> L35
+            r1.e(r5)
+            return r0
+        L96:
+            r1.e(r5)
+            throw r7
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.pg2.c(s80):java.lang.Object");
     }
 }

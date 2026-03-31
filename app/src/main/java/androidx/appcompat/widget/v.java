@@ -13,29 +13,29 @@ import android.util.AttributeSet;
 import android.util.Log;
 import android.util.TypedValue;
 import android.util.Xml;
-import defpackage.c70;
-import defpackage.g5;
-import defpackage.j5;
-import defpackage.lf0;
-import defpackage.q20;
-import defpackage.r02;
-import defpackage.uf2;
-import defpackage.ug2;
-import defpackage.w91;
-import defpackage.z91;
-import defpackage.zw2;
+import defpackage.ba2;
+import defpackage.bf1;
+import defpackage.br2;
+import defpackage.cs2;
+import defpackage.d5;
+import defpackage.e5;
+import defpackage.i80;
+import defpackage.q30;
+import defpackage.ra3;
+import defpackage.rh0;
+import defpackage.ye1;
 import java.lang.ref.WeakReference;
 import java.util.WeakHashMap;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class v {
     private static v i;
     private WeakHashMap a;
-    private uf2 b;
-    private ug2 c;
+    private br2 b;
+    private cs2 c;
     private final WeakHashMap d = new WeakHashMap(0);
     private TypedValue e;
     private boolean f;
@@ -43,7 +43,7 @@ public final class v {
     private static final PorterDuff.Mode h = PorterDuff.Mode.SRC_IN;
     private static final c j = new c(6);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a implements e {
         a() {
         }
@@ -51,7 +51,7 @@ public final class v {
         @Override // androidx.appcompat.widget.v.e
         public Drawable a(Context context, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) {
             try {
-                return g5.l(context, context.getResources(), xmlPullParser, attributeSet, theme);
+                return d5.l(context, context.getResources(), xmlPullParser, attributeSet, theme);
             } catch (Exception e) {
                 Log.e("AsldcInflateDelegate", "Exception while inflating <animated-selector>", e);
                 return null;
@@ -59,7 +59,7 @@ public final class v {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b implements e {
         b() {
         }
@@ -67,7 +67,7 @@ public final class v {
         @Override // androidx.appcompat.widget.v.e
         public Drawable a(Context context, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) {
             try {
-                return j5.b(context, context.getResources(), xmlPullParser, attributeSet, theme);
+                return e5.b(context, context.getResources(), xmlPullParser, attributeSet, theme);
             } catch (Exception e) {
                 Log.e("AvdcInflateDelegate", "Exception while inflating <animated-vector>", e);
                 return null;
@@ -75,8 +75,8 @@ public final class v {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class c extends z91 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class c extends bf1 {
         public c(int i) {
             super(i);
         }
@@ -94,7 +94,7 @@ public final class v {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d implements e {
         d() {
         }
@@ -105,7 +105,7 @@ public final class v {
             if (classAttribute != null) {
                 try {
                     Drawable drawable = (Drawable) d.class.getClassLoader().loadClass(classAttribute).asSubclass(Drawable.class).getDeclaredConstructor(null).newInstance(null);
-                    q20.c(drawable, context.getResources(), xmlPullParser, attributeSet, theme);
+                    q30.c(drawable, context.getResources(), xmlPullParser, attributeSet, theme);
                     return drawable;
                 } catch (Exception e) {
                     Log.e("DrawableDelegate", "Exception while inflating <drawable>", e);
@@ -115,12 +115,12 @@ public final class v {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface e {
         Drawable a(Context context, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface f {
         boolean a(Context context, int i, Drawable drawable);
 
@@ -133,7 +133,7 @@ public final class v {
         boolean e(Context context, int i, Drawable drawable);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class g implements e {
         g() {
         }
@@ -141,7 +141,7 @@ public final class v {
         @Override // androidx.appcompat.widget.v.e
         public Drawable a(Context context, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) {
             try {
-                return zw2.c(context.getResources(), xmlPullParser, attributeSet, theme);
+                return ra3.c(context.getResources(), xmlPullParser, attributeSet, theme);
             } catch (Exception e) {
                 Log.e("VdcInflateDelegate", "Exception while inflating <vector>", e);
                 return null;
@@ -151,7 +151,7 @@ public final class v {
 
     private void a(String str, e eVar) {
         if (this.b == null) {
-            this.b = new uf2();
+            this.b = new br2();
         }
         this.b.put(str, eVar);
     }
@@ -162,12 +162,12 @@ public final class v {
             if (constantState == null) {
                 return false;
             }
-            w91 w91Var = (w91) this.d.get(context);
-            if (w91Var == null) {
-                w91Var = new w91();
-                this.d.put(context, w91Var);
+            ye1 ye1Var = (ye1) this.d.get(context);
+            if (ye1Var == null) {
+                ye1Var = new ye1();
+                this.d.put(context, ye1Var);
             }
-            w91Var.l(j2, new WeakReference(constantState));
+            ye1Var.m(j2, new WeakReference(constantState));
             return true;
         } catch (Throwable th) {
             throw th;
@@ -178,12 +178,12 @@ public final class v {
         if (this.a == null) {
             this.a = new WeakHashMap();
         }
-        ug2 ug2Var = (ug2) this.a.get(context);
-        if (ug2Var == null) {
-            ug2Var = new ug2();
-            this.a.put(context, ug2Var);
+        cs2 cs2Var = (cs2) this.a.get(context);
+        if (cs2Var == null) {
+            cs2Var = new cs2();
+            this.a.put(context, cs2Var);
         }
-        ug2Var.b(i2, colorStateList);
+        cs2Var.a(i2, colorStateList);
     }
 
     private void d(Context context) {
@@ -191,7 +191,7 @@ public final class v {
             return;
         }
         this.f = true;
-        Drawable j2 = j(context, r02.a);
+        Drawable j2 = j(context, ba2.a);
         if (j2 == null || !q(j2)) {
             this.f = false;
             throw new IllegalStateException("This app has been built with an incorrect configuration. Please configure your build for VectorDrawableCompat.");
@@ -247,17 +247,17 @@ public final class v {
     }
 
     private synchronized Drawable i(Context context, long j2) {
-        w91 w91Var = (w91) this.d.get(context);
-        if (w91Var == null) {
+        ye1 ye1Var = (ye1) this.d.get(context);
+        if (ye1Var == null) {
             return null;
         }
-        WeakReference weakReference = (WeakReference) w91Var.g(j2);
+        WeakReference weakReference = (WeakReference) ye1Var.g(j2);
         if (weakReference != null) {
             Drawable.ConstantState constantState = (Drawable.ConstantState) weakReference.get();
             if (constantState != null) {
                 return constantState.newDrawable(context.getResources());
             }
-            w91Var.m(j2);
+            ye1Var.n(j2);
         }
         return null;
     }
@@ -276,12 +276,12 @@ public final class v {
     }
 
     private ColorStateList n(Context context, int i2) {
-        ug2 ug2Var;
+        cs2 cs2Var;
         WeakHashMap weakHashMap = this.a;
-        if (weakHashMap == null || (ug2Var = (ug2) weakHashMap.get(context)) == null) {
+        if (weakHashMap == null || (cs2Var = (cs2) weakHashMap.get(context)) == null) {
             return null;
         }
-        return (ColorStateList) ug2Var.g(i2);
+        return (ColorStateList) cs2Var.g(i2);
     }
 
     private static void p(v vVar) {
@@ -294,23 +294,23 @@ public final class v {
     }
 
     private static boolean q(Drawable drawable) {
-        return (drawable instanceof zw2) || "android.graphics.drawable.VectorDrawable".equals(drawable.getClass().getName());
+        return (drawable instanceof ra3) || "android.graphics.drawable.VectorDrawable".equals(drawable.getClass().getName());
     }
 
     private Drawable r(Context context, int i2) {
         int next;
-        uf2 uf2Var = this.b;
-        if (uf2Var == null || uf2Var.isEmpty()) {
+        br2 br2Var = this.b;
+        if (br2Var == null || br2Var.isEmpty()) {
             return null;
         }
-        ug2 ug2Var = this.c;
-        if (ug2Var != null) {
-            String str = (String) ug2Var.g(i2);
+        cs2 cs2Var = this.c;
+        if (cs2Var != null) {
+            String str = (String) cs2Var.g(i2);
             if ("appcompat_skip_skip".equals(str) || (str != null && this.b.get(str) == null)) {
                 return null;
             }
         } else {
-            this.c = new ug2();
+            this.c = new cs2();
         }
         if (this.e == null) {
             this.e = new TypedValue();
@@ -338,7 +338,7 @@ public final class v {
                     throw new XmlPullParserException("No start tag found");
                 }
                 String name = xml.getName();
-                this.c.b(i2, name);
+                this.c.a(i2, name);
                 e eVar = (e) this.b.get(name);
                 if (eVar != null) {
                     i3 = eVar.a(context, xml, asAttributeSet, context.getTheme());
@@ -352,7 +352,7 @@ public final class v {
             }
         }
         if (i3 == null) {
-            this.c.b(i2, "appcompat_skip_skip");
+            this.c.a(i2, "appcompat_skip_skip");
         }
         return i3;
     }
@@ -360,11 +360,11 @@ public final class v {
     private Drawable v(Context context, int i2, boolean z, Drawable drawable) {
         ColorStateList m = m(context, i2);
         if (m != null) {
-            Drawable r = lf0.r(drawable.mutate());
-            lf0.o(r, m);
+            Drawable r = rh0.r(drawable.mutate());
+            rh0.o(r, m);
             PorterDuff.Mode o = o(i2);
             if (o != null) {
-                lf0.p(r, o);
+                rh0.p(r, o);
             }
             return r;
         }
@@ -409,7 +409,7 @@ public final class v {
                 r = f(context, i2);
             }
             if (r == null) {
-                r = c70.e(context, i2);
+                r = i80.e(context, i2);
             }
             if (r != null) {
                 r = v(context, i2, z, r);
@@ -445,9 +445,9 @@ public final class v {
     }
 
     public synchronized void s(Context context) {
-        w91 w91Var = (w91) this.d.get(context);
-        if (w91Var != null) {
-            w91Var.d();
+        ye1 ye1Var = (ye1) this.d.get(context);
+        if (ye1Var != null) {
+            ye1Var.d();
         }
     }
 

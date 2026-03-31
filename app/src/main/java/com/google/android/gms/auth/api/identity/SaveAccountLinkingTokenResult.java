@@ -4,39 +4,39 @@ import android.app.PendingIntent;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.pa3;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.tq3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SaveAccountLinkingTokenResult extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<SaveAccountLinkingTokenResult> CREATOR = new pa3();
+    public static final Parcelable.Creator<SaveAccountLinkingTokenResult> CREATOR = new tq3();
     private final PendingIntent m;
 
     public SaveAccountLinkingTokenResult(PendingIntent pendingIntent) {
         this.m = pendingIntent;
     }
 
-    public PendingIntent c0() {
-        return this.m;
-    }
-
     public boolean equals(Object obj) {
         if (obj instanceof SaveAccountLinkingTokenResult) {
-            return sp1.a(this.m, ((SaveAccountLinkingTokenResult) obj).m);
+            return rx1.a(this.m, ((SaveAccountLinkingTokenResult) obj).m);
         }
         return false;
     }
 
     public int hashCode() {
-        return sp1.b(this.m);
+        return rx1.b(this.m);
+    }
+
+    public PendingIntent m0() {
+        return this.m;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.r(parcel, 1, c0(), i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.r(parcel, 1, m0(), i, false);
+        pi2.b(parcel, a);
     }
 }

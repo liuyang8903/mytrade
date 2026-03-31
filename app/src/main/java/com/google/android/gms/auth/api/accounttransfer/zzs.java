@@ -4,16 +4,16 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.server.response.FastJsonResponse;
 import com.google.android.gms.internal.auth.zzbz;
-import defpackage.c8;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.z7;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zzs extends zzbz {
     public static final Parcelable.Creator<zzs> CREATOR = new b();
-    private static final c8 s;
+    private static final z7 s;
     final int m;
     private List n;
     private List o;
@@ -22,13 +22,13 @@ public final class zzs extends zzbz {
     private List r;
 
     static {
-        c8 c8Var = new c8();
-        s = c8Var;
-        c8Var.put("registered", FastJsonResponse.Field.j0("registered", 2));
-        c8Var.put("in_progress", FastJsonResponse.Field.j0("in_progress", 3));
-        c8Var.put("success", FastJsonResponse.Field.j0("success", 4));
-        c8Var.put("failed", FastJsonResponse.Field.j0("failed", 5));
-        c8Var.put("escrowed", FastJsonResponse.Field.j0("escrowed", 6));
+        z7 z7Var = new z7();
+        s = z7Var;
+        z7Var.put("registered", FastJsonResponse.Field.r0("registered", 2));
+        z7Var.put("in_progress", FastJsonResponse.Field.r0("in_progress", 3));
+        z7Var.put("success", FastJsonResponse.Field.r0("success", 4));
+        z7Var.put("failed", FastJsonResponse.Field.r0("failed", 5));
+        z7Var.put("escrowed", FastJsonResponse.Field.r0("escrowed", 6));
     }
 
     zzs(int i, List list, List list2, List list3, List list4, List list5) {
@@ -47,7 +47,7 @@ public final class zzs extends zzbz {
 
     @Override // com.google.android.gms.common.server.response.FastJsonResponse
     protected final Object b(FastJsonResponse.Field field) {
-        switch (field.k0()) {
+        switch (field.s0()) {
             case 1:
                 return Integer.valueOf(this.m);
             case 2:
@@ -61,24 +61,24 @@ public final class zzs extends zzbz {
             case 6:
                 return this.r;
             default:
-                throw new IllegalStateException("Unknown SafeParcelable id=" + field.k0());
+                throw new IllegalStateException("Unknown SafeParcelable id=" + field.s0());
         }
     }
 
     @Override // com.google.android.gms.common.server.response.FastJsonResponse
-    protected final boolean e(FastJsonResponse.Field field) {
+    protected final boolean d(FastJsonResponse.Field field) {
         return true;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, this.m);
-        z72.v(parcel, 2, this.n, false);
-        z72.v(parcel, 3, this.o, false);
-        z72.v(parcel, 4, this.p, false);
-        z72.v(parcel, 5, this.q, false);
-        z72.v(parcel, 6, this.r, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, this.m);
+        pi2.v(parcel, 2, this.n, false);
+        pi2.v(parcel, 3, this.o, false);
+        pi2.v(parcel, 4, this.p, false);
+        pi2.v(parcel, 5, this.q, false);
+        pi2.v(parcel, 6, this.r, false);
+        pi2.b(parcel, a);
     }
 }

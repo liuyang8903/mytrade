@@ -30,31 +30,31 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.b0;
 import androidx.lifecycle.f0;
 import androidx.lifecycle.i;
-import defpackage.a81;
-import defpackage.f3;
-import defpackage.fi1;
-import defpackage.fy2;
-import defpackage.gi1;
-import defpackage.gy2;
-import defpackage.h3;
-import defpackage.i3;
-import defpackage.is0;
-import defpackage.j3;
-import defpackage.p61;
-import defpackage.p82;
-import defpackage.q51;
-import defpackage.qe2;
-import defpackage.r82;
-import defpackage.t3;
-import defpackage.tq0;
-import defpackage.ty2;
-import defpackage.u3;
-import defpackage.u82;
-import defpackage.v3;
-import defpackage.vy2;
-import defpackage.wy2;
-import defpackage.yp0;
-import defpackage.z80;
+import defpackage.a3;
+import defpackage.b3;
+import defpackage.c3;
+import defpackage.dd1;
+import defpackage.do1;
+import defpackage.fj2;
+import defpackage.hj2;
+import defpackage.ho1;
+import defpackage.kj2;
+import defpackage.kw0;
+import defpackage.la0;
+import defpackage.m3;
+import defpackage.n3;
+import defpackage.o3;
+import defpackage.oa1;
+import defpackage.ob1;
+import defpackage.oc3;
+import defpackage.qc3;
+import defpackage.rc3;
+import defpackage.ru0;
+import defpackage.tp2;
+import defpackage.wt0;
+import defpackage.xb3;
+import defpackage.y2;
+import defpackage.yb3;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 import java.lang.reflect.InvocationTargetException;
@@ -64,9 +64,9 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class Fragment implements ComponentCallbacks, View.OnCreateContextMenuListener, p61, gy2, androidx.lifecycle.g, u82, i3 {
+public abstract class Fragment implements ComponentCallbacks, View.OnCreateContextMenuListener, ob1, yb3, androidx.lifecycle.g, kj2, b3 {
     static final Object o0 = new Object();
     boolean A;
     boolean B;
@@ -97,7 +97,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
     androidx.lifecycle.n f0;
     u g0;
     f0.c i0;
-    r82 j0;
+    hj2 j0;
     private int k0;
     Bundle n;
     SparseArray o;
@@ -118,18 +118,18 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
     boolean W = true;
     Runnable Z = new b();
     i.b e0 = i.b.q;
-    gi1 h0 = new gi1();
+    ho1 h0 = new ho1();
     private final AtomicInteger l0 = new AtomicInteger();
     private final ArrayList m0 = new ArrayList();
     private final m n0 = new c();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @SuppressLint({"BanParcelableUsage, ParcelClassLoader"})
     public static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         final Bundle m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -173,35 +173,35 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends t3 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends m3 {
         final /* synthetic */ AtomicReference a;
-        final /* synthetic */ j3 b;
+        final /* synthetic */ c3 b;
 
-        a(AtomicReference atomicReference, j3 j3Var) {
+        a(AtomicReference atomicReference, c3 c3Var) {
             this.a = atomicReference;
-            this.b = j3Var;
+            this.b = c3Var;
         }
 
-        @Override // defpackage.t3
-        public void b(Object obj, f3 f3Var) {
-            t3 t3Var = (t3) this.a.get();
-            if (t3Var == null) {
+        @Override // defpackage.m3
+        public void b(Object obj, y2 y2Var) {
+            m3 m3Var = (m3) this.a.get();
+            if (m3Var == null) {
                 throw new IllegalStateException("Operation cannot be started before fragment is in created state");
             }
-            t3Var.b(obj, f3Var);
+            m3Var.b(obj, y2Var);
         }
 
-        @Override // defpackage.t3
+        @Override // defpackage.m3
         public void c() {
-            t3 t3Var = (t3) this.a.getAndSet(null);
-            if (t3Var != null) {
-                t3Var.c();
+            m3 m3Var = (m3) this.a.getAndSet(null);
+            if (m3Var != null) {
+                m3Var.c();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -212,7 +212,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends m {
         c() {
             super(null);
@@ -227,7 +227,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements Runnable {
         d() {
         }
@@ -238,7 +238,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements Runnable {
         final /* synthetic */ y m;
 
@@ -252,12 +252,12 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class f extends yp0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class f extends wt0 {
         f() {
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public View d(int i) {
             View view = Fragment.this.U;
             if (view != null) {
@@ -266,19 +266,19 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
             throw new IllegalStateException("Fragment " + Fragment.this + " does not have a view");
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public boolean e() {
             return Fragment.this.U != null;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g implements androidx.lifecycle.l {
         g() {
         }
 
         @Override // androidx.lifecycle.l
-        public void b(p61 p61Var, i.a aVar) {
+        public void b(ob1 ob1Var, i.a aVar) {
             View view;
             if (aVar != i.a.ON_STOP || (view = Fragment.this.U) == null) {
                 return;
@@ -287,44 +287,44 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class h implements is0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class h implements kw0 {
         h() {
         }
 
-        @Override // defpackage.is0
+        @Override // defpackage.kw0
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
-        public u3 apply(Void r3) {
+        public n3 apply(Void r3) {
             Fragment fragment = Fragment.this;
             Object obj = fragment.G;
-            return obj instanceof v3 ? ((v3) obj).n() : fragment.Q1().n();
+            return obj instanceof o3 ? ((o3) obj).n() : fragment.Q1().n();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class i extends m {
-        final /* synthetic */ is0 a;
+        final /* synthetic */ kw0 a;
         final /* synthetic */ AtomicReference b;
-        final /* synthetic */ j3 c;
-        final /* synthetic */ h3 d;
+        final /* synthetic */ c3 c;
+        final /* synthetic */ a3 d;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        i(is0 is0Var, AtomicReference atomicReference, j3 j3Var, h3 h3Var) {
+        i(kw0 kw0Var, AtomicReference atomicReference, c3 c3Var, a3 a3Var) {
             super(null);
-            this.a = is0Var;
+            this.a = kw0Var;
             this.b = atomicReference;
-            this.c = j3Var;
-            this.d = h3Var;
+            this.c = c3Var;
+            this.d = a3Var;
         }
 
         @Override // androidx.fragment.app.Fragment.m
         void a() {
-            String G = Fragment.this.G();
-            this.b.set(((u3) this.a.apply(null)).j(G, Fragment.this, this.c, this.d));
+            String E = Fragment.this.E();
+            this.b.set(((n3) this.a.apply(null)).j(E, Fragment.this, this.c, this.d));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class j {
         View a;
         boolean b;
@@ -359,21 +359,21 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class k {
         static void a(View view) {
             view.cancelPendingInputEvents();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class l extends RuntimeException {
         public l(String str, Exception exc) {
             super(str, exc);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class m {
         private m() {
         }
@@ -396,11 +396,11 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         return this.X;
     }
 
-    private t3 N1(j3 j3Var, is0 is0Var, h3 h3Var) {
+    private m3 N1(c3 c3Var, kw0 kw0Var, a3 a3Var) {
         if (this.m <= 1) {
             AtomicReference atomicReference = new AtomicReference();
-            P1(new i(is0Var, atomicReference, j3Var, h3Var));
-            return new a(atomicReference, j3Var);
+            P1(new i(kw0Var, atomicReference, c3Var, a3Var));
+            return new a(atomicReference, c3Var);
         }
         throw new IllegalStateException("Fragment " + this + " is attempting to registerForActivityResult after being created. Fragments must call registerForActivityResult() before they are created (i.e. initialization, onAttach(), or onCreate()).");
     }
@@ -432,7 +432,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
     private Fragment r0(boolean z) {
         String str;
         if (z) {
-            tq0.h(this);
+            ru0.h(this);
         }
         Fragment fragment = this.t;
         if (fragment != null) {
@@ -447,7 +447,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
 
     private void v0() {
         this.f0 = new androidx.lifecycle.n(this);
-        this.j0 = r82.a(this);
+        this.j0 = hj2.a(this);
         this.i0 = null;
         if (this.m0.contains(this.n0)) {
             return;
@@ -480,7 +480,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         fragment.p = null;
     }
 
-    yp0 A() {
+    wt0 A() {
         return new f();
     }
 
@@ -616,7 +616,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
             printWriter.println(K());
         }
         if (N() != null) {
-            a81.b(this).a(str, fileDescriptor, printWriter, strArr);
+            dd1.b(this).a(str, fileDescriptor, printWriter, strArr);
         }
         printWriter.print(str);
         printWriter.println("Child " + this.H + ":");
@@ -649,9 +649,8 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         return this.H.I(menuItem);
     }
 
-    @Override // defpackage.i3
-    public final t3 D(j3 j3Var, h3 h3Var) {
-        return N1(j3Var, new h(), h3Var);
+    Fragment D(String str) {
+        return str.equals(this.r) ? this : this.H.i0(str);
     }
 
     boolean D0() {
@@ -672,9 +671,8 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         this.H.J(menu);
     }
 
-    @Override // defpackage.p61
-    public androidx.lifecycle.i E() {
-        return this.f0;
+    String E() {
+        return "fragment_" + this.r + "_rq#" + this.l0.getAndIncrement();
     }
 
     public final boolean E0() {
@@ -696,8 +694,9 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         throw new a0("Fragment " + this + " did not call through to super.onPause()");
     }
 
-    Fragment F(String str) {
-        return str.equals(this.r) ? this : this.H.i0(str);
+    @Override // defpackage.b3
+    public final m3 F(c3 c3Var, a3 a3Var) {
+        return N1(c3Var, new h(), a3Var);
     }
 
     public final boolean F0() {
@@ -712,8 +711,9 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         f1(z);
     }
 
-    String G() {
-        return "fragment_" + this.r + "_rq#" + this.l0.getAndIncrement();
+    @Override // defpackage.ob1
+    public androidx.lifecycle.i G() {
+        return this.f0;
     }
 
     public final boolean G0() {
@@ -922,7 +922,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         return null;
     }
 
-    qe2 Q() {
+    tp2 Q() {
         j jVar = this.X;
         if (jVar == null) {
             return null;
@@ -983,7 +983,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         throw new IllegalStateException("Fragment " + this + " did not return a View from onCreateView() or this was called before onCreateView().");
     }
 
-    qe2 T() {
+    tp2 T() {
         j jVar = this.X;
         if (jVar == null) {
             return null;
@@ -1083,7 +1083,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
             throw new IllegalStateException("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
         }
         LayoutInflater q = jVar.q();
-        q51.a(q, this.H.x0());
+        oa1.a(q, this.H.x0());
         return q;
     }
 
@@ -1292,7 +1292,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
     }
 
     @Override // androidx.lifecycle.g
-    public z80 j() {
+    public la0 j() {
         Application application;
         Context applicationContext = R1().getApplicationContext();
         while (true) {
@@ -1309,16 +1309,16 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         if (application == null && FragmentManager.J0(3)) {
             Log.d("FragmentManager", "Could not find Application instance from Context " + R1().getApplicationContext() + ", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
         }
-        fi1 fi1Var = new fi1();
+        do1 do1Var = new do1();
         if (application != null) {
-            fi1Var.c(f0.a.g, application);
+            do1Var.c(f0.a.g, application);
         }
-        fi1Var.c(androidx.lifecycle.a0.a, this);
-        fi1Var.c(androidx.lifecycle.a0.b, this);
+        do1Var.c(androidx.lifecycle.a0.a, this);
+        do1Var.c(androidx.lifecycle.a0.b, this);
         if (L() != null) {
-            fi1Var.c(androidx.lifecycle.a0.c, L());
+            do1Var.c(androidx.lifecycle.a0.c, L());
         }
-        return fi1Var;
+        return do1Var;
     }
 
     public Object j0() {
@@ -1441,8 +1441,8 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         }
     }
 
-    @Override // defpackage.gy2
-    public fy2 r() {
+    @Override // defpackage.yb3
+    public xb3 r() {
         if (this.F == null) {
             throw new IllegalStateException("Can't access ViewModels from detached fragment");
         }
@@ -1474,7 +1474,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         h2(intent, i2, null);
     }
 
-    public p61 t0() {
+    public ob1 t0() {
         u uVar = this.g0;
         if (uVar != null) {
             return uVar;
@@ -1516,8 +1516,8 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         return sb.toString();
     }
 
-    @Override // defpackage.u82
-    public final p82 u() {
+    @Override // defpackage.kj2
+    public final fj2 u() {
         return this.j0.b();
     }
 
@@ -1540,7 +1540,7 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
     void v1(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         this.H.T0();
         this.D = true;
-        this.g0 = new u(this, r(), new Runnable() { // from class: op0
+        this.g0 = new u(this, r(), new Runnable() { // from class: mt0
             @Override // java.lang.Runnable
             public final void run() {
                 Fragment.y(Fragment.this);
@@ -1559,9 +1559,9 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
         if (FragmentManager.J0(3)) {
             Log.d("FragmentManager", "Setting ViewLifecycleOwner on View " + this.U + " for Fragment " + this);
         }
-        ty2.b(this.U, this.g0);
-        wy2.a(this.U, this.g0);
-        vy2.a(this.U, this.g0);
+        oc3.b(this.U, this.g0);
+        rc3.a(this.U, this.g0);
+        qc3.a(this.U, this.g0);
         this.h0.q(this.g0);
     }
 
@@ -1600,14 +1600,14 @@ public abstract class Fragment implements ComponentCallbacks, View.OnCreateConte
 
     void x1() {
         this.H.D();
-        if (this.U != null && this.g0.E().b().b(i.b.o)) {
+        if (this.U != null && this.g0.G().b().e(i.b.o)) {
             this.g0.a(i.a.ON_DESTROY);
         }
         this.m = 1;
         this.S = false;
         V0();
         if (this.S) {
-            a81.b(this).d();
+            dd1.b(this).d();
             this.D = false;
         } else {
             throw new a0("Fragment " + this + " did not call through to super.onDestroyView()");

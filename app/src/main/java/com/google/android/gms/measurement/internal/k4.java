@@ -1,11 +1,11 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.Process;
-import defpackage.kw1;
+import defpackage.x42;
 import java.util.concurrent.BlockingQueue;
 import java.util.concurrent.Semaphore;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class k4 extends Thread {
     private final Object m;
@@ -15,8 +15,8 @@ final class k4 extends Thread {
 
     public k4(l4 l4Var, String str, BlockingQueue blockingQueue) {
         this.p = l4Var;
-        kw1.l(str);
-        kw1.l(blockingQueue);
+        x42.l(str);
+        x42.l(blockingQueue);
         this.m = new Object();
         this.n = blockingQueue;
         setName(str);

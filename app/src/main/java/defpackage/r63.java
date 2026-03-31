@@ -1,78 +1,22 @@
 package defpackage;
 
-import android.util.Log;
-import com.google.android.gms.common.ConnectionResult;
-import com.google.android.gms.common.internal.b;
-import com.google.android.gms.common.internal.e;
-import defpackage.u5;
-import java.util.Map;
-import java.util.Set;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class r63 implements b.c, f73 {
-    private final u5.f a;
-    private final c6 b;
-    private e c = null;
-    private Set d = null;
-    private boolean e = false;
-    final /* synthetic */ vt0 f;
+public final class r63 implements j91 {
+    public static final r63 a = new r63();
+    private static final gn2 b = d51.a("kotlin.UByte", di.o(ji.a));
 
-    public r63(vt0 vt0Var, u5.f fVar, c6 c6Var) {
-        this.f = vt0Var;
-        this.a = fVar;
-        this.b = c6Var;
+    private r63() {
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public final void i() {
-        e eVar;
-        if (!this.e || (eVar = this.c) == null) {
-            return;
-        }
-        this.a.b(eVar, this.d);
+    @Override // defpackage.j91, defpackage.tn2
+    public gn2 a() {
+        return b;
     }
 
-    @Override // com.google.android.gms.common.internal.b.c
-    public final void a(ConnectionResult connectionResult) {
-        this.f.n.post(new q63(this, connectionResult));
-    }
-
-    @Override // defpackage.f73
-    public final void b(ConnectionResult connectionResult) {
-        Map map;
-        map = this.f.j;
-        n63 n63Var = (n63) map.get(this.b);
-        if (n63Var != null) {
-            n63Var.I(connectionResult);
-        }
-    }
-
-    @Override // defpackage.f73
-    public final void c(e eVar, Set set) {
-        if (eVar == null || set == null) {
-            Log.wtf("GoogleApiManager", "Received null response from onSignInSuccess", new Exception());
-            b(new ConnectionResult(4));
-        } else {
-            this.c = eVar;
-            this.d = set;
-            i();
-        }
-    }
-
-    @Override // defpackage.f73
-    public final void d(int i) {
-        Map map;
-        boolean z;
-        map = this.f.j;
-        n63 n63Var = (n63) map.get(this.b);
-        if (n63Var != null) {
-            z = n63Var.m;
-            if (z) {
-                n63Var.I(new ConnectionResult(17));
-            } else {
-                n63Var.e(i);
-            }
-        }
+    @Override // defpackage.tn2
+    public /* bridge */ /* synthetic */ void c(rk0 rk0Var, Object obj) {
+        he3.a(obj);
+        throw null;
     }
 }

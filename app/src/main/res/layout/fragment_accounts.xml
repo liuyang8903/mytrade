@@ -20,24 +20,15 @@
             android:id="@+id/empty_data_stub"
             android:layout_width="match_parent"
             android:layout_height="match_parent"/>
-        <LinearLayout
-            android:orientation="vertical"
-            android:id="@+id/main_view"
-            android:background="@color/background_accounts"
+        <ListView
+            android:scrollbarStyle="outsideOverlay"
+            android:id="@+id/accounts_list"
+            android:clipToPadding="false"
             android:layout_width="match_parent"
             android:layout_height="match_parent"
-            android:minHeight="96dp">
-            <ListView
-                android:scrollbarStyle="outsideOverlay"
-                android:id="@+id/accounts_list"
-                android:clipToPadding="false"
-                android:layout_width="match_parent"
-                android:layout_height="0dp"
-                android:listSelector="@drawable/list_selector"
-                android:divider="@null"
-                android:dividerHeight="1dp"
-                android:layout_weight="1"
-                android:overScrollMode="never"/>
-        </LinearLayout>
+            android:listSelector="@drawable/list_selector"
+            android:divider="@null"
+            android:dividerHeight="1dp"
+            android:overScrollMode="never"/>
     </ViewFlipper>
 </androidx.constraintlayout.widget.ConstraintLayout>

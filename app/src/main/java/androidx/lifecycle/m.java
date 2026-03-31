@@ -1,24 +1,24 @@
 package androidx.lifecycle;
 
-import defpackage.ae0;
-import defpackage.m61;
-import defpackage.v11;
-import defpackage.vj2;
+import defpackage.dg0;
+import defpackage.k61;
+import defpackage.lb1;
+import defpackage.uv2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class m {
-    public static final m61 a(i iVar) {
+    public static final lb1 a(i iVar) {
         j jVar;
-        v11.e(iVar, "<this>");
+        k61.e(iVar, "<this>");
         do {
             j jVar2 = (j) iVar.c().b();
             if (jVar2 != null) {
                 return jVar2;
             }
-            jVar = new j(iVar, vj2.b(null, 1, null).N(ae0.c().j0()));
+            jVar = new j(iVar, uv2.b(null, 1, null).U(dg0.c().s0()));
         } while (!iVar.c().a(null, jVar));
-        jVar.f();
+        jVar.d();
         return jVar;
     }
 }

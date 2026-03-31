@@ -5,21 +5,20 @@ import android.content.Context;
 import android.os.Handler;
 import android.os.Looper;
 import android.text.TextUtils;
-import defpackage.hn1;
-import defpackage.sv2;
-import defpackage.sy1;
-import defpackage.tv2;
-import defpackage.tw1;
+import defpackage.d82;
+import defpackage.i93;
+import defpackage.j93;
+import defpackage.o52;
+import defpackage.tt1;
 import java.lang.ref.WeakReference;
 import java.util.Locale;
-import net.metaquotes.metatrader4.MT4Application;
 import net.metaquotes.metatrader4.tools.ExceptionHandler;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.tools.MQString;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.types.AccountRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class a extends TerminalMail {
     private static a l;
@@ -27,19 +26,19 @@ public final class a extends TerminalMail {
     private static final Object m = new Object();
     private static final Handler o = new Handler(Looper.getMainLooper());
     private static c p = null;
-    private static final sy1 q = new C0139a();
+    private static final d82 q = new C0129a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.metatrader4.terminal.a$a, reason: collision with other inner class name */
-    class C0139a implements sy1 {
-        C0139a() {
+    class C0129a implements d82 {
+        C0129a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             synchronized (a.m) {
                 try {
-                    if (a.l != null && MT4Application.g()) {
+                    if (a.l != null) {
                         a aVar = a.l;
                         boolean z = true;
                         if (i != 1) {
@@ -54,16 +53,16 @@ public final class a extends TerminalMail {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
         void p(a aVar);
 
         void s(a aVar, long j, String str);
 
-        void t(a aVar);
+        void v(a aVar);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c implements Runnable {
         @Override // java.lang.Runnable
         public void run() {
@@ -82,18 +81,18 @@ public final class a extends TerminalMail {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d extends Thread {
         private final WeakReference m;
         private final b n;
-        private final sv2 o;
+        private final i93 o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.terminal.a$d$a, reason: collision with other inner class name */
-        class RunnableC0140a implements Runnable {
+        class RunnableC0130a implements Runnable {
             final /* synthetic */ long m;
 
-            RunnableC0140a(long j) {
+            RunnableC0130a(long j) {
                 this.m = j;
             }
 
@@ -143,22 +142,22 @@ public final class a extends TerminalMail {
                     if (b(context)) {
                         b bVar = this.n;
                         if (bVar != null) {
-                            bVar.t(a.l);
+                            bVar.v(a.l);
                             if (a.l.accountsTotal() != 0) {
                                 long d = Settings.d("Main.LastAccount", 0L);
-                                sv2 sv2Var = this.o;
-                                if (sv2Var != null) {
-                                    long j = sv2Var.a;
+                                i93 i93Var = this.o;
+                                if (i93Var != null) {
+                                    long j = i93Var.a;
                                     if (j != -1) {
                                         d = j;
-                                    } else if (!TextUtils.isEmpty(sv2Var.c) && (c = tv2.c(a.r0(), this.o.c, d)) != null) {
+                                    } else if (!TextUtils.isEmpty(i93Var.c) && (c = j93.c(a.r0(), this.o.c, d)) != null) {
                                         d = c.n;
                                     }
                                 }
                                 if (d == 0) {
                                     this.n.p(a.l);
                                 } else if (a.l.accountsGet(d) != null) {
-                                    new Thread(new RunnableC0140a(d)).start();
+                                    new Thread(new RunnableC0130a(d)).start();
                                 } else if (this.o != null) {
                                     this.n.s(a.l, d, this.o.c);
                                 }
@@ -171,10 +170,10 @@ public final class a extends TerminalMail {
             }
         }
 
-        private d(Context context, b bVar, sv2 sv2Var) {
+        private d(Context context, b bVar, i93 i93Var) {
             this.n = bVar;
             this.m = new WeakReference(context);
-            this.o = sv2Var;
+            this.o = i93Var;
             setName("RestoreThread");
         }
     }
@@ -210,21 +209,18 @@ public final class a extends TerminalMail {
                 }
                 MQString.d();
                 n = 0;
-                if (!MT4Application.g()) {
-                    return null;
-                }
                 try {
                     Journal.initialize(context);
                     l = new a(context);
                     l.E(Settings.e());
-                    String e = new tw1(context).e();
+                    String e = new o52(context).e();
                     if (e != null) {
                         l.G(e);
                     }
                     l.H(Settings.i("Preferential.UtmCampaign", null));
-                    hn1.e(context.getApplicationContext());
+                    tt1.e(context.getApplicationContext());
                     l.e((short) 32766, q);
-                    l.networkSetAvailable(hn1.c());
+                    l.networkSetAvailable(tt1.c());
                     Journal.add("Terminal", "Terminal instance created");
                     if (bVar != null) {
                         new d(context, bVar, net.metaquotes.metatrader4.terminal.b.a.a()).start();
@@ -259,7 +255,7 @@ public final class a extends TerminalMail {
         p = null;
         Context context = TerminalNative._sAppContext;
         if (context != null) {
-            hn1.f(context);
+            tt1.f(context);
         }
         TerminalNative._sAppContext = null;
     }

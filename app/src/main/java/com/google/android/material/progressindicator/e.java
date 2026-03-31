@@ -1,226 +1,246 @@
 package com.google.android.material.progressindicator;
 
+import android.animation.Animator;
+import android.animation.AnimatorListenerAdapter;
+import android.animation.ObjectAnimator;
+import android.animation.TimeInterpolator;
 import android.content.Context;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import com.google.android.material.progressindicator.g;
-import defpackage.ah2;
-import defpackage.bh2;
-import defpackage.f5;
-import defpackage.rn0;
-import defpackage.sd1;
+import android.util.Property;
+import com.google.android.material.progressindicator.h;
+import defpackage.c5;
+import defpackage.fj1;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
+import defpackage.t7;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class e extends f {
-    private static final rn0 G = new a("indicatorLevel");
-    private g B;
-    private final bh2 C;
-    private final ah2 D;
-    private final g.a E;
-    private boolean F;
+final class e extends i {
+    private static final TimeInterpolator k = q5.b;
+    private static final int[] l = {0, 1500, 3000, 4500};
+    private static final float[] m = {0.1f, 0.87f};
+    private static final Property n = new c(Float.class, "animationFraction");
+    private static final Property o = new d(Float.class, "completeEndFraction");
+    private ObjectAnimator c;
+    private ObjectAnimator d;
+    private final TimeInterpolator e;
+    private final com.google.android.material.progressindicator.b f;
+    private int g;
+    private float h;
+    private float i;
+    c5 j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends rn0 {
-        a(String str) {
-            super(str);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends AnimatorListenerAdapter {
+        a() {
         }
 
-        @Override // defpackage.rn0
-        /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public float a(e eVar) {
-            return eVar.y() * 10000.0f;
-        }
-
-        @Override // defpackage.rn0
-        /* renamed from: d, reason: merged with bridge method [inline-methods] */
-        public void b(e eVar, float f) {
-            eVar.A(f / 10000.0f);
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationRepeat(Animator animator) {
+            super.onAnimationRepeat(animator);
+            e eVar = e.this;
+            eVar.g = (eVar.g + e.l.length) % e.this.f.e.length;
         }
     }
 
-    e(Context context, b bVar, g gVar) {
-        super(context, bVar);
-        this.F = false;
-        z(gVar);
-        this.E = new g.a();
-        bh2 bh2Var = new bh2();
-        this.C = bh2Var;
-        bh2Var.d(1.0f);
-        bh2Var.f(50.0f);
-        ah2 ah2Var = new ah2(this, G);
-        this.D = ah2Var;
-        ah2Var.p(bh2Var);
-        n(1.0f);
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends AnimatorListenerAdapter {
+        b() {
+        }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public void A(float f) {
-        this.E.b = f;
-        invalidateSelf();
-    }
-
-    static e v(Context context, CircularProgressIndicatorSpec circularProgressIndicatorSpec, c cVar) {
-        return new e(context, circularProgressIndicatorSpec, cVar);
-    }
-
-    static e w(Context context, LinearProgressIndicatorSpec linearProgressIndicatorSpec, j jVar) {
-        return new e(context, linearProgressIndicatorSpec, jVar);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public float y() {
-        return this.E.b;
-    }
-
-    void B(float f) {
-        setLevel((int) (f * 10000.0f));
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void draw(Canvas canvas) {
-        Rect rect = new Rect();
-        if (!getBounds().isEmpty() && isVisible() && canvas.getClipBounds(rect)) {
-            canvas.save();
-            this.B.g(canvas, getBounds(), h(), k(), j());
-            this.y.setStyle(Paint.Style.FILL);
-            this.y.setAntiAlias(true);
-            g.a aVar = this.E;
-            b bVar = this.n;
-            aVar.c = bVar.c[0];
-            int i = bVar.g;
-            if (i > 0) {
-                if (!(this.B instanceof j)) {
-                    i = (int) ((i * sd1.a(y(), 0.0f, 0.01f)) / 0.01f);
-                }
-                this.B.d(canvas, this.y, y(), 1.0f, this.n.d, getAlpha(), i);
-            } else {
-                this.B.d(canvas, this.y, 0.0f, 1.0f, bVar.d, getAlpha(), 0);
+        @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
+        public void onAnimationEnd(Animator animator) {
+            super.onAnimationEnd(animator);
+            e.this.a();
+            e eVar = e.this;
+            c5 c5Var = eVar.j;
+            if (c5Var != null) {
+                c5Var.b(eVar.a);
             }
-            this.B.c(canvas, this.y, this.E, getAlpha());
-            this.B.b(canvas, this.y, this.n.c[0], getAlpha());
-            canvas.restore();
         }
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Drawable
-    public /* bridge */ /* synthetic */ int getAlpha() {
-        return super.getAlpha();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicHeight() {
-        return this.B.e();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicWidth() {
-        return this.B.f();
-    }
-
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Drawable
-    public /* bridge */ /* synthetic */ int getOpacity() {
-        return super.getOpacity();
-    }
-
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ boolean i() {
-        return super.i();
-    }
-
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Animatable
-    public /* bridge */ /* synthetic */ boolean isRunning() {
-        return super.isRunning();
-    }
-
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ boolean j() {
-        return super.j();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void jumpToCurrentState() {
-        this.D.q();
-        A(getLevel() / 10000.0f);
-    }
-
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ boolean k() {
-        return super.k();
-    }
-
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ void m(f5 f5Var) {
-        super.m(f5Var);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    protected boolean onLevelChange(int i) {
-        if (this.F) {
-            this.D.q();
-            A(i / 10000.0f);
-            return true;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c extends Property {
+        c(Class cls, String str) {
+            super(cls, str);
         }
-        this.D.h(y() * 10000.0f);
-        this.D.l(i);
-        return true;
-    }
 
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ boolean q(boolean z, boolean z2, boolean z3) {
-        return super.q(z, z2, z3);
-    }
-
-    @Override // com.google.android.material.progressindicator.f
-    boolean r(boolean z, boolean z2, boolean z3) {
-        boolean r = super.r(z, z2, z3);
-        float a2 = this.o.a(this.m.getContentResolver());
-        if (a2 == 0.0f) {
-            this.F = true;
-            return r;
+        @Override // android.util.Property
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public Float get(e eVar) {
+            return Float.valueOf(eVar.p());
         }
-        this.F = false;
-        this.C.f(50.0f / a2);
-        return r;
+
+        @Override // android.util.Property
+        /* renamed from: b, reason: merged with bridge method [inline-methods] */
+        public void set(e eVar, Float f) {
+            eVar.u(f.floatValue());
+        }
     }
 
-    @Override // com.google.android.material.progressindicator.f
-    public /* bridge */ /* synthetic */ boolean s(f5 f5Var) {
-        return super.s(f5Var);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class d extends Property {
+        d(Class cls, String str) {
+            super(cls, str);
+        }
+
+        @Override // android.util.Property
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public Float get(e eVar) {
+            return Float.valueOf(eVar.q());
+        }
+
+        @Override // android.util.Property
+        /* renamed from: b, reason: merged with bridge method [inline-methods] */
+        public void set(e eVar, Float f) {
+            eVar.v(f.floatValue());
+        }
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Drawable
-    public /* bridge */ /* synthetic */ void setAlpha(int i) {
-        super.setAlpha(i);
+    public e(Context context, CircularProgressIndicatorSpec circularProgressIndicatorSpec) {
+        super(1);
+        this.g = 0;
+        this.j = null;
+        this.f = circularProgressIndicatorSpec;
+        this.e = rm1.g(context, m92.i0, k);
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Drawable
-    public /* bridge */ /* synthetic */ void setColorFilter(ColorFilter colorFilter) {
-        super.setColorFilter(colorFilter);
+    /* JADX INFO: Access modifiers changed from: private */
+    public float p() {
+        return this.h;
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Drawable
-    public /* bridge */ /* synthetic */ boolean setVisible(boolean z, boolean z2) {
-        return super.setVisible(z, z2);
+    /* JADX INFO: Access modifiers changed from: private */
+    public float q() {
+        return this.i;
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Animatable
-    public /* bridge */ /* synthetic */ void start() {
-        super.start();
+    private void r() {
+        if (this.c == null) {
+            ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, (Property<e, Float>) n, 0.0f, 1.0f);
+            this.c = ofFloat;
+            ofFloat.setDuration((long) (this.f.n * 6000.0f));
+            this.c.setInterpolator(null);
+            this.c.setRepeatCount(-1);
+            this.c.addListener(new a());
+        }
+        if (this.d == null) {
+            ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this, (Property<e, Float>) o, 0.0f, 1.0f);
+            this.d = ofFloat2;
+            ofFloat2.setDuration((long) (this.f.n * 500.0f));
+            this.d.addListener(new b());
+        }
     }
 
-    @Override // com.google.android.material.progressindicator.f, android.graphics.drawable.Animatable
-    public /* bridge */ /* synthetic */ void stop() {
-        super.stop();
+    private void s(int i) {
+        int i2 = 0;
+        while (true) {
+            int[] iArr = l;
+            if (i2 >= iArr.length) {
+                return;
+            }
+            float b2 = b(i, iArr[i2], 100);
+            if (b2 >= 0.0f && b2 <= 1.0f) {
+                int i3 = i2 + this.g;
+                int[] iArr2 = this.f.e;
+                int length = i3 % iArr2.length;
+                int length2 = (length + 1) % iArr2.length;
+                int i4 = iArr2[length];
+                int i5 = iArr2[length2];
+                ((h.a) this.b.get(0)).c = t7.b().evaluate(this.e.getInterpolation(b2), Integer.valueOf(i4), Integer.valueOf(i5)).intValue();
+                return;
+            }
+            i2++;
+        }
     }
 
-    g x() {
-        return this.B;
+    /* JADX INFO: Access modifiers changed from: private */
+    public void v(float f) {
+        this.i = f;
     }
 
-    void z(g gVar) {
-        this.B = gVar;
+    private void w() {
+        r();
+        this.c.setDuration((long) (this.f.n * 6000.0f));
+        this.d.setDuration((long) (this.f.n * 500.0f));
+    }
+
+    private void x(int i) {
+        h.a aVar = (h.a) this.b.get(0);
+        float f = this.h * 1080.0f;
+        float f2 = 0.0f;
+        for (int i2 : l) {
+            f2 += this.e.getInterpolation(b(i, i2, 500)) * 90.0f;
+        }
+        aVar.g = f + f2;
+        float interpolation = this.e.getInterpolation(b(i, 0, 3000)) - this.e.getInterpolation(b(i, 3000, 3000));
+        aVar.a = 0.0f;
+        float[] fArr = m;
+        float f3 = fj1.f(fArr[0], fArr[1], interpolation);
+        aVar.b = f3;
+        float f4 = this.i;
+        if (f4 > 0.0f) {
+            aVar.b = f3 * (1.0f - f4);
+        }
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    void a() {
+        ObjectAnimator objectAnimator = this.c;
+        if (objectAnimator != null) {
+            objectAnimator.cancel();
+        }
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void c() {
+        w();
+        t();
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void d(c5 c5Var) {
+        this.j = c5Var;
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    void f() {
+        ObjectAnimator objectAnimator = this.d;
+        if (objectAnimator == null || objectAnimator.isRunning()) {
+            return;
+        }
+        if (this.a.isVisible()) {
+            this.d.start();
+        } else {
+            a();
+        }
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    void g() {
+        r();
+        t();
+        this.c.start();
+    }
+
+    @Override // com.google.android.material.progressindicator.i
+    public void h() {
+        this.j = null;
+    }
+
+    void t() {
+        this.g = 0;
+        ((h.a) this.b.get(0)).c = this.f.e[0];
+        this.i = 0.0f;
+    }
+
+    void u(float f) {
+        this.h = f;
+        int i = (int) (f * 6000.0f);
+        x(i);
+        s(i);
+        this.a.invalidateSelf();
     }
 }

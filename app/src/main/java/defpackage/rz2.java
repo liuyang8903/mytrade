@@ -1,9 +1,15 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class rz2 {
-    public static double a(long j) {
-        return ir2.d(j / 100.0d, 4);
+    public static sz2 a(Context context) {
+        return b(context, tz2.n);
+    }
+
+    public static sz2 b(Context context, tz2 tz2Var) {
+        return new so3(context, tz2Var);
     }
 }

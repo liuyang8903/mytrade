@@ -10,12 +10,12 @@ import android.widget.FrameLayout;
 import android.widget.HeaderViewListAdapter;
 import android.widget.ListAdapter;
 import android.widget.PopupWindow;
-import defpackage.jf2;
+import defpackage.pq2;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class h implements jf2, j, AdapterView.OnItemClickListener {
+public abstract class h implements pq2, j, AdapterView.OnItemClickListener {
     private Rect m;
 
     h() {
@@ -29,9 +29,9 @@ public abstract class h implements jf2, j, AdapterView.OnItemClickListener {
         int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(0, 0);
         int makeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(0, 0);
         int count = listAdapter.getCount();
-        View view = null;
         int i2 = 0;
         int i3 = 0;
+        View view = null;
         for (int i4 = 0; i4 < count; i4++) {
             int itemViewType = listAdapter.getItemViewType(i4);
             if (itemViewType != i3) {

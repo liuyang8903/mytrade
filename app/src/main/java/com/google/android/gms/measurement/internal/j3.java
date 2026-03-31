@@ -2,9 +2,9 @@ package com.google.android.gms.measurement.internal;
 
 import android.text.TextUtils;
 import android.util.Log;
-import defpackage.kw1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class j3 extends h5 {
     private char c;
@@ -145,7 +145,7 @@ public final class j3 extends h5 {
                         this.e = this.a.z().w();
                     }
                 }
-                kw1.l(this.e);
+                x42.l(this.e);
                 str = this.e;
             } catch (Throwable th) {
                 throw th;
@@ -161,14 +161,19 @@ public final class j3 extends h5 {
         if (z2 || i < 5) {
             return;
         }
-        kw1.l(str);
+        x42.l(str);
         l4 G = this.a.G();
         if (G == null) {
             Log.println(6, C(), "Scheduler not set. Not logging error/warn");
-        } else if (G.n()) {
-            G.z(new g3(this, i >= 9 ? 8 : i, str, obj, obj2, obj3));
         } else {
-            Log.println(6, C(), "Scheduler not initialized. Not logging error/warn");
+            if (!G.n()) {
+                Log.println(6, C(), "Scheduler not initialized. Not logging error/warn");
+                return;
+            }
+            if (i >= 9) {
+                i = 8;
+            }
+            G.z(new g3(this, i, str, obj, obj2, obj3));
         }
     }
 

@@ -1,54 +1,64 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.common.internal.ConnectionTelemetryConfiguration;
-import com.google.android.gms.common.internal.RootTelemetryConfiguration;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class at3 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        RootTelemetryConfiguration rootTelemetryConfiguration = null;
-        int[] iArr = null;
-        int[] iArr2 = null;
-        boolean z = false;
-        boolean z2 = false;
-        int i = 0;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            switch (y72.v(C)) {
-                case 1:
-                    rootTelemetryConfiguration = (RootTelemetryConfiguration) y72.o(parcel, C, RootTelemetryConfiguration.CREATOR);
-                    break;
-                case 2:
-                    z = y72.w(parcel, C);
-                    break;
-                case 3:
-                    z2 = y72.w(parcel, C);
-                    break;
-                case 4:
-                    iArr = y72.k(parcel, C);
-                    break;
-                case 5:
-                    i = y72.E(parcel, C);
-                    break;
-                case 6:
-                    iArr2 = y72.k(parcel, C);
-                    break;
-                default:
-                    y72.K(parcel, C);
-                    break;
-            }
-        }
-        y72.u(parcel, L);
-        return new ConnectionTelemetryConfiguration(rootTelemetryConfiguration, z, z2, iArr, i, iArr2);
+public final class at3 {
+    private final String a;
+    private final rs3 b;
+    private rs3 c;
+
+    /* synthetic */ at3(String str, vs3 vs3Var) {
+        rs3 rs3Var = new rs3(null);
+        this.b = rs3Var;
+        this.c = rs3Var;
+        str.getClass();
+        this.a = str;
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new ConnectionTelemetryConfiguration[i];
+    public final at3 a(String str, int i) {
+        String valueOf = String.valueOf(i);
+        js3 js3Var = new js3(null);
+        this.c.c = js3Var;
+        this.c = js3Var;
+        js3Var.b = valueOf;
+        js3Var.a = "errorCode";
+        return this;
+    }
+
+    public final at3 b(String str, Object obj) {
+        rs3 rs3Var = new rs3(null);
+        this.c.c = rs3Var;
+        this.c = rs3Var;
+        rs3Var.b = obj;
+        rs3Var.a = str;
+        return this;
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder(32);
+        sb.append(this.a);
+        sb.append('{');
+        rs3 rs3Var = this.b.c;
+        String str = "";
+        while (rs3Var != null) {
+            Object obj = rs3Var.b;
+            sb.append(str);
+            String str2 = rs3Var.a;
+            if (str2 != null) {
+                sb.append(str2);
+                sb.append('=');
+            }
+            if (obj == null || !obj.getClass().isArray()) {
+                sb.append(obj);
+            } else {
+                sb.append((CharSequence) Arrays.deepToString(new Object[]{obj}), 1, r3.length() - 1);
+            }
+            rs3Var = rs3Var.c;
+            str = ", ";
+        }
+        sb.append('}');
+        return sb.toString();
     }
 }

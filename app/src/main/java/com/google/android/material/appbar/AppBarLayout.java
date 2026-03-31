@@ -9,7 +9,6 @@ import android.graphics.Canvas;
 import android.graphics.Rect;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -26,60 +25,63 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.customview.view.AbsSavedState;
 import com.google.android.material.appbar.AppBarLayout;
 import defpackage.a7;
-import defpackage.aq1;
-import defpackage.b0;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.g03;
-import defpackage.gd1;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.j22;
-import defpackage.jm1;
-import defpackage.lf0;
-import defpackage.nd1;
-import defpackage.od1;
-import defpackage.p5;
-import defpackage.sd1;
-import defpackage.tp1;
-import defpackage.xf0;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.ai0;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.gj1;
+import defpackage.he3;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.pi1;
+import defpackage.q5;
+import defpackage.rh0;
+import defpackage.sx1;
+import defpackage.tb2;
+import defpackage.vs1;
+import defpackage.yi1;
+import defpackage.zi1;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;
+import java.util.LinkedHashSet;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
-    private static final int L = b22.j;
-    private final boolean A;
+    private static final int N = lb2.h;
+    private WeakReference A;
     private ValueAnimator B;
     private ValueAnimator.AnimatorUpdateListener C;
     private final List D;
-    private final long E;
-    private final TimeInterpolator F;
-    private int[] G;
-    private Drawable H;
-    private Integer I;
-    private final float J;
-    private Behavior K;
+    private final LinkedHashSet E;
+    private final long F;
+    private final TimeInterpolator G;
+    private int[] H;
+    private int I;
+    private Drawable J;
+    private Integer K;
+    private final float L;
+    private Behavior M;
     private int m;
     private int n;
     private int o;
     private int p;
     private boolean q;
     private int r;
-    private z03 s;
+    private bf3 s;
     private List t;
     private boolean u;
     private boolean v;
     private boolean w;
     private boolean x;
-    private int y;
-    private WeakReference z;
+    private ColorStateList y;
+    private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class BaseBehavior<T extends AppBarLayout> extends HeaderBehavior<T> {
         private WeakReference A;
         private int w;
@@ -87,7 +89,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         private ValueAnimator y;
         private SavedState z;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements ValueAnimator.AnimatorUpdateListener {
             final /* synthetic */ CoordinatorLayout a;
             final /* synthetic */ AppBarLayout b;
@@ -103,8 +105,8 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class b extends b0 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class b extends e0 {
             final /* synthetic */ AppBarLayout d;
             final /* synthetic */ CoordinatorLayout e;
 
@@ -113,30 +115,30 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 this.e = coordinatorLayout;
             }
 
-            @Override // defpackage.b0
-            public void g(View view, j1 j1Var) {
+            @Override // defpackage.e0
+            public void g(View view, c1 c1Var) {
                 View j0;
-                super.g(view, j1Var);
-                j1Var.o0(ScrollView.class.getName());
+                super.g(view, c1Var);
+                c1Var.u0(ScrollView.class.getName());
                 if (this.d.getTotalScrollRange() == 0 || (j0 = BaseBehavior.this.j0(this.e)) == null || !BaseBehavior.this.f0(this.d)) {
                     return;
                 }
                 if (BaseBehavior.this.Q() != (-this.d.getTotalScrollRange())) {
-                    j1Var.b(j1.a.q);
-                    j1Var.L0(true);
+                    c1Var.b(c1.a.q);
+                    c1Var.R0(true);
                 }
                 if (BaseBehavior.this.Q() != 0) {
                     if (!j0.canScrollVertically(-1)) {
-                        j1Var.b(j1.a.r);
-                        j1Var.L0(true);
+                        c1Var.b(c1.a.r);
+                        c1Var.R0(true);
                     } else if ((-this.d.getDownNestedPreScrollRange()) != 0) {
-                        j1Var.b(j1.a.r);
-                        j1Var.L0(true);
+                        c1Var.b(c1.a.r);
+                        c1Var.R0(true);
                     }
                 }
             }
 
-            @Override // defpackage.b0
+            @Override // defpackage.e0
             public boolean j(View view, int i, Bundle bundle) {
                 if (i == 4096) {
                     this.d.setExpanded(false);
@@ -175,56 +177,50 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 if ((c & 17) == 17) {
                     int i = -childAt.getTop();
                     int i2 = -childAt.getBottom();
-                    if (i0 == 0 && ix2.z(appBarLayout) && ix2.z(childAt)) {
+                    if (i0 == 0 && appBarLayout.getFitsSystemWindows() && childAt.getFitsSystemWindows()) {
                         i -= appBarLayout.getTopInset();
                     }
                     if (e0(c, 2)) {
-                        i2 += ix2.D(childAt);
+                        i2 += childAt.getMinimumHeight();
                     } else if (e0(c, 5)) {
-                        int D = ix2.D(childAt) + i2;
-                        if (Q < D) {
-                            i = D;
+                        int minimumHeight = childAt.getMinimumHeight() + i2;
+                        if (Q < minimumHeight) {
+                            i = minimumHeight;
                         } else {
-                            i2 = D;
+                            i2 = minimumHeight;
                         }
                     }
                     if (e0(c, 32)) {
                         i += ((LinearLayout.LayoutParams) layoutParams).topMargin;
                         i2 -= ((LinearLayout.LayoutParams) layoutParams).bottomMargin;
                     }
-                    Z(coordinatorLayout, appBarLayout, sd1.b(b0(Q, i2, i) + topInset, -appBarLayout.getTotalScrollRange(), 0), 0.0f);
+                    Z(coordinatorLayout, appBarLayout, gj1.b(b0(Q, i2, i) + topInset, -appBarLayout.getTotalScrollRange(), 0), 0.0f);
                 }
             }
         }
 
         private void B0(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, int i, int i2, boolean z) {
-            Drawable foreground;
-            Drawable foreground2;
             View h0 = h0(appBarLayout, i);
             boolean z2 = false;
             if (h0 != null) {
                 int c = ((LayoutParams) h0.getLayoutParams()).c();
                 if ((c & 1) != 0) {
-                    int D = ix2.D(h0);
-                    if (i2 <= 0 || (c & 12) == 0 ? !((c & 2) == 0 || (-i) < (h0.getBottom() - D) - appBarLayout.getTopInset()) : (-i) >= (h0.getBottom() - D) - appBarLayout.getTopInset()) {
+                    int minimumHeight = h0.getMinimumHeight();
+                    if (i2 <= 0 || (c & 12) == 0 ? !((c & 2) == 0 || (-i) < (h0.getBottom() - minimumHeight) - appBarLayout.getTopInset()) : (-i) >= (h0.getBottom() - minimumHeight) - appBarLayout.getTopInset()) {
                         z2 = true;
                     }
                 }
             }
-            if (appBarLayout.q()) {
-                z2 = appBarLayout.D(g0(coordinatorLayout));
+            if (appBarLayout.r()) {
+                z2 = appBarLayout.I(g0(coordinatorLayout));
             }
-            boolean A = appBarLayout.A(z2);
-            if (z || (A && z0(coordinatorLayout, appBarLayout))) {
+            boolean F = appBarLayout.F(z2);
+            if (z || (F && z0(coordinatorLayout, appBarLayout))) {
                 if (appBarLayout.getBackground() != null) {
                     appBarLayout.getBackground().jumpToCurrentState();
                 }
-                if (Build.VERSION.SDK_INT >= 23) {
-                    foreground = appBarLayout.getForeground();
-                    if (foreground != null) {
-                        foreground2 = appBarLayout.getForeground();
-                        foreground2.jumpToCurrentState();
-                    }
+                if (appBarLayout.getForeground() != null) {
+                    appBarLayout.getForeground().jumpToCurrentState();
                 }
                 if (appBarLayout.getStateListAnimator() != null) {
                     appBarLayout.getStateListAnimator().jumpToCurrentState();
@@ -233,10 +229,10 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
 
         private void Y(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout) {
-            if (ix2.Q(coordinatorLayout)) {
+            if (ab3.L(coordinatorLayout)) {
                 return;
             }
-            ix2.q0(coordinatorLayout, new b(appBarLayout, coordinatorLayout));
+            ab3.j0(coordinatorLayout, new b(appBarLayout, coordinatorLayout));
         }
 
         private void Z(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, int i, float f) {
@@ -259,7 +255,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             if (valueAnimator2 == null) {
                 ValueAnimator valueAnimator3 = new ValueAnimator();
                 this.y = valueAnimator3;
-                valueAnimator3.setInterpolator(p5.e);
+                valueAnimator3.setInterpolator(q5.e);
                 this.y.addUpdateListener(new a(coordinatorLayout, appBarLayout));
             } else {
                 valueAnimator2.cancel();
@@ -274,7 +270,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
 
         private boolean d0(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, View view) {
-            return appBarLayout.m() && coordinatorLayout.getHeight() - view.getHeight() <= appBarLayout.getHeight();
+            return appBarLayout.n() && coordinatorLayout.getHeight() - view.getHeight() <= appBarLayout.getHeight();
         }
 
         private static boolean e0(int i, int i2) {
@@ -296,7 +292,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             int childCount = coordinatorLayout.getChildCount();
             for (int i = 0; i < childCount; i++) {
                 View childAt = coordinatorLayout.getChildAt(i);
-                if ((childAt instanceof jm1) || (childAt instanceof AbsListView) || (childAt instanceof ScrollView)) {
+                if ((childAt instanceof vs1) || (childAt instanceof AbsListView) || (childAt instanceof ScrollView)) {
                     return childAt;
                 }
             }
@@ -365,10 +361,10 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                     if ((c & 1) != 0) {
                         i2 = childAt.getHeight() + ((LinearLayout.LayoutParams) layoutParams).topMargin + ((LinearLayout.LayoutParams) layoutParams).bottomMargin;
                         if ((c & 2) != 0) {
-                            i2 -= ix2.D(childAt);
+                            i2 -= childAt.getMinimumHeight();
                         }
                     }
-                    if (ix2.z(childAt)) {
+                    if (childAt.getFitsSystemWindows()) {
                         i2 -= appBarLayout.getTopInset();
                     }
                     if (i2 > 0) {
@@ -428,8 +424,8 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         /* renamed from: n0, reason: merged with bridge method [inline-methods] */
         public void R(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout) {
             A0(coordinatorLayout, appBarLayout);
-            if (appBarLayout.q()) {
-                appBarLayout.A(appBarLayout.D(g0(coordinatorLayout)));
+            if (appBarLayout.r()) {
+                appBarLayout.F(appBarLayout.I(g0(coordinatorLayout)));
             }
         }
 
@@ -463,13 +459,13 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 T(coordinatorLayout, appBarLayout, 0);
             } else {
                 View childAt = appBarLayout.getChildAt(savedState.q);
-                T(coordinatorLayout, appBarLayout, (-childAt.getBottom()) + (this.z.s ? ix2.D(childAt) + appBarLayout.getTopInset() : Math.round(childAt.getHeight() * this.z.r)));
+                T(coordinatorLayout, appBarLayout, (-childAt.getBottom()) + (this.z.s ? childAt.getMinimumHeight() + appBarLayout.getTopInset() : Math.round(childAt.getHeight() * this.z.r)));
             }
-            appBarLayout.w();
+            appBarLayout.B();
             this.z = null;
-            K(sd1.b(I(), -appBarLayout.getTotalScrollRange(), 0));
+            K(gj1.b(I(), -appBarLayout.getTotalScrollRange(), 0));
             B0(coordinatorLayout, appBarLayout, I(), 0, true);
-            appBarLayout.s(I());
+            appBarLayout.w(I());
             Y(coordinatorLayout, appBarLayout);
             return p;
         }
@@ -485,7 +481,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
 
         /* JADX WARN: Removed duplicated region for block: B:12:? A[RETURN, SYNTHETIC] */
-        /* JADX WARN: Removed duplicated region for block: B:9:0x002e  */
+        /* JADX WARN: Removed duplicated region for block: B:9:0x002d  */
         @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
         /* renamed from: q0, reason: merged with bridge method [inline-methods] */
         /*
@@ -495,24 +491,23 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         public void u(androidx.coordinatorlayout.widget.CoordinatorLayout r7, com.google.android.material.appbar.AppBarLayout r8, android.view.View r9, int r10, int r11, int[] r12, int r13) {
             /*
                 r6 = this;
-                if (r11 == 0) goto L27
+                if (r11 == 0) goto L26
                 if (r11 >= 0) goto L11
                 int r10 = r8.getTotalScrollRange()
                 int r10 = -r10
                 int r13 = r8.getDownNestedPreScrollRange()
                 int r13 = r13 + r10
-                r5 = r13
-            Lf:
+            Le:
                 r4 = r10
-                goto L19
+                r5 = r13
+                goto L18
             L11:
                 int r10 = r8.getUpNestedPreScrollRange()
                 int r10 = -r10
                 r13 = 0
-                r5 = 0
-                goto Lf
-            L19:
-                if (r4 == r5) goto L27
+                goto Le
+            L18:
+                if (r4 == r5) goto L26
                 r10 = 1
                 r0 = r6
                 r1 = r7
@@ -520,15 +515,15 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 r3 = r11
                 int r7 = r0.S(r1, r2, r3, r4, r5)
                 r12[r10] = r7
-                goto L28
-            L27:
+                goto L27
+            L26:
                 r2 = r8
-            L28:
-                boolean r7 = r2.q()
-                if (r7 == 0) goto L35
-                boolean r7 = r2.D(r9)
-                r2.A(r7)
-            L35:
+            L27:
+                boolean r7 = r2.r()
+                if (r7 == 0) goto L34
+                boolean r7 = r2.I(r9)
+                r2.F(r7)
+            L34:
                 return
             */
             throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.appbar.AppBarLayout.BaseBehavior.u(androidx.coordinatorlayout.widget.CoordinatorLayout, com.google.android.material.appbar.AppBarLayout, android.view.View, int, int, int[], int):void");
@@ -579,7 +574,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         /* renamed from: u0, reason: merged with bridge method [inline-methods] */
         public boolean E(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, View view, View view2, int i, int i2) {
             ValueAnimator valueAnimator;
-            boolean z = (i & 2) != 0 && (appBarLayout.q() || d0(coordinatorLayout, appBarLayout, view));
+            boolean z = (i & 2) != 0 && (appBarLayout.r() || appBarLayout.t() || d0(coordinatorLayout, appBarLayout, view));
             if (z && (valueAnimator = this.y) != null) {
                 valueAnimator.cancel();
             }
@@ -593,8 +588,8 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         public void G(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, View view, int i) {
             if (this.x == 0 || i == 1) {
                 A0(coordinatorLayout, appBarLayout);
-                if (appBarLayout.q()) {
-                    appBarLayout.A(appBarLayout.D(view));
+                if (appBarLayout.r()) {
+                    appBarLayout.F(appBarLayout.I(view));
                 }
             }
             this.A = new WeakReference(view);
@@ -621,7 +616,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                     savedState.p = z;
                     savedState.o = !z && (-I) >= appBarLayout.getTotalScrollRange();
                     savedState.q = i;
-                    savedState.s = bottom == ix2.D(childAt) + appBarLayout.getTopInset();
+                    savedState.s = bottom == childAt.getMinimumHeight() + appBarLayout.getTopInset();
                     savedState.r = bottom / childAt.getHeight();
                     return savedState;
                 }
@@ -642,9 +637,9 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 appBarLayout2 = appBarLayout;
                 this.w = 0;
             } else {
-                int b2 = sd1.b(i, i2, i3);
+                int b2 = gj1.b(i, i2, i3);
                 if (Q != b2) {
-                    int m0 = appBarLayout.k() ? m0(appBarLayout, b2) : b2;
+                    int m0 = appBarLayout.l() ? m0(appBarLayout, b2) : b2;
                     boolean K = K(m0);
                     int i5 = Q - b2;
                     this.w = b2 - m0;
@@ -658,10 +653,10 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                             i4++;
                         }
                     }
-                    if (!K && appBarLayout.k()) {
+                    if (!K && appBarLayout.l()) {
                         coordinatorLayout.p(appBarLayout);
                     }
-                    appBarLayout.s(I());
+                    appBarLayout.w(I());
                     coordinatorLayout2 = coordinatorLayout;
                     appBarLayout2 = appBarLayout;
                     B0(coordinatorLayout2, appBarLayout2, b2, b2 < Q ? -1 : 1, false);
@@ -679,7 +674,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             super(context, attributeSet);
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         protected static class SavedState extends AbsSavedState {
             public static final Parcelable.Creator<SavedState> CREATOR = new a();
             boolean o;
@@ -688,7 +683,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             float r;
             boolean s;
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             class a implements Parcelable.ClassLoaderCreator {
                 a() {
                 }
@@ -737,7 +732,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class Behavior extends BaseBehavior<AppBarLayout> {
         public Behavior() {
         }
@@ -815,7 +810,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class ScrollingViewBehavior extends HeaderScrollingViewBehavior {
         public ScrollingViewBehavior() {
         }
@@ -831,15 +826,15 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         private void W(View view, View view2) {
             CoordinatorLayout.Behavior f = ((CoordinatorLayout.e) view2.getLayoutParams()).f();
             if (f instanceof BaseBehavior) {
-                ix2.b0(view, (((view2.getBottom() - view.getTop()) + ((BaseBehavior) f).w) + Q()) - M(view2));
+                ab3.U(view, (((view2.getBottom() - view.getTop()) + ((BaseBehavior) f).w) + Q()) - M(view2));
             }
         }
 
         private void X(View view, View view2) {
             if (view2 instanceof AppBarLayout) {
                 AppBarLayout appBarLayout = (AppBarLayout) view2;
-                if (appBarLayout.q()) {
-                    appBarLayout.A(appBarLayout.D(view));
+                if (appBarLayout.r()) {
+                    appBarLayout.F(appBarLayout.I(view));
                 }
             }
         }
@@ -853,7 +848,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 Rect rect3 = this.p;
                 rect3.set(0, 0, coordinatorLayout.getWidth(), coordinatorLayout.getHeight());
                 if (!rect3.contains(rect2)) {
-                    L.x(false, !z);
+                    L.C(false, !z);
                     return true;
                 }
             }
@@ -909,7 +904,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
         public void m(CoordinatorLayout coordinatorLayout, View view, View view2) {
             if (view2 instanceof AppBarLayout) {
-                ix2.q0(coordinatorLayout, null);
+                ab3.j0(coordinatorLayout, null);
             }
         }
 
@@ -925,34 +920,34 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
         public ScrollingViewBehavior(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j22.v8);
-            S(obtainStyledAttributes.getDimensionPixelSize(j22.w8, 0));
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tb2.H8);
+            S(obtainStyledAttributes.getDimensionPixelSize(tb2.I8, 0));
             obtainStyledAttributes.recycle();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements aq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements by1 {
         a() {
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
-            return AppBarLayout.this.t(z03Var);
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
+            return AppBarLayout.this.x(bf3Var);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
         void a(AppBarLayout appBarLayout, int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class c {
         public abstract void a(AppBarLayout appBarLayout, View view, float f);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class d extends c {
         private final Rect a = new Rect();
         private final Rect b = new Rect();
@@ -968,56 +963,75 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             b(this.a, appBarLayout, view);
             float abs = this.a.top - Math.abs(f);
             if (abs > 0.0f) {
-                ix2.x0(view, null);
+                view.setClipBounds(null);
                 view.setTranslationY(0.0f);
-                view.setVisibility(0);
+                view.setAlpha(1.0f);
                 return;
             }
-            float a = 1.0f - sd1.a(Math.abs(abs / this.a.height()), 0.0f, 1.0f);
+            float a = 1.0f - gj1.a(Math.abs(abs / this.a.height()), 0.0f, 1.0f);
             float height = (-abs) - ((this.a.height() * 0.3f) * (1.0f - (a * a)));
             view.setTranslationY(height);
             view.getDrawingRect(this.b);
             this.b.offset(0, (int) (-height));
             if (height >= this.b.height()) {
-                view.setVisibility(4);
+                view.setAlpha(0.0f);
             } else {
-                view.setVisibility(0);
+                view.setAlpha(1.0f);
             }
-            ix2.x0(view, this.b);
+            view.setClipBounds(this.b);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface e extends b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class e {
+        public abstract void a(float f, int i, float f2);
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface f extends b {
     }
 
     public AppBarLayout(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.b);
+        this(context, attributeSet, m92.a);
     }
 
-    private boolean C() {
-        return this.H != null && getTopInset() > 0;
+    private void D(boolean z, boolean z2, boolean z3) {
+        this.r = (z ? 1 : 2) | (z2 ? 4 : 0) | (z3 ? 8 : 0);
+        requestLayout();
     }
 
-    private boolean E() {
+    private boolean E(boolean z) {
+        if (this.v == z) {
+            return false;
+        }
+        this.v = z;
+        refreshDrawableState();
+        return true;
+    }
+
+    private boolean H() {
+        return this.J != null && getTopInset() > 0;
+    }
+
+    private boolean J() {
         if (getChildCount() > 0) {
             View childAt = getChildAt(0);
-            if (childAt.getVisibility() != 8 && !ix2.z(childAt)) {
+            if (childAt.getVisibility() != 8 && !childAt.getFitsSystemWindows()) {
                 return true;
             }
         }
         return false;
     }
 
-    private void F(float f, float f2) {
+    private void K(float f2, float f3) {
         ValueAnimator valueAnimator = this.B;
         if (valueAnimator != null) {
             valueAnimator.cancel();
         }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(f, f2);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(f2, f3);
         this.B = ofFloat;
-        ofFloat.setDuration(this.E);
-        this.B.setInterpolator(this.F);
+        ofFloat.setDuration(this.F);
+        this.B.setInterpolator(this.G);
         ValueAnimator.AnimatorUpdateListener animatorUpdateListener = this.C;
         if (animatorUpdateListener != null) {
             this.B.addUpdateListener(animatorUpdateListener);
@@ -1025,85 +1039,96 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         this.B.start();
     }
 
-    private void G() {
-        setWillNotDraw(!C());
+    private void L() {
+        setWillNotDraw(!H());
     }
 
-    public static /* synthetic */ void a(AppBarLayout appBarLayout, nd1 nd1Var, ValueAnimator valueAnimator) {
+    public static /* synthetic */ void a(AppBarLayout appBarLayout, yi1 yi1Var, ValueAnimator valueAnimator) {
         appBarLayout.getClass();
         float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-        nd1Var.a0(floatValue);
-        Drawable drawable = appBarLayout.H;
-        if (drawable instanceof nd1) {
-            ((nd1) drawable).a0(floatValue);
+        yi1Var.h0(floatValue);
+        Drawable drawable = appBarLayout.J;
+        if (drawable instanceof yi1) {
+            ((yi1) drawable).h0(floatValue);
         }
         Iterator it = appBarLayout.D.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
-            nd1Var.A();
+            he3.a(it.next());
+            yi1Var.G();
             throw null;
         }
+        Iterator it2 = appBarLayout.E.iterator();
+        while (it2.hasNext()) {
+            ((e) it2.next()).a(floatValue, yi1Var.G(), floatValue / appBarLayout.L);
+        }
     }
 
-    public static /* synthetic */ void b(AppBarLayout appBarLayout, ColorStateList colorStateList, ColorStateList colorStateList2, nd1 nd1Var, Integer num, ValueAnimator valueAnimator) {
+    public static /* synthetic */ void b(AppBarLayout appBarLayout, ColorStateList colorStateList, yi1 yi1Var, Integer num, ValueAnimator valueAnimator) {
         Integer num2;
         appBarLayout.getClass();
-        int k = gd1.k(colorStateList.getDefaultColor(), colorStateList2.getDefaultColor(), ((Float) valueAnimator.getAnimatedValue()).floatValue());
-        nd1Var.b0(ColorStateList.valueOf(k));
-        if (appBarLayout.H != null && (num2 = appBarLayout.I) != null && num2.equals(num)) {
-            lf0.n(appBarLayout.H, k);
+        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+        int j = pi1.j(appBarLayout.I, colorStateList.getDefaultColor(), floatValue);
+        yi1Var.i0(ColorStateList.valueOf(j));
+        if (appBarLayout.J != null && (num2 = appBarLayout.K) != null && num2.equals(num)) {
+            appBarLayout.J.setTint(j);
         }
-        if (appBarLayout.D.isEmpty()) {
+        if (!appBarLayout.D.isEmpty()) {
+            Iterator it = appBarLayout.D.iterator();
+            while (it.hasNext()) {
+                he3.a(it.next());
+                if (yi1Var.D() != null) {
+                    throw null;
+                }
+            }
+        }
+        if (appBarLayout.E.isEmpty()) {
             return;
         }
-        Iterator it = appBarLayout.D.iterator();
-        while (it.hasNext()) {
-            g03.a(it.next());
-            if (nd1Var.x() != null) {
-                throw null;
-            }
+        Iterator it2 = appBarLayout.E.iterator();
+        while (it2.hasNext()) {
+            ((e) it2.next()).a(0.0f, j, floatValue);
         }
     }
 
-    private void e() {
-        WeakReference weakReference = this.z;
+    private void f() {
+        WeakReference weakReference = this.A;
         if (weakReference != null) {
             weakReference.clear();
         }
-        this.z = null;
+        this.A = null;
     }
 
-    private Integer f() {
-        Drawable drawable = this.H;
-        if (drawable instanceof nd1) {
-            return Integer.valueOf(((nd1) drawable).A());
+    private Integer g() {
+        Drawable drawable = this.J;
+        if (drawable instanceof yi1) {
+            return Integer.valueOf(((yi1) drawable).G());
         }
-        ColorStateList g = xf0.g(drawable);
+        ColorStateList g = ai0.g(drawable);
         if (g != null) {
             return Integer.valueOf(g.getDefaultColor());
         }
         return null;
     }
 
-    private View g(View view) {
+    private View h(View view) {
         int i;
-        if (this.z == null && (i = this.y) != -1) {
+        if (this.A == null && (i = this.z) != -1) {
             View findViewById = view != null ? view.findViewById(i) : null;
             if (findViewById == null && (getParent() instanceof ViewGroup)) {
-                findViewById = ((ViewGroup) getParent()).findViewById(this.y);
+                findViewById = ((ViewGroup) getParent()).findViewById(this.z);
             }
             if (findViewById != null) {
-                this.z = new WeakReference(findViewById);
+                this.A = new WeakReference(findViewById);
             }
         }
-        WeakReference weakReference = this.z;
+        WeakReference weakReference = this.A;
         if (weakReference != null) {
             return (View) weakReference.get();
         }
         return null;
     }
 
-    private boolean l() {
+    private boolean m() {
         int childCount = getChildCount();
         for (int i = 0; i < childCount; i++) {
             if (((LayoutParams) getChildAt(i).getLayoutParams()).e()) {
@@ -1113,85 +1138,109 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         return false;
     }
 
-    private void n(final nd1 nd1Var, final ColorStateList colorStateList, final ColorStateList colorStateList2) {
-        final Integer f = gd1.f(getContext(), c02.w);
-        this.C = new ValueAnimator.AnimatorUpdateListener() { // from class: f6
-            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                AppBarLayout.b(AppBarLayout.this, colorStateList, colorStateList2, nd1Var, f, valueAnimator);
-            }
-        };
-        ix2.u0(this, nd1Var);
-    }
-
-    private void o(Context context, final nd1 nd1Var) {
-        nd1Var.Q(context);
+    private void o(final yi1 yi1Var, final ColorStateList colorStateList) {
+        final Integer f2 = pi1.f(getContext(), m92.p);
         this.C = new ValueAnimator.AnimatorUpdateListener() { // from class: g6
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                AppBarLayout.a(AppBarLayout.this, nd1Var, valueAnimator);
+                AppBarLayout.b(AppBarLayout.this, colorStateList, yi1Var, f2, valueAnimator);
             }
         };
-        ix2.u0(this, nd1Var);
     }
 
-    private void p() {
-        Behavior behavior = this.K;
+    private void p(Context context, final yi1 yi1Var) {
+        yi1Var.W(context);
+        this.C = new ValueAnimator.AnimatorUpdateListener() { // from class: h6
+            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                AppBarLayout.a(AppBarLayout.this, yi1Var, valueAnimator);
+            }
+        };
+    }
+
+    private void q() {
+        Behavior behavior = this.M;
         BaseBehavior.SavedState x0 = (behavior == null || this.n == -1 || this.r != 0) ? null : behavior.x0(AbsSavedState.n, this);
         this.n = -1;
         this.o = -1;
         this.p = -1;
         if (x0 != null) {
-            this.K.w0(x0, false);
+            this.M.w0(x0, false);
         }
     }
 
-    private boolean r() {
-        return getBackground() instanceof nd1;
+    private boolean s() {
+        return getBackground() instanceof yi1;
     }
 
-    private void y(boolean z, boolean z2, boolean z3) {
-        this.r = (z ? 1 : 2) | (z2 ? 4 : 0) | (z3 ? 8 : 0);
-        requestLayout();
-    }
-
-    private boolean z(boolean z) {
-        if (this.v == z) {
-            return false;
+    private yi1 u(Drawable drawable) {
+        if (drawable instanceof yi1) {
+            return (yi1) drawable;
         }
-        this.v = z;
-        refreshDrawableState();
-        return true;
+        ColorStateList g = ai0.g(drawable);
+        if (g == null) {
+            return null;
+        }
+        yi1 yi1Var = new yi1();
+        yi1Var.i0(g);
+        return yi1Var;
     }
 
-    boolean A(boolean z) {
-        return B(z, !this.u);
+    private Drawable v(Context context, Drawable drawable) {
+        yi1 u = u(drawable);
+        if (u == null || u.D() == null) {
+            return drawable;
+        }
+        this.I = u.D().getDefaultColor();
+        ColorStateList colorStateList = this.y;
+        if (colorStateList != null) {
+            o(u, colorStateList);
+            return u;
+        }
+        p(context, u);
+        return u;
     }
 
-    boolean B(boolean z, boolean z2) {
+    public void A(f fVar) {
+        z(fVar);
+    }
+
+    void B() {
+        this.r = 0;
+    }
+
+    public void C(boolean z, boolean z2) {
+        D(z, z2, true);
+    }
+
+    boolean F(boolean z) {
+        return G(z, !this.u);
+    }
+
+    boolean G(boolean z, boolean z2) {
         if (!z2 || this.w == z) {
             return false;
         }
         this.w = z;
         refreshDrawableState();
-        if (!r()) {
+        if (!s()) {
             return true;
         }
-        if (this.A) {
-            F(z ? 0.0f : 1.0f, z ? 1.0f : 0.0f);
+        if (this.y != null) {
+            K(z ? 0.0f : 1.0f, z ? 1.0f : 0.0f);
             return true;
         }
         if (!this.x) {
             return true;
         }
-        F(z ? 0.0f : this.J, z ? this.J : 0.0f);
+        K(z ? 0.0f : this.L, z ? this.L : 0.0f);
         return true;
     }
 
-    boolean D(View view) {
-        View g = g(view);
-        if (g != null) {
-            view = g;
+    boolean I(View view) {
+        View h = h(view);
+        if (h != null) {
+            view = h;
         }
         if (view != null) {
             return view.canScrollVertically(-1) || view.getScrollY() > 0;
@@ -1199,7 +1248,16 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         return false;
     }
 
-    public void c(b bVar) {
+    public void c(e eVar) {
+        this.E.add(eVar);
+    }
+
+    @Override // android.widget.LinearLayout, android.view.ViewGroup
+    protected boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
+        return layoutParams instanceof LayoutParams;
+    }
+
+    public void d(b bVar) {
         if (this.t == null) {
             this.t = new ArrayList();
         }
@@ -1209,22 +1267,13 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         this.t.add(bVar);
     }
 
-    @Override // android.widget.LinearLayout, android.view.ViewGroup
-    protected boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return layoutParams instanceof LayoutParams;
-    }
-
-    public void d(e eVar) {
-        c(eVar);
-    }
-
     @Override // android.view.View
     public void draw(Canvas canvas) {
         super.draw(canvas);
-        if (C()) {
+        if (H()) {
             int save = canvas.save();
             canvas.translate(0.0f, -this.m);
-            this.H.draw(canvas);
+            this.J.draw(canvas);
             canvas.restoreToCount(save);
         }
     }
@@ -1233,22 +1282,26 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     protected void drawableStateChanged() {
         super.drawableStateChanged();
         int[] drawableState = getDrawableState();
-        Drawable drawable = this.H;
+        Drawable drawable = this.J;
         if (drawable != null && drawable.isStateful() && drawable.setState(drawableState)) {
             invalidateDrawable(drawable);
         }
     }
 
+    public void e(f fVar) {
+        d(fVar);
+    }
+
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.b
     public CoordinatorLayout.Behavior<AppBarLayout> getBehavior() {
         Behavior behavior = new Behavior();
-        this.K = behavior;
+        this.M = behavior;
         return behavior;
     }
 
     int getDownNestedPreScrollRange() {
         int i;
-        int D;
+        int minimumHeight;
         int i2 = this.o;
         if (i2 != -1) {
             return i2;
@@ -1267,17 +1320,17 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 } else {
                     int i5 = ((LinearLayout.LayoutParams) layoutParams).topMargin + ((LinearLayout.LayoutParams) layoutParams).bottomMargin;
                     if ((i4 & 8) != 0) {
-                        D = ix2.D(childAt);
+                        minimumHeight = childAt.getMinimumHeight();
                     } else if ((i4 & 2) != 0) {
-                        D = measuredHeight - ix2.D(childAt);
+                        minimumHeight = measuredHeight - childAt.getMinimumHeight();
                     } else {
                         i = i5 + measuredHeight;
-                        if (childCount == 0 && ix2.z(childAt)) {
+                        if (childCount == 0 && childAt.getFitsSystemWindows()) {
                             i = Math.min(i, measuredHeight - getTopInset());
                         }
                         i3 += i;
                     }
-                    i = i5 + D;
+                    i = i5 + minimumHeight;
                     if (childCount == 0) {
                         i = Math.min(i, measuredHeight - getTopInset());
                     }
@@ -1312,7 +1365,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                 }
                 i3 += measuredHeight;
                 if ((i4 & 2) != 0) {
-                    i3 -= ix2.D(childAt);
+                    i3 -= childAt.getMinimumHeight();
                     break;
                 }
             }
@@ -1324,28 +1377,31 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     }
 
     public int getLiftOnScrollTargetViewId() {
-        return this.y;
+        return this.z;
     }
 
-    public nd1 getMaterialShapeBackground() {
+    public yi1 getMaterialShapeBackground() {
         Drawable background = getBackground();
-        if (background instanceof nd1) {
-            return (nd1) background;
+        if (background instanceof yi1) {
+            return (yi1) background;
         }
         return null;
     }
 
     public final int getMinimumHeightForVisibleOverlappingContent() {
         int topInset = getTopInset();
-        int D = ix2.D(this);
-        if (D == 0) {
-            int childCount = getChildCount();
-            D = childCount >= 1 ? ix2.D(getChildAt(childCount - 1)) : 0;
-            if (D == 0) {
-                return getHeight() / 3;
-            }
+        int minimumHeight = getMinimumHeight();
+        if (minimumHeight != 0) {
+            int i = (minimumHeight * 2) + topInset;
+            return i < getHeight() ? i : minimumHeight + topInset;
         }
-        return (D * 2) + topInset;
+        int childCount = getChildCount();
+        int minimumHeight2 = childCount >= 1 ? getChildAt(childCount - 1).getMinimumHeight() : 0;
+        if (minimumHeight2 == 0) {
+            return getHeight() / 3;
+        }
+        int i2 = (minimumHeight2 * 2) + topInset;
+        return i2 < getHeight() ? i2 : minimumHeight2 + topInset;
     }
 
     int getPendingAction() {
@@ -1353,7 +1409,7 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     }
 
     public Drawable getStatusBarForeground() {
-        return this.H;
+        return this.J;
     }
 
     @Deprecated
@@ -1362,9 +1418,9 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     }
 
     final int getTopInset() {
-        z03 z03Var = this.s;
-        if (z03Var != null) {
-            return z03Var.l();
+        bf3 bf3Var = this.s;
+        if (bf3Var != null) {
+            return bf3Var.m();
         }
         return 0;
     }
@@ -1390,11 +1446,11 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
                     break;
                 }
                 i3 += measuredHeight + ((LinearLayout.LayoutParams) layoutParams).topMargin + ((LinearLayout.LayoutParams) layoutParams).bottomMargin;
-                if (i2 == 0 && ix2.z(childAt)) {
+                if (i2 == 0 && childAt.getFitsSystemWindows()) {
                     i3 -= getTopInset();
                 }
                 if ((i4 & 2) != 0) {
-                    i3 -= ix2.D(childAt);
+                    i3 -= childAt.getMinimumHeight();
                     break;
                 }
             }
@@ -1411,78 +1467,78 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
 
     /* JADX INFO: Access modifiers changed from: protected */
     @Override // android.widget.LinearLayout, android.view.ViewGroup
-    /* renamed from: h, reason: merged with bridge method [inline-methods] */
+    /* renamed from: i, reason: merged with bridge method [inline-methods] */
     public LayoutParams generateDefaultLayoutParams() {
         return new LayoutParams(-1, -2);
     }
 
     @Override // android.widget.LinearLayout, android.view.ViewGroup
-    /* renamed from: i, reason: merged with bridge method [inline-methods] */
+    /* renamed from: j, reason: merged with bridge method [inline-methods] */
     public LayoutParams generateLayoutParams(AttributeSet attributeSet) {
         return new LayoutParams(getContext(), attributeSet);
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
     @Override // android.widget.LinearLayout, android.view.ViewGroup
-    /* renamed from: j, reason: merged with bridge method [inline-methods] */
+    /* renamed from: k, reason: merged with bridge method [inline-methods] */
     public LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
         return layoutParams instanceof LinearLayout.LayoutParams ? new LayoutParams((LinearLayout.LayoutParams) layoutParams) : layoutParams instanceof ViewGroup.MarginLayoutParams ? new LayoutParams((ViewGroup.MarginLayoutParams) layoutParams) : new LayoutParams(layoutParams);
     }
 
-    boolean k() {
+    boolean l() {
         return this.q;
     }
 
-    boolean m() {
+    boolean n() {
         return getTotalScrollRange() != 0;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
     protected int[] onCreateDrawableState(int i) {
-        if (this.G == null) {
-            this.G = new int[4];
+        if (this.H == null) {
+            this.H = new int[4];
         }
-        int[] iArr = this.G;
+        int[] iArr = this.H;
         int[] onCreateDrawableState = super.onCreateDrawableState(i + iArr.length);
         boolean z = this.v;
-        int i2 = c02.v0;
+        int i2 = m92.w0;
         if (!z) {
             i2 = -i2;
         }
         iArr[0] = i2;
-        iArr[1] = (z && this.w) ? c02.w0 : -c02.w0;
-        int i3 = c02.r0;
+        iArr[1] = (z && this.w) ? m92.x0 : -m92.x0;
+        int i3 = m92.s0;
         if (!z) {
             i3 = -i3;
         }
         iArr[2] = i3;
-        iArr[3] = (z && this.w) ? c02.q0 : -c02.q0;
+        iArr[3] = (z && this.w) ? m92.r0 : -m92.r0;
         return View.mergeDrawableStates(onCreateDrawableState, iArr);
     }
 
     @Override // android.view.ViewGroup, android.view.View
     protected void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        e();
+        f();
     }
 
     @Override // android.widget.LinearLayout, android.view.ViewGroup, android.view.View
     protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
         super.onLayout(z, i, i2, i3, i4);
         boolean z2 = true;
-        if (ix2.z(this) && E()) {
+        if (getFitsSystemWindows() && J()) {
             int topInset = getTopInset();
             for (int childCount = getChildCount() - 1; childCount >= 0; childCount--) {
-                ix2.b0(getChildAt(childCount), topInset);
+                ab3.U(getChildAt(childCount), topInset);
             }
         }
-        p();
+        q();
         this.q = false;
         int childCount2 = getChildCount();
         int i5 = 0;
@@ -1496,82 +1552,77 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
             }
             i5++;
         }
-        Drawable drawable = this.H;
+        Drawable drawable = this.J;
         if (drawable != null) {
             drawable.setBounds(0, 0, getWidth(), getTopInset());
         }
         if (this.u) {
             return;
         }
-        if (!this.x && !l()) {
+        if (!this.x && !m()) {
             z2 = false;
         }
-        z(z2);
+        E(z2);
     }
 
     @Override // android.widget.LinearLayout, android.view.View
     protected void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
         int mode = View.MeasureSpec.getMode(i2);
-        if (mode != 1073741824 && ix2.z(this) && E()) {
+        if (mode != 1073741824 && getFitsSystemWindows() && J()) {
             int measuredHeight = getMeasuredHeight();
             if (mode == Integer.MIN_VALUE) {
-                measuredHeight = sd1.b(getMeasuredHeight() + getTopInset(), 0, View.MeasureSpec.getSize(i2));
+                measuredHeight = gj1.b(getMeasuredHeight() + getTopInset(), 0, View.MeasureSpec.getSize(i2));
             } else if (mode == 0) {
                 measuredHeight += getTopInset();
             }
             setMeasuredDimension(getMeasuredWidth(), measuredHeight);
         }
-        p();
+        q();
     }
 
-    public boolean q() {
+    public boolean r() {
         return this.x;
     }
 
-    void s(int i) {
-        this.m = i;
-        if (!willNotDraw()) {
-            ix2.h0(this);
-        }
-        List list = this.t;
-        if (list != null) {
-            int size = list.size();
-            for (int i2 = 0; i2 < size; i2++) {
-                b bVar = (b) this.t.get(i2);
-                if (bVar != null) {
-                    bVar.a(this, i);
-                }
-            }
-        }
+    @Override // android.view.View
+    public void setBackground(Drawable drawable) {
+        super.setBackground(v(getContext(), drawable));
     }
 
     @Override // android.view.View
-    public void setElevation(float f) {
-        super.setElevation(f);
-        od1.d(this, f);
+    public void setElevation(float f2) {
+        super.setElevation(f2);
+        zi1.d(this, f2);
     }
 
     public void setExpanded(boolean z) {
-        x(z, ix2.V(this));
+        C(z, isLaidOut());
     }
 
     public void setLiftOnScroll(boolean z) {
         this.x = z;
     }
 
+    public void setLiftOnScrollColor(ColorStateList colorStateList) {
+        if (this.y != colorStateList) {
+            this.y = colorStateList;
+            setBackground(getBackground());
+        }
+    }
+
     public void setLiftOnScrollTargetView(View view) {
-        this.y = -1;
+        this.z = -1;
         if (view == null) {
-            e();
+            f();
         } else {
-            this.z = new WeakReference(view);
+            this.A = new WeakReference(view);
         }
     }
 
     public void setLiftOnScrollTargetViewId(int i) {
-        this.y = i;
-        e();
+        this.z = i;
+        f();
     }
 
     public void setLiftableOverrideEnabled(boolean z) {
@@ -1586,25 +1637,29 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         super.setOrientation(i);
     }
 
+    void setPendingAction(int i) {
+        this.r = i;
+    }
+
     public void setStatusBarForeground(Drawable drawable) {
-        Drawable drawable2 = this.H;
+        Drawable drawable2 = this.J;
         if (drawable2 != drawable) {
             if (drawable2 != null) {
                 drawable2.setCallback(null);
             }
-            this.H = drawable != null ? drawable.mutate() : null;
-            this.I = f();
-            Drawable drawable3 = this.H;
+            this.J = drawable != null ? drawable.mutate() : null;
+            this.K = g();
+            Drawable drawable3 = this.J;
             if (drawable3 != null) {
                 if (drawable3.isStateful()) {
-                    this.H.setState(getDrawableState());
+                    this.J.setState(getDrawableState());
                 }
-                lf0.m(this.H, ix2.C(this));
-                this.H.setVisible(getVisibility() == 0, false);
-                this.H.setCallback(this);
+                rh0.m(this.J, getLayoutDirection());
+                this.J.setVisible(getVisibility() == 0, false);
+                this.J.setCallback(this);
             }
-            G();
-            ix2.h0(this);
+            L();
+            postInvalidateOnAnimation();
         }
     }
 
@@ -1617,31 +1672,61 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
     }
 
     @Deprecated
-    public void setTargetElevation(float f) {
-        com.google.android.material.appbar.b.b(this, f);
+    public void setTargetElevation(float f2) {
+        com.google.android.material.appbar.b.b(this, f2);
     }
 
     @Override // android.view.View
     public void setVisibility(int i) {
         super.setVisibility(i);
         boolean z = i == 0;
-        Drawable drawable = this.H;
+        Drawable drawable = this.J;
         if (drawable != null) {
             drawable.setVisible(z, false);
         }
     }
 
-    z03 t(z03 z03Var) {
-        z03 z03Var2 = ix2.z(this) ? z03Var : null;
-        if (!tp1.a(this.s, z03Var2)) {
-            this.s = z03Var2;
-            G();
-            requestLayout();
-        }
-        return z03Var;
+    public boolean t() {
+        return this.w;
     }
 
-    public void u(b bVar) {
+    @Override // android.view.View
+    protected boolean verifyDrawable(Drawable drawable) {
+        return super.verifyDrawable(drawable) || drawable == this.J;
+    }
+
+    void w(int i) {
+        this.m = i;
+        if (!willNotDraw()) {
+            postInvalidateOnAnimation();
+        }
+        List list = this.t;
+        if (list != null) {
+            int size = list.size();
+            for (int i2 = 0; i2 < size; i2++) {
+                b bVar = (b) this.t.get(i2);
+                if (bVar != null) {
+                    bVar.a(this, i);
+                }
+            }
+        }
+    }
+
+    bf3 x(bf3 bf3Var) {
+        bf3 bf3Var2 = getFitsSystemWindows() ? bf3Var : null;
+        if (!sx1.a(this.s, bf3Var2)) {
+            this.s = bf3Var2;
+            L();
+            requestLayout();
+        }
+        return bf3Var;
+    }
+
+    public boolean y(e eVar) {
+        return this.E.remove(eVar);
+    }
+
+    public void z(b bVar) {
         List list = this.t;
         if (list == null || bVar == null) {
             return;
@@ -1649,142 +1734,111 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         list.remove(bVar);
     }
 
-    public void v(e eVar) {
-        u(eVar);
-    }
-
-    @Override // android.view.View
-    protected boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.H;
-    }
-
-    void w() {
-        this.r = 0;
-    }
-
-    public void x(boolean z, boolean z2) {
-        y(z, z2, true);
-    }
-
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public AppBarLayout(android.content.Context r10, android.util.AttributeSet r11, int r12) {
+    public AppBarLayout(android.content.Context r8, android.util.AttributeSet r9, int r10) {
         /*
-            r9 = this;
-            int r4 = com.google.android.material.appbar.AppBarLayout.L
-            android.content.Context r10 = defpackage.qd1.c(r10, r11, r12, r4)
-            r9.<init>(r10, r11, r12)
-            r10 = -1
-            r9.n = r10
-            r9.o = r10
-            r9.p = r10
+            r7 = this;
+            int r4 = com.google.android.material.appbar.AppBarLayout.N
+            android.content.Context r8 = defpackage.ej1.d(r8, r9, r10, r4)
+            r7.<init>(r8, r9, r10)
+            r8 = -1
+            r7.n = r8
+            r7.o = r8
+            r7.p = r8
             r6 = 0
-            r9.r = r6
+            r7.r = r6
             java.util.ArrayList r0 = new java.util.ArrayList
             r0.<init>()
-            r9.D = r0
-            android.content.Context r0 = r9.getContext()
-            r7 = 1
-            r9.setOrientation(r7)
-            int r8 = android.os.Build.VERSION.SDK_INT
-            android.view.ViewOutlineProvider r1 = r9.getOutlineProvider()
+            r7.D = r0
+            java.util.LinkedHashSet r0 = new java.util.LinkedHashSet
+            r0.<init>()
+            r7.E = r0
+            android.content.Context r0 = r7.getContext()
+            r1 = 1
+            r7.setOrientation(r1)
+            android.view.ViewOutlineProvider r1 = r7.getOutlineProvider()
             android.view.ViewOutlineProvider r2 = android.view.ViewOutlineProvider.BACKGROUND
-            if (r1 != r2) goto L2f
-            com.google.android.material.appbar.b.a(r9)
-        L2f:
-            com.google.android.material.appbar.b.c(r9, r11, r12, r4)
-            int[] r2 = defpackage.j22.k
+            if (r1 != r2) goto L34
+            com.google.android.material.appbar.b.a(r7)
+        L34:
+            com.google.android.material.appbar.b.c(r7, r9, r10, r4)
+            int[] r2 = defpackage.tb2.a
             int[] r5 = new int[r6]
-            r1 = r11
-            r3 = r12
-            android.content.res.TypedArray r11 = defpackage.xo2.i(r0, r1, r2, r3, r4, r5)
-            int r12 = defpackage.j22.l
-            android.graphics.drawable.Drawable r12 = r11.getDrawable(r12)
-            defpackage.ix2.u0(r9, r12)
-            int r12 = defpackage.j22.r
-            android.content.res.ColorStateList r12 = defpackage.md1.a(r0, r11, r12)
-            if (r12 == 0) goto L4e
-            goto L4f
-        L4e:
-            r7 = 0
-        L4f:
-            r9.A = r7
-            android.graphics.drawable.Drawable r1 = r9.getBackground()
-            android.content.res.ColorStateList r1 = defpackage.xf0.g(r1)
-            if (r1 == 0) goto L6c
-            nd1 r2 = new nd1
-            r2.<init>()
-            r2.b0(r1)
-            if (r12 == 0) goto L69
-            r9.n(r2, r1, r12)
-            goto L6c
-        L69:
-            r9.o(r0, r2)
-        L6c:
-            int r12 = defpackage.c02.X
-            android.content.res.Resources r1 = r9.getResources()
-            int r2 = defpackage.n12.a
+            r1 = r9
+            r3 = r10
+            android.content.res.TypedArray r9 = defpackage.z03.i(r0, r1, r2, r3, r4, r5)
+            int r10 = defpackage.tb2.h
+            android.content.res.ColorStateList r10 = defpackage.xi1.a(r0, r9, r10)
+            r7.y = r10
+            int r10 = defpackage.m92.X
+            android.content.res.Resources r1 = r7.getResources()
+            int r2 = defpackage.xa2.a
             int r1 = r1.getInteger(r2)
-            int r12 = defpackage.qg1.f(r0, r12, r1)
-            long r1 = (long) r12
-            r9.E = r1
-            int r12 = defpackage.c02.j0
-            android.animation.TimeInterpolator r1 = defpackage.p5.a
-            android.animation.TimeInterpolator r12 = defpackage.qg1.g(r0, r12, r1)
-            r9.F = r12
-            int r12 = defpackage.j22.p
-            boolean r0 = r11.hasValue(r12)
-            if (r0 == 0) goto L98
-            boolean r12 = r11.getBoolean(r12, r6)
-            r9.y(r12, r6, r6)
-        L98:
-            int r12 = defpackage.j22.o
-            boolean r0 = r11.hasValue(r12)
-            if (r0 == 0) goto La8
-            int r12 = r11.getDimensionPixelSize(r12, r6)
-            float r12 = (float) r12
-            com.google.android.material.appbar.b.b(r9, r12)
-        La8:
-            r12 = 26
-            if (r8 < r12) goto Lca
-            int r12 = defpackage.j22.n
-            boolean r0 = r11.hasValue(r12)
-            if (r0 == 0) goto Lbb
-            boolean r12 = r11.getBoolean(r12, r6)
-            defpackage.e6.a(r9, r12)
-        Lbb:
-            int r12 = defpackage.j22.m
-            boolean r0 = r11.hasValue(r12)
-            if (r0 == 0) goto Lca
-            boolean r12 = r11.getBoolean(r12, r6)
-            r9.setTouchscreenBlocksFocus(r12)
-        Lca:
-            android.content.res.Resources r12 = r9.getResources()
-            int r0 = defpackage.o02.a
-            float r12 = r12.getDimension(r0)
-            r9.J = r12
-            int r12 = defpackage.j22.q
-            boolean r12 = r11.getBoolean(r12, r6)
-            r9.x = r12
-            int r12 = defpackage.j22.s
-            int r10 = r11.getResourceId(r12, r10)
-            r9.y = r10
-            int r10 = defpackage.j22.t
-            android.graphics.drawable.Drawable r10 = r11.getDrawable(r10)
-            r9.setStatusBarForeground(r10)
-            r11.recycle()
-            com.google.android.material.appbar.AppBarLayout$a r10 = new com.google.android.material.appbar.AppBarLayout$a
-            r10.<init>()
-            defpackage.ix2.E0(r9, r10)
+            int r10 = defpackage.rm1.f(r0, r10, r1)
+            long r1 = (long) r10
+            r7.F = r1
+            int r10 = defpackage.m92.i0
+            android.animation.TimeInterpolator r1 = defpackage.q5.a
+            android.animation.TimeInterpolator r10 = defpackage.rm1.g(r0, r10, r1)
+            r7.G = r10
+            int r10 = defpackage.tb2.f
+            boolean r0 = r9.hasValue(r10)
+            if (r0 == 0) goto L75
+            boolean r10 = r9.getBoolean(r10, r6)
+            r7.D(r10, r6, r6)
+        L75:
+            int r10 = defpackage.tb2.e
+            boolean r0 = r9.hasValue(r10)
+            if (r0 == 0) goto L85
+            int r10 = r9.getDimensionPixelSize(r10, r6)
+            float r10 = (float) r10
+            com.google.android.material.appbar.b.b(r7, r10)
+        L85:
+            int r10 = defpackage.tb2.b
+            android.graphics.drawable.Drawable r10 = r9.getDrawable(r10)
+            r7.setBackground(r10)
+            int r10 = android.os.Build.VERSION.SDK_INT
+            r0 = 26
+            if (r10 < r0) goto Lb2
+            int r10 = defpackage.tb2.d
+            boolean r0 = r9.hasValue(r10)
+            if (r0 == 0) goto La3
+            boolean r10 = r9.getBoolean(r10, r6)
+            defpackage.f6.a(r7, r10)
+        La3:
+            int r10 = defpackage.tb2.c
+            boolean r0 = r9.hasValue(r10)
+            if (r0 == 0) goto Lb2
+            boolean r10 = r9.getBoolean(r10, r6)
+            r7.setTouchscreenBlocksFocus(r10)
+        Lb2:
+            android.content.res.Resources r10 = r7.getResources()
+            int r0 = defpackage.y92.c
+            float r10 = r10.getDimension(r0)
+            r7.L = r10
+            int r10 = defpackage.tb2.g
+            boolean r10 = r9.getBoolean(r10, r6)
+            r7.x = r10
+            int r10 = defpackage.tb2.i
+            int r8 = r9.getResourceId(r10, r8)
+            r7.z = r8
+            int r8 = defpackage.tb2.j
+            android.graphics.drawable.Drawable r8 = r9.getDrawable(r8)
+            r7.setStatusBarForeground(r8)
+            r9.recycle()
+            com.google.android.material.appbar.AppBarLayout$a r8 = new com.google.android.material.appbar.AppBarLayout$a
+            r8.<init>()
+            defpackage.ab3.t0(r7, r8)
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.appbar.AppBarLayout.<init>(android.content.Context, android.util.AttributeSet, int):void");
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends LinearLayout.LayoutParams {
         int a;
         private c b;
@@ -1793,10 +1847,10 @@ public class AppBarLayout extends LinearLayout implements CoordinatorLayout.b {
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
             this.a = 1;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j22.v);
-            this.a = obtainStyledAttributes.getInt(j22.x, 0);
-            f(obtainStyledAttributes.getInt(j22.w, 0));
-            int i = j22.y;
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tb2.l);
+            this.a = obtainStyledAttributes.getInt(tb2.n, 0);
+            f(obtainStyledAttributes.getInt(tb2.m, 0));
+            int i = tb2.o;
             if (obtainStyledAttributes.hasValue(i)) {
                 this.c = AnimationUtils.loadInterpolator(context, obtainStyledAttributes.getResourceId(i, 0));
             }

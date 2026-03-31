@@ -1,53 +1,58 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.content.res.AssetManager;
+import android.graphics.Typeface;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ls0 extends fi implements ks0, e41 {
-    private final int t;
-    private final int u;
+public abstract class ls0 {
+    private static final a[] a = {new a("fonts/Roboto-Regular.ttf", null), new a("fonts/Roboto-Bold.ttf", null), new a("fonts/RobotoCondensed-Regular.ttf", null), new a("fonts/RobotoCondensed-Bold.ttf", null), new a("fonts/Avenir-Regular.ttf", null)};
 
-    public ls0(int i, Object obj, Class cls, String str, String str2, int i2) {
-        super(obj, cls, str, str2, (i2 & 1) == 1);
-        this.t = i;
-        this.u = i2 >> 1;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        final String a;
+        final Typeface b;
+
+        a(String str, Typeface typeface) {
+            this.a = str;
+            this.b = typeface;
+        }
     }
 
-    @Override // defpackage.ks0
-    public int c() {
-        return this.t;
+    public static Typeface a(int i, Context context) {
+        Typeface typeface;
+        if (context == null) {
+            return null;
+        }
+        if (i >= 0) {
+            a[] aVarArr = a;
+            if (i < aVarArr.length && (typeface = aVarArr[i].b) != null) {
+                return typeface;
+            }
+        }
+        return b(i, context.getAssets());
     }
 
-    @Override // defpackage.fi
-    protected b41 d() {
-        return s32.a(this);
-    }
-
-    public boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+    public static Typeface b(int i, AssetManager assetManager) {
+        a aVar;
+        String str;
+        if (i >= 0) {
+            a[] aVarArr = a;
+            if (i < aVarArr.length && (str = (aVar = aVarArr[i]).a) != null && assetManager != null) {
+                Typeface typeface = aVar.b;
+                if (typeface != null) {
+                    return typeface;
+                }
+                try {
+                    Typeface createFromAsset = Typeface.createFromAsset(assetManager, str);
+                    aVarArr[i] = new a(aVar.a, Typeface.createFromAsset(assetManager, str));
+                    return createFromAsset;
+                } catch (RuntimeException unused) {
+                    return null;
+                }
+            }
         }
-        if (obj instanceof ls0) {
-            ls0 ls0Var = (ls0) obj;
-            return h().equals(ls0Var.h()) && j().equals(ls0Var.j()) && this.u == ls0Var.u && this.t == ls0Var.t && v11.a(e(), ls0Var.e()) && v11.a(i(), ls0Var.i());
-        }
-        if (obj instanceof e41) {
-            return obj.equals(a());
-        }
-        return false;
-    }
-
-    public int hashCode() {
-        return (((i() == null ? 0 : i().hashCode() * 31) + h().hashCode()) * 31) + j().hashCode();
-    }
-
-    public String toString() {
-        b41 a = a();
-        if (a != this) {
-            return a.toString();
-        }
-        if ("<init>".equals(h())) {
-            return "constructor (Kotlin reflection is not available)";
-        }
-        return "function " + h() + " (Kotlin reflection is not available)";
+        return null;
     }
 }

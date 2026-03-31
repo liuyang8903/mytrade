@@ -1,16 +1,35 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Binder;
+import android.os.Bundle;
+import android.os.Parcelable;
+import android.util.Size;
+import android.util.SizeF;
+import android.util.SparseArray;
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class wi2 {
-    public static String a(String str) {
-        if (str == null) {
-            return null;
+    private static final List a = f8.M(new Class[]{Boolean.TYPE, boolean[].class, Double.TYPE, double[].class, Integer.TYPE, int[].class, Long.TYPE, long[].class, String.class, String[].class, Binder.class, Bundle.class, Byte.TYPE, byte[].class, Character.TYPE, char[].class, CharSequence.class, CharSequence[].class, ArrayList.class, Float.TYPE, float[].class, Parcelable.class, Parcelable[].class, Serializable.class, Short.TYPE, short[].class, SparseArray.class, Size.class, SizeF.class});
+
+    public static final boolean a(Object obj) {
+        if (obj == null) {
+            return true;
         }
-        StringBuilder sb = new StringBuilder(str);
-        if (sb.length() > 0) {
-            sb.setCharAt(0, Character.toUpperCase(sb.charAt(0)));
+        List list = a;
+        if (dy1.a(list) && list.isEmpty()) {
+            return false;
         }
-        return sb.toString();
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            if (((Class) it.next()).isInstance(obj)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

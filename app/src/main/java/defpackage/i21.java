@@ -1,28 +1,41 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
+import android.content.Context;
+import android.content.SharedPreferences;
+import androidx.work.impl.WorkDatabase;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class i21 extends v21 {
-    private static final AtomicIntegerFieldUpdater r = AtomicIntegerFieldUpdater.newUpdater(i21.class, "_invoked");
-    private volatile int _invoked;
-    private final lr0 q;
-
-    public i21(lr0 lr0Var) {
-        this.q = lr0Var;
-    }
-
-    @Override // defpackage.lr0
-    public /* bridge */ /* synthetic */ Object g(Object obj) {
-        z((Throwable) obj);
-        return qu2.a;
-    }
-
-    @Override // defpackage.h30
-    public void z(Throwable th) {
-        if (r.compareAndSet(this, 0, 1)) {
-            this.q.g(th);
+public abstract class i21 {
+    public static final void c(Context context, fw2 fw2Var) {
+        k61.e(context, "context");
+        k61.e(fw2Var, "sqLiteDatabase");
+        SharedPreferences sharedPreferences = context.getSharedPreferences("androidx.work.util.id", 0);
+        if (sharedPreferences.contains("next_job_scheduler_id") || sharedPreferences.contains("next_job_scheduler_id")) {
+            int i = sharedPreferences.getInt("next_job_scheduler_id", 0);
+            int i2 = sharedPreferences.getInt("next_alarm_manager_id", 0);
+            fw2Var.i();
+            try {
+                fw2Var.K("INSERT OR REPLACE INTO `Preference` (`key`, `long_value`) VALUES (@key, @long_value)", new Object[]{"next_job_scheduler_id", Integer.valueOf(i)});
+                fw2Var.K("INSERT OR REPLACE INTO `Preference` (`key`, `long_value`) VALUES (@key, @long_value)", new Object[]{"next_alarm_manager_id", Integer.valueOf(i2)});
+                sharedPreferences.edit().clear().apply();
+                fw2Var.J();
+            } finally {
+                fw2Var.P();
+            }
         }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int d(WorkDatabase workDatabase, String str) {
+        Long a = workDatabase.S().a(str);
+        int longValue = a != null ? (int) a.longValue() : 0;
+        e(workDatabase, str, longValue != Integer.MAX_VALUE ? longValue + 1 : 0);
+        return longValue;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void e(WorkDatabase workDatabase, String str, int i) {
+        workDatabase.S().b(new c52(str, Long.valueOf(i)));
     }
 }

@@ -9,30 +9,30 @@ import android.os.Build;
 import android.os.Looper;
 import android.os.PersistableBundle;
 import androidx.work.WorkerParameters;
-import defpackage.ck0;
-import defpackage.e91;
-import defpackage.f33;
-import defpackage.gh2;
-import defpackage.h33;
-import defpackage.hh2;
-import defpackage.ih2;
-import defpackage.l33;
-import defpackage.mx1;
-import defpackage.x23;
+import defpackage.bi3;
+import defpackage.di3;
+import defpackage.ge1;
+import defpackage.hi3;
+import defpackage.q62;
+import defpackage.qm0;
+import defpackage.qs2;
+import defpackage.rs2;
+import defpackage.ss2;
+import defpackage.uh3;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SystemJobService extends JobService implements ck0 {
-    private static final String q = e91.i("SystemJobService");
-    private l33 m;
+public class SystemJobService extends JobService implements qm0 {
+    private static final String q = ge1.i("SystemJobService");
+    private hi3 m;
     private final Map n = new HashMap();
-    private final ih2 o = hh2.c(false);
-    private f33 p;
+    private final ss2 o = rs2.c(false);
+    private bi3 p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static String[] a(JobParameters jobParameters) {
             return jobParameters.getTriggeredContentAuthorities();
@@ -43,14 +43,14 @@ public class SystemJobService extends JobService implements ck0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         static Network a(JobParameters jobParameters) {
             return jobParameters.getNetwork();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         static int a(JobParameters jobParameters) {
             return SystemJobService.c(jobParameters.getStopReason());
@@ -88,24 +88,24 @@ public class SystemJobService extends JobService implements ck0 {
         }
     }
 
-    private static x23 d(JobParameters jobParameters) {
+    private static uh3 d(JobParameters jobParameters) {
         try {
             PersistableBundle extras = jobParameters.getExtras();
             if (extras == null || !extras.containsKey("EXTRA_WORK_SPEC_ID")) {
                 return null;
             }
-            return new x23(extras.getString("EXTRA_WORK_SPEC_ID"), extras.getInt("EXTRA_WORK_SPEC_GENERATION"));
+            return new uh3(extras.getString("EXTRA_WORK_SPEC_ID"), extras.getInt("EXTRA_WORK_SPEC_GENERATION"));
         } catch (NullPointerException unused) {
             return null;
         }
     }
 
-    @Override // defpackage.ck0
-    public void b(x23 x23Var, boolean z) {
+    @Override // defpackage.qm0
+    public void b(uh3 uh3Var, boolean z) {
         a("onExecuted");
-        e91.e().a(q, x23Var.b() + " executed on JobScheduler");
-        JobParameters jobParameters = (JobParameters) this.n.remove(x23Var);
-        this.o.c(x23Var);
+        ge1.e().a(q, uh3Var.b() + " executed on JobScheduler");
+        JobParameters jobParameters = (JobParameters) this.n.remove(uh3Var);
+        this.o.c(uh3Var);
         if (jobParameters != null) {
             jobFinished(jobParameters, z);
         }
@@ -115,25 +115,25 @@ public class SystemJobService extends JobService implements ck0 {
     public void onCreate() {
         super.onCreate();
         try {
-            l33 m = l33.m(getApplicationContext());
+            hi3 m = hi3.m(getApplicationContext());
             this.m = m;
-            mx1 o = m.o();
-            this.p = new h33(o, this.m.s());
+            q62 o = m.o();
+            this.p = new di3(o, this.m.s());
             o.e(this);
         } catch (IllegalStateException e) {
             if (!Application.class.equals(getApplication().getClass())) {
                 throw new IllegalStateException("WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e);
             }
-            e91.e().k(q, "Could not find WorkManager instance; this may be because an auto-backup is in progress. Ignoring JobScheduler commands for now. Please make sure that you are initializing WorkManager if you have manually disabled WorkManagerInitializer.");
+            ge1.e().k(q, "Could not find WorkManager instance; this may be because an auto-backup is in progress. Ignoring JobScheduler commands for now. Please make sure that you are initializing WorkManager if you have manually disabled WorkManagerInitializer.");
         }
     }
 
     @Override // android.app.Service
     public void onDestroy() {
         super.onDestroy();
-        l33 l33Var = this.m;
-        if (l33Var != null) {
-            l33Var.o().m(this);
+        hi3 hi3Var = this.m;
+        if (hi3Var != null) {
+            hi3Var.o().m(this);
         }
     }
 
@@ -142,20 +142,20 @@ public class SystemJobService extends JobService implements ck0 {
         WorkerParameters.a aVar;
         a("onStartJob");
         if (this.m == null) {
-            e91.e().a(q, "WorkManager is not initialized; requesting retry.");
+            ge1.e().a(q, "WorkManager is not initialized; requesting retry.");
             jobFinished(jobParameters, true);
             return false;
         }
-        x23 d = d(jobParameters);
+        uh3 d = d(jobParameters);
         if (d == null) {
-            e91.e().c(q, "WorkSpec id not found!");
+            ge1.e().c(q, "WorkSpec id not found!");
             return false;
         }
         if (this.n.containsKey(d)) {
-            e91.e().a(q, "Job is already being executed by SystemJobService: " + d);
+            ge1.e().a(q, "Job is already being executed by SystemJobService: " + d);
             return false;
         }
-        e91.e().a(q, "onStartJob for " + d);
+        ge1.e().a(q, "onStartJob for " + d);
         this.n.put(d, jobParameters);
         int i = Build.VERSION.SDK_INT;
         if (i >= 24) {
@@ -180,17 +180,17 @@ public class SystemJobService extends JobService implements ck0 {
     public boolean onStopJob(JobParameters jobParameters) {
         a("onStopJob");
         if (this.m == null) {
-            e91.e().a(q, "WorkManager is not initialized; requesting retry.");
+            ge1.e().a(q, "WorkManager is not initialized; requesting retry.");
             return true;
         }
-        x23 d = d(jobParameters);
+        uh3 d = d(jobParameters);
         if (d == null) {
-            e91.e().c(q, "WorkSpec id not found!");
+            ge1.e().c(q, "WorkSpec id not found!");
             return false;
         }
-        e91.e().a(q, "onStopJob for " + d);
+        ge1.e().a(q, "onStopJob for " + d);
         this.n.remove(d);
-        gh2 c2 = this.o.c(d);
+        qs2 c2 = this.o.c(d);
         if (c2 != null) {
             this.p.d(c2, Build.VERSION.SDK_INT >= 31 ? c.a(jobParameters) : -512);
         }

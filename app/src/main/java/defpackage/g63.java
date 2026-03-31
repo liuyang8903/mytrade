@@ -1,31 +1,40 @@
 package defpackage;
 
-import android.app.PendingIntent;
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.common.moduleinstall.ModuleInstallIntentResponse;
+import android.graphics.Typeface;
+import android.graphics.fonts.Font;
+import android.text.TextUtils;
+import android.util.Log;
+import defpackage.ys0;
+import java.io.IOException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class g63 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        PendingIntent pendingIntent = null;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            if (y72.v(C) != 1) {
-                y72.K(parcel, C);
-            } else {
-                pendingIntent = (PendingIntent) y72.o(parcel, C, PendingIntent.CREATOR);
-            }
+public class g63 extends f63 {
+    private static Typeface o(String str) {
+        Typeface create = Typeface.create(str, 0);
+        Typeface create2 = Typeface.create(Typeface.DEFAULT, 0);
+        if (create == null || create.equals(create2)) {
+            return null;
         }
-        y72.u(parcel, L);
-        return new ModuleInstallIntentResponse(pendingIntent);
+        return create;
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new ModuleInstallIntentResponse[i];
+    @Override // defpackage.f63
+    protected Font m(ys0.b bVar) {
+        Typeface o;
+        Font j;
+        String c = bVar.c();
+        if (c == null || (o = o(c)) == null || (j = a63.j(o)) == null) {
+            return null;
+        }
+        if (TextUtils.isEmpty(bVar.f())) {
+            return j;
+        }
+        try {
+            return new Font.Builder(j).setFontVariationSettings(bVar.f()).build();
+        } catch (IOException unused) {
+            Log.e("TypefaceCompatApi31Impl", "Failed to clone Font instance. Fall back to provider font.");
+            return null;
+        }
     }
 }

@@ -10,12 +10,12 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.FrameLayout;
-import defpackage.g02;
-import defpackage.n22;
-import defpackage.xz1;
-import defpackage.z12;
+import defpackage.h92;
+import defpackage.jb2;
+import defpackage.q92;
+import defpackage.xb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CardView extends FrameLayout {
     private static final int[] t = {R.attr.colorBackground};
@@ -28,7 +28,7 @@ public class CardView extends FrameLayout {
     final Rect r;
     private final b s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements b {
         private Drawable a;
 
@@ -77,7 +77,7 @@ public class CardView extends FrameLayout {
     }
 
     public CardView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, xz1.a);
+        this(context, attributeSet, h92.a);
     }
 
     public void f(int i, int i2, int i3, int i4) {
@@ -192,8 +192,8 @@ public class CardView extends FrameLayout {
         this.r = new Rect();
         a aVar = new a();
         this.s = aVar;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, n22.a, i, z12.a);
-        int i2 = n22.d;
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, xb2.a, i, jb2.a);
+        int i2 = xb2.d;
         if (obtainStyledAttributes.hasValue(i2)) {
             valueOf = obtainStyledAttributes.getColorStateList(i2);
         } else {
@@ -202,22 +202,22 @@ public class CardView extends FrameLayout {
             obtainStyledAttributes2.recycle();
             float[] fArr = new float[3];
             Color.colorToHSV(color, fArr);
-            valueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(g02.b) : getResources().getColor(g02.a));
+            valueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(q92.b) : getResources().getColor(q92.a));
         }
         ColorStateList colorStateList = valueOf;
-        float dimension = obtainStyledAttributes.getDimension(n22.e, 0.0f);
-        float dimension2 = obtainStyledAttributes.getDimension(n22.f, 0.0f);
-        float dimension3 = obtainStyledAttributes.getDimension(n22.g, 0.0f);
-        this.m = obtainStyledAttributes.getBoolean(n22.i, false);
-        this.n = obtainStyledAttributes.getBoolean(n22.h, true);
-        int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(n22.j, 0);
-        rect.left = obtainStyledAttributes.getDimensionPixelSize(n22.l, dimensionPixelSize);
-        rect.top = obtainStyledAttributes.getDimensionPixelSize(n22.n, dimensionPixelSize);
-        rect.right = obtainStyledAttributes.getDimensionPixelSize(n22.m, dimensionPixelSize);
-        rect.bottom = obtainStyledAttributes.getDimensionPixelSize(n22.k, dimensionPixelSize);
+        float dimension = obtainStyledAttributes.getDimension(xb2.e, 0.0f);
+        float dimension2 = obtainStyledAttributes.getDimension(xb2.f, 0.0f);
+        float dimension3 = obtainStyledAttributes.getDimension(xb2.g, 0.0f);
+        this.m = obtainStyledAttributes.getBoolean(xb2.i, false);
+        this.n = obtainStyledAttributes.getBoolean(xb2.h, true);
+        int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(xb2.j, 0);
+        rect.left = obtainStyledAttributes.getDimensionPixelSize(xb2.l, dimensionPixelSize);
+        rect.top = obtainStyledAttributes.getDimensionPixelSize(xb2.n, dimensionPixelSize);
+        rect.right = obtainStyledAttributes.getDimensionPixelSize(xb2.m, dimensionPixelSize);
+        rect.bottom = obtainStyledAttributes.getDimensionPixelSize(xb2.k, dimensionPixelSize);
         float f = dimension2 > dimension3 ? dimension2 : dimension3;
-        this.o = obtainStyledAttributes.getDimensionPixelSize(n22.b, 0);
-        this.p = obtainStyledAttributes.getDimensionPixelSize(n22.c, 0);
+        this.o = obtainStyledAttributes.getDimensionPixelSize(xb2.b, 0);
+        this.p = obtainStyledAttributes.getDimensionPixelSize(xb2.c, 0);
         obtainStyledAttributes.recycle();
         u.a(aVar, context, colorStateList, dimension, dimension2, f);
     }

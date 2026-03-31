@@ -9,12 +9,12 @@ import android.view.GestureDetector;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.dt0;
-import defpackage.ix2;
-import defpackage.k22;
-import defpackage.qx2;
+import defpackage.ab3;
+import defpackage.hb3;
+import defpackage.hx0;
+import defpackage.ub2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"RtlHardcoded"})
 /* loaded from: classes.dex */
 public class SwipeRevealLayout extends ViewGroup {
@@ -24,12 +24,12 @@ public class SwipeRevealLayout extends ViewGroup {
     private float D;
     private float E;
     private float F;
-    private qx2 G;
-    private dt0 H;
+    private hb3 G;
+    private hx0 H;
     private c I;
     private int J;
     private final GestureDetector.OnGestureListener K;
-    private final qx2.c L;
+    private final hb3.c L;
     private View m;
     private View n;
     private final Rect o;
@@ -45,7 +45,7 @@ public class SwipeRevealLayout extends ViewGroup {
     private int y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends GestureDetector.SimpleOnGestureListener {
         boolean m = false;
 
@@ -83,24 +83,24 @@ public class SwipeRevealLayout extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends qx2.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends hb3.c {
         b() {
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int a(View view, int i, int i2) {
             int i3 = SwipeRevealLayout.this.C;
             return i3 != 1 ? i3 != 2 ? view.getLeft() : Math.max(Math.min(i, SwipeRevealLayout.this.o.left), SwipeRevealLayout.this.o.left - SwipeRevealLayout.this.n.getWidth()) : Math.max(Math.min(i, SwipeRevealLayout.this.o.left + SwipeRevealLayout.this.n.getWidth()), SwipeRevealLayout.this.o.left);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int b(View view, int i, int i2) {
             int i3 = SwipeRevealLayout.this.C;
             return i3 != 4 ? i3 != 8 ? view.getTop() : Math.max(Math.min(i, SwipeRevealLayout.this.o.top), SwipeRevealLayout.this.o.top - SwipeRevealLayout.this.n.getHeight()) : Math.max(Math.min(i, SwipeRevealLayout.this.o.top + SwipeRevealLayout.this.n.getHeight()), SwipeRevealLayout.this.o.top);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void f(int i, int i2) {
             super.f(i, i2);
             if (SwipeRevealLayout.this.w) {
@@ -118,7 +118,7 @@ public class SwipeRevealLayout extends ViewGroup {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void j(int i) {
             super.j(i);
             int i2 = SwipeRevealLayout.this.y;
@@ -143,7 +143,7 @@ public class SwipeRevealLayout extends ViewGroup {
             SwipeRevealLayout.this.I.a(SwipeRevealLayout.this.y);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void k(View view, int i, int i2, int i3, int i4) {
             super.k(view, i, i2, i3, i4);
             if (SwipeRevealLayout.this.z == 1) {
@@ -162,10 +162,10 @@ public class SwipeRevealLayout extends ViewGroup {
             swipeRevealLayout.A = swipeRevealLayout.m.getLeft();
             SwipeRevealLayout swipeRevealLayout2 = SwipeRevealLayout.this;
             swipeRevealLayout2.B = swipeRevealLayout2.m.getTop();
-            ix2.h0(SwipeRevealLayout.this);
+            ab3.a0(SwipeRevealLayout.this);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void l(View view, float f, float f2) {
             int i = (int) f;
             boolean z = SwipeRevealLayout.this.I(i) >= SwipeRevealLayout.this.x;
@@ -240,7 +240,7 @@ public class SwipeRevealLayout extends ViewGroup {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean m(View view, int i) {
             SwipeRevealLayout.this.u = false;
             if (!SwipeRevealLayout.this.w) {
@@ -250,12 +250,12 @@ public class SwipeRevealLayout extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface c {
         void a(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
     }
 
@@ -295,16 +295,16 @@ public class SwipeRevealLayout extends ViewGroup {
 
     private void D(Context context, AttributeSet attributeSet) {
         if (attributeSet != null && context != null) {
-            TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, k22.R1, 0, 0);
-            this.C = obtainStyledAttributes.getInteger(k22.S1, 1);
-            this.x = obtainStyledAttributes.getInteger(k22.T1, 300);
-            this.z = obtainStyledAttributes.getInteger(k22.V1, 0);
-            this.s = obtainStyledAttributes.getDimensionPixelSize(k22.U1, C(1));
+            TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, ub2.Y1, 0, 0);
+            this.C = obtainStyledAttributes.getInteger(ub2.Z1, 1);
+            this.x = obtainStyledAttributes.getInteger(ub2.a2, 300);
+            this.z = obtainStyledAttributes.getInteger(ub2.c2, 0);
+            this.s = obtainStyledAttributes.getDimensionPixelSize(ub2.b2, C(1));
         }
-        qx2 o = qx2.o(this, 1.0f, this.L);
+        hb3 o = hb3.o(this, 1.0f, this.L);
         this.G = o;
         o.N(15);
-        this.H = new dt0(context, this.K);
+        this.H = new hx0(context, this.K);
     }
 
     private void E() {
@@ -414,10 +414,10 @@ public class SwipeRevealLayout extends ViewGroup {
         this.u = false;
         if (z) {
             this.y = 1;
-            qx2 qx2Var = this.G;
+            hb3 hb3Var = this.G;
             View view = this.m;
             Rect rect = this.o;
-            qx2Var.R(view, rect.left, rect.top);
+            hb3Var.R(view, rect.left, rect.top);
             c cVar = this.I;
             if (cVar != null) {
                 cVar.a(this.y);
@@ -432,7 +432,7 @@ public class SwipeRevealLayout extends ViewGroup {
             Rect rect3 = this.q;
             view3.layout(rect3.left, rect3.top, rect3.right, rect3.bottom);
         }
-        ix2.h0(this);
+        ab3.a0(this);
     }
 
     public boolean F() {
@@ -444,10 +444,10 @@ public class SwipeRevealLayout extends ViewGroup {
         this.u = false;
         if (z) {
             this.y = 3;
-            qx2 qx2Var = this.G;
+            hb3 hb3Var = this.G;
             View view = this.m;
             Rect rect = this.p;
-            qx2Var.R(view, rect.left, rect.top);
+            hb3Var.R(view, rect.left, rect.top);
             c cVar = this.I;
             if (cVar != null) {
                 cVar.a(this.y);
@@ -462,7 +462,7 @@ public class SwipeRevealLayout extends ViewGroup {
             Rect rect3 = this.r;
             view3.layout(rect3.left, rect3.top, rect3.right, rect3.bottom);
         }
-        ix2.h0(this);
+        ab3.a0(this);
     }
 
     protected boolean K() {
@@ -472,7 +472,7 @@ public class SwipeRevealLayout extends ViewGroup {
     @Override // android.view.View
     public void computeScroll() {
         if (this.G.n(true)) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 

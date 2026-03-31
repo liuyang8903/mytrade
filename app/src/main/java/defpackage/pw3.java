@@ -1,12 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class pw3 implements ow3 {
-    public static final qo3 a = new go3(yn3.a("com.google.android.gms.measurement")).a().f("measurement.collection.service.update_with_analytics_fix", false);
+public abstract class pw3 {
+    private static final mw3 a;
+    private static volatile mw3 b;
 
-    @Override // defpackage.ow3
-    public final boolean a() {
-        return ((Boolean) a.b()).booleanValue();
+    static {
+        ow3 ow3Var = new ow3(null);
+        a = ow3Var;
+        b = ow3Var;
+    }
+
+    public static mw3 a() {
+        return b;
     }
 }

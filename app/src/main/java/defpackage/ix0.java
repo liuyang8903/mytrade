@@ -1,24 +1,40 @@
 package defpackage;
 
-import android.os.IBinder;
-import android.os.IInterface;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface ix0 extends IInterface {
+public final class ix0 extends f30 {
+    private final int f;
+    private final int g;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a extends we3 implements ix0 {
-        public a() {
-            super("com.google.android.gms.dynamic.IObjectWrapper");
-        }
+    public ix0(int i, int i2) {
+        this.f = i;
+        this.g = i2;
+    }
 
-        public static ix0 g(IBinder iBinder) {
-            if (iBinder == null) {
-                return null;
-            }
-            IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.dynamic.IObjectWrapper");
-            return queryLocalInterface instanceof ix0 ? (ix0) queryLocalInterface : new se3(iBinder);
+    public final int a() {
+        return this.f;
+    }
+
+    public final int b() {
+        return this.g;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof ix0)) {
+            return false;
+        }
+        ix0 ix0Var = (ix0) obj;
+        return this.f == ix0Var.f && this.g == ix0Var.g;
+    }
+
+    public int hashCode() {
+        return (this.f * 31) + this.g;
+    }
+
+    public String toString() {
+        return "GetFriendsCommand(category=" + this.f + ", viewId=" + this.g + ")";
     }
 }

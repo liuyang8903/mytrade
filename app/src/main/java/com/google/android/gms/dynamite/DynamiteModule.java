@@ -11,20 +11,20 @@ import android.os.RemoteException;
 import android.os.SystemClock;
 import android.util.Log;
 import com.google.android.gms.common.util.DynamiteApi;
-import defpackage.ix0;
-import defpackage.kw1;
-import defpackage.lu1;
-import defpackage.ng0;
-import defpackage.og0;
-import defpackage.rp1;
-import defpackage.sp1;
-import defpackage.te3;
-import defpackage.v80;
-import defpackage.vu3;
+import defpackage.ha0;
+import defpackage.q22;
+import defpackage.qx1;
+import defpackage.rx1;
+import defpackage.si0;
+import defpackage.ti0;
+import defpackage.u11;
+import defpackage.x42;
+import defpackage.xu3;
+import defpackage.ya4;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class DynamiteModule {
     private static Boolean h = null;
@@ -46,46 +46,46 @@ public final class DynamiteModule {
     public static final b g = new i();
     public static final b p = new j();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @DynamiteApi
     public static class DynamiteLoaderClassLoader {
         public static ClassLoader sClassLoader;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
-        /* synthetic */ a(String str, vu3 vu3Var) {
+        /* synthetic */ a(String str, ya4 ya4Var) {
             super(str);
         }
 
-        /* synthetic */ a(String str, Throwable th, vu3 vu3Var) {
+        /* synthetic */ a(String str, Throwable th, ya4 ya4Var) {
             super(str, th);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public interface a {
             int a(Context context, String str, boolean z);
 
             int b(Context context, String str);
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: com.google.android.gms.dynamite.DynamiteModule$b$b, reason: collision with other inner class name */
-        public static class C0071b {
+        public static class C0065b {
             public int a = 0;
             public int b = 0;
             public int c = 0;
         }
 
-        C0071b a(Context context, String str, a aVar);
+        C0065b a(Context context, String str, a aVar);
     }
 
     private DynamiteModule(Context context) {
-        kw1.l(context);
+        x42.l(context);
         this.a = context;
     }
 
@@ -94,7 +94,7 @@ public final class DynamiteModule {
             Class<?> loadClass = context.getApplicationContext().getClassLoader().loadClass("com.google.android.gms.dynamite.descriptors." + str + ".ModuleDescriptor");
             Field declaredField = loadClass.getDeclaredField("MODULE_ID");
             Field declaredField2 = loadClass.getDeclaredField("MODULE_VERSION");
-            if (sp1.a(declaredField.get(null), str)) {
+            if (rx1.a(declaredField.get(null), str)) {
                 return declaredField2.getInt(null);
             }
             Log.e("DynamiteModule", "Module descriptor id '" + String.valueOf(declaredField.get(null)) + "' didn't match expected id '" + str + "'");
@@ -114,17 +114,17 @@ public final class DynamiteModule {
 
     public static DynamiteModule d(Context context, b bVar, String str) {
         long j2;
-        b.C0071b a2;
+        b.C0065b a2;
         int i2;
         DynamiteModule g2;
         Boolean bool;
-        ix0 X;
+        u11 X;
         DynamiteModule dynamiteModule;
         n nVar;
         boolean z;
-        ix0 h2;
+        u11 h2;
         Context applicationContext = context.getApplicationContext();
-        vu3 vu3Var = null;
+        ya4 ya4Var = null;
         if (applicationContext == null) {
             throw new a("null application Context", null);
         }
@@ -186,20 +186,20 @@ public final class DynamiteModule {
                                     }
                                     Context applicationContext2 = context.getApplicationContext();
                                     Cursor cursor = kVar3.a;
-                                    rp1.V(null);
+                                    qx1.V(null);
                                     synchronized (DynamiteModule.class) {
                                         z = k >= 2;
                                     }
                                     if (z) {
                                         Log.v("DynamiteModule", "Dynamite loader version >= 2, using loadModule2NoCrashUtils");
-                                        h2 = nVar.V(rp1.V(applicationContext2), str, i4, rp1.V(cursor));
+                                        h2 = nVar.V(qx1.V(applicationContext2), str, i4, qx1.V(cursor));
                                     } else {
                                         Log.w("DynamiteModule", "Dynamite loader version < 2, falling back to loadModule2");
-                                        h2 = nVar.h(rp1.V(applicationContext2), str, i4, rp1.V(cursor));
+                                        h2 = nVar.h(qx1.V(applicationContext2), str, i4, qx1.V(cursor));
                                     }
-                                    Context context2 = (Context) rp1.h(h2);
+                                    Context context2 = (Context) qx1.h(h2);
                                     if (context2 == null) {
-                                        throw new a("Failed to get module context", vu3Var);
+                                        throw new a("Failed to get module context", ya4Var);
                                     }
                                     dynamiteModule = new DynamiteModule(context2);
                                 } else {
@@ -214,15 +214,15 @@ public final class DynamiteModule {
                                         if (kVar4 == null) {
                                             throw new a("No cached result cursor holder", null);
                                         }
-                                        X = k2.Y(rp1.V(context), str, i4, rp1.V(kVar4.a));
+                                        X = k2.Y(qx1.V(context), str, i4, qx1.V(kVar4.a));
                                     } else if (h3 == 2) {
                                         Log.w("DynamiteModule", "IDynamite loader version = 2");
-                                        X = k2.Z(rp1.V(context), str, i4);
+                                        X = k2.Z(qx1.V(context), str, i4);
                                     } else {
                                         Log.w("DynamiteModule", "Dynamite loader version < 2, falling back to createModuleContext");
-                                        X = k2.X(rp1.V(context), str, i4);
+                                        X = k2.X(qx1.V(context), str, i4);
                                     }
-                                    Object h4 = rp1.h(X);
+                                    Object h4 = qx1.h(X);
                                     if (h4 == null) {
                                         throw new a("Failed to load remote module.", null);
                                     }
@@ -234,7 +234,7 @@ public final class DynamiteModule {
                             } catch (a e3) {
                                 throw e3;
                             } catch (Throwable th2) {
-                                v80.a(context, th2);
+                                ha0.a(context, th2);
                                 throw new a("Failed to load remote module.", th2, null);
                             }
                         } catch (a e4) {
@@ -315,16 +315,16 @@ public final class DynamiteModule {
                                         int f2 = f(context, str, z, true);
                                         String str2 = i;
                                         if (str2 != null && !str2.isEmpty()) {
-                                            ClassLoader a2 = te3.a();
+                                            ClassLoader a2 = xu3.a();
                                             if (a2 == null) {
                                                 if (Build.VERSION.SDK_INT >= 29) {
-                                                    og0.a();
+                                                    ti0.a();
                                                     String str3 = i;
-                                                    kw1.l(str3);
-                                                    a2 = ng0.a(str3, ClassLoader.getSystemClassLoader());
+                                                    x42.l(str3);
+                                                    a2 = si0.a(str3, ClassLoader.getSystemClassLoader());
                                                 } else {
                                                     String str4 = i;
-                                                    kw1.l(str4);
+                                                    x42.l(str4);
                                                     a2 = new com.google.android.gms.dynamite.a(str4, ClassLoader.getSystemClassLoader());
                                                 }
                                             }
@@ -362,7 +362,7 @@ public final class DynamiteModule {
                             if (h2 >= 3) {
                                 k kVar = (k) m.get();
                                 if (kVar == null || (cursor = kVar.a) == null) {
-                                    Cursor cursor2 = (Cursor) rp1.h(k2.a0(rp1.V(context), str, z, ((Long) n.get()).longValue()));
+                                    Cursor cursor2 = (Cursor) qx1.h(k2.a0(qx1.V(context), str, z, ((Long) n.get()).longValue()));
                                     if (cursor2 != null) {
                                         try {
                                             if (cursor2.moveToFirst()) {
@@ -400,10 +400,10 @@ public final class DynamiteModule {
                                 }
                             } else if (h2 == 2) {
                                 Log.w("DynamiteModule", "IDynamite loader version = 2, no high precision latency measurement.");
-                                i2 = k2.W(rp1.V(context), str, z);
+                                i2 = k2.W(qx1.V(context), str, z);
                             } else {
                                 Log.w("DynamiteModule", "IDynamite loader version < 2, falling back to getModuleVersion2");
-                                i2 = k2.V(rp1.V(context), str, z);
+                                i2 = k2.V(qx1.V(context), str, z);
                             }
                         } catch (RemoteException e5) {
                             remoteException = e5;
@@ -415,7 +415,7 @@ public final class DynamiteModule {
                 }
             }
         } catch (Throwable th4) {
-            v80.a(context, th4);
+            ha0.a(context, th4);
             throw th4;
         }
     }
@@ -448,7 +448,7 @@ public final class DynamiteModule {
 
     private static void h(ClassLoader classLoader) {
         n nVar;
-        vu3 vu3Var = null;
+        ya4 ya4Var = null;
         try {
             IBinder iBinder = (IBinder) classLoader.loadClass("com.google.android.gms.dynamiteloader.DynamiteLoaderV2").getConstructor(null).newInstance(null);
             if (iBinder == null) {
@@ -460,19 +460,19 @@ public final class DynamiteModule {
             r = nVar;
         } catch (ClassNotFoundException e2) {
             e = e2;
-            throw new a("Failed to instantiate dynamite loader", e, vu3Var);
+            throw new a("Failed to instantiate dynamite loader", e, ya4Var);
         } catch (IllegalAccessException e3) {
             e = e3;
-            throw new a("Failed to instantiate dynamite loader", e, vu3Var);
+            throw new a("Failed to instantiate dynamite loader", e, ya4Var);
         } catch (InstantiationException e4) {
             e = e4;
-            throw new a("Failed to instantiate dynamite loader", e, vu3Var);
+            throw new a("Failed to instantiate dynamite loader", e, ya4Var);
         } catch (NoSuchMethodException e5) {
             e = e5;
-            throw new a("Failed to instantiate dynamite loader", e, vu3Var);
+            throw new a("Failed to instantiate dynamite loader", e, ya4Var);
         } catch (InvocationTargetException e6) {
             e = e6;
-            throw new a("Failed to instantiate dynamite loader", e, vu3Var);
+            throw new a("Failed to instantiate dynamite loader", e, ya4Var);
         }
     }
 
@@ -493,7 +493,7 @@ public final class DynamiteModule {
         }
         boolean z = false;
         if (l == null) {
-            ProviderInfo resolveContentProvider = context.getPackageManager().resolveContentProvider("com.google.android.gms.chimera", true != lu1.g() ? 0 : 268435456);
+            ProviderInfo resolveContentProvider = context.getPackageManager().resolveContentProvider("com.google.android.gms.chimera", true != q22.g() ? 0 : 268435456);
             if (com.google.android.gms.common.b.f().h(context, 10000000) == 0 && resolveContentProvider != null && "com.google.android.gms".equals(resolveContentProvider.packageName)) {
                 z = true;
             }

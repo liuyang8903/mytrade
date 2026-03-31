@@ -1,11 +1,11 @@
 package net.metaquotes.tools;
 
-import defpackage.tf2;
+import defpackage.zq2;
 import java.nio.charset.StandardCharsets;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class BrokerSignature implements tf2 {
+public class BrokerSignature implements zq2 {
     private String b(byte[] bArr) {
         StringBuilder sb = new StringBuilder();
         for (byte b : bArr) {
@@ -16,7 +16,7 @@ public class BrokerSignature implements tf2 {
 
     private native byte[] generate(byte[] bArr);
 
-    @Override // defpackage.tf2
+    @Override // defpackage.zq2
     public String a(String str) {
         byte[] generate = generate(str.getBytes(StandardCharsets.UTF_8));
         if (generate != null) {

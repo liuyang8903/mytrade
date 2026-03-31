@@ -1,24 +1,18 @@
 package defpackage;
 
-import com.google.android.gms.common.Feature;
-import defpackage.cn2;
-import defpackage.u5;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class h73 extends cn2 {
-    final /* synthetic */ cn2.a d;
+public enum h73 implements Executor {
+    INSTANCE;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    h73(cn2.a aVar, Feature[] featureArr, boolean z, int i) {
-        super(featureArr, z, i);
-        this.d = aVar;
-    }
+    private static final Handler n = new Handler(Looper.getMainLooper());
 
-    @Override // defpackage.cn2
-    protected final void b(u5.b bVar, dn2 dn2Var) {
-        a42 a42Var;
-        a42Var = this.d.a;
-        a42Var.accept(bVar, dn2Var);
+    @Override // java.util.concurrent.Executor
+    public void execute(Runnable runnable) {
+        n.post(runnable);
     }
 }

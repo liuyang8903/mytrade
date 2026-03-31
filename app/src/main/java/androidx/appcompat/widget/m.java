@@ -12,14 +12,14 @@ import android.util.Log;
 import android.view.DragEvent;
 import android.view.View;
 import android.widget.TextView;
-import defpackage.ix2;
-import defpackage.p60;
+import defpackage.ab3;
+import defpackage.v70;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class m {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         static boolean a(DragEvent dragEvent, TextView textView, Activity activity) {
             activity.requestDragAndDropPermissions(dragEvent);
@@ -27,7 +27,7 @@ abstract class m {
             textView.beginBatchEdit();
             try {
                 Selection.setSelection((Spannable) textView.getText(), offsetForPosition);
-                ix2.g0(textView, new p60.a(dragEvent.getClipData(), 3).a());
+                ab3.Z(textView, new v70.a(dragEvent.getClipData(), 3).a());
                 textView.endBatchEdit();
                 return true;
             } catch (Throwable th) {
@@ -38,14 +38,14 @@ abstract class m {
 
         static boolean b(DragEvent dragEvent, View view, Activity activity) {
             activity.requestDragAndDropPermissions(dragEvent);
-            ix2.g0(view, new p60.a(dragEvent.getClipData(), 3).a());
+            ab3.Z(view, new v70.a(dragEvent.getClipData(), 3).a());
             return true;
         }
     }
 
     static boolean a(View view, DragEvent dragEvent) {
         int i = Build.VERSION.SDK_INT;
-        if (i < 31 && i >= 24 && dragEvent.getLocalState() == null && ix2.F(view) != null) {
+        if (i < 31 && i >= 24 && dragEvent.getLocalState() == null && ab3.C(view) != null) {
             Activity c = c(view);
             if (c == null) {
                 Log.i("ReceiveContent", "Can't handle drop: no activity: view=" + view);
@@ -62,13 +62,13 @@ abstract class m {
     }
 
     static boolean b(TextView textView, int i) {
-        if (Build.VERSION.SDK_INT >= 31 || ix2.F(textView) == null || !(i == 16908322 || i == 16908337)) {
+        if (Build.VERSION.SDK_INT >= 31 || ab3.C(textView) == null || !(i == 16908322 || i == 16908337)) {
             return false;
         }
         ClipboardManager clipboardManager = (ClipboardManager) textView.getContext().getSystemService("clipboard");
         ClipData primaryClip = clipboardManager == null ? null : clipboardManager.getPrimaryClip();
         if (primaryClip != null && primaryClip.getItemCount() > 0) {
-            ix2.g0(textView, new p60.a(primaryClip, 1).c(i != 16908322 ? 1 : 0).a());
+            ab3.Z(textView, new v70.a(primaryClip, 1).c(i != 16908322 ? 1 : 0).a());
         }
         return true;
     }

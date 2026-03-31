@@ -12,7 +12,6 @@ import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.InsetDrawable;
 import android.graphics.drawable.RippleDrawable;
-import android.os.Build;
 import android.os.Bundle;
 import android.text.TextPaint;
 import android.text.TextUtils;
@@ -26,33 +25,34 @@ import android.view.View;
 import android.view.ViewOutlineProvider;
 import android.view.ViewParent;
 import android.view.accessibility.AccessibilityNodeInfo;
+import android.widget.Button;
 import android.widget.CompoundButton;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatCheckBox;
 import com.google.android.material.chip.a;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.ed1;
-import defpackage.he2;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.j22;
-import defpackage.ke2;
-import defpackage.od1;
-import defpackage.og1;
-import defpackage.r52;
-import defpackage.sn2;
-import defpackage.un2;
-import defpackage.w12;
-import defpackage.xo2;
-import defpackage.zk0;
+import defpackage.ab3;
+import defpackage.ai1;
+import defpackage.c1;
+import defpackage.gb2;
+import defpackage.jp2;
+import defpackage.lb2;
+import defpackage.lf2;
+import defpackage.m92;
+import defpackage.mp2;
+import defpackage.ni1;
+import defpackage.nn0;
+import defpackage.pm1;
+import defpackage.tb2;
+import defpackage.wz2;
+import defpackage.yz2;
+import defpackage.z03;
+import defpackage.zi1;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, ed1 {
-    private static final int J = b22.D;
+public class Chip extends AppCompatCheckBox implements a.InterfaceC0069a, mp2, ni1 {
+    private static final int J = lb2.G;
     private static final Rect K = new Rect();
     private static final int[] L = {R.attr.state_selected};
     private static final int[] M = {R.attr.state_checkable};
@@ -64,19 +64,19 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     private boolean F;
     private final Rect G;
     private final RectF H;
-    private final un2 I;
+    private final yz2 I;
     private com.google.android.material.chip.a q;
     private InsetDrawable r;
     private RippleDrawable s;
     private View.OnClickListener t;
     private CompoundButton.OnCheckedChangeListener u;
-    private ed1.a v;
+    private ni1.a v;
     private boolean w;
     private boolean x;
     private boolean y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends ViewOutlineProvider {
         b() {
         }
@@ -91,18 +91,18 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class c extends zk0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class c extends nn0 {
         c(Chip chip) {
             super(chip);
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected int B(float f, float f2) {
             return (Chip.this.n() && Chip.this.getCloseIconTouchBounds().contains(f, f2)) ? 1 : 0;
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected void C(List list) {
             list.add(0);
             if (Chip.this.n() && Chip.this.s() && Chip.this.t != null) {
@@ -110,7 +110,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
             }
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected boolean L(int i, int i2, Bundle bundle) {
             if (i2 != 16) {
                 return false;
@@ -124,49 +124,47 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
             return false;
         }
 
-        @Override // defpackage.zk0
-        protected void O(j1 j1Var) {
-            j1Var.m0(Chip.this.r());
-            j1Var.p0(Chip.this.isClickable());
-            j1Var.o0(Chip.this.getAccessibilityClassName());
-            CharSequence text = Chip.this.getText();
-            if (Build.VERSION.SDK_INT >= 23) {
-                j1Var.R0(text);
-            } else {
-                j1Var.s0(text);
-            }
+        @Override // defpackage.nn0
+        protected void O(c1 c1Var) {
+            c1Var.s0(Chip.this.r());
+            c1Var.v0(Chip.this.isClickable());
+            c1Var.u0(Chip.this.getAccessibilityClassName());
+            c1Var.X0(Chip.this.getText());
         }
 
-        @Override // defpackage.zk0
-        protected void P(int i, j1 j1Var) {
+        @Override // defpackage.nn0
+        protected void P(int i, c1 c1Var) {
             if (i != 1) {
-                j1Var.s0("");
-                j1Var.j0(Chip.K);
+                c1Var.y0("");
+                c1Var.p0(Chip.K);
                 return;
             }
             CharSequence closeIconContentDescription = Chip.this.getCloseIconContentDescription();
             if (closeIconContentDescription != null) {
-                j1Var.s0(closeIconContentDescription);
+                c1Var.y0(closeIconContentDescription);
             } else {
                 CharSequence text = Chip.this.getText();
-                j1Var.s0(Chip.this.getContext().getString(w12.t, TextUtils.isEmpty(text) ? "" : text).trim());
+                c1Var.y0(Chip.this.getContext().getString(gb2.u, TextUtils.isEmpty(text) ? "" : text).trim());
             }
-            j1Var.j0(Chip.this.getCloseIconTouchBoundsInt());
-            j1Var.b(j1.a.i);
-            j1Var.u0(Chip.this.isEnabled());
+            c1Var.p0(Chip.this.getCloseIconTouchBoundsInt());
+            c1Var.b(c1.a.i);
+            c1Var.A0(Chip.this.isEnabled());
+            c1Var.u0(Button.class.getName());
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected void Q(int i, boolean z) {
             if (i == 1) {
                 Chip.this.z = z;
+            }
+            if (Chip.this.q.P1(Chip.this.z)) {
                 Chip.this.refreshDrawableState();
             }
         }
     }
 
     public Chip(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.l);
+        this(context, attributeSet, m92.i);
     }
 
     private void A() {
@@ -174,15 +172,15 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         if (TextUtils.isEmpty(getText()) || (aVar = this.q) == null) {
             return;
         }
-        int P0 = (int) (aVar.P0() + this.q.p1() + this.q.w0());
-        int U0 = (int) (this.q.U0() + this.q.q1() + this.q.s0());
+        int b1 = (int) (aVar.b1() + this.q.B1() + this.q.I0());
+        int g1 = (int) (this.q.g1() + this.q.C1() + this.q.E0());
         if (this.r != null) {
             Rect rect = new Rect();
             this.r.getPadding(rect);
-            U0 += rect.left;
-            P0 += rect.right;
+            g1 += rect.left;
+            b1 += rect.right;
         }
-        ix2.F0(this, U0, getPaddingTop(), P0, getPaddingBottom());
+        setPaddingRelative(g1, getPaddingTop(), b1, getPaddingBottom());
     }
 
     private void B() {
@@ -191,9 +189,9 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         if (aVar != null) {
             paint.drawableState = aVar.getState();
         }
-        sn2 textAppearance = getTextAppearance();
+        wz2 textAppearance = getTextAppearance();
         if (textAppearance != null) {
-            textAppearance.n(getContext(), paint, this.I);
+            textAppearance.p(getContext(), paint, this.I);
         }
     }
 
@@ -225,7 +223,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     }
 
     public static /* synthetic */ void b(Chip chip, CompoundButton compoundButton, boolean z) {
-        ed1.a aVar = chip.v;
+        ni1.a aVar = chip.v;
         if (aVar != null) {
             aVar.a(chip, z);
         }
@@ -239,7 +237,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public RectF getCloseIconTouchBounds() {
         this.H.setEmpty();
         if (n() && this.t != null) {
-            this.q.e1(this.H);
+            this.q.q1(this.H);
         }
         return this.H;
     }
@@ -251,20 +249,20 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         return this.G;
     }
 
-    private sn2 getTextAppearance() {
+    private wz2 getTextAppearance() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.o1();
+            return aVar.A1();
         }
         return null;
     }
 
-    private void j(com.google.android.material.chip.a aVar) {
-        aVar.v2(this);
+    private void k(com.google.android.material.chip.a aVar) {
+        aVar.I2(this);
     }
 
     /* JADX WARN: Type inference failed for: r0v0, types: [boolean, int] */
-    private int[] k() {
+    private int[] l() {
         ?? isEnabled = isEnabled();
         int i = isEnabled;
         if (this.z) {
@@ -306,22 +304,16 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         return iArr;
     }
 
-    private void m() {
-        if (getBackgroundDrawable() == this.r && this.q.getCallback() == null) {
-            this.q.setCallback(this.r);
-        }
-    }
-
     /* JADX INFO: Access modifiers changed from: private */
     public boolean n() {
         com.google.android.material.chip.a aVar = this.q;
-        return (aVar == null || aVar.X0() == null) ? false : true;
+        return (aVar == null || aVar.j1() == null) ? false : true;
     }
 
     private void o(Context context, AttributeSet attributeSet, int i) {
-        TypedArray i2 = xo2.i(context, attributeSet, j22.s1, i, J, new int[0]);
-        this.A = i2.getBoolean(j22.Z1, false);
-        this.C = (int) Math.ceil(i2.getDimension(j22.N1, (float) Math.ceil(az2.g(getContext(), 48))));
+        TypedArray i2 = z03.i(context, attributeSet, tb2.e1, i, J, new int[0]);
+        this.A = i2.getBoolean(tb2.K1, false);
+        this.C = (int) Math.ceil(i2.getDimension(tb2.y1, ai1.e(context)));
         i2.recycle();
     }
 
@@ -358,41 +350,34 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
 
     private void w(com.google.android.material.chip.a aVar) {
         if (aVar != null) {
-            aVar.v2(null);
+            aVar.I2(null);
         }
     }
 
     private void x() {
         if (n() && s() && this.t != null) {
-            ix2.q0(this, this.E);
+            ab3.j0(this, this.E);
             this.F = true;
         } else {
-            ix2.q0(this, null);
+            ab3.j0(this, null);
             this.F = false;
         }
     }
 
     private void y() {
-        if (r52.a) {
-            z();
-            return;
-        }
-        this.q.R2(true);
-        ix2.u0(this, getBackgroundDrawable());
-        A();
-        m();
+        z();
     }
 
     private void z() {
-        this.s = new RippleDrawable(r52.e(this.q.l1()), getBackgroundDrawable(), null);
-        this.q.R2(false);
-        ix2.u0(this, this.s);
+        this.s = new RippleDrawable(lf2.d(this.q.x1()), getBackgroundDrawable(), null);
+        this.q.e3(false);
+        setBackground(this.s);
         A();
     }
 
-    @Override // com.google.android.material.chip.a.InterfaceC0075a
+    @Override // com.google.android.material.chip.a.InterfaceC0069a
     public void a() {
-        l(this.C);
+        m(this.C);
         requestLayout();
         invalidateOutline();
     }
@@ -417,7 +402,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     protected void drawableStateChanged() {
         super.drawableStateChanged();
         com.google.android.material.chip.a aVar = this.q;
-        if ((aVar == null || !aVar.v1()) ? false : this.q.r2(k())) {
+        if ((aVar == null || !aVar.H1()) ? false : this.q.E2(l())) {
             invalidate();
         }
     }
@@ -442,7 +427,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public Drawable getCheckedIcon() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.L0();
+            return aVar.X0();
         }
         return null;
     }
@@ -450,7 +435,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getCheckedIconTint() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.M0();
+            return aVar.Y0();
         }
         return null;
     }
@@ -458,7 +443,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getChipBackgroundColor() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.N0();
+            return aVar.Z0();
         }
         return null;
     }
@@ -466,7 +451,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipCornerRadius() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return Math.max(0.0f, aVar.O0());
+            return Math.max(0.0f, aVar.a1());
         }
         return 0.0f;
     }
@@ -478,7 +463,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipEndPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.P0();
+            return aVar.b1();
         }
         return 0.0f;
     }
@@ -486,7 +471,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public Drawable getChipIcon() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.Q0();
+            return aVar.c1();
         }
         return null;
     }
@@ -494,7 +479,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipIconSize() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.R0();
+            return aVar.d1();
         }
         return 0.0f;
     }
@@ -502,7 +487,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getChipIconTint() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.S0();
+            return aVar.e1();
         }
         return null;
     }
@@ -510,7 +495,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipMinHeight() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.T0();
+            return aVar.f1();
         }
         return 0.0f;
     }
@@ -518,7 +503,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipStartPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.U0();
+            return aVar.g1();
         }
         return 0.0f;
     }
@@ -526,7 +511,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getChipStrokeColor() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.V0();
+            return aVar.h1();
         }
         return null;
     }
@@ -534,7 +519,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getChipStrokeWidth() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.W0();
+            return aVar.i1();
         }
         return 0.0f;
     }
@@ -547,7 +532,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public Drawable getCloseIcon() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.X0();
+            return aVar.j1();
         }
         return null;
     }
@@ -555,7 +540,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public CharSequence getCloseIconContentDescription() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.Y0();
+            return aVar.k1();
         }
         return null;
     }
@@ -563,7 +548,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getCloseIconEndPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.Z0();
+            return aVar.l1();
         }
         return 0.0f;
     }
@@ -571,7 +556,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getCloseIconSize() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.a1();
+            return aVar.m1();
         }
         return 0.0f;
     }
@@ -579,7 +564,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getCloseIconStartPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.b1();
+            return aVar.n1();
         }
         return 0.0f;
     }
@@ -587,7 +572,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getCloseIconTint() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.d1();
+            return aVar.p1();
         }
         return null;
     }
@@ -596,7 +581,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public TextUtils.TruncateAt getEllipsize() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.h1();
+            return aVar.t1();
         }
         return null;
     }
@@ -610,10 +595,10 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         }
     }
 
-    public og1 getHideMotionSpec() {
+    public pm1 getHideMotionSpec() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.i1();
+            return aVar.u1();
         }
         return null;
     }
@@ -621,7 +606,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getIconEndPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.j1();
+            return aVar.v1();
         }
         return 0.0f;
     }
@@ -629,7 +614,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getIconStartPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.k1();
+            return aVar.w1();
         }
         return 0.0f;
     }
@@ -637,19 +622,19 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public ColorStateList getRippleColor() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.l1();
+            return aVar.x1();
         }
         return null;
     }
 
-    public he2 getShapeAppearanceModel() {
-        return this.q.E();
+    public jp2 getShapeAppearanceModel() {
+        return this.q.K();
     }
 
-    public og1 getShowMotionSpec() {
+    public pm1 getShowMotionSpec() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.m1();
+            return aVar.y1();
         }
         return null;
     }
@@ -657,7 +642,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getTextEndPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.p1();
+            return aVar.B1();
         }
         return 0.0f;
     }
@@ -665,12 +650,12 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public float getTextStartPadding() {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            return aVar.q1();
+            return aVar.C1();
         }
         return 0.0f;
     }
 
-    public boolean l(int i) {
+    public boolean m(int i) {
         this.C = i;
         if (!v()) {
             if (this.r != null) {
@@ -714,7 +699,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     @Override // android.widget.TextView, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.f(this, this.q);
+        zi1.f(this, this.q);
     }
 
     @Override // android.widget.CompoundButton, android.widget.TextView, android.view.View
@@ -756,7 +741,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         accessibilityNodeInfo.setClickable(isClickable());
         if (getParent() instanceof ChipGroup) {
             ChipGroup chipGroup = (ChipGroup) getParent();
-            j1.V0(accessibilityNodeInfo).r0(j1.f.a(chipGroup.b(this), 1, chipGroup.c() ? chipGroup.g(this) : -1, 1, false, isChecked()));
+            c1.b1(accessibilityNodeInfo).x0(c1.g.a(chipGroup.b(this), 1, chipGroup.c() ? chipGroup.g(this) : -1, 1, false, isChecked()));
         }
     }
 
@@ -811,16 +796,16 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
             if (r1 != 0) goto L2a
             r5.setCloseIconPressed(r3)
         L2a:
-            r0 = 1
+            r0 = r2
             goto L41
         L2c:
             boolean r0 = r5.x
             if (r0 == 0) goto L35
             r5.t()
-            r0 = 1
+            r0 = r2
             goto L36
         L35:
-            r0 = 0
+            r0 = r3
         L36:
             r5.setCloseIconPressed(r3)
             goto L41
@@ -829,7 +814,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
             r5.setCloseIconPressed(r2)
             goto L2a
         L40:
-            r0 = 0
+            r0 = r3
         L41:
             if (r0 != 0) goto L4b
             boolean r6 = super.onTouchEvent(r6)
@@ -845,12 +830,12 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
 
     public boolean r() {
         com.google.android.material.chip.a aVar = this.q;
-        return aVar != null && aVar.u1();
+        return aVar != null && aVar.G1();
     }
 
     public boolean s() {
         com.google.android.material.chip.a aVar = this.q;
-        return aVar != null && aVar.w1();
+        return aVar != null && aVar.I1();
     }
 
     public void setAccessibilityClassName(CharSequence charSequence) {
@@ -898,14 +883,14 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCheckable(boolean z) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.D1(z);
+            aVar.Q1(z);
         }
     }
 
     public void setCheckableResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.E1(i);
+            aVar.R1(i);
         }
     }
 
@@ -914,7 +899,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         com.google.android.material.chip.a aVar = this.q;
         if (aVar == null) {
             this.w = z;
-        } else if (aVar.u1()) {
+        } else if (aVar.G1()) {
             super.setChecked(z);
         }
     }
@@ -922,7 +907,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCheckedIcon(Drawable drawable) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.F1(drawable);
+            aVar.S1(drawable);
         }
     }
 
@@ -939,42 +924,42 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCheckedIconResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.G1(i);
+            aVar.T1(i);
         }
     }
 
     public void setCheckedIconTint(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.H1(colorStateList);
+            aVar.U1(colorStateList);
         }
     }
 
     public void setCheckedIconTintResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.I1(i);
+            aVar.V1(i);
         }
     }
 
     public void setCheckedIconVisible(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.J1(i);
+            aVar.W1(i);
         }
     }
 
     public void setChipBackgroundColor(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.L1(colorStateList);
+            aVar.Y1(colorStateList);
         }
     }
 
     public void setChipBackgroundColorResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.M1(i);
+            aVar.Z1(i);
         }
     }
 
@@ -982,7 +967,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setChipCornerRadius(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.N1(f);
+            aVar.a2(f);
         }
     }
 
@@ -990,7 +975,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setChipCornerRadiusResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.O1(i);
+            aVar.b2(i);
         }
     }
 
@@ -999,30 +984,30 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         if (aVar2 != aVar) {
             w(aVar2);
             this.q = aVar;
-            aVar.G2(false);
-            j(this.q);
-            l(this.C);
+            aVar.T2(false);
+            k(this.q);
+            m(this.C);
         }
     }
 
     public void setChipEndPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.P1(f);
+            aVar.c2(f);
         }
     }
 
     public void setChipEndPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.Q1(i);
+            aVar.d2(i);
         }
     }
 
     public void setChipIcon(Drawable drawable) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.R1(drawable);
+            aVar.e2(drawable);
         }
     }
 
@@ -1039,98 +1024,98 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setChipIconResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.S1(i);
+            aVar.f2(i);
         }
     }
 
     public void setChipIconSize(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.T1(f);
+            aVar.g2(f);
         }
     }
 
     public void setChipIconSizeResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.U1(i);
+            aVar.h2(i);
         }
     }
 
     public void setChipIconTint(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.V1(colorStateList);
+            aVar.i2(colorStateList);
         }
     }
 
     public void setChipIconTintResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.W1(i);
+            aVar.j2(i);
         }
     }
 
     public void setChipIconVisible(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.X1(i);
+            aVar.k2(i);
         }
     }
 
     public void setChipMinHeight(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.Z1(f);
+            aVar.m2(f);
         }
     }
 
     public void setChipMinHeightResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.a2(i);
+            aVar.n2(i);
         }
     }
 
     public void setChipStartPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.b2(f);
+            aVar.o2(f);
         }
     }
 
     public void setChipStartPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.c2(i);
+            aVar.p2(i);
         }
     }
 
     public void setChipStrokeColor(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.d2(colorStateList);
+            aVar.q2(colorStateList);
         }
     }
 
     public void setChipStrokeColorResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.e2(i);
+            aVar.r2(i);
         }
     }
 
     public void setChipStrokeWidth(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.f2(f);
+            aVar.s2(f);
         }
     }
 
     public void setChipStrokeWidthResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.g2(i);
+            aVar.t2(i);
         }
     }
 
@@ -1147,7 +1132,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCloseIcon(Drawable drawable) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.i2(drawable);
+            aVar.v2(drawable);
         }
         x();
     }
@@ -1155,7 +1140,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCloseIconContentDescription(CharSequence charSequence) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.j2(charSequence);
+            aVar.w2(charSequence);
         }
     }
 
@@ -1172,21 +1157,21 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCloseIconEndPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.k2(f);
+            aVar.x2(f);
         }
     }
 
     public void setCloseIconEndPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.l2(i);
+            aVar.y2(i);
         }
     }
 
     public void setCloseIconResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.m2(i);
+            aVar.z2(i);
         }
         x();
     }
@@ -1194,42 +1179,42 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCloseIconSize(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.n2(f);
+            aVar.A2(f);
         }
     }
 
     public void setCloseIconSizeResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.o2(i);
+            aVar.B2(i);
         }
     }
 
     public void setCloseIconStartPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.p2(f);
+            aVar.C2(f);
         }
     }
 
     public void setCloseIconStartPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.q2(i);
+            aVar.D2(i);
         }
     }
 
     public void setCloseIconTint(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.s2(colorStateList);
+            aVar.F2(colorStateList);
         }
     }
 
     public void setCloseIconTintResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.t2(i);
+            aVar.G2(i);
         }
     }
 
@@ -1286,7 +1271,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setElevation(f);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.a0(f);
+            aVar.h0(f);
         }
     }
 
@@ -1301,13 +1286,13 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setEllipsize(truncateAt);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.w2(truncateAt);
+            aVar.J2(truncateAt);
         }
     }
 
     public void setEnsureMinTouchTargetSize(boolean z) {
         this.A = z;
-        l(this.C);
+        m(this.C);
     }
 
     @Override // android.widget.TextView
@@ -1319,50 +1304,50 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         }
     }
 
-    public void setHideMotionSpec(og1 og1Var) {
+    public void setHideMotionSpec(pm1 pm1Var) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.x2(og1Var);
+            aVar.K2(pm1Var);
         }
     }
 
     public void setHideMotionSpecResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.y2(i);
+            aVar.L2(i);
         }
     }
 
     public void setIconEndPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.z2(f);
+            aVar.M2(f);
         }
     }
 
     public void setIconEndPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.A2(i);
+            aVar.N2(i);
         }
     }
 
     public void setIconStartPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.B2(f);
+            aVar.O2(f);
         }
     }
 
     public void setIconStartPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.C2(i);
+            aVar.P2(i);
         }
     }
 
-    @Override // defpackage.ed1
-    public void setInternalOnCheckedChangeListener(ed1.a aVar) {
+    @Override // defpackage.ni1
+    public void setInternalOnCheckedChangeListener(ni1.a aVar) {
         this.v = aVar;
     }
 
@@ -1395,7 +1380,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setMaxWidth(i);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.D2(i);
+            aVar.Q2(i);
         }
     }
 
@@ -1420,9 +1405,9 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setRippleColor(ColorStateList colorStateList) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.E2(colorStateList);
+            aVar.R2(colorStateList);
         }
-        if (this.q.s1()) {
+        if (this.q.E1()) {
             return;
         }
         z();
@@ -1431,30 +1416,30 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setRippleColorResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.F2(i);
-            if (this.q.s1()) {
+            aVar.S2(i);
+            if (this.q.E1()) {
                 return;
             }
             z();
         }
     }
 
-    @Override // defpackage.ke2
-    public void setShapeAppearanceModel(he2 he2Var) {
-        this.q.setShapeAppearanceModel(he2Var);
+    @Override // defpackage.mp2
+    public void setShapeAppearanceModel(jp2 jp2Var) {
+        this.q.setShapeAppearanceModel(jp2Var);
     }
 
-    public void setShowMotionSpec(og1 og1Var) {
+    public void setShowMotionSpec(pm1 pm1Var) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.H2(og1Var);
+            aVar.U2(pm1Var);
         }
     }
 
     public void setShowMotionSpecResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.I2(i);
+            aVar.V2(i);
         }
     }
 
@@ -1475,17 +1460,17 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         if (charSequence == null) {
             charSequence = "";
         }
-        super.setText(aVar.S2() ? null : charSequence, bufferType);
+        super.setText(aVar.f3() ? null : charSequence, bufferType);
         com.google.android.material.chip.a aVar2 = this.q;
         if (aVar2 != null) {
-            aVar2.J2(charSequence);
+            aVar2.W2(charSequence);
         }
     }
 
-    public void setTextAppearance(sn2 sn2Var) {
+    public void setTextAppearance(wz2 wz2Var) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.K2(sn2Var);
+            aVar.X2(wz2Var);
         }
         B();
     }
@@ -1497,14 +1482,14 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setTextEndPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.M2(f);
+            aVar.Z2(f);
         }
     }
 
     public void setTextEndPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.N2(i);
+            aVar.a3(i);
         }
     }
 
@@ -1513,7 +1498,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setTextSize(i, f);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.O2(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics()));
+            aVar.b3(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics()));
         }
         B();
     }
@@ -1521,14 +1506,14 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setTextStartPadding(float f) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.P2(f);
+            aVar.c3(f);
         }
     }
 
     public void setTextStartPaddingResource(int i) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.Q2(i);
+            aVar.d3(i);
         }
     }
 
@@ -1559,7 +1544,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         /*
             r6 = this;
             int r4 = com.google.android.material.chip.Chip.J
-            android.content.Context r7 = defpackage.qd1.c(r7, r8, r9, r4)
+            android.content.Context r7 = defpackage.ej1.d(r7, r8, r9, r4)
             r6.<init>(r7, r8, r9)
             android.graphics.Rect r7 = new android.graphics.Rect
             r7.<init>()
@@ -1572,59 +1557,52 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
             r6.I = r7
             android.content.Context r0 = r6.getContext()
             r6.C(r8)
-            com.google.android.material.chip.a r7 = com.google.android.material.chip.a.B0(r0, r8, r9, r4)
+            com.google.android.material.chip.a r7 = com.google.android.material.chip.a.N0(r0, r8, r9, r4)
             r6.o(r0, r8, r9)
             r6.setChipDrawable(r7)
-            float r1 = defpackage.ix2.w(r6)
-            r7.a0(r1)
-            int[] r2 = defpackage.j22.s1
+            float r1 = r6.getElevation()
+            r7.h0(r1)
+            int[] r2 = defpackage.tb2.e1
             r1 = 0
             int[] r5 = new int[r1]
             r1 = r8
             r3 = r9
-            android.content.res.TypedArray r8 = defpackage.xo2.i(r0, r1, r2, r3, r4, r5)
-            int r9 = android.os.Build.VERSION.SDK_INT
-            r1 = 23
-            if (r9 >= r1) goto L50
-            int r9 = defpackage.j22.v1
-            android.content.res.ColorStateList r9 = defpackage.md1.a(r0, r8, r9)
-            r6.setTextColor(r9)
-        L50:
-            int r9 = defpackage.j22.e2
+            android.content.res.TypedArray r8 = defpackage.z03.i(r0, r1, r2, r3, r4, r5)
+            int r9 = defpackage.tb2.P1
             boolean r9 = r8.hasValue(r9)
             r8.recycle()
             com.google.android.material.chip.Chip$c r8 = new com.google.android.material.chip.Chip$c
             r8.<init>(r6)
             r6.E = r8
             r6.x()
-            if (r9 != 0) goto L68
+            if (r9 != 0) goto L59
             r6.p()
-        L68:
+        L59:
             boolean r8 = r6.w
             r6.setChecked(r8)
-            java.lang.CharSequence r8 = r7.n1()
+            java.lang.CharSequence r8 = r7.z1()
             r6.setText(r8)
-            android.text.TextUtils$TruncateAt r7 = r7.h1()
+            android.text.TextUtils$TruncateAt r7 = r7.t1()
             r6.setEllipsize(r7)
             r6.B()
             com.google.android.material.chip.a r7 = r6.q
-            boolean r7 = r7.S2()
-            if (r7 != 0) goto L8d
+            boolean r7 = r7.f3()
+            if (r7 != 0) goto L7e
             r7 = 1
             r6.setLines(r7)
             r6.setHorizontallyScrolling(r7)
-        L8d:
+        L7e:
             r7 = 8388627(0x800013, float:1.175497E-38)
             r6.setGravity(r7)
             r6.A()
             boolean r7 = r6.v()
-            if (r7 == 0) goto La1
+            if (r7 == 0) goto L92
             int r7 = r6.C
             r6.setMinHeight(r7)
-        La1:
-            int r7 = defpackage.ix2.C(r6)
+        L92:
+            int r7 = r6.getLayoutDirection()
             r6.B = r7
-            a00 r7 = new a00
+            s00 r7 = new s00
             r7.<init>()
             super.setOnCheckedChangeListener(r7)
             return
@@ -1635,7 +1613,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCloseIconVisible(boolean z) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.u2(z);
+            aVar.H2(z);
         }
         x();
     }
@@ -1643,14 +1621,14 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
     public void setCheckedIconVisible(boolean z) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.K1(z);
+            aVar.X1(z);
         }
     }
 
     public void setChipIconVisible(boolean z) {
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.Y1(z);
+            aVar.l2(z);
         }
     }
 
@@ -1683,7 +1661,7 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setTextAppearance(context, i);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.L2(i);
+            aVar.Y2(i);
         }
         B();
     }
@@ -1693,25 +1671,25 @@ public class Chip extends AppCompatCheckBox implements a.InterfaceC0075a, ke2, e
         super.setTextAppearance(i);
         com.google.android.material.chip.a aVar = this.q;
         if (aVar != null) {
-            aVar.L2(i);
+            aVar.Y2(i);
         }
         B();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends un2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends yz2 {
         a() {
         }
 
-        @Override // defpackage.un2
+        @Override // defpackage.yz2
         public void b(Typeface typeface, boolean z) {
             Chip chip = Chip.this;
-            chip.setText(chip.q.S2() ? Chip.this.q.n1() : Chip.this.getText());
+            chip.setText(chip.q.f3() ? Chip.this.q.z1() : Chip.this.getText());
             Chip.this.requestLayout();
             Chip.this.invalidate();
         }
 
-        @Override // defpackage.un2
+        @Override // defpackage.yz2
         public void a(int i) {
         }
     }

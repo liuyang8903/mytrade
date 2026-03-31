@@ -5,99 +5,99 @@ import android.graphics.RectF;
 import android.graphics.Region;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
-import defpackage.he2;
-import defpackage.nd1;
+import defpackage.jp2;
+import defpackage.yi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class h extends nd1 {
-    b L;
+abstract class h extends yi1 {
+    b V;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends h {
         c(b bVar) {
             super(bVar);
         }
 
-        @Override // defpackage.nd1
-        protected void r(Canvas canvas) {
-            if (this.L.w.isEmpty()) {
-                super.r(canvas);
+        @Override // defpackage.yi1
+        protected void w(Canvas canvas) {
+            if (this.V.x.isEmpty()) {
+                super.w(canvas);
                 return;
             }
             canvas.save();
             if (Build.VERSION.SDK_INT >= 26) {
-                canvas.clipOutRect(this.L.w);
+                canvas.clipOutRect(this.V.x);
             } else {
-                canvas.clipRect(this.L.w, Region.Op.DIFFERENCE);
+                canvas.clipRect(this.V.x, Region.Op.DIFFERENCE);
             }
-            super.r(canvas);
+            super.w(canvas);
             canvas.restore();
         }
     }
 
-    static h r0(he2 he2Var) {
-        if (he2Var == null) {
-            he2Var = new he2();
+    static h D0(jp2 jp2Var) {
+        if (jp2Var == null) {
+            jp2Var = new jp2();
         }
-        return s0(new b(he2Var, new RectF()));
+        return E0(new b(jp2Var, new RectF()));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static h s0(b bVar) {
+    public static h E0(b bVar) {
         return new c(bVar);
     }
 
-    @Override // defpackage.nd1, android.graphics.drawable.Drawable
-    public Drawable mutate() {
-        this.L = new b(this.L);
-        return this;
+    boolean F0() {
+        return !this.V.x.isEmpty();
     }
 
-    boolean t0() {
-        return !this.L.w.isEmpty();
+    void G0() {
+        H0(0.0f, 0.0f, 0.0f, 0.0f);
     }
 
-    void u0() {
-        v0(0.0f, 0.0f, 0.0f, 0.0f);
-    }
-
-    void v0(float f, float f2, float f3, float f4) {
-        if (f == this.L.w.left && f2 == this.L.w.top && f3 == this.L.w.right && f4 == this.L.w.bottom) {
+    void H0(float f, float f2, float f3, float f4) {
+        if (f == this.V.x.left && f2 == this.V.x.top && f3 == this.V.x.right && f4 == this.V.x.bottom) {
             return;
         }
-        this.L.w.set(f, f2, f3, f4);
+        this.V.x.set(f, f2, f3, f4);
         invalidateSelf();
     }
 
-    void w0(RectF rectF) {
-        v0(rectF.left, rectF.top, rectF.right, rectF.bottom);
+    void I0(RectF rectF) {
+        H0(rectF.left, rectF.top, rectF.right, rectF.bottom);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class b extends nd1.c {
-        private final RectF w;
+    @Override // defpackage.yi1, android.graphics.drawable.Drawable
+    public Drawable mutate() {
+        this.V = new b(this.V);
+        return this;
+    }
 
-        @Override // nd1.c, android.graphics.drawable.Drawable.ConstantState
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class b extends yi1.c {
+        private final RectF x;
+
+        @Override // yi1.c, android.graphics.drawable.Drawable.ConstantState
         public Drawable newDrawable() {
-            h s0 = h.s0(this);
-            s0.invalidateSelf();
-            return s0;
+            h E0 = h.E0(this);
+            E0.invalidateSelf();
+            return E0;
         }
 
-        private b(he2 he2Var, RectF rectF) {
-            super(he2Var, null);
-            this.w = rectF;
+        private b(jp2 jp2Var, RectF rectF) {
+            super(jp2Var, null);
+            this.x = rectF;
         }
 
         private b(b bVar) {
             super(bVar);
-            this.w = bVar.w;
+            this.x = bVar.x;
         }
     }
 
     private h(b bVar) {
         super(bVar);
-        this.L = bVar;
+        this.V = bVar;
     }
 }

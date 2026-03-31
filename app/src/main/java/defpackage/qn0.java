@@ -1,41 +1,32 @@
 package defpackage;
 
-import android.os.Bundle;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class qn0 extends ml1 {
-    public qn0() {
-        super(false);
+abstract class qn0 {
+    static final Class a = c();
+
+    public static rn0 a() {
+        rn0 b = b("getEmptyRegistry");
+        return b != null ? b : rn0.c;
     }
 
-    @Override // defpackage.ml1
-    public String b() {
-        return "float";
+    private static final rn0 b(String str) {
+        Class cls = a;
+        if (cls == null) {
+            return null;
+        }
+        try {
+            return (rn0) cls.getDeclaredMethod(str, null).invoke(null, null);
+        } catch (Exception unused) {
+            return null;
+        }
     }
 
-    @Override // defpackage.ml1
-    public /* bridge */ /* synthetic */ void h(Bundle bundle, String str, Object obj) {
-        m(bundle, str, ((Number) obj).floatValue());
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: k, reason: merged with bridge method [inline-methods] */
-    public Float a(Bundle bundle, String str) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        return Float.valueOf(l82.h(l82.a(bundle), str));
-    }
-
-    @Override // defpackage.ml1
-    public Float l(String str) {
-        v11.e(str, "value");
-        return Float.valueOf(Float.parseFloat(str));
-    }
-
-    public void m(Bundle bundle, String str, float f) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        w82.e(w82.a(bundle), str, f);
+    static Class c() {
+        try {
+            return Class.forName("androidx.datastore.preferences.protobuf.ExtensionRegistry");
+        } catch (ClassNotFoundException unused) {
+            return null;
+        }
     }
 }

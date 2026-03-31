@@ -6,12 +6,12 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
-import defpackage.o12;
-import defpackage.w12;
+import defpackage.gb2;
+import defpackage.ya2;
 import java.util.Calendar;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class g extends BaseAdapter {
     private static final int p;
@@ -59,11 +59,11 @@ class g extends BaseAdapter {
     public View getView(int i, View view, ViewGroup viewGroup) {
         TextView textView = (TextView) view;
         if (view == null) {
-            textView = (TextView) LayoutInflater.from(viewGroup.getContext()).inflate(o12.u, viewGroup, false);
+            textView = (TextView) LayoutInflater.from(viewGroup.getContext()).inflate(ya2.w, viewGroup, false);
         }
         this.m.set(7, c(i));
         textView.setText(this.m.getDisplayName(7, p, textView.getResources().getConfiguration().locale));
-        textView.setContentDescription(String.format(viewGroup.getContext().getString(w12.B), this.m.getDisplayName(7, 2, Locale.getDefault())));
+        textView.setContentDescription(String.format(viewGroup.getContext().getString(gb2.C), this.m.getDisplayName(7, 2, Locale.getDefault())));
         return textView;
     }
 

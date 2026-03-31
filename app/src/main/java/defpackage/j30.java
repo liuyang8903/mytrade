@@ -1,32 +1,44 @@
 package defpackage;
 
-import defpackage.b52;
+import net.metaquotes.channels.h;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class j30 {
-    public static final Object a(Object obj, n70 n70Var) {
-        if (!(obj instanceof f30)) {
-            return b52.a(obj);
+public final class j30 {
+    private final Object a;
+    private final h b;
+
+    public j30(Object obj, h hVar) {
+        k61.e(hVar, "response");
+        this.a = obj;
+        this.b = hVar;
+    }
+
+    public final Object a() {
+        return this.a;
+    }
+
+    public final h b() {
+        return this.b;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        b52.a aVar = b52.m;
-        return b52.a(g52.a(((f30) obj).a));
-    }
-
-    public static final Object b(Object obj, wi wiVar) {
-        Throwable b = b52.b(obj);
-        return b == null ? obj : new f30(b, false, 2, null);
-    }
-
-    public static final Object c(Object obj, lr0 lr0Var) {
-        Throwable b = b52.b(obj);
-        return b == null ? lr0Var != null ? new g30(obj, lr0Var) : obj : new f30(b, false, 2, null);
-    }
-
-    public static /* synthetic */ Object d(Object obj, lr0 lr0Var, int i, Object obj2) {
-        if ((i & 1) != 0) {
-            lr0Var = null;
+        if (!(obj instanceof j30)) {
+            return false;
         }
-        return c(obj, lr0Var);
+        j30 j30Var = (j30) obj;
+        return k61.a(this.a, j30Var.a) && k61.a(this.b, j30Var.b);
+    }
+
+    public int hashCode() {
+        Object obj = this.a;
+        return ((obj == null ? 0 : obj.hashCode()) * 31) + this.b.hashCode();
+    }
+
+    public String toString() {
+        return "CommandResponse(command=" + this.a + ", response=" + this.b + ")";
     }
 }

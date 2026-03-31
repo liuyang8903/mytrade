@@ -3,16 +3,15 @@ package com.google.android.material.appbar;
 import android.content.Context;
 import android.graphics.Rect;
 import android.util.AttributeSet;
+import android.view.Gravity;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.iu0;
-import defpackage.ix2;
-import defpackage.sd1;
-import defpackage.z03;
+import defpackage.bf3;
+import defpackage.gj1;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class HeaderScrollingViewBehavior extends ViewOffsetBehavior<View> {
     final Rect p;
@@ -44,13 +43,13 @@ abstract class HeaderScrollingViewBehavior extends ViewOffsetBehavior<View> {
         CoordinatorLayout.e eVar = (CoordinatorLayout.e) view.getLayoutParams();
         Rect rect = this.p;
         rect.set(coordinatorLayout.getPaddingLeft() + ((ViewGroup.MarginLayoutParams) eVar).leftMargin, L.getBottom() + ((ViewGroup.MarginLayoutParams) eVar).topMargin, (coordinatorLayout.getWidth() - coordinatorLayout.getPaddingRight()) - ((ViewGroup.MarginLayoutParams) eVar).rightMargin, ((coordinatorLayout.getHeight() + L.getBottom()) - coordinatorLayout.getPaddingBottom()) - ((ViewGroup.MarginLayoutParams) eVar).bottomMargin);
-        z03 lastWindowInsets = coordinatorLayout.getLastWindowInsets();
-        if (lastWindowInsets != null && ix2.z(coordinatorLayout) && !ix2.z(view)) {
-            rect.left += lastWindowInsets.j();
-            rect.right -= lastWindowInsets.k();
+        bf3 lastWindowInsets = coordinatorLayout.getLastWindowInsets();
+        if (lastWindowInsets != null && coordinatorLayout.getFitsSystemWindows() && !view.getFitsSystemWindows()) {
+            rect.left += lastWindowInsets.k();
+            rect.right -= lastWindowInsets.l();
         }
         Rect rect2 = this.q;
-        iu0.a(R(eVar.c), view.getMeasuredWidth(), view.getMeasuredHeight(), rect, rect2, i);
+        Gravity.apply(R(eVar.c), view.getMeasuredWidth(), view.getMeasuredHeight(), rect, rect2, i);
         int M = M(L);
         view.layout(rect2.left, rect2.top - M, rect2.right, rect2.bottom - M);
         this.r = rect2.top - L.getBottom();
@@ -64,7 +63,7 @@ abstract class HeaderScrollingViewBehavior extends ViewOffsetBehavior<View> {
         }
         float N = N(view);
         int i = this.s;
-        return sd1.b((int) (N * i), 0, i);
+        return gj1.b((int) (N * i), 0, i);
     }
 
     float N(View view) {
@@ -94,7 +93,7 @@ abstract class HeaderScrollingViewBehavior extends ViewOffsetBehavior<View> {
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
     public boolean q(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int i4) {
         View L;
-        z03 lastWindowInsets;
+        bf3 lastWindowInsets;
         int i5 = view.getLayoutParams().height;
         if ((i5 != -1 && i5 != -2) || (L = L(coordinatorLayout.v(view))) == null) {
             return false;
@@ -102,8 +101,8 @@ abstract class HeaderScrollingViewBehavior extends ViewOffsetBehavior<View> {
         int size = View.MeasureSpec.getSize(i3);
         if (size <= 0) {
             size = coordinatorLayout.getHeight();
-        } else if (ix2.z(L) && (lastWindowInsets = coordinatorLayout.getLastWindowInsets()) != null) {
-            size += lastWindowInsets.l() + lastWindowInsets.i();
+        } else if (L.getFitsSystemWindows() && (lastWindowInsets = coordinatorLayout.getLastWindowInsets()) != null) {
+            size += lastWindowInsets.m() + lastWindowInsets.j();
         }
         int P = size + P(L);
         int measuredHeight = L.getMeasuredHeight();

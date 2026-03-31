@@ -13,13 +13,13 @@ import android.view.ViewConfiguration;
 import android.view.ViewParent;
 import android.view.animation.Interpolator;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.dt0;
-import defpackage.ix2;
-import defpackage.n02;
+import defpackage.ab3;
+import defpackage.hx0;
+import defpackage.x92;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class i extends RecyclerView.o implements RecyclerView.q {
     private f A;
@@ -40,7 +40,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
     VelocityTracker t;
     private List u;
     private List v;
-    dt0 z;
+    hx0 z;
     final List a = new ArrayList();
     private final float[] b = new float[2];
     RecyclerView.d0 c = null;
@@ -53,7 +53,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
     int y = -1;
     private final RecyclerView.s B = new b();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -71,11 +71,11 @@ public class i extends RecyclerView.o implements RecyclerView.q {
             }
             i iVar3 = i.this;
             iVar3.r.removeCallbacks(iVar3.s);
-            ix2.i0(i.this.r, this);
+            ab3.b0(i.this.r, this);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements RecyclerView.s {
         b() {
         }
@@ -187,7 +187,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends g {
         final /* synthetic */ int o;
         final /* synthetic */ RecyclerView.d0 p;
@@ -225,7 +225,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements Runnable {
         final /* synthetic */ g m;
         final /* synthetic */ int n;
@@ -254,7 +254,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f extends GestureDetector.SimpleOnGestureListener {
         private boolean m = true;
 
@@ -298,7 +298,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface h {
         void e(View view, View view2, int i, int i2);
     }
@@ -325,7 +325,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
 
     private void H() {
         this.A = new f();
-        this.z = new dt0(this.r.getContext(), this.A);
+        this.z = new hx0(this.r.getContext(), this.A);
     }
 
     private void I() {
@@ -344,7 +344,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
             return 0;
         }
         int k = this.m.k(this.r, d0Var);
-        int d2 = (this.m.d(k, ix2.C(this.r)) & 65280) >> 8;
+        int d2 = (this.m.d(k, ab3.z(this.r)) & 65280) >> 8;
         if (d2 == 0) {
             return 0;
         }
@@ -352,7 +352,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         if (Math.abs(this.h) > Math.abs(this.i)) {
             int n = n(d0Var, d2);
             if (n > 0) {
-                return (i & n) == 0 ? e.e(n, ix2.C(this.r)) : n;
+                return (i & n) == 0 ? e.e(n, ab3.z(this.r)) : n;
             }
             int p = p(d0Var, d2);
             if (p > 0) {
@@ -365,7 +365,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
             }
             int n2 = n(d0Var, d2);
             if (n2 > 0) {
-                return (i & n2) == 0 ? e.e(n2, ix2.C(this.r)) : n2;
+                return (i & n2) == 0 ? e.e(n2, ab3.z(this.r)) : n2;
             }
         }
         return 0;
@@ -567,9 +567,8 @@ public class i extends RecyclerView.o implements RecyclerView.q {
 
     void F(RecyclerView.d0 d0Var, int i) {
         boolean z;
-        boolean z2;
-        float signum;
         float f2;
+        float signum;
         if (d0Var == this.c && i == this.n) {
             return;
         }
@@ -586,16 +585,20 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
         int i3 = (1 << ((i * 8) + 8)) - 1;
         RecyclerView.d0 d0Var2 = this.c;
+        boolean z2 = false;
         if (d0Var2 != null) {
             if (d0Var2.a.getParent() != null) {
                 int J = i2 == 2 ? 0 : J(d0Var2);
                 C();
                 int i4 = 4;
                 if (J == 1 || J == 2) {
-                    signum = Math.signum(this.i) * this.r.getHeight();
                     f2 = 0.0f;
+                    signum = Math.signum(this.i) * this.r.getHeight();
+                } else if (J == 4 || J == 8 || J == 16 || J == 32) {
+                    signum = 0.0f;
+                    f2 = Math.signum(this.h) * this.r.getWidth();
                 } else {
-                    f2 = (J == 4 || J == 8 || J == 16 || J == 32) ? Math.signum(this.h) * this.r.getWidth() : 0.0f;
+                    f2 = 0.0f;
                     signum = 0.0f;
                 }
                 if (i2 == 2) {
@@ -622,7 +625,6 @@ public class i extends RecyclerView.o implements RecyclerView.q {
             this.c = null;
         } else {
             z = false;
-            z2 = false;
         }
         if (d0Var != null) {
             this.o = (this.m.f(this.r, d0Var) & i3) >> (this.n * 8);
@@ -736,8 +738,8 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         this.r = recyclerView;
         if (recyclerView != null) {
             Resources resources = recyclerView.getResources();
-            this.f = resources.getDimension(n02.f);
-            this.g = resources.getDimension(n02.e);
+            this.f = resources.getDimension(x92.f);
+            this.g = resources.getDimension(x92.e);
             G();
         }
     }
@@ -861,13 +863,13 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class e {
         private static final Interpolator b = new a();
         private static final Interpolator c = new b();
         private int a = -1;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Interpolator {
             a() {
             }
@@ -878,7 +880,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class b implements Interpolator {
             b() {
             }
@@ -909,7 +911,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
 
         private int i(RecyclerView recyclerView) {
             if (this.a == -1) {
-                this.a = recyclerView.getResources().getDimensionPixelSize(n02.d);
+                this.a = recyclerView.getResources().getDimensionPixelSize(x92.d);
             }
             return this.a;
         }
@@ -994,7 +996,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
 
         final int f(RecyclerView recyclerView, RecyclerView.d0 d0Var) {
-            return d(k(recyclerView, d0Var), ix2.C(recyclerView));
+            return d(k(recyclerView, d0Var), ab3.z(recyclerView));
         }
 
         public long g(RecyclerView recyclerView, int i, float f, float f2) {
@@ -1121,7 +1123,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class g implements Animator.AnimatorListener {
         final float a;
         final float b;
@@ -1138,7 +1140,7 @@ public class i extends RecyclerView.o implements RecyclerView.q {
         boolean m = false;
         private float n;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements ValueAnimator.AnimatorUpdateListener {
             a() {
             }

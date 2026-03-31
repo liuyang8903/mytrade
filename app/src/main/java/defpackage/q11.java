@@ -1,49 +1,43 @@
 package defpackage;
 
 import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class q11 extends ml1 {
-    public q11() {
-        super(false);
-    }
+public interface q11 extends IInterface {
 
-    @Override // defpackage.ml1
-    public String b() {
-        return "integer";
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a extends rl3 implements q11 {
 
-    @Override // defpackage.ml1
-    public /* bridge */ /* synthetic */ void h(Bundle bundle, String str, Object obj) {
-        m(bundle, str, ((Number) obj).intValue());
-    }
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        /* renamed from: q11$a$a, reason: collision with other inner class name */
+        public static class C0166a extends ql3 implements q11 {
+            C0166a(IBinder iBinder) {
+                super(iBinder);
+            }
 
-    @Override // defpackage.ml1
-    /* renamed from: k, reason: merged with bridge method [inline-methods] */
-    public Integer a(Bundle bundle, String str) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        return Integer.valueOf(l82.j(l82.a(bundle), str));
-    }
-
-    @Override // defpackage.ml1
-    public Integer l(String str) {
-        int parseInt;
-        v11.e(str, "value");
-        if (yi2.B(str, "0x", false, 2, null)) {
-            String substring = str.substring(2);
-            v11.d(substring, "substring(...)");
-            parseInt = Integer.parseInt(substring, xk.a(16));
-        } else {
-            parseInt = Integer.parseInt(str);
+            @Override // defpackage.q11
+            public final Bundle B(Bundle bundle) {
+                Parcel e = e();
+                sl3.b(e, bundle);
+                Parcel g = g(e);
+                Bundle bundle2 = (Bundle) sl3.a(g, Bundle.CREATOR);
+                g.recycle();
+                return bundle2;
+            }
         }
-        return Integer.valueOf(parseInt);
+
+        public static q11 e(IBinder iBinder) {
+            if (iBinder == null) {
+                return null;
+            }
+            IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.finsky.externalreferrer.IGetInstallReferrerService");
+            return queryLocalInterface instanceof q11 ? (q11) queryLocalInterface : new C0166a(iBinder);
+        }
     }
 
-    public void m(Bundle bundle, String str, int i) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        w82.g(w82.a(bundle), str, i);
-    }
+    Bundle B(Bundle bundle);
 }

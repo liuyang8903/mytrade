@@ -6,11 +6,11 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.ResolveInfo;
 import android.util.Log;
-import defpackage.km0;
-import defpackage.lu1;
+import defpackage.q22;
+import defpackage.vp0;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class o {
     private final Context a;
@@ -23,12 +23,12 @@ class o {
         this.a = context;
     }
 
-    static String c(km0 km0Var) {
-        String d = km0Var.m().d();
+    static String c(vp0 vp0Var) {
+        String d = vp0Var.m().d();
         if (d != null) {
             return d;
         }
-        String c = km0Var.m().c();
+        String c = vp0Var.m().c();
         if (!c.startsWith("1:")) {
             return c;
         }
@@ -104,7 +104,7 @@ class o {
             Log.e("FirebaseMessaging", "Google Play services missing or without correct permission.");
             return 0;
         }
-        if (!lu1.e()) {
+        if (!q22.e()) {
             Intent intent = new Intent("com.google.android.c2dm.intent.REGISTER");
             intent.setPackage("com.google.android.gms");
             List<ResolveInfo> queryIntentServices = packageManager.queryIntentServices(intent, 0);
@@ -121,7 +121,7 @@ class o {
             return 2;
         }
         Log.w("FirebaseMessaging", "Failed to resolve IID implementation package, falling back");
-        if (lu1.e()) {
+        if (q22.e()) {
             this.e = 2;
         } else {
             this.e = 1;

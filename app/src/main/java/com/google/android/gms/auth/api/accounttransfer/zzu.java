@@ -4,12 +4,12 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.server.response.FastJsonResponse;
 import com.google.android.gms.internal.auth.zzbz;
-import defpackage.z72;
+import defpackage.pi2;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zzu extends zzbz {
     public static final Parcelable.Creator<zzu> CREATOR = new c();
@@ -24,9 +24,9 @@ public final class zzu extends zzbz {
     static {
         HashMap hashMap = new HashMap();
         s = hashMap;
-        hashMap.put("authenticatorInfo", FastJsonResponse.Field.d0("authenticatorInfo", 2, zzw.class));
-        hashMap.put("signature", FastJsonResponse.Field.i0("signature", 3));
-        hashMap.put("package", FastJsonResponse.Field.i0("package", 4));
+        hashMap.put("authenticatorInfo", FastJsonResponse.Field.n0("authenticatorInfo", 2, zzw.class));
+        hashMap.put("signature", FastJsonResponse.Field.q0("signature", 3));
+        hashMap.put("package", FastJsonResponse.Field.q0("package", 4));
     }
 
     zzu(Set set, int i, zzw zzwVar, String str, String str2, String str3) {
@@ -45,46 +45,46 @@ public final class zzu extends zzbz {
 
     @Override // com.google.android.gms.common.server.response.FastJsonResponse
     protected final Object b(FastJsonResponse.Field field) {
-        int k0 = field.k0();
-        if (k0 == 1) {
+        int s0 = field.s0();
+        if (s0 == 1) {
             return Integer.valueOf(this.n);
         }
-        if (k0 == 2) {
+        if (s0 == 2) {
             return this.o;
         }
-        if (k0 == 3) {
+        if (s0 == 3) {
             return this.p;
         }
-        if (k0 == 4) {
+        if (s0 == 4) {
             return this.q;
         }
-        throw new IllegalStateException("Unknown SafeParcelable id=" + field.k0());
+        throw new IllegalStateException("Unknown SafeParcelable id=" + field.s0());
     }
 
     @Override // com.google.android.gms.common.server.response.FastJsonResponse
-    protected final boolean e(FastJsonResponse.Field field) {
-        return this.m.contains(Integer.valueOf(field.k0()));
+    protected final boolean d(FastJsonResponse.Field field) {
+        return this.m.contains(Integer.valueOf(field.s0()));
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
+        int a = pi2.a(parcel);
         Set set = this.m;
         if (set.contains(1)) {
-            z72.l(parcel, 1, this.n);
+            pi2.l(parcel, 1, this.n);
         }
         if (set.contains(2)) {
-            z72.r(parcel, 2, this.o, i, true);
+            pi2.r(parcel, 2, this.o, i, true);
         }
         if (set.contains(3)) {
-            z72.t(parcel, 3, this.p, true);
+            pi2.t(parcel, 3, this.p, true);
         }
         if (set.contains(4)) {
-            z72.t(parcel, 4, this.q, true);
+            pi2.t(parcel, 4, this.q, true);
         }
         if (set.contains(5)) {
-            z72.t(parcel, 5, this.r, true);
+            pi2.t(parcel, 5, this.r, true);
         }
-        z72.b(parcel, a);
+        pi2.b(parcel, a);
     }
 }

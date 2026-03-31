@@ -1,230 +1,335 @@
 package defpackage;
 
-import defpackage.pg2;
+import android.util.Log;
+import com.google.firebase.components.ComponentRegistrar;
+import defpackage.h50;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+import java.util.concurrent.Executor;
+import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class h50 {
-    public final o50 b;
-    public final b c;
-    public h50 d;
-    pg2 g;
-    private HashSet a = null;
-    public int e = 0;
-    int f = -1;
+public class h50 implements r40, y40 {
+    private static final z72 i = new z72() { // from class: d50
+        @Override // defpackage.z72
+        public final Object get() {
+            return Collections.EMPTY_SET;
+        }
+    };
+    private final Map a;
+    private final Map b;
+    private final Map c;
+    private final List d;
+    private Set e;
+    private final vl0 f;
+    private final AtomicReference g;
+    private final c50 h;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static /* synthetic */ class a {
-        static final /* synthetic */ int[] a;
+    public static /* synthetic */ Object h(h50 h50Var, l40 l40Var) {
+        h50Var.getClass();
+        return l40Var.h().a(new te2(l40Var, h50Var));
+    }
 
-        static {
-            int[] iArr = new int[b.values().length];
-            a = iArr;
-            try {
-                iArr[b.CENTER.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
+    public static b k(Executor executor) {
+        return new b(executor);
+    }
+
+    private void l(List list) {
+        int i2;
+        ArrayList arrayList = new ArrayList();
+        synchronized (this) {
+            Iterator it = this.d.iterator();
+            while (it.hasNext()) {
+                try {
+                    ComponentRegistrar componentRegistrar = (ComponentRegistrar) ((z72) it.next()).get();
+                    if (componentRegistrar != null) {
+                        list.addAll(this.h.a(componentRegistrar));
+                        it.remove();
+                    }
+                } catch (q61 e) {
+                    it.remove();
+                    Log.w("ComponentDiscovery", "Invalid component registrar.", e);
+                }
             }
-            try {
-                a[b.LEFT.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
+            Iterator it2 = list.iterator();
+            while (true) {
+                i2 = 0;
+                if (!it2.hasNext()) {
+                    break;
+                }
+                Object[] array = ((l40) it2.next()).j().toArray();
+                int length = array.length;
+                while (true) {
+                    if (i2 < length) {
+                        Object obj = array[i2];
+                        if (obj.toString().contains("kotlinx.coroutines.CoroutineDispatcher")) {
+                            if (this.e.contains(obj.toString())) {
+                                it2.remove();
+                                break;
+                            }
+                            this.e.add(obj.toString());
+                        }
+                        i2++;
+                    }
+                }
             }
-            try {
-                a[b.RIGHT.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
+            if (this.a.isEmpty()) {
+                db0.a(list);
+            } else {
+                ArrayList arrayList2 = new ArrayList(this.a.keySet());
+                arrayList2.addAll(list);
+                db0.a(arrayList2);
             }
-            try {
-                a[b.TOP.ordinal()] = 4;
-            } catch (NoSuchFieldError unused4) {
+            Iterator it3 = list.iterator();
+            while (it3.hasNext()) {
+                final l40 l40Var = (l40) it3.next();
+                this.a.put(l40Var, new sa1(new z72() { // from class: e50
+                    @Override // defpackage.z72
+                    public final Object get() {
+                        return h50.h(h50.this, l40Var);
+                    }
+                }));
             }
-            try {
-                a[b.BOTTOM.ordinal()] = 5;
-            } catch (NoSuchFieldError unused5) {
-            }
-            try {
-                a[b.BASELINE.ordinal()] = 6;
-            } catch (NoSuchFieldError unused6) {
-            }
-            try {
-                a[b.CENTER_X.ordinal()] = 7;
-            } catch (NoSuchFieldError unused7) {
-            }
-            try {
-                a[b.CENTER_Y.ordinal()] = 8;
-            } catch (NoSuchFieldError unused8) {
-            }
-            try {
-                a[b.NONE.ordinal()] = 9;
-            } catch (NoSuchFieldError unused9) {
+            arrayList.addAll(r(list));
+            arrayList.addAll(s());
+            q();
+        }
+        int size = arrayList.size();
+        while (i2 < size) {
+            Object obj2 = arrayList.get(i2);
+            i2++;
+            ((Runnable) obj2).run();
+        }
+        p();
+    }
+
+    private void m(Map map, boolean z) {
+        for (Map.Entry entry : map.entrySet()) {
+            l40 l40Var = (l40) entry.getKey();
+            z72 z72Var = (z72) entry.getValue();
+            if (l40Var.n() || (l40Var.o() && z)) {
+                z72Var.get();
             }
         }
+        this.f.d();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum b {
-        NONE,
-        LEFT,
-        TOP,
-        RIGHT,
-        BOTTOM,
-        BASELINE,
-        CENTER,
-        CENTER_X,
-        CENTER_Y
-    }
-
-    public h50(o50 o50Var, b bVar) {
-        this.b = o50Var;
-        this.c = bVar;
-    }
-
-    public boolean a(h50 h50Var, int i) {
-        return b(h50Var, i, -1, false);
-    }
-
-    public boolean b(h50 h50Var, int i, int i2, boolean z) {
-        if (h50Var == null) {
-            l();
-            return true;
-        }
-        if (!z && !k(h50Var)) {
-            return false;
-        }
-        this.d = h50Var;
-        if (h50Var.a == null) {
-            h50Var.a = new HashSet();
-        }
-        this.d.a.add(this);
-        if (i > 0) {
-            this.e = i;
-        } else {
-            this.e = 0;
-        }
-        this.f = i2;
-        return true;
-    }
-
-    public int c() {
-        h50 h50Var;
-        if (this.b.P() == 8) {
-            return 0;
-        }
-        return (this.f <= -1 || (h50Var = this.d) == null || h50Var.b.P() != 8) ? this.e : this.f;
-    }
-
-    public final h50 d() {
-        switch (a.a[this.c.ordinal()]) {
-            case 1:
-            case 6:
-            case 7:
-            case 8:
-            case 9:
-                return null;
-            case 2:
-                return this.b.F;
-            case 3:
-                return this.b.D;
-            case 4:
-                return this.b.G;
-            case 5:
-                return this.b.E;
-            default:
-                throw new AssertionError(this.c.name());
-        }
-    }
-
-    public o50 e() {
-        return this.b;
-    }
-
-    public pg2 f() {
-        return this.g;
-    }
-
-    public h50 g() {
-        return this.d;
-    }
-
-    public b h() {
-        return this.c;
-    }
-
-    public boolean i() {
-        HashSet hashSet = this.a;
-        if (hashSet == null) {
-            return false;
-        }
-        Iterator it = hashSet.iterator();
+    private static List o(Iterable iterable) {
+        ArrayList arrayList = new ArrayList();
+        Iterator it = iterable.iterator();
         while (it.hasNext()) {
-            if (((h50) it.next()).d().j()) {
-                return true;
+            arrayList.add(it.next());
+        }
+        return arrayList;
+    }
+
+    private void p() {
+        Boolean bool = (Boolean) this.g.get();
+        if (bool != null) {
+            m(this.a, bool.booleanValue());
+        }
+    }
+
+    private void q() {
+        for (l40 l40Var : this.a.keySet()) {
+            for (ie0 ie0Var : l40Var.g()) {
+                if (ie0Var.f() && !this.c.containsKey(ie0Var.b())) {
+                    this.c.put(ie0Var.b(), ya1.b(Collections.EMPTY_SET));
+                } else if (this.b.containsKey(ie0Var.b())) {
+                    continue;
+                } else {
+                    if (ie0Var.e()) {
+                        throw new gm1(String.format("Unsatisfied dependency for component %s: %s", l40Var, ie0Var.b()));
+                    }
+                    if (!ie0Var.f()) {
+                        this.b.put(ie0Var.b(), zz1.c());
+                    }
+                }
             }
         }
-        return false;
     }
 
-    public boolean j() {
-        return this.d != null;
+    private List r(List list) {
+        ArrayList arrayList = new ArrayList();
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            l40 l40Var = (l40) it.next();
+            if (l40Var.p()) {
+                final z72 z72Var = (z72) this.a.get(l40Var);
+                for (c92 c92Var : l40Var.j()) {
+                    if (this.b.containsKey(c92Var)) {
+                        final zz1 zz1Var = (zz1) ((z72) this.b.get(c92Var));
+                        arrayList.add(new Runnable() { // from class: f50
+                            @Override // java.lang.Runnable
+                            public final void run() {
+                                zz1.this.d(z72Var);
+                            }
+                        });
+                    } else {
+                        this.b.put(c92Var, z72Var);
+                    }
+                }
+            }
+        }
+        return arrayList;
     }
 
-    public boolean k(h50 h50Var) {
-        if (h50Var == null) {
-            return false;
+    private List s() {
+        ArrayList arrayList = new ArrayList();
+        HashMap hashMap = new HashMap();
+        for (Map.Entry entry : this.a.entrySet()) {
+            l40 l40Var = (l40) entry.getKey();
+            if (!l40Var.p()) {
+                z72 z72Var = (z72) entry.getValue();
+                for (c92 c92Var : l40Var.j()) {
+                    if (!hashMap.containsKey(c92Var)) {
+                        hashMap.put(c92Var, new HashSet());
+                    }
+                    ((Set) hashMap.get(c92Var)).add(z72Var);
+                }
+            }
         }
-        b h = h50Var.h();
-        b bVar = this.c;
-        if (h == bVar) {
-            return bVar != b.BASELINE || (h50Var.e().T() && e().T());
+        for (Map.Entry entry2 : hashMap.entrySet()) {
+            if (this.c.containsKey(entry2.getKey())) {
+                final ya1 ya1Var = (ya1) this.c.get(entry2.getKey());
+                for (final z72 z72Var2 : (Set) entry2.getValue()) {
+                    arrayList.add(new Runnable() { // from class: g50
+                        @Override // java.lang.Runnable
+                        public final void run() {
+                            ya1.this.a(z72Var2);
+                        }
+                    });
+                }
+            } else {
+                this.c.put((c92) entry2.getKey(), ya1.b((Collection) entry2.getValue()));
+            }
         }
-        switch (a.a[bVar.ordinal()]) {
-            case 1:
-                return (h == b.BASELINE || h == b.CENTER_X || h == b.CENTER_Y) ? false : true;
-            case 2:
-            case 3:
-                boolean z = h == b.LEFT || h == b.RIGHT;
-                return h50Var.e() instanceof mu0 ? z || h == b.CENTER_X : z;
-            case 4:
-            case 5:
-                boolean z2 = h == b.TOP || h == b.BOTTOM;
-                return h50Var.e() instanceof mu0 ? z2 || h == b.CENTER_Y : z2;
-            case 6:
-            case 7:
-            case 8:
-            case 9:
-                return false;
-            default:
-                throw new AssertionError(this.c.name());
+        return arrayList;
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ Object a(Class cls) {
+        return q40.b(this, cls);
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ Set b(c92 c92Var) {
+        return q40.d(this, c92Var);
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ z72 c(Class cls) {
+        return q40.c(this, cls);
+    }
+
+    @Override // defpackage.r40
+    public synchronized z72 d(c92 c92Var) {
+        ya1 ya1Var = (ya1) this.c.get(c92Var);
+        if (ya1Var != null) {
+            return ya1Var;
+        }
+        return i;
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ Set e(Class cls) {
+        return q40.e(this, cls);
+    }
+
+    @Override // defpackage.r40
+    public synchronized z72 f(c92 c92Var) {
+        y42.c(c92Var, "Null interface requested.");
+        return (z72) this.b.get(c92Var);
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ Object g(c92 c92Var) {
+        return q40.a(this, c92Var);
+    }
+
+    public void n(boolean z) {
+        HashMap hashMap;
+        if (y8.a(this.g, null, Boolean.valueOf(z))) {
+            synchronized (this) {
+                hashMap = new HashMap(this.a);
+            }
+            m(hashMap, z);
         }
     }
 
-    public void l() {
-        HashSet hashSet;
-        h50 h50Var = this.d;
-        if (h50Var != null && (hashSet = h50Var.a) != null) {
-            hashSet.remove(this);
+    private h50(Executor executor, Iterable iterable, Collection collection, c50 c50Var) {
+        this.a = new HashMap();
+        this.b = new HashMap();
+        this.c = new HashMap();
+        this.e = new HashSet();
+        this.g = new AtomicReference();
+        vl0 vl0Var = new vl0(executor);
+        this.f = vl0Var;
+        this.h = c50Var;
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(l40.q(vl0Var, vl0.class, qv2.class, g82.class));
+        arrayList.add(l40.q(this, y40.class, new Class[0]));
+        Iterator it = collection.iterator();
+        while (it.hasNext()) {
+            l40 l40Var = (l40) it.next();
+            if (l40Var != null) {
+                arrayList.add(l40Var);
+            }
         }
-        this.d = null;
-        this.e = 0;
-        this.f = -1;
+        this.d = o(iterable);
+        l(arrayList);
     }
 
-    public void m(ai aiVar) {
-        pg2 pg2Var = this.g;
-        if (pg2Var == null) {
-            this.g = new pg2(pg2.a.UNRESTRICTED, null);
-        } else {
-            pg2Var.d();
-        }
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b {
+        private final Executor a;
+        private final List b = new ArrayList();
+        private final List c = new ArrayList();
+        private c50 d = c50.a;
 
-    public void n(int i) {
-        if (j()) {
-            this.f = i;
+        b(Executor executor) {
+            this.a = executor;
         }
-    }
 
-    public String toString() {
-        return this.b.s() + ":" + this.c.toString();
+        public b b(l40 l40Var) {
+            this.c.add(l40Var);
+            return this;
+        }
+
+        public b c(final ComponentRegistrar componentRegistrar) {
+            this.b.add(new z72() { // from class: i50
+                @Override // defpackage.z72
+                public final Object get() {
+                    return h50.b.a(ComponentRegistrar.this);
+                }
+            });
+            return this;
+        }
+
+        public b d(Collection collection) {
+            this.b.addAll(collection);
+            return this;
+        }
+
+        public h50 e() {
+            return new h50(this.a, this.b, this.c, this.d);
+        }
+
+        public b f(c50 c50Var) {
+            this.d = c50Var;
+            return this;
+        }
+
+        public static /* synthetic */ ComponentRegistrar a(ComponentRegistrar componentRegistrar) {
+            return componentRegistrar;
+        }
     }
 }

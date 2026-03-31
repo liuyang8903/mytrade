@@ -1,31 +1,46 @@
 package defpackage;
 
-import java.util.List;
+import defpackage.d10;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class oa extends iv0 {
-    private final String a;
-    private final List b;
+final class oa extends d10 {
+    private final d10.b a;
+    private final q4 b;
 
-    oa(String str, List list) {
-        if (str == null) {
-            throw new NullPointerException("Null userAgent");
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends d10.a {
+        private d10.b a;
+        private q4 b;
+
+        b() {
         }
-        this.a = str;
-        if (list == null) {
-            throw new NullPointerException("Null usedDates");
+
+        @Override // d10.a
+        public d10 a() {
+            return new oa(this.a, this.b);
         }
-        this.b = list;
+
+        @Override // d10.a
+        public d10.a b(q4 q4Var) {
+            this.b = q4Var;
+            return this;
+        }
+
+        @Override // d10.a
+        public d10.a c(d10.b bVar) {
+            this.a = bVar;
+            return this;
+        }
     }
 
-    @Override // defpackage.iv0
-    public List b() {
+    @Override // defpackage.d10
+    public q4 b() {
         return this.b;
     }
 
-    @Override // defpackage.iv0
-    public String c() {
+    @Override // defpackage.d10
+    public d10.b c() {
         return this.a;
     }
 
@@ -33,20 +48,32 @@ final class oa extends iv0 {
         if (obj == this) {
             return true;
         }
-        if (obj instanceof iv0) {
-            iv0 iv0Var = (iv0) obj;
-            if (this.a.equals(iv0Var.c()) && this.b.equals(iv0Var.b())) {
-                return true;
+        if (obj instanceof d10) {
+            d10 d10Var = (d10) obj;
+            d10.b bVar = this.a;
+            if (bVar != null ? bVar.equals(d10Var.c()) : d10Var.c() == null) {
+                q4 q4Var = this.b;
+                if (q4Var != null ? q4Var.equals(d10Var.b()) : d10Var.b() == null) {
+                    return true;
+                }
             }
         }
         return false;
     }
 
     public int hashCode() {
-        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
+        d10.b bVar = this.a;
+        int hashCode = ((bVar == null ? 0 : bVar.hashCode()) ^ 1000003) * 1000003;
+        q4 q4Var = this.b;
+        return hashCode ^ (q4Var != null ? q4Var.hashCode() : 0);
     }
 
     public String toString() {
-        return "HeartBeatResult{userAgent=" + this.a + ", usedDates=" + this.b + "}";
+        return "ClientInfo{clientType=" + this.a + ", androidClientInfo=" + this.b + "}";
+    }
+
+    private oa(d10.b bVar, q4 q4Var) {
+        this.a = bVar;
+        this.b = q4Var;
     }
 }

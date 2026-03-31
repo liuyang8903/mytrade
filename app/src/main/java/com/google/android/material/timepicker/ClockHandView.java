@@ -14,20 +14,19 @@ import android.util.Pair;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewConfiguration;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.o02;
-import defpackage.p5;
-import defpackage.qg1;
-import defpackage.rd1;
+import defpackage.fj1;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
+import defpackage.tb2;
+import defpackage.vc3;
+import defpackage.y92;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class ClockHandView extends View {
     private final int A;
@@ -51,7 +50,7 @@ class ClockHandView extends View {
     private final Paint y;
     private final RectF z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -62,22 +61,22 @@ class ClockHandView extends View {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
         void a(float f, boolean z);
     }
 
     public ClockHandView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.P);
+        this(context, attributeSet, m92.M);
     }
 
     public static /* synthetic */ void a(ClockHandView clockHandView, ValueAnimator valueAnimator) {
         clockHandView.getClass();
-        clockHandView.o(((Float) valueAnimator.getAnimatedValue()).floatValue(), true);
+        clockHandView.p(((Float) valueAnimator.getAnimatedValue()).floatValue(), true);
     }
 
     private void c(float f, float f2) {
-        this.F = rd1.a((float) (getWidth() / 2), (float) (getHeight() / 2), f, f2) > ((float) h(2)) + az2.g(getContext(), 12) ? 1 : 2;
+        this.F = fj1.b((float) (getWidth() / 2), (float) (getHeight() / 2), f, f2) > ((float) h(2)) + vc3.g(getContext(), 12) ? 1 : 2;
     }
 
     private void d(Canvas canvas) {
@@ -133,11 +132,21 @@ class ClockHandView extends View {
         if (z3 && this.p) {
             z4 = true;
         }
-        n(f3, z4);
+        o(f3, z4);
         return true;
     }
 
-    private void o(float f, boolean z) {
+    private void l() {
+        this.o.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: com.google.android.material.timepicker.a
+            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                ClockHandView.a(ClockHandView.this, valueAnimator);
+            }
+        });
+        this.o.addListener(new a());
+    }
+
+    private void p(float f, boolean z) {
         float f2 = f % 360.0f;
         this.B = f2;
         this.D = Math.toRadians(f2 - 90.0f);
@@ -172,35 +181,25 @@ class ClockHandView extends View {
         return this.w;
     }
 
-    public void l(int i) {
+    public void m(int i) {
         this.E = i;
         invalidate();
     }
 
-    public void m(float f) {
-        n(f, false);
+    public void n(float f) {
+        o(f, false);
     }
 
-    public void n(float f, boolean z) {
-        ValueAnimator valueAnimator = this.o;
-        if (valueAnimator != null) {
-            valueAnimator.cancel();
-        }
+    public void o(float f, boolean z) {
+        this.o.cancel();
         if (!z) {
-            o(f, false);
+            p(f, false);
             return;
         }
         Pair j = j(f);
         this.o.setFloatValues(((Float) j.first).floatValue(), ((Float) j.second).floatValue());
         this.o.setDuration(this.m);
         this.o.setInterpolator(this.n);
-        this.o.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: com.google.android.material.timepicker.a
-            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-            public final void onAnimationUpdate(ValueAnimator valueAnimator2) {
-                ClockHandView.a(ClockHandView.this, valueAnimator2);
-            }
-        });
-        this.o.addListener(new a());
         this.o.start();
     }
 
@@ -216,7 +215,7 @@ class ClockHandView extends View {
         if (this.o.isRunning()) {
             return;
         }
-        m(g());
+        n(g());
     }
 
     @Override // android.view.View
@@ -232,32 +231,30 @@ class ClockHandView extends View {
             this.r = y;
             this.s = true;
             this.C = false;
-            z = false;
-            z2 = true;
-        } else {
-            if (actionMasked == 1 || actionMasked == 2) {
-                int i = (int) (x - this.q);
-                int i2 = (int) (y - this.r);
-                this.s = (i * i) + (i2 * i2) > this.t;
-                z = this.C;
-                boolean z4 = actionMasked == 1;
-                if (this.u) {
-                    c(x, y);
-                }
-                z3 = z4;
-                z2 = false;
-                this.C |= k(x, y, z, z2, z3);
-                return true;
-            }
-            z = false;
+            z = true;
             z2 = false;
+            z3 = false;
+        } else if (actionMasked == 1 || actionMasked == 2) {
+            int i = (int) (x - this.q);
+            int i2 = (int) (y - this.r);
+            this.s = (i * i) + (i2 * i2) > this.t;
+            z2 = this.C;
+            boolean z4 = actionMasked == 1;
+            if (this.u) {
+                c(x, y);
+            }
+            z3 = z4;
+            z = false;
+        } else {
+            z2 = false;
+            z = false;
+            z3 = false;
         }
-        z3 = false;
-        this.C |= k(x, y, z, z2, z3);
+        this.C |= k(x, y, z2, z, z3);
         return true;
     }
 
-    void p(boolean z) {
+    void q(boolean z) {
         if (this.u && !z) {
             this.F = 1;
         }
@@ -273,19 +270,20 @@ class ClockHandView extends View {
         this.y = paint;
         this.z = new RectF();
         this.F = 1;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j22.x2, i, b22.R);
-        this.m = qg1.f(context, c02.V, 200);
-        this.n = qg1.g(context, c02.f0, p5.b);
-        this.E = obtainStyledAttributes.getDimensionPixelSize(j22.z2, 0);
-        this.w = obtainStyledAttributes.getDimensionPixelSize(j22.A2, 0);
-        this.A = getResources().getDimensionPixelSize(o02.R);
-        this.x = r7.getDimensionPixelSize(o02.P);
-        int color = obtainStyledAttributes.getColor(j22.y2, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tb2.k2, i, lb2.U);
+        this.m = rm1.f(context, m92.V, 200);
+        this.n = rm1.g(context, m92.f0, q5.b);
+        this.E = obtainStyledAttributes.getDimensionPixelSize(tb2.m2, 0);
+        this.w = obtainStyledAttributes.getDimensionPixelSize(tb2.n2, 0);
+        this.A = getResources().getDimensionPixelSize(y92.Z);
+        this.x = r7.getDimensionPixelSize(y92.X);
+        int color = obtainStyledAttributes.getColor(tb2.l2, 0);
         paint.setAntiAlias(true);
         paint.setColor(color);
-        m(0.0f);
+        n(0.0f);
         this.t = ViewConfiguration.get(context).getScaledTouchSlop();
-        ix2.A0(this, 2);
+        setImportantForAccessibility(2);
         obtainStyledAttributes.recycle();
+        l();
     }
 }

@@ -3,36 +3,40 @@ package com.google.android.material.progressindicator;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
-import defpackage.c02;
-import defpackage.j22;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.xo2;
+import defpackage.m92;
+import defpackage.tb2;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.z03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class CircularProgressIndicatorSpec extends b {
-    public int h;
-    public int i;
-    public int j;
+    public int o;
+    public int p;
+    public int q;
+    public int r;
+    public boolean s;
 
     public CircularProgressIndicatorSpec(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.m);
+        this(context, attributeSet, m92.j);
     }
 
     public CircularProgressIndicatorSpec(Context context, AttributeSet attributeSet, int i) {
-        this(context, attributeSet, i, CircularProgressIndicator.B);
+        this(context, attributeSet, i, CircularProgressIndicator.C);
     }
 
     public CircularProgressIndicatorSpec(Context context, AttributeSet attributeSet, int i, int i2) {
         super(context, attributeSet, i, i2);
-        int dimensionPixelSize = context.getResources().getDimensionPixelSize(o02.K0);
-        int dimensionPixelSize2 = context.getResources().getDimensionPixelSize(o02.J0);
-        TypedArray i3 = xo2.i(context, attributeSet, j22.q2, i, i2, new int[0]);
-        this.h = Math.max(md1.d(context, i3, j22.t2, dimensionPixelSize), this.a * 2);
-        this.i = md1.d(context, i3, j22.s2, dimensionPixelSize2);
-        this.j = i3.getInt(j22.r2, 0);
+        int dimensionPixelSize = context.getResources().getDimensionPixelSize(y92.S0);
+        int dimensionPixelSize2 = context.getResources().getDimensionPixelSize(y92.R0);
+        TypedArray i3 = z03.i(context, attributeSet, tb2.b2, i, i2, new int[0]);
+        this.o = i3.getInt(tb2.c2, 0);
+        this.p = Math.max(xi1.d(context, i3, tb2.g2, dimensionPixelSize), this.a * 2);
+        this.q = xi1.d(context, i3, tb2.f2, dimensionPixelSize2);
+        this.r = i3.getInt(tb2.e2, 0);
+        this.s = i3.getBoolean(tb2.d2, true);
         i3.recycle();
-        e();
+        h();
     }
 }

@@ -5,12 +5,10 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.jc1;
+import defpackage.la2;
+import defpackage.tb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class FlowLayout extends ViewGroup {
     private int m;
@@ -27,14 +25,14 @@ public class FlowLayout extends ViewGroup {
     }
 
     private void d(Context context, AttributeSet attributeSet) {
-        TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, j22.Q3, 0, 0);
-        this.m = obtainStyledAttributes.getDimensionPixelSize(j22.S3, 0);
-        this.n = obtainStyledAttributes.getDimensionPixelSize(j22.R3, 0);
+        TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, tb2.L3, 0, 0);
+        this.m = obtainStyledAttributes.getDimensionPixelSize(tb2.N3, 0);
+        this.n = obtainStyledAttributes.getDimensionPixelSize(tb2.M3, 0);
         obtainStyledAttributes.recycle();
     }
 
     public int b(View view) {
-        Object tag = view.getTag(b12.h0);
+        Object tag = view.getTag(la2.m0);
         if (tag instanceof Integer) {
             return ((Integer) tag).intValue();
         }
@@ -61,50 +59,57 @@ public class FlowLayout extends ViewGroup {
     protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
         int i5;
         int i6;
+        boolean z2;
         if (getChildCount() == 0) {
             this.p = 0;
             return;
         }
+        boolean z3 = true;
         this.p = 1;
-        boolean z2 = ix2.C(this) == 1;
-        int paddingRight = z2 ? getPaddingRight() : getPaddingLeft();
-        int paddingLeft = z2 ? getPaddingLeft() : getPaddingRight();
+        boolean z4 = getLayoutDirection() == 1;
+        int paddingRight = z4 ? getPaddingRight() : getPaddingLeft();
+        int paddingLeft = z4 ? getPaddingLeft() : getPaddingRight();
         int paddingTop = getPaddingTop();
-        int i7 = (i3 - i) - paddingLeft;
+        int i7 = 0;
         int i8 = paddingRight;
         int i9 = paddingTop;
-        for (int i10 = 0; i10 < getChildCount(); i10++) {
-            View childAt = getChildAt(i10);
+        while (i7 < getChildCount()) {
+            View childAt = getChildAt(i7);
             if (childAt.getVisibility() == 8) {
-                childAt.setTag(b12.h0, -1);
+                childAt.setTag(la2.m0, -1);
+                z2 = z3;
             } else {
                 ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
                 if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
                     ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                    i6 = jc1.b(marginLayoutParams);
-                    i5 = jc1.a(marginLayoutParams);
+                    i6 = marginLayoutParams.getMarginStart();
+                    i5 = marginLayoutParams.getMarginEnd();
                 } else {
                     i5 = 0;
                     i6 = 0;
                 }
                 int measuredWidth = i8 + i6 + childAt.getMeasuredWidth();
-                if (!this.o && measuredWidth > i7) {
-                    i9 = this.m + paddingTop;
+                int i10 = i3 - i;
+                int i11 = i10 - paddingLeft;
+                z2 = z3;
+                if (!this.o && measuredWidth > i11) {
+                    measuredWidth = paddingRight + i6 + childAt.getMeasuredWidth();
+                    i9 = paddingTop + this.m;
                     this.p++;
                     i8 = paddingRight;
                 }
-                childAt.setTag(b12.h0, Integer.valueOf(this.p - 1));
-                int i11 = i8 + i6;
-                int measuredWidth2 = childAt.getMeasuredWidth() + i11;
+                childAt.setTag(la2.m0, Integer.valueOf(this.p - 1));
                 int measuredHeight = childAt.getMeasuredHeight() + i9;
-                if (z2) {
-                    childAt.layout(i7 - measuredWidth2, i9, (i7 - i8) - i6, measuredHeight);
+                if (z4) {
+                    childAt.layout(i10 - measuredWidth, i9, (i10 - i8) - i6, measuredHeight);
                 } else {
-                    childAt.layout(i11, i9, measuredWidth2, measuredHeight);
+                    childAt.layout(i8 + i6, i9, measuredWidth, measuredHeight);
                 }
                 i8 += i6 + i5 + childAt.getMeasuredWidth() + this.n;
                 paddingTop = measuredHeight;
             }
+            i7++;
+            z3 = z2;
         }
     }
 

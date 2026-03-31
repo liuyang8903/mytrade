@@ -1,69 +1,49 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Build;
-import android.util.AttributeSet;
-import android.widget.EdgeEffect;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class wg0 {
+public final class wg0 implements x72, qa1 {
+    private static final Object c = new Object();
+    private volatile x72 a;
+    private volatile Object b = c;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class a {
-        static void a(EdgeEffect edgeEffect, float f, float f2) {
-            edgeEffect.onPull(f, f2);
-        }
+    private wg0(x72 x72Var) {
+        this.a = x72Var;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class b {
-        public static EdgeEffect a(Context context, AttributeSet attributeSet) {
-            try {
-                return new EdgeEffect(context, attributeSet);
-            } catch (Throwable unused) {
-                return new EdgeEffect(context);
-            }
+    private synchronized Object a() {
+        Object obj;
+        obj = this.b;
+        if (obj == c) {
+            obj = this.a.get();
+            this.b = d(this.b, obj);
+            this.a = null;
         }
-
-        public static float b(EdgeEffect edgeEffect) {
-            try {
-                return edgeEffect.getDistance();
-            } catch (Throwable unused) {
-                return 0.0f;
-            }
-        }
-
-        public static float c(EdgeEffect edgeEffect, float f, float f2) {
-            try {
-                return edgeEffect.onPullDistance(f, f2);
-            } catch (Throwable unused) {
-                edgeEffect.onPull(f, f2);
-                return 0.0f;
-            }
-        }
+        return obj;
     }
 
-    public static EdgeEffect a(Context context, AttributeSet attributeSet) {
-        return Build.VERSION.SDK_INT >= 31 ? b.a(context, attributeSet) : new EdgeEffect(context);
+    public static qa1 b(x72 x72Var) {
+        return x72Var instanceof qa1 ? (qa1) x72Var : new wg0((x72) a52.b(x72Var));
     }
 
-    public static float b(EdgeEffect edgeEffect) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return b.b(edgeEffect);
+    public static x72 c(x72 x72Var) {
+        a52.b(x72Var);
+        return x72Var instanceof wg0 ? x72Var : new wg0(x72Var);
+    }
+
+    private static Object d(Object obj, Object obj2) {
+        if (obj == c) {
+            return obj2;
         }
-        return 0.0f;
-    }
-
-    public static void c(EdgeEffect edgeEffect, float f, float f2) {
-        a.a(edgeEffect, f, f2);
-    }
-
-    public static float d(EdgeEffect edgeEffect, float f, float f2) {
-        if (Build.VERSION.SDK_INT >= 31) {
-            return b.c(edgeEffect, f, f2);
+        if (obj == obj2) {
+            return obj2;
         }
-        c(edgeEffect, f, f2);
-        return f;
+        throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj + " & " + obj2 + ". This is likely due to a circular dependency.");
+    }
+
+    @Override // defpackage.y72
+    public Object get() {
+        Object obj = this.b;
+        return obj == c ? a() : obj;
     }
 }

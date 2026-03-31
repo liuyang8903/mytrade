@@ -1,53 +1,29 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.graphics.Matrix;
+import android.util.Property;
+import android.widget.ImageView;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class n21 extends hu1 {
+public class n21 extends Property {
+    private final Matrix a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        public static final a a = new a();
-        public static final Integer b;
-
-        static {
-            Integer num;
-            Object obj;
-            Integer num2 = null;
-            try {
-                obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);
-            } catch (Throwable unused) {
-            }
-            if (obj instanceof Integer) {
-                num = (Integer) obj;
-                if (num != null && num.intValue() > 0) {
-                    num2 = num;
-                }
-                b = num2;
-            }
-            num = null;
-            if (num != null) {
-                num2 = num;
-            }
-            b = num2;
-        }
-
-        private a() {
-        }
+    public n21() {
+        super(Matrix.class, "imageMatrixProperty");
+        this.a = new Matrix();
     }
 
-    private final boolean c(int i) {
-        Integer num = a.b;
-        return num == null || num.intValue() >= i;
+    @Override // android.util.Property
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public Matrix get(ImageView imageView) {
+        this.a.set(imageView.getImageMatrix());
+        return this.a;
     }
 
-    @Override // defpackage.hu1
-    public void a(Throwable th, Throwable th2) {
-        v11.e(th, "cause");
-        v11.e(th2, "exception");
-        if (c(19)) {
-            th.addSuppressed(th2);
-        } else {
-            super.a(th, th2);
-        }
+    @Override // android.util.Property
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public void set(ImageView imageView, Matrix matrix) {
+        imageView.setImageMatrix(matrix);
     }
 }

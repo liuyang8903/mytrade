@@ -12,11 +12,11 @@ import android.view.animation.Animation;
 import android.view.animation.AnimationSet;
 import android.view.animation.AnimationUtils;
 import android.view.animation.Transformation;
-import defpackage.ar1;
-import defpackage.j12;
-import defpackage.wz1;
+import defpackage.bz1;
+import defpackage.g92;
+import defpackage.ta2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class g {
     private static int a(Fragment fragment, boolean z, boolean z2) {
@@ -29,7 +29,7 @@ abstract class g {
         fragment.W1(0, 0, 0, 0);
         ViewGroup viewGroup = fragment.T;
         if (viewGroup != null) {
-            int i = j12.c;
+            int i = ta2.c;
             if (viewGroup.getTag(i) != null) {
                 fragment.T.setTag(i, null);
             }
@@ -89,16 +89,16 @@ abstract class g {
 
     private static int d(Context context, int i, boolean z) {
         if (i == 4097) {
-            return z ? wz1.e : wz1.f;
+            return z ? g92.e : g92.f;
         }
         if (i == 8194) {
-            return z ? wz1.a : wz1.b;
+            return z ? g92.a : g92.b;
         }
         if (i == 8197) {
             return z ? c(context, R.attr.activityCloseEnterAnimation) : c(context, R.attr.activityCloseExitAnimation);
         }
         if (i == 4099) {
-            return z ? wz1.c : wz1.d;
+            return z ? g92.c : g92.d;
         }
         if (i != 4100) {
             return -1;
@@ -106,7 +106,7 @@ abstract class g {
         return z ? c(context, R.attr.activityOpenEnterAnimation) : c(context, R.attr.activityOpenExitAnimation);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         public final Animation a;
         public final Animator b;
@@ -128,7 +128,7 @@ abstract class g {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b extends AnimationSet implements Runnable {
         private final ViewGroup m;
         private final View n;
@@ -153,7 +153,7 @@ abstract class g {
             }
             if (!super.getTransformation(j, transformation)) {
                 this.o = true;
-                ar1.a(this.m, this);
+                bz1.a(this.m, this);
             }
             return true;
         }
@@ -177,7 +177,7 @@ abstract class g {
             }
             if (!super.getTransformation(j, transformation, f)) {
                 this.o = true;
-                ar1.a(this.m, this);
+                bz1.a(this.m, this);
             }
             return true;
         }

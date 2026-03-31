@@ -1,29 +1,15 @@
 package net.metaquotes.channels;
 
-import defpackage.cm0;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class NotificationsBase {
-    public NotificationsBase(cm0 cm0Var) {
-        b(a(cm0Var));
-    }
-
-    private String a(cm0 cm0Var) {
-        String a = cm0Var.a();
-        if (a == null) {
+    private String a(String str) {
+        if (str == null) {
             throw new NullPointerException("Notification base path can't be null.");
         }
-        return a + "messages.dat";
-    }
-
-    private boolean b(String str) {
-        try {
-            return baseInitialize(str);
-        } catch (UnsatisfiedLinkError unused) {
-            return false;
-        }
+        return str + "messages.dat";
     }
 
     private native boolean baseInitialize(String str);
@@ -33,6 +19,18 @@ public class NotificationsBase {
     public final native boolean add(long j, long j2, String str, String str2, String str3);
 
     public native boolean addEnrichment(long j, String str, String str2, String str3, String str4, String str5, byte[] bArr, int i, int i2);
+
+    public boolean b(String str) {
+        try {
+            return baseInitialize(a(str));
+        } catch (UnsatisfiedLinkError unused) {
+            return false;
+        }
+    }
+
+    public void c() {
+        baseShutdown();
+    }
 
     public final native boolean delete(long j);
 

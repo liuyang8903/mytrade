@@ -8,9 +8,9 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.util.TypedValue;
 import defpackage.a7;
-import defpackage.u42;
+import defpackage.oe2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class e0 {
     private final Context a;
@@ -77,7 +77,7 @@ public class e0 {
         return this.b.getFloat(i, f);
     }
 
-    public Typeface j(int i, int i2, u42.e eVar) {
+    public Typeface j(int i, int i2, oe2.e eVar) {
         int resourceId = this.b.getResourceId(i, 0);
         if (resourceId == 0) {
             return null;
@@ -85,7 +85,7 @@ public class e0 {
         if (this.c == null) {
             this.c = new TypedValue();
         }
-        return u42.h(this.a, resourceId, this.c, i2, eVar);
+        return oe2.h(this.a, resourceId, this.c, i2, eVar);
     }
 
     public int k(int i, int i2) {

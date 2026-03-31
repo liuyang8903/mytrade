@@ -1,8 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
 import android.util.Log;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class g3 implements Runnable {
     final /* synthetic */ int m;
@@ -57,7 +58,7 @@ final class g3 implements Runnable {
         j2 = j3Var5.d;
         String str = "2" + charAt + c2 + j2 + ":" + j3.A(true, this.n, this.o, this.p, this.q);
         if (str.length() > 1024) {
-            str = this.n.substring(0, 1024);
+            str = this.n.substring(0, Segment.SHARE_MINIMUM);
         }
         v3 v3Var = F.d;
         if (v3Var != null) {

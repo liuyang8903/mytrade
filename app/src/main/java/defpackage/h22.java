@@ -1,15 +1,35 @@
 package defpackage;
 
-import android.R;
+import defpackage.h3;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class h22 {
-    public static final int[] a = {R.attr.color, R.attr.alpha, R.attr.lStar, net.metaquotes.metatrader4.R.attr.alpha, net.metaquotes.metatrader4.R.attr.lStar};
-    public static final int[] b = {net.metaquotes.metatrader4.R.attr.fontProviderAuthority, net.metaquotes.metatrader4.R.attr.fontProviderCerts, net.metaquotes.metatrader4.R.attr.fontProviderFetchStrategy, net.metaquotes.metatrader4.R.attr.fontProviderFetchTimeout, net.metaquotes.metatrader4.R.attr.fontProviderPackage, net.metaquotes.metatrader4.R.attr.fontProviderQuery, net.metaquotes.metatrader4.R.attr.fontProviderSystemFontFamily};
-    public static final int[] c = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.font, net.metaquotes.metatrader4.R.attr.fontStyle, net.metaquotes.metatrader4.R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.fontWeight, net.metaquotes.metatrader4.R.attr.ttcIndex};
-    public static final int[] d = {R.attr.startColor, R.attr.endColor, R.attr.type, R.attr.centerX, R.attr.centerY, R.attr.gradientRadius, R.attr.tileMode, R.attr.centerColor, R.attr.startX, R.attr.startY, R.attr.endX, R.attr.endY};
-    public static final int[] e = {R.attr.color, R.attr.offset};
-    public static final int[] f = {R.attr.orientation, R.attr.clipToPadding, R.attr.descendantFocusability, net.metaquotes.metatrader4.R.attr.fastScrollEnabled, net.metaquotes.metatrader4.R.attr.fastScrollHorizontalThumbDrawable, net.metaquotes.metatrader4.R.attr.fastScrollHorizontalTrackDrawable, net.metaquotes.metatrader4.R.attr.fastScrollVerticalThumbDrawable, net.metaquotes.metatrader4.R.attr.fastScrollVerticalTrackDrawable, net.metaquotes.metatrader4.R.attr.layoutManager, net.metaquotes.metatrader4.R.attr.reverseLayout, net.metaquotes.metatrader4.R.attr.spanCount, net.metaquotes.metatrader4.R.attr.stackFromEnd};
-    public static final int[] g = {R.attr.orientation};
-    public static final int h = 0;
+public final class h22 {
+    private h3.d a = h3.b.a;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        private h3.d a = h3.b.a;
+
+        public final h22 a() {
+            h22 h22Var = new h22();
+            h22Var.b(this.a);
+            return h22Var;
+        }
+
+        public final a b(h3.d dVar) {
+            k61.e(dVar, "mediaType");
+            this.a = dVar;
+            return this;
+        }
+    }
+
+    public final h3.d a() {
+        return this.a;
+    }
+
+    public final void b(h3.d dVar) {
+        k61.e(dVar, "<set-?>");
+        this.a = dVar;
+    }
 }

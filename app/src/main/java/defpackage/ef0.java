@@ -1,35 +1,33 @@
 package defpackage;
 
-import defpackage.z70;
+import java.util.Iterator;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ef0 implements z70 {
-    public final Throwable m;
-    private final /* synthetic */ z70 n;
+public abstract class ef0 {
+    private static final String a;
 
-    public ef0(Throwable th, z70 z70Var) {
-        this.m = th;
-        this.n = z70Var;
+    static {
+        String i = ge1.i("DiagnosticsWrkr");
+        k61.d(i, "tagWithPrefix(...)");
+        a = i;
     }
 
-    @Override // defpackage.z70
-    public z70 N(z70 z70Var) {
-        return this.n.N(z70Var);
+    private static final String c(aj3 aj3Var, String str, Integer num, String str2) {
+        return '\n' + aj3Var.a + "\t " + aj3Var.c + "\t " + num + "\t " + aj3Var.b.name() + "\t " + str + "\t " + str2 + '\t';
     }
 
-    @Override // defpackage.z70
-    public z70.b b(z70.c cVar) {
-        return this.n.b(cVar);
-    }
-
-    @Override // defpackage.z70
-    public Object s(Object obj, zr0 zr0Var) {
-        return this.n.s(obj, zr0Var);
-    }
-
-    @Override // defpackage.z70
-    public z70 v(z70.c cVar) {
-        return this.n.v(cVar);
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final String d(li3 li3Var, kk3 kk3Var, qx2 qx2Var, List list) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("\n Id \t Class Name\t Job Id\t State\t Unique Name\t Tags\t");
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            aj3 aj3Var = (aj3) it.next();
+            ox2 b = qx2Var.b(hk3.a(aj3Var));
+            sb.append(c(aj3Var, j20.c0(li3Var.b(aj3Var.a), ",", null, null, 0, null, null, 62, null), b != null ? Integer.valueOf(b.c) : null, j20.c0(kk3Var.b(aj3Var.a), ",", null, null, 0, null, null, 62, null)));
+        }
+        return sb.toString();
     }
 }

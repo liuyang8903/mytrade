@@ -1,10 +1,19 @@
 package defpackage;
 
-import android.os.IInterface;
-import com.google.android.gms.common.internal.GetServiceRequest;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface gx0 extends IInterface {
-    void C(fx0 fx0Var, GetServiceRequest getServiceRequest);
+public final class gx0 {
+    public final String a;
+    public final String b;
+    public final String c;
+    public final String d;
+    public final String e;
+
+    public gx0(String str, String str2, String str3, String str4, String str5) {
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = str4;
+        this.e = str5;
+    }
 }

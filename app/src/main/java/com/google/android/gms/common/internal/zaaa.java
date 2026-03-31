@@ -9,14 +9,14 @@ import android.graphics.Typeface;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.widget.Button;
-import defpackage.ad0;
-import defpackage.h02;
-import defpackage.kw1;
-import defpackage.lf0;
-import defpackage.s02;
-import defpackage.u12;
+import defpackage.ca2;
+import defpackage.cf0;
+import defpackage.eb2;
+import defpackage.r92;
+import defpackage.rh0;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zaaa extends Button {
     public zaaa(Context context, AttributeSet attributeSet) {
@@ -42,28 +42,28 @@ public final class zaaa extends Button {
         int i3 = (int) ((resources.getDisplayMetrics().density * 48.0f) + 0.5f);
         setMinHeight(i3);
         setMinWidth(i3);
-        int i4 = s02.b;
-        int i5 = s02.c;
+        int i4 = ca2.b;
+        int i5 = ca2.c;
         int b = b(i2, i4, i5, i5);
-        int i6 = s02.d;
-        int i7 = s02.e;
+        int i6 = ca2.d;
+        int i7 = ca2.e;
         int b2 = b(i2, i6, i7, i7);
         if (i == 0 || i == 1) {
             b = b2;
         } else if (i != 2) {
             throw new IllegalStateException("Unknown button size: " + i);
         }
-        Drawable r = lf0.r(resources.getDrawable(b));
-        lf0.o(r, resources.getColorStateList(h02.c));
-        lf0.p(r, PorterDuff.Mode.SRC_ATOP);
+        Drawable r = rh0.r(resources.getDrawable(b));
+        rh0.o(r, resources.getColorStateList(r92.c));
+        rh0.p(r, PorterDuff.Mode.SRC_ATOP);
         setBackgroundDrawable(r);
-        int i8 = h02.a;
-        int i9 = h02.b;
-        setTextColor((ColorStateList) kw1.l(resources.getColorStateList(b(i2, i8, i9, i9))));
+        int i8 = r92.a;
+        int i9 = r92.b;
+        setTextColor((ColorStateList) x42.l(resources.getColorStateList(b(i2, i8, i9, i9))));
         if (i == 0) {
-            setText(resources.getString(u12.p));
+            setText(resources.getString(eb2.p));
         } else if (i == 1) {
-            setText(resources.getString(u12.q));
+            setText(resources.getString(eb2.q));
         } else {
             if (i != 2) {
                 throw new IllegalStateException("Unknown button size: " + i);
@@ -71,7 +71,7 @@ public final class zaaa extends Button {
             setText((CharSequence) null);
         }
         setTransformationMethod(null);
-        if (ad0.c(getContext())) {
+        if (cf0.c(getContext())) {
             setGravity(19);
         }
     }

@@ -1,18 +1,32 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class ew3 implements zo3 {
-    private static final ew3 n = new ew3();
-    private final zo3 m = fp3.a(fp3.b(new gw3()));
+import android.os.Binder;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import android.os.RemoteException;
 
-    public static boolean c() {
-        return n.a().a();
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class ew3 extends Binder implements IInterface {
+    protected ew3(String str) {
+        attachInterface(this, str);
     }
 
-    @Override // defpackage.zo3
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public final fw3 a() {
-        return (fw3) this.m.a();
+    protected abstract boolean e(int i, Parcel parcel, Parcel parcel2, int i2);
+
+    @Override // android.os.Binder
+    public boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) throws RemoteException {
+        if (i <= 16777215) {
+            parcel.enforceInterface(getInterfaceDescriptor());
+        } else if (super.onTransact(i, parcel, parcel2, i2)) {
+            return true;
+        }
+        return e(i, parcel, parcel2, i2);
+    }
+
+    @Override // android.os.IInterface
+    public IBinder asBinder() {
+        return this;
     }
 }

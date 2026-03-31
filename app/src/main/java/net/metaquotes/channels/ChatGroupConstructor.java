@@ -12,31 +12,29 @@ import android.widget.EditText;
 import android.widget.ImageView;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.aa2;
-import defpackage.ax0;
-import defpackage.c12;
-import defpackage.en;
-import defpackage.et0;
-import defpackage.f52;
-import defpackage.gm1;
-import defpackage.jl1;
-import defpackage.lt;
-import defpackage.no;
-import defpackage.p12;
-import defpackage.px0;
-import defpackage.rv0;
-import defpackage.ty1;
-import defpackage.ui1;
-import defpackage.uy;
-import defpackage.x12;
+import defpackage.af2;
+import defpackage.b21;
+import defpackage.du;
+import defpackage.e82;
+import defpackage.fp;
+import defpackage.hb2;
+import defpackage.ix0;
+import defpackage.m11;
+import defpackage.ma2;
+import defpackage.mz;
+import defpackage.rr1;
+import defpackage.ss1;
+import defpackage.wk2;
+import defpackage.wn;
+import defpackage.za2;
 import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.channels.ChatGroupConstructor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickListener, View.OnClickListener {
+public class ChatGroupConstructor extends r1 implements AdapterView.OnItemClickListener, View.OnClickListener {
     private final List L0;
     private ViewGroup M0;
     private ChatSearchView N0;
@@ -44,27 +42,27 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
     private View P0;
     private EditText Q0;
     private ImageView R0;
-    d2 S0;
-    gm1 T0;
-    ax0 U0;
+    e2 S0;
+    ss1 T0;
+    m11 U0;
     private final View.OnClickListener V0;
-    private final ty1 W0;
-    private no X0;
-    private final f52 Y0;
+    private final e82 W0;
+    private fp X0;
+    private final af2 Y0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements e82 {
         a() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
             if (ChatGroupConstructor.this.H() == null) {
                 return;
             }
             if (i != 18) {
                 if (i == 16 && i2 == -9) {
-                    ChatGroupConstructor.this.K2(x12.S);
+                    ChatGroupConstructor.this.M2(hb2.S);
                     return;
                 }
                 return;
@@ -72,38 +70,38 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
             if (obj instanceof ChatDialog) {
                 Bundle bundle = new Bundle();
                 bundle.putLong("chat_id", ((ChatDialog) obj).id);
-                jl1.a aVar = new jl1.a();
+                rr1.a aVar = new rr1.a();
                 if (ChatGroupConstructor.this.y0.a()) {
                     ChatGroupConstructor chatGroupConstructor = ChatGroupConstructor.this;
                     chatGroupConstructor.T0.c(chatGroupConstructor);
                 } else {
                     aVar.g(ChatGroupConstructor.this.U0.b(), false);
                 }
-                ChatGroupConstructor.this.T0.b(ChatGroupConstructor.this.y0.a() ? c12.z0 : c12.v0, c12.M2, bundle, aVar.a());
+                ChatGroupConstructor.this.T0.b(ChatGroupConstructor.this.y0.a() ? ma2.w0 : ma2.s0, ma2.H2, bundle, aVar.a());
             } else if (-13 == i2) {
-                ChatGroupConstructor.this.K2(x12.J);
+                ChatGroupConstructor.this.M2(hb2.J);
                 ChatGroupConstructor chatGroupConstructor2 = ChatGroupConstructor.this;
                 chatGroupConstructor2.T0.c(chatGroupConstructor2);
             } else {
-                ChatGroupConstructor.this.K2(x12.u);
+                ChatGroupConstructor.this.M2(hb2.u);
             }
             ChatGroupConstructor.this.O0.setEnabled(true);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements f52 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements af2 {
         b() {
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         public void b(Exception exc) {
             if (ChatGroupConstructor.this.N0 != null) {
                 ChatGroupConstructor.this.N0.e(new ArrayList());
             }
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void a(List list) {
             if (ChatGroupConstructor.this.N0 != null) {
@@ -115,17 +113,17 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
     public ChatGroupConstructor() {
         super(2);
         this.L0 = new ArrayList();
-        this.V0 = new View.OnClickListener() { // from class: ot
+        this.V0 = new View.OnClickListener() { // from class: gu
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                ChatGroupConstructor.this.Z2(view);
+                ChatGroupConstructor.this.b3(view);
             }
         };
         this.W0 = new a();
         this.Y0 = new b();
     }
 
-    private void U2(ChatUser chatUser) {
+    private void W2(ChatUser chatUser) {
         FragmentActivity H = H();
         if (H == null || chatUser == null) {
             return;
@@ -136,14 +134,14 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
             }
         }
         this.L0.add(chatUser);
-        uy uyVar = new uy(H, this.S0);
-        uyVar.setUser(chatUser);
-        uyVar.setOnClickListener(this.V0);
-        this.M0.addView(uyVar);
+        mz mzVar = new mz(H, this.S0);
+        mzVar.setUser(chatUser);
+        mzVar.setOnClickListener(this.V0);
+        this.M0.addView(mzVar);
         this.N0.c(this.L0);
     }
 
-    private void V2() {
+    private void X2() {
         if (s0() == null) {
             return;
         }
@@ -152,18 +150,18 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
             this.T0.c(this);
             return;
         }
-        lt ltVar = (lt) L.getSerializable("group");
-        en enVar = (en) L.getSerializable("channel");
-        Bitmap bitmap = (Bitmap) this.X0.m().f();
-        if (enVar != null) {
-            this.S0.A(enVar, bitmap, Y2(), null);
-        } else if (ltVar != null) {
-            this.S0.B(ltVar, bitmap, Y2(), null);
+        du duVar = (du) L.getSerializable("group");
+        wn wnVar = (wn) L.getSerializable("channel");
+        Bitmap bitmap = (Bitmap) this.X0.g().f();
+        if (wnVar != null) {
+            this.S0.A(wnVar, bitmap, a3(), null);
+        } else if (duVar != null) {
+            this.S0.B(duVar, bitmap, a3(), null);
         }
         this.O0.setEnabled(false);
     }
 
-    private void W2(ChatUser chatUser) {
+    private void Y2(ChatUser chatUser) {
         if (chatUser == null) {
             return;
         }
@@ -177,22 +175,22 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
         }
     }
 
-    private String X2(Bundle bundle) {
+    private String Z2(Bundle bundle) {
         if (bundle == null) {
             return null;
         }
         Serializable serializable = bundle.getSerializable("group");
-        if (serializable instanceof lt) {
-            return ((lt) serializable).d();
+        if (serializable instanceof du) {
+            return ((du) serializable).d();
         }
         Serializable serializable2 = bundle.getSerializable("channel");
-        if (serializable2 instanceof en) {
-            return ((en) serializable2).e();
+        if (serializable2 instanceof wn) {
+            return ((wn) serializable2).e();
         }
         return null;
     }
 
-    private List Y2() {
+    private List a3() {
         ArrayList arrayList = new ArrayList(this.L0.size());
         for (int i = 0; i < this.L0.size(); i++) {
             arrayList.add(Long.valueOf(((ChatUser) this.L0.get(i)).id));
@@ -201,25 +199,25 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Z2(View view) {
+    public /* synthetic */ void b3(View view) {
         Object tag = view == null ? null : view.getTag();
         if (tag instanceof ChatUser) {
-            W2((ChatUser) tag);
+            Y2((ChatUser) tag);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void a3(String str) {
-        c3(str, c12.y0);
-        v2(this.R0, TextUtils.isEmpty(str));
+    public /* synthetic */ void c3(String str) {
+        e3(str, ma2.v0);
+        w2(this.R0, TextUtils.isEmpty(str));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void b3(View view) {
+    public /* synthetic */ void d3(View view) {
         this.Q0.setText("");
     }
 
-    private void c3(String str, int i) {
+    private void e3(String str, int i) {
         boolean z = TextUtils.isEmpty(str) || str.trim().length() < 3;
         this.P0.setVisibility(z ? 0 : 8);
         this.N0.setVisibility(z ? 8 : 0);
@@ -227,34 +225,32 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
             str = str.trim();
         }
         if (str != null && str.length() >= 3) {
-            this.S0.r(new aa2(str, this.Y0));
+            this.S0.r(new wk2(str, this.Y0));
         } else if (TextUtils.isEmpty(str)) {
-            this.S0.r(new et0(4, i));
+            this.S0.r(new ix0(4, i));
         }
     }
 
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void O0(Bundle bundle) {
         super.O0(bundle);
-        ui1 s = NavHostFragment.o2(this).s(c12.W);
-        this.X0 = (no) new androidx.lifecycle.f0(s, rv0.a(R1(), s)).b(no.class);
+        this.X0 = (fp) new androidx.lifecycle.f0(NavHostFragment.o2(this).s(ma2.T)).b(fp.class);
     }
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        return layoutInflater.inflate(p12.n, viewGroup, false);
+        return layoutInflater.inflate(za2.n, viewGroup, false);
     }
 
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        String X2 = X2(L());
-        if (TextUtils.isEmpty(X2)) {
-            G2(x12.e);
+        String Z2 = Z2(L());
+        if (TextUtils.isEmpty(Z2)) {
+            H2(hb2.e);
         } else {
-            H2(X2);
+            I2(Z2);
         }
-        H();
         Publisher.subscribe(1020, this.W0);
     }
 
@@ -268,46 +264,46 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        this.M0 = (ViewGroup) view.findViewById(c12.a2);
-        this.P0 = view.findViewById(c12.e1);
-        int i = c12.y0;
+        this.M0 = (ViewGroup) view.findViewById(ma2.V1);
+        this.P0 = view.findViewById(ma2.Z0);
+        int i = ma2.v0;
         ChatSearchView chatSearchView = (ChatSearchView) view.findViewById(i);
         this.N0 = chatSearchView;
         if (chatSearchView != null) {
             chatSearchView.setMql5Chat(this.S0);
             this.N0.setOnItemClickListener(this);
         }
-        this.Q0 = (EditText) view.findViewById(c12.V0);
-        this.R0 = (ImageView) view.findViewById(c12.F3);
-        this.Q0.addTextChangedListener(new px0() { // from class: mt
+        this.Q0 = (EditText) view.findViewById(ma2.Q0);
+        this.R0 = (ImageView) view.findViewById(ma2.z3);
+        this.Q0.addTextChangedListener(new b21() { // from class: eu
             @Override // android.text.TextWatcher
             public /* synthetic */ void afterTextChanged(Editable editable) {
-                ox0.a(this, editable);
+                a21.a(this, editable);
             }
 
             @Override // android.text.TextWatcher
             public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i2, int i3, int i4) {
-                ox0.b(this, charSequence, i2, i3, i4);
+                a21.b(this, charSequence, i2, i3, i4);
             }
 
             @Override // android.text.TextWatcher
             public /* synthetic */ void onTextChanged(CharSequence charSequence, int i2, int i3, int i4) {
-                ox0.c(this, charSequence, i2, i3, i4);
+                a21.c(this, charSequence, i2, i3, i4);
             }
 
-            @Override // defpackage.px0
+            @Override // defpackage.b21
             public final void q(String str) {
-                ChatGroupConstructor.this.a3(str);
+                ChatGroupConstructor.this.c3(str);
             }
         });
-        this.R0.setOnClickListener(new View.OnClickListener() { // from class: nt
+        this.R0.setOnClickListener(new View.OnClickListener() { // from class: fu
             @Override // android.view.View.OnClickListener
             public final void onClick(View view2) {
-                ChatGroupConstructor.this.b3(view2);
+                ChatGroupConstructor.this.d3(view2);
             }
         });
-        c3(null, i);
-        View findViewById = view.findViewById(c12.C0);
+        e3(null, i);
+        View findViewById = view.findViewById(ma2.z0);
         this.O0 = findViewById;
         if (findViewById != null) {
             findViewById.setOnClickListener(this);
@@ -316,7 +312,7 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
 
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
-        V2();
+        X2();
     }
 
     @Override // android.widget.AdapterView.OnItemClickListener
@@ -327,11 +323,11 @@ public class ChatGroupConstructor extends q1 implements AdapterView.OnItemClickL
         }
         for (int i2 = 0; i2 < this.L0.size(); i2++) {
             if (((ChatUser) this.L0.get(i2)).id == d.id) {
-                W2(d);
+                Y2(d);
                 return;
             }
         }
-        U2(d);
+        W2(d);
         this.Q0.setText("");
     }
 }

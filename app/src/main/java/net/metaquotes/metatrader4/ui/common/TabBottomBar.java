@@ -4,18 +4,18 @@ import android.content.Context;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.util.AttributeSet;
-import defpackage.of1;
+import defpackage.ml1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TabBottomBar extends TabBar {
-    private static final float s = of1.a() * 5.0f;
+    private static final float s = ml1.a() * 5.0f;
     private static final float t;
     private static final float[] u;
     private static final float v;
 
     static {
-        float a = of1.a() * 18.0f;
+        float a = ml1.a() * 18.0f;
         t = a;
         v = (float) (6.283185307179586d / a);
         u = new float[(int) a];
@@ -42,7 +42,7 @@ public class TabBottomBar extends TabBar {
         }
         int measuredWidth = (int) (i + ((getChildAt(getSelected()).getMeasuredWidth() - t) / 2.0f));
         paint.setColor(-1);
-        paint.setStrokeWidth(of1.a());
+        paint.setStrokeWidth(ml1.a());
         int i3 = 0;
         while (true) {
             float[] fArr = u;

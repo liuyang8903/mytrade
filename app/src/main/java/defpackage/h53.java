@@ -1,18 +1,27 @@
 package defpackage;
 
-import android.view.ViewGroup;
-import androidx.fragment.app.Fragment;
+import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class h53 extends mz2 {
-    private final ViewGroup n;
+public class h53 implements ir1 {
+    private final int a;
+    private final int b;
+    private final int c;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public h53(Fragment fragment, ViewGroup viewGroup) {
-        super(fragment, "Attempting to add fragment " + fragment + " to container " + viewGroup + " which is not a FragmentContainerView");
-        v11.e(fragment, "fragment");
-        v11.e(viewGroup, "container");
-        this.n = viewGroup;
+    public h53(int i, int i2, int i3) {
+        this.a = i;
+        this.b = i2;
+        this.c = i3;
+    }
+
+    @Override // defpackage.ir1
+    public hr1 a(qr1 qr1Var, int i) {
+        k61.e(qr1Var, "inflater");
+        hr1 b = qr1Var.b(this.a);
+        int i2 = i == R.id.content ? this.b : this.c;
+        b.K(qr1Var.b(R.navigation.stub));
+        b.W(i2);
+        return b;
     }
 }

@@ -1,9 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class to3 {
-    public to3(bo3 bo3Var, byte[] bArr) {
-        int i = qo3.l;
+public abstract class to3 extends i80 {
+    public static Intent n(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter) {
+        Intent registerReceiver;
+        if (!oo3.a()) {
+            return context.registerReceiver(broadcastReceiver, intentFilter);
+        }
+        registerReceiver = context.registerReceiver(broadcastReceiver, intentFilter, true != oo3.a() ? 0 : 2);
+        return registerReceiver;
     }
 }

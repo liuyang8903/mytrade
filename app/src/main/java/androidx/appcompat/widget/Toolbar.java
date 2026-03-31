@@ -29,24 +29,24 @@ import androidx.appcompat.widget.ActionMenuView;
 import androidx.appcompat.widget.Toolbar;
 import androidx.customview.view.AbsSavedState;
 import defpackage.a7;
-import defpackage.ak2;
-import defpackage.ce1;
-import defpackage.d02;
-import defpackage.iu0;
-import defpackage.ix2;
-import defpackage.nq2;
-import defpackage.qa0;
-import defpackage.v22;
-import defpackage.wd1;
-import defpackage.xd1;
-import defpackage.z00;
+import defpackage.ab3;
+import defpackage.fc2;
+import defpackage.mj1;
+import defpackage.my0;
+import defpackage.n92;
+import defpackage.nj1;
+import defpackage.oc0;
+import defpackage.sj1;
+import defpackage.y10;
+import defpackage.z23;
+import defpackage.zv2;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class Toolbar extends ViewGroup implements wd1 {
+public class Toolbar extends ViewGroup implements mj1 {
     private int A;
     private int B;
     private int C;
@@ -65,7 +65,7 @@ public class Toolbar extends ViewGroup implements wd1 {
     private final ArrayList P;
     private final ArrayList Q;
     private final int[] R;
-    final xd1 S;
+    final nj1 S;
     private ArrayList T;
     private final ActionMenuView.d U;
     private f0 V;
@@ -93,7 +93,7 @@ public class Toolbar extends ViewGroup implements wd1 {
     private int y;
     int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ActionMenuView.d {
         a() {
         }
@@ -108,7 +108,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -119,7 +119,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements e.a {
         c() {
         }
@@ -142,7 +142,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements View.OnClickListener {
         d() {
         }
@@ -153,7 +153,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class e {
         static OnBackInvokedDispatcher a(View view) {
             return view.findOnBackInvokedDispatcher();
@@ -161,8 +161,7 @@ public class Toolbar extends ViewGroup implements wd1 {
 
         static OnBackInvokedCallback b(final Runnable runnable) {
             Objects.requireNonNull(runnable);
-            return new OnBackInvokedCallback() { // from class: iq2
-                @Override // android.window.OnBackInvokedCallback
+            return new OnBackInvokedCallback() { // from class: u23
                 public final void onBackInvoked() {
                     runnable.run();
                 }
@@ -178,12 +177,12 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface g {
     }
 
     public Toolbar(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.N);
+        this(context, attributeSet, n92.P);
     }
 
     private boolean B(View view) {
@@ -272,7 +271,7 @@ public class Toolbar extends ViewGroup implements wd1 {
     private void b(List list, int i) {
         boolean z = getLayoutDirection() == 1;
         int childCount = getChildCount();
-        int b2 = iu0.b(i, getLayoutDirection());
+        int b2 = my0.b(i, getLayoutDirection());
         list.clear();
         if (!z) {
             for (int i2 = 0; i2 < childCount; i2++) {
@@ -315,7 +314,7 @@ public class Toolbar extends ViewGroup implements wd1 {
     }
 
     private MenuInflater getMenuInflater() {
-        return new ak2(getContext());
+        return new zv2(getContext());
     }
 
     private void i() {
@@ -359,7 +358,7 @@ public class Toolbar extends ViewGroup implements wd1 {
 
     private void m() {
         if (this.p == null) {
-            this.p = new AppCompatImageButton(getContext(), null, d02.M);
+            this.p = new AppCompatImageButton(getContext(), null, n92.O);
             LayoutParams generateDefaultLayoutParams = generateDefaultLayoutParams();
             generateDefaultLayoutParams.a = (this.z & 112) | 8388611;
             this.p.setLayoutParams(generateDefaultLayoutParams);
@@ -368,7 +367,7 @@ public class Toolbar extends ViewGroup implements wd1 {
 
     private int q(int i) {
         int layoutDirection = getLayoutDirection();
-        int b2 = iu0.b(i, layoutDirection) & 7;
+        int b2 = my0.b(i, layoutDirection) & 7;
         return (b2 == 1 || b2 == 3 || b2 == 5) ? b2 : layoutDirection == 1 ? 5 : 3;
     }
 
@@ -535,7 +534,7 @@ public class Toolbar extends ViewGroup implements wd1 {
             boolean z = w() && a2 != null && isAttachedToWindow() && this.g0;
             if (z && this.f0 == null) {
                 if (this.e0 == null) {
-                    this.e0 = e.b(new Runnable() { // from class: fq2
+                    this.e0 = e.b(new Runnable() { // from class: r23
                         @Override // java.lang.Runnable
                         public final void run() {
                             Toolbar.this.e();
@@ -579,9 +578,9 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    @Override // defpackage.wd1
-    public void f(ce1 ce1Var) {
-        this.S.a(ce1Var);
+    @Override // defpackage.mj1
+    public void f(sj1 sj1Var) {
+        this.S.a(sj1Var);
     }
 
     public void g() {
@@ -757,7 +756,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         return this.n;
     }
 
-    public qa0 getWrapper() {
+    public oc0 getWrapper() {
         if (this.V == null) {
             this.V = new f0(this, true);
         }
@@ -766,7 +765,7 @@ public class Toolbar extends ViewGroup implements wd1 {
 
     void h() {
         if (this.t == null) {
-            AppCompatImageButton appCompatImageButton = new AppCompatImageButton(getContext(), null, d02.M);
+            AppCompatImageButton appCompatImageButton = new AppCompatImageButton(getContext(), null, n92.O);
             this.t = appCompatImageButton;
             appCompatImageButton.setImageDrawable(this.r);
             this.t.setContentDescription(this.s);
@@ -835,8 +834,8 @@ public class Toolbar extends ViewGroup implements wd1 {
     /* JADX WARN: Removed duplicated region for block: B:35:0x0104  */
     /* JADX WARN: Removed duplicated region for block: B:41:0x0297 A[LOOP:0: B:40:0x0295->B:41:0x0297, LOOP_END] */
     /* JADX WARN: Removed duplicated region for block: B:45:0x02b5 A[LOOP:1: B:44:0x02b3->B:45:0x02b5, LOOP_END] */
-    /* JADX WARN: Removed duplicated region for block: B:49:0x02dc  */
-    /* JADX WARN: Removed duplicated region for block: B:54:0x02eb A[LOOP:2: B:53:0x02e9->B:54:0x02eb, LOOP_END] */
+    /* JADX WARN: Removed duplicated region for block: B:49:0x02dd  */
+    /* JADX WARN: Removed duplicated region for block: B:54:0x02ec A[LOOP:2: B:53:0x02ea->B:54:0x02ec, LOOP_END] */
     /* JADX WARN: Removed duplicated region for block: B:60:0x0129  */
     /* JADX WARN: Removed duplicated region for block: B:62:0x0130  */
     /* JADX WARN: Removed duplicated region for block: B:70:0x0166  */
@@ -849,7 +848,7 @@ public class Toolbar extends ViewGroup implements wd1 {
     */
     protected void onLayout(boolean r20, int r21, int r22, int r23, int r24) {
         /*
-            Method dump skipped, instructions count: 768
+            Method dump skipped, instructions count: 769
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.Toolbar.onLayout(boolean, int, int, int, int):void");
@@ -930,21 +929,20 @@ public class Toolbar extends ViewGroup implements wd1 {
             G(this.n, i, i12 + i14, i2, i13, iArr);
             int measuredWidth = this.n.getMeasuredWidth() + t(this.n);
             int measuredHeight = this.n.getMeasuredHeight() + u(this.n);
-            i8 = measuredWidth;
-            i7 = View.combineMeasuredStates(i5, this.n.getMeasuredState());
+            i7 = measuredWidth;
+            i8 = View.combineMeasuredStates(i5, this.n.getMeasuredState());
             i9 = measuredHeight;
         } else {
-            i7 = i5;
-            i8 = 0;
+            i7 = 0;
+            i8 = i5;
             i9 = 0;
         }
         if (Q(this.o)) {
-            i8 = Math.max(i8, G(this.o, i, i12 + i14, i2, i13 + i9, iArr));
+            i7 = Math.max(i7, G(this.o, i, i12 + i14, i2, i13 + i9, iArr));
             i9 += this.o.getMeasuredHeight() + u(this.o);
-            i7 = View.combineMeasuredStates(i7, this.o.getMeasuredState());
+            i8 = View.combineMeasuredStates(i8, this.o.getMeasuredState());
         }
-        int max4 = Math.max(i4, i9);
-        setMeasuredDimension(View.resolveSizeAndState(Math.max(i12 + i8 + getPaddingLeft() + getPaddingRight(), getSuggestedMinimumWidth()), i, (-16777216) & i7), P() ? 0 : View.resolveSizeAndState(Math.max(max4 + getPaddingTop() + getPaddingBottom(), getSuggestedMinimumHeight()), i2, i7 << 16));
+        setMeasuredDimension(View.resolveSizeAndState(Math.max(i12 + i7 + getPaddingLeft() + getPaddingRight(), getSuggestedMinimumWidth()), i, (-16777216) & i8), P() ? 0 : View.resolveSizeAndState(Math.max(Math.max(i4, i9) + getPaddingTop() + getPaddingBottom(), getSuggestedMinimumHeight()), i2, i8 << 16));
     }
 
     @Override // android.view.View
@@ -1133,21 +1131,21 @@ public class Toolbar extends ViewGroup implements wd1 {
         return (fVar == null || fVar.n == null) ? false : true;
     }
 
-    @Override // defpackage.wd1
-    public void x(ce1 ce1Var) {
-        this.S.f(ce1Var);
-    }
-
-    public boolean y() {
+    public boolean x() {
         ActionMenuView actionMenuView = this.m;
         return actionMenuView != null && actionMenuView.F();
+    }
+
+    @Override // defpackage.mj1
+    public void y(sj1 sj1Var) {
+        this.S.f(sj1Var);
     }
 
     public void z(int i) {
         getMenuInflater().inflate(i, getMenu());
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ActionBar.LayoutParams {
         int b;
 
@@ -1198,7 +1196,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         this.P = new ArrayList();
         this.Q = new ArrayList();
         this.R = new int[2];
-        this.S = new xd1(new Runnable() { // from class: hq2
+        this.S = new nj1(new Runnable() { // from class: t23
             @Override // java.lang.Runnable
             public final void run() {
                 Toolbar.this.A();
@@ -1208,85 +1206,85 @@ public class Toolbar extends ViewGroup implements wd1 {
         this.U = new a();
         this.h0 = new b();
         Context context2 = getContext();
-        int[] iArr = v22.p3;
+        int[] iArr = fc2.t3;
         e0 v = e0.v(context2, attributeSet, iArr, i, 0);
-        ix2.o0(this, context, iArr, attributeSet, v.r(), i, 0);
-        this.x = v.n(v22.R3, 0);
-        this.y = v.n(v22.I3, 0);
-        this.I = v.l(v22.q3, this.I);
-        this.z = v.l(v22.r3, 48);
-        int e2 = v.e(v22.L3, 0);
-        int i2 = v22.Q3;
+        ab3.h0(this, context, iArr, attributeSet, v.r(), i, 0);
+        this.x = v.n(fc2.V3, 0);
+        this.y = v.n(fc2.M3, 0);
+        this.I = v.l(fc2.u3, this.I);
+        this.z = v.l(fc2.v3, 48);
+        int e2 = v.e(fc2.P3, 0);
+        int i2 = fc2.U3;
         e2 = v.s(i2) ? v.e(i2, e2) : e2;
         this.E = e2;
         this.D = e2;
         this.C = e2;
         this.B = e2;
-        int e3 = v.e(v22.O3, -1);
+        int e3 = v.e(fc2.S3, -1);
         if (e3 >= 0) {
             this.B = e3;
         }
-        int e4 = v.e(v22.N3, -1);
+        int e4 = v.e(fc2.R3, -1);
         if (e4 >= 0) {
             this.C = e4;
         }
-        int e5 = v.e(v22.P3, -1);
+        int e5 = v.e(fc2.T3, -1);
         if (e5 >= 0) {
             this.D = e5;
         }
-        int e6 = v.e(v22.M3, -1);
+        int e6 = v.e(fc2.Q3, -1);
         if (e6 >= 0) {
             this.E = e6;
         }
-        this.A = v.f(v22.C3, -1);
-        int e7 = v.e(v22.y3, Integer.MIN_VALUE);
-        int e8 = v.e(v22.u3, Integer.MIN_VALUE);
-        int f2 = v.f(v22.w3, 0);
-        int f3 = v.f(v22.x3, 0);
+        this.A = v.f(fc2.G3, -1);
+        int e7 = v.e(fc2.C3, Integer.MIN_VALUE);
+        int e8 = v.e(fc2.y3, Integer.MIN_VALUE);
+        int f2 = v.f(fc2.A3, 0);
+        int f3 = v.f(fc2.B3, 0);
         i();
         this.F.e(f2, f3);
         if (e7 != Integer.MIN_VALUE || e8 != Integer.MIN_VALUE) {
             this.F.g(e7, e8);
         }
-        this.G = v.e(v22.z3, Integer.MIN_VALUE);
-        this.H = v.e(v22.v3, Integer.MIN_VALUE);
-        this.r = v.g(v22.t3);
-        this.s = v.p(v22.s3);
-        CharSequence p = v.p(v22.K3);
+        this.G = v.e(fc2.D3, Integer.MIN_VALUE);
+        this.H = v.e(fc2.z3, Integer.MIN_VALUE);
+        this.r = v.g(fc2.x3);
+        this.s = v.p(fc2.w3);
+        CharSequence p = v.p(fc2.O3);
         if (!TextUtils.isEmpty(p)) {
             setTitle(p);
         }
-        CharSequence p2 = v.p(v22.H3);
+        CharSequence p2 = v.p(fc2.L3);
         if (!TextUtils.isEmpty(p2)) {
             setSubtitle(p2);
         }
         this.v = getContext();
-        setPopupTheme(v.n(v22.G3, 0));
-        Drawable g2 = v.g(v22.F3);
+        setPopupTheme(v.n(fc2.K3, 0));
+        Drawable g2 = v.g(fc2.J3);
         if (g2 != null) {
             setNavigationIcon(g2);
         }
-        CharSequence p3 = v.p(v22.E3);
+        CharSequence p3 = v.p(fc2.I3);
         if (!TextUtils.isEmpty(p3)) {
             setNavigationContentDescription(p3);
         }
-        Drawable g3 = v.g(v22.A3);
+        Drawable g3 = v.g(fc2.E3);
         if (g3 != null) {
             setLogo(g3);
         }
-        CharSequence p4 = v.p(v22.B3);
+        CharSequence p4 = v.p(fc2.F3);
         if (!TextUtils.isEmpty(p4)) {
             setLogoDescription(p4);
         }
-        int i3 = v22.S3;
+        int i3 = fc2.W3;
         if (v.s(i3)) {
             setTitleTextColor(v.c(i3));
         }
-        int i4 = v22.J3;
+        int i4 = fc2.N3;
         if (v.s(i4)) {
             setSubtitleTextColor(v.c(i4));
         }
-        int i5 = v22.D3;
+        int i5 = fc2.H3;
         if (v.s(i5)) {
             z(v.n(i5, 0));
         }
@@ -1351,7 +1349,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         ImageButton imageButton = this.p;
         if (imageButton != null) {
             imageButton.setContentDescription(charSequence);
-            nq2.a(this.p, charSequence);
+            z23.a(this.p, charSequence);
         }
     }
 
@@ -1458,13 +1456,13 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         int o;
         boolean p;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -1506,7 +1504,7 @@ public class Toolbar extends ViewGroup implements wd1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f implements androidx.appcompat.view.menu.j {
         androidx.appcompat.view.menu.e m;
         androidx.appcompat.view.menu.g n;
@@ -1538,8 +1536,8 @@ public class Toolbar extends ViewGroup implements wd1 {
         @Override // androidx.appcompat.view.menu.j
         public boolean e(androidx.appcompat.view.menu.e eVar, androidx.appcompat.view.menu.g gVar) {
             KeyEvent.Callback callback = Toolbar.this.u;
-            if (callback instanceof z00) {
-                ((z00) callback).onActionViewCollapsed();
+            if (callback instanceof y10) {
+                ((y10) callback).onActionViewCollapsed();
             }
             Toolbar toolbar = Toolbar.this;
             toolbar.removeView(toolbar.u);
@@ -1587,8 +1585,8 @@ public class Toolbar extends ViewGroup implements wd1 {
             Toolbar.this.requestLayout();
             gVar.r(true);
             KeyEvent.Callback callback = Toolbar.this.u;
-            if (callback instanceof z00) {
-                ((z00) callback).onActionViewExpanded();
+            if (callback instanceof y10) {
+                ((y10) callback).onActionViewExpanded();
             }
             Toolbar.this.S();
             return true;

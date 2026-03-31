@@ -7,7 +7,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewpager2.widget.ViewPager2;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class e extends RecyclerView.t {
     private ViewPager2.i a;
@@ -24,7 +24,7 @@ final class e extends RecyclerView.t {
     private boolean l;
     private boolean m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         int a;
         float b;
@@ -233,10 +233,10 @@ final class e extends RecyclerView.t {
             if (r6 > 0) goto L1f
             if (r6 != 0) goto L29
             if (r5 >= 0) goto L16
-            r5 = 1
+            r5 = r4
             goto L17
         L16:
-            r5 = 0
+            r5 = r2
         L17:
             androidx.viewpager2.widget.ViewPager2 r6 = r3.b
             boolean r6 = r6.d()
@@ -263,14 +263,14 @@ final class e extends RecyclerView.t {
             androidx.viewpager2.widget.e$a r5 = r3.g
             int r5 = r5.a
             if (r5 != r1) goto L42
-            r5 = 0
+            r5 = r2
         L42:
             r3.d(r5)
         L45:
             androidx.viewpager2.widget.e$a r5 = r3.g
             int r6 = r5.a
             if (r6 != r1) goto L4c
-            r6 = 0
+            r6 = r2
         L4c:
             float r0 = r5.b
             int r5 = r5.c

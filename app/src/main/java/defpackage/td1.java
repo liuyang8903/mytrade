@@ -1,25 +1,58 @@
 package defpackage;
 
-import android.animation.TypeEvaluator;
-import android.graphics.Matrix;
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class td1 implements TypeEvaluator {
-    private final float[] a = new float[9];
-    private final float[] b = new float[9];
-    private final Matrix c = new Matrix();
+public class td1 {
+    private static final /* synthetic */ AtomicReferenceFieldUpdater a = AtomicReferenceFieldUpdater.newUpdater(td1.class, Object.class, "_cur$volatile");
+    private volatile /* synthetic */ Object _cur$volatile;
 
-    public Matrix a(float f, Matrix matrix, Matrix matrix2) {
-        matrix.getValues(this.a);
-        matrix2.getValues(this.b);
-        for (int i = 0; i < 9; i++) {
-            float[] fArr = this.b;
-            float f2 = fArr[i];
-            float f3 = this.a[i];
-            fArr[i] = f3 + ((f2 - f3) * f);
+    public td1(boolean z) {
+        this._cur$volatile = new ud1(8, z);
+    }
+
+    public final boolean a(Object obj) {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
+        while (true) {
+            ud1 ud1Var = (ud1) atomicReferenceFieldUpdater.get(this);
+            int a2 = ud1Var.a(obj);
+            if (a2 == 0) {
+                return true;
+            }
+            if (a2 == 1) {
+                x.a(a, this, ud1Var, ud1Var.l());
+            } else if (a2 == 2) {
+                return false;
+            }
         }
-        this.c.setValues(this.b);
-        return this.c;
+    }
+
+    public final void b() {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
+        while (true) {
+            ud1 ud1Var = (ud1) atomicReferenceFieldUpdater.get(this);
+            if (ud1Var.d()) {
+                return;
+            } else {
+                x.a(a, this, ud1Var, ud1Var.l());
+            }
+        }
+    }
+
+    public final int c() {
+        return ((ud1) a.get(this)).g();
+    }
+
+    public final Object e() {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = a;
+        while (true) {
+            ud1 ud1Var = (ud1) atomicReferenceFieldUpdater.get(this);
+            Object m = ud1Var.m();
+            if (m != ud1.h) {
+                return m;
+            }
+            x.a(a, this, ud1Var, ud1Var.l());
+        }
     }
 }

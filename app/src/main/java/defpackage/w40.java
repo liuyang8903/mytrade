@@ -1,68 +1,117 @@
 package defpackage;
 
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ServiceInfo;
+import android.os.Bundle;
+import android.util.Log;
+import com.google.firebase.components.ComponentRegistrar;
+import java.lang.reflect.InvocationTargetException;
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
+import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class w40 {
-    private final String a;
-    private final String b;
-    private final List c;
-    private final x40 d;
-    private final String e;
+    private final Object a;
+    private final c b;
 
-    public w40(String str, String str2, List list, x40 x40Var, String str3) {
-        v11.e(list, "servers");
-        this.a = str;
-        this.b = str2;
-        this.c = list;
-        this.d = x40Var;
-        this.e = str3;
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class b implements c {
+        private final Class a;
 
-    public final x40 a() {
-        return this.d;
-    }
-
-    public final List b() {
-        return this.c;
-    }
-
-    public final String c() {
-        return this.a;
-    }
-
-    public final String d() {
-        return this.e;
-    }
-
-    public final String e() {
-        return this.b;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        private Bundle b(Context context) {
+            try {
+                PackageManager packageManager = context.getPackageManager();
+                if (packageManager == null) {
+                    Log.w("ComponentDiscovery", "Context has no PackageManager.");
+                    return null;
+                }
+                ServiceInfo serviceInfo = packageManager.getServiceInfo(new ComponentName(context, (Class<?>) this.a), ChatMessage.IS_IMAGE);
+                if (serviceInfo != null) {
+                    return serviceInfo.metaData;
+                }
+                Log.w("ComponentDiscovery", this.a + " has no service info.");
+                return null;
+            } catch (PackageManager.NameNotFoundException unused) {
+                Log.w("ComponentDiscovery", "Application info not found.");
+                return null;
+            }
         }
-        if (!(obj instanceof w40)) {
-            return false;
+
+        @Override // w40.c
+        /* renamed from: c, reason: merged with bridge method [inline-methods] */
+        public List a(Context context) {
+            Bundle b = b(context);
+            if (b == null) {
+                Log.w("ComponentDiscovery", "Could not retrieve metadata, returning empty list of registrars.");
+                return Collections.EMPTY_LIST;
+            }
+            ArrayList arrayList = new ArrayList();
+            for (String str : b.keySet()) {
+                if ("com.google.firebase.components.ComponentRegistrar".equals(b.get(str)) && str.startsWith("com.google.firebase.components:")) {
+                    arrayList.add(str.substring(31));
+                }
+            }
+            return arrayList;
         }
-        w40 w40Var = (w40) obj;
-        return v11.a(this.a, w40Var.a) && v11.a(this.b, w40Var.b) && v11.a(this.c, w40Var.c) && v11.a(this.d, w40Var.d) && v11.a(this.e, w40Var.e);
+
+        private b(Class cls) {
+            this.a = cls;
+        }
     }
 
-    public int hashCode() {
-        String str = this.a;
-        int hashCode = (str == null ? 0 : str.hashCode()) * 31;
-        String str2 = this.b;
-        int hashCode2 = (((hashCode + (str2 == null ? 0 : str2.hashCode())) * 31) + this.c.hashCode()) * 31;
-        x40 x40Var = this.d;
-        int hashCode3 = (hashCode2 + (x40Var == null ? 0 : x40Var.hashCode())) * 31;
-        String str3 = this.e;
-        return hashCode3 + (str3 != null ? str3.hashCode() : 0);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    interface c {
+        List a(Object obj);
     }
 
-    public String toString() {
-        return "ConfirmData(utmCampaign=" + this.a + ", utmSource=" + this.b + ", servers=" + this.c + ", geo=" + this.d + ", utmCookie=" + this.e + ")";
+    w40(Object obj, c cVar) {
+        this.a = obj;
+        this.b = cVar;
+    }
+
+    public static w40 c(Context context, Class cls) {
+        return new w40(context, new b(cls));
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static ComponentRegistrar d(String str) {
+        try {
+            Class<?> cls = Class.forName(str);
+            if (ComponentRegistrar.class.isAssignableFrom(cls)) {
+                return (ComponentRegistrar) cls.getDeclaredConstructor(null).newInstance(null);
+            }
+            throw new q61(String.format("Class %s is not an instance of %s", str, "com.google.firebase.components.ComponentRegistrar"));
+        } catch (ClassNotFoundException unused) {
+            Log.w("ComponentDiscovery", String.format("Class %s is not an found.", str));
+            return null;
+        } catch (IllegalAccessException e) {
+            throw new q61(String.format("Could not instantiate %s.", str), e);
+        } catch (InstantiationException e2) {
+            throw new q61(String.format("Could not instantiate %s.", str), e2);
+        } catch (NoSuchMethodException e3) {
+            throw new q61(String.format("Could not instantiate %s", str), e3);
+        } catch (InvocationTargetException e4) {
+            throw new q61(String.format("Could not instantiate %s", str), e4);
+        }
+    }
+
+    public List b() {
+        ArrayList arrayList = new ArrayList();
+        for (final String str : this.b.a(this.a)) {
+            arrayList.add(new z72() { // from class: v40
+                @Override // defpackage.z72
+                public final Object get() {
+                    ComponentRegistrar d;
+                    d = w40.d(str);
+                    return d;
+                }
+            });
+        }
+        return arrayList;
     }
 }

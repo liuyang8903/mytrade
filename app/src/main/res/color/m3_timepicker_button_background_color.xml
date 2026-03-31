@@ -6,5 +6,5 @@
         android:color="?attr/colorTertiaryContainer"/>
     <item
         android:state_checked="false"
-        android:color="?attr/colorSurface"/>
+        android:color="@android:color/transparent"/>
 </selector>

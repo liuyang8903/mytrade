@@ -2,18 +2,8 @@ package defpackage;
 
 import android.app.Activity;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class u2 {
-    public static final u2 a = new u2();
-
-    private u2() {
-    }
-
-    public final boolean a(Activity activity) {
-        boolean isInMultiWindowMode;
-        v11.e(activity, "activity");
-        isInMultiWindowMode = activity.isInMultiWindowMode();
-        return isInMultiWindowMode;
-    }
+public interface u2 {
+    void f(Activity activity);
 }

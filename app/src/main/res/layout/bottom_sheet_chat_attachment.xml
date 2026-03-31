@@ -6,7 +6,8 @@
     android:paddingBottom="16dp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:layout_marginTop="16dp">
+    android:layout_marginTop="16dp"
+    android:paddingHorizontal="16dp">
     <TextView
         android:textSize="@dimen/title_size"
         android:textStyle="bold"
@@ -16,13 +17,15 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="@string/chat_attachment"/>
+        android:text="@string/chat_attachment"
+        android:paddingVertical="12dp"/>
     <View
         android:background="@color/gray_11"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_marginTop="8dp"
-        android:layout_marginBottom="8dp"/>
+        android:layout_marginBottom="8dp"
+        android:layout_marginVertical="8dp"/>
     <androidx.appcompat.widget.AppCompatTextView
         android:textSize="@dimen/text_size_regular"
         android:textColor="@color/text"
@@ -37,6 +40,7 @@
         android:layout_height="wrap_content"
         android:text="@string/document_from_camera"
         android:drawablePadding="12dp"
+        android:paddingVertical="16dp"
         app:drawableStartCompat="@drawable/ic_camera"/>
     <androidx.appcompat.widget.AppCompatTextView
         android:textSize="@dimen/text_size_regular"
@@ -52,6 +56,7 @@
         android:layout_height="wrap_content"
         android:text="@string/document_from_gallery"
         android:drawablePadding="12dp"
+        android:paddingVertical="16dp"
         app:drawableStartCompat="@drawable/ic_photo_library"/>
     <androidx.appcompat.widget.AppCompatTextView
         android:textSize="@dimen/text_size_regular"
@@ -67,5 +72,6 @@
         android:layout_height="wrap_content"
         android:text="@string/document_from_file"
         android:drawablePadding="12dp"
+        android:paddingVertical="16dp"
         app:drawableStartCompat="@drawable/if_file"/>
 </LinearLayout>

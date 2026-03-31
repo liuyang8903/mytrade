@@ -1,90 +1,90 @@
 package androidx.lifecycle;
 
 import android.app.Application;
-import defpackage.a41;
-import defpackage.by2;
-import defpackage.c41;
-import defpackage.d5;
-import defpackage.dy2;
-import defpackage.fy2;
-import defpackage.gy2;
-import defpackage.sa0;
-import defpackage.tx2;
-import defpackage.v11;
-import defpackage.wb0;
-import defpackage.z31;
-import defpackage.z80;
+import defpackage.k61;
+import defpackage.la0;
+import defpackage.lb3;
+import defpackage.qc0;
+import defpackage.t81;
+import defpackage.tb3;
+import defpackage.u81;
+import defpackage.ud0;
+import defpackage.vb3;
+import defpackage.w81;
+import defpackage.xb3;
+import defpackage.y4;
+import defpackage.yb3;
 import java.lang.reflect.InvocationTargetException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class f0 {
     public static final b b = new b(null);
-    public static final z80.c c;
-    private final by2 a;
+    public static final la0.c c;
+    private final tb3 a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b {
-        public /* synthetic */ b(sa0 sa0Var) {
+        public /* synthetic */ b(qc0 qc0Var) {
             this();
         }
 
-        public static /* synthetic */ f0 c(b bVar, fy2 fy2Var, c cVar, z80 z80Var, int i, Object obj) {
+        public static /* synthetic */ f0 c(b bVar, xb3 xb3Var, c cVar, la0 la0Var, int i, Object obj) {
             if ((i & 2) != 0) {
-                cVar = wb0.a;
+                cVar = ud0.a;
             }
             if ((i & 4) != 0) {
-                z80Var = z80.b.c;
+                la0Var = la0.b.c;
             }
-            return bVar.a(fy2Var, cVar, z80Var);
+            return bVar.a(xb3Var, cVar, la0Var);
         }
 
-        public static /* synthetic */ f0 d(b bVar, gy2 gy2Var, c cVar, z80 z80Var, int i, Object obj) {
+        public static /* synthetic */ f0 d(b bVar, yb3 yb3Var, c cVar, la0 la0Var, int i, Object obj) {
             if ((i & 2) != 0) {
-                cVar = dy2.a.d(gy2Var);
+                cVar = vb3.a.d(yb3Var);
             }
             if ((i & 4) != 0) {
-                z80Var = dy2.a.c(gy2Var);
+                la0Var = vb3.a.c(yb3Var);
             }
-            return bVar.b(gy2Var, cVar, z80Var);
+            return bVar.b(yb3Var, cVar, la0Var);
         }
 
-        public final f0 a(fy2 fy2Var, c cVar, z80 z80Var) {
-            v11.e(fy2Var, "store");
-            v11.e(cVar, "factory");
-            v11.e(z80Var, "extras");
-            return new f0(fy2Var, cVar, z80Var);
+        public final f0 a(xb3 xb3Var, c cVar, la0 la0Var) {
+            k61.e(xb3Var, "store");
+            k61.e(cVar, "factory");
+            k61.e(la0Var, "extras");
+            return new f0(xb3Var, cVar, la0Var);
         }
 
-        public final f0 b(gy2 gy2Var, c cVar, z80 z80Var) {
-            v11.e(gy2Var, "owner");
-            v11.e(cVar, "factory");
-            v11.e(z80Var, "extras");
-            return new f0(gy2Var.r(), cVar, z80Var);
+        public final f0 b(yb3 yb3Var, c cVar, la0 la0Var) {
+            k61.e(yb3Var, "owner");
+            k61.e(cVar, "factory");
+            k61.e(la0Var, "extras");
+            return new f0(yb3Var.r(), cVar, la0Var);
         }
 
         private b() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
-        tx2 a(Class cls);
+        lb3 a(Class cls);
 
-        tx2 b(Class cls, z80 z80Var);
+        lb3 b(Class cls, la0 la0Var);
 
-        tx2 c(c41 c41Var, z80 z80Var);
+        lb3 c(w81 w81Var, la0 la0Var);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class d implements c {
         private static d b;
         public static final a a = new a(null);
-        public static final z80.c c = f0.c;
+        public static final la0.c c = f0.c;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static final class a {
-            public /* synthetic */ a(sa0 sa0Var) {
+            public /* synthetic */ a(qc0 qc0Var) {
                 this();
             }
 
@@ -93,7 +93,7 @@ public class f0 {
                     d.b = new d();
                 }
                 d dVar = d.b;
-                v11.b(dVar);
+                k61.b(dVar);
                 return dVar;
             }
 
@@ -102,97 +102,97 @@ public class f0 {
         }
 
         @Override // androidx.lifecycle.f0.c
-        public tx2 a(Class cls) {
-            v11.e(cls, "modelClass");
-            return a41.a.a(cls);
+        public lb3 a(Class cls) {
+            k61.e(cls, "modelClass");
+            return u81.a.a(cls);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public tx2 b(Class cls, z80 z80Var) {
-            v11.e(cls, "modelClass");
-            v11.e(z80Var, "extras");
+        public lb3 b(Class cls, la0 la0Var) {
+            k61.e(cls, "modelClass");
+            k61.e(la0Var, "extras");
             return a(cls);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public tx2 c(c41 c41Var, z80 z80Var) {
-            v11.e(c41Var, "modelClass");
-            v11.e(z80Var, "extras");
-            return b(z31.a(c41Var), z80Var);
+        public lb3 c(w81 w81Var, la0 la0Var) {
+            k61.e(w81Var, "modelClass");
+            k61.e(la0Var, "extras");
+            return b(t81.a(w81Var), la0Var);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class e {
-        public abstract void d(tx2 tx2Var);
+        public abstract void d(lb3 lb3Var);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class f implements z80.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class f implements la0.c {
     }
 
     static {
-        z80.a aVar = z80.b;
+        la0.a aVar = la0.b;
         c = new f();
     }
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public f0(fy2 fy2Var, c cVar) {
-        this(fy2Var, cVar, null, 4, null);
-        v11.e(fy2Var, "store");
-        v11.e(cVar, "factory");
+    public f0(xb3 xb3Var, c cVar) {
+        this(xb3Var, cVar, null, 4, null);
+        k61.e(xb3Var, "store");
+        k61.e(cVar, "factory");
     }
 
-    public final tx2 a(c41 c41Var) {
-        v11.e(c41Var, "modelClass");
-        return by2.e(this.a, c41Var, null, 2, null);
+    public final lb3 a(w81 w81Var) {
+        k61.e(w81Var, "modelClass");
+        return tb3.e(this.a, w81Var, null, 2, null);
     }
 
-    public tx2 b(Class cls) {
-        v11.e(cls, "modelClass");
-        return a(z31.c(cls));
+    public lb3 b(Class cls) {
+        k61.e(cls, "modelClass");
+        return a(t81.c(cls));
     }
 
-    public final tx2 c(String str, c41 c41Var) {
-        v11.e(str, "key");
-        v11.e(c41Var, "modelClass");
-        return this.a.d(c41Var, str);
+    public final lb3 c(String str, w81 w81Var) {
+        k61.e(str, "key");
+        k61.e(w81Var, "modelClass");
+        return this.a.d(w81Var, str);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends d {
-        public static final C0025a e = new C0025a(null);
+        public static final C0024a e = new C0024a(null);
         private static a f;
-        public static final z80.c g;
+        public static final la0.c g;
         private final Application d;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.lifecycle.f0$a$a, reason: collision with other inner class name */
-        public static final class C0025a {
-            public /* synthetic */ C0025a(sa0 sa0Var) {
+        public static final class C0024a {
+            public /* synthetic */ C0024a(qc0 qc0Var) {
                 this();
             }
 
             public final a a(Application application) {
-                v11.e(application, "application");
+                k61.e(application, "application");
                 if (a.f == null) {
                     a.f = new a(application);
                 }
                 a aVar = a.f;
-                v11.b(aVar);
+                k61.b(aVar);
                 return aVar;
             }
 
-            private C0025a() {
+            private C0024a() {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        public static final class b implements z80.c {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static final class b implements la0.c {
         }
 
         static {
-            z80.a aVar = z80.b;
+            la0.a aVar = la0.b;
             g = new b();
         }
 
@@ -200,14 +200,14 @@ public class f0 {
             this.d = application;
         }
 
-        private final tx2 h(Class cls, Application application) {
-            if (!d5.class.isAssignableFrom(cls)) {
+        private final lb3 h(Class cls, Application application) {
+            if (!y4.class.isAssignableFrom(cls)) {
                 return super.a(cls);
             }
             try {
-                tx2 tx2Var = (tx2) cls.getConstructor(Application.class).newInstance(application);
-                v11.b(tx2Var);
-                return tx2Var;
+                lb3 lb3Var = (lb3) cls.getConstructor(Application.class).newInstance(application);
+                k61.b(lb3Var);
+                return lb3Var;
             } catch (IllegalAccessException e2) {
                 throw new RuntimeException("Cannot create an instance of " + cls, e2);
             } catch (InstantiationException e3) {
@@ -220,8 +220,8 @@ public class f0 {
         }
 
         @Override // androidx.lifecycle.f0.d, androidx.lifecycle.f0.c
-        public tx2 a(Class cls) {
-            v11.e(cls, "modelClass");
+        public lb3 a(Class cls) {
+            k61.e(cls, "modelClass");
             Application application = this.d;
             if (application != null) {
                 return h(cls, application);
@@ -230,17 +230,17 @@ public class f0 {
         }
 
         @Override // androidx.lifecycle.f0.d, androidx.lifecycle.f0.c
-        public tx2 b(Class cls, z80 z80Var) {
-            v11.e(cls, "modelClass");
-            v11.e(z80Var, "extras");
+        public lb3 b(Class cls, la0 la0Var) {
+            k61.e(cls, "modelClass");
+            k61.e(la0Var, "extras");
             if (this.d != null) {
                 return a(cls);
             }
-            Application application = (Application) z80Var.a(g);
+            Application application = (Application) la0Var.a(g);
             if (application != null) {
                 return h(cls, application);
             }
-            if (d5.class.isAssignableFrom(cls)) {
+            if (y4.class.isAssignableFrom(cls)) {
                 throw new IllegalArgumentException("CreationExtras must have an application by `APPLICATION_KEY`");
             }
             return super.a(cls);
@@ -253,24 +253,24 @@ public class f0 {
         /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
         public a(Application application) {
             this(application, 0);
-            v11.e(application, "application");
+            k61.e(application, "application");
         }
     }
 
-    private f0(by2 by2Var) {
-        this.a = by2Var;
+    private f0(tb3 tb3Var) {
+        this.a = tb3Var;
     }
 
-    public /* synthetic */ f0(fy2 fy2Var, c cVar, z80 z80Var, int i, sa0 sa0Var) {
-        this(fy2Var, cVar, (i & 4) != 0 ? z80.b.c : z80Var);
+    public /* synthetic */ f0(xb3 xb3Var, c cVar, la0 la0Var, int i, qc0 qc0Var) {
+        this(xb3Var, cVar, (i & 4) != 0 ? la0.b.c : la0Var);
     }
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public f0(fy2 fy2Var, c cVar, z80 z80Var) {
-        this(new by2(fy2Var, cVar, z80Var));
-        v11.e(fy2Var, "store");
-        v11.e(cVar, "factory");
-        v11.e(z80Var, "defaultCreationExtras");
+    public f0(xb3 xb3Var, c cVar, la0 la0Var) {
+        this(new tb3(xb3Var, cVar, la0Var));
+        k61.e(xb3Var, "store");
+        k61.e(cVar, "factory");
+        k61.e(la0Var, "defaultCreationExtras");
     }
 
     /* JADX WARN: Illegal instructions before constructor call */
@@ -278,25 +278,25 @@ public class f0 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public f0(defpackage.gy2 r4) {
+    public f0(defpackage.yb3 r4) {
         /*
             r3 = this;
             java.lang.String r0 = "owner"
-            defpackage.v11.e(r4, r0)
-            fy2 r0 = r4.r()
-            dy2 r1 = defpackage.dy2.a
+            defpackage.k61.e(r4, r0)
+            xb3 r0 = r4.r()
+            vb3 r1 = defpackage.vb3.a
             androidx.lifecycle.f0$c r2 = r1.d(r4)
-            z80 r4 = r1.c(r4)
+            la0 r4 = r1.c(r4)
             r3.<init>(r0, r2, r4)
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.lifecycle.f0.<init>(gy2):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.lifecycle.f0.<init>(yb3):void");
     }
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public f0(gy2 gy2Var, c cVar) {
-        this(gy2Var.r(), cVar, dy2.a.c(gy2Var));
-        v11.e(gy2Var, "owner");
-        v11.e(cVar, "factory");
+    public f0(yb3 yb3Var, c cVar) {
+        this(yb3Var.r(), cVar, vb3.a.c(yb3Var));
+        k61.e(yb3Var, "owner");
+        k61.e(cVar, "factory");
     }
 }

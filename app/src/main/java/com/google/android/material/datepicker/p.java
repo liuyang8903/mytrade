@@ -3,14 +3,14 @@ package com.google.android.material.datepicker;
 import android.content.res.Resources;
 import android.icu.text.DateFormat;
 import android.icu.text.DisplayContext;
-import defpackage.w12;
+import defpackage.gb2;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Locale;
 import java.util.TimeZone;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class p {
     static AtomicReference a = new AtomicReference();
@@ -69,9 +69,9 @@ abstract class p {
 
     static String h(Resources resources, SimpleDateFormat simpleDateFormat) {
         String pattern = simpleDateFormat.toPattern();
-        String string = resources.getString(w12.R);
-        String string2 = resources.getString(w12.Q);
-        String string3 = resources.getString(w12.P);
+        String string = resources.getString(gb2.S);
+        String string2 = resources.getString(gb2.R);
+        String string3 = resources.getString(gb2.Q);
         if (Locale.getDefault().getLanguage().equals(Locale.KOREAN.getLanguage())) {
             pattern = pattern.replaceAll("d+", "d").replaceAll("M+", "M").replaceAll("y+", "y");
         }

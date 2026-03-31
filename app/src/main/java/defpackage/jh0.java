@@ -1,53 +1,34 @@
 package defpackage;
 
-import android.text.Editable;
-import android.view.inputmethod.EditorInfo;
-import android.view.inputmethod.InputConnection;
-import android.view.inputmethod.InputConnectionWrapper;
-import android.widget.TextView;
-import androidx.emoji2.text.e;
+import android.content.Context;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class jh0 extends InputConnectionWrapper {
-    private final TextView a;
-    private final a b;
+public class jh0 {
+    private final Context a;
+    private final yo2 b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static class a {
-        public boolean a(InputConnection inputConnection, Editable editable, int i, int i2, boolean z) {
-            return e.f(inputConnection, editable, i, i2, z);
+    public jh0(Context context, yo2 yo2Var) {
+        this.a = context;
+        this.b = yo2Var;
+    }
+
+    public boolean a() {
+        int b = b();
+        return b != 1 ? b == 2 : et1.a(this.a) == 4;
+    }
+
+    public int b() {
+        return this.b.getInt("Chat.DownloadPolicy", 2);
+    }
+
+    public void c(int i) {
+        if (i < 0) {
+            i = 0;
         }
-
-        public void b(EditorInfo editorInfo) {
-            if (e.i()) {
-                e.c().v(editorInfo);
-            }
+        if (i > 2) {
+            i = 2;
         }
-    }
-
-    jh0(TextView textView, InputConnection inputConnection, EditorInfo editorInfo) {
-        this(textView, inputConnection, editorInfo, new a());
-    }
-
-    private Editable a() {
-        return this.a.getEditableText();
-    }
-
-    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
-    public boolean deleteSurroundingText(int i, int i2) {
-        return this.b.a(this, a(), i, i2, false) || super.deleteSurroundingText(i, i2);
-    }
-
-    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
-    public boolean deleteSurroundingTextInCodePoints(int i, int i2) {
-        return this.b.a(this, a(), i, i2, true) || super.deleteSurroundingTextInCodePoints(i, i2);
-    }
-
-    jh0(TextView textView, InputConnection inputConnection, EditorInfo editorInfo, a aVar) {
-        super(inputConnection, false);
-        this.a = textView;
-        this.b = aVar;
-        aVar.b(editorInfo);
+        this.b.putInt("Chat.DownloadPolicy", i);
     }
 }

@@ -1,20 +1,17 @@
 package defpackage;
 
-import android.content.Context;
-import androidx.appcompat.view.menu.e;
-import androidx.appcompat.view.menu.g;
-import androidx.appcompat.view.menu.m;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class am1 extends m {
-    public am1(Context context, zl1 zl1Var, g gVar) {
-        super(context, zl1Var, gVar);
+public final class am1 extends pl1 {
+    public static final am1 c = new am1();
+
+    private am1() {
+        super(8, 9);
     }
 
-    @Override // androidx.appcompat.view.menu.e
-    public void N(boolean z) {
-        super.N(z);
-        ((e) j0()).N(z);
+    @Override // defpackage.pl1
+    public void b(fw2 fw2Var) {
+        k61.e(fw2Var, "db");
+        fw2Var.r("ALTER TABLE workspec ADD COLUMN `run_in_foreground` INTEGER NOT NULL DEFAULT 0");
     }
 }

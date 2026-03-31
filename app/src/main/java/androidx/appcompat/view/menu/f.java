@@ -8,9 +8,9 @@ import android.view.Window;
 import android.view.WindowManager;
 import androidx.appcompat.app.a;
 import androidx.appcompat.view.menu.j;
-import defpackage.q12;
+import defpackage.ab2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class f implements DialogInterface.OnKeyListener, DialogInterface.OnClickListener, DialogInterface.OnDismissListener, j.a {
     private e m;
@@ -51,20 +51,20 @@ class f implements DialogInterface.OnKeyListener, DialogInterface.OnClickListene
 
     public void d(IBinder iBinder) {
         e eVar = this.m;
-        a.C0006a c0006a = new a.C0006a(eVar.w());
-        c cVar = new c(c0006a.b(), q12.l);
+        a.C0007a c0007a = new a.C0007a(eVar.w());
+        c cVar = new c(c0007a.b(), ab2.l);
         this.o = cVar;
         cVar.g(this);
         this.m.b(this.o);
-        c0006a.c(this.o.a(), this);
+        c0007a.c(this.o.a(), this);
         View A = eVar.A();
         if (A != null) {
-            c0006a.d(A);
+            c0007a.e(A);
         } else {
-            c0006a.e(eVar.y()).p(eVar.z());
+            c0007a.f(eVar.y()).u(eVar.z());
         }
-        c0006a.k(this);
-        androidx.appcompat.app.a a = c0006a.a();
+        c0007a.n(this);
+        androidx.appcompat.app.a a = c0007a.a();
         this.n = a;
         a.setOnDismissListener(this);
         WindowManager.LayoutParams attributes = this.n.getWindow().getAttributes();

@@ -7,20 +7,19 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Parcelable;
 import android.text.TextUtils;
-import defpackage.an3;
-import defpackage.dv3;
-import defpackage.fs3;
-import defpackage.i10;
-import defpackage.kw1;
-import defpackage.pc3;
-import defpackage.pu3;
-import defpackage.qm3;
-import defpackage.sm3;
-import defpackage.tc3;
-import defpackage.wm3;
-import defpackage.xi2;
-import defpackage.ym3;
-import defpackage.yv3;
+import defpackage.bc4;
+import defpackage.c34;
+import defpackage.e34;
+import defpackage.gb4;
+import defpackage.i20;
+import defpackage.i84;
+import defpackage.sa4;
+import defpackage.ts3;
+import defpackage.u24;
+import defpackage.uu2;
+import defpackage.w24;
+import defpackage.x42;
+import defpackage.xs3;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -33,16 +32,16 @@ import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class m6 extends u3 {
     protected l6 c;
-    private ym3 d;
+    private c34 d;
     private final Set e;
     private boolean f;
     private final AtomicReference g;
     private final Object h;
-    private tc3 i;
+    private xs3 i;
     private int j;
     private final AtomicLong k;
     private long l;
@@ -58,7 +57,7 @@ public final class m6 extends u3 {
         this.o = true;
         this.p = new a6(this);
         this.g = new AtomicReference();
-        this.i = new tc3(null, null);
+        this.i = new xs3(null, null);
         this.j = 100;
         this.l = -1L;
         this.m = 100;
@@ -110,40 +109,40 @@ public final class m6 extends u3 {
         }
         m6Var.a.b().q().a("Recording app launch after enabling measurement for the first time (FE)");
         f0();
-        dv3.c();
+        gb4.c();
         if (m6Var.a.z().B(null, z2.f0)) {
             m6Var.a.M().d.a();
         }
         m6Var.a.a().z(new q5(this));
     }
 
-    static /* bridge */ /* synthetic */ void b0(m6 m6Var, tc3 tc3Var, tc3 tc3Var2) {
+    static /* bridge */ /* synthetic */ void b0(m6 m6Var, xs3 xs3Var, xs3 xs3Var2) {
         boolean z;
-        pc3[] pc3VarArr = {pc3.ANALYTICS_STORAGE, pc3.AD_STORAGE};
+        ts3[] ts3VarArr = {ts3.ANALYTICS_STORAGE, ts3.AD_STORAGE};
         int i = 0;
         while (true) {
             if (i >= 2) {
                 z = false;
                 break;
             }
-            pc3 pc3Var = pc3VarArr[i];
-            if (!tc3Var2.i(pc3Var) && tc3Var.i(pc3Var)) {
+            ts3 ts3Var = ts3VarArr[i];
+            if (!xs3Var2.i(ts3Var) && xs3Var.i(ts3Var)) {
                 z = true;
                 break;
             }
             i++;
         }
-        boolean l = tc3Var.l(tc3Var2, pc3.ANALYTICS_STORAGE, pc3.AD_STORAGE);
+        boolean l = xs3Var.l(xs3Var2, ts3.ANALYTICS_STORAGE, ts3.AD_STORAGE);
         if (z || l) {
             m6Var.a.B().v();
         }
     }
 
-    static /* synthetic */ void c0(m6 m6Var, tc3 tc3Var, int i, long j, boolean z, boolean z2) {
+    static /* synthetic */ void c0(m6 m6Var, xs3 xs3Var, int i, long j, boolean z, boolean z2) {
         m6Var.h();
         m6Var.i();
-        if (j <= m6Var.l && tc3.j(m6Var.m, i)) {
-            m6Var.a.b().u().b("Dropped out-of-date consent setting, proposed settings", tc3Var);
+        if (j <= m6Var.l && xs3.j(m6Var.m, i)) {
+            m6Var.a.b().u().b("Dropped out-of-date consent setting, proposed settings", xs3Var);
             return;
         }
         x3 F = m6Var.a.F();
@@ -154,7 +153,7 @@ public final class m6 extends u3 {
             return;
         }
         SharedPreferences.Editor edit = F.o().edit();
-        edit.putString("consent_settings", tc3Var.h());
+        edit.putString("consent_settings", xs3Var.h());
         edit.putInt("consent_source", i);
         edit.apply();
         m6Var.l = j;
@@ -210,29 +209,29 @@ public final class m6 extends u3 {
     }
 
     public final void E(Bundle bundle, long j) {
-        kw1.l(bundle);
+        x42.l(bundle);
         Bundle bundle2 = new Bundle(bundle);
         if (!TextUtils.isEmpty(bundle2.getString("app_id"))) {
             this.a.b().w().a("Package name should be null when calling setConditionalUserProperty");
         }
         bundle2.remove("app_id");
-        kw1.l(bundle2);
-        qm3.a(bundle2, "app_id", String.class, null);
-        qm3.a(bundle2, "origin", String.class, null);
-        qm3.a(bundle2, "name", String.class, null);
-        qm3.a(bundle2, "value", Object.class, null);
-        qm3.a(bundle2, "trigger_event_name", String.class, null);
-        qm3.a(bundle2, "trigger_timeout", Long.class, 0L);
-        qm3.a(bundle2, "timed_out_event_name", String.class, null);
-        qm3.a(bundle2, "timed_out_event_params", Bundle.class, null);
-        qm3.a(bundle2, "triggered_event_name", String.class, null);
-        qm3.a(bundle2, "triggered_event_params", Bundle.class, null);
-        qm3.a(bundle2, "time_to_live", Long.class, 0L);
-        qm3.a(bundle2, "expired_event_name", String.class, null);
-        qm3.a(bundle2, "expired_event_params", Bundle.class, null);
-        kw1.f(bundle2.getString("name"));
-        kw1.f(bundle2.getString("origin"));
-        kw1.l(bundle2.get("value"));
+        x42.l(bundle2);
+        u24.a(bundle2, "app_id", String.class, null);
+        u24.a(bundle2, "origin", String.class, null);
+        u24.a(bundle2, "name", String.class, null);
+        u24.a(bundle2, "value", Object.class, null);
+        u24.a(bundle2, "trigger_event_name", String.class, null);
+        u24.a(bundle2, "trigger_timeout", Long.class, 0L);
+        u24.a(bundle2, "timed_out_event_name", String.class, null);
+        u24.a(bundle2, "timed_out_event_params", Bundle.class, null);
+        u24.a(bundle2, "triggered_event_name", String.class, null);
+        u24.a(bundle2, "triggered_event_params", Bundle.class, null);
+        u24.a(bundle2, "time_to_live", Long.class, 0L);
+        u24.a(bundle2, "expired_event_name", String.class, null);
+        u24.a(bundle2, "expired_event_params", Bundle.class, null);
+        x42.f(bundle2.getString("name"));
+        x42.f(bundle2.getString("origin"));
+        x42.l(bundle2.get("value"));
         bundle2.putLong("creation_timestamp", j);
         String string = bundle2.getString("name");
         Object obj = bundle2.get("value");
@@ -249,7 +248,7 @@ public final class m6 extends u3 {
             this.a.b().r().c("Unable to normalize conditional user property value", this.a.D().f(string), obj);
             return;
         }
-        qm3.b(bundle2, p);
+        u24.b(bundle2, p);
         long j2 = bundle2.getLong("trigger_timeout");
         if (!TextUtils.isEmpty(bundle2.getString("trigger_event_name"))) {
             this.a.z();
@@ -269,76 +268,81 @@ public final class m6 extends u3 {
 
     public final void F(Bundle bundle, int i, long j) {
         i();
-        String g = tc3.g(bundle);
+        String g = xs3.g(bundle);
         if (g != null) {
             this.a.b().x().b("Ignoring invalid consent setting", g);
             this.a.b().x().a("Valid consent values are 'granted', 'denied'");
         }
-        G(tc3.a(bundle), i, j);
+        G(xs3.a(bundle), i, j);
     }
 
-    public final void G(tc3 tc3Var, int i, long j) {
-        tc3 tc3Var2;
+    public final void G(xs3 xs3Var, int i, long j) {
+        xs3 xs3Var2;
         boolean z;
         boolean z2;
+        xs3 xs3Var3;
+        int i2;
         boolean z3;
-        tc3 tc3Var3;
         i();
-        if (i != -10 && tc3Var.e() == null && tc3Var.f() == null) {
+        if (i != -10 && xs3Var.e() == null && xs3Var.f() == null) {
             this.a.b().x().a("Discarding empty consent settings");
             return;
         }
         synchronized (this.h) {
             try {
-                tc3Var2 = this.i;
+                xs3Var2 = this.i;
                 boolean z4 = false;
-                if (tc3.j(i, this.j)) {
-                    z = tc3Var.k(this.i);
-                    pc3 pc3Var = pc3.ANALYTICS_STORAGE;
+                if (xs3.j(i, this.j)) {
+                    z = xs3Var.k(this.i);
+                    ts3 ts3Var = ts3.ANALYTICS_STORAGE;
                     z2 = true;
-                    if (tc3Var.i(pc3Var) && !this.i.i(pc3Var)) {
+                    if (xs3Var.i(ts3Var) && !this.i.i(ts3Var)) {
                         z4 = true;
                     }
-                    tc3Var = tc3Var.d(this.i);
-                    this.i = tc3Var;
+                    xs3 d = xs3Var.d(this.i);
+                    this.i = d;
                     this.j = i;
-                    z3 = z4;
+                    boolean z5 = z4;
+                    xs3Var3 = d;
+                    i2 = -10;
+                    z3 = z5;
                 } else {
                     z = false;
                     z2 = false;
+                    xs3Var3 = xs3Var;
+                    i2 = -10;
                     z3 = false;
                 }
-                tc3Var3 = tc3Var;
             } catch (Throwable th) {
                 throw th;
             }
         }
         if (!z2) {
-            this.a.b().u().b("Ignoring lower-priority consent settings, proposed settings", tc3Var3);
+            this.a.b().u().b("Ignoring lower-priority consent settings, proposed settings", xs3Var3);
             return;
         }
         long andIncrement = this.k.getAndIncrement();
         if (z) {
             this.g.set(null);
-            this.a.a().A(new g6(this, tc3Var3, j, i, andIncrement, z3, tc3Var2));
+            this.a.a().A(new g6(this, xs3Var3, j, i, andIncrement, z3, xs3Var2));
             return;
         }
-        h6 h6Var = new h6(this, tc3Var3, i, andIncrement, z3, tc3Var2);
-        if (i == 30 || i == -10) {
+        h6 h6Var = new h6(this, xs3Var3, i, andIncrement, z3, xs3Var2);
+        if (i == 30 || i == i2) {
             this.a.a().A(h6Var);
         } else {
             this.a.a().z(h6Var);
         }
     }
 
-    public final void H(ym3 ym3Var) {
-        ym3 ym3Var2;
+    public final void H(c34 c34Var) {
+        c34 c34Var2;
         h();
         i();
-        if (ym3Var != null && ym3Var != (ym3Var2 = this.d)) {
-            kw1.q(ym3Var2 == null, "EventInterceptor already set.");
+        if (c34Var != null && c34Var != (c34Var2 = this.d)) {
+            x42.q(c34Var2 == null, "EventInterceptor already set.");
         }
-        this.d = ym3Var;
+        this.d = c34Var;
     }
 
     public final void I(Boolean bool) {
@@ -346,9 +350,9 @@ public final class m6 extends u3 {
         this.a.a().z(new f6(this, bool));
     }
 
-    final void J(tc3 tc3Var) {
+    final void J(xs3 xs3Var) {
         h();
-        boolean z = (tc3Var.i(pc3.ANALYTICS_STORAGE) && tc3Var.i(pc3.AD_STORAGE)) || this.a.L().A();
+        boolean z = (xs3Var.i(ts3.ANALYTICS_STORAGE) && xs3Var.i(ts3.AD_STORAGE)) || this.a.L().A();
         if (z != this.a.p()) {
             this.a.l(z);
             x3 F = this.a.F();
@@ -365,46 +369,128 @@ public final class m6 extends u3 {
         L("auto", "_ldl", obj, true, this.a.c().a());
     }
 
-    public final void L(String str, String str2, Object obj, boolean z, long j) {
-        int i;
-        String str3 = str == null ? "app" : str;
-        if (z) {
-            i = this.a.N().n0(str2);
-        } else {
-            k9 N = this.a.N();
-            if (N.R("user property", str2)) {
-                if (N.N("user property", wm3.a, null, str2)) {
-                    N.a.z();
-                    if (N.M("user property", 24, str2)) {
-                        i = 0;
-                    }
-                } else {
-                    i = 15;
-                }
-            }
-            i = 6;
-        }
-        if (i != 0) {
-            k9 N2 = this.a.N();
-            this.a.z();
-            this.a.N().B(this.p, null, i, "_ev", N2.r(str2, 24, true), str2 != null ? str2.length() : 0);
-        } else {
-            if (obj == null) {
-                B(str3, str2, j, null);
-                return;
-            }
-            int j0 = this.a.N().j0(str2, obj);
-            if (j0 != 0) {
-                k9 N3 = this.a.N();
-                this.a.z();
-                this.a.N().B(this.p, null, j0, "_ev", N3.r(str2, 24, true), ((obj instanceof String) || (obj instanceof CharSequence)) ? obj.toString().length() : 0);
-            } else {
-                Object p = this.a.N().p(str2, obj);
-                if (p != null) {
-                    B(str3, str2, j, p);
-                }
-            }
-        }
+    /* JADX WARN: Removed duplicated region for block: B:10:0x004b  */
+    /* JADX WARN: Removed duplicated region for block: B:16:0x0071  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public final void L(java.lang.String r18, java.lang.String r19, java.lang.Object r20, boolean r21, long r22) {
+        /*
+            r17 = this;
+            r0 = r17
+            r2 = r19
+            r1 = r20
+            if (r18 != 0) goto Lb
+            java.lang.String r3 = "app"
+            goto Ld
+        Lb:
+            r3 = r18
+        Ld:
+            r4 = 0
+            r5 = 24
+            if (r21 == 0) goto L1e
+            com.google.android.gms.measurement.internal.n4 r6 = r0.a
+            com.google.android.gms.measurement.internal.k9 r6 = r6.N()
+            int r6 = r6.n0(r2)
+        L1c:
+            r13 = r6
+            goto L48
+        L1e:
+            com.google.android.gms.measurement.internal.n4 r6 = r0.a
+            com.google.android.gms.measurement.internal.k9 r6 = r6.N()
+            java.lang.String r7 = "user property"
+            boolean r8 = r6.R(r7, r2)
+            r9 = 6
+            if (r8 != 0) goto L2f
+        L2d:
+            r13 = r9
+            goto L48
+        L2f:
+            java.lang.String[] r8 = defpackage.a34.a
+            r10 = 0
+            boolean r8 = r6.N(r7, r8, r10, r2)
+            if (r8 != 0) goto L3b
+            r6 = 15
+            goto L1c
+        L3b:
+            com.google.android.gms.measurement.internal.n4 r8 = r6.a
+            r8.z()
+            boolean r6 = r6.M(r7, r5, r2)
+            if (r6 != 0) goto L47
+            goto L2d
+        L47:
+            r13 = r4
+        L48:
+            r6 = 1
+            if (r13 == 0) goto L71
+            com.google.android.gms.measurement.internal.n4 r1 = r0.a
+            com.google.android.gms.measurement.internal.k9 r1 = r1.N()
+            com.google.android.gms.measurement.internal.n4 r3 = r0.a
+            r3.z()
+            java.lang.String r15 = r1.r(r2, r5, r6)
+            if (r2 == 0) goto L60
+            int r4 = r2.length()
+        L60:
+            r16 = r4
+            com.google.android.gms.measurement.internal.n4 r1 = r0.a
+            com.google.android.gms.measurement.internal.k9 r10 = r1.N()
+            com.google.android.gms.measurement.internal.j9 r11 = r0.p
+            r12 = 0
+            java.lang.String r14 = "_ev"
+            r10.B(r11, r12, r13, r14, r15, r16)
+            return
+        L71:
+            if (r1 == 0) goto Lc4
+            com.google.android.gms.measurement.internal.n4 r7 = r0.a
+            com.google.android.gms.measurement.internal.k9 r7 = r7.N()
+            int r11 = r7.j0(r2, r1)
+            if (r11 == 0) goto Lb1
+            com.google.android.gms.measurement.internal.n4 r3 = r0.a
+            com.google.android.gms.measurement.internal.k9 r3 = r3.N()
+            com.google.android.gms.measurement.internal.n4 r7 = r0.a
+            r7.z()
+            java.lang.String r13 = r3.r(r2, r5, r6)
+            boolean r2 = r1 instanceof java.lang.String
+            if (r2 != 0) goto L99
+            boolean r2 = r1 instanceof java.lang.CharSequence
+            if (r2 == 0) goto L97
+            goto L99
+        L97:
+            r14 = r4
+            goto La2
+        L99:
+            java.lang.String r1 = r1.toString()
+            int r4 = r1.length()
+            goto L97
+        La2:
+            com.google.android.gms.measurement.internal.n4 r1 = r0.a
+            com.google.android.gms.measurement.internal.k9 r8 = r1.N()
+            com.google.android.gms.measurement.internal.j9 r9 = r0.p
+            r10 = 0
+            java.lang.String r12 = "_ev"
+            r8.B(r9, r10, r11, r12, r13, r14)
+            return
+        Lb1:
+            com.google.android.gms.measurement.internal.n4 r4 = r0.a
+            com.google.android.gms.measurement.internal.k9 r4 = r4.N()
+            java.lang.Object r5 = r4.p(r2, r1)
+            if (r5 == 0) goto Lc3
+            r1 = r3
+            r3 = r22
+            r0.B(r1, r2, r3, r5)
+        Lc3:
+            return
+        Lc4:
+            r1 = r3
+            r5 = 0
+            r0 = r17
+            r2 = r19
+            r3 = r22
+            r0.B(r1, r2, r3, r5)
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.m6.L(java.lang.String, java.lang.String, java.lang.Object, boolean, long):void");
     }
 
     /* JADX WARN: Removed duplicated region for block: B:17:0x006b  */
@@ -416,8 +502,8 @@ public final class m6 extends u3 {
     final void M(java.lang.String r9, java.lang.String r10, java.lang.Object r11, long r12) {
         /*
             r8 = this;
-            defpackage.kw1.f(r9)
-            defpackage.kw1.f(r10)
+            defpackage.x42.f(r9)
+            defpackage.x42.f(r10)
             r8.h()
             r8.i()
             java.lang.String r0 = "allow_personalized_ads"
@@ -446,8 +532,8 @@ public final class m6 extends u3 {
             com.google.android.gms.measurement.internal.n4 r0 = r8.a
             com.google.android.gms.measurement.internal.x3 r0 = r0.F()
             com.google.android.gms.measurement.internal.w3 r0 = r0.m
-            int r6 = (r4 > r2 ? 1 : (r4 == r2 ? 0 : -1))
-            if (r6 != 0) goto L4a
+            int r2 = (r4 > r2 ? 1 : (r4 == r2 ? 0 : -1))
+            if (r2 != 0) goto L4a
             java.lang.String r11 = "true"
         L4a:
             r0.b(r11)
@@ -495,17 +581,17 @@ public final class m6 extends u3 {
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.m6.M(java.lang.String, java.lang.String, java.lang.Object, long):void");
     }
 
-    public final void N(an3 an3Var) {
+    public final void N(e34 e34Var) {
         i();
-        kw1.l(an3Var);
-        if (this.e.remove(an3Var)) {
+        x42.l(e34Var);
+        if (this.e.remove(e34Var)) {
             return;
         }
         this.a.b().w().a("OnEventListener had not been registered");
     }
 
     public final int Q(String str) {
-        kw1.f(str);
+        x42.f(str);
         this.a.z();
         return 25;
     }
@@ -592,14 +678,14 @@ public final class m6 extends u3 {
             this.a.b().r().b("Timed out waiting for handle get user properties, includeInternal", Boolean.valueOf(z));
             return Collections.EMPTY_MAP;
         }
-        defpackage.c8 c8Var = new defpackage.c8(list.size());
+        defpackage.z7 z7Var = new defpackage.z7(list.size());
         for (zzlc zzlcVar : list) {
-            Object c0 = zzlcVar.c0();
-            if (c0 != null) {
-                c8Var.put(zzlcVar.n, c0);
+            Object m0 = zzlcVar.m0();
+            if (m0 != null) {
+                z7Var.put(zzlcVar.n, m0);
             }
         }
-        return c8Var;
+        return z7Var;
     }
 
     public final void f0() {
@@ -666,7 +752,7 @@ public final class m6 extends u3 {
 
     public final void o(String str, String str2, Bundle bundle) {
         long a = this.a.c().a();
-        kw1.f(str);
+        x42.f(str);
         Bundle bundle2 = new Bundle();
         bundle2.putString("name", str);
         bundle2.putLong("creation_timestamp", a);
@@ -741,9 +827,13 @@ public final class m6 extends u3 {
         Bundle bundle2 = bundle;
         if (str2 == "screen_view" || (str2 != null && str2.equals("screen_view"))) {
             this.a.K().E(bundle2, j);
-        } else {
-            A(str3, str2, j, bundle2, z2, !z2 || this.d == null || k9.W(str2), z, null);
+            return;
         }
+        boolean z3 = true;
+        if (z2 && this.d != null && !k9.W(str2)) {
+            z3 = false;
+        }
+        A(str3, str2, j, bundle2, z2, z3, z, null);
     }
 
     public final void t(String str, String str2, Bundle bundle, String str3) {
@@ -758,21 +848,26 @@ public final class m6 extends u3 {
 
     final void v(String str, String str2, long j, Bundle bundle) {
         h();
-        w(str, str2, j, bundle, true, this.d == null || k9.W(str2), true, null);
+        boolean z = true;
+        if (this.d != null && !k9.W(str2)) {
+            z = false;
+        }
+        w(str, str2, j, bundle, true, z, true, null);
     }
 
+    /* JADX WARN: Multi-variable type inference failed */
     protected final void w(String str, String str2, long j, Bundle bundle, boolean z, boolean z2, boolean z3, String str3) {
         long j2;
         boolean z4;
+        int i;
         long j3;
-        char c;
         String str4;
         ArrayList arrayList;
         long j4;
         Bundle[] bundleArr;
         String str5 = str;
-        kw1.f(str5);
-        kw1.l(bundle);
+        x42.f(str5);
+        x42.l(bundle);
         h();
         i();
         if (!this.a.o()) {
@@ -809,22 +904,22 @@ public final class m6 extends u3 {
             m6Var.a.d();
             if (!"_iap".equals(str2)) {
                 k9 N = m6Var.a.N();
-                int i = 2;
+                int i2 = 2;
                 if (N.R("event", str2)) {
-                    if (N.N("event", sm3.a, sm3.b, str2)) {
+                    if (N.N("event", w24.a, w24.b, str2)) {
                         N.a.z();
                         if (N.M("event", 40, str2)) {
-                            i = 0;
+                            i2 = 0;
                         }
                     } else {
-                        i = 13;
+                        i2 = 13;
                     }
                 }
-                if (i != 0) {
+                if (i2 != 0) {
                     m6Var.a.b().s().b("Invalid public event name. Event will not be logged (FE)", m6Var.a.D().d(str2));
                     k9 N2 = m6Var.a.N();
                     m6Var.a.z();
-                    m6Var.a.N().B(m6Var.p, null, i, "_ev", N2.r(str2, 40, true), str2 != null ? str2.length() : 0);
+                    m6Var.a.N().B(m6Var.p, null, i2, "_ev", N2.r(str2, 40, true), str2 != null ? str2.length() : 0);
                     return;
                 }
             }
@@ -843,7 +938,7 @@ public final class m6 extends u3 {
         } else {
             if (!equals) {
                 m6Var.a.b().q().c("Passing event to registered event handler (FE)", m6Var.a.D().d(str2), m6Var.a.D().b(bundle));
-                kw1.l(m6Var.d);
+                x42.l(m6Var.d);
                 m6Var.d.a(str5, str2, bundle, j);
                 return;
             }
@@ -859,34 +954,34 @@ public final class m6 extends u3 {
                 m6Var.a.N().B(m6Var.p, str3, k0, "_ev", N3.r(str2, 40, true), str2 != null ? str2.length() : 0);
                 return;
             }
-            Bundle v0 = m6Var.a.N().v0(str3, str2, bundle, i10.b("_o", "_sn", "_sc", "_si"), z3);
-            kw1.l(v0);
+            Bundle v0 = m6Var.a.N().v0(str3, str2, bundle, i20.b("_o", "_sn", "_sc", "_si"), z3);
+            x42.l(v0);
             m6Var.a.d();
             if (m6Var.a.K().s(false) == null || !"_ae".equals(str2)) {
+                i = 0;
                 j3 = 0;
-                c = 0;
             } else {
                 m8 m8Var = m6Var.a.M().e;
                 j3 = 0;
                 long b = m8Var.d.a.c().b();
-                c = 0;
+                i = 0;
                 long j5 = b - m8Var.b;
                 m8Var.b = b;
                 if (j5 > 0) {
                     m6Var.a.N().w(v0, j5);
                 }
             }
-            pu3.c();
+            sa4.c();
             if (m6Var.a.z().B(null, z2.e0)) {
                 if (!"auto".equals(str5) && "_ssr".equals(str2)) {
                     k9 N4 = m6Var.a.N();
                     String string = v0.getString("_ffr");
-                    if (xi2.a(string)) {
+                    if (uu2.a(string)) {
                         string = null;
                     } else if (string != null) {
                         string = string.trim();
                     }
-                    if (fs3.a(string, N4.a.F().t.a())) {
+                    if (i84.a(string, N4.a.F().t.a())) {
                         N4.a.b().q().a("Not logging duplicate session_start_with_rollout event");
                         return;
                     }
@@ -921,14 +1016,14 @@ public final class m6 extends u3 {
             ArrayList arrayList3 = new ArrayList(v0.keySet());
             Collections.sort(arrayList3);
             int size = arrayList3.size();
-            for (int i2 = 0; i2 < size; i2++) {
-                String str6 = (String) arrayList3.get(i2);
+            for (int i3 = i; i3 < size; i3++) {
+                String str6 = (String) arrayList3.get(i3);
                 if (str6 != null) {
                     m6Var.a.N();
                     Object obj = v0.get(str6);
                     if (obj instanceof Bundle) {
                         bundleArr = new Bundle[1];
-                        bundleArr[c] = (Bundle) obj;
+                        bundleArr[i] = (Bundle) obj;
                     } else if (obj instanceof Parcelable[]) {
                         Parcelable[] parcelableArr = (Parcelable[]) obj;
                         bundleArr = (Bundle[]) Arrays.copyOf(parcelableArr, parcelableArr.length, Bundle[].class);
@@ -943,11 +1038,11 @@ public final class m6 extends u3 {
                     }
                 }
             }
-            int i3 = 0;
-            while (i3 < arrayList.size()) {
+            int i4 = i;
+            while (i4 < arrayList.size()) {
                 ArrayList arrayList5 = arrayList;
-                Bundle bundle2 = (Bundle) arrayList5.get(i3);
-                String str7 = i3 != 0 ? "_ep" : str2;
+                Bundle bundle2 = (Bundle) arrayList5.get(i4);
+                String str7 = i4 != 0 ? "_ep" : str2;
                 bundle2.putString("_o", str5);
                 if (z2) {
                     bundle2 = m6Var.a.N().u0(bundle2);
@@ -958,26 +1053,26 @@ public final class m6 extends u3 {
                 if (!z4) {
                     Iterator it = m6Var.e.iterator();
                     while (it.hasNext()) {
-                        ((an3) it.next()).a(str, str2, new Bundle(bundle3), j);
+                        ((e34) it.next()).a(str, str2, new Bundle(bundle3), j);
                     }
                 }
-                i3++;
+                i4++;
                 str5 = str;
                 j2 = j;
                 arrayList = arrayList5;
             }
             m6Var.a.d();
-            if (m6Var.a.K().s(false) == null || !str4.equals(str2)) {
+            if (m6Var.a.K().s(i) == null || !str4.equals(str2)) {
                 return;
             }
             m6Var.a.M().e.d(true, true, m6Var.a.c().b());
         }
     }
 
-    public final void x(an3 an3Var) {
+    public final void x(e34 e34Var) {
         i();
-        kw1.l(an3Var);
-        if (this.e.add(an3Var)) {
+        x42.l(e34Var);
+        if (this.e.add(e34Var)) {
             return;
         }
         this.a.b().w().a("OnEventListener already registered");
@@ -995,7 +1090,7 @@ public final class m6 extends u3 {
         o8 M = this.a.M();
         M.h();
         M.e.a();
-        yv3.c();
+        bc4.c();
         if (this.a.z().B(null, z2.u0)) {
             this.a.B().v();
         }
@@ -1005,7 +1100,7 @@ public final class m6 extends u3 {
         if (!TextUtils.isEmpty(F.a.F().t.a())) {
             F.t.b(null);
         }
-        dv3.c();
+        gb4.c();
         g z2 = F.a.z();
         y2 y2Var = z2.f0;
         if (z2.B(null, y2Var)) {
@@ -1020,7 +1115,7 @@ public final class m6 extends u3 {
         if (z) {
             this.a.L().q();
         }
-        dv3.c();
+        gb4.c();
         if (this.a.z().B(null, y2Var)) {
             this.a.M().d.a();
         }

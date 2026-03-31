@@ -9,7 +9,6 @@ import android.database.DataSetObserver;
 import android.graphics.PorterDuff;
 import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.AttributeSet;
@@ -27,13 +26,11 @@ import android.widget.SpinnerAdapter;
 import android.widget.ThemedSpinnerAdapter;
 import androidx.appcompat.app.a;
 import defpackage.a7;
-import defpackage.b7;
-import defpackage.c7;
-import defpackage.d02;
-import defpackage.jf2;
-import defpackage.tp1;
+import defpackage.n92;
+import defpackage.pq2;
+import defpackage.sx1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AppCompatSpinner extends Spinner {
     private static final int[] u = {R.attr.spinnerMode};
@@ -46,12 +43,12 @@ public class AppCompatSpinner extends Spinner {
     int s;
     final Rect t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         boolean m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -85,7 +82,7 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends t {
         final /* synthetic */ f v;
 
@@ -96,7 +93,7 @@ public class AppCompatSpinner extends Spinner {
         }
 
         @Override // androidx.appcompat.widget.t
-        public jf2 b() {
+        public pq2 b() {
             return this.v;
         }
 
@@ -110,7 +107,7 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements ViewTreeObserver.OnGlobalLayoutListener {
         b() {
         }
@@ -127,17 +124,17 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class c {
         static void a(ThemedSpinnerAdapter themedSpinnerAdapter, Resources.Theme theme) {
-            if (tp1.a(themedSpinnerAdapter.getDropDownViewTheme(), theme)) {
+            if (sx1.a(themedSpinnerAdapter.getDropDownViewTheme(), theme)) {
                 return;
             }
             themedSpinnerAdapter.setDropDownViewTheme(theme);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements g, DialogInterface.OnClickListener {
         androidx.appcompat.app.a m;
         private ListAdapter n;
@@ -209,12 +206,12 @@ public class AppCompatSpinner extends Spinner {
             if (this.n == null) {
                 return;
             }
-            a.C0006a c0006a = new a.C0006a(AppCompatSpinner.this.getPopupContext());
+            a.C0007a c0007a = new a.C0007a(AppCompatSpinner.this.getPopupContext());
             CharSequence charSequence = this.o;
             if (charSequence != null) {
-                c0006a.p(charSequence);
+                c0007a.u(charSequence);
             }
-            androidx.appcompat.app.a a = c0006a.n(this.n, AppCompatSpinner.this.getSelectedItemPosition(), this).a();
+            androidx.appcompat.app.a a = c0007a.r(this.n, AppCompatSpinner.this.getSelectedItemPosition(), this).a();
             this.m = a;
             ListView m = a.m();
             m.setTextDirection(i);
@@ -242,7 +239,7 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class e implements ListAdapter, SpinnerAdapter {
         private SpinnerAdapter m;
         private ListAdapter n;
@@ -252,10 +249,10 @@ public class AppCompatSpinner extends Spinner {
             if (spinnerAdapter instanceof ListAdapter) {
                 this.n = (ListAdapter) spinnerAdapter;
             }
-            if (theme == null || Build.VERSION.SDK_INT < 23 || !b7.a(spinnerAdapter)) {
+            if (theme == null || !(spinnerAdapter instanceof ThemedSpinnerAdapter)) {
                 return;
             }
-            c.a(c7.a(spinnerAdapter), theme);
+            c.a((ThemedSpinnerAdapter) spinnerAdapter, theme);
         }
 
         @Override // android.widget.ListAdapter
@@ -355,14 +352,14 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends ListPopupWindow implements g {
         private CharSequence V;
         ListAdapter W;
         private final Rect X;
         private int Y;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements AdapterView.OnItemClickListener {
             final /* synthetic */ AppCompatSpinner m;
 
@@ -381,7 +378,7 @@ public class AppCompatSpinner extends Spinner {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class b implements ViewTreeObserver.OnGlobalLayoutListener {
             b() {
             }
@@ -398,7 +395,7 @@ public class AppCompatSpinner extends Spinner {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class c implements PopupWindow.OnDismissListener {
             final /* synthetic */ ViewTreeObserver.OnGlobalLayoutListener m;
 
@@ -508,7 +505,7 @@ public class AppCompatSpinner extends Spinner {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface g {
         boolean a();
 
@@ -538,7 +535,7 @@ public class AppCompatSpinner extends Spinner {
     }
 
     public AppCompatSpinner(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.J);
+        this(context, attributeSet, n92.K);
     }
 
     int a(SpinnerAdapter spinnerAdapter, Drawable drawable) {

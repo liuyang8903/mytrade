@@ -14,12 +14,12 @@ import android.view.ViewGroup;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.ba1;
-import defpackage.e62;
-import defpackage.of1;
-import defpackage.rw0;
-import defpackage.u10;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.df1;
+import defpackage.e11;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.u20;
 import java.io.File;
 import java.text.SimpleDateFormat;
 import java.util.TimeZone;
@@ -31,17 +31,17 @@ import net.metaquotes.metatrader4.types.AccountRecord;
 import net.metaquotes.metatrader4.types.MailMessage;
 import net.metaquotes.metatrader4.types.TradeInfoRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implements Runnable {
     private static final SimpleDateFormat O0 = new SimpleDateFormat("dd MMM yyyy, HH:mm");
     private Thread J0;
-    private final ba1 K0;
+    private final df1 K0;
     private WebView L0;
     private long M0;
-    e62 N0;
+    jg2 N0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         final /* synthetic */ net.metaquotes.metatrader4.terminal.a m;
         final /* synthetic */ long n;
@@ -71,7 +71,7 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends WebViewClient {
         @Override // android.webkit.WebViewClient
         public boolean shouldOverrideUrlLoading(WebView webView, String str) {
@@ -94,14 +94,14 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
     public MailFragment() {
         super(2);
         this.J0 = null;
-        this.K0 = new ba1();
+        this.K0 = new df1();
         O0.setTimeZone(TimeZone.getTimeZone("UTC"));
-        if (of1.j()) {
+        if (ml1.j()) {
             Z1(true);
         }
     }
 
-    private static String I2(Context context) {
+    private static String J2(Context context) {
         File cacheDir;
         if (context == null || (cacheDir = context.getCacheDir()) == null) {
             return null;
@@ -115,8 +115,8 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         return null;
     }
 
-    private void J2(WebView webView, long j) {
-        String I2;
+    private void K2(WebView webView, long j) {
+        String J2;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         FragmentActivity H = H();
         if (r0 == null) {
@@ -130,33 +130,33 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         if (obj == null) {
             return;
         }
-        String H2 = H2(obj);
+        String I2 = I2(obj);
         if (webView == null) {
             return;
         }
-        if (H2.regionMatches(true, 0, "<html", 0, 5) || H2.regionMatches(true, 0, "<!DOCTYPE html", 0, 14)) {
-            I2 = I2(H);
-        } else if (H2.contains("MIME-Version:") && H2.contains("Content-Type:")) {
-            I2 = I2(H);
-            H2 = this.K0.j(H2, I2);
+        if (I2.regionMatches(true, 0, "<html", 0, 5) || I2.regionMatches(true, 0, "<!DOCTYPE html", 0, 14)) {
+            J2 = J2(H);
+        } else if (I2.contains("MIME-Version:") && I2.contains("Content-Type:")) {
+            J2 = J2(H);
+            I2 = this.K0.j(I2, J2);
         } else {
-            I2 = I2(H);
-            H2 = "<HTML><HEAD></HEAD><BODY><BLOCKQUOTE dir=ltr style=\"PADDING-RIGHT: 0px; PADDING-LEFT: 5px; MARGIN-LEFT: 5px; BORDER-LEFT: #000000 2px solid; MARGIN-RIGHT: 0px\">\n</BLOCKQUOTE>\n<DIV>" + H2 + "</DIV>\n</BODY></HTML>";
+            J2 = J2(H);
+            I2 = "<HTML><HEAD></HEAD><BODY><BLOCKQUOTE dir=ltr style=\"PADDING-RIGHT: 0px; PADDING-LEFT: 5px; MARGIN-LEFT: 5px; BORDER-LEFT: #000000 2px solid; MARGIN-RIGHT: 0px\">\n</BLOCKQUOTE>\n<DIV>" + I2 + "</DIV>\n</BODY></HTML>";
         }
-        String str = I2;
+        String str = J2;
         if (H == null) {
             return;
         }
         try {
-            H2 = rw0.c(H2);
+            I2 = e11.c(I2);
         } catch (Exception e) {
             ExceptionHandler.d(e);
         }
-        H.runOnUiThread(new a(r0, j, webView, H2, str, "text/html"));
+        H.runOnUiThread(new a(r0, j, webView, I2, str, "text/html"));
     }
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    String H2(String str) {
+    String I2(String str) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         String[] strArr = {"#WL_COMPANY#", "#WL_LINK#", "#WL_EMAIL#", "#WL_PHONE#", "#WL_ADDRESS#", "#WL_PROGRAM#", "#LOGIN#", "#CURRENCY#", "#USERNAME#", "#BALANCE#", "#CREDIT#", "#EQUITY#", "#MARGIN#", "#MARGIN_FREE#", "#MARGIN_LEVEL#"};
         if (str == null || r0 == null) {
@@ -288,11 +288,11 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
                 switch (c) {
                     case 0:
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.c, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.c, tradeInfoRecord.a);
                         break;
                     case 1:
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.h, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.h, tradeInfoRecord.a);
                         break;
                     case 2:
                     case 4:
@@ -307,15 +307,15 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
                         break;
                     case 6:
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.b, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.b, tradeInfoRecord.a);
                         break;
                     case 7:
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.g, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.g, tradeInfoRecord.a);
                         break;
                     case '\t':
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.e, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.e, tradeInfoRecord.a);
                         break;
                     case '\n':
                         sb.append(str.substring(i, length));
@@ -335,7 +335,7 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
                         break;
                     case 14:
                         sb.append(str.substring(i, length));
-                        yn2.k(sb, tradeInfoRecord.d, tradeInfoRecord.a);
+                        c03.k(sb, tradeInfoRecord.d, tradeInfoRecord.a);
                         break;
                 }
                 i = strArr[i2].length() + length;
@@ -355,19 +355,19 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         }
         Bundle bundle = new Bundle();
         bundle.putLong("ParentId", this.M0);
-        this.N0.d(of1.j() ? R.id.content_right : R.id.content, R.id.nav_send_mail, bundle);
+        this.N0.d(ml1.j() ? R.id.content_right : R.id.content, R.id.nav_send_mail, bundle);
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         MailMessage mailGetById = r0 == null ? null : r0.mailGetById(this.M0);
         if (mailGetById != null) {
-            A2(mailGetById.b);
+            B2(mailGetById.b);
         }
-        C2();
+        D2();
         Thread thread = new Thread(this);
         this.J0 = thread;
         thread.start();
@@ -387,7 +387,7 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         Bundle L = L();
@@ -402,18 +402,24 @@ public class MailFragment extends net.metaquotes.metatrader4.ui.mail.a implement
         WebView webView = (WebView) view.findViewById(R.id.content);
         this.L0 = webView;
         webView.setWebViewClient(new b());
+        net.metaquotes.metatrader4.ui.a.l(this.L0).c().a();
+    }
+
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        J2(this.L0, this.M0);
+        K2(this.L0, this.M0);
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         boolean z = false;
         MenuItem add = menu.add(0, R.id.menu_mail_send, 0, R.string.mail_reply);
-        add.setIcon(new u10(N()).d(R.drawable.ic_mail_reply));
+        add.setIcon(new u20(N()).d(R.drawable.ic_mail_reply));
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 != null && r0.mailIsMailEnabled()) {
             z = true;

@@ -2,16 +2,16 @@ package androidx.databinding;
 
 import android.util.Log;
 import android.view.View;
-import defpackage.v90;
+import defpackage.mb0;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class MergedDataBinderMapper extends v90 {
+public class MergedDataBinderMapper extends mb0 {
     private Set a = new HashSet();
     private List b = new CopyOnWriteArrayList();
     private List c = new CopyOnWriteArrayList();
@@ -21,8 +21,8 @@ public class MergedDataBinderMapper extends v90 {
         for (String str : this.c) {
             try {
                 Class<?> cls = Class.forName(str);
-                if (v90.class.isAssignableFrom(cls)) {
-                    d((v90) cls.newInstance());
+                if (mb0.class.isAssignableFrom(cls)) {
+                    d((mb0) cls.newInstance());
                     this.c.remove(str);
                     z = true;
                 }
@@ -36,11 +36,11 @@ public class MergedDataBinderMapper extends v90 {
         return z;
     }
 
-    @Override // defpackage.v90
+    @Override // defpackage.mb0
     public k b(DataBindingComponent dataBindingComponent, View view, int i) {
         Iterator it = this.b.iterator();
         while (it.hasNext()) {
-            k b = ((v90) it.next()).b(dataBindingComponent, view, i);
+            k b = ((mb0) it.next()).b(dataBindingComponent, view, i);
             if (b != null) {
                 return b;
             }
@@ -51,11 +51,11 @@ public class MergedDataBinderMapper extends v90 {
         return null;
     }
 
-    @Override // defpackage.v90
+    @Override // defpackage.mb0
     public k c(DataBindingComponent dataBindingComponent, View[] viewArr, int i) {
         Iterator it = this.b.iterator();
         while (it.hasNext()) {
-            k c = ((v90) it.next()).c(dataBindingComponent, viewArr, i);
+            k c = ((mb0) it.next()).c(dataBindingComponent, viewArr, i);
             if (c != null) {
                 return c;
             }
@@ -66,12 +66,12 @@ public class MergedDataBinderMapper extends v90 {
         return null;
     }
 
-    public void d(v90 v90Var) {
-        if (this.a.add(v90Var.getClass())) {
-            this.b.add(v90Var);
-            Iterator it = v90Var.a().iterator();
+    public void d(mb0 mb0Var) {
+        if (this.a.add(mb0Var.getClass())) {
+            this.b.add(mb0Var);
+            Iterator it = mb0Var.a().iterator();
             while (it.hasNext()) {
-                d((v90) it.next());
+                d((mb0) it.next());
             }
         }
     }

@@ -3,30 +3,30 @@ package androidx.core.content;
 import android.app.Service;
 import android.content.Intent;
 import android.os.IBinder;
-import defpackage.bv2;
-import defpackage.qx0;
-import defpackage.rx0;
+import defpackage.c21;
+import defpackage.d21;
+import defpackage.q83;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class UnusedAppRestrictionsBackportService extends Service {
-    private rx0.a m = new a();
+    private d21.a m = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends rx0.a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends d21.a {
         a() {
         }
 
-        @Override // defpackage.rx0
-        public void s(qx0 qx0Var) {
-            if (qx0Var == null) {
+        @Override // defpackage.d21
+        public void s(c21 c21Var) {
+            if (c21Var == null) {
                 return;
             }
-            UnusedAppRestrictionsBackportService.this.a(new bv2(qx0Var));
+            UnusedAppRestrictionsBackportService.this.a(new q83(c21Var));
         }
     }
 
-    protected abstract void a(bv2 bv2Var);
+    protected abstract void a(q83 q83Var);
 
     @Override // android.app.Service
     public IBinder onBind(Intent intent) {

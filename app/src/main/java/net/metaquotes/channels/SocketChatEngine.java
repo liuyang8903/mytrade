@@ -6,25 +6,25 @@ import android.graphics.BitmapFactory;
 import android.net.Uri;
 import android.text.TextUtils;
 import android.util.Base64;
-import defpackage.am0;
-import defpackage.bm0;
-import defpackage.bx0;
-import defpackage.cf0;
-import defpackage.cg1;
-import defpackage.cm0;
-import defpackage.cy0;
-import defpackage.dg1;
-import defpackage.eg1;
-import defpackage.f20;
-import defpackage.f52;
-import defpackage.fg1;
-import defpackage.fm0;
-import defpackage.gg1;
-import defpackage.n31;
-import defpackage.o40;
-import defpackage.om;
-import defpackage.pz2;
-import defpackage.ty1;
+import defpackage.af2;
+import defpackage.bm1;
+import defpackage.cm1;
+import defpackage.cp0;
+import defpackage.dm1;
+import defpackage.e82;
+import defpackage.em1;
+import defpackage.f30;
+import defpackage.fm1;
+import defpackage.gn;
+import defpackage.h81;
+import defpackage.ih0;
+import defpackage.ip0;
+import defpackage.kd3;
+import defpackage.m21;
+import defpackage.m50;
+import defpackage.n11;
+import defpackage.yo0;
+import defpackage.zo0;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileInputStream;
@@ -41,24 +41,24 @@ import java.util.concurrent.atomic.AtomicLong;
 import net.metaquotes.channels.SocketChatEngine;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SocketChatEngine implements om {
+public class SocketChatEngine implements gn {
     private Thread a;
     private Runnable b;
     private final Vector c = new Vector();
     private final HashSet d = new HashSet();
-    private final ty1 e;
-    private final n31 f;
+    private final e82 e;
+    private final h81 f;
     private final Context g;
-    private final cf0 h;
-    private final gg1 i;
-    private final pz2 j;
-    private final z1 k;
+    private final ih0 h;
+    private final fm1 i;
+    private final kd3 j;
+    private final a2 k;
     private final DownloadDispatcher l;
-    private final cm0 m;
+    private final cp0 m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class Server implements Serializable {
         long ping = Long.MAX_VALUE;
         int id = 0;
@@ -74,18 +74,18 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements e82 {
         a() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
             SocketChatEngine.this.i.d(i);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         final /* synthetic */ long m;
         final /* synthetic */ byte[] n;
@@ -123,21 +123,21 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class c extends f20 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class c extends f30 {
         private final long f;
         private final long g;
         private final int h;
-        private final f52 i;
+        private final af2 i;
 
-        public c(long j, long j2, int i, f52 f52Var) {
+        public c(long j, long j2, int i, af2 af2Var) {
             this.f = j;
             this.g = j2;
             this.h = i;
-            this.i = f52Var;
+            this.i = af2Var;
         }
 
-        public f52 a() {
+        public af2 a() {
             return this.i;
         }
 
@@ -154,19 +154,19 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class d extends f20 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class d extends f30 {
         private final long f;
         private final long g;
-        private final f52 h;
+        private final af2 h;
 
-        public d(long j, long j2, f52 f52Var) {
+        public d(long j, long j2, af2 af2Var) {
             this.f = j;
             this.g = j2;
-            this.h = f52Var;
+            this.h = af2Var;
         }
 
-        public f52 a() {
+        public af2 a() {
             return this.h;
         }
 
@@ -179,17 +179,17 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class e extends f20 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class e extends f30 {
         private final int f;
-        private final f52 g;
+        private final af2 g;
 
-        public e(int i, f52 f52Var) {
+        public e(int i, af2 af2Var) {
             this.f = i;
-            this.g = f52Var;
+            this.g = af2Var;
         }
 
-        public f52 a() {
+        public af2 a() {
             return this.g;
         }
 
@@ -198,17 +198,17 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class f extends f20 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class f extends f30 {
         private final String f;
-        private final f52 g;
+        private final af2 g;
 
-        public f(String str, f52 f52Var) {
+        public f(String str, af2 af2Var) {
             this.f = str;
-            this.g = f52Var;
+            this.g = af2Var;
         }
 
-        public f52 a() {
+        public af2 a() {
             return this.g;
         }
 
@@ -217,19 +217,19 @@ public class SocketChatEngine implements om {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class g extends f20 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class g extends f30 {
         private final long f;
         private final boolean g;
-        private final f52 h;
+        private final af2 h;
 
-        public g(long j, boolean z, f52 f52Var) {
+        public g(long j, boolean z, af2 af2Var) {
             this.f = j;
             this.g = z;
-            this.h = f52Var;
+            this.h = af2Var;
         }
 
-        public f52 a() {
+        public af2 a() {
             return this.h;
         }
 
@@ -242,25 +242,25 @@ public class SocketChatEngine implements om {
         }
     }
 
-    public SocketChatEngine(Context context, n31 n31Var, cf0 cf0Var, gg1 gg1Var, z1 z1Var, DownloadDispatcher downloadDispatcher, cm0 cm0Var, pz2 pz2Var) {
+    public SocketChatEngine(Context context, h81 h81Var, ih0 ih0Var, fm1 fm1Var, a2 a2Var, DownloadDispatcher downloadDispatcher, cp0 cp0Var, kd3 kd3Var) {
         a aVar = new a();
         this.e = aVar;
         this.g = context;
-        this.f = n31Var;
-        this.h = cf0Var;
-        this.i = gg1Var;
-        this.k = z1Var;
+        this.f = h81Var;
+        this.h = ih0Var;
+        this.i = fm1Var;
+        this.k = a2Var;
         this.l = downloadDispatcher;
-        this.m = cm0Var;
-        this.j = pz2Var;
-        this.b = new Runnable() { // from class: fg2
+        this.m = cp0Var;
+        this.j = kd3Var;
+        this.b = new Runnable() { // from class: nr2
             @Override // java.lang.Runnable
             public final void run() {
                 SocketChatEngine.this.D();
             }
         };
         if (context == null) {
-            n31Var.a("Chat", "initialization failed");
+            h81Var.a("Chat", "initialization failed");
         } else {
             Publisher.subscribe(1033, aVar);
         }
@@ -314,15 +314,15 @@ public class SocketChatEngine implements om {
                     v(uploadJob.input, uploadJob.size, b2 + uploadJob.getFileName());
                 }
                 if (uploadJob.compress && u(str, uploadJob.size, uploadJob.mime)) {
-                    long e2 = fm0.e(str);
+                    long e2 = ip0.e(str);
                     if (e2 > 0) {
                         uploadJob.size = (int) e2;
                     }
                 }
                 y(uploadJob.messageId, b2 + uploadJob.getFileName());
-                AtomicLong atomicLong = bm0.a;
+                AtomicLong atomicLong = zo0.a;
                 atomicLong.set(uploadJob.messageId);
-                long nativeFileUpload = nativeFileUpload(uploadJob, str, am0.a(this.g));
+                long nativeFileUpload = nativeFileUpload(uploadJob, str, yo0.a(this.g));
                 atomicLong.compareAndSet(uploadJob.messageId, nativeFileUpload);
                 if (nativeFileUpload < 0) {
                     this.f.a("Chat", "File upload error");
@@ -352,7 +352,7 @@ public class SocketChatEngine implements om {
                         }
                     }
                 }
-                bm0.a.compareAndSet(nativeFileUpload, 0L);
+                zo0.a.compareAndSet(nativeFileUpload, 0L);
                 try {
                     new File(str).delete();
                     uploadJob.input.close();
@@ -487,7 +487,7 @@ public class SocketChatEngine implements om {
     }
 
     private boolean u(String str, int i, String str2) {
-        boolean a2 = o40.a(str, i, str2);
+        boolean a2 = m50.a(str, i, str2);
         if (!a2) {
             this.f.a("Chat", "File compress error");
         }
@@ -524,11 +524,11 @@ public class SocketChatEngine implements om {
 
     private void y(long j, String str) {
         int[] iArr = new int[2];
-        Bitmap c2 = cy0.c(str, fg1.a(this.g), iArr);
+        Bitmap c2 = m21.c(str, em1.a(this.g), iArr);
         if (c2 != null) {
             this.j.a(Long.valueOf(j), c2);
         }
-        dg1 g2 = this.i.g(j, t(cy0.c(str, ChatMessage.IS_IMAGE, iArr)), iArr, false);
+        cm1 g2 = this.i.g(j, t(m21.c(str, ChatMessage.IS_IMAGE, iArr)), iArr, false);
         if (g2 != null) {
             g2.c = c2 != null;
             Publisher.publish(1020, 17, 2, Long.valueOf(j));
@@ -545,7 +545,7 @@ public class SocketChatEngine implements om {
         return null;
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public boolean a(ChatDialog chatDialog) {
         if (chatDialog == null) {
             return false;
@@ -553,67 +553,67 @@ public class SocketChatEngine implements om {
         return nativePreviewChannel(chatDialog.id, chatDialog.name, chatDialog.description, chatDialog.links, chatDialog.totalUsers);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public int b(long j) {
         return nativeLastReaded(j);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean baseInitialize(String str, String str2, String str3, String str4);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public long c(long j) {
         return nativeFirstUnreadMessageId(j);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int connect(String str);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int connectionState();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native long currentUserId();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatUser currentUserRecord();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public List d() {
         ArrayList arrayList = new ArrayList();
         nativeGetBannedUsers(arrayList);
         return arrayList;
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatDialog dialog(int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatDialog dialogById(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native String dialogSubTitle(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatUser dialogUser(long j, int i, int[] iArr);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int dialogUsersCount(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int dialogsCount();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void disconnect();
 
-    @Override // defpackage.om
-    public byte[] e(eg1 eg1Var, byte[] bArr, int[] iArr) {
-        return nativeMiniature(eg1Var.ordinal(), bArr, iArr);
+    @Override // defpackage.gn
+    public byte[] e(dm1 dm1Var, byte[] bArr, int[] iArr) {
+        return nativeMiniature(dm1Var.ordinal(), bArr, iArr);
     }
 
-    @Override // defpackage.om
-    public dg1 f(MessageAttachment messageAttachment) {
-        dg1 e2;
+    @Override // defpackage.gn
+    public cm1 f(MessageAttachment messageAttachment) {
+        cm1 e2;
         Bitmap bitmap = null;
         if (messageAttachment == null) {
             return null;
@@ -624,18 +624,18 @@ public class SocketChatEngine implements om {
                 boolean z = true;
                 if (e2 == null) {
                     int[] iArr = new int[2];
-                    byte[] e3 = e(eg1.Attachment, messageAttachment.getFileHash(), iArr);
-                    dg1 dg1Var = new dg1();
-                    dg1Var.a = messageAttachment.getId();
+                    byte[] e3 = e(dm1.Attachment, messageAttachment.getFileHash(), iArr);
+                    cm1 cm1Var = new cm1();
+                    cm1Var.a = messageAttachment.getId();
                     if (e3 != null) {
                         bitmap = BitmapFactory.decodeByteArray(e3, 0, e3.length);
                     }
-                    dg1Var.b = bitmap;
-                    dg1Var.b = t(bitmap);
-                    dg1Var.d = iArr[0];
-                    dg1Var.e = iArr[1];
-                    this.i.a(messageAttachment.getId(), dg1Var);
-                    e2 = dg1Var;
+                    cm1Var.b = bitmap;
+                    cm1Var.b = t(bitmap);
+                    cm1Var.d = iArr[0];
+                    cm1Var.e = iArr[1];
+                    this.i.a(messageAttachment.getId(), cm1Var);
+                    e2 = cm1Var;
                 }
                 if (this.j.c(Long.valueOf(messageAttachment.getId())) == null) {
                     z = false;
@@ -648,19 +648,19 @@ public class SocketChatEngine implements om {
         return e2;
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native void filter(String str);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native long filteredCount();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native ChatMessage filteredGet(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native long findPositionInFilterById(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public boolean g(long j) {
         if (j > 0) {
             this.l.c(j);
@@ -684,7 +684,7 @@ public class SocketChatEngine implements om {
         return false;
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public void h(long j, byte[] bArr) {
         synchronized (this.d) {
             this.d.add(Long.valueOf(j));
@@ -693,22 +693,22 @@ public class SocketChatEngine implements om {
         A(new b(j, bArr));
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean hasToken();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public int i(long j) {
         return nativeFirstUnreadMessagePosition(j);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean inviteAccessUserToGroup(long j, long j2, long j3);
 
     public native boolean isCompletedComposite();
 
     public native boolean isCompositeInProcess();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public int j(String str) {
         int state = ConnectionState.getState();
         if (state != 0) {
@@ -722,26 +722,26 @@ public class SocketChatEngine implements om {
         return hasToken() ? 1 : 2;
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public ChatMessage k(long j) {
         return messagesGetById(j);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public void l(long j, int i, File file) {
         w(j, i, file, false);
     }
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public long m(long j, long j2, Uri uri, int i) {
         Context context = this.g;
         if (context == null) {
             return -1L;
         }
         FileInputStream z = z(uri, context);
-        String c2 = fm0.c(uri, this.g);
-        int d2 = (int) fm0.d(uri, this.g);
-        String c3 = cg1.c(uri, this.g);
+        String c2 = ip0.c(uri, this.g);
+        int d2 = (int) ip0.d(uri, this.g);
+        String c3 = bm1.c(uri, this.g);
         if (z == null || d2 <= 0 || currentUserId() == 0) {
             return -1L;
         }
@@ -763,146 +763,146 @@ public class SocketChatEngine implements om {
 
     public final native long messagesCount();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native long messagesCount(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native ChatMessage messagesGet(long j, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeAccessSet(long j, long j2, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int nativeAuthorize(String str);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeChatUpdate(long j, String str, boolean z, boolean z2, boolean z3, String str2, String str3, String str4, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeDelMessage(long j, long j2);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native int nativeDeleteChat(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeDeleteChatUser(long j, long j2);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeDialogMarkAsReaded(long j, boolean z);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeDialogMute(long j, boolean z);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void nativeDialogSyncUsers(long j, boolean z);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native byte[] nativeEnrichGet(long j, byte[] bArr);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeFriendsGet(int i, List<ChatUser> list);
 
     public native boolean nativeGetBannedUsers(List<ChatUser> list);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native List<Object> nativeGetDialogs(boolean z);
 
-    @Override // defpackage.om
-    public native List<bx0> nativeGetMessages(long j, int i);
+    @Override // defpackage.gn
+    public native List<n11> nativeGetMessages(long j, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatDialog[] nativeGetRecommendedChannels(int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeInvalidateChat();
 
-    @Override // defpackage.om
-    public native List<bx0> nativeLoadHistoryMessages(long j, long j2, int i);
+    @Override // defpackage.gn
+    public native List<n11> nativeLoadHistoryMessages(long j, long j2, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeLoadMessages(long j, boolean z);
 
-    @Override // defpackage.om
-    public native List<bx0> nativeLoadNewMessages(long j, long j2);
+    @Override // defpackage.gn
+    public native List<n11> nativeLoadNewMessages(long j, long j2);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeLogout();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native List<ChatMessage> nativeMessagesSearch(String str, boolean z);
 
     public native byte[] nativeMiniature(int i, byte[] bArr, int[] iArr);
 
     public native DialogItem[] nativeMkViewIndex(boolean z);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativePostMessage(long j, long j2, String str, long[] jArr, long j3);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void nativeReconnect();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSearch(String str, List<ChatUser> list);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSearchChannels(String str, List<ChatDialog> list);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSearchChatsLocal(String str, List<ChatDialog> list);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSendMessages();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSetClientInfo(long j, long j2, int i, int i2, long j3, int i3, int i4);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void nativeSetLanguage(String str);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSetUserBanned(long j, boolean z);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeSync();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean nativeTick();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native long newGroupChat(String str, String str2, boolean z, boolean z2, boolean z3, long[] jArr, long[] jArr2, String str3, String str4, int i);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native long newPrivateChat(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void pingOnStart();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native long pingToServer(String str);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native boolean resetCompletedComposite();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void saveCaches();
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native void setCurrentDialog(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public final native long unreadTotal(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native ChatUser userById(long j);
 
-    @Override // defpackage.om
+    @Override // defpackage.gn
     public native String userName(long j);
 
     public boolean v(FileInputStream fileInputStream, int i, String str) {
         try {
             FileOutputStream fileOutputStream = new FileOutputStream(str);
             try {
-                if (fm0.a(fileInputStream, fileOutputStream, i)) {
+                if (ip0.a(fileInputStream, fileOutputStream, i)) {
                     fileOutputStream.close();
                     return true;
                 }

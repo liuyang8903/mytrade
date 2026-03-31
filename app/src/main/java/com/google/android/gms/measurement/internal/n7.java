@@ -1,9 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.fj3;
-import defpackage.kw1;
+import defpackage.jz3;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class n7 implements Runnable {
     final /* synthetic */ zzq m;
@@ -22,15 +22,15 @@ final class n7 implements Runnable {
 
     @Override // java.lang.Runnable
     public final void run() {
-        fj3 fj3Var;
+        jz3 jz3Var;
         y7 y7Var = this.q;
-        fj3Var = y7Var.d;
-        if (fj3Var == null) {
+        jz3Var = y7Var.d;
+        if (jz3Var == null) {
             y7Var.a.b().r().a("Discarding data. Failed to send event to service");
             return;
         }
-        kw1.l(this.m);
-        this.q.r(fj3Var, this.n ? null : this.o, this.m);
+        x42.l(this.m);
+        this.q.r(jz3Var, this.n ? null : this.o, this.m);
         this.q.E();
     }
 }

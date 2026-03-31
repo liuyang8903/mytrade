@@ -1,36 +1,19 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.Map;
+import android.util.Log;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class u4 {
-    private final String a;
-    private final Map b;
+public final class u4 implements ie1 {
+    public static final u4 a = new u4();
 
-    public u4(String str) {
-        this(str, null);
+    private u4() {
     }
 
-    public Map a() {
-        return this.b;
-    }
-
-    public String b() {
-        return this.a;
-    }
-
-    public String toString() {
-        return "AnalyticsEvent{name='" + this.a + "', extra=" + this.b + '}';
-    }
-
-    public u4(String str, Map map) {
-        this.a = str;
-        if (map == null) {
-            this.b = new HashMap();
-        } else {
-            this.b = map;
-        }
+    @Override // defpackage.ie1
+    public void a(String str, String str2) {
+        k61.e(str, "tag");
+        k61.e(str2, "message");
+        Log.d(str, str2);
     }
 }

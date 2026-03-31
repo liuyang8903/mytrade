@@ -2,15 +2,15 @@ package net.metaquotes.channels;
 
 import android.content.Context;
 import android.graphics.Bitmap;
-import defpackage.bm0;
-import defpackage.cf0;
-import defpackage.cm0;
-import defpackage.cy0;
-import defpackage.dg1;
-import defpackage.fg1;
-import defpackage.gg1;
-import defpackage.n31;
-import defpackage.pz2;
+import defpackage.cm1;
+import defpackage.cp0;
+import defpackage.em1;
+import defpackage.fm1;
+import defpackage.h81;
+import defpackage.ih0;
+import defpackage.kd3;
+import defpackage.m21;
+import defpackage.zo0;
 import java.io.File;
 import java.io.FileNotFoundException;
 import java.io.FileOutputStream;
@@ -19,17 +19,17 @@ import java.util.ListIterator;
 import java.util.Vector;
 import net.metaquotes.channels.DownloadDispatcher;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class DownloadDispatcher {
     private Thread a;
     private final Context d;
-    private final pz2 e;
-    private final gg1 f;
-    private final cf0 g;
-    private final n31 h;
-    private final cm0 i;
-    private final Runnable b = new Runnable() { // from class: xe0
+    private final kd3 e;
+    private final fm1 f;
+    private final ih0 g;
+    private final h81 h;
+    private final cp0 i;
+    private final Runnable b = new Runnable() { // from class: dh0
         @Override // java.lang.Runnable
         public final void run() {
             DownloadDispatcher.this.h();
@@ -38,13 +38,13 @@ public class DownloadDispatcher {
     private final Vector c = new Vector();
     private boolean j = false;
 
-    public DownloadDispatcher(pz2 pz2Var, Context context, gg1 gg1Var, cf0 cf0Var, n31 n31Var, cm0 cm0Var) {
+    public DownloadDispatcher(kd3 kd3Var, Context context, fm1 fm1Var, ih0 ih0Var, h81 h81Var, cp0 cp0Var) {
         this.d = context;
-        this.e = pz2Var;
-        this.f = gg1Var;
-        this.g = cf0Var;
-        this.h = n31Var;
-        this.i = cm0Var;
+        this.e = kd3Var;
+        this.f = fm1Var;
+        this.g = ih0Var;
+        this.h = h81Var;
+        this.i = cp0Var;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:39:0x005e A[Catch: IOException -> 0x005a, TRY_LEAVE, TryCatch #0 {IOException -> 0x005a, blocks: (B:46:0x0056, B:39:0x005e), top: B:45:0x0056 }] */
@@ -64,7 +64,7 @@ public class DownloadDispatcher {
             java.io.File r5 = r6.output     // Catch: java.lang.Throwable -> L2b java.io.IOException -> L2f
             java.io.FileOutputStream r2 = r4.k(r5)     // Catch: java.lang.Throwable -> L2b java.io.IOException -> L2f
             int r5 = r6.size     // Catch: java.lang.Throwable -> L2b java.io.IOException -> L2f
-            boolean r5 = defpackage.fm0.a(r3, r2, r5)     // Catch: java.lang.Throwable -> L2b java.io.IOException -> L2f
+            boolean r5 = defpackage.ip0.a(r3, r2, r5)     // Catch: java.lang.Throwable -> L2b java.io.IOException -> L2f
             r3.close()     // Catch: java.io.IOException -> L1f
             if (r2 == 0) goto L21
             r2.close()     // Catch: java.io.IOException -> L1f
@@ -76,7 +76,7 @@ public class DownloadDispatcher {
             return r5
         L22:
             r6.printStackTrace()
-            n31 r6 = r4.h
+            h81 r6 = r4.h
             r6.a(r1, r0)
             return r5
         L2b:
@@ -110,7 +110,7 @@ public class DownloadDispatcher {
             goto L51
         L49:
             r5.printStackTrace()
-            n31 r5 = r4.h
+            h81 r5 = r4.h
             r5.a(r1, r0)
         L51:
             r5 = 0
@@ -130,7 +130,7 @@ public class DownloadDispatcher {
             goto L6a
         L62:
             r6.printStackTrace()
-            n31 r6 = r4.h
+            h81 r6 = r4.h
             r6.a(r1, r0)
         L6a:
             throw r5
@@ -153,21 +153,21 @@ public class DownloadDispatcher {
 
     private boolean g(DownloadJob downloadJob) {
         File file;
-        long j = bm0.a.get();
+        long j = zo0.a.get();
         if (j == downloadJob.messageId || (file = downloadJob.output) == null) {
             return false;
         }
         if (!file.exists() && downloadJob.size > 0 && j < 0) {
             return false;
         }
-        Bitmap c = cy0.c(file.getAbsolutePath(), fg1.a(this.d), null);
+        Bitmap c = m21.c(file.getAbsolutePath(), em1.a(this.d), null);
         if (c == null) {
             return false;
         }
         this.e.a(Long.valueOf(downloadJob.messageId), c);
         synchronized (this.f) {
             try {
-                dg1 e = this.f.e(downloadJob.messageId);
+                cm1 e = this.f.e(downloadJob.messageId);
                 if (e != null) {
                     e.c = true;
                 }
@@ -225,7 +225,7 @@ public class DownloadDispatcher {
             }
             synchronized (this.f) {
                 try {
-                    dg1 e = this.f.e(messageAttachment.getId());
+                    cm1 e = this.f.e(messageAttachment.getId());
                     if (e != null && e.c) {
                         return null;
                     }

@@ -3,9 +3,9 @@ package androidx.emoji2.text;
 import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Typeface;
-import defpackage.lf1;
+import defpackage.jl1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class m {
     private static final ThreadLocal d = new ThreadLocal();
@@ -18,15 +18,15 @@ public class m {
         this.a = i;
     }
 
-    private lf1 g() {
+    private jl1 g() {
         ThreadLocal threadLocal = d;
-        lf1 lf1Var = (lf1) threadLocal.get();
-        if (lf1Var == null) {
-            lf1Var = new lf1();
-            threadLocal.set(lf1Var);
+        jl1 jl1Var = (jl1) threadLocal.get();
+        if (jl1Var == null) {
+            jl1Var = new jl1();
+            threadLocal.set(jl1Var);
         }
-        this.b.d().j(lf1Var, this.a);
-        return lf1Var;
+        this.b.d().j(jl1Var, this.a);
+        return jl1Var;
     }
 
     public void a(Canvas canvas, float f, float f2, Paint paint) {

@@ -1,50 +1,71 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class qa extends h61 {
-    private final String a;
-    private final String b;
+final class qa extends tl0 {
+    private final Integer a;
+    private final Object b;
+    private final e62 c;
+    private final u62 d;
 
-    qa(String str, String str2) {
-        if (str == null) {
-            throw new NullPointerException("Null libraryName");
+    qa(Integer num, Object obj, e62 e62Var, u62 u62Var) {
+        this.a = num;
+        if (obj == null) {
+            throw new NullPointerException("Null payload");
         }
-        this.a = str;
-        if (str2 == null) {
-            throw new NullPointerException("Null version");
+        this.b = obj;
+        if (e62Var == null) {
+            throw new NullPointerException("Null priority");
         }
-        this.b = str2;
+        this.c = e62Var;
+        this.d = u62Var;
     }
 
-    @Override // defpackage.h61
-    public String b() {
+    @Override // defpackage.tl0
+    public Integer a() {
         return this.a;
     }
 
-    @Override // defpackage.h61
-    public String c() {
+    @Override // defpackage.tl0
+    public Object b() {
         return this.b;
     }
 
+    @Override // defpackage.tl0
+    public e62 c() {
+        return this.c;
+    }
+
+    @Override // defpackage.tl0
+    public u62 d() {
+        return this.d;
+    }
+
     public boolean equals(Object obj) {
+        u62 u62Var;
         if (obj == this) {
             return true;
         }
-        if (obj instanceof h61) {
-            h61 h61Var = (h61) obj;
-            if (this.a.equals(h61Var.b()) && this.b.equals(h61Var.c())) {
-                return true;
+        if (obj instanceof tl0) {
+            tl0 tl0Var = (tl0) obj;
+            Integer num = this.a;
+            if (num != null ? num.equals(tl0Var.a()) : tl0Var.a() == null) {
+                if (this.b.equals(tl0Var.b()) && this.c.equals(tl0Var.c()) && ((u62Var = this.d) != null ? u62Var.equals(tl0Var.d()) : tl0Var.d() == null)) {
+                    return true;
+                }
             }
         }
         return false;
     }
 
     public int hashCode() {
-        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
+        Integer num = this.a;
+        int hashCode = ((((((num == null ? 0 : num.hashCode()) ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode()) * 1000003;
+        u62 u62Var = this.d;
+        return hashCode ^ (u62Var != null ? u62Var.hashCode() : 0);
     }
 
     public String toString() {
-        return "LibraryVersion{libraryName=" + this.a + ", version=" + this.b + "}";
+        return "Event{code=" + this.a + ", payload=" + this.b + ", priority=" + this.c + ", productData=" + this.d + "}";
     }
 }

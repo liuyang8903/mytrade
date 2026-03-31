@@ -1,32 +1,28 @@
 package defpackage;
 
-import android.view.animation.Interpolator;
+import java.io.Serializable;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class y91 implements Interpolator {
-    private final float[] a;
-    private final float b;
+public class y91 implements Serializable {
+    private final String m;
+    private final Locale n;
 
-    protected y91(float[] fArr) {
-        this.a = fArr;
-        this.b = 1.0f / (fArr.length - 1);
+    public y91(String str, Locale locale) {
+        this.m = str;
+        this.n = locale;
     }
 
-    @Override // android.animation.TimeInterpolator
-    public float getInterpolation(float f) {
-        if (f >= 1.0f) {
-            return 1.0f;
-        }
-        if (f <= 0.0f) {
-            return 0.0f;
-        }
-        float[] fArr = this.a;
-        int min = Math.min((int) ((fArr.length - 1) * f), fArr.length - 2);
-        float f2 = this.b;
-        float f3 = (f - (min * f2)) / f2;
-        float[] fArr2 = this.a;
-        float f4 = fArr2[min];
-        return f4 + (f3 * (fArr2[min + 1] - f4));
+    public Locale a() {
+        return this.n;
+    }
+
+    public String b() {
+        return this.m;
+    }
+
+    public String toString() {
+        return this.m;
     }
 }

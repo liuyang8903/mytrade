@@ -7,14 +7,14 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
-import defpackage.yn2;
+import defpackage.c03;
 import java.lang.ref.WeakReference;
 import java.util.Calendar;
 import java.util.TimeZone;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Settings;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class e extends BaseAdapter {
     private static final a[] q = {new a(R.drawable.ic_menu_period_day, R.string.today), new a(R.drawable.ic_menu_period_week, R.string.last_week), new a(R.drawable.ic_menu_period_month, R.string.last_month), new a(R.drawable.ic_menu_period_three_months, R.string.last_3_months), new a(R.drawable.ic_menu_period_custom, R.string.custom_period)};
@@ -23,7 +23,7 @@ public class e extends BaseAdapter {
     private long o;
     private long p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         public final int a;
         public final int b;
@@ -157,7 +157,7 @@ public class e extends BaseAdapter {
                 j = d;
             }
             if (i == 0) {
-                textView2.setText(yn2.c(j));
+                textView2.setText(c03.c(j));
                 textView2.setVisibility(0);
                 return view;
             }
@@ -168,7 +168,7 @@ public class e extends BaseAdapter {
                     return view;
                 }
             } else {
-                textView2.setText(yn2.c(f) + " - " + yn2.c(j));
+                textView2.setText(c03.c(f) + " - " + c03.c(j));
             }
         }
         return view;

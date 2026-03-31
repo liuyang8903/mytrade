@@ -1,20 +1,25 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.res.Configuration;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ao1 extends z01 {
-    public static final ao1 a = new ao1();
+public final class ao1 {
+    private final boolean a;
+    private Configuration b;
 
-    private ao1() {
+    public ao1(boolean z) {
+        this.a = z;
     }
 
-    @Override // defpackage.z01
-    public /* bridge */ /* synthetic */ y01 a(String str) {
-        return (y01) c(str);
+    public final boolean a() {
+        return this.a;
     }
 
-    public Void c(String str) {
-        v11.e(str, "className");
-        return null;
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public ao1(boolean z, Configuration configuration) {
+        this(z);
+        k61.e(configuration, "newConfig");
+        this.b = configuration;
     }
 }

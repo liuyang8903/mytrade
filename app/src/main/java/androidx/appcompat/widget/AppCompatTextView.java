@@ -16,19 +16,19 @@ import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputMethodManager;
 import android.view.textclassifier.TextClassifier;
 import android.widget.TextView;
+import defpackage.a63;
 import defpackage.a7;
-import defpackage.ea;
-import defpackage.g03;
-import defpackage.iw1;
-import defpackage.so2;
-import defpackage.ts2;
-import defpackage.wp2;
+import defpackage.he3;
+import defpackage.i23;
+import defpackage.ja;
+import defpackage.v03;
+import defpackage.v42;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class AppCompatTextView extends TextView implements wp2, ea {
+public class AppCompatTextView extends TextView implements i23, ja {
     private final androidx.appcompat.widget.d m;
     private final p n;
     private final o o;
@@ -37,7 +37,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
     private a r;
     private Future s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface a {
         void a(int[] iArr, int i);
 
@@ -66,7 +66,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         void setAutoSizeTextTypeWithDefaults(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends b {
         c() {
             super();
@@ -83,7 +83,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends c {
         d() {
             super();
@@ -111,8 +111,8 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         if (future != null) {
             try {
                 this.s = null;
-                g03.a(future.get());
-                so2.q(this, null);
+                he3.a(future.get());
+                v03.n(this, null);
             } catch (InterruptedException | ExecutionException unused) {
             }
         }
@@ -191,17 +191,17 @@ public class AppCompatTextView extends TextView implements wp2, ea {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return so2.t(super.getCustomSelectionActionModeCallback());
+        return v03.q(super.getCustomSelectionActionModeCallback());
     }
 
     @Override // android.widget.TextView
     public int getFirstBaselineToTopHeight() {
-        return so2.b(this);
+        return v03.a(this);
     }
 
     @Override // android.widget.TextView
     public int getLastBaselineToBottomHeight() {
-        return so2.c(this);
+        return v03.b(this);
     }
 
     a getSuperCaller() {
@@ -254,8 +254,8 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         return (Build.VERSION.SDK_INT >= 28 || (oVar = this.o) == null) ? getSuperCaller().c() : oVar.a();
     }
 
-    public iw1.a getTextMetricsParamsCompat() {
-        return so2.g(this);
+    public v42.a getTextMetricsParamsCompat() {
+        return v03.e(this);
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -306,7 +306,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         getEmojiTextViewHelper().d(z);
     }
 
-    @Override // android.widget.TextView, defpackage.ea
+    @Override // android.widget.TextView, defpackage.ja
     public void setAutoSizeTextTypeUniformWithConfiguration(int i, int i2, int i3, int i4) {
         if (h0.c) {
             getSuperCaller().setAutoSizeTextTypeUniformWithConfiguration(i, i2, i3, i4);
@@ -330,7 +330,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         }
     }
 
-    @Override // android.widget.TextView, defpackage.ea
+    @Override // android.widget.TextView, defpackage.ja
     public void setAutoSizeTextTypeWithDefaults(int i) {
         if (h0.c) {
             getSuperCaller().setAutoSizeTextTypeWithDefaults(i);
@@ -398,7 +398,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(so2.u(this, callback));
+        super.setCustomSelectionActionModeCallback(v03.r(this, callback));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -415,7 +415,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().i(i);
         } else {
-            so2.m(this, i);
+            v03.j(this, i);
         }
     }
 
@@ -424,17 +424,17 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().f(i);
         } else {
-            so2.n(this, i);
+            v03.k(this, i);
         }
     }
 
     @Override // android.widget.TextView
     public void setLineHeight(int i) {
-        so2.o(this, i);
+        v03.l(this, i);
     }
 
-    public void setPrecomputedText(iw1 iw1Var) {
-        so2.q(this, iw1Var);
+    public void setPrecomputedText(v42 v42Var) {
+        v03.n(this, v42Var);
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
@@ -451,13 +451,13 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         }
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         this.n.w(colorStateList);
         this.n.b();
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         this.n.x(mode);
         this.n.b();
@@ -482,15 +482,15 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         }
     }
 
-    public void setTextFuture(Future<iw1> future) {
+    public void setTextFuture(Future<v42> future) {
         this.s = future;
         if (future != null) {
             requestLayout();
         }
     }
 
-    public void setTextMetricsParamsCompat(iw1.a aVar) {
-        so2.s(this, aVar);
+    public void setTextMetricsParamsCompat(v42.a aVar) {
+        v03.p(this, aVar);
     }
 
     @Override // android.widget.TextView
@@ -510,7 +510,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         if (this.q) {
             return;
         }
-        Typeface a2 = (typeface == null || i <= 0) ? null : ts2.a(getContext(), typeface, i);
+        Typeface a2 = (typeface == null || i <= 0) ? null : a63.a(getContext(), typeface, i);
         this.q = true;
         if (a2 != null) {
             typeface = a2;
@@ -531,7 +531,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         if (Build.VERSION.SDK_INT >= 34) {
             getSuperCaller().k(i, f);
         } else {
-            so2.p(this, i, f);
+            v03.m(this, i, f);
         }
     }
 
@@ -571,7 +571,7 @@ public class AppCompatTextView extends TextView implements wp2, ea {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements a {
         b() {
         }

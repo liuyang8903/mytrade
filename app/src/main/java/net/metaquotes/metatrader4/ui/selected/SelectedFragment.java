@@ -1,6 +1,5 @@
 package net.metaquotes.metatrader4.ui.selected;
 
-import android.app.AlertDialog;
 import android.content.ActivityNotFoundException;
 import android.content.DialogInterface;
 import android.content.Intent;
@@ -23,19 +22,20 @@ import android.widget.ListView;
 import android.widget.TextView;
 import android.widget.ViewFlipper;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.c32;
-import defpackage.db2;
-import defpackage.e62;
-import defpackage.gy2;
-import defpackage.hs1;
-import defpackage.i71;
-import defpackage.of1;
-import defpackage.ok2;
-import defpackage.qj0;
-import defpackage.sy1;
-import defpackage.u10;
-import defpackage.vd1;
-import defpackage.yj0;
+import defpackage.d82;
+import defpackage.dm0;
+import defpackage.h02;
+import defpackage.jg2;
+import defpackage.ky1;
+import defpackage.lc1;
+import defpackage.lj1;
+import defpackage.lm0;
+import defpackage.mc2;
+import defpackage.ml1;
+import defpackage.pw2;
+import defpackage.u20;
+import defpackage.zh1;
+import defpackage.zl2;
 import java.util.ArrayList;
 import net.metaquotes.common.ui.CardView;
 import net.metaquotes.common.ui.RobotoButton;
@@ -48,29 +48,29 @@ import net.metaquotes.metatrader4.types.SelectedRecord;
 import net.metaquotes.metatrader4.ui.common.EmptyDataStub;
 import net.metaquotes.metatrader4.ui.selected.SelectedFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b implements AdapterView.OnItemClickListener, View.OnClickListener, AdapterView.OnItemLongClickListener {
-    private db2 J0;
+    private zl2 J0;
     private int K0;
     private View L0;
     private TextView M0;
     private View N0;
     private View O0;
     private ListView P0;
-    e62 Q0;
-    hs1 R0;
-    private final sy1 S0;
-    private final sy1 T0;
-    private final sy1 U0;
-    sy1 V0;
+    jg2 Q0;
+    h02 R0;
+    private final d82 S0;
+    private final d82 T0;
+    private final d82 U0;
+    d82 V0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (!SelectedFragment.this.J0.h() || SelectedFragment.this.s0() == null || SelectedFragment.this.P0 == null) {
                 return;
@@ -81,21 +81,21 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
-        void A(int i);
+        void B(int i);
 
-        void v(int i);
+        void w(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class c extends ok2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class c extends pw2 {
         public c(ListView listView) {
             super(listView);
             l(true, true);
         }
 
-        @Override // defpackage.ok2
+        @Override // defpackage.pw2
         protected void k(int i) {
             super.k(i);
             if (i == 4) {
@@ -103,12 +103,12 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
                     SelectedFragment.this.Q0.d(R.id.content, R.id.nav_trade, null);
                     return;
                 }
-                gy2 H = SelectedFragment.this.H();
+                ky1 H = SelectedFragment.this.H();
                 if (H instanceof b) {
                     b bVar = (b) H;
                     SelectedRecord selectedRecord = (SelectedRecord) SelectedFragment.this.J0.getItem(c());
                     if (selectedRecord != null) {
-                        bVar.A(selectedRecord.a);
+                        bVar.B(selectedRecord.a);
                     }
                 }
             }
@@ -118,45 +118,45 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
     public SelectedFragment() {
         super(2);
         this.K0 = 0;
-        this.S0 = new sy1() { // from class: za2
-            @Override // defpackage.sy1
-            public final void a(int i, int i2, Object obj) {
-                SelectedFragment.this.O2(i, i2, obj);
-            }
-        };
-        this.T0 = new a();
-        this.U0 = new sy1() { // from class: ab2
-            @Override // defpackage.sy1
+        this.S0 = new d82() { // from class: vl2
+            @Override // defpackage.d82
             public final void a(int i, int i2, Object obj) {
                 SelectedFragment.this.P2(i, i2, obj);
             }
         };
-        this.V0 = new sy1() { // from class: bb2
-            @Override // defpackage.sy1
+        this.T0 = new a();
+        this.U0 = new d82() { // from class: wl2
+            @Override // defpackage.d82
             public final void a(int i, int i2, Object obj) {
                 SelectedFragment.this.Q2(i, i2, obj);
             }
         };
+        this.V0 = new d82() { // from class: xl2
+            @Override // defpackage.d82
+            public final void a(int i, int i2, Object obj) {
+                SelectedFragment.this.R2(i, i2, obj);
+            }
+        };
     }
 
-    private void N2(View view) {
+    private void O2(View view) {
         this.O0 = view.findViewById(R.id.rate_layout);
         this.L0 = view.findViewById(R.id.text_yes);
         this.N0 = view.findViewById(R.id.text_no);
         this.M0 = (TextView) view.findViewById(R.id.rate_text);
         if (this.K0 != 0) {
-            W2(this.L0, R.string.rate_it);
-            W2(this.N0, R.string.rate_not_now);
+            X2(this.L0, R.string.rate_it);
+            X2(this.N0, R.string.rate_not_now);
             int i = this.K0;
             if (i == 1) {
-                W2(this.M0, R.string.rate_hint);
+                X2(this.M0, R.string.rate_hint);
             } else if (i == 2) {
-                W2(this.M0, R.string.rate_us);
+                X2(this.M0, R.string.rate_us);
             }
         } else {
-            W2(this.L0, R.string.rate_yes);
-            W2(this.N0, R.string.rate_no);
-            W2(this.M0, R.string.rate_text);
+            X2(this.L0, R.string.rate_yes);
+            X2(this.N0, R.string.rate_no);
+            X2(this.M0, R.string.rate_text);
         }
         CardView cardView = (CardView) view.findViewById(R.id.cardview_no);
         CardView cardView2 = (CardView) view.findViewById(R.id.cardview_yes);
@@ -166,16 +166,11 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         }
         view2.setOnClickListener(this);
         this.N0.setOnClickListener(this);
-        int S2 = S2(this.L0) + this.L0.getPaddingLeft() + this.L0.getPaddingRight();
-        cardView.setMinimumWidth(S2);
-        cardView2.setMinimumWidth(S2);
-        this.L0.setMinimumWidth(S2);
-        this.N0.setMinimumWidth(S2);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void O2(int i, int i2, Object obj) {
-        Y2();
+        int T2 = T2(this.L0) + this.L0.getPaddingLeft() + this.L0.getPaddingRight();
+        cardView.setMinimumWidth(T2);
+        cardView2.setMinimumWidth(T2);
+        this.L0.setMinimumWidth(T2);
+        this.N0.setMinimumWidth(T2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -185,16 +180,21 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void Q2(int i, int i2, Object obj) {
-        u2();
+        a3();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void R2(SelectedRecord selectedRecord, vd1 vd1Var, DialogInterface dialogInterface, int i) {
-        T2(selectedRecord, vd1Var.d(i));
+    public /* synthetic */ void R2(int i, int i2, Object obj) {
+        v2();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void S2(SelectedRecord selectedRecord, lj1 lj1Var, DialogInterface dialogInterface, int i) {
+        U2(selectedRecord, lj1Var.d(i));
         dialogInterface.dismiss();
     }
 
-    private int S2(View view) {
+    private int T2(View view) {
         Paint paint = view instanceof RobotoButton ? ((RobotoButton) view).getPaint() : view instanceof RobotoTextView ? ((TextView) view).getPaint() : new Paint();
         Rect rect = new Rect();
         H().getWindowManager().getDefaultDisplay().getMetrics(new DisplayMetrics());
@@ -208,8 +208,8 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         return Math.max(Math.max(width, width2), Math.max(width3, rect.width() + rect.left));
     }
 
-    private void T2(SelectedRecord selectedRecord, int i) {
-        gy2 H = H();
+    private void U2(SelectedRecord selectedRecord, int i) {
+        ky1 H = H();
         if (H instanceof b) {
             b bVar = (b) H;
             if (i == R.id.menu_selected_new_order) {
@@ -218,36 +218,36 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
                 }
             } else if (i == R.id.menu_chart) {
                 if (selectedRecord != null) {
-                    bVar.A(selectedRecord.a);
+                    bVar.B(selectedRecord.a);
                 }
             } else if (i == R.id.menu_properties) {
                 if (selectedRecord != null) {
-                    bVar.v(selectedRecord.a);
+                    bVar.w(selectedRecord.a);
                 }
             } else if (i == R.id.menu_mode) {
                 Settings.o("MarketWatch.ViewMode", Settings.c("MarketWatch.ViewMode", 1) == 1 ? 0 : 1);
-                Z2();
+                a3();
             }
         }
     }
 
-    private void U2() {
+    private void V2() {
         this.K0 = 0;
-        W2(this.N0, R.string.rate_no);
-        W2(this.L0, R.string.rate_yes);
-        W2(this.M0, R.string.rate_text);
+        X2(this.N0, R.string.rate_no);
+        X2(this.L0, R.string.rate_yes);
+        X2(this.M0, R.string.rate_text);
         View view = this.O0;
         if (view != null) {
             view.setVisibility(8);
         }
-        c32.f();
+        mc2.f();
     }
 
-    private void V2() {
-        this.Q0.d(of1.j() ? R.id.content_dialog : R.id.content, R.id.nav_send_description, null);
+    private void W2() {
+        this.Q0.d(ml1.j() ? R.id.content_dialog : R.id.content, R.id.nav_send_description, null);
     }
 
-    private void W2(View view, int i) {
+    private void X2(View view, int i) {
         try {
             if (view instanceof TextView) {
                 ((TextView) view).setText(i);
@@ -256,7 +256,7 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         }
     }
 
-    private void X2() {
+    private void Y2() {
         String packageName;
         FragmentActivity H = H();
         if (H == null || (packageName = H.getPackageName()) == null || packageName.length() == 0) {
@@ -274,10 +274,10 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         if (view != null) {
             view.setVisibility(8);
         }
-        c32.a();
+        mc2.a();
     }
 
-    private void Y2() {
+    private void Z2() {
         View s0;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
@@ -308,22 +308,22 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         return layoutInflater.inflate(R.layout.fragment_selected_symbols, viewGroup, false);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void V0() {
         super.V0();
         Publisher.unsubscribe(32767, this.U0);
     }
 
-    public void Z2() {
+    public void a3() {
         int c2;
         ListView listView;
         if (this.J0 == null || (c2 = Settings.c("MarketWatch.ViewMode", 0)) == this.J0.g()) {
             return;
         }
-        db2 db2Var = new db2(this.J0.f(), c2);
-        db2Var.a(this.J0);
+        zl2 zl2Var = new zl2(this.J0.f(), c2);
+        zl2Var.a(this.J0);
         this.J0.d();
-        this.J0 = db2Var;
+        this.J0 = zl2Var;
         if (!y0() || s0() == null || (listView = this.P0) == null) {
             return;
         }
@@ -335,7 +335,7 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         int itemId = menuItem.getItemId();
         if (itemId == R.id.menu_symbols) {
             this.Q0.d(R.id.content, R.id.nav_symbols_folders, null);
-            yj0.a.SYMBOLS.b();
+            lm0.a.SYMBOLS.e();
             return true;
         }
         if (itemId != R.id.menu_edit) {
@@ -359,21 +359,21 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         if (z0() || A0()) {
             return;
         }
-        Y2();
+        Z2();
         Publisher.subscribe(9100, this.S0);
         Publisher.subscribe(9101, this.T0);
         Publisher.subscribe(1, this.V0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        B2();
-        z2(R.string.tab_quotes);
+        C2();
+        A2(R.string.tab_quotes);
         if (this.O0 != null) {
-            if (c32.e()) {
+            if (mc2.e()) {
                 this.O0.setVisibility(0);
-                c32.k();
+                mc2.k();
             } else {
                 this.O0.setVisibility(8);
                 this.K0 = 0;
@@ -381,25 +381,26 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        this.J0 = new db2(H(), Settings.c("MarketWatch.ViewMode", 1));
+        this.J0 = new zl2(H(), Settings.c("MarketWatch.ViewMode", 1));
         ListView listView = (ListView) view.findViewById(R.id.selected_list);
         this.P0 = listView;
         if (listView != null) {
-            new i71(this.P0, R.id.list_view_state_quotes).a(t0());
+            net.metaquotes.metatrader4.ui.a.l(listView).c().a();
+            new lc1(this.P0, R.id.list_view_state_quotes).a(t0());
             this.P0.setAdapter((ListAdapter) this.J0);
             this.P0.setOnItemClickListener(this);
-            if (!of1.j()) {
+            if (!ml1.j()) {
                 ListView listView2 = this.P0;
                 listView2.setOnTouchListener(new c(listView2));
             }
             this.P0.setOnItemLongClickListener(this);
         }
         Publisher.subscribe(32767, this.U0);
-        N2(view);
-        yj0.a.MARKET_WATCH.b();
+        O2(view);
+        lm0.a.MARKET_WATCH.e();
     }
 
     @Override // android.view.View.OnClickListener
@@ -420,15 +421,15 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
             if (id == R.id.text_no) {
                 int i = this.K0;
                 if (i == 0) {
-                    W2(this.L0, R.string.rate_it);
-                    W2(this.N0, R.string.rate_not_now);
-                    W2(this.M0, R.string.rate_us);
+                    X2(this.L0, R.string.rate_it);
+                    X2(this.N0, R.string.rate_not_now);
+                    X2(this.M0, R.string.rate_us);
                     this.K0 = 2;
                     return;
                 }
                 if (i == 1 || i == 2) {
-                    qj0.r(c32.d(), c32.b(), j);
-                    U2();
+                    dm0.r(mc2.d(), mc2.b(), j);
+                    V2();
                     return;
                 }
                 return;
@@ -437,38 +438,38 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
         }
         int i2 = this.K0;
         if (i2 == 0) {
-            W2(this.L0, R.string.rate_it);
-            W2(this.N0, R.string.rate_not_now);
-            W2(this.M0, R.string.rate_hint);
+            X2(this.L0, R.string.rate_it);
+            X2(this.N0, R.string.rate_not_now);
+            X2(this.M0, R.string.rate_hint);
             this.K0 = 1;
             return;
         }
         if (i2 == 1) {
-            qj0.p((c32.d() + (System.currentTimeMillis() / 1000)) - c32.c(), c32.b() + 1, j);
-            X2();
+            dm0.p((mc2.d() + (System.currentTimeMillis() / 1000)) - mc2.c(), mc2.b() + 1, j);
+            Y2();
         } else {
             if (i2 != 2) {
                 return;
             }
-            qj0.o(c32.d(), c32.b(), j);
-            U2();
-            c32.j();
+            dm0.o(mc2.d(), mc2.b(), j);
             V2();
+            mc2.j();
+            W2();
         }
     }
 
     @Override // android.widget.AdapterView.OnItemClickListener
     public void onItemClick(AdapterView adapterView, View view, int i, long j) {
-        gy2 H = H();
+        ky1 H = H();
         if (H instanceof b) {
             b bVar = (b) H;
-            if (!of1.j()) {
+            if (!ml1.j()) {
                 adapterView.showContextMenuForChild(view);
                 return;
             }
             SelectedRecord selectedRecord = (SelectedRecord) this.J0.getItem(i);
             if (selectedRecord != null) {
-                bVar.A(selectedRecord.a);
+                bVar.B(selectedRecord.a);
             }
         }
     }
@@ -483,40 +484,45 @@ public class SelectedFragment extends net.metaquotes.metatrader4.ui.selected.b i
             return false;
         }
         int i2 = Settings.c("MarketWatch.ViewMode", 1) == 0 ? R.string.view_mode_extended : R.string.view_mode_simple;
-        final vd1 vd1Var = new vd1(H);
+        final lj1 lj1Var = new lj1(H);
         if (r0.tradeAllowed() && r0.selectedIsTradable(selectedRecord.a) && selectedRecord.f() >= 0) {
             z = true;
         }
-        vd1Var.c(H.getString(R.string.menu_new_order), R.id.menu_selected_new_order, z);
-        if (!of1.j()) {
-            vd1Var.a(H.getString(R.string.menu_chart), R.id.menu_chart);
+        lj1Var.c(H.getString(R.string.menu_new_order), R.id.menu_selected_new_order, z);
+        if (!ml1.j()) {
+            lj1Var.a(H.getString(R.string.menu_chart), R.id.menu_chart);
         }
-        vd1Var.a(H.getString(R.string.menu_symbol_info), R.id.menu_properties);
-        vd1Var.a(H.getString(i2), R.id.menu_mode);
-        AlertDialog.Builder builder = new AlertDialog.Builder(H);
-        builder.setTitle(selectedRecord.b);
-        builder.setAdapter(vd1Var, new DialogInterface.OnClickListener() { // from class: ya2
+        lj1Var.a(H.getString(R.string.menu_symbol_info), R.id.menu_properties);
+        lj1Var.a(H.getString(i2), R.id.menu_mode);
+        zh1 zh1Var = new zh1(H);
+        zh1Var.u(selectedRecord.b);
+        zh1Var.c(lj1Var, new DialogInterface.OnClickListener() { // from class: ul2
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i3) {
-                SelectedFragment.this.R2(selectedRecord, vd1Var, dialogInterface, i3);
+                SelectedFragment.this.S2(selectedRecord, lj1Var, dialogInterface, i3);
             }
         });
-        builder.create().show();
+        zh1Var.a().show();
         return true;
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        u10 u10Var = new u10(N());
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        u20 u20Var = new u20(N());
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         MenuItem add = menu.add(0, R.id.menu_symbols, 1, R.string.menu_add);
-        add.setIcon(u10Var.d(R.drawable.ic_menu_add));
+        add.setIcon(u20Var.d(R.drawable.ic_menu_add));
         add.setShowAsAction(6);
         if (r0 != null) {
             add.setEnabled(r0.s0());
         }
         MenuItem add2 = menu.add(0, R.id.menu_edit, 1, R.string.menu_edit);
-        add2.setIcon(u10Var.d(R.drawable.ic_edit));
+        add2.setIcon(u20Var.d(R.drawable.ic_edit));
         add2.setShowAsAction(6);
     }
 }

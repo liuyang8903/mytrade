@@ -4,32 +4,32 @@ import android.accounts.Account;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.api.Scope;
-import defpackage.y72;
+import defpackage.oi2;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class j implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         ArrayList arrayList = null;
         Account account = null;
         String str = null;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
             if (v == 1) {
-                arrayList = y72.t(parcel, C, Scope.CREATOR);
+                arrayList = oi2.t(parcel, C, Scope.CREATOR);
             } else if (v == 2) {
-                account = (Account) y72.o(parcel, C, Account.CREATOR);
+                account = (Account) oi2.o(parcel, C, Account.CREATOR);
             } else if (v != 3) {
-                y72.K(parcel, C);
+                oi2.K(parcel, C);
             } else {
-                str = y72.p(parcel, C);
+                str = oi2.p(parcel, C);
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new RevokeAccessRequest(arrayList, account, str);
     }
 

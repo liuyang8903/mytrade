@@ -1,83 +1,133 @@
 package net.metaquotes.metatrader4.ui.accounts;
 
 import android.text.TextUtils;
-import defpackage.ah;
-import defpackage.e52;
-import defpackage.gi1;
-import defpackage.tx2;
+import defpackage.bd2;
+import defpackage.ho1;
+import defpackage.ih;
+import defpackage.jh;
+import defpackage.kh;
+import defpackage.lb3;
+import defpackage.ze2;
 import java.util.HashMap;
+import java.util.Objects;
 import net.metaquotes.finteza.FintezaConnect;
 import net.metaquotes.metatrader4.network.BrokerInfo;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class h extends tx2 {
-    private final ah n;
-    private final gi1 o = new gi1(b.NONE);
-    private final gi1 p = new gi1();
-    private final gi1 q = new gi1();
-    private final gi1 r = new gi1();
-    private final gi1 s = new gi1();
-    private final gi1 t = new gi1();
-    private final gi1 u = new gi1();
-    private final gi1 v = new gi1();
-    private final gi1 w = new gi1();
-    private final gi1 x = new gi1();
-    private final gi1 y = new gi1();
-    private BrokerInfo z;
+public class h extends lb3 {
+    private final ih b;
+    private final ho1 c = new ho1(c.NONE);
+    private final ho1 d = new ho1();
+    private final ho1 e = new ho1();
+    private final ho1 f = new ho1();
+    private final ho1 g = new ho1();
+    private final ho1 h = new ho1();
+    private final ho1 i = new ho1();
+    private final ho1 j = new ho1();
+    private final ho1 k = new ho1();
+    private final ho1 l = new ho1();
+    private final ho1 m = new ho1();
+    private BrokerInfo n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements e52 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements ze2 {
         a() {
         }
 
-        @Override // defpackage.e52
+        @Override // defpackage.ze2
         public void b(Exception exc) {
-            h.this.x.q(Boolean.FALSE);
-            h.this.o.q(b.ERROR);
+            h.this.l.q(Boolean.FALSE);
+            h.this.c.q(c.ERROR);
         }
 
-        @Override // defpackage.e52
+        @Override // defpackage.ze2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void a(BrokerInfo brokerInfo) {
-            String str = null;
             if (brokerInfo == null) {
-                h.this.p.q(null);
-                h.this.q.q(null);
-                h.this.r.q(null);
-                h.this.s.q(null);
-                h.this.t.q(null);
-                h.this.u.q(null);
-                h.this.v.q(null);
-                h.this.w.q(null);
-                h.this.y.q(null);
-                h.this.o.q(b.NOT_FOUND);
-                h.this.x.q(Boolean.FALSE);
+                h.this.d.q(null);
+                h.this.e.q(null);
+                h.this.f.q(null);
+                h.this.g.q(null);
+                h.this.h.q(null);
+                h.this.i.q(null);
+                h.this.j.q(null);
+                h.this.k.q(null);
+                h.this.m.q(null);
+                h.this.c.q(c.NOT_FOUND);
+                h.this.l.q(Boolean.FALSE);
                 return;
             }
-            h.this.z = brokerInfo;
-            h.this.p.q(h.this.z.regNumber);
-            h.this.q.q(h.this.z.getCompany());
-            h.this.r.q(h.this.z.regAddress);
-            h.this.s.q(h.this.z.officesLocation);
-            h.this.t.q(h.this.z.website);
-            h.this.u.q(h.this.z.genericEmail);
-            h.this.v.q(h.this.z.abuseEmail);
-            h.this.w.q(h.this.z.phone);
-            gi1 gi1Var = h.this.y;
-            if (h.this.z.regulation && !TextUtils.isEmpty(h.this.z.legalCountry)) {
-                str = h.this.z.legalCountry;
-            }
-            gi1Var.q(str);
-            h.this.o.q(b.SUCCESS);
-            gi1 gi1Var2 = h.this.x;
+            h.this.n = brokerInfo;
+            h.this.d.q(h.this.n.regNumber);
+            h.this.e.q(h.this.n.getCompany());
+            h.this.f.q(h.this.n.regAddress);
+            h.this.g.q(h.this.n.officesLocation);
+            h.this.h.q(h.this.n.website);
+            h.this.i.q(h.this.n.genericEmail);
+            h.this.j.q(h.this.n.abuseEmail);
+            h.this.k.q(h.this.n.phone);
+            h.this.m.q(new b(h.this.n.regulationStatus, h.this.n.legalCountry));
+            h.this.c.q(c.SUCCESS);
+            ho1 ho1Var = h.this.l;
             h hVar = h.this;
-            gi1Var2.q(Boolean.valueOf(hVar.B(hVar.z)));
+            ho1Var.q(Boolean.valueOf(hVar.u(hVar.n)));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b extends bd2 {
+        private final String a;
+        private final String b;
+
+        public b(String str, String str2) {
+            this.a = str;
+            this.b = str2;
+        }
+
+        private /* synthetic */ boolean a(Object obj) {
+            if (!(obj instanceof b)) {
+                return false;
+            }
+            b bVar = (b) obj;
+            return Objects.equals(this.a, bVar.a) && Objects.equals(this.b, bVar.b);
+        }
+
+        private /* synthetic */ Object[] b() {
+            return new Object[]{this.a, this.b};
+        }
+
+        public boolean c() {
+            return !TextUtils.isEmpty(this.b) && "Authorized".equals(this.a);
+        }
+
+        public boolean d() {
+            return !TextUtils.isEmpty(this.b) && "Regulated".equals(this.a);
+        }
+
+        public String e() {
+            return this.b;
+        }
+
+        public final boolean equals(Object obj) {
+            return a(obj);
+        }
+
+        public String f() {
+            return this.a;
+        }
+
+        public final int hashCode() {
+            return kh.a(this.a, this.b);
+        }
+
+        public final String toString() {
+            return jh.a(b(), b.class, "a;b");
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum c {
         NONE,
         LOADING,
         SUCCESS,
@@ -85,32 +135,65 @@ public class h extends tx2 {
         ERROR
     }
 
-    public h(ah ahVar) {
-        this.n = ahVar;
+    public h(ih ihVar) {
+        this.b = ihVar;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public boolean B(BrokerInfo brokerInfo) {
-        return (brokerInfo == null || O(brokerInfo.getCompany())) ? false : true;
-    }
-
-    private boolean O(String str) {
+    private boolean H(String str) {
         return "MetaQuotes Software Corp.".equals(str) || "MetaQuotes Ltd.".equals(str);
     }
 
-    public androidx.lifecycle.q C() {
-        return this.v;
+    /* JADX INFO: Access modifiers changed from: private */
+    public boolean u(BrokerInfo brokerInfo) {
+        return (brokerInfo == null || H(brokerInfo.getCompany())) ? false : true;
     }
 
-    public String D() {
-        if (!B(this.z)) {
+    public androidx.lifecycle.q A() {
+        return this.k;
+    }
+
+    public androidx.lifecycle.q B() {
+        return this.f;
+    }
+
+    public androidx.lifecycle.q C() {
+        return this.d;
+    }
+
+    public androidx.lifecycle.q D() {
+        return this.m;
+    }
+
+    public androidx.lifecycle.q E() {
+        return this.c;
+    }
+
+    public androidx.lifecycle.q F() {
+        return this.h;
+    }
+
+    public ho1 G() {
+        return this.l;
+    }
+
+    public void I(String str) {
+        this.c.q(c.LOADING);
+        this.b.c(str, new a());
+    }
+
+    public androidx.lifecycle.q v() {
+        return this.j;
+    }
+
+    public String w() {
+        if (!u(this.n)) {
             return null;
         }
         HashMap hashMap = new HashMap();
         hashMap.put("unit", "label");
-        hashMap.put("value", this.z.getCompany());
+        hashMap.put("value", this.n.getCompany());
         FintezaConnect.pushEventOur("Report Broker", hashMap);
-        BrokerInfo brokerInfo = this.z;
+        BrokerInfo brokerInfo = this.n;
         String str = brokerInfo.website;
         String str2 = brokerInfo.abuseUrl;
         boolean isEmpty = TextUtils.isEmpty(str);
@@ -123,48 +206,15 @@ public class h extends tx2 {
         return str;
     }
 
-    public androidx.lifecycle.q E() {
-        return this.q;
+    public androidx.lifecycle.q x() {
+        return this.e;
     }
 
-    public androidx.lifecycle.q F() {
-        return this.u;
+    public androidx.lifecycle.q y() {
+        return this.i;
     }
 
-    public androidx.lifecycle.q G() {
-        return this.y;
-    }
-
-    public androidx.lifecycle.q H() {
-        return this.s;
-    }
-
-    public androidx.lifecycle.q I() {
-        return this.w;
-    }
-
-    public androidx.lifecycle.q J() {
-        return this.r;
-    }
-
-    public androidx.lifecycle.q K() {
-        return this.p;
-    }
-
-    public androidx.lifecycle.q L() {
-        return this.o;
-    }
-
-    public androidx.lifecycle.q M() {
-        return this.t;
-    }
-
-    public gi1 N() {
-        return this.x;
-    }
-
-    public void P(String str) {
-        this.o.q(b.LOADING);
-        this.n.c(str, new a());
+    public androidx.lifecycle.q z() {
+        return this.g;
     }
 }

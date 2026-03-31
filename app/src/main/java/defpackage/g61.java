@@ -1,26 +1,15 @@
 package defpackage;
 
-import java.util.ArrayList;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class g61 {
-    public int[] a(String str) {
-        if (str == null) {
-            return new int[0];
-        }
-        ArrayList arrayList = new ArrayList();
-        for (String str2 : str.split("\\|")) {
-            try {
-                arrayList.add(Integer.valueOf(Integer.parseInt(str2)));
-            } catch (Exception unused) {
-            }
-        }
-        int size = arrayList.size();
-        int[] iArr = new int[size];
-        for (int i = 0; i < size; i++) {
-            iArr[i] = ((Integer) arrayList.get(i)).intValue();
-        }
-        return iArr;
-    }
+public interface g61 {
+    Object a(bw0 bw0Var, s80 s80Var);
+
+    Object b(s80 s80Var);
+
+    Object c(nv0 nv0Var, s80 s80Var);
+
+    Object d(s80 s80Var);
+
+    nr0 e();
 }

@@ -21,11 +21,11 @@ import android.view.animation.AlphaAnimation;
 import android.view.animation.Animation;
 import android.widget.ImageView;
 import android.widget.TextView;
-import defpackage.c12;
-import defpackage.u02;
+import defpackage.ea2;
+import defpackage.ma2;
 import java.util.Vector;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a extends ActionMode implements Menu, View.OnClickListener {
     private final Context m;
@@ -39,10 +39,10 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
     private final boolean u;
     private final Handler v;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.channels.a$a, reason: collision with other inner class name */
-    class RunnableC0126a implements Runnable {
-        RunnableC0126a() {
+    class RunnableC0116a implements Runnable {
+        RunnableC0116a() {
         }
 
         @Override // java.lang.Runnable
@@ -58,7 +58,7 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -69,7 +69,7 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c implements MenuItem {
         private Context m;
         private final int n;
@@ -310,19 +310,19 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
         alphaAnimation.setDuration(150L);
         this.m = context;
         this.n = callback;
-        ImageView imageView = (ImageView) toolbar.findViewById(c12.I);
+        ImageView imageView = (ImageView) toolbar.findViewById(ma2.G);
         this.o = imageView;
-        TextView textView = (TextView) toolbar.findViewById(c12.J);
+        TextView textView = (TextView) toolbar.findViewById(ma2.H);
         this.p = textView;
-        View findViewById = toolbar.findViewById(c12.d);
+        View findViewById = toolbar.findViewById(ma2.d);
         this.q = findViewById;
-        this.r = findViewById == null ? null : (ViewGroup) findViewById.findViewById(c12.b);
+        this.r = findViewById == null ? null : (ViewGroup) findViewById.findViewById(ma2.b);
         if (imageView != null) {
             imageView.setOnClickListener(this);
             textView.setText((CharSequence) null);
         }
         if (callback != null) {
-            handler.postDelayed(new RunnableC0126a(), 0L);
+            handler.postDelayed(new RunnableC0116a(), 0L);
         }
         if (findViewById == null || !m) {
             return;
@@ -341,7 +341,7 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
         for (int i = 0; i < this.s.size(); i++) {
             MenuItem menuItem = (MenuItem) this.s.get(i);
             if (menuItem != null) {
-                Toolbar.g(this.m, this.r, menuItem, menuItem.getIcon(), menuItem.getItemId(), this, u02.f);
+                Toolbar.g(this.m, this.r, menuItem, menuItem.getIcon(), menuItem.getItemId(), this, ea2.f);
             }
         }
     }
@@ -449,7 +449,7 @@ public abstract class a extends ActionMode implements Menu, View.OnClickListener
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
         MenuItem findItem;
-        if (view != null && view.getId() == c12.I) {
+        if (view != null && view.getId() == ma2.G) {
             finish();
         } else {
             if (this.n == null || view == null || (findItem = findItem(view.getId())) == null) {

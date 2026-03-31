@@ -11,14 +11,14 @@ import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.cf0;
-import defpackage.j02;
-import defpackage.pf1;
-import defpackage.tt1;
-import defpackage.u02;
+import defpackage.b22;
+import defpackage.ea2;
+import defpackage.ih0;
+import defpackage.nl1;
+import defpackage.t92;
 import java.io.File;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChatDownloadButton extends View {
     private static Bitmap y;
@@ -31,10 +31,10 @@ public class ChatDownloadButton extends View {
     private MessageAttachment r;
     private File s;
     private Drawable t;
-    private d2 u;
-    private cf0 v;
+    private e2 u;
+    private ih0 v;
     private DownloadDispatcher w;
-    private tt1 x;
+    private b22 x;
 
     public ChatDownloadButton(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
@@ -56,7 +56,7 @@ public class ChatDownloadButton extends View {
     private void b(Canvas canvas) {
         this.p.setColor(-1);
         this.p.setStrokeCap(Paint.Cap.ROUND);
-        this.p.setStrokeWidth(pf1.b(3.0f));
+        this.p.setStrokeWidth(nl1.b(3.0f));
         canvas.drawLine((int) (getWidth() * 0.35d), (int) (getHeight() * 0.35d), (int) (getWidth() * 0.65d), (int) (getHeight() * 0.65d), this.p);
         canvas.drawLine((int) (getWidth() * 0.65d), (int) (getHeight() * 0.35d), (int) (getWidth() * 0.35d), (int) (getHeight() * 0.65d), this.p);
     }
@@ -64,7 +64,7 @@ public class ChatDownloadButton extends View {
     private void c(Canvas canvas) {
         this.p.setColor(-1);
         this.p.setStrokeCap(Paint.Cap.ROUND);
-        this.p.setStrokeWidth(pf1.b(3.0f));
+        this.p.setStrokeWidth(nl1.b(3.0f));
         canvas.drawLine(getWidth() / 2.0f, (int) (getHeight() * 0.3d), getWidth() / 2.0f, (int) (getHeight() * 0.7d), this.p);
         float width = (int) (getWidth() * 0.2d);
         canvas.drawLine((getWidth() / 2.0f) - width, ((int) (getHeight() * 0.7d)) - r1, getWidth() / 2.0f, (int) (getHeight() * 0.7d), this.p);
@@ -103,11 +103,11 @@ public class ChatDownloadButton extends View {
         if (messageAttachment == null || this.u == null || (downloadDispatcher = this.w) == null || (i = downloadDispatcher.i(messageAttachment.getId())) < 0) {
             return;
         }
-        int b = (int) pf1.b(6.0f);
+        int b = (int) nl1.b(6.0f);
         this.p.setColor(-1);
         this.p.setStrokeCap(Paint.Cap.ROUND);
         this.p.setStyle(Paint.Style.STROKE);
-        this.p.setStrokeWidth(pf1.b(3.0f));
+        this.p.setStrokeWidth(nl1.b(3.0f));
         float f = b;
         this.q.set(f, f, getWidth() - b, getHeight() - b);
         canvas.drawArc(this.q, -90.0f, (i / this.r.getFileSize()) * 360.0f, false, this.p);
@@ -115,10 +115,10 @@ public class ChatDownloadButton extends View {
 
     private void setupUi(Context context) {
         Resources resources = context.getResources();
-        this.t = resources.getDrawable(u02.s);
-        this.m = resources.getColor(j02.c);
-        this.n = resources.getColor(j02.K);
-        this.o = resources.getColor(j02.J);
+        this.t = resources.getDrawable(ea2.r);
+        this.m = resources.getColor(t92.c);
+        this.n = resources.getColor(t92.J);
+        this.o = resources.getColor(t92.I);
     }
 
     @Override // android.view.View
@@ -161,27 +161,27 @@ public class ChatDownloadButton extends View {
         this.w = downloadDispatcher;
     }
 
-    public void setDownloadManager(cf0 cf0Var) {
-        this.v = cf0Var;
+    public void setDownloadManager(ih0 ih0Var) {
+        this.v = ih0Var;
     }
 
     public void setFile(MessageAttachment messageAttachment) {
-        cf0 cf0Var;
+        ih0 ih0Var;
         this.r = messageAttachment;
-        if (messageAttachment == null || (cf0Var = this.v) == null) {
+        if (messageAttachment == null || (ih0Var = this.v) == null) {
             this.s = null;
         } else {
-            this.s = cf0Var.b(messageAttachment);
+            this.s = ih0Var.b(messageAttachment);
         }
         invalidate();
     }
 
-    public void setMql5Chat(d2 d2Var) {
-        this.u = d2Var;
+    public void setMql5Chat(e2 e2Var) {
+        this.u = e2Var;
     }
 
-    public void setPermissionManager(tt1 tt1Var) {
-        this.x = tt1Var;
+    public void setPermissionManager(b22 b22Var) {
+        this.x = b22Var;
     }
 
     public ChatDownloadButton(Context context, AttributeSet attributeSet, int i) {

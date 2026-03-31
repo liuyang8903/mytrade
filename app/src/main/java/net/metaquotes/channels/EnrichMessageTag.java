@@ -1,14 +1,14 @@
 package net.metaquotes.channels;
 
-import defpackage.ni0;
+import defpackage.al0;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class EnrichMessageTag extends MessageTag {
     private final String description;
     private final String imageUrl;
-    private final ni0 preview;
+    private final al0 preview;
     private final String site;
     private final String title;
     private final String url;
@@ -23,7 +23,7 @@ public final class EnrichMessageTag extends MessageTag {
         if (i3 <= 0 || i4 <= 0 || bArr == null) {
             this.preview = null;
         } else {
-            this.preview = new ni0(i3, i4, bArr);
+            this.preview = new al0(i3, i4, bArr);
         }
     }
 
@@ -48,7 +48,7 @@ public final class EnrichMessageTag extends MessageTag {
         return this.imageUrl;
     }
 
-    public ni0 getPreview() {
+    public al0 getPreview() {
         return this.preview;
     }
 

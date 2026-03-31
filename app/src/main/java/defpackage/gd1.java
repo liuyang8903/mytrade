@@ -1,88 +1,115 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.ColorStateList;
-import android.graphics.Color;
-import android.util.TypedValue;
-import android.view.View;
+import android.os.Build;
+import android.os.LocaleList;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class gd1 {
-    public static int a(int i, int i2) {
-        return z10.k(i, (Color.alpha(i) * i2) / 255);
-    }
+public final class gd1 {
+    private static final gd1 b = a(new Locale[0]);
+    private final id1 a;
 
-    public static int b(Context context, int i, int i2) {
-        Integer f = f(context, i);
-        return f != null ? f.intValue() : i2;
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a {
+        private static final Locale[] a = {new Locale("en", "XA"), new Locale("ar", "XB")};
 
-    public static int c(Context context, int i, String str) {
-        return m(context, tc1.e(context, i, str));
-    }
-
-    public static int d(View view, int i) {
-        return m(view.getContext(), tc1.f(view, i));
-    }
-
-    public static int e(View view, int i, int i2) {
-        return b(view.getContext(), i, i2);
-    }
-
-    public static Integer f(Context context, int i) {
-        TypedValue a = tc1.a(context, i);
-        if (a != null) {
-            return Integer.valueOf(m(context, a));
+        static Locale a(String str) {
+            return Locale.forLanguageTag(str);
         }
-        return null;
     }
 
-    public static ColorStateList g(Context context, int i, ColorStateList colorStateList) {
-        TypedValue a = tc1.a(context, i);
-        ColorStateList n = a != null ? n(context, a) : null;
-        return n == null ? colorStateList : n;
-    }
-
-    public static ColorStateList h(Context context, int i) {
-        TypedValue a = tc1.a(context, i);
-        if (a == null) {
-            return null;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class b {
+        static LocaleList a(Locale... localeArr) {
+            return new LocaleList(localeArr);
         }
-        int i2 = a.resourceId;
-        if (i2 != 0) {
-            return c70.d(context, i2);
+    }
+
+    private gd1(id1 id1Var) {
+        this.a = id1Var;
+    }
+
+    public static gd1 a(Locale... localeArr) {
+        return Build.VERSION.SDK_INT >= 24 ? i(b.a(localeArr)) : new gd1(new hd1(localeArr));
+    }
+
+    static Locale b(String str) {
+        if (str.contains("-")) {
+            String[] split = str.split("-", -1);
+            if (split.length > 2) {
+                return new Locale(split[0], split[1], split[2]);
+            }
+            if (split.length > 1) {
+                return new Locale(split[0], split[1]);
+            }
+            if (split.length == 1) {
+                return new Locale(split[0]);
+            }
+        } else {
+            if (!str.contains("_")) {
+                return new Locale(str);
+            }
+            String[] split2 = str.split("_", -1);
+            if (split2.length > 2) {
+                return new Locale(split2[0], split2[1], split2[2]);
+            }
+            if (split2.length > 1) {
+                return new Locale(split2[0], split2[1]);
+            }
+            if (split2.length == 1) {
+                return new Locale(split2[0]);
+            }
         }
-        int i3 = a.data;
-        if (i3 != 0) {
-            return ColorStateList.valueOf(i3);
+        throw new IllegalArgumentException("Can not parse language tag: [" + str + "]");
+    }
+
+    public static gd1 c(String str) {
+        if (str == null || str.isEmpty()) {
+            return e();
         }
-        return null;
+        String[] split = str.split(",", -1);
+        int length = split.length;
+        Locale[] localeArr = new Locale[length];
+        for (int i = 0; i < length; i++) {
+            localeArr[i] = a.a(split[i]);
+        }
+        return a(localeArr);
     }
 
-    public static boolean i(int i) {
-        return i != 0 && z10.d(i) > 0.5d;
+    public static gd1 e() {
+        return b;
     }
 
-    public static int j(int i, int i2) {
-        return z10.g(i2, i);
+    public static gd1 i(LocaleList localeList) {
+        return new gd1(new pd1(localeList));
     }
 
-    public static int k(int i, int i2, float f) {
-        return j(i, z10.k(i2, Math.round(Color.alpha(i2) * f)));
+    public Locale d(int i) {
+        return this.a.get(i);
     }
 
-    public static int l(View view, int i, int i2, float f) {
-        return k(d(view, i), d(view, i2), f);
+    public boolean equals(Object obj) {
+        return (obj instanceof gd1) && this.a.equals(((gd1) obj).a);
     }
 
-    private static int m(Context context, TypedValue typedValue) {
-        int i = typedValue.resourceId;
-        return i != 0 ? c70.c(context, i) : typedValue.data;
+    public boolean f() {
+        return this.a.isEmpty();
     }
 
-    private static ColorStateList n(Context context, TypedValue typedValue) {
-        int i = typedValue.resourceId;
-        return i != 0 ? c70.d(context, i) : ColorStateList.valueOf(typedValue.data);
+    public int g() {
+        return this.a.size();
+    }
+
+    public String h() {
+        return this.a.a();
+    }
+
+    public int hashCode() {
+        return this.a.hashCode();
+    }
+
+    public String toString() {
+        return this.a.toString();
     }
 }

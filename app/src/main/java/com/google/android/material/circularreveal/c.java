@@ -4,13 +4,13 @@ import android.animation.TypeEvaluator;
 import android.graphics.drawable.Drawable;
 import android.util.Property;
 import com.google.android.material.circularreveal.b;
-import defpackage.rd1;
+import defpackage.fj1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface c extends b.a {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b implements TypeEvaluator {
         public static final TypeEvaluator b = new b();
         private final e a = new e();
@@ -18,17 +18,17 @@ public interface c extends b.a {
         @Override // android.animation.TypeEvaluator
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
         public e evaluate(float f, e eVar, e eVar2) {
-            this.a.b(rd1.d(eVar.a, eVar2.a, f), rd1.d(eVar.b, eVar2.b, f), rd1.d(eVar.c, eVar2.c, f));
+            this.a.b(fj1.f(eVar.a, eVar2.a, f), fj1.f(eVar.b, eVar2.b, f), fj1.f(eVar.c, eVar2.c, f));
             return this.a;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.circularreveal.c$c, reason: collision with other inner class name */
-    public static class C0077c extends Property {
-        public static final Property a = new C0077c("circularReveal");
+    public static class C0071c extends Property {
+        public static final Property a = new C0071c("circularReveal");
 
-        private C0077c(String str) {
+        private C0071c(String str) {
             super(e.class, str);
         }
 
@@ -45,7 +45,7 @@ public interface c extends b.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class d extends Property {
         public static final Property a = new d("circularRevealScrimColor");
 
@@ -66,7 +66,7 @@ public interface c extends b.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class e {
         public float a;
         public float b;

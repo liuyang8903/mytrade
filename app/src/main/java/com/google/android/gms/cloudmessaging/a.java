@@ -11,17 +11,17 @@ import android.os.Parcelable;
 import android.os.RemoteException;
 import android.util.Log;
 import com.google.android.gms.cloudmessaging.CloudMessage;
-import defpackage.bn2;
-import defpackage.dn2;
-import defpackage.hb3;
-import defpackage.iq1;
-import defpackage.mn2;
-import defpackage.nx3;
-import defpackage.o70;
-import defpackage.qx3;
-import defpackage.sg3;
-import defpackage.tj2;
-import defpackage.uf2;
+import defpackage.br2;
+import defpackage.gz2;
+import defpackage.iz2;
+import defpackage.jy1;
+import defpackage.lr3;
+import defpackage.pz2;
+import defpackage.qd4;
+import defpackage.sv2;
+import defpackage.t80;
+import defpackage.td4;
+import defpackage.ww3;
 import java.io.IOException;
 import java.util.Objects;
 import java.util.concurrent.Executor;
@@ -32,12 +32,12 @@ import java.util.concurrent.TimeUnit;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class a {
     private static int h;
     private static PendingIntent i;
-    private static final Executor j = new Executor() { // from class: vx3
+    private static final Executor j = new Executor() { // from class: yd4
         @Override // java.util.concurrent.Executor
         public final void execute(Runnable runnable) {
             runnable.run();
@@ -45,24 +45,24 @@ public class a {
     };
     private static final Pattern k = Pattern.compile("\\|ID\\|([^|]+)\\|:?+(.*)");
     private final Context b;
-    private final qx3 c;
+    private final td4 c;
     private final ScheduledExecutorService d;
     private Messenger f;
     private zzd g;
-    private final uf2 a = new uf2();
+    private final br2 a = new br2();
     private final Messenger e = new Messenger(new c(this, Looper.getMainLooper()));
 
     public a(Context context) {
         this.b = context;
-        this.c = new qx3(context);
+        this.c = new td4(context);
         ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = new ScheduledThreadPoolExecutor(1);
         scheduledThreadPoolExecutor.setKeepAliveTime(60L, TimeUnit.SECONDS);
         scheduledThreadPoolExecutor.allowCoreThreadTimeOut(true);
         this.d = scheduledThreadPoolExecutor;
     }
 
-    static /* synthetic */ bn2 e(Bundle bundle) {
-        return m(bundle) ? mn2.e(null) : mn2.e(bundle);
+    static /* synthetic */ gz2 e(Bundle bundle) {
+        return m(bundle) ? pz2.e(null) : pz2.e(bundle);
     }
 
     static /* bridge */ /* synthetic */ void g(a aVar, Message message) {
@@ -70,7 +70,7 @@ public class a {
             Object obj = message.obj;
             if (obj instanceof Intent) {
                 Intent intent = (Intent) obj;
-                intent.setExtrasClassLoader(new sg3());
+                intent.setExtrasClassLoader(new ww3());
                 if (intent.hasExtra("google.messenger")) {
                     Parcelable parcelableExtra = intent.getParcelableExtra("google.messenger");
                     if (parcelableExtra instanceof zzd) {
@@ -149,11 +149,11 @@ public class a {
         Log.w("Rpc", "Dropping invalid message");
     }
 
-    private final bn2 i(Bundle bundle) {
+    private final gz2 i(Bundle bundle) {
         final String j2 = j();
-        final dn2 dn2Var = new dn2();
+        final iz2 iz2Var = new iz2();
         synchronized (this.a) {
-            this.a.put(j2, dn2Var);
+            this.a.put(j2, iz2Var);
         }
         Intent intent = new Intent();
         intent.setPackage("com.google.android.gms");
@@ -184,42 +184,42 @@ public class a {
                     Log.d("Rpc", "Messenger failed, fallback to startService");
                 }
             }
-            final ScheduledFuture<?> schedule = this.d.schedule(new Runnable() { // from class: vb3
+            final ScheduledFuture<?> schedule = this.d.schedule(new Runnable() { // from class: zr3
                 @Override // java.lang.Runnable
                 public final void run() {
-                    if (dn2.this.d(new IOException("TIMEOUT"))) {
+                    if (iz2.this.d(new IOException("TIMEOUT"))) {
                         Log.w("Rpc", "No response");
                     }
                 }
             }, 30L, TimeUnit.SECONDS);
-            dn2Var.a().c(j, new iq1() { // from class: com.google.android.gms.cloudmessaging.b
-                @Override // defpackage.iq1
-                public final void a(bn2 bn2Var) {
-                    a.this.h(j2, schedule, bn2Var);
+            iz2Var.a().c(j, new jy1() { // from class: com.google.android.gms.cloudmessaging.b
+                @Override // defpackage.jy1
+                public final void a(gz2 gz2Var) {
+                    a.this.h(j2, schedule, gz2Var);
                 }
             });
-            return dn2Var.a();
+            return iz2Var.a();
         }
         if (this.c.b() == 2) {
             this.b.sendBroadcast(intent);
         } else {
             this.b.startService(intent);
         }
-        final ScheduledFuture schedule2 = this.d.schedule(new Runnable() { // from class: vb3
+        final ScheduledFuture schedule2 = this.d.schedule(new Runnable() { // from class: zr3
             @Override // java.lang.Runnable
             public final void run() {
-                if (dn2.this.d(new IOException("TIMEOUT"))) {
+                if (iz2.this.d(new IOException("TIMEOUT"))) {
                     Log.w("Rpc", "No response");
                 }
             }
         }, 30L, TimeUnit.SECONDS);
-        dn2Var.a().c(j, new iq1() { // from class: com.google.android.gms.cloudmessaging.b
-            @Override // defpackage.iq1
-            public final void a(bn2 bn2Var) {
-                a.this.h(j2, schedule2, bn2Var);
+        iz2Var.a().c(j, new jy1() { // from class: com.google.android.gms.cloudmessaging.b
+            @Override // defpackage.jy1
+            public final void a(gz2 gz2Var) {
+                a.this.h(j2, schedule2, gz2Var);
             }
         });
-        return dn2Var.a();
+        return iz2Var.a();
     }
 
     private static synchronized String j() {
@@ -238,7 +238,7 @@ public class a {
                 if (i == null) {
                     Intent intent2 = new Intent();
                     intent2.setPackage("com.google.example.invalidpackage");
-                    i = PendingIntent.getBroadcast(context, 0, intent2, hb3.a);
+                    i = PendingIntent.getBroadcast(context, 0, intent2, lr3.a);
                 }
                 intent.putExtra("app", i);
             } catch (Throwable th) {
@@ -250,9 +250,9 @@ public class a {
     private final void l(String str, Bundle bundle) {
         synchronized (this.a) {
             try {
-                dn2 dn2Var = (dn2) this.a.remove(str);
-                if (dn2Var != null) {
-                    dn2Var.c(bundle);
+                iz2 iz2Var = (iz2) this.a.remove(str);
+                if (iz2Var != null) {
+                    iz2Var.c(bundle);
                     return;
                 }
                 Log.w("Rpc", "Missing callback for " + str);
@@ -266,71 +266,71 @@ public class a {
         return bundle != null && bundle.containsKey("google.messenger");
     }
 
-    public bn2 a() {
-        return this.c.a() >= 241100000 ? nx3.b(this.b).d(5, Bundle.EMPTY).f(j, new o70() { // from class: pb3
-            @Override // defpackage.o70
-            public final Object a(bn2 bn2Var) {
-                Intent intent = (Intent) ((Bundle) bn2Var.i()).getParcelable("notification_data");
+    public gz2 a() {
+        return this.c.a() >= 241100000 ? qd4.b(this.b).d(5, Bundle.EMPTY).f(j, new t80() { // from class: tr3
+            @Override // defpackage.t80
+            public final Object a(gz2 gz2Var) {
+                Intent intent = (Intent) ((Bundle) gz2Var.i()).getParcelable("notification_data");
                 if (intent != null) {
                     return new CloudMessage(intent);
                 }
                 return null;
             }
-        }) : mn2.d(new IOException("SERVICE_NOT_AVAILABLE"));
+        }) : pz2.d(new IOException("SERVICE_NOT_AVAILABLE"));
     }
 
-    public bn2 b(CloudMessage cloudMessage) {
+    public gz2 b(CloudMessage cloudMessage) {
         if (this.c.a() < 233700000) {
-            return mn2.d(new IOException("SERVICE_NOT_AVAILABLE"));
+            return pz2.d(new IOException("SERVICE_NOT_AVAILABLE"));
         }
         Bundle bundle = new Bundle();
-        bundle.putString("google.message_id", cloudMessage.d0());
-        Integer g0 = cloudMessage.g0();
-        if (g0 != null) {
-            bundle.putInt("google.product_id", g0.intValue());
+        bundle.putString("google.message_id", cloudMessage.n0());
+        Integer o0 = cloudMessage.o0();
+        if (o0 != null) {
+            bundle.putInt("google.product_id", o0.intValue());
         }
-        return nx3.b(this.b).c(3, bundle);
+        return qd4.b(this.b).c(3, bundle);
     }
 
-    public bn2 c(final Bundle bundle) {
-        return this.c.a() < 12000000 ? this.c.b() != 0 ? i(bundle).g(j, new o70() { // from class: com.google.android.gms.cloudmessaging.h
-            @Override // defpackage.o70
-            public final Object a(bn2 bn2Var) {
-                return a.this.f(bundle, bn2Var);
+    public gz2 c(final Bundle bundle) {
+        return this.c.a() < 12000000 ? this.c.b() != 0 ? i(bundle).g(j, new t80() { // from class: com.google.android.gms.cloudmessaging.h
+            @Override // defpackage.t80
+            public final Object a(gz2 gz2Var) {
+                return a.this.f(bundle, gz2Var);
             }
-        }) : mn2.d(new IOException("MISSING_INSTANCEID_SERVICE")) : nx3.b(this.b).d(1, bundle).f(j, new o70() { // from class: mb3
-            @Override // defpackage.o70
-            public final Object a(bn2 bn2Var) {
-                if (bn2Var.m()) {
-                    return (Bundle) bn2Var.i();
+        }) : pz2.d(new IOException("MISSING_INSTANCEID_SERVICE")) : qd4.b(this.b).d(1, bundle).f(j, new t80() { // from class: qr3
+            @Override // defpackage.t80
+            public final Object a(gz2 gz2Var) {
+                if (gz2Var.m()) {
+                    return (Bundle) gz2Var.i();
                 }
                 if (Log.isLoggable("Rpc", 3)) {
-                    Log.d("Rpc", "Error making request: ".concat(String.valueOf(bn2Var.h())));
+                    Log.d("Rpc", "Error making request: ".concat(String.valueOf(gz2Var.h())));
                 }
-                throw new IOException("SERVICE_NOT_AVAILABLE", bn2Var.h());
+                throw new IOException("SERVICE_NOT_AVAILABLE", gz2Var.h());
             }
         });
     }
 
-    public bn2 d(boolean z) {
+    public gz2 d(boolean z) {
         if (this.c.a() < 241100000) {
-            return mn2.d(new IOException("SERVICE_NOT_AVAILABLE"));
+            return pz2.d(new IOException("SERVICE_NOT_AVAILABLE"));
         }
         Bundle bundle = new Bundle();
         bundle.putBoolean("proxy_retention", z);
-        return nx3.b(this.b).c(4, bundle);
+        return qd4.b(this.b).c(4, bundle);
     }
 
-    final /* synthetic */ bn2 f(Bundle bundle, bn2 bn2Var) {
-        return (bn2Var.m() && m((Bundle) bn2Var.i())) ? i(bundle).n(j, new tj2() { // from class: com.google.android.gms.cloudmessaging.g
-            @Override // defpackage.tj2
-            public final bn2 a(Object obj) {
+    final /* synthetic */ gz2 f(Bundle bundle, gz2 gz2Var) {
+        return (gz2Var.m() && m((Bundle) gz2Var.i())) ? i(bundle).n(j, new sv2() { // from class: com.google.android.gms.cloudmessaging.g
+            @Override // defpackage.sv2
+            public final gz2 a(Object obj) {
                 return a.e((Bundle) obj);
             }
-        }) : bn2Var;
+        }) : gz2Var;
     }
 
-    final /* synthetic */ void h(String str, ScheduledFuture scheduledFuture, bn2 bn2Var) {
+    final /* synthetic */ void h(String str, ScheduledFuture scheduledFuture, gz2 gz2Var) {
         synchronized (this.a) {
             this.a.remove(str);
         }

@@ -7,12 +7,12 @@ import android.graphics.Paint;
 import android.graphics.Rect;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.of1;
-import defpackage.ro0;
+import defpackage.ml1;
+import defpackage.ms0;
 import java.util.ArrayList;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class InfoViewWide extends View {
     private ArrayList m;
@@ -22,7 +22,7 @@ public class InfoViewWide extends View {
     private int q;
     private int r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         final String a;
         String b;
@@ -44,17 +44,17 @@ public class InfoViewWide extends View {
     }
 
     private void setupUi(Context context) {
-        this.n.setTypeface(ro0.a(1, context));
+        this.n.setTypeface(ms0.a(1, context));
         Resources resources = getResources();
         if (resources != null) {
             this.n.setTextSize(getResources().getDisplayMetrics().scaledDensity * 14.0f);
             this.r = resources.getColor(R.color.info_view_wide_text);
         } else {
-            this.n.setTextSize(of1.b(14.0f));
+            this.n.setTextSize(ml1.b(14.0f));
             this.r = -16777216;
         }
         this.n.setAntiAlias(true);
-        this.q = (int) Math.max(of1.b(30.0f), this.n.getTextSize());
+        this.q = (int) Math.max(ml1.b(30.0f), this.n.getTextSize());
     }
 
     public void a(String str, String str2) {
@@ -89,17 +89,17 @@ public class InfoViewWide extends View {
                 Paint paint2 = this.n;
                 String str2 = aVar.b;
                 paint2.getTextBounds(str2, 0, str2.length(), this.p);
-                if (((int) of1.b(10.0f)) + ((int) of1.b(8.0f)) + this.o.width() + this.p.width() + i2 + paddingRight >= getWidth()) {
+                if (((int) ml1.b(10.0f)) + ((int) ml1.b(8.0f)) + this.o.width() + this.p.width() + i2 + paddingRight >= getWidth()) {
                     i += this.q;
                     i2 = paddingLeft;
                 }
                 this.n.setColor(this.r);
                 float f = i - textSize;
                 canvas.drawText(aVar.a, i2, f, this.n);
-                int width = i2 + ((int) (this.o.width() + of1.b(8.0f)));
+                int width = i2 + ((int) (this.o.width() + ml1.b(8.0f)));
                 this.n.setColor(aVar.c);
                 canvas.drawText(aVar.b, width, f, this.n);
-                i2 = width + this.p.width() + ((int) of1.b(10.0f));
+                i2 = width + this.p.width() + ((int) ml1.b(10.0f));
             }
         }
     }
@@ -127,7 +127,7 @@ public class InfoViewWide extends View {
                 Paint paint2 = this.n;
                 String str2 = aVar.b;
                 paint2.getTextBounds(str2, 0, str2.length(), this.p);
-                int b = ((int) of1.b(10.0f)) + ((int) of1.b(8.0f)) + this.o.width() + this.p.width();
+                int b = ((int) ml1.b(10.0f)) + ((int) ml1.b(8.0f)) + this.o.width() + this.p.width();
                 if (paddingLeft + b + paddingRight >= getMeasuredWidth()) {
                     i3 += this.q;
                     paddingLeft = 0;

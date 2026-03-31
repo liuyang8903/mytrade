@@ -9,8 +9,8 @@ import android.util.Patterns;
 import android.view.View;
 import android.webkit.WebView;
 import android.widget.TextView;
-import defpackage.g03;
-import defpackage.g90;
+import defpackage.he3;
+import defpackage.ta0;
 import java.io.UnsupportedEncodingException;
 import java.lang.ref.WeakReference;
 import java.net.URLEncoder;
@@ -21,7 +21,7 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ChatLinks {
     private static final Pattern a = Pattern.compile("((metatrader4):\\/\\/)([\\a-zA-Z0-9 -\ud7ff豈-﷏ﷰ-\uffef\\/]*)*\\/?");
@@ -36,7 +36,7 @@ public abstract class ChatLinks {
     public static final Pattern j;
     private static final Linkify.MatchFilter k;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class CustomUrlSpan extends URLSpan {
         private WeakReference m;
 
@@ -49,13 +49,13 @@ public abstract class ChatLinks {
         public void onClick(View view) {
             WeakReference weakReference = this.m;
             if (weakReference != null) {
-                g03.a(weakReference.get());
+                he3.a(weakReference.get());
             }
             super.onClick(view);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Linkify.MatchFilter {
         a() {
         }
@@ -66,7 +66,7 @@ public abstract class ChatLinks {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Comparator {
         b() {
         }
@@ -88,7 +88,7 @@ public abstract class ChatLinks {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c {
         String a;
         int b;
@@ -98,11 +98,11 @@ public abstract class ChatLinks {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class e implements Linkify.MatchFilter {
         e() {
         }
@@ -136,7 +136,7 @@ public abstract class ChatLinks {
         if ((textView.getMovementMethod() instanceof LinkMovementMethod) || !textView.getLinksClickable()) {
             return;
         }
-        textView.setMovementMethod(new g90());
+        textView.setMovementMethod(new ta0());
     }
 
     public static void b(TextView textView, Pattern pattern, String str, Linkify.MatchFilter matchFilter, Linkify.TransformFilter transformFilter, d dVar) {
@@ -347,7 +347,7 @@ public abstract class ChatLinks {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class f implements Linkify.TransformFilter {
         f() {
         }

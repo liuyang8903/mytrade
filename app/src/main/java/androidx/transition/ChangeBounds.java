@@ -14,12 +14,12 @@ import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.transition.Transition;
-import defpackage.a12;
-import defpackage.rs2;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.k53;
+import defpackage.ka2;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangeBounds extends Transition {
     private static final String[] a0 = {"android:changeBounds:bounds", "android:changeBounds:clip", "android:changeBounds:parent", "android:changeBounds:windowX", "android:changeBounds:windowY"};
@@ -31,7 +31,7 @@ public class ChangeBounds extends Transition {
     private static final m g0 = new m();
     private boolean Z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends Property {
         a(Class cls, String str) {
             super(cls, str);
@@ -50,7 +50,7 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends Property {
         b(Class cls, String str) {
             super(cls, str);
@@ -69,7 +69,7 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends Property {
         c(Class cls, String str) {
             super(cls, str);
@@ -88,7 +88,7 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends Property {
         d(Class cls, String str) {
             super(cls, str);
@@ -107,7 +107,7 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends Property {
         e(Class cls, String str) {
             super(cls, str);
@@ -128,7 +128,7 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends AnimatorListenerAdapter {
         final /* synthetic */ i a;
         private final i mViewBounds;
@@ -139,8 +139,8 @@ public class ChangeBounds extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class g extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class g extends AnimatorListenerAdapter implements Transition.g {
         private final View a;
         private final Rect b;
         private final boolean c;
@@ -172,31 +172,31 @@ public class ChangeBounds extends Transition {
             this.m = i8;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
-            this.a.setTag(a12.e, this.a.getClipBounds());
+            this.a.setTag(ka2.e, this.a.getClipBounds());
             this.a.setClipBounds(this.e ? null : this.d);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
             this.n = true;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
             View view = this.a;
-            int i = a12.e;
+            int i = ka2.e;
             Rect rect = (Rect) view.getTag(i);
             this.a.setTag(i, null);
             this.a.setClipBounds(rect);
@@ -243,16 +243,16 @@ public class ChangeBounds extends Transition {
             this.a.setClipBounds(z ? this.d : this.b);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class h extends v {
         boolean a = false;
         final ViewGroup b;
@@ -261,32 +261,32 @@ public class ChangeBounds extends Transition {
             this.b = viewGroup;
         }
 
-        @Override // androidx.transition.v, androidx.transition.Transition.f
+        @Override // androidx.transition.v, androidx.transition.Transition.g
         public void b(Transition transition) {
             b0.c(this.b, false);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
             if (!this.a) {
                 b0.c(this.b, false);
             }
-            transition.a0(this);
+            transition.f0(this);
         }
 
-        @Override // androidx.transition.v, androidx.transition.Transition.f
+        @Override // androidx.transition.v, androidx.transition.Transition.g
         public void e(Transition transition) {
             b0.c(this.b, false);
             this.a = true;
         }
 
-        @Override // androidx.transition.v, androidx.transition.Transition.f
+        @Override // androidx.transition.v, androidx.transition.Transition.g
         public void g(Transition transition) {
             b0.c(this.b, true);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class i {
         private int a;
         private int b;
@@ -331,7 +331,7 @@ public class ChangeBounds extends Transition {
         this.Z = false;
     }
 
-    private void o0(y yVar) {
+    private void t0(y yVar) {
         View view = yVar.b;
         if (!view.isLaidOut() && view.getWidth() == 0 && view.getHeight() == 0) {
             return;
@@ -344,31 +344,28 @@ public class ChangeBounds extends Transition {
     }
 
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return a0;
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar);
+    public void m(y yVar) {
+        t0(yVar);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
+    public void p(y yVar) {
         Rect rect;
-        o0(yVar);
-        if (!this.Z || (rect = (Rect) yVar.b.getTag(a12.e)) == null) {
+        t0(yVar);
+        if (!this.Z || (rect = (Rect) yVar.b.getTag(ka2.e)) == null) {
             return;
         }
         yVar.a.put("android:changeBounds:clip", rect);
     }
 
-    public void p0(boolean z) {
-        this.Z = z;
-    }
-
+    /* JADX WARN: Multi-variable type inference failed */
     @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
         int i2;
         int i3;
         int i4;
@@ -431,7 +428,7 @@ public class ChangeBounds extends Transition {
                 i3 = i14;
                 i4 = i12;
                 i5 = i8;
-                a2 = k.a(view, f0, B().a(i7, i9, i8, i10));
+                a2 = k.a(view, f0, G().a(i7, i9, i8, i10));
             }
             boolean z = rect4 == null;
             if (z) {
@@ -441,8 +438,8 @@ public class ChangeBounds extends Transition {
                 i6 = 0;
                 rect = rect4;
             }
-            boolean z2 = rect5 == null;
-            Rect rect6 = z2 ? new Rect(i6, i6, i17, i18) : rect5;
+            int i20 = rect5 == null ? 1 : i6;
+            Rect rect6 = i20 != 0 ? new Rect(i6, i6, i17, i18) : rect5;
             if (rect.equals(rect6)) {
                 objectAnimator = null;
             } else {
@@ -452,21 +449,21 @@ public class ChangeBounds extends Transition {
                 objArr[i6] = rect;
                 objArr[1] = rect6;
                 objectAnimator = ObjectAnimator.ofObject(view, "clipBounds", mVar, objArr);
-                g gVar = new g(view, rect, z, rect6, z2, i7, i9, i11, i13, i5, i10, i4, i3);
+                g gVar = new g(view, rect, z, rect6, i20, i7, i9, i11, i13, i5, i10, i4, i3);
                 objectAnimator.addListener(gVar);
-                b(gVar);
+                a(gVar);
             }
             c2 = x.c(a2, objectAnimator);
         } else {
             c0.e(view, i7, i9, i11, i13);
             if (i19 != 2) {
-                c2 = (i7 == i8 && i9 == i10) ? k.a(view, d0, B().a(i11, i13, i12, i14)) : k.a(view, e0, B().a(i7, i9, i8, i10));
+                c2 = (i7 == i8 && i9 == i10) ? k.a(view, d0, G().a(i11, i13, i12, i14)) : k.a(view, e0, G().a(i7, i9, i8, i10));
             } else if (i15 == i17 && i16 == i18) {
-                c2 = k.a(view, f0, B().a(i7, i9, i8, i10));
+                c2 = k.a(view, f0, G().a(i7, i9, i8, i10));
             } else {
                 i iVar = new i(view);
-                ObjectAnimator a3 = k.a(iVar, b0, B().a(i7, i9, i8, i10));
-                ObjectAnimator a4 = k.a(iVar, c0, B().a(i11, i13, i12, i14));
+                ObjectAnimator a3 = k.a(iVar, b0, G().a(i7, i9, i8, i10));
+                ObjectAnimator a4 = k.a(iVar, c0, G().a(i11, i13, i12, i14));
                 AnimatorSet animatorSet = new AnimatorSet();
                 animatorSet.playTogether(a3, a4);
                 animatorSet.addListener(new f(iVar));
@@ -476,17 +473,21 @@ public class ChangeBounds extends Transition {
         if (view.getParent() instanceof ViewGroup) {
             ViewGroup viewGroup4 = (ViewGroup) view.getParent();
             b0.c(viewGroup4, true);
-            D().b(new h(viewGroup4));
+            I().a(new h(viewGroup4));
         }
         return c2;
+    }
+
+    public void u0(boolean z) {
+        this.Z = z;
     }
 
     public ChangeBounds(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.Z = false;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.d);
-        boolean a2 = rs2.a(obtainStyledAttributes, (XmlResourceParser) attributeSet, "resizeClip", 0, false);
+        boolean a2 = k53.a(obtainStyledAttributes, (XmlResourceParser) attributeSet, "resizeClip", 0, false);
         obtainStyledAttributes.recycle();
-        p0(a2);
+        u0(a2);
     }
 }

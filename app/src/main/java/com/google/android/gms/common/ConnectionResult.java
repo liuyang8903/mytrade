@@ -4,10 +4,10 @@ import android.app.PendingIntent;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ConnectionResult extends AbstractSafeParcelable {
     final int m;
@@ -24,7 +24,7 @@ public final class ConnectionResult extends AbstractSafeParcelable {
         this.p = str;
     }
 
-    static String j0(int i) {
+    static String r0(int i) {
         if (i == 99) {
             return "UNFINISHED";
         }
@@ -92,14 +92,6 @@ public final class ConnectionResult extends AbstractSafeParcelable {
         }
     }
 
-    public int c0() {
-        return this.n;
-    }
-
-    public String d0() {
-        return this.p;
-    }
-
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -108,28 +100,36 @@ public final class ConnectionResult extends AbstractSafeParcelable {
             return false;
         }
         ConnectionResult connectionResult = (ConnectionResult) obj;
-        return this.n == connectionResult.n && sp1.a(this.o, connectionResult.o) && sp1.a(this.p, connectionResult.p);
-    }
-
-    public PendingIntent g0() {
-        return this.o;
-    }
-
-    public boolean h0() {
-        return (this.n == 0 || this.o == null) ? false : true;
+        return this.n == connectionResult.n && rx1.a(this.o, connectionResult.o) && rx1.a(this.p, connectionResult.p);
     }
 
     public int hashCode() {
-        return sp1.b(Integer.valueOf(this.n), this.o, this.p);
+        return rx1.b(Integer.valueOf(this.n), this.o, this.p);
     }
 
-    public boolean i0() {
+    public int m0() {
+        return this.n;
+    }
+
+    public String n0() {
+        return this.p;
+    }
+
+    public PendingIntent o0() {
+        return this.o;
+    }
+
+    public boolean p0() {
+        return (this.n == 0 || this.o == null) ? false : true;
+    }
+
+    public boolean q0() {
         return this.n == 0;
     }
 
     public String toString() {
-        sp1.a c = sp1.c(this);
-        c.a("statusCode", j0(this.n));
+        rx1.a c = rx1.c(this);
+        c.a("statusCode", r0(this.n));
         c.a("resolution", this.o);
         c.a("message", this.p);
         return c.toString();
@@ -138,12 +138,12 @@ public final class ConnectionResult extends AbstractSafeParcelable {
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
         int i2 = this.m;
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, i2);
-        z72.l(parcel, 2, c0());
-        z72.r(parcel, 3, g0(), i, false);
-        z72.t(parcel, 4, d0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, i2);
+        pi2.l(parcel, 2, m0());
+        pi2.r(parcel, 3, o0(), i, false);
+        pi2.t(parcel, 4, n0(), false);
+        pi2.b(parcel, a);
     }
 
     public ConnectionResult(int i) {

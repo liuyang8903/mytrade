@@ -19,24 +19,24 @@ import android.view.Window;
 import android.view.WindowInsets;
 import android.widget.OverScroller;
 import androidx.appcompat.view.menu.j;
-import defpackage.c11;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.lm1;
-import defpackage.mm1;
-import defpackage.nm1;
-import defpackage.pa0;
-import defpackage.qa0;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.n51;
+import defpackage.n92;
+import defpackage.na2;
+import defpackage.nc0;
+import defpackage.oc0;
+import defpackage.xs1;
+import defpackage.ys1;
+import defpackage.zs1;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"UnknownNullness"})
 /* loaded from: classes.dex */
-public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
-    static final int[] S = {d02.b, R.attr.windowContentOverlay};
-    private static final z03 T = new z03.b().d(c11.b(0, 1, 0, 1)).a();
+public class ActionBarOverlayLayout extends ViewGroup implements nc0, xs1, ys1 {
+    static final int[] S = {n92.b, R.attr.windowContentOverlay};
+    private static final bf3 T = new bf3.a().d(n51.c(0, 1, 0, 1)).a();
     private static final Rect U = new Rect();
     private final Rect A;
     private final Rect B;
@@ -44,23 +44,23 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
     private final Rect D;
     private final Rect E;
     private final Rect F;
-    private z03 G;
-    private z03 H;
-    private z03 I;
-    private z03 J;
+    private bf3 G;
+    private bf3 H;
+    private bf3 I;
+    private bf3 J;
     private d K;
     private OverScroller L;
     ViewPropertyAnimator M;
     final AnimatorListenerAdapter N;
     private final Runnable O;
     private final Runnable P;
-    private final nm1 Q;
+    private final zs1 Q;
     private final e R;
     private int m;
     private int n;
     private ContentFrameLayout o;
     ActionBarContainer p;
-    private qa0 q;
+    private oc0 q;
     private Drawable r;
     private boolean s;
     private boolean t;
@@ -71,7 +71,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
     private final Rect y;
     private final Rect z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
@@ -86,7 +86,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -106,7 +106,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -119,7 +119,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Runnable {
         c() {
         }
@@ -132,7 +132,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
         void a();
 
@@ -147,7 +147,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         void onWindowVisibilityChanged(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class e extends View {
         e(Context context) {
             super(context);
@@ -171,16 +171,16 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         this.D = new Rect();
         this.E = new Rect();
         this.F = new Rect();
-        z03 z03Var = z03.b;
-        this.G = z03Var;
-        this.H = z03Var;
-        this.I = z03Var;
-        this.J = z03Var;
+        bf3 bf3Var = bf3.b;
+        this.G = bf3Var;
+        this.H = bf3Var;
+        this.I = bf3Var;
+        this.J = bf3Var;
         this.N = new a();
         this.O = new b();
         this.P = new c();
         w(context);
-        this.Q = new nm1(this);
+        this.Q = new zs1(this);
         e eVar = new e(context);
         this.R = eVar;
         addView(eVar);
@@ -219,7 +219,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
             int r1 = r4.left
             if (r5 == r1) goto L13
             r3.leftMargin = r1
-            r5 = 1
+            r5 = r0
             goto L14
         L13:
             r5 = 0
@@ -229,14 +229,14 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
             int r1 = r4.top
             if (r6 == r1) goto L1f
             r3.topMargin = r1
-            r5 = 1
+            r5 = r0
         L1f:
             if (r8 == 0) goto L2a
             int r6 = r3.rightMargin
             int r8 = r4.right
             if (r6 == r8) goto L2a
             r3.rightMargin = r8
-            r5 = 1
+            r5 = r0
         L2a:
             if (r7 == 0) goto L35
             int r6 = r3.bottomMargin
@@ -251,14 +251,14 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
     }
 
     private boolean r() {
-        ix2.h(this.R, T, this.B);
+        ab3.f(this.R, T, this.B);
         return !this.B.equals(U);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    private qa0 u(View view) {
-        if (view instanceof qa0) {
-            return (qa0) view;
+    private oc0 u(View view) {
+        if (view instanceof oc0) {
+            return (oc0) view;
         }
         if (view instanceof Toolbar) {
             return ((Toolbar) view).getWrapper();
@@ -288,25 +288,25 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
 
     void A() {
         if (this.o == null) {
-            this.o = (ContentFrameLayout) findViewById(d12.b);
-            this.p = (ActionBarContainer) findViewById(d12.c);
-            this.q = u(findViewById(d12.a));
+            this.o = (ContentFrameLayout) findViewById(na2.b);
+            this.p = (ActionBarContainer) findViewById(na2.c);
+            this.q = u(findViewById(na2.a));
         }
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public void a(Menu menu, j.a aVar) {
         A();
         this.q.a(menu, aVar);
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public boolean b() {
         A();
         return this.q.b();
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public void c() {
         A();
         this.q.c();
@@ -317,7 +317,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         return layoutParams instanceof LayoutParams;
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public boolean d() {
         A();
         return this.q.d();
@@ -333,12 +333,13 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    @Override // defpackage.mm1
-    public void e(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
-        k(view, i, i2, i3, i4, i5);
+    @Override // defpackage.nc0
+    public boolean e() {
+        A();
+        return this.q.e();
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public boolean f() {
         A();
         return this.q.f();
@@ -349,7 +350,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         return super.fitSystemWindows(rect);
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public boolean g() {
         A();
         return this.q.g();
@@ -373,19 +374,13 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         return this.q.getTitle();
     }
 
-    @Override // defpackage.pa0
-    public boolean h() {
-        A();
-        return this.q.h();
-    }
-
-    @Override // defpackage.pa0
-    public void i(int i) {
+    @Override // defpackage.nc0
+    public void h(int i) {
         A();
         if (i == 2) {
-            this.q.r();
+            this.q.q();
         } else if (i == 5) {
-            this.q.s();
+            this.q.r();
         } else {
             if (i != 109) {
                 return;
@@ -394,39 +389,44 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         }
     }
 
-    @Override // defpackage.pa0
-    public void j() {
+    @Override // defpackage.nc0
+    public void i() {
         A();
-        this.q.i();
+        this.q.h();
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.ys1
+    public void j(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
+        k(view, i, i2, i3, i4, i5);
+    }
+
+    @Override // defpackage.xs1
     public void k(View view, int i, int i2, int i3, int i4, int i5) {
         if (i5 == 0) {
             onNestedScroll(view, i, i2, i3, i4);
         }
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public boolean l(View view, View view2, int i, int i2) {
         return i2 == 0 && onStartNestedScroll(view, view2, i);
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void m(View view, View view2, int i, int i2) {
         if (i2 == 0) {
             onNestedScrollAccepted(view, view2, i);
         }
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void n(View view, int i) {
         if (i == 0) {
             onStopNestedScroll(view);
         }
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void o(View view, int i, int i2, int[] iArr, int i3) {
         if (i3 == 0) {
             onNestedPreScroll(view, i, i2, iArr);
@@ -436,14 +436,14 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
     @Override // android.view.View
     public WindowInsets onApplyWindowInsets(WindowInsets windowInsets) {
         A();
-        z03 y = z03.y(windowInsets, this);
-        boolean q = q(this.p, new Rect(y.j(), y.l(), y.k(), y.i()), true, true, false, true);
-        ix2.h(this, y, this.y);
+        bf3 A = bf3.A(windowInsets, this);
+        boolean q = q(this.p, new Rect(A.k(), A.m(), A.l(), A.j()), true, true, false, true);
+        ab3.f(this, A, this.y);
         Rect rect = this.y;
-        z03 n = y.n(rect.left, rect.top, rect.right, rect.bottom);
-        this.G = n;
+        bf3 o = A.o(rect.left, rect.top, rect.right, rect.bottom);
+        this.G = o;
         boolean z = true;
-        if (!this.H.equals(n)) {
+        if (!this.H.equals(o)) {
             this.H = this.G;
             q = true;
         }
@@ -455,14 +455,14 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         if (z) {
             requestLayout();
         }
-        return y.a().c().b().w();
+        return A.a().c().b().y();
     }
 
     @Override // android.view.View
     protected void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
         w(getContext());
-        ix2.n0(this);
+        ab3.g0(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -498,7 +498,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         int max = Math.max(0, this.p.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin + ((ViewGroup.MarginLayoutParams) layoutParams).rightMargin);
         int max2 = Math.max(0, this.p.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) layoutParams).topMargin + ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin);
         int combineMeasuredStates = View.combineMeasuredStates(0, this.p.getMeasuredState());
-        boolean z = (ix2.O(this) & ChatMessage.NOT_SENT) != 0;
+        boolean z = (ab3.J(this) & ChatMessage.NOT_SENT) != 0;
         if (z) {
             measuredHeight = this.m;
             if (this.t && this.p.getTabContainer() != null) {
@@ -510,18 +510,18 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         this.A.set(this.y);
         this.I = this.G;
         if (this.s || z || !r()) {
-            this.I = new z03.b(this.I).d(c11.b(this.I.j(), this.I.l() + measuredHeight, this.I.k(), this.I.i())).a();
+            this.I = new bf3.a(this.I).d(n51.c(this.I.k(), this.I.m() + measuredHeight, this.I.l(), this.I.j())).a();
         } else {
             Rect rect = this.A;
             rect.top += measuredHeight;
             rect.bottom = rect.bottom;
-            this.I = this.I.n(0, measuredHeight, 0, 0);
+            this.I = this.I.o(0, measuredHeight, 0, 0);
         }
         q(this.o, this.A, true, true, true, true);
         if (!this.J.equals(this.I)) {
-            z03 z03Var = this.I;
-            this.J = z03Var;
-            ix2.i(this.o, z03Var);
+            bf3 bf3Var = this.I;
+            this.J = bf3Var;
+            ab3.g(this.o, bf3Var);
         }
         measureChildWithMargins(this.o, i, 0, i2, 0);
         LayoutParams layoutParams2 = (LayoutParams) this.o.getLayoutParams();
@@ -611,7 +611,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
         if ((i2 & ChatMessage.NOT_SENT) == 0 || this.K == null) {
             return;
         }
-        ix2.n0(this);
+        ab3.g0(this);
     }
 
     @Override // android.view.View
@@ -643,7 +643,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
             int i = this.x;
             if (i != 0) {
                 onWindowSystemUiVisibilityChanged(i);
-                ix2.n0(this);
+                ab3.g0(this);
             }
         }
     }
@@ -670,20 +670,20 @@ public class ActionBarOverlayLayout extends ViewGroup implements pa0, lm1, mm1 {
 
     public void setLogo(int i) {
         A();
-        this.q.m(i);
+        this.q.l(i);
     }
 
     public void setOverlayMode(boolean z) {
         this.s = z;
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public void setWindowCallback(Window.Callback callback) {
         A();
         this.q.setWindowCallback(callback);
     }
 
-    @Override // defpackage.pa0
+    @Override // defpackage.nc0
     public void setWindowTitle(CharSequence charSequence) {
         A();
         this.q.setWindowTitle(charSequence);

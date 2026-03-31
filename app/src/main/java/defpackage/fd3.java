@@ -1,100 +1,111 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class fd3 implements nd3, cd3 {
-    final Map m = new HashMap();
+final class fd3 {
+    static final fd3 k = k(bj.c, (float) ((bj.h(50.0f) * 63.66197723675813d) / 100.0d), 50.0f, 2.0f, false);
+    private final float a;
+    private final float b;
+    private final float c;
+    private final float d;
+    private final float e;
+    private final float f;
+    private final float[] g;
+    private final float h;
+    private final float i;
+    private final float j;
 
-    public final List a() {
-        return new ArrayList(this.m.keySet());
+    private fd3(float f, float f2, float f3, float f4, float f5, float f6, float[] fArr, float f7, float f8, float f9) {
+        this.f = f;
+        this.a = f2;
+        this.b = f3;
+        this.c = f4;
+        this.d = f5;
+        this.e = f6;
+        this.g = fArr;
+        this.h = f7;
+        this.i = f8;
+        this.j = f9;
     }
 
-    @Override // defpackage.nd3
-    public final nd3 d() {
-        fd3 fd3Var = new fd3();
-        for (Map.Entry entry : this.m.entrySet()) {
-            if (entry.getValue() instanceof cd3) {
-                fd3Var.m.put((String) entry.getKey(), (nd3) entry.getValue());
-            } else {
-                fd3Var.m.put((String) entry.getKey(), ((nd3) entry.getValue()).d());
-            }
+    static fd3 k(float[] fArr, float f, float f2, float f3, boolean z) {
+        float[][] fArr2 = bj.a;
+        float f4 = fArr[0];
+        float[] fArr3 = fArr2[0];
+        float f5 = fArr3[0] * f4;
+        float f6 = fArr[1];
+        float f7 = f5 + (fArr3[1] * f6);
+        float f8 = fArr[2];
+        float f9 = f7 + (fArr3[2] * f8);
+        float[] fArr4 = fArr2[1];
+        float f10 = (fArr4[0] * f4) + (fArr4[1] * f6) + (fArr4[2] * f8);
+        float[] fArr5 = fArr2[2];
+        float f11 = (f4 * fArr5[0]) + (f6 * fArr5[1]) + (f8 * fArr5[2]);
+        float f12 = (f3 / 10.0f) + 0.8f;
+        float d = ((double) f12) >= 0.9d ? bj.d(0.59f, 0.69f, (f12 - 0.9f) * 10.0f) : bj.d(0.525f, 0.59f, (f12 - 0.8f) * 10.0f);
+        float exp = z ? 1.0f : (1.0f - (((float) Math.exp(((-f) - 42.0f) / 92.0f)) * 0.2777778f)) * f12;
+        double d2 = exp;
+        if (d2 > 1.0d) {
+            exp = 1.0f;
+        } else if (d2 < 0.0d) {
+            exp = 0.0f;
         }
-        return fd3Var;
+        float[] fArr6 = {(((100.0f / f9) * exp) + 1.0f) - exp, (((100.0f / f10) * exp) + 1.0f) - exp, (((100.0f / f11) * exp) + 1.0f) - exp};
+        float f13 = 1.0f / ((5.0f * f) + 1.0f);
+        float f14 = f13 * f13 * f13 * f13;
+        float f15 = 1.0f - f14;
+        float cbrt = (f14 * f) + (0.1f * f15 * f15 * ((float) Math.cbrt(f * 5.0d)));
+        float h = bj.h(f2) / fArr[1];
+        double d3 = h;
+        float sqrt = ((float) Math.sqrt(d3)) + 1.48f;
+        float pow = 0.725f / ((float) Math.pow(d3, 0.2d));
+        float[] fArr7 = {(float) Math.pow(((fArr6[0] * cbrt) * f9) / 100.0d, 0.42d), (float) Math.pow(((fArr6[1] * cbrt) * f10) / 100.0d, 0.42d), (float) Math.pow(((fArr6[2] * cbrt) * f11) / 100.0d, 0.42d)};
+        float f16 = fArr7[0];
+        float f17 = (f16 * 400.0f) / (f16 + 27.13f);
+        float f18 = fArr7[1];
+        float f19 = (f18 * 400.0f) / (f18 + 27.13f);
+        float f20 = fArr7[2];
+        float[] fArr8 = {f17, f19, (400.0f * f20) / (f20 + 27.13f)};
+        return new fd3(h, ((fArr8[0] * 2.0f) + fArr8[1] + (fArr8[2] * 0.05f)) * pow, pow, pow, d, f12, fArr6, cbrt, (float) Math.pow(cbrt, 0.25d), sqrt);
     }
 
-    @Override // defpackage.nd3
-    public final Double e() {
-        return Double.valueOf(Double.NaN);
+    float a() {
+        return this.a;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof fd3) {
-            return this.m.equals(((fd3) obj).m);
-        }
-        return false;
+    float b() {
+        return this.d;
     }
 
-    @Override // defpackage.nd3
-    public final String f() {
-        return "[object Object]";
+    float c() {
+        return this.h;
     }
 
-    @Override // defpackage.nd3
-    public final Boolean h() {
-        return Boolean.TRUE;
+    float d() {
+        return this.i;
     }
 
-    public final int hashCode() {
-        return this.m.hashCode();
+    float e() {
+        return this.f;
     }
 
-    @Override // defpackage.nd3
-    public final Iterator i() {
-        return xc3.b(this.m);
+    float f() {
+        return this.b;
     }
 
-    @Override // defpackage.nd3
-    public nd3 k(String str, rl3 rl3Var, List list) {
-        return "toString".equals(str) ? new wd3(toString()) : xc3.a(this, new wd3(str), rl3Var, list);
+    float g() {
+        return this.e;
     }
 
-    @Override // defpackage.cd3
-    public final boolean l(String str) {
-        return this.m.containsKey(str);
+    float h() {
+        return this.c;
     }
 
-    @Override // defpackage.cd3
-    public final void m(String str, nd3 nd3Var) {
-        if (nd3Var == null) {
-            this.m.remove(str);
-        } else {
-            this.m.put(str, nd3Var);
-        }
+    float[] i() {
+        return this.g;
     }
 
-    @Override // defpackage.cd3
-    public final nd3 o(String str) {
-        return this.m.containsKey(str) ? (nd3) this.m.get(str) : nd3.e;
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("{");
-        if (!this.m.isEmpty()) {
-            for (String str : this.m.keySet()) {
-                sb.append(String.format("%s: %s,", str, this.m.get(str)));
-            }
-            sb.deleteCharAt(sb.lastIndexOf(","));
-        }
-        sb.append("}");
-        return sb.toString();
+    float j() {
+        return this.j;
     }
 }

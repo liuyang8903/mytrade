@@ -1,20 +1,19 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Locale;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface kt2 {
-    String a();
+public abstract class kt2 {
+    private final int a;
 
-    List b();
+    public /* synthetic */ kt2(int i, qc0 qc0Var) {
+        this(i);
+    }
 
-    String c();
+    public final int a() {
+        return this.a;
+    }
 
-    String d(Locale locale, Locale locale2);
-
-    Locale getDefault();
-
-    String getDisplayName(Locale locale);
+    private kt2(int i) {
+        this.a = i;
+    }
 }

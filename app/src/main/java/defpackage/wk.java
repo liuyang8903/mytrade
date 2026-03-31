@@ -1,28 +1,20 @@
 package defpackage;
 
-import defpackage.xw1;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wk implements m41 {
-    public static final wk a = new wk();
-    private static final fc2 b = new yw1("kotlin.Char", xw1.c.a);
+public abstract class wk {
+    private static final String[] a = {"Run Start", "Open Tradays", "Open Platform 5", "Chats Updated", "Chat Channel Message Read", "Chat Group Message Sent", "Chat Channel Message Sent", "Chat Group Message Read", "Chat Message Sent", "Chat Message Read"};
 
-    private wk() {
+    public static xk a(String str) {
+        return b(str, a) ? new hl(str) : new al(str);
     }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return b;
-    }
-
-    @Override // defpackage.sc2
-    public /* bridge */ /* synthetic */ void c(ei0 ei0Var, Object obj) {
-        e(ei0Var, ((Character) obj).charValue());
-    }
-
-    public void e(ei0 ei0Var, char c) {
-        v11.e(ei0Var, "encoder");
-        ei0Var.l(c);
+    private static boolean b(String str, String[] strArr) {
+        for (String str2 : strArr) {
+            if (str2.equals(str)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

@@ -2,52 +2,71 @@ package com.google.android.material.progressindicator;
 
 import android.content.Context;
 import android.util.AttributeSet;
-import defpackage.b22;
-import defpackage.c02;
+import defpackage.lb2;
+import defpackage.m92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CircularProgressIndicator extends a {
-    public static final int B = b22.E;
+    public static final int C = lb2.H;
 
     public CircularProgressIndicator(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.m);
+        this(context, attributeSet, m92.j);
     }
 
-    private void s() {
+    private void t() {
         c cVar = new c((CircularProgressIndicatorSpec) this.m);
-        setIndeterminateDrawable(i.t(getContext(), (CircularProgressIndicatorSpec) this.m, cVar));
-        setProgressDrawable(e.v(getContext(), (CircularProgressIndicatorSpec) this.m, cVar));
+        setIndeterminateDrawable(j.v(getContext(), (CircularProgressIndicatorSpec) this.m, cVar));
+        setProgressDrawable(f.A(getContext(), (CircularProgressIndicatorSpec) this.m, cVar));
+    }
+
+    public int getIndeterminateAnimationType() {
+        return ((CircularProgressIndicatorSpec) this.m).o;
     }
 
     public int getIndicatorDirection() {
-        return ((CircularProgressIndicatorSpec) this.m).j;
+        return ((CircularProgressIndicatorSpec) this.m).r;
     }
 
     public int getIndicatorInset() {
-        return ((CircularProgressIndicatorSpec) this.m).i;
+        return ((CircularProgressIndicatorSpec) this.m).q;
     }
 
     public int getIndicatorSize() {
-        return ((CircularProgressIndicatorSpec) this.m).h;
+        return ((CircularProgressIndicatorSpec) this.m).p;
     }
 
     /* JADX INFO: Access modifiers changed from: package-private */
     @Override // com.google.android.material.progressindicator.a
-    /* renamed from: r, reason: merged with bridge method [inline-methods] */
+    /* renamed from: s, reason: merged with bridge method [inline-methods] */
     public CircularProgressIndicatorSpec i(Context context, AttributeSet attributeSet) {
         return new CircularProgressIndicatorSpec(context, attributeSet);
     }
 
+    public void setIndeterminateAnimationType(int i) {
+        if (((CircularProgressIndicatorSpec) this.m).o == i) {
+            return;
+        }
+        if (r() && isIndeterminate()) {
+            throw new IllegalStateException("Cannot change indeterminate animation type while the progress indicator is show in indeterminate mode.");
+        }
+        b bVar = this.m;
+        ((CircularProgressIndicatorSpec) bVar).o = i;
+        ((CircularProgressIndicatorSpec) bVar).h();
+        getIndeterminateDrawable().A(i == 1 ? new e(getContext(), (CircularProgressIndicatorSpec) this.m) : new d((CircularProgressIndicatorSpec) this.m));
+        o();
+        invalidate();
+    }
+
     public void setIndicatorDirection(int i) {
-        ((CircularProgressIndicatorSpec) this.m).j = i;
+        ((CircularProgressIndicatorSpec) this.m).r = i;
         invalidate();
     }
 
     public void setIndicatorInset(int i) {
         b bVar = this.m;
-        if (((CircularProgressIndicatorSpec) bVar).i != i) {
-            ((CircularProgressIndicatorSpec) bVar).i = i;
+        if (((CircularProgressIndicatorSpec) bVar).q != i) {
+            ((CircularProgressIndicatorSpec) bVar).q = i;
             invalidate();
         }
     }
@@ -55,9 +74,9 @@ public class CircularProgressIndicator extends a {
     public void setIndicatorSize(int i) {
         int max = Math.max(i, getTrackThickness() * 2);
         b bVar = this.m;
-        if (((CircularProgressIndicatorSpec) bVar).h != max) {
-            ((CircularProgressIndicatorSpec) bVar).h = max;
-            ((CircularProgressIndicatorSpec) bVar).e();
+        if (((CircularProgressIndicatorSpec) bVar).p != max) {
+            ((CircularProgressIndicatorSpec) bVar).p = max;
+            ((CircularProgressIndicatorSpec) bVar).h();
             requestLayout();
             invalidate();
         }
@@ -66,11 +85,12 @@ public class CircularProgressIndicator extends a {
     @Override // com.google.android.material.progressindicator.a
     public void setTrackThickness(int i) {
         super.setTrackThickness(i);
-        ((CircularProgressIndicatorSpec) this.m).e();
+        ((CircularProgressIndicatorSpec) this.m).h();
     }
 
     public CircularProgressIndicator(Context context, AttributeSet attributeSet, int i) {
-        super(context, attributeSet, i, B);
-        s();
+        super(context, attributeSet, i, C);
+        t();
+        this.w = true;
     }
 }

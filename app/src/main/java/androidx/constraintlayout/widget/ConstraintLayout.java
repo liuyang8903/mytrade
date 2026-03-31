@@ -11,18 +11,23 @@ import android.util.SparseArray;
 import android.util.SparseIntArray;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.mu0;
-import defpackage.o22;
-import defpackage.o50;
-import defpackage.p50;
-import defpackage.r50;
-import defpackage.rc;
+import defpackage.id3;
+import defpackage.o60;
+import defpackage.ry0;
+import defpackage.v60;
+import defpackage.w60;
+import defpackage.wz1;
+import defpackage.y60;
+import defpackage.yb2;
+import defpackage.zc;
 import java.util.ArrayList;
 import java.util.HashMap;
+import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ConstraintLayout extends ViewGroup {
+    private static d J;
     private int A;
     int B;
     int C;
@@ -34,7 +39,7 @@ public class ConstraintLayout extends ViewGroup {
     private int I;
     SparseArray m;
     private ArrayList n;
-    protected p50 o;
+    protected w60 o;
     private int p;
     private int q;
     private int r;
@@ -47,34 +52,34 @@ public class ConstraintLayout extends ViewGroup {
     private HashMap y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class a {
         static final /* synthetic */ int[] a;
 
         static {
-            int[] iArr = new int[o50.b.values().length];
+            int[] iArr = new int[v60.b.values().length];
             a = iArr;
             try {
-                iArr[o50.b.FIXED.ordinal()] = 1;
+                iArr[v60.b.FIXED.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                a[o50.b.WRAP_CONTENT.ordinal()] = 2;
+                a[v60.b.WRAP_CONTENT.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                a[o50.b.MATCH_PARENT.ordinal()] = 3;
+                a[v60.b.MATCH_PARENT.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
             try {
-                a[o50.b.MATCH_CONSTRAINT.ordinal()] = 4;
+                a[v60.b.MATCH_CONSTRAINT.ordinal()] = 4;
             } catch (NoSuchFieldError unused4) {
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements rc.b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements zc.b {
         ConstraintLayout a;
         int b;
         int c;
@@ -87,7 +92,21 @@ public class ConstraintLayout extends ViewGroup {
             this.a = constraintLayout;
         }
 
-        @Override // rc.b
+        private boolean d(int i, int i2, int i3) {
+            if (i == i2) {
+                return true;
+            }
+            int mode = View.MeasureSpec.getMode(i);
+            View.MeasureSpec.getSize(i);
+            int mode2 = View.MeasureSpec.getMode(i2);
+            int size = View.MeasureSpec.getSize(i2);
+            if (mode2 == 1073741824) {
+                return (mode == Integer.MIN_VALUE || mode == 0) && i3 == size;
+            }
+            return false;
+        }
+
+        @Override // zc.b
         public final void a() {
             int childCount = this.a.getChildCount();
             for (int i = 0; i < childCount; i++) {
@@ -99,54 +118,161 @@ public class ConstraintLayout extends ViewGroup {
             int size = this.a.n.size();
             if (size > 0) {
                 for (int i2 = 0; i2 < size; i2++) {
-                    ((ConstraintHelper) this.a.n.get(i2)).p(this.a);
+                    ((ConstraintHelper) this.a.n.get(i2)).r(this.a);
                 }
             }
         }
 
-        /* JADX WARN: Removed duplicated region for block: B:102:0x01f2 A[ADDED_TO_REGION] */
-        /* JADX WARN: Removed duplicated region for block: B:105:0x0208 A[ADDED_TO_REGION] */
-        /* JADX WARN: Removed duplicated region for block: B:109:0x0211  */
-        /* JADX WARN: Removed duplicated region for block: B:111:0x0217  */
-        /* JADX WARN: Removed duplicated region for block: B:114:0x01fe A[ADDED_TO_REGION] */
-        /* JADX WARN: Removed duplicated region for block: B:116:0x01e5  */
-        /* JADX WARN: Removed duplicated region for block: B:117:0x01d3  */
-        /* JADX WARN: Removed duplicated region for block: B:118:0x01c4  */
-        /* JADX WARN: Removed duplicated region for block: B:119:0x01b5  */
-        /* JADX WARN: Removed duplicated region for block: B:125:0x0136  */
-        /* JADX WARN: Removed duplicated region for block: B:126:0x0131  */
-        /* JADX WARN: Removed duplicated region for block: B:148:0x011f  */
-        /* JADX WARN: Removed duplicated region for block: B:20:0x00bb  */
-        /* JADX WARN: Removed duplicated region for block: B:28:0x012f  */
-        /* JADX WARN: Removed duplicated region for block: B:30:0x0134  */
-        /* JADX WARN: Removed duplicated region for block: B:33:0x013d  */
-        /* JADX WARN: Removed duplicated region for block: B:37:0x0147  */
-        /* JADX WARN: Removed duplicated region for block: B:42:0x0152  */
-        /* JADX WARN: Removed duplicated region for block: B:46:0x015d  */
-        /* JADX WARN: Removed duplicated region for block: B:51:0x0178 A[ADDED_TO_REGION] */
-        /* JADX WARN: Removed duplicated region for block: B:59:0x022d  */
-        /* JADX WARN: Removed duplicated region for block: B:62:0x0234  */
-        /* JADX WARN: Removed duplicated region for block: B:67:0x0242  */
-        /* JADX WARN: Removed duplicated region for block: B:69:0x0245  */
-        /* JADX WARN: Removed duplicated region for block: B:77:0x022f  */
-        /* JADX WARN: Removed duplicated region for block: B:80:0x018f  */
-        /* JADX WARN: Removed duplicated region for block: B:85:0x01ae  */
-        /* JADX WARN: Removed duplicated region for block: B:87:0x01bd  */
-        /* JADX WARN: Removed duplicated region for block: B:90:0x01ce  */
-        /* JADX WARN: Removed duplicated region for block: B:93:0x01d8  */
-        /* JADX WARN: Removed duplicated region for block: B:96:0x01e0  */
-        /* JADX WARN: Removed duplicated region for block: B:99:0x01ea  */
-        @Override // rc.b
-        /*
-            Code decompiled incorrectly, please refer to instructions dump.
-            To view partially-correct code enable 'Show inconsistent code' option in preferences
-        */
-        public final void b(defpackage.o50 r21, rc.a r22) {
-            /*
-                Method dump skipped, instructions count: 602
-                To view this dump change 'Code comments level' option to 'DEBUG'
-            */
-            throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.b.b(o50, rc$a):void");
+        @Override // zc.b
+        public final void b(v60 v60Var, zc.a aVar) {
+            int makeMeasureSpec;
+            int makeMeasureSpec2;
+            int baseline;
+            int max;
+            int max2;
+            int i;
+            if (v60Var == null) {
+                return;
+            }
+            if (v60Var.T() == 8 && !v60Var.h0()) {
+                aVar.e = 0;
+                aVar.f = 0;
+                aVar.g = 0;
+                return;
+            }
+            if (v60Var.L() == null) {
+                return;
+            }
+            v60.b bVar = aVar.a;
+            v60.b bVar2 = aVar.b;
+            int i2 = aVar.c;
+            int i3 = aVar.d;
+            int i4 = this.b + this.c;
+            int i5 = this.d;
+            View view = (View) v60Var.t();
+            int[] iArr = a.a;
+            int i6 = iArr[bVar.ordinal()];
+            if (i6 == 1) {
+                makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i2, 1073741824);
+            } else if (i6 == 2) {
+                makeMeasureSpec = ViewGroup.getChildMeasureSpec(this.f, i5, -2);
+            } else if (i6 == 3) {
+                makeMeasureSpec = ViewGroup.getChildMeasureSpec(this.f, i5 + v60Var.C(), -1);
+            } else if (i6 != 4) {
+                makeMeasureSpec = 0;
+            } else {
+                makeMeasureSpec = ViewGroup.getChildMeasureSpec(this.f, i5, -2);
+                boolean z = v60Var.v == 1;
+                int i7 = aVar.j;
+                if (i7 == zc.a.l || i7 == zc.a.m) {
+                    boolean z2 = view.getMeasuredHeight() == v60Var.y();
+                    if (aVar.j == zc.a.m || !z || ((z && z2) || (view instanceof Placeholder) || v60Var.l0())) {
+                        makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(v60Var.U(), 1073741824);
+                    }
+                }
+            }
+            int i8 = iArr[bVar2.ordinal()];
+            if (i8 == 1) {
+                makeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i3, 1073741824);
+            } else if (i8 == 2) {
+                makeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.g, i4, -2);
+            } else if (i8 == 3) {
+                makeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.g, i4 + v60Var.S(), -1);
+            } else if (i8 != 4) {
+                makeMeasureSpec2 = 0;
+            } else {
+                makeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.g, i4, -2);
+                boolean z3 = v60Var.w == 1;
+                int i9 = aVar.j;
+                if (i9 == zc.a.l || i9 == zc.a.m) {
+                    boolean z4 = view.getMeasuredWidth() == v60Var.U();
+                    if (aVar.j == zc.a.m || !z3 || ((z3 && z4) || (view instanceof Placeholder) || v60Var.m0())) {
+                        makeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(v60Var.y(), 1073741824);
+                    }
+                }
+            }
+            w60 w60Var = (w60) v60Var.L();
+            if (w60Var != null && wz1.b(ConstraintLayout.this.u, ChatMessage.NOT_SENT) && view.getMeasuredWidth() == v60Var.U() && view.getMeasuredWidth() < w60Var.U() && view.getMeasuredHeight() == v60Var.y() && view.getMeasuredHeight() < w60Var.y() && view.getBaseline() == v60Var.q() && !v60Var.k0() && d(v60Var.D(), makeMeasureSpec, v60Var.U()) && d(v60Var.E(), makeMeasureSpec2, v60Var.y())) {
+                aVar.e = v60Var.U();
+                aVar.f = v60Var.y();
+                aVar.g = v60Var.q();
+                return;
+            }
+            v60.b bVar3 = v60.b.MATCH_CONSTRAINT;
+            boolean z5 = bVar == bVar3;
+            boolean z6 = bVar2 == bVar3;
+            v60.b bVar4 = v60.b.MATCH_PARENT;
+            boolean z7 = bVar2 == bVar4 || bVar2 == v60.b.FIXED;
+            boolean z8 = bVar == bVar4 || bVar == v60.b.FIXED;
+            boolean z9 = z5 && v60Var.e0 > 0.0f;
+            boolean z10 = z6 && v60Var.e0 > 0.0f;
+            if (view == null) {
+                return;
+            }
+            LayoutParams layoutParams = (LayoutParams) view.getLayoutParams();
+            int i10 = aVar.j;
+            if (i10 != zc.a.l && i10 != zc.a.m && z5 && v60Var.v == 0 && z6 && v60Var.w == 0) {
+                i = -1;
+                max2 = 0;
+                baseline = 0;
+                max = 0;
+            } else {
+                if ((view instanceof VirtualLayout) && (v60Var instanceof id3)) {
+                    ((VirtualLayout) view).w((id3) v60Var, makeMeasureSpec, makeMeasureSpec2);
+                } else {
+                    view.measure(makeMeasureSpec, makeMeasureSpec2);
+                }
+                v60Var.Q0(makeMeasureSpec, makeMeasureSpec2);
+                int measuredWidth = view.getMeasuredWidth();
+                int measuredHeight = view.getMeasuredHeight();
+                baseline = view.getBaseline();
+                int i11 = v60Var.y;
+                max = i11 > 0 ? Math.max(i11, measuredWidth) : measuredWidth;
+                int i12 = v60Var.z;
+                if (i12 > 0) {
+                    max = Math.min(i12, max);
+                }
+                int i13 = v60Var.B;
+                max2 = i13 > 0 ? Math.max(i13, measuredHeight) : measuredHeight;
+                boolean z11 = z8;
+                int i14 = v60Var.C;
+                if (i14 > 0) {
+                    max2 = Math.min(i14, max2);
+                }
+                if (!wz1.b(ConstraintLayout.this.u, 1)) {
+                    if (z9 && z7) {
+                        max = (int) ((max2 * v60Var.e0) + 0.5f);
+                    } else if (z10 && z11) {
+                        max2 = (int) ((max / v60Var.e0) + 0.5f);
+                    }
+                }
+                if (measuredWidth != max || measuredHeight != max2) {
+                    if (measuredWidth != max) {
+                        makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(max, 1073741824);
+                    }
+                    if (measuredHeight != max2) {
+                        makeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(max2, 1073741824);
+                    }
+                    view.measure(makeMeasureSpec, makeMeasureSpec2);
+                    v60Var.Q0(makeMeasureSpec, makeMeasureSpec2);
+                    max = view.getMeasuredWidth();
+                    max2 = view.getMeasuredHeight();
+                    baseline = view.getBaseline();
+                }
+                i = -1;
+            }
+            boolean z12 = baseline != i;
+            aVar.i = (max == aVar.c && max2 == aVar.d) ? false : true;
+            if (layoutParams.f0) {
+                z12 = true;
+            }
+            if (z12 && baseline != -1 && v60Var.q() != baseline) {
+                aVar.i = true;
+            }
+            aVar.e = max;
+            aVar.f = max2;
+            aVar.h = z12;
+            aVar.g = baseline;
         }
 
         public void c(int i, int i2, int i3, int i4, int i5, int i6) {
@@ -163,13 +289,13 @@ public class ConstraintLayout extends ViewGroup {
         super(context, attributeSet);
         this.m = new SparseArray();
         this.n = new ArrayList(4);
-        this.o = new p50();
+        this.o = new w60();
         this.p = 0;
         this.q = 0;
         this.r = Integer.MAX_VALUE;
         this.s = Integer.MAX_VALUE;
         this.t = true;
-        this.u = 263;
+        this.u = 257;
         this.v = null;
         this.w = null;
         this.x = -1;
@@ -184,156 +310,10 @@ public class ConstraintLayout extends ViewGroup {
         this.G = new b(this);
         this.H = 0;
         this.I = 0;
-        p(attributeSet, 0, 0);
+        q(attributeSet, 0, 0);
     }
 
-    private int getPaddingWidth() {
-        int max = Math.max(0, getPaddingLeft()) + Math.max(0, getPaddingRight());
-        int max2 = Math.max(0, getPaddingStart()) + Math.max(0, getPaddingEnd());
-        return max2 > 0 ? max2 : max;
-    }
-
-    private final o50 h(int i) {
-        if (i == 0) {
-            return this.o;
-        }
-        View view = (View) this.m.get(i);
-        if (view == null && (view = findViewById(i)) != null && view != this && view.getParent() == this) {
-            onViewAdded(view);
-        }
-        if (view == this) {
-            return this.o;
-        }
-        if (view == null) {
-            return null;
-        }
-        return ((LayoutParams) view.getLayoutParams()).n0;
-    }
-
-    private void p(AttributeSet attributeSet, int i, int i2) {
-        this.o.d0(this);
-        this.o.h1(this.G);
-        this.m.put(getId(), this);
-        this.v = null;
-        if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.a1, i, i2);
-            int indexCount = obtainStyledAttributes.getIndexCount();
-            for (int i3 = 0; i3 < indexCount; i3++) {
-                int index = obtainStyledAttributes.getIndex(i3);
-                if (index == o22.k1) {
-                    this.p = obtainStyledAttributes.getDimensionPixelOffset(index, this.p);
-                } else if (index == o22.l1) {
-                    this.q = obtainStyledAttributes.getDimensionPixelOffset(index, this.q);
-                } else if (index == o22.i1) {
-                    this.r = obtainStyledAttributes.getDimensionPixelOffset(index, this.r);
-                } else if (index == o22.j1) {
-                    this.s = obtainStyledAttributes.getDimensionPixelOffset(index, this.s);
-                } else if (index == o22.L2) {
-                    this.u = obtainStyledAttributes.getInt(index, this.u);
-                } else if (index == o22.M1) {
-                    int resourceId = obtainStyledAttributes.getResourceId(index, 0);
-                    if (resourceId != 0) {
-                        try {
-                            s(resourceId);
-                        } catch (Resources.NotFoundException unused) {
-                            this.w = null;
-                        }
-                    }
-                } else if (index == o22.s1) {
-                    int resourceId2 = obtainStyledAttributes.getResourceId(index, 0);
-                    try {
-                        c cVar = new c();
-                        this.v = cVar;
-                        cVar.v(getContext(), resourceId2);
-                    } catch (Resources.NotFoundException unused2) {
-                        this.v = null;
-                    }
-                    this.x = resourceId2;
-                }
-            }
-            obtainStyledAttributes.recycle();
-        }
-        this.o.i1(this.u);
-    }
-
-    private void r() {
-        this.t = true;
-        this.z = -1;
-        this.A = -1;
-        this.B = -1;
-        this.C = -1;
-        this.D = 0;
-        this.E = 0;
-    }
-
-    private void v() {
-        boolean isInEditMode = isInEditMode();
-        int childCount = getChildCount();
-        for (int i = 0; i < childCount; i++) {
-            o50 j = j(getChildAt(i));
-            if (j != null) {
-                j.Z();
-            }
-        }
-        if (isInEditMode) {
-            for (int i2 = 0; i2 < childCount; i2++) {
-                View childAt = getChildAt(i2);
-                try {
-                    String resourceName = getResources().getResourceName(childAt.getId());
-                    w(0, resourceName, Integer.valueOf(childAt.getId()));
-                    int indexOf = resourceName.indexOf(47);
-                    if (indexOf != -1) {
-                        resourceName = resourceName.substring(indexOf + 1);
-                    }
-                    h(childAt.getId()).e0(resourceName);
-                } catch (Resources.NotFoundException unused) {
-                }
-            }
-        }
-        if (this.x != -1) {
-            for (int i3 = 0; i3 < childCount; i3++) {
-                View childAt2 = getChildAt(i3);
-                if (childAt2.getId() == this.x && (childAt2 instanceof Constraints)) {
-                    this.v = ((Constraints) childAt2).getConstraintSet();
-                }
-            }
-        }
-        c cVar = this.v;
-        if (cVar != null) {
-            cVar.f(this, true);
-        }
-        this.o.O0();
-        int size = this.n.size();
-        if (size > 0) {
-            for (int i4 = 0; i4 < size; i4++) {
-                ((ConstraintHelper) this.n.get(i4)).s(this);
-            }
-        }
-        for (int i5 = 0; i5 < childCount; i5++) {
-            View childAt3 = getChildAt(i5);
-            if (childAt3 instanceof Placeholder) {
-                ((Placeholder) childAt3).c(this);
-            }
-        }
-        this.F.clear();
-        this.F.put(0, this.o);
-        this.F.put(getId(), this.o);
-        for (int i6 = 0; i6 < childCount; i6++) {
-            View childAt4 = getChildAt(i6);
-            this.F.put(childAt4.getId(), j(childAt4));
-        }
-        for (int i7 = 0; i7 < childCount; i7++) {
-            View childAt5 = getChildAt(i7);
-            o50 j2 = j(childAt5);
-            if (j2 != null) {
-                LayoutParams layoutParams = (LayoutParams) childAt5.getLayoutParams();
-                this.o.a(j2);
-                c(isInEditMode, childAt5, j2, layoutParams, this.F);
-            }
-        }
-    }
-
-    private boolean y() {
+    private boolean A() {
         int childCount = getChildCount();
         boolean z = false;
         int i = 0;
@@ -348,30 +328,181 @@ public class ConstraintLayout extends ViewGroup {
             i++;
         }
         if (z) {
-            v();
+            w();
         }
         return z;
     }
 
-    @Override // android.view.ViewGroup
-    public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
-        super.addView(view, i, layoutParams);
+    private int getPaddingWidth() {
+        int max = Math.max(0, getPaddingLeft()) + Math.max(0, getPaddingRight());
+        int max2 = Math.max(0, getPaddingStart()) + Math.max(0, getPaddingEnd());
+        return max2 > 0 ? max2 : max;
     }
 
-    /* JADX INFO: Access modifiers changed from: protected */
-    /* JADX WARN: Removed duplicated region for block: B:82:0x0146  */
-    /* JADX WARN: Removed duplicated region for block: B:90:0x0198  */
-    /* JADX WARN: Removed duplicated region for block: B:93:0x01a1  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public void c(boolean r17, android.view.View r18, defpackage.o50 r19, androidx.constraintlayout.widget.ConstraintLayout.LayoutParams r20, android.util.SparseArray r21) {
-        /*
-            Method dump skipped, instructions count: 628
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.c(boolean, android.view.View, o50, androidx.constraintlayout.widget.ConstraintLayout$LayoutParams, android.util.SparseArray):void");
+    public static d getSharedValues() {
+        if (J == null) {
+            J = new d();
+        }
+        return J;
+    }
+
+    private final v60 h(int i) {
+        if (i == 0) {
+            return this.o;
+        }
+        View view = (View) this.m.get(i);
+        if (view == null && (view = findViewById(i)) != null && view != this && view.getParent() == this) {
+            onViewAdded(view);
+        }
+        if (view == this) {
+            return this.o;
+        }
+        if (view == null) {
+            return null;
+        }
+        return ((LayoutParams) view.getLayoutParams()).u0;
+    }
+
+    private void q(AttributeSet attributeSet, int i, int i2) {
+        this.o.w0(this);
+        this.o.Q1(this.G);
+        this.m.put(getId(), this);
+        this.v = null;
+        if (attributeSet != null) {
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.w1, i, i2);
+            int indexCount = obtainStyledAttributes.getIndexCount();
+            for (int i3 = 0; i3 < indexCount; i3++) {
+                int index = obtainStyledAttributes.getIndex(i3);
+                if (index == yb2.G1) {
+                    this.p = obtainStyledAttributes.getDimensionPixelOffset(index, this.p);
+                } else if (index == yb2.H1) {
+                    this.q = obtainStyledAttributes.getDimensionPixelOffset(index, this.q);
+                } else if (index == yb2.E1) {
+                    this.r = obtainStyledAttributes.getDimensionPixelOffset(index, this.r);
+                } else if (index == yb2.F1) {
+                    this.s = obtainStyledAttributes.getDimensionPixelOffset(index, this.s);
+                } else if (index == yb2.t3) {
+                    this.u = obtainStyledAttributes.getInt(index, this.u);
+                } else if (index == yb2.o2) {
+                    int resourceId = obtainStyledAttributes.getResourceId(index, 0);
+                    if (resourceId != 0) {
+                        try {
+                            t(resourceId);
+                        } catch (Resources.NotFoundException unused) {
+                            this.w = null;
+                        }
+                    }
+                } else if (index == yb2.T1) {
+                    int resourceId2 = obtainStyledAttributes.getResourceId(index, 0);
+                    try {
+                        c cVar = new c();
+                        this.v = cVar;
+                        cVar.C(getContext(), resourceId2);
+                    } catch (Resources.NotFoundException unused2) {
+                        this.v = null;
+                    }
+                    this.x = resourceId2;
+                }
+            }
+            obtainStyledAttributes.recycle();
+        }
+        this.o.R1(this.u);
+    }
+
+    private void s() {
+        this.t = true;
+        this.z = -1;
+        this.A = -1;
+        this.B = -1;
+        this.C = -1;
+        this.D = 0;
+        this.E = 0;
+    }
+
+    private void w() {
+        boolean isInEditMode = isInEditMode();
+        int childCount = getChildCount();
+        for (int i = 0; i < childCount; i++) {
+            v60 p = p(getChildAt(i));
+            if (p != null) {
+                p.r0();
+            }
+        }
+        if (isInEditMode) {
+            for (int i2 = 0; i2 < childCount; i2++) {
+                View childAt = getChildAt(i2);
+                try {
+                    String resourceName = getResources().getResourceName(childAt.getId());
+                    x(0, resourceName, Integer.valueOf(childAt.getId()));
+                    int indexOf = resourceName.indexOf(47);
+                    if (indexOf != -1) {
+                        resourceName = resourceName.substring(indexOf + 1);
+                    }
+                    h(childAt.getId()).x0(resourceName);
+                } catch (Resources.NotFoundException unused) {
+                }
+            }
+        }
+        if (this.x != -1) {
+            for (int i3 = 0; i3 < childCount; i3++) {
+                View childAt2 = getChildAt(i3);
+                if (childAt2.getId() == this.x && (childAt2 instanceof Constraints)) {
+                    this.v = ((Constraints) childAt2).getConstraintSet();
+                }
+            }
+        }
+        c cVar = this.v;
+        if (cVar != null) {
+            cVar.k(this, true);
+        }
+        this.o.p1();
+        int size = this.n.size();
+        if (size > 0) {
+            for (int i4 = 0; i4 < size; i4++) {
+                ((ConstraintHelper) this.n.get(i4)).u(this);
+            }
+        }
+        for (int i5 = 0; i5 < childCount; i5++) {
+            View childAt3 = getChildAt(i5);
+            if (childAt3 instanceof Placeholder) {
+                ((Placeholder) childAt3).c(this);
+            }
+        }
+        this.F.clear();
+        this.F.put(0, this.o);
+        this.F.put(getId(), this.o);
+        for (int i6 = 0; i6 < childCount; i6++) {
+            View childAt4 = getChildAt(i6);
+            this.F.put(childAt4.getId(), p(childAt4));
+        }
+        for (int i7 = 0; i7 < childCount; i7++) {
+            View childAt5 = getChildAt(i7);
+            v60 p2 = p(childAt5);
+            if (p2 != null) {
+                LayoutParams layoutParams = (LayoutParams) childAt5.getLayoutParams();
+                this.o.a(p2);
+                d(isInEditMode, childAt5, p2, layoutParams, this.F);
+            }
+        }
+    }
+
+    private void z(v60 v60Var, LayoutParams layoutParams, SparseArray sparseArray, int i, o60.b bVar) {
+        View view = (View) this.m.get(i);
+        v60 v60Var2 = (v60) sparseArray.get(i);
+        if (v60Var2 == null || view == null || !(view.getLayoutParams() instanceof LayoutParams)) {
+            return;
+        }
+        layoutParams.f0 = true;
+        o60.b bVar2 = o60.b.BASELINE;
+        if (bVar == bVar2) {
+            LayoutParams layoutParams2 = (LayoutParams) view.getLayoutParams();
+            layoutParams2.f0 = true;
+            layoutParams2.u0.F0(true);
+        }
+        v60Var.p(bVar2).b(v60Var2.p(bVar), layoutParams.C, layoutParams.B, true);
+        v60Var.F0(true);
+        v60Var.p(o60.b.TOP).q();
+        v60Var.p(o60.b.BOTTOM).q();
     }
 
     @Override // android.view.ViewGroup
@@ -380,10 +511,18 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // android.view.ViewGroup
-    /* renamed from: d, reason: merged with bridge method [inline-methods] */
-    public LayoutParams generateDefaultLayoutParams() {
-        return new LayoutParams(-2, -2);
+    /* JADX WARN: Removed duplicated region for block: B:85:0x0174  */
+    /* JADX WARN: Removed duplicated region for block: B:88:0x017d  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public void d(boolean r15, android.view.View r16, defpackage.v60 r17, androidx.constraintlayout.widget.ConstraintLayout.LayoutParams r18, android.util.SparseArray r19) {
+        /*
+            Method dump skipped, instructions count: 597
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.d(boolean, android.view.View, v60, androidx.constraintlayout.widget.ConstraintLayout$LayoutParams, android.util.SparseArray):void");
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -393,14 +532,14 @@ public class ConstraintLayout extends ViewGroup {
         ArrayList arrayList = this.n;
         if (arrayList != null && (size = arrayList.size()) > 0) {
             for (int i = 0; i < size; i++) {
-                ((ConstraintHelper) this.n.get(i)).q(this);
+                ((ConstraintHelper) this.n.get(i)).s(this);
             }
         }
         super.dispatchDraw(canvas);
         if (isInEditMode()) {
-            int childCount = getChildCount();
             float width = getWidth();
             float height = getHeight();
+            int childCount = getChildCount();
             for (int i2 = 0; i2 < childCount; i2++) {
                 View childAt = getChildAt(i2);
                 if (childAt.getVisibility() != 8 && (tag = childAt.getTag()) != null && (tag instanceof String)) {
@@ -430,6 +569,13 @@ public class ConstraintLayout extends ViewGroup {
         }
     }
 
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // android.view.ViewGroup
+    /* renamed from: e, reason: merged with bridge method [inline-methods] */
+    public LayoutParams generateDefaultLayoutParams() {
+        return new LayoutParams(-2, -2);
+    }
+
     @Override // android.view.ViewGroup
     /* renamed from: f, reason: merged with bridge method [inline-methods] */
     public LayoutParams generateLayoutParams(AttributeSet attributeSet) {
@@ -438,7 +584,7 @@ public class ConstraintLayout extends ViewGroup {
 
     @Override // android.view.View
     public void forceLayout() {
-        r();
+        s();
         super.forceLayout();
     }
 
@@ -471,21 +617,11 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     public int getOptimizationLevel() {
-        return this.o.X0();
+        return this.o.E1();
     }
 
     public View i(int i) {
         return (View) this.m.get(i);
-    }
-
-    public final o50 j(View view) {
-        if (view == this) {
-            return this.o;
-        }
-        if (view == null) {
-            return null;
-        }
-        return ((LayoutParams) view.getLayoutParams()).n0;
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -496,57 +632,74 @@ public class ConstraintLayout extends ViewGroup {
         for (int i5 = 0; i5 < childCount; i5++) {
             View childAt = getChildAt(i5);
             LayoutParams layoutParams = (LayoutParams) childAt.getLayoutParams();
-            o50 o50Var = layoutParams.n0;
-            if ((childAt.getVisibility() != 8 || layoutParams.Z || layoutParams.a0 || layoutParams.c0 || isInEditMode) && !layoutParams.b0) {
-                int R = o50Var.R();
-                int S = o50Var.S();
-                int Q = o50Var.Q() + R;
-                int w = o50Var.w() + S;
-                childAt.layout(R, S, Q, w);
+            v60 v60Var = layoutParams.u0;
+            if ((childAt.getVisibility() != 8 || layoutParams.g0 || layoutParams.h0 || layoutParams.j0 || isInEditMode) && !layoutParams.i0) {
+                int V = v60Var.V();
+                int W = v60Var.W();
+                int U = v60Var.U() + V;
+                int y = v60Var.y() + W;
+                childAt.layout(V, W, U, y);
                 if ((childAt instanceof Placeholder) && (content = ((Placeholder) childAt).getContent()) != null) {
                     content.setVisibility(0);
-                    content.layout(R, S, Q, w);
+                    content.layout(V, W, U, y);
                 }
             }
         }
         int size = this.n.size();
         if (size > 0) {
             for (int i6 = 0; i6 < size; i6++) {
-                ((ConstraintHelper) this.n.get(i6)).o(this);
+                ((ConstraintHelper) this.n.get(i6)).q(this);
             }
         }
     }
 
     @Override // android.view.View
     protected void onMeasure(int i, int i2) {
-        this.H = i;
-        this.I = i2;
-        this.o.j1(q());
-        if (this.t) {
-            this.t = false;
-            if (y()) {
-                this.o.l1();
+        if (this.H == i) {
+            int i3 = this.I;
+        }
+        if (!this.t) {
+            int childCount = getChildCount();
+            int i4 = 0;
+            while (true) {
+                if (i4 >= childCount) {
+                    break;
+                }
+                if (getChildAt(i4).isLayoutRequested()) {
+                    this.t = true;
+                    break;
+                }
+                i4++;
             }
         }
-        u(this.o, this.u, i, i2);
-        t(i, i2, this.o.Q(), this.o.w(), this.o.d1(), this.o.b1());
+        this.H = i;
+        this.I = i2;
+        this.o.T1(r());
+        if (this.t) {
+            this.t = false;
+            if (A()) {
+                this.o.V1();
+            }
+        }
+        v(this.o, this.u, i, i2);
+        u(i, i2, this.o.U(), this.o.y(), this.o.L1(), this.o.J1());
     }
 
     @Override // android.view.ViewGroup
     public void onViewAdded(View view) {
         super.onViewAdded(view);
-        o50 j = j(view);
-        if ((view instanceof Guideline) && !(j instanceof mu0)) {
+        v60 p = p(view);
+        if ((view instanceof Guideline) && !(p instanceof ry0)) {
             LayoutParams layoutParams = (LayoutParams) view.getLayoutParams();
-            mu0 mu0Var = new mu0();
-            layoutParams.n0 = mu0Var;
-            layoutParams.Z = true;
-            mu0Var.S0(layoutParams.S);
+            ry0 ry0Var = new ry0();
+            layoutParams.u0 = ry0Var;
+            layoutParams.g0 = true;
+            ry0Var.v1(layoutParams.Y);
         }
         if (view instanceof ConstraintHelper) {
             ConstraintHelper constraintHelper = (ConstraintHelper) view;
-            constraintHelper.t();
-            ((LayoutParams) view.getLayoutParams()).a0 = true;
+            constraintHelper.v();
+            ((LayoutParams) view.getLayoutParams()).h0 = true;
             if (!this.n.contains(constraintHelper)) {
                 this.n.add(constraintHelper);
             }
@@ -559,29 +712,37 @@ public class ConstraintLayout extends ViewGroup {
     public void onViewRemoved(View view) {
         super.onViewRemoved(view);
         this.m.remove(view.getId());
-        this.o.N0(j(view));
+        this.o.o1(p(view));
         this.n.remove(view);
         this.t = true;
     }
 
-    /* JADX INFO: Access modifiers changed from: protected */
-    public boolean q() {
-        return (getContext().getApplicationInfo().flags & 4194304) != 0 && 1 == getLayoutDirection();
+    public final v60 p(View view) {
+        if (view == this) {
+            return this.o;
+        }
+        if (view == null) {
+            return null;
+        }
+        if (view.getLayoutParams() instanceof LayoutParams) {
+            return ((LayoutParams) view.getLayoutParams()).u0;
+        }
+        view.setLayoutParams(generateLayoutParams(view.getLayoutParams()));
+        if (view.getLayoutParams() instanceof LayoutParams) {
+            return ((LayoutParams) view.getLayoutParams()).u0;
+        }
+        return null;
     }
 
-    @Override // android.view.ViewGroup, android.view.ViewManager
-    public void removeView(View view) {
-        super.removeView(view);
+    /* JADX INFO: Access modifiers changed from: protected */
+    public boolean r() {
+        return (getContext().getApplicationInfo().flags & 4194304) != 0 && 1 == getLayoutDirection();
     }
 
     @Override // android.view.View, android.view.ViewParent
     public void requestLayout() {
-        r();
+        s();
         super.requestLayout();
-    }
-
-    protected void s(int i) {
-        this.w = new androidx.constraintlayout.widget.b(getContext(), this, i);
     }
 
     public void setConstraintSet(c cVar) {
@@ -627,16 +788,16 @@ public class ConstraintLayout extends ViewGroup {
         requestLayout();
     }
 
-    public void setOnConstraintsChanged(r50 r50Var) {
+    public void setOnConstraintsChanged(y60 y60Var) {
         androidx.constraintlayout.widget.b bVar = this.w;
         if (bVar != null) {
-            bVar.c(r50Var);
+            bVar.c(y60Var);
         }
     }
 
     public void setOptimizationLevel(int i) {
         this.u = i;
-        this.o.i1(i);
+        this.o.R1(i);
     }
 
     @Override // android.view.ViewGroup
@@ -644,8 +805,12 @@ public class ConstraintLayout extends ViewGroup {
         return false;
     }
 
+    protected void t(int i) {
+        this.w = new androidx.constraintlayout.widget.b(getContext(), this, i);
+    }
+
     /* JADX INFO: Access modifiers changed from: protected */
-    public void t(int i, int i2, int i3, int i4, boolean z, boolean z2) {
+    public void u(int i, int i2, int i3, int i4, boolean z, boolean z2) {
         b bVar = this.G;
         int i5 = bVar.e;
         int resolveSizeAndState = View.resolveSizeAndState(i3 + bVar.d, i, 0);
@@ -664,7 +829,7 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    public void u(p50 p50Var, int i, int i2, int i3) {
+    public void v(w60 w60Var, int i, int i2, int i3) {
         int i4;
         int mode = View.MeasureSpec.getMode(i2);
         int size = View.MeasureSpec.getSize(i2);
@@ -679,21 +844,21 @@ public class ConstraintLayout extends ViewGroup {
         int max4 = Math.max(0, getPaddingEnd());
         if (max3 <= 0 && max4 <= 0) {
             max3 = Math.max(0, getPaddingLeft());
-        } else if (q()) {
+        } else if (r()) {
             i4 = max4;
             int i6 = size - paddingWidth;
             int i7 = size2 - i5;
-            x(p50Var, mode, i6, mode2, i7);
-            p50Var.e1(i, mode, i6, mode2, i7, this.z, this.A, i4, max);
+            y(w60Var, mode, i6, mode2, i7);
+            w60Var.M1(i, mode, i6, mode2, i7, this.z, this.A, i4, max);
         }
         i4 = max3;
         int i62 = size - paddingWidth;
         int i72 = size2 - i5;
-        x(p50Var, mode, i62, mode2, i72);
-        p50Var.e1(i, mode, i62, mode2, i72, this.z, this.A, i4, max);
+        y(w60Var, mode, i62, mode2, i72);
+        w60Var.M1(i, mode, i62, mode2, i72, this.z, this.A, i4, max);
     }
 
-    public void w(int i, Object obj, Object obj2) {
+    public void x(int i, Object obj, Object obj2) {
         if (i == 0 && (obj instanceof String) && (obj2 instanceof Integer)) {
             if (this.y == null) {
                 this.y = new HashMap();
@@ -707,20 +872,20 @@ public class ConstraintLayout extends ViewGroup {
         }
     }
 
-    protected void x(p50 p50Var, int i, int i2, int i3, int i4) {
-        o50.b bVar;
+    protected void y(w60 w60Var, int i, int i2, int i3, int i4) {
+        v60.b bVar;
         b bVar2 = this.G;
         int i5 = bVar2.e;
         int i6 = bVar2.d;
-        o50.b bVar3 = o50.b.FIXED;
+        v60.b bVar3 = v60.b.FIXED;
         int childCount = getChildCount();
         if (i == Integer.MIN_VALUE) {
-            bVar = o50.b.WRAP_CONTENT;
+            bVar = v60.b.WRAP_CONTENT;
             if (childCount == 0) {
                 i2 = Math.max(0, this.p);
             }
         } else if (i == 0) {
-            bVar = o50.b.WRAP_CONTENT;
+            bVar = v60.b.WRAP_CONTENT;
             if (childCount == 0) {
                 i2 = Math.max(0, this.p);
             }
@@ -733,7 +898,7 @@ public class ConstraintLayout extends ViewGroup {
             bVar = bVar3;
         }
         if (i3 == Integer.MIN_VALUE) {
-            bVar3 = o50.b.WRAP_CONTENT;
+            bVar3 = v60.b.WRAP_CONTENT;
             if (childCount == 0) {
                 i4 = Math.max(0, this.q);
             }
@@ -743,27 +908,27 @@ public class ConstraintLayout extends ViewGroup {
             }
             i4 = 0;
         } else {
-            bVar3 = o50.b.WRAP_CONTENT;
+            bVar3 = v60.b.WRAP_CONTENT;
             if (childCount == 0) {
                 i4 = Math.max(0, this.q);
             }
             i4 = 0;
         }
-        if (i2 != p50Var.Q() || i4 != p50Var.w()) {
-            p50Var.a1();
+        if (i2 != w60Var.U() || i4 != w60Var.y()) {
+            w60Var.I1();
         }
-        p50Var.G0(0);
-        p50Var.H0(0);
-        p50Var.t0(this.r - i6);
-        p50Var.s0(this.s - i5);
-        p50Var.v0(0);
-        p50Var.u0(0);
-        p50Var.m0(bVar);
-        p50Var.F0(i2);
-        p50Var.B0(bVar3);
-        p50Var.i0(i4);
-        p50Var.v0(this.p - i6);
-        p50Var.u0(this.q - i5);
+        w60Var.h1(0);
+        w60Var.i1(0);
+        w60Var.S0(this.r - i6);
+        w60Var.R0(this.s - i5);
+        w60Var.V0(0);
+        w60Var.U0(0);
+        w60Var.K0(bVar);
+        w60Var.f1(i2);
+        w60Var.b1(bVar3);
+        w60Var.G0(i4);
+        w60Var.V0(this.p - i6);
+        w60Var.U0(this.q - i5);
     }
 
     @Override // android.view.ViewGroup
@@ -775,13 +940,13 @@ public class ConstraintLayout extends ViewGroup {
         super(context, attributeSet, i);
         this.m = new SparseArray();
         this.n = new ArrayList(4);
-        this.o = new p50();
+        this.o = new w60();
         this.p = 0;
         this.q = 0;
         this.r = Integer.MAX_VALUE;
         this.s = Integer.MAX_VALUE;
         this.t = true;
-        this.u = 263;
+        this.u = 257;
         this.v = null;
         this.w = null;
         this.x = -1;
@@ -796,143 +961,156 @@ public class ConstraintLayout extends ViewGroup {
         this.G = new b(this);
         this.H = 0;
         this.I = 0;
-        p(attributeSet, i, 0);
+        q(attributeSet, i, 0);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
-        public float A;
-        public String B;
-        float C;
-        int D;
-        public float E;
+        public int A;
+        public int B;
+        public int C;
+        boolean D;
+        boolean E;
         public float F;
-        public int G;
-        public int H;
-        public int I;
-        public int J;
-        public int K;
-        public int L;
+        public float G;
+        public String H;
+        float I;
+        int J;
+        public float K;
+        public float L;
         public int M;
         public int N;
-        public float O;
-        public float P;
+        public int O;
+        public int P;
         public int Q;
         public int R;
         public int S;
-        public boolean T;
-        public boolean U;
-        public String V;
-        boolean W;
-        boolean X;
-        boolean Y;
-        boolean Z;
+        public int T;
+        public float U;
+        public float V;
+        public int W;
+        public int X;
+        public int Y;
+        public boolean Z;
         public int a;
-        boolean a0;
+        public boolean a0;
         public int b;
-        boolean b0;
+        public String b0;
         public float c;
-        boolean c0;
+        public int c0;
         public int d;
-        int d0;
+        boolean d0;
         public int e;
-        int e0;
+        boolean e0;
         public int f;
-        int f0;
+        boolean f0;
         public int g;
-        int g0;
+        boolean g0;
         public int h;
-        int h0;
+        boolean h0;
         public int i;
-        int i0;
+        boolean i0;
         public int j;
-        float j0;
+        boolean j0;
         public int k;
         int k0;
         public int l;
         int l0;
         public int m;
-        float m0;
+        int m0;
         public int n;
-        o50 n0;
-        public float o;
-        public boolean o0;
+        int n0;
+        public int o;
+        int o0;
         public int p;
-        public int q;
+        int p0;
+        public float q;
+        float q0;
         public int r;
+        int r0;
         public int s;
+        int s0;
         public int t;
+        float t0;
         public int u;
+        v60 u0;
         public int v;
+        public boolean v0;
         public int w;
         public int x;
         public int y;
-        public float z;
+        public int z;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         private static class a {
             public static final SparseIntArray a;
 
             static {
                 SparseIntArray sparseIntArray = new SparseIntArray();
                 a = sparseIntArray;
-                sparseIntArray.append(o22.l2, 8);
-                sparseIntArray.append(o22.m2, 9);
-                sparseIntArray.append(o22.o2, 10);
-                sparseIntArray.append(o22.p2, 11);
-                sparseIntArray.append(o22.v2, 12);
-                sparseIntArray.append(o22.u2, 13);
-                sparseIntArray.append(o22.T1, 14);
-                sparseIntArray.append(o22.S1, 15);
-                sparseIntArray.append(o22.Q1, 16);
-                sparseIntArray.append(o22.U1, 2);
-                sparseIntArray.append(o22.W1, 3);
-                sparseIntArray.append(o22.V1, 4);
-                sparseIntArray.append(o22.D2, 49);
-                sparseIntArray.append(o22.E2, 50);
-                sparseIntArray.append(o22.a2, 5);
-                sparseIntArray.append(o22.b2, 6);
-                sparseIntArray.append(o22.c2, 7);
-                sparseIntArray.append(o22.b1, 1);
-                sparseIntArray.append(o22.q2, 17);
-                sparseIntArray.append(o22.r2, 18);
-                sparseIntArray.append(o22.Z1, 19);
-                sparseIntArray.append(o22.Y1, 20);
-                sparseIntArray.append(o22.H2, 21);
-                sparseIntArray.append(o22.K2, 22);
-                sparseIntArray.append(o22.I2, 23);
-                sparseIntArray.append(o22.F2, 24);
-                sparseIntArray.append(o22.J2, 25);
-                sparseIntArray.append(o22.G2, 26);
-                sparseIntArray.append(o22.h2, 29);
-                sparseIntArray.append(o22.w2, 30);
-                sparseIntArray.append(o22.X1, 44);
-                sparseIntArray.append(o22.j2, 45);
-                sparseIntArray.append(o22.y2, 46);
-                sparseIntArray.append(o22.i2, 47);
-                sparseIntArray.append(o22.x2, 48);
-                sparseIntArray.append(o22.O1, 27);
-                sparseIntArray.append(o22.N1, 28);
-                sparseIntArray.append(o22.z2, 31);
-                sparseIntArray.append(o22.d2, 32);
-                sparseIntArray.append(o22.B2, 33);
-                sparseIntArray.append(o22.A2, 34);
-                sparseIntArray.append(o22.C2, 35);
-                sparseIntArray.append(o22.f2, 36);
-                sparseIntArray.append(o22.e2, 37);
-                sparseIntArray.append(o22.g2, 38);
-                sparseIntArray.append(o22.k2, 39);
-                sparseIntArray.append(o22.t2, 40);
-                sparseIntArray.append(o22.n2, 41);
-                sparseIntArray.append(o22.R1, 42);
-                sparseIntArray.append(o22.P1, 43);
-                sparseIntArray.append(o22.s2, 51);
+                sparseIntArray.append(yb2.e3, 64);
+                sparseIntArray.append(yb2.H2, 65);
+                sparseIntArray.append(yb2.Q2, 8);
+                sparseIntArray.append(yb2.R2, 9);
+                sparseIntArray.append(yb2.T2, 10);
+                sparseIntArray.append(yb2.U2, 11);
+                sparseIntArray.append(yb2.a3, 12);
+                sparseIntArray.append(yb2.Z2, 13);
+                sparseIntArray.append(yb2.x2, 14);
+                sparseIntArray.append(yb2.w2, 15);
+                sparseIntArray.append(yb2.s2, 16);
+                sparseIntArray.append(yb2.u2, 52);
+                sparseIntArray.append(yb2.t2, 53);
+                sparseIntArray.append(yb2.y2, 2);
+                sparseIntArray.append(yb2.A2, 3);
+                sparseIntArray.append(yb2.z2, 4);
+                sparseIntArray.append(yb2.j3, 49);
+                sparseIntArray.append(yb2.k3, 50);
+                sparseIntArray.append(yb2.E2, 5);
+                sparseIntArray.append(yb2.F2, 6);
+                sparseIntArray.append(yb2.G2, 7);
+                sparseIntArray.append(yb2.x1, 1);
+                sparseIntArray.append(yb2.V2, 17);
+                sparseIntArray.append(yb2.W2, 18);
+                sparseIntArray.append(yb2.D2, 19);
+                sparseIntArray.append(yb2.C2, 20);
+                sparseIntArray.append(yb2.o3, 21);
+                sparseIntArray.append(yb2.r3, 22);
+                sparseIntArray.append(yb2.p3, 23);
+                sparseIntArray.append(yb2.m3, 24);
+                sparseIntArray.append(yb2.q3, 25);
+                sparseIntArray.append(yb2.n3, 26);
+                sparseIntArray.append(yb2.l3, 55);
+                sparseIntArray.append(yb2.s3, 54);
+                sparseIntArray.append(yb2.M2, 29);
+                sparseIntArray.append(yb2.b3, 30);
+                sparseIntArray.append(yb2.B2, 44);
+                sparseIntArray.append(yb2.O2, 45);
+                sparseIntArray.append(yb2.d3, 46);
+                sparseIntArray.append(yb2.N2, 47);
+                sparseIntArray.append(yb2.c3, 48);
+                sparseIntArray.append(yb2.q2, 27);
+                sparseIntArray.append(yb2.p2, 28);
+                sparseIntArray.append(yb2.f3, 31);
+                sparseIntArray.append(yb2.I2, 32);
+                sparseIntArray.append(yb2.h3, 33);
+                sparseIntArray.append(yb2.g3, 34);
+                sparseIntArray.append(yb2.i3, 35);
+                sparseIntArray.append(yb2.K2, 36);
+                sparseIntArray.append(yb2.J2, 37);
+                sparseIntArray.append(yb2.L2, 38);
+                sparseIntArray.append(yb2.P2, 39);
+                sparseIntArray.append(yb2.Y2, 40);
+                sparseIntArray.append(yb2.S2, 41);
+                sparseIntArray.append(yb2.v2, 42);
+                sparseIntArray.append(yb2.r2, 43);
+                sparseIntArray.append(yb2.X2, 51);
+                sparseIntArray.append(yb2.u3, 66);
             }
         }
 
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
-            int i;
             this.a = -1;
             this.b = -1;
             this.c = -1.0f;
@@ -946,83 +1124,90 @@ public class ConstraintLayout extends ViewGroup {
             this.k = -1;
             this.l = -1;
             this.m = -1;
-            this.n = 0;
-            this.o = 0.0f;
-            this.p = -1;
-            this.q = -1;
+            this.n = -1;
+            this.o = -1;
+            this.p = 0;
+            this.q = 0.0f;
             this.r = -1;
             this.s = -1;
             this.t = -1;
             this.u = -1;
-            this.v = -1;
-            this.w = -1;
-            this.x = -1;
-            this.y = -1;
-            this.z = 0.5f;
-            this.A = 0.5f;
-            this.B = null;
-            this.C = 0.0f;
-            this.D = 1;
-            this.E = -1.0f;
-            this.F = -1.0f;
-            this.G = 0;
-            this.H = 0;
-            this.I = 0;
-            this.J = 0;
-            this.K = 0;
-            this.L = 0;
+            this.v = Integer.MIN_VALUE;
+            this.w = Integer.MIN_VALUE;
+            this.x = Integer.MIN_VALUE;
+            this.y = Integer.MIN_VALUE;
+            this.z = Integer.MIN_VALUE;
+            this.A = Integer.MIN_VALUE;
+            this.B = Integer.MIN_VALUE;
+            this.C = 0;
+            this.D = true;
+            this.E = true;
+            this.F = 0.5f;
+            this.G = 0.5f;
+            this.H = null;
+            this.I = 0.0f;
+            this.J = 1;
+            this.K = -1.0f;
+            this.L = -1.0f;
             this.M = 0;
             this.N = 0;
-            this.O = 1.0f;
-            this.P = 1.0f;
-            this.Q = -1;
-            this.R = -1;
-            this.S = -1;
-            this.T = false;
-            this.U = false;
-            this.V = null;
-            this.W = true;
-            this.X = true;
-            this.Y = false;
+            this.O = 0;
+            this.P = 0;
+            this.Q = 0;
+            this.R = 0;
+            this.S = 0;
+            this.T = 0;
+            this.U = 1.0f;
+            this.V = 1.0f;
+            this.W = -1;
+            this.X = -1;
+            this.Y = -1;
             this.Z = false;
             this.a0 = false;
-            this.b0 = false;
-            this.c0 = false;
-            this.d0 = -1;
-            this.e0 = -1;
-            this.f0 = -1;
-            this.g0 = -1;
-            this.h0 = -1;
-            this.i0 = -1;
-            this.j0 = 0.5f;
-            this.n0 = new o50();
-            this.o0 = false;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o22.a1);
+            this.b0 = null;
+            this.c0 = 0;
+            this.d0 = true;
+            this.e0 = true;
+            this.f0 = false;
+            this.g0 = false;
+            this.h0 = false;
+            this.i0 = false;
+            this.j0 = false;
+            this.k0 = -1;
+            this.l0 = -1;
+            this.m0 = -1;
+            this.n0 = -1;
+            this.o0 = Integer.MIN_VALUE;
+            this.p0 = Integer.MIN_VALUE;
+            this.q0 = 0.5f;
+            this.u0 = new v60();
+            this.v0 = false;
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yb2.w1);
             int indexCount = obtainStyledAttributes.getIndexCount();
-            for (int i2 = 0; i2 < indexCount; i2++) {
-                int index = obtainStyledAttributes.getIndex(i2);
-                int i3 = a.a.get(index);
-                switch (i3) {
+            for (int i = 0; i < indexCount; i++) {
+                int index = obtainStyledAttributes.getIndex(i);
+                int i2 = a.a.get(index);
+                switch (i2) {
                     case 1:
-                        this.S = obtainStyledAttributes.getInt(index, this.S);
+                        this.Y = obtainStyledAttributes.getInt(index, this.Y);
                         break;
                     case 2:
-                        int resourceId = obtainStyledAttributes.getResourceId(index, this.m);
-                        this.m = resourceId;
+                        int resourceId = obtainStyledAttributes.getResourceId(index, this.o);
+                        this.o = resourceId;
                         if (resourceId == -1) {
-                            this.m = obtainStyledAttributes.getInt(index, -1);
+                            this.o = obtainStyledAttributes.getInt(index, -1);
                             break;
                         } else {
                             break;
                         }
                     case 3:
-                        this.n = obtainStyledAttributes.getDimensionPixelSize(index, this.n);
+                        this.p = obtainStyledAttributes.getDimensionPixelSize(index, this.p);
                         break;
                     case 4:
-                        float f = obtainStyledAttributes.getFloat(index, this.o) % 360.0f;
-                        this.o = f;
+                        float f = obtainStyledAttributes.getFloat(index, this.q) % 360.0f;
+                        this.q = f;
                         if (f < 0.0f) {
-                            this.o = (360.0f - f) % 360.0f;
+                            this.q = (360.0f - f) % 360.0f;
                             break;
                         } else {
                             break;
@@ -1118,84 +1303,84 @@ public class ConstraintLayout extends ViewGroup {
                             break;
                         }
                     case 17:
-                        int resourceId11 = obtainStyledAttributes.getResourceId(index, this.p);
-                        this.p = resourceId11;
+                        int resourceId11 = obtainStyledAttributes.getResourceId(index, this.r);
+                        this.r = resourceId11;
                         if (resourceId11 == -1) {
-                            this.p = obtainStyledAttributes.getInt(index, -1);
-                            break;
-                        } else {
-                            break;
-                        }
-                    case 18:
-                        int resourceId12 = obtainStyledAttributes.getResourceId(index, this.q);
-                        this.q = resourceId12;
-                        if (resourceId12 == -1) {
-                            this.q = obtainStyledAttributes.getInt(index, -1);
-                            break;
-                        } else {
-                            break;
-                        }
-                    case 19:
-                        int resourceId13 = obtainStyledAttributes.getResourceId(index, this.r);
-                        this.r = resourceId13;
-                        if (resourceId13 == -1) {
                             this.r = obtainStyledAttributes.getInt(index, -1);
                             break;
                         } else {
                             break;
                         }
-                    case 20:
-                        int resourceId14 = obtainStyledAttributes.getResourceId(index, this.s);
-                        this.s = resourceId14;
-                        if (resourceId14 == -1) {
+                    case 18:
+                        int resourceId12 = obtainStyledAttributes.getResourceId(index, this.s);
+                        this.s = resourceId12;
+                        if (resourceId12 == -1) {
                             this.s = obtainStyledAttributes.getInt(index, -1);
                             break;
                         } else {
                             break;
                         }
+                    case 19:
+                        int resourceId13 = obtainStyledAttributes.getResourceId(index, this.t);
+                        this.t = resourceId13;
+                        if (resourceId13 == -1) {
+                            this.t = obtainStyledAttributes.getInt(index, -1);
+                            break;
+                        } else {
+                            break;
+                        }
+                    case 20:
+                        int resourceId14 = obtainStyledAttributes.getResourceId(index, this.u);
+                        this.u = resourceId14;
+                        if (resourceId14 == -1) {
+                            this.u = obtainStyledAttributes.getInt(index, -1);
+                            break;
+                        } else {
+                            break;
+                        }
                     case 21:
-                        this.t = obtainStyledAttributes.getDimensionPixelSize(index, this.t);
-                        break;
-                    case 22:
-                        this.u = obtainStyledAttributes.getDimensionPixelSize(index, this.u);
-                        break;
-                    case 23:
                         this.v = obtainStyledAttributes.getDimensionPixelSize(index, this.v);
                         break;
-                    case 24:
+                    case 22:
                         this.w = obtainStyledAttributes.getDimensionPixelSize(index, this.w);
                         break;
-                    case 25:
+                    case 23:
                         this.x = obtainStyledAttributes.getDimensionPixelSize(index, this.x);
                         break;
-                    case 26:
+                    case 24:
                         this.y = obtainStyledAttributes.getDimensionPixelSize(index, this.y);
                         break;
+                    case 25:
+                        this.z = obtainStyledAttributes.getDimensionPixelSize(index, this.z);
+                        break;
+                    case 26:
+                        this.A = obtainStyledAttributes.getDimensionPixelSize(index, this.A);
+                        break;
                     case 27:
-                        this.T = obtainStyledAttributes.getBoolean(index, this.T);
+                        this.Z = obtainStyledAttributes.getBoolean(index, this.Z);
                         break;
                     case 28:
-                        this.U = obtainStyledAttributes.getBoolean(index, this.U);
+                        this.a0 = obtainStyledAttributes.getBoolean(index, this.a0);
                         break;
                     case 29:
-                        this.z = obtainStyledAttributes.getFloat(index, this.z);
+                        this.F = obtainStyledAttributes.getFloat(index, this.F);
                         break;
                     case 30:
-                        this.A = obtainStyledAttributes.getFloat(index, this.A);
+                        this.G = obtainStyledAttributes.getFloat(index, this.G);
                         break;
                     case 31:
-                        int i4 = obtainStyledAttributes.getInt(index, 0);
-                        this.I = i4;
-                        if (i4 == 1) {
+                        int i3 = obtainStyledAttributes.getInt(index, 0);
+                        this.O = i3;
+                        if (i3 == 1) {
                             Log.e("ConstraintLayout", "layout_constraintWidth_default=\"wrap\" is deprecated.\nUse layout_width=\"WRAP_CONTENT\" and layout_constrainedWidth=\"true\" instead.");
                             break;
                         } else {
                             break;
                         }
                     case 32:
-                        int i5 = obtainStyledAttributes.getInt(index, 0);
-                        this.J = i5;
-                        if (i5 == 1) {
+                        int i4 = obtainStyledAttributes.getInt(index, 0);
+                        this.P = i4;
+                        if (i4 == 1) {
                             Log.e("ConstraintLayout", "layout_constraintHeight_default=\"wrap\" is deprecated.\nUse layout_height=\"WRAP_CONTENT\" and layout_constrainedHeight=\"true\" instead.");
                             break;
                         } else {
@@ -1203,11 +1388,11 @@ public class ConstraintLayout extends ViewGroup {
                         }
                     case 33:
                         try {
-                            this.K = obtainStyledAttributes.getDimensionPixelSize(index, this.K);
+                            this.Q = obtainStyledAttributes.getDimensionPixelSize(index, this.Q);
                             break;
                         } catch (Exception unused) {
-                            if (obtainStyledAttributes.getInt(index, this.K) == -2) {
-                                this.K = -2;
+                            if (obtainStyledAttributes.getInt(index, this.Q) == -2) {
+                                this.Q = -2;
                                 break;
                             } else {
                                 break;
@@ -1215,27 +1400,27 @@ public class ConstraintLayout extends ViewGroup {
                         }
                     case 34:
                         try {
-                            this.M = obtainStyledAttributes.getDimensionPixelSize(index, this.M);
+                            this.S = obtainStyledAttributes.getDimensionPixelSize(index, this.S);
                             break;
                         } catch (Exception unused2) {
-                            if (obtainStyledAttributes.getInt(index, this.M) == -2) {
-                                this.M = -2;
+                            if (obtainStyledAttributes.getInt(index, this.S) == -2) {
+                                this.S = -2;
                                 break;
                             } else {
                                 break;
                             }
                         }
                     case 35:
-                        this.O = Math.max(0.0f, obtainStyledAttributes.getFloat(index, this.O));
-                        this.I = 2;
+                        this.U = Math.max(0.0f, obtainStyledAttributes.getFloat(index, this.U));
+                        this.O = 2;
                         break;
                     case 36:
                         try {
-                            this.L = obtainStyledAttributes.getDimensionPixelSize(index, this.L);
+                            this.R = obtainStyledAttributes.getDimensionPixelSize(index, this.R);
                             break;
                         } catch (Exception unused3) {
-                            if (obtainStyledAttributes.getInt(index, this.L) == -2) {
-                                this.L = -2;
+                            if (obtainStyledAttributes.getInt(index, this.R) == -2) {
+                                this.R = -2;
                                 break;
                             } else {
                                 break;
@@ -1243,96 +1428,84 @@ public class ConstraintLayout extends ViewGroup {
                         }
                     case 37:
                         try {
-                            this.N = obtainStyledAttributes.getDimensionPixelSize(index, this.N);
+                            this.T = obtainStyledAttributes.getDimensionPixelSize(index, this.T);
                             break;
                         } catch (Exception unused4) {
-                            if (obtainStyledAttributes.getInt(index, this.N) == -2) {
-                                this.N = -2;
+                            if (obtainStyledAttributes.getInt(index, this.T) == -2) {
+                                this.T = -2;
                                 break;
                             } else {
                                 break;
                             }
                         }
                     case 38:
-                        this.P = Math.max(0.0f, obtainStyledAttributes.getFloat(index, this.P));
-                        this.J = 2;
+                        this.V = Math.max(0.0f, obtainStyledAttributes.getFloat(index, this.V));
+                        this.P = 2;
                         break;
                     default:
-                        switch (i3) {
+                        switch (i2) {
                             case 44:
-                                String string = obtainStyledAttributes.getString(index);
-                                this.B = string;
-                                this.C = Float.NaN;
-                                this.D = -1;
-                                if (string != null) {
-                                    int length = string.length();
-                                    int indexOf = this.B.indexOf(44);
-                                    if (indexOf <= 0 || indexOf >= length - 1) {
-                                        i = 0;
-                                    } else {
-                                        String substring = this.B.substring(0, indexOf);
-                                        if (substring.equalsIgnoreCase("W")) {
-                                            this.D = 0;
-                                        } else if (substring.equalsIgnoreCase("H")) {
-                                            this.D = 1;
-                                        }
-                                        i = indexOf + 1;
-                                    }
-                                    int indexOf2 = this.B.indexOf(58);
-                                    if (indexOf2 < 0 || indexOf2 >= length - 1) {
-                                        String substring2 = this.B.substring(i);
-                                        if (substring2.length() > 0) {
-                                            this.C = Float.parseFloat(substring2);
-                                            break;
-                                        } else {
-                                            break;
-                                        }
-                                    } else {
-                                        String substring3 = this.B.substring(i, indexOf2);
-                                        String substring4 = this.B.substring(indexOf2 + 1);
-                                        if (substring3.length() > 0 && substring4.length() > 0) {
-                                            try {
-                                                float parseFloat = Float.parseFloat(substring3);
-                                                float parseFloat2 = Float.parseFloat(substring4);
-                                                if (parseFloat > 0.0f && parseFloat2 > 0.0f) {
-                                                    if (this.D == 1) {
-                                                        this.C = Math.abs(parseFloat2 / parseFloat);
-                                                        break;
-                                                    } else {
-                                                        this.C = Math.abs(parseFloat / parseFloat2);
-                                                        break;
-                                                    }
-                                                }
-                                            } catch (NumberFormatException unused5) {
-                                                break;
-                                            }
-                                        }
-                                    }
+                                c.H(this, obtainStyledAttributes.getString(index));
+                                break;
+                            case 45:
+                                this.K = obtainStyledAttributes.getFloat(index, this.K);
+                                break;
+                            case 46:
+                                this.L = obtainStyledAttributes.getFloat(index, this.L);
+                                break;
+                            case 47:
+                                this.M = obtainStyledAttributes.getInt(index, 0);
+                                break;
+                            case 48:
+                                this.N = obtainStyledAttributes.getInt(index, 0);
+                                break;
+                            case 49:
+                                this.W = obtainStyledAttributes.getDimensionPixelOffset(index, this.W);
+                                break;
+                            case 50:
+                                this.X = obtainStyledAttributes.getDimensionPixelOffset(index, this.X);
+                                break;
+                            case 51:
+                                this.b0 = obtainStyledAttributes.getString(index);
+                                break;
+                            case 52:
+                                int resourceId15 = obtainStyledAttributes.getResourceId(index, this.m);
+                                this.m = resourceId15;
+                                if (resourceId15 == -1) {
+                                    this.m = obtainStyledAttributes.getInt(index, -1);
+                                    break;
                                 } else {
                                     break;
                                 }
+                            case 53:
+                                int resourceId16 = obtainStyledAttributes.getResourceId(index, this.n);
+                                this.n = resourceId16;
+                                if (resourceId16 == -1) {
+                                    this.n = obtainStyledAttributes.getInt(index, -1);
+                                    break;
+                                } else {
+                                    break;
+                                }
+                            case 54:
+                                this.C = obtainStyledAttributes.getDimensionPixelSize(index, this.C);
                                 break;
-                            case 45:
-                                this.E = obtainStyledAttributes.getFloat(index, this.E);
+                            case 55:
+                                this.B = obtainStyledAttributes.getDimensionPixelSize(index, this.B);
                                 break;
-                            case 46:
-                                this.F = obtainStyledAttributes.getFloat(index, this.F);
-                                break;
-                            case 47:
-                                this.G = obtainStyledAttributes.getInt(index, 0);
-                                break;
-                            case 48:
-                                this.H = obtainStyledAttributes.getInt(index, 0);
-                                break;
-                            case 49:
-                                this.Q = obtainStyledAttributes.getDimensionPixelOffset(index, this.Q);
-                                break;
-                            case 50:
-                                this.R = obtainStyledAttributes.getDimensionPixelOffset(index, this.R);
-                                break;
-                            case 51:
-                                this.V = obtainStyledAttributes.getString(index);
-                                break;
+                            default:
+                                switch (i2) {
+                                    case 64:
+                                        c.F(this, obtainStyledAttributes, index, 0);
+                                        this.D = true;
+                                        break;
+                                    case 65:
+                                        c.F(this, obtainStyledAttributes, index, 1);
+                                        this.E = true;
+                                        break;
+                                    case 66:
+                                        this.c0 = obtainStyledAttributes.getInt(index, this.c0);
+                                        break;
+                                }
                         }
                 }
             }
@@ -1341,72 +1514,72 @@ public class ConstraintLayout extends ViewGroup {
         }
 
         public String a() {
-            return this.V;
+            return this.b0;
         }
 
-        public o50 b() {
-            return this.n0;
+        public v60 b() {
+            return this.u0;
         }
 
         public void c() {
-            this.Z = false;
-            this.W = true;
-            this.X = true;
+            this.g0 = false;
+            this.d0 = true;
+            this.e0 = true;
             int i = ((ViewGroup.MarginLayoutParams) this).width;
-            if (i == -2 && this.T) {
-                this.W = false;
-                if (this.I == 0) {
-                    this.I = 1;
+            if (i == -2 && this.Z) {
+                this.d0 = false;
+                if (this.O == 0) {
+                    this.O = 1;
                 }
             }
             int i2 = ((ViewGroup.MarginLayoutParams) this).height;
-            if (i2 == -2 && this.U) {
-                this.X = false;
-                if (this.J == 0) {
-                    this.J = 1;
+            if (i2 == -2 && this.a0) {
+                this.e0 = false;
+                if (this.P == 0) {
+                    this.P = 1;
                 }
             }
             if (i == 0 || i == -1) {
-                this.W = false;
-                if (i == 0 && this.I == 1) {
+                this.d0 = false;
+                if (i == 0 && this.O == 1) {
                     ((ViewGroup.MarginLayoutParams) this).width = -2;
-                    this.T = true;
+                    this.Z = true;
                 }
             }
             if (i2 == 0 || i2 == -1) {
-                this.X = false;
-                if (i2 == 0 && this.J == 1) {
+                this.e0 = false;
+                if (i2 == 0 && this.P == 1) {
                     ((ViewGroup.MarginLayoutParams) this).height = -2;
-                    this.U = true;
+                    this.a0 = true;
                 }
             }
             if (this.c == -1.0f && this.a == -1 && this.b == -1) {
                 return;
             }
-            this.Z = true;
-            this.W = true;
-            this.X = true;
-            if (!(this.n0 instanceof mu0)) {
-                this.n0 = new mu0();
+            this.g0 = true;
+            this.d0 = true;
+            this.e0 = true;
+            if (!(this.u0 instanceof ry0)) {
+                this.u0 = new ry0();
             }
-            ((mu0) this.n0).S0(this.S);
+            ((ry0) this.u0).v1(this.Y);
         }
 
-        /* JADX WARN: Removed duplicated region for block: B:12:0x0048  */
-        /* JADX WARN: Removed duplicated region for block: B:15:0x004f  */
-        /* JADX WARN: Removed duplicated region for block: B:18:0x0056  */
-        /* JADX WARN: Removed duplicated region for block: B:21:0x005c  */
-        /* JADX WARN: Removed duplicated region for block: B:24:0x0062  */
-        /* JADX WARN: Removed duplicated region for block: B:31:0x0074  */
-        /* JADX WARN: Removed duplicated region for block: B:32:0x007c  */
+        /* JADX WARN: Removed duplicated region for block: B:12:0x004a  */
+        /* JADX WARN: Removed duplicated region for block: B:15:0x0051  */
+        /* JADX WARN: Removed duplicated region for block: B:18:0x0058  */
+        /* JADX WARN: Removed duplicated region for block: B:21:0x005e  */
+        /* JADX WARN: Removed duplicated region for block: B:24:0x0064  */
+        /* JADX WARN: Removed duplicated region for block: B:31:0x0076  */
+        /* JADX WARN: Removed duplicated region for block: B:32:0x007e  */
         @Override // android.view.ViewGroup.MarginLayoutParams, android.view.ViewGroup.LayoutParams
         /*
             Code decompiled incorrectly, please refer to instructions dump.
             To view partially-correct code enable 'Show inconsistent code' option in preferences
         */
-        public void resolveLayoutDirection(int r10) {
+        public void resolveLayoutDirection(int r11) {
             /*
-                Method dump skipped, instructions count: 253
+                Method dump skipped, instructions count: 255
                 To view this dump change 'Code comments level' option to 'DEBUG'
             */
             throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.widget.ConstraintLayout.LayoutParams.resolveLayoutDirection(int):void");
@@ -1427,57 +1600,64 @@ public class ConstraintLayout extends ViewGroup {
             this.k = -1;
             this.l = -1;
             this.m = -1;
-            this.n = 0;
-            this.o = 0.0f;
-            this.p = -1;
-            this.q = -1;
+            this.n = -1;
+            this.o = -1;
+            this.p = 0;
+            this.q = 0.0f;
             this.r = -1;
             this.s = -1;
             this.t = -1;
             this.u = -1;
-            this.v = -1;
-            this.w = -1;
-            this.x = -1;
-            this.y = -1;
-            this.z = 0.5f;
-            this.A = 0.5f;
-            this.B = null;
-            this.C = 0.0f;
-            this.D = 1;
-            this.E = -1.0f;
-            this.F = -1.0f;
-            this.G = 0;
-            this.H = 0;
-            this.I = 0;
-            this.J = 0;
-            this.K = 0;
-            this.L = 0;
+            this.v = Integer.MIN_VALUE;
+            this.w = Integer.MIN_VALUE;
+            this.x = Integer.MIN_VALUE;
+            this.y = Integer.MIN_VALUE;
+            this.z = Integer.MIN_VALUE;
+            this.A = Integer.MIN_VALUE;
+            this.B = Integer.MIN_VALUE;
+            this.C = 0;
+            this.D = true;
+            this.E = true;
+            this.F = 0.5f;
+            this.G = 0.5f;
+            this.H = null;
+            this.I = 0.0f;
+            this.J = 1;
+            this.K = -1.0f;
+            this.L = -1.0f;
             this.M = 0;
             this.N = 0;
-            this.O = 1.0f;
-            this.P = 1.0f;
-            this.Q = -1;
-            this.R = -1;
-            this.S = -1;
-            this.T = false;
-            this.U = false;
-            this.V = null;
-            this.W = true;
-            this.X = true;
-            this.Y = false;
+            this.O = 0;
+            this.P = 0;
+            this.Q = 0;
+            this.R = 0;
+            this.S = 0;
+            this.T = 0;
+            this.U = 1.0f;
+            this.V = 1.0f;
+            this.W = -1;
+            this.X = -1;
+            this.Y = -1;
             this.Z = false;
             this.a0 = false;
-            this.b0 = false;
-            this.c0 = false;
-            this.d0 = -1;
-            this.e0 = -1;
-            this.f0 = -1;
-            this.g0 = -1;
-            this.h0 = -1;
-            this.i0 = -1;
-            this.j0 = 0.5f;
-            this.n0 = new o50();
-            this.o0 = false;
+            this.b0 = null;
+            this.c0 = 0;
+            this.d0 = true;
+            this.e0 = true;
+            this.f0 = false;
+            this.g0 = false;
+            this.h0 = false;
+            this.i0 = false;
+            this.j0 = false;
+            this.k0 = -1;
+            this.l0 = -1;
+            this.m0 = -1;
+            this.n0 = -1;
+            this.o0 = Integer.MIN_VALUE;
+            this.p0 = Integer.MIN_VALUE;
+            this.q0 = 0.5f;
+            this.u0 = new v60();
+            this.v0 = false;
         }
 
         public LayoutParams(ViewGroup.LayoutParams layoutParams) {
@@ -1495,57 +1675,64 @@ public class ConstraintLayout extends ViewGroup {
             this.k = -1;
             this.l = -1;
             this.m = -1;
-            this.n = 0;
-            this.o = 0.0f;
-            this.p = -1;
-            this.q = -1;
+            this.n = -1;
+            this.o = -1;
+            this.p = 0;
+            this.q = 0.0f;
             this.r = -1;
             this.s = -1;
             this.t = -1;
             this.u = -1;
-            this.v = -1;
-            this.w = -1;
-            this.x = -1;
-            this.y = -1;
-            this.z = 0.5f;
-            this.A = 0.5f;
-            this.B = null;
-            this.C = 0.0f;
-            this.D = 1;
-            this.E = -1.0f;
-            this.F = -1.0f;
-            this.G = 0;
-            this.H = 0;
-            this.I = 0;
-            this.J = 0;
-            this.K = 0;
-            this.L = 0;
+            this.v = Integer.MIN_VALUE;
+            this.w = Integer.MIN_VALUE;
+            this.x = Integer.MIN_VALUE;
+            this.y = Integer.MIN_VALUE;
+            this.z = Integer.MIN_VALUE;
+            this.A = Integer.MIN_VALUE;
+            this.B = Integer.MIN_VALUE;
+            this.C = 0;
+            this.D = true;
+            this.E = true;
+            this.F = 0.5f;
+            this.G = 0.5f;
+            this.H = null;
+            this.I = 0.0f;
+            this.J = 1;
+            this.K = -1.0f;
+            this.L = -1.0f;
             this.M = 0;
             this.N = 0;
-            this.O = 1.0f;
-            this.P = 1.0f;
-            this.Q = -1;
-            this.R = -1;
-            this.S = -1;
-            this.T = false;
-            this.U = false;
-            this.V = null;
-            this.W = true;
-            this.X = true;
-            this.Y = false;
+            this.O = 0;
+            this.P = 0;
+            this.Q = 0;
+            this.R = 0;
+            this.S = 0;
+            this.T = 0;
+            this.U = 1.0f;
+            this.V = 1.0f;
+            this.W = -1;
+            this.X = -1;
+            this.Y = -1;
             this.Z = false;
             this.a0 = false;
-            this.b0 = false;
-            this.c0 = false;
-            this.d0 = -1;
-            this.e0 = -1;
-            this.f0 = -1;
-            this.g0 = -1;
-            this.h0 = -1;
-            this.i0 = -1;
-            this.j0 = 0.5f;
-            this.n0 = new o50();
-            this.o0 = false;
+            this.b0 = null;
+            this.c0 = 0;
+            this.d0 = true;
+            this.e0 = true;
+            this.f0 = false;
+            this.g0 = false;
+            this.h0 = false;
+            this.i0 = false;
+            this.j0 = false;
+            this.k0 = -1;
+            this.l0 = -1;
+            this.m0 = -1;
+            this.n0 = -1;
+            this.o0 = Integer.MIN_VALUE;
+            this.p0 = Integer.MIN_VALUE;
+            this.q0 = 0.5f;
+            this.u0 = new v60();
+            this.v0 = false;
         }
     }
 }

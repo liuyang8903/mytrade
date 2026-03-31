@@ -3,17 +3,17 @@
     <item android:state_pressed="true">
         <shape>
             <gradient
-                android:startColor="@color/background_panel"
-                android:endColor="@color/panel_separator"
+                android:startColor="?attr/channelsColorBackground"
+                android:endColor="?attr/channelsColorBorder"
                 android:angle="90"/>
         </shape>
         <shape>
-            <solid android:color="@color/background_panel"/>
+            <solid android:color="?attr/channelsColorBackground"/>
         </shape>
     </item>
     <item android:state_pressed="false">
         <shape>
-            <solid android:color="@color/background_panel"/>
+            <solid android:color="?attr/channelsColorBackground"/>
         </shape>
     </item>
 </selector>

@@ -1,45 +1,162 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.List;
+import java.lang.ref.WeakReference;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yd3 implements nd3 {
-    @Override // defpackage.nd3
-    public final nd3 d() {
-        return nd3.e;
-    }
+public class yd3 {
+    static int g;
+    int b;
+    int d;
+    ArrayList a = new ArrayList();
+    boolean c = false;
+    ArrayList e = null;
+    private int f = -1;
 
-    @Override // defpackage.nd3
-    public final Double e() {
-        return Double.valueOf(Double.NaN);
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a {
+        WeakReference a;
+        int b;
+        int c;
+        int d;
+        int e;
+        int f;
+        int g;
 
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
+        public a(v60 v60Var, xb1 xb1Var, int i) {
+            this.a = new WeakReference(v60Var);
+            this.b = xb1Var.x(v60Var.P);
+            this.c = xb1Var.x(v60Var.Q);
+            this.d = xb1Var.x(v60Var.R);
+            this.e = xb1Var.x(v60Var.S);
+            this.f = xb1Var.x(v60Var.T);
+            this.g = i;
         }
-        return obj instanceof yd3;
     }
 
-    @Override // defpackage.nd3
-    public final String f() {
-        return "undefined";
+    public yd3(int i) {
+        int i2 = g;
+        g = i2 + 1;
+        this.b = i2;
+        this.d = i;
     }
 
-    @Override // defpackage.nd3
-    public final Boolean h() {
-        return Boolean.FALSE;
+    private String e() {
+        int i = this.d;
+        return i == 0 ? "Horizontal" : i == 1 ? "Vertical" : i == 2 ? "Both" : "Unknown";
     }
 
-    @Override // defpackage.nd3
-    public final Iterator i() {
-        return null;
+    private int j(xb1 xb1Var, ArrayList arrayList, int i) {
+        int x;
+        int x2;
+        w60 w60Var = (w60) ((v60) arrayList.get(0)).L();
+        xb1Var.D();
+        w60Var.g(xb1Var, false);
+        for (int i2 = 0; i2 < arrayList.size(); i2++) {
+            ((v60) arrayList.get(i2)).g(xb1Var, false);
+        }
+        if (i == 0 && w60Var.e1 > 0) {
+            zj.b(w60Var, xb1Var, arrayList, 0);
+        }
+        if (i == 1 && w60Var.f1 > 0) {
+            zj.b(w60Var, xb1Var, arrayList, 1);
+        }
+        try {
+            xb1Var.z();
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+        this.e = new ArrayList();
+        for (int i3 = 0; i3 < arrayList.size(); i3++) {
+            this.e.add(new a((v60) arrayList.get(i3), xb1Var, i));
+        }
+        if (i == 0) {
+            x = xb1Var.x(w60Var.P);
+            x2 = xb1Var.x(w60Var.R);
+            xb1Var.D();
+        } else {
+            x = xb1Var.x(w60Var.Q);
+            x2 = xb1Var.x(w60Var.S);
+            xb1Var.D();
+        }
+        return x2 - x;
     }
 
-    @Override // defpackage.nd3
-    public final nd3 k(String str, rl3 rl3Var, List list) {
-        throw new IllegalStateException(String.format("Undefined has no function %s", str));
+    public boolean a(v60 v60Var) {
+        if (this.a.contains(v60Var)) {
+            return false;
+        }
+        this.a.add(v60Var);
+        return true;
+    }
+
+    public void b(ArrayList arrayList) {
+        int size = this.a.size();
+        if (this.f != -1 && size > 0) {
+            for (int i = 0; i < arrayList.size(); i++) {
+                yd3 yd3Var = (yd3) arrayList.get(i);
+                if (this.f == yd3Var.b) {
+                    g(this.d, yd3Var);
+                }
+            }
+        }
+        if (size == 0) {
+            arrayList.remove(this);
+        }
+    }
+
+    public int c() {
+        return this.b;
+    }
+
+    public int d() {
+        return this.d;
+    }
+
+    public int f(xb1 xb1Var, int i) {
+        if (this.a.size() == 0) {
+            return 0;
+        }
+        return j(xb1Var, this.a, i);
+    }
+
+    public void g(int i, yd3 yd3Var) {
+        ArrayList arrayList = this.a;
+        int size = arrayList.size();
+        int i2 = 0;
+        while (i2 < size) {
+            Object obj = arrayList.get(i2);
+            i2++;
+            v60 v60Var = (v60) obj;
+            yd3Var.a(v60Var);
+            if (i == 0) {
+                v60Var.Q0 = yd3Var.c();
+            } else {
+                v60Var.R0 = yd3Var.c();
+            }
+        }
+        this.f = yd3Var.b;
+    }
+
+    public void h(boolean z) {
+        this.c = z;
+    }
+
+    public void i(int i) {
+        this.d = i;
+    }
+
+    public String toString() {
+        String str = e() + " [" + this.b + "] <";
+        ArrayList arrayList = this.a;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            str = str + " " + ((v60) obj).u();
+        }
+        return str + " >";
     }
 }

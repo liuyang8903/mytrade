@@ -1,22 +1,35 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class xr3 {
-    public static Object a(Class cls, String str, up3... up3VarArr) {
-        return b(cls, "isIsolated", null, false, up3VarArr);
+final class xr3 implements Iterator {
+    final /* synthetic */ Iterator m;
+    final /* synthetic */ Iterator n;
+
+    xr3(fs3 fs3Var, Iterator it, Iterator it2) {
+        this.m = it;
+        this.n = it2;
     }
 
-    private static Object b(Class cls, String str, Object obj, boolean z, up3... up3VarArr) {
-        int length = up3VarArr.length;
-        Class<?>[] clsArr = new Class[length];
-        Object[] objArr = new Object[length];
-        Object obj2 = null;
-        if (up3VarArr.length <= 0) {
-            return cls.getDeclaredMethod(str, clsArr).invoke(null, objArr);
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        if (this.m.hasNext()) {
+            return true;
         }
-        up3 up3Var = up3VarArr[0];
-        obj2.getClass();
-        throw null;
+        return this.n.hasNext();
+    }
+
+    @Override // java.util.Iterator
+    public final /* bridge */ /* synthetic */ Object next() {
+        if (this.m.hasNext()) {
+            return new au3(((Integer) this.m.next()).toString());
+        }
+        if (this.n.hasNext()) {
+            return new au3((String) this.n.next());
+        }
+        throw new NoSuchElementException();
     }
 }

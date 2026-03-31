@@ -14,11 +14,11 @@ import android.widget.CheckBox;
 import android.widget.ImageView;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import defpackage.e62;
-import defpackage.kp2;
-import defpackage.nc;
-import defpackage.u10;
-import defpackage.yj0;
+import defpackage.jg2;
+import defpackage.lm0;
+import defpackage.sc;
+import defpackage.t13;
+import defpackage.u20;
 import java.util.ArrayList;
 import java.util.Iterator;
 import net.metaquotes.metatrader4.R;
@@ -26,13 +26,13 @@ import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.types.SelectedRecord;
 import net.metaquotes.metatrader4.ui.widgets.OrderEditList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected.a implements AdapterView.OnItemClickListener {
     private a N0;
-    e62 O0;
+    jg2 O0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends ArrayAdapter implements OrderEditList.b {
         private int m;
         private boolean n;
@@ -78,19 +78,19 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
                 view2.setBackgroundResource(R.drawable.drag_list_background);
                 ImageView imageView = (ImageView) view2.findViewById(R.id.drag_icon);
                 if (imageView != null) {
-                    imageView.setVisibility((SelectedEditFragment.this.I2() || !this.n) ? 4 : 0);
+                    imageView.setVisibility((SelectedEditFragment.this.J2() || !this.n) ? 4 : 0);
                 }
             }
             CheckBox checkBox = (CheckBox) view2.findViewById(R.id.delete_checkbox);
             if (checkBox != null && selectedRecord != null) {
-                if (SelectedEditFragment.this.I2() && this.n) {
+                if (SelectedEditFragment.this.J2() && this.n) {
                     net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
                     if (r0 == null || !r0.selectedCanDelete(selectedRecord.a)) {
                         checkBox.setVisibility(4);
                     } else {
                         checkBox.setVisibility(0);
                     }
-                    checkBox.setChecked(((nc) SelectedEditFragment.this).G0.contains(Long.valueOf(selectedRecord.a)));
+                    checkBox.setChecked(((sc) SelectedEditFragment.this).G0.contains(Long.valueOf(selectedRecord.a)));
                     return view2;
                 }
                 checkBox.setVisibility(8);
@@ -99,7 +99,7 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         }
     }
 
-    private void R2(boolean z) {
+    private void S2(boolean z) {
         View findViewById;
         View s0 = s0();
         if (s0 == null || (findViewById = s0.findViewById(R.id.symbols)) == null) {
@@ -109,14 +109,14 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         s0.findViewById(R.id.mark).setVisibility(z ? 8 : 0);
     }
 
-    @Override // defpackage.nc
-    public void H2() {
+    @Override // defpackage.sc
+    public void I2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || this.N0 == null) {
             return;
         }
-        if (!I2() || this.G0.isEmpty()) {
-            N2(false);
+        if (!J2() || this.G0.isEmpty()) {
+            O2(false);
             return;
         }
         int[] iArr = new int[this.G0.size()];
@@ -138,13 +138,13 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
             }
         }
         if (this.N0.getCount() == 0) {
-            R2(false);
+            S2(false);
         }
         this.G0.clear();
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         a aVar = this.N0;
         if (aVar == null || aVar.getCount() == 0 || r0 == null) {
@@ -160,13 +160,13 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         return i != this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (this.N0 == null || r0 == null) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             for (int i = 0; i < this.N0.getCount(); i++) {
                 SelectedRecord selectedRecord = (SelectedRecord) this.N0.getItem(i);
                 if (selectedRecord != null && r0.selectedCanDelete(selectedRecord.a)) {
@@ -179,10 +179,10 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         this.N0.notifyDataSetChanged();
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
         OrderEditList orderEditList;
-        if (!super.N2(z)) {
+        if (!super.O2(z)) {
             return false;
         }
         this.G0.clear();
@@ -197,8 +197,8 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         return true;
     }
 
-    public void Q2() {
-        kp2.a();
+    public void R2() {
+        t13.a();
         ArrayList arrayList = new ArrayList();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
@@ -214,7 +214,7 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
                 this.N0.add((SelectedRecord) obj);
             }
         }
-        R2(this.N0.getCount() > 0);
+        S2(this.N0.getCount() > 0);
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -222,7 +222,7 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
         return layoutInflater.inflate(R.layout.fragment_selected_symbols_edit, viewGroup, false);
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem == null) {
             return false;
@@ -231,28 +231,29 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
             return super.c1(menuItem);
         }
         this.O0.d(R.id.content, R.id.nav_symbols_folders, null);
-        yj0.a.SYMBOLS.b();
+        lm0.a.SYMBOLS.e();
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.title_edit_symbols);
-        C2();
+        A2(R.string.title_edit_symbols);
+        D2();
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         this.N0 = new a(H());
-        Q2();
+        R2();
         try {
             OrderEditList orderEditList = (OrderEditList) view.findViewById(R.id.symbols);
             if (orderEditList != null) {
                 orderEditList.setOnItemClickListener(this);
                 orderEditList.setDragMarkId(R.id.drag_icon);
                 orderEditList.setAdapter((ListAdapter) this.N0);
+                net.metaquotes.metatrader4.ui.a.l(orderEditList).c().a();
             }
         } catch (ClassCastException e) {
             Journal.add("Selected", e.getMessage());
@@ -263,28 +264,33 @@ public class SelectedEditFragment extends net.metaquotes.metatrader4.ui.selected
     @Override // android.widget.AdapterView.OnItemClickListener
     public void onItemClick(AdapterView adapterView, View view, int i, long j) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        if (r0 != null && I2()) {
+        if (r0 != null && J2()) {
             SelectedRecord selectedRecord = (SelectedRecord) this.N0.getItem(i);
             if (selectedRecord == null || r0.selectedCanDelete(selectedRecord.a)) {
                 if (selectedRecord != null) {
-                    K2(selectedRecord.a);
+                    L2(selectedRecord.a);
                 }
                 this.N0.notifyDataSetInvalidated();
             }
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         boolean z = false;
         MenuItem add = menu.add(0, R.id.menu_selected_add, 0, R.string.add_symbol);
-        add.setIcon(new u10(R1()).d(R.drawable.ic_menu_add));
+        add.setIcon(new u20(R1()).d(R.drawable.ic_menu_add));
         add.setShowAsAction(6);
         if (r0 != null && r0.networkConnectionState() == 3) {
             z = true;
         }
         add.setEnabled(z);
-        super.w2(menu, menuInflater);
+        super.x2(menu, menuInflater);
     }
 }

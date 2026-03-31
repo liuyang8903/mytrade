@@ -1,25 +1,20 @@
 package defpackage;
 
-import android.os.Looper;
-import com.google.android.gms.common.api.internal.a;
+import java.util.List;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class s63 extends c63 {
-    private final ot0 c;
+public interface s63 {
+    String a();
 
-    public s63(ot0 ot0Var) {
-        super("Method is not supported by connectionless client. APIs supporting connectionless client must not call this method.");
-        this.c = ot0Var;
-    }
+    List b();
 
-    @Override // defpackage.ut0
-    public final a a(a aVar) {
-        return this.c.e(aVar);
-    }
+    String c();
 
-    @Override // defpackage.ut0
-    public final Looper c() {
-        return this.c.k();
-    }
+    String d(Locale locale, Locale locale2);
+
+    Locale getDefault();
+
+    String getDisplayName(Locale locale);
 }

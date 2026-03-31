@@ -13,16 +13,16 @@ import android.view.View;
 import android.view.ViewOutlineProvider;
 import androidx.appcompat.widget.AppCompatImageView;
 import defpackage.a7;
-import defpackage.b22;
-import defpackage.he2;
-import defpackage.ie2;
-import defpackage.ke2;
-import defpackage.nd1;
+import defpackage.jp2;
+import defpackage.kp2;
+import defpackage.lb2;
+import defpackage.mp2;
+import defpackage.yi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ShapeableImageView extends AppCompatImageView implements ke2 {
-    private static final int H = b22.P;
+public class ShapeableImageView extends AppCompatImageView implements mp2 {
+    private static final int H = lb2.S;
     private int A;
     private int B;
     private int C;
@@ -30,19 +30,19 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
     private int E;
     private int F;
     private boolean G;
-    private final ie2 p;
+    private final kp2 p;
     private final RectF q;
     private final RectF r;
     private final Paint s;
     private final Paint t;
     private final Path u;
     private ColorStateList v;
-    private nd1 w;
-    private he2 x;
+    private yi1 w;
+    private jp2 x;
     private float y;
     private Path z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends ViewOutlineProvider {
         private final Rect a = new Rect();
 
@@ -55,7 +55,7 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
                 return;
             }
             if (ShapeableImageView.this.w == null) {
-                ShapeableImageView.this.w = new nd1(ShapeableImageView.this.x);
+                ShapeableImageView.this.w = new yi1(ShapeableImageView.this.x);
             }
             ShapeableImageView.this.q.round(this.a);
             ShapeableImageView.this.w.setBounds(this.a);
@@ -173,7 +173,7 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
         return super.getPaddingTop() - getContentPaddingTop();
     }
 
-    public he2 getShapeAppearanceModel() {
+    public jp2 getShapeAppearanceModel() {
         return this.x;
     }
 
@@ -221,12 +221,12 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
         super.setPaddingRelative(i + getContentPaddingStart(), i2 + getContentPaddingTop(), i3 + getContentPaddingEnd(), i4 + getContentPaddingBottom());
     }
 
-    @Override // defpackage.ke2
-    public void setShapeAppearanceModel(he2 he2Var) {
-        this.x = he2Var;
-        nd1 nd1Var = this.w;
-        if (nd1Var != null) {
-            nd1Var.setShapeAppearanceModel(he2Var);
+    @Override // defpackage.mp2
+    public void setShapeAppearanceModel(jp2 jp2Var) {
+        this.x = jp2Var;
+        yi1 yi1Var = this.w;
+        if (yi1Var != null) {
+            yi1Var.setShapeAppearanceModel(jp2Var);
         }
         j(getWidth(), getHeight());
         invalidate();
@@ -262,9 +262,9 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
         /*
             r6 = this;
             int r0 = com.google.android.material.imageview.ShapeableImageView.H
-            android.content.Context r7 = defpackage.qd1.c(r7, r8, r9, r0)
+            android.content.Context r7 = defpackage.ej1.d(r7, r8, r9, r0)
             r6.<init>(r7, r8, r9)
-            ie2 r7 = defpackage.ie2.k()
+            kp2 r7 = defpackage.kp2.l()
             r6.p = r7
             android.graphics.Path r7 = new android.graphics.Path
             r7.<init>()
@@ -292,41 +292,41 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
             android.graphics.Path r2 = new android.graphics.Path
             r2.<init>()
             r6.z = r2
-            int[] r2 = defpackage.j22.j9
+            int[] r2 = defpackage.tb2.z9
             android.content.res.TypedArray r2 = r1.obtainStyledAttributes(r8, r2, r9, r0)
             r4 = 2
             r5 = 0
             r6.setLayerType(r4, r5)
-            int r4 = defpackage.j22.r9
-            android.content.res.ColorStateList r4 = defpackage.md1.a(r1, r2, r4)
+            int r4 = defpackage.tb2.H9
+            android.content.res.ColorStateList r4 = defpackage.xi1.a(r1, r2, r4)
             r6.v = r4
-            int r4 = defpackage.j22.s9
+            int r4 = defpackage.tb2.I9
             int r4 = r2.getDimensionPixelSize(r4, r7)
             float r4 = (float) r4
             r6.y = r4
-            int r4 = defpackage.j22.k9
+            int r4 = defpackage.tb2.A9
             int r7 = r2.getDimensionPixelSize(r4, r7)
             r6.A = r7
             r6.B = r7
             r6.C = r7
             r6.D = r7
-            int r4 = defpackage.j22.n9
+            int r4 = defpackage.tb2.D9
             int r4 = r2.getDimensionPixelSize(r4, r7)
             r6.A = r4
-            int r4 = defpackage.j22.q9
+            int r4 = defpackage.tb2.G9
             int r4 = r2.getDimensionPixelSize(r4, r7)
             r6.B = r4
-            int r4 = defpackage.j22.o9
+            int r4 = defpackage.tb2.E9
             int r4 = r2.getDimensionPixelSize(r4, r7)
             r6.C = r4
-            int r4 = defpackage.j22.l9
+            int r4 = defpackage.tb2.B9
             int r7 = r2.getDimensionPixelSize(r4, r7)
             r6.D = r7
-            int r7 = defpackage.j22.p9
+            int r7 = defpackage.tb2.F9
             r4 = -2147483648(0xffffffff80000000, float:-0.0)
             int r7 = r2.getDimensionPixelSize(r7, r4)
             r6.E = r7
-            int r7 = defpackage.j22.m9
+            int r7 = defpackage.tb2.C9
             int r7 = r2.getDimensionPixelSize(r7, r4)
             r6.F = r7
             r2.recycle()
@@ -336,8 +336,8 @@ public class ShapeableImageView extends AppCompatImageView implements ke2 {
             android.graphics.Paint$Style r2 = android.graphics.Paint.Style.STROKE
             r7.setStyle(r2)
             r7.setAntiAlias(r3)
-            he2$b r7 = defpackage.he2.e(r1, r8, r9, r0)
-            he2 r7 = r7.m()
+            jp2$b r7 = defpackage.jp2.e(r1, r8, r9, r0)
+            jp2 r7 = r7.m()
             r6.x = r7
             com.google.android.material.imageview.ShapeableImageView$a r7 = new com.google.android.material.imageview.ShapeableImageView$a
             r7.<init>()

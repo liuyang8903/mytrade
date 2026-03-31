@@ -4,10 +4,10 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class Scope extends AbstractSafeParcelable implements ReflectedParcelable {
     public static final Parcelable.Creator<Scope> CREATOR = new d();
@@ -15,13 +15,9 @@ public final class Scope extends AbstractSafeParcelable implements ReflectedParc
     private final String n;
 
     Scope(int i, String str) {
-        kw1.g(str, "scopeUri must not be null or empty");
+        x42.g(str, "scopeUri must not be null or empty");
         this.m = i;
         this.n = str;
-    }
-
-    public String c0() {
-        return this.n;
     }
 
     public boolean equals(Object obj) {
@@ -38,6 +34,10 @@ public final class Scope extends AbstractSafeParcelable implements ReflectedParc
         return this.n.hashCode();
     }
 
+    public String m0() {
+        return this.n;
+    }
+
     public String toString() {
         return this.n;
     }
@@ -45,10 +45,10 @@ public final class Scope extends AbstractSafeParcelable implements ReflectedParc
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
         int i2 = this.m;
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, i2);
-        z72.t(parcel, 2, c0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, i2);
+        pi2.t(parcel, 2, m0(), false);
+        pi2.b(parcel, a);
     }
 
     public Scope(String str) {

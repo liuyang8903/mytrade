@@ -5,10 +5,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
-import defpackage.u10;
+import defpackage.u20;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class h extends BaseAdapter {
     private static int[] o = {R.drawable.ic_change_symbol, R.drawable.ic_actionbar_new_order, R.drawable.ic_chart_indicator, R.drawable.ic_objects, R.drawable.ic_chart_cross, R.drawable.ic_chart_bars, R.drawable.ic_chart_candles, R.drawable.ic_chart_lines};
@@ -47,7 +47,7 @@ class h extends BaseAdapter {
         if (!(view instanceof ImageView)) {
             view = new ImageView(this.n);
         }
-        ((ImageView) view).setImageDrawable(new u10(this.n).c(o[i], R.color.trade_blue));
+        ((ImageView) view).setImageDrawable(new u20(this.n).c(o[i], R.color.trade_blue));
         int i2 = (int) (this.m * 8.0f);
         view.setPadding(i2, i2, i2, i2);
         return view;

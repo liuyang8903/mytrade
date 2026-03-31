@@ -6,23 +6,23 @@ import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
 import android.view.View;
-import defpackage.c12;
-import defpackage.c21;
-import defpackage.gi1;
-import defpackage.u02;
-import defpackage.v10;
-import defpackage.x12;
+import defpackage.ea2;
+import defpackage.hb2;
+import defpackage.ho1;
+import defpackage.ma2;
+import defpackage.s61;
+import defpackage.v20;
 import java.util.HashSet;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class p extends n {
-    protected final gi1 I0;
+    protected final ho1 I0;
     public volatile boolean J0;
     private ActionMode K0;
     private ActionMode.Callback L0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ActionMode.Callback {
         a() {
         }
@@ -31,15 +31,15 @@ public abstract class p extends n {
         public boolean onActionItemClicked(ActionMode actionMode, MenuItem menuItem) {
             if (menuItem != null && actionMode != null) {
                 int itemId = menuItem.getItemId();
-                if (itemId == c12.c) {
-                    p.this.Q2();
+                if (itemId == ma2.c) {
+                    p.this.S2();
                     actionMode.finish();
                     return true;
                 }
-                if (itemId == c12.e) {
-                    p.this.U2();
+                if (itemId == ma2.e) {
+                    p.this.W2();
                     p pVar = p.this;
-                    pVar.X2(pVar.R2());
+                    pVar.Z2(pVar.T2());
                     actionMode.invalidate();
                     return true;
                 }
@@ -49,42 +49,42 @@ public abstract class p extends n {
 
         @Override // android.view.ActionMode.Callback
         public boolean onCreateActionMode(ActionMode actionMode, Menu menu) {
-            v10 v10Var = new v10(p.this.N());
-            MenuItem add = menu.add(0, c12.e, 0, x12.O1);
+            v20 v20Var = new v20(p.this.N());
+            MenuItem add = menu.add(0, ma2.e, 0, hb2.O1);
             add.setShowAsAction(2);
-            add.setIcon(v10Var.a(p.this.T2() ? u02.N : u02.O));
-            MenuItem add2 = menu.add(0, c12.c, 0, x12.M0);
+            add.setIcon(v20Var.a(p.this.V2() ? ea2.M : ea2.N));
+            MenuItem add2 = menu.add(0, ma2.c, 0, hb2.M0);
             add2.setShowAsAction(2);
-            add2.setIcon(v10Var.a(u02.p));
+            add2.setIcon(v20Var.a(ea2.p));
             p pVar = p.this;
-            pVar.X2(pVar.R2());
+            pVar.Z2(pVar.T2());
             return true;
         }
 
         @Override // android.view.ActionMode.Callback
         public void onDestroyActionMode(ActionMode actionMode) {
-            p.this.W2(false);
+            p.this.Y2(false);
         }
 
         @Override // android.view.ActionMode.Callback
         public boolean onPrepareActionMode(ActionMode actionMode, Menu menu) {
-            MenuItem findItem = menu.findItem(c12.e);
+            MenuItem findItem = menu.findItem(ma2.e);
             if (findItem == null) {
                 return false;
             }
-            findItem.setIcon(new v10(p.this.N()).a(p.this.T2() ? u02.N : u02.O));
+            findItem.setIcon(new v20(p.this.N()).a(p.this.V2() ? ea2.M : ea2.N));
             return false;
         }
     }
 
     public p() {
-        this.I0 = new gi1();
+        this.I0 = new ho1();
         this.J0 = false;
         this.L0 = new a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public int R2() {
+    public int T2() {
         HashSet hashSet = (HashSet) this.I0.f();
         if (hashSet == null) {
             return 0;
@@ -92,7 +92,7 @@ public abstract class p extends n {
         return hashSet.size();
     }
 
-    private ActionMode V2(View view) {
+    private ActionMode X2(View view) {
         if (view != null) {
             return view.startActionMode(this.L0);
         }
@@ -100,32 +100,32 @@ public abstract class p extends n {
     }
 
     @Override // net.metaquotes.channels.n
-    public void D2(Menu menu, MenuInflater menuInflater) {
-        MenuItem add = menu.add(0, c12.n2, 1, o0(x12.M0));
-        add.setIcon(new v10(N()).c(u02.x));
+    public void E2(Menu menu, MenuInflater menuInflater) {
+        MenuItem add = menu.add(0, ma2.i2, 1, o0(hb2.M0));
+        add.setIcon(new v20(N()).c(ea2.w));
         add.setShowAsAction(6);
-        add.setEnabled(!S2());
+        add.setEnabled(!U2());
         View actionView = add.getActionView();
         if (actionView != null) {
-            actionView.setContentDescription(i0().getString(x12.G0));
+            actionView.setContentDescription(i0().getString(hb2.G0));
         }
     }
 
-    protected abstract void Q2();
+    protected abstract void S2();
 
-    public boolean S2() {
+    public boolean U2() {
         return this.J0;
     }
 
-    protected abstract boolean T2();
+    protected abstract boolean V2();
 
-    protected boolean W2(boolean z) {
+    protected boolean Y2(boolean z) {
         if (s0() == null || this.J0 == z) {
             return false;
         }
         this.J0 = z;
         if (this.J0) {
-            this.K0 = V2(t2());
+            this.K0 = X2(u2());
         } else {
             ActionMode actionMode = this.K0;
             if (actionMode != null) {
@@ -133,11 +133,11 @@ public abstract class p extends n {
                 actionMode.finish();
             }
         }
-        new c21().a(H(), this);
+        new s61().a(H(), this);
         return true;
     }
 
-    protected void X2(int i) {
+    protected void Z2(int i) {
         ActionMode actionMode;
         if (s0() == null || (actionMode = this.K0) == null) {
             return;
@@ -154,17 +154,17 @@ public abstract class p extends n {
         if (menuItem == null) {
             return false;
         }
-        if (menuItem.getItemId() != c12.n2) {
+        if (menuItem.getItemId() != ma2.i2) {
             return super.c1(menuItem);
         }
-        W2(true);
+        Y2(true);
         return true;
     }
 
     @Override // androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
-        W2(false);
+        Y2(false);
     }
 
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
@@ -176,11 +176,11 @@ public abstract class p extends n {
 
     public p(int i) {
         super(i);
-        this.I0 = new gi1();
+        this.I0 = new ho1();
         this.J0 = false;
         this.L0 = new a();
     }
 
-    protected void U2() {
+    protected void W2() {
     }
 }

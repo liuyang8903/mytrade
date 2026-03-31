@@ -1,45 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.os.Bundle;
+import android.view.View;
+import androidx.fragment.app.Fragment;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wt0 extends f20 {
-    private final String f;
-    private final String g;
-    private final f52 h;
-
-    public wt0(String str, String str2, f52 f52Var) {
-        v11.e(str, "email");
-        v11.e(str2, "accessToken");
-        v11.e(f52Var, "callback");
-        this.f = str;
-        this.g = str2;
-        this.h = f52Var;
+public abstract class wt0 {
+    public Fragment c(Context context, String str, Bundle bundle) {
+        return Fragment.x0(context, str, bundle);
     }
 
-    public final String a() {
-        return this.g;
-    }
+    public abstract View d(int i);
 
-    public final f52 b() {
-        return this.h;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof wt0)) {
-            return false;
-        }
-        wt0 wt0Var = (wt0) obj;
-        return v11.a(this.f, wt0Var.f) && v11.a(this.g, wt0Var.g) && v11.a(this.h, wt0Var.h);
-    }
-
-    public int hashCode() {
-        return (((this.f.hashCode() * 31) + this.g.hashCode()) * 31) + this.h.hashCode();
-    }
-
-    public String toString() {
-        return "GoogleLoginCommand(email=" + this.f + ", accessToken=" + this.g + ", callback=" + this.h + ")";
-    }
+    public abstract boolean e();
 }

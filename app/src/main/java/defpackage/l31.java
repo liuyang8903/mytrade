@@ -1,23 +1,131 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public abstract class l31 {
-    private static final qk2 a = new qk2("COMPLETING_ALREADY");
-    public static final qk2 b = new qk2("COMPLETING_WAITING_CHILDREN");
-    private static final qk2 c = new qk2("COMPLETING_RETRY");
-    private static final qk2 d = new qk2("TOO_LATE_TO_CANCEL");
-    private static final qk2 e = new qk2("SEALED");
-    private static final qh0 f = new qh0(false);
-    private static final qh0 g = new qh0(true);
+import android.content.Context;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.nio.IntBuffer;
+import java.util.List;
+import net.metaquotes.common.ui.MetaTraderSpinner;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.types.IndicatorInfo;
 
-    public static final Object g(Object obj) {
-        return obj instanceof iy0 ? new jy0((iy0) obj) : obj;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class l31 extends g31 {
+    public l31(Context context) {
+        super(context);
     }
 
-    public static final Object h(Object obj) {
-        iy0 iy0Var;
-        jy0 jy0Var = obj instanceof jy0 ? (jy0) obj : null;
-        return (jy0Var == null || (iy0Var = jy0Var.a) == null) ? obj : iy0Var;
+    @Override // m41.c
+    public int a(int i) {
+        if (i == 0) {
+            return R.string.period;
+        }
+        if (i == 1) {
+            return R.string.shift;
+        }
+        if (i == 2) {
+            return R.string.indicator_deviation;
+        }
+        if (i == 3) {
+            return R.string.method;
+        }
+        if (i != 4) {
+            return 0;
+        }
+        return R.string.apply_to;
+    }
+
+    @Override // defpackage.g31, m41.c
+    public String d(int i, IndicatorInfo indicatorInfo) {
+        if (i == 1) {
+            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
+            if (list != null) {
+                return String.valueOf(list.get(0).shift);
+            }
+            return null;
+        }
+        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
+        wrap.order(ByteOrder.nativeOrder());
+        if (i == 2) {
+            wrap.position(8);
+            return c03.f(wrap.asDoubleBuffer().get(), 3);
+        }
+        IntBuffer asIntBuffer = wrap.asIntBuffer();
+        if (i == 0) {
+            return String.valueOf(asIntBuffer.get());
+        }
+        asIntBuffer.position(1);
+        return s(asIntBuffer.get());
+    }
+
+    @Override // defpackage.g31, m41.c
+    public int f(int i, IndicatorInfo indicatorInfo) {
+        if (i != 3) {
+            return 0;
+        }
+        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
+        wrap.order(ByteOrder.nativeOrder());
+        IntBuffer asIntBuffer = wrap.asIntBuffer();
+        asIntBuffer.position(1);
+        return asIntBuffer.get();
+    }
+
+    @Override // defpackage.g31, m41.c
+    public MetaTraderSpinner.a g(int i) {
+        return m();
+    }
+
+    @Override // m41.c
+    public int getCount() {
+        return 5;
+    }
+
+    @Override // m41.c
+    public int getType(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 2;
+        }
+        if (i == 2) {
+            return 6;
+        }
+        if (i != 3) {
+            return i != 4 ? 0 : 4;
+        }
+        return 5;
+    }
+
+    @Override // defpackage.g31, m41.c
+    public void i(int i, Object obj, IndicatorInfo indicatorInfo) {
+        if (i == 1) {
+            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
+            if (list != null) {
+                list.get(0).shift = ((Integer) obj).intValue();
+                return;
+            }
+            return;
+        }
+        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
+        wrap.order(ByteOrder.nativeOrder());
+        if (i == 2) {
+            wrap.position(8);
+            wrap.asDoubleBuffer().put(((Double) obj).doubleValue());
+            return;
+        }
+        IntBuffer asIntBuffer = wrap.asIntBuffer();
+        if (i == 0) {
+            asIntBuffer.put(((Integer) obj).intValue());
+        } else {
+            asIntBuffer.position(1);
+            asIntBuffer.put(((Integer) obj).intValue());
+        }
+    }
+
+    @Override // defpackage.g31, m41.c
+    public String j(Context context, int i) {
+        return i == 0 ? context.getString(R.string.upper_band) : context.getString(R.string.lower_band);
     }
 }

@@ -1,20 +1,98 @@
 package defpackage;
 
 import android.content.Context;
-import java.io.File;
+import android.os.Looper;
+import com.google.android.gms.common.Feature;
+import com.google.android.gms.common.internal.b;
+import defpackage.yx0;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class v5 {
-    public static final v5 a = new v5();
+    private final a a;
+    private final g b;
+    private final String c;
 
-    private v5() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a extends e {
+        public f a(Context context, Looper looper, f10 f10Var, Object obj, z50 z50Var, ly1 ly1Var) {
+            throw new UnsupportedOperationException("buildClient must be implemented");
+        }
+
+        public f b(Context context, Looper looper, f10 f10Var, Object obj, yx0.a aVar, yx0.b bVar) {
+            return a(context, looper, f10Var, obj, aVar, bVar);
+        }
     }
 
-    public final File a(Context context) {
-        v11.e(context, "context");
-        File noBackupFilesDir = context.getNoBackupFilesDir();
-        v11.d(noBackupFilesDir, "context.noBackupFilesDir");
-        return noBackupFilesDir;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface b {
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class c {
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface d {
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class e {
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface f extends b {
+        Set a();
+
+        void b(com.google.android.gms.common.internal.e eVar, Set set);
+
+        void d(String str);
+
+        void disconnect();
+
+        boolean e();
+
+        String f();
+
+        void g(b.c cVar);
+
+        void h(b.e eVar);
+
+        boolean i();
+
+        boolean j();
+
+        int k();
+
+        Feature[] l();
+
+        String m();
+
+        boolean n();
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class g extends c {
+    }
+
+    public v5(String str, a aVar, g gVar) {
+        x42.m(aVar, "Cannot construct an Api with a null ClientBuilder");
+        x42.m(gVar, "Cannot construct an Api with a null ClientKey");
+        this.c = str;
+        this.a = aVar;
+        this.b = gVar;
+    }
+
+    public final a a() {
+        return this.a;
+    }
+
+    public final c b() {
+        return this.b;
+    }
+
+    public final String c() {
+        return this.c;
     }
 }

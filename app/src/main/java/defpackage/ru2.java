@@ -1,24 +1,26 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.b62;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ru2 implements m41 {
-    public static final ru2 b = new ru2();
-    private final /* synthetic */ qp1 a = new qp1("kotlin.Unit", qu2.a);
+public final class ru2 implements j91 {
+    public static final ru2 a = new ru2();
+    private static final gn2 b = new c62("kotlin.String", b62.i.a);
 
     private ru2() {
     }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return this.a.a();
+    @Override // defpackage.j91, defpackage.tn2
+    public gn2 a() {
+        return b;
     }
 
-    @Override // defpackage.sc2
+    @Override // defpackage.tn2
     /* renamed from: e, reason: merged with bridge method [inline-methods] */
-    public void c(ei0 ei0Var, qu2 qu2Var) {
-        v11.e(ei0Var, "encoder");
-        v11.e(qu2Var, "value");
-        this.a.c(ei0Var, qu2Var);
+    public void c(rk0 rk0Var, String str) {
+        k61.e(rk0Var, "encoder");
+        k61.e(str, "value");
+        rk0Var.v(str);
     }
 }

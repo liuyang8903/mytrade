@@ -6,15 +6,15 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.os.Handler;
 import android.view.LayoutInflater;
-import defpackage.c70;
-import defpackage.ow1;
-import defpackage.yp0;
+import defpackage.b52;
+import defpackage.i80;
+import defpackage.wt0;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class j extends yp0 {
+public abstract class j extends wt0 {
     private final Activity m;
     private final Context n;
     private final Handler o;
@@ -49,7 +49,7 @@ public abstract class j extends yp0 {
         if (i != -1) {
             throw new IllegalStateException("Starting activity with a requestCode requires a FragmentActivity host");
         }
-        c70.n(this.n, intent, bundle);
+        i80.l(this.n, intent, bundle);
     }
 
     public abstract void v();
@@ -57,8 +57,8 @@ public abstract class j extends yp0 {
     j(Activity activity, Context context, Handler handler, int i) {
         this.q = new m();
         this.m = activity;
-        this.n = (Context) ow1.h(context, "context == null");
-        this.o = (Handler) ow1.h(handler, "handler == null");
+        this.n = (Context) b52.h(context, "context == null");
+        this.o = (Handler) b52.h(handler, "handler == null");
         this.p = i;
     }
 }

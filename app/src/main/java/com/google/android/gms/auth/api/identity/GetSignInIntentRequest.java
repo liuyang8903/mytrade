@@ -3,12 +3,12 @@ package com.google.android.gms.auth.api.identity;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class GetSignInIntentRequest extends AbstractSafeParcelable {
@@ -22,7 +22,7 @@ public class GetSignInIntentRequest extends AbstractSafeParcelable {
     private final List s;
 
     GetSignInIntentRequest(String str, String str2, String str3, String str4, boolean z, int i, List list) {
-        kw1.l(str);
+        x42.l(str);
         this.m = str;
         this.n = str2;
         this.o = str3;
@@ -32,48 +32,48 @@ public class GetSignInIntentRequest extends AbstractSafeParcelable {
         this.s = list;
     }
 
-    public List c0() {
-        return this.s;
-    }
-
-    public String d0() {
-        return this.n;
-    }
-
     public boolean equals(Object obj) {
         if (!(obj instanceof GetSignInIntentRequest)) {
             return false;
         }
         GetSignInIntentRequest getSignInIntentRequest = (GetSignInIntentRequest) obj;
-        return sp1.a(this.m, getSignInIntentRequest.m) && sp1.a(this.p, getSignInIntentRequest.p) && sp1.a(this.n, getSignInIntentRequest.n) && sp1.a(Boolean.valueOf(this.q), Boolean.valueOf(getSignInIntentRequest.q)) && this.r == getSignInIntentRequest.r && sp1.a(this.s, getSignInIntentRequest.s);
-    }
-
-    public String g0() {
-        return this.p;
-    }
-
-    public String h0() {
-        return this.m;
+        return rx1.a(this.m, getSignInIntentRequest.m) && rx1.a(this.p, getSignInIntentRequest.p) && rx1.a(this.n, getSignInIntentRequest.n) && rx1.a(Boolean.valueOf(this.q), Boolean.valueOf(getSignInIntentRequest.q)) && this.r == getSignInIntentRequest.r && rx1.a(this.s, getSignInIntentRequest.s);
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n, this.p, Boolean.valueOf(this.q), Integer.valueOf(this.r), this.s);
+        return rx1.b(this.m, this.n, this.p, Boolean.valueOf(this.q), Integer.valueOf(this.r), this.s);
     }
 
-    public boolean i0() {
+    public List m0() {
+        return this.s;
+    }
+
+    public String n0() {
+        return this.n;
+    }
+
+    public String o0() {
+        return this.p;
+    }
+
+    public String p0() {
+        return this.m;
+    }
+
+    public boolean q0() {
         return this.q;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, h0(), false);
-        z72.t(parcel, 2, d0(), false);
-        z72.t(parcel, 3, this.o, false);
-        z72.t(parcel, 4, g0(), false);
-        z72.c(parcel, 5, i0());
-        z72.l(parcel, 6, this.r);
-        z72.x(parcel, 7, c0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, p0(), false);
+        pi2.t(parcel, 2, n0(), false);
+        pi2.t(parcel, 3, this.o, false);
+        pi2.t(parcel, 4, o0(), false);
+        pi2.c(parcel, 5, q0());
+        pi2.l(parcel, 6, this.r);
+        pi2.x(parcel, 7, m0(), false);
+        pi2.b(parcel, a);
     }
 }

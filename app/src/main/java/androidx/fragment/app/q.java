@@ -2,11 +2,11 @@ package androidx.fragment.app;
 
 import android.view.ViewGroup;
 import androidx.lifecycle.i;
-import defpackage.tq0;
+import defpackage.ru0;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class q {
     private final i a;
@@ -29,7 +29,7 @@ public abstract class q {
     boolean r;
     ArrayList s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class a {
         int a;
         Fragment b;
@@ -134,7 +134,7 @@ public abstract class q {
     void l(int i, Fragment fragment, String str, int i2) {
         String str2 = fragment.d0;
         if (str2 != null) {
-            tq0.f(fragment, str2);
+            ru0.f(fragment, str2);
         }
         Class<?> cls = fragment.getClass();
         int modifiers = cls.getModifiers();

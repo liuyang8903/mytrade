@@ -1,35 +1,10 @@
 package defpackage;
 
-import java.util.Iterator;
-import java.util.NoSuchElementException;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class sd3 implements Iterator {
-    private int m = 0;
-    final /* synthetic */ wd3 n;
-
-    sd3(wd3 wd3Var) {
-        this.n = wd3Var;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        String str;
-        int i = this.m;
-        str = this.n.m;
-        return i < str.length();
-    }
-
-    @Override // java.util.Iterator
-    public final /* bridge */ /* synthetic */ Object next() {
-        String str;
-        int i = this.m;
-        str = this.n.m;
-        if (i >= str.length()) {
-            throw new NoSuchElementException();
-        }
-        this.m = i + 1;
-        return new wd3(String.valueOf(i));
+public class sd3 implements i10 {
+    @Override // defpackage.i10
+    public long a() {
+        return System.currentTimeMillis();
     }
 }

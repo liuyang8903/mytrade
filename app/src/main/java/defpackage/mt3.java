@@ -1,28 +1,49 @@
 package defpackage;
 
-import java.lang.reflect.Field;
-import java.security.PrivilegedExceptionAction;
-import sun.misc.Unsafe;
+import java.util.Iterator;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class mt3 implements PrivilegedExceptionAction {
-    mt3() {
+public final class mt3 implements rt3 {
+    @Override // defpackage.rt3
+    public final rt3 d() {
+        return rt3.f;
     }
 
-    public static final Unsafe a() {
-        for (Field field : Unsafe.class.getDeclaredFields()) {
-            field.setAccessible(true);
-            Object obj = field.get(null);
-            if (Unsafe.class.isInstance(obj)) {
-                return (Unsafe) Unsafe.class.cast(obj);
-            }
+    @Override // defpackage.rt3
+    public final Double e() {
+        return Double.valueOf(0.0d);
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
+        return obj instanceof mt3;
+    }
+
+    @Override // defpackage.rt3
+    public final String f() {
+        return "null";
+    }
+
+    @Override // defpackage.rt3
+    public final Boolean h() {
+        return Boolean.FALSE;
+    }
+
+    public final int hashCode() {
+        return 1;
+    }
+
+    @Override // defpackage.rt3
+    public final Iterator i() {
         return null;
     }
 
-    @Override // java.security.PrivilegedExceptionAction
-    public final /* bridge */ /* synthetic */ Object run() {
-        return a();
+    @Override // defpackage.rt3
+    public final rt3 k(String str, v14 v14Var, List list) {
+        throw new IllegalStateException(String.format("null has no function %s", str));
     }
 }

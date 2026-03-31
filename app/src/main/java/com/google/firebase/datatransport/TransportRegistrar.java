@@ -5,57 +5,57 @@ import androidx.annotation.Keep;
 import com.google.android.datatransport.cct.a;
 import com.google.firebase.components.ComponentRegistrar;
 import com.google.firebase.datatransport.TransportRegistrar;
-import defpackage.as2;
-import defpackage.e61;
-import defpackage.is2;
-import defpackage.j61;
-import defpackage.mc0;
-import defpackage.n30;
-import defpackage.sz1;
-import defpackage.t30;
-import defpackage.xr2;
-import defpackage.z30;
+import defpackage.c92;
+import defpackage.db1;
+import defpackage.ib1;
+import defpackage.ie0;
+import defpackage.l40;
+import defpackage.n43;
+import defpackage.q43;
+import defpackage.r40;
+import defpackage.x40;
+import defpackage.y43;
 import java.util.Arrays;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public class TransportRegistrar implements ComponentRegistrar {
     private static final String LIBRARY_NAME = "fire-transport";
 
-    public static /* synthetic */ as2 a(t30 t30Var) {
-        is2.f((Context) t30Var.a(Context.class));
-        return is2.c().g(a.g);
+    public static /* synthetic */ q43 a(r40 r40Var) {
+        y43.f((Context) r40Var.a(Context.class));
+        return y43.c().g(a.g);
     }
 
-    public static /* synthetic */ as2 b(t30 t30Var) {
-        is2.f((Context) t30Var.a(Context.class));
-        return is2.c().g(a.h);
+    public static /* synthetic */ q43 b(r40 r40Var) {
+        y43.f((Context) r40Var.a(Context.class));
+        return y43.c().g(a.h);
     }
 
-    public static /* synthetic */ as2 c(t30 t30Var) {
-        is2.f((Context) t30Var.a(Context.class));
-        return is2.c().g(a.h);
+    public static /* synthetic */ q43 c(r40 r40Var) {
+        y43.f((Context) r40Var.a(Context.class));
+        return y43.c().g(a.h);
     }
 
     @Override // com.google.firebase.components.ComponentRegistrar
-    public List<n30> getComponents() {
-        return Arrays.asList(n30.e(as2.class).h(LIBRARY_NAME).b(mc0.k(Context.class)).f(new z30() { // from class: fs2
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return TransportRegistrar.c(t30Var);
+    public List<l40> getComponents() {
+        return Arrays.asList(l40.e(q43.class).h(LIBRARY_NAME).b(ie0.k(Context.class)).f(new x40() { // from class: v43
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return TransportRegistrar.c(r40Var);
             }
-        }).d(), n30.c(sz1.a(e61.class, as2.class)).b(mc0.k(Context.class)).f(new z30() { // from class: gs2
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return TransportRegistrar.b(t30Var);
+        }).d(), l40.c(c92.a(db1.class, q43.class)).b(ie0.k(Context.class)).f(new x40() { // from class: w43
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return TransportRegistrar.b(r40Var);
             }
-        }).d(), n30.c(sz1.a(xr2.class, as2.class)).b(mc0.k(Context.class)).f(new z30() { // from class: hs2
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return TransportRegistrar.a(t30Var);
+        }).d(), l40.c(c92.a(n43.class, q43.class)).b(ie0.k(Context.class)).f(new x40() { // from class: x43
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return TransportRegistrar.a(r40Var);
             }
-        }).d(), j61.b(LIBRARY_NAME, "18.2.0"));
+        }).d(), ib1.b(LIBRARY_NAME, "18.2.0"));
     }
 }

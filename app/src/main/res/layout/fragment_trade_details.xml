@@ -13,7 +13,6 @@
     <LinearLayout
         android:orientation="vertical"
         android:id="@+id/central_layout"
-        android:background="@color/background"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content">
         <LinearLayout
@@ -188,7 +187,6 @@
         <LinearLayout
             android:orientation="horizontal"
             android:id="@+id/action_panel"
-            android:background="@color/nav_bar_background"
             android:layout_width="match_parent"
             android:layout_height="52dp">
             <net.metaquotes.common.ui.CardView

@@ -1,20 +1,40 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public abstract class jg0 {
-    private static final boolean a = false;
-    private static final ThreadLocal[] b;
+import android.view.DisplayCutout;
 
-    static {
-        ThreadLocal[] threadLocalArr = new ThreadLocal[4];
-        for (int i = 0; i < 4; i++) {
-            threadLocalArr[i] = new ThreadLocal();
-        }
-        b = threadLocalArr;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public final class jg0 {
+    public static final jg0 a = new jg0();
+
+    private jg0() {
     }
 
-    public static final boolean a() {
-        return a;
+    public final int a(DisplayCutout displayCutout) {
+        int safeInsetBottom;
+        k61.e(displayCutout, "displayCutout");
+        safeInsetBottom = displayCutout.getSafeInsetBottom();
+        return safeInsetBottom;
+    }
+
+    public final int b(DisplayCutout displayCutout) {
+        int safeInsetLeft;
+        k61.e(displayCutout, "displayCutout");
+        safeInsetLeft = displayCutout.getSafeInsetLeft();
+        return safeInsetLeft;
+    }
+
+    public final int c(DisplayCutout displayCutout) {
+        int safeInsetRight;
+        k61.e(displayCutout, "displayCutout");
+        safeInsetRight = displayCutout.getSafeInsetRight();
+        return safeInsetRight;
+    }
+
+    public final int d(DisplayCutout displayCutout) {
+        int safeInsetTop;
+        k61.e(displayCutout, "displayCutout");
+        safeInsetTop = displayCutout.getSafeInsetTop();
+        return safeInsetTop;
     }
 }

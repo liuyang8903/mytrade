@@ -2,24 +2,24 @@ package net.metaquotes.channels;
 
 import android.net.Uri;
 import android.text.TextUtils;
-import defpackage.cq2;
-import defpackage.cw2;
-import defpackage.dw2;
-import defpackage.ii0;
-import defpackage.kt2;
-import defpackage.n31;
-import defpackage.o32;
-import defpackage.o9;
-import defpackage.oo2;
-import defpackage.p9;
-import defpackage.q9;
-import defpackage.s80;
-import defpackage.sa0;
-import defpackage.sw0;
-import defpackage.v00;
-import defpackage.v11;
-import defpackage.xg1;
-import defpackage.xv2;
+import defpackage.ea0;
+import defpackage.f11;
+import defpackage.fd2;
+import defpackage.h81;
+import defpackage.k61;
+import defpackage.l9;
+import defpackage.m9;
+import defpackage.n9;
+import defpackage.n93;
+import defpackage.o23;
+import defpackage.q10;
+import defpackage.qc0;
+import defpackage.s03;
+import defpackage.s63;
+import defpackage.s93;
+import defpackage.t93;
+import defpackage.vk0;
+import defpackage.ym1;
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
@@ -34,39 +34,40 @@ import java.util.Map;
 import java.util.Set;
 import net.metaquotes.channels.d;
 import net.metaquotes.channels.h;
+import okio.Segment;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class f {
     public static final a k = new a(null);
-    private final sw0 a;
-    private final n31 b;
-    private final xv2 c;
-    private final xg1 d;
-    private final dw2 e;
-    private final kt2 f;
-    private final s80 g;
-    private final q9 h;
-    private final cq2 i;
+    private final f11 a;
+    private final h81 b;
+    private final n93 c;
+    private final ym1 d;
+    private final t93 e;
+    private final s63 f;
+    private final ea0 g;
+    private final n9 h;
+    private final o23 i;
     private final Set j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public final String c(InputStreamReader inputStreamReader) {
             StringBuilder sb = new StringBuilder();
-            char[] cArr = new char[1024];
+            char[] cArr = new char[Segment.SHARE_MINIMUM];
             while (true) {
                 int read = inputStreamReader.read(cArr);
                 if (read <= 0) {
                     String sb2 = sb.toString();
-                    v11.d(sb2, "toString(...)");
+                    k61.d(sb2, "toString(...)");
                     return sb2;
                 }
                 sb.append(new String(cArr, 0, read));
@@ -82,32 +83,32 @@ public final class f {
         }
     }
 
-    public f(sw0 sw0Var, n31 n31Var, xv2 xv2Var, xg1 xg1Var, dw2 dw2Var, kt2 kt2Var, s80 s80Var, q9 q9Var, cq2 cq2Var, Set set) {
-        v11.e(sw0Var, "httpApi");
-        v11.e(n31Var, "journal");
-        v11.e(xv2Var, "userApi");
-        v11.e(xg1Var, "mqID");
-        v11.e(dw2Var, "userInfoStorage");
-        v11.e(kt2Var, "uiLocale");
-        v11.e(s80Var, "countryCode");
-        v11.e(q9Var, "authTokenStorage");
-        v11.e(cq2Var, "pushTokenStorage");
-        v11.e(set, "authQueryInterceptors");
-        this.a = sw0Var;
-        this.b = n31Var;
-        this.c = xv2Var;
-        this.d = xg1Var;
-        this.e = dw2Var;
-        this.f = kt2Var;
-        this.g = s80Var;
-        this.h = q9Var;
-        this.i = cq2Var;
+    public f(f11 f11Var, h81 h81Var, n93 n93Var, ym1 ym1Var, t93 t93Var, s63 s63Var, ea0 ea0Var, n9 n9Var, o23 o23Var, Set set) {
+        k61.e(f11Var, "httpApi");
+        k61.e(h81Var, "journal");
+        k61.e(n93Var, "userApi");
+        k61.e(ym1Var, "mqID");
+        k61.e(t93Var, "userInfoStorage");
+        k61.e(s63Var, "uiLocale");
+        k61.e(ea0Var, "countryCode");
+        k61.e(n9Var, "authTokenStorage");
+        k61.e(o23Var, "pushTokenStorage");
+        k61.e(set, "authQueryInterceptors");
+        this.a = f11Var;
+        this.b = h81Var;
+        this.c = n93Var;
+        this.d = ym1Var;
+        this.e = t93Var;
+        this.f = s63Var;
+        this.g = ea0Var;
+        this.h = n9Var;
+        this.i = o23Var;
         this.j = set;
     }
 
     private final String c(String str) {
         String b = CryptUtil.b(CryptUtil.a(str, 1));
-        v11.d(b, "hex(...)");
+        k61.d(b, "hex(...)");
         return b;
     }
 
@@ -116,13 +117,13 @@ public final class f {
         String a2;
         String d = k.d();
         String b = CryptUtil.b(CryptUtil.a(str, 1));
-        if (b == null || b.length() == 0 || (str2 = this.d.get()) == null || str2.length() == 0 || (a2 = p9.a.a(str2, b, d)) == null) {
+        if (b == null || b.length() == 0 || (str2 = this.d.get()) == null || str2.length() == 0 || (a2 = m9.a.a(str2, b, d)) == null) {
             return null;
         }
         Uri.Builder builder = new Uri.Builder();
         builder.appendQueryParameter("mid", str2);
         builder.appendQueryParameter("ggtok", b);
-        builder.appendQueryParameter("tok", ii0.a(str2, this.i.b()));
+        builder.appendQueryParameter("tok", vk0.a(str2, this.i.b()));
         builder.appendQueryParameter("sign", a2);
         builder.appendQueryParameter("rnd", d);
         return builder.build().getEncodedQuery();
@@ -132,7 +133,7 @@ public final class f {
         g gVar = new g();
         Iterator it = this.j.iterator();
         while (it.hasNext()) {
-            ((o9) it.next()).a(gVar);
+            ((l9) it.next()).a(gVar);
         }
         return gVar;
     }
@@ -149,7 +150,7 @@ public final class f {
         sb.append("-");
         sb.append(country);
         String sb2 = sb.toString();
-        v11.d(sb2, "toString(...)");
+        k61.d(sb2, "toString(...)");
         return sb2;
     }
 
@@ -160,14 +161,14 @@ public final class f {
         }
         String d = k.d();
         String c = c(str2);
-        if (c.length() == 0 || (a2 = p9.a.a(str, c)) == null) {
+        if (c.length() == 0 || (a2 = m9.a.a(str, c)) == null) {
             return null;
         }
         Uri.Builder builder = new Uri.Builder();
         builder.appendQueryParameter("mid", this.d.get());
         builder.appendQueryParameter("username", str);
         builder.appendQueryParameter("ggtok", c);
-        builder.appendQueryParameter("tok", ii0.a(this.d.get(), this.i.b()));
+        builder.appendQueryParameter("tok", vk0.a(this.d.get(), this.i.b()));
         builder.appendQueryParameter("sign", a2);
         builder.appendQueryParameter("rnd", d);
         return builder.build().getEncodedQuery();
@@ -180,7 +181,7 @@ public final class f {
         if (str3 != null && str3.length() != 0) {
             builder.appendQueryParameter("mid", str3);
         }
-        String a3 = p9.a.a(str, str2);
+        String a3 = m9.a.a(str, str2);
         if (a3 == null) {
             return null;
         }
@@ -188,7 +189,7 @@ public final class f {
         builder.appendQueryParameter("email", str2);
         builder.appendQueryParameter("sign", a3);
         String b = this.i.b();
-        if (b != null && b.length() != 0 && (a2 = ii0.a(str3, b)) != null && a2.length() != 0) {
+        if (b != null && b.length() != 0 && (a2 = vk0.a(str3, b)) != null && a2.length() != 0) {
             builder.appendQueryParameter("tok", a2);
         }
         return builder.build().getEncodedQuery();
@@ -205,10 +206,10 @@ public final class f {
     }
 
     private final h k(String str) {
-        if (v11.a(str, "[EmailExists]")) {
+        if (k61.a(str, "[EmailExists]")) {
             return new d.b("Email", "Email exists.");
         }
-        cw2 b = this.c.b(str);
+        s93 b = this.c.b(str);
         if (b == null) {
             throw new IOException("Can't parse UserInfo.");
         }
@@ -217,16 +218,16 @@ public final class f {
             throw new IOException("Can't get user token.");
         }
         this.h.b(str2);
-        v11.b(str2);
+        k61.b(str2);
         if (str2.length() > 0) {
             this.e.b(b);
             return TextUtils.isEmpty(this.d.get()) ? h.b.a : h.a.a;
         }
         String c = this.c.c(str, "Email");
         if (TextUtils.isEmpty(c)) {
-            return d.C0127d.a;
+            return d.C0117d.a;
         }
-        v11.b(c);
+        k61.b(c);
         return new d.b("Email", c);
     }
 
@@ -236,29 +237,29 @@ public final class f {
             JSONArray optJSONArray = jSONObject.optJSONArray("UserName");
             if (optJSONArray != null) {
                 String optString = optJSONArray.optString(0);
-                v11.b(optString);
+                k61.b(optString);
                 return new d.b("UserName", optString);
             }
             JSONArray optJSONArray2 = jSONObject.optJSONArray("Email");
             if (optJSONArray2 == null) {
-                return d.C0127d.a;
+                return d.C0117d.a;
             }
             String optString2 = optJSONArray2.optString(0);
-            v11.b(optString2);
+            k61.b(optString2);
             return new d.b("Email", optString2);
         } catch (Exception unused) {
-            return d.C0127d.a;
+            return d.C0117d.a;
         }
     }
 
     private final h m(String str) {
-        cw2 b = this.c.b(str);
+        s93 b = this.c.b(str);
         if (b == null) {
             return new e().a(str);
         }
         this.h.b(b.x);
         String str2 = b.x;
-        v11.d(str2, "token");
+        k61.d(str2, "token");
         if (str2.length() > 0) {
             this.e.b(b);
             return TextUtils.isEmpty(this.d.get()) ? h.b.a : h.a.a;
@@ -268,11 +269,11 @@ public final class f {
             return new d.b("UserName", c);
         }
         String c2 = this.c.c(str, "Email");
-        return (c2 == null || c2.length() == 0) ? d.C0127d.a : new d.b("Email", c2);
+        return (c2 == null || c2.length() == 0) ? d.C0117d.a : new d.b("Email", c2);
     }
 
     public final h a(String str) {
-        v11.e(str, "accessToken");
+        k61.e(str, "accessToken");
         String d = d(str);
         if (d == null) {
             throw new IOException("Can't prepare data for Google auth request.");
@@ -289,7 +290,7 @@ public final class f {
     }
 
     public final h b(String str, String str2, String str3) {
-        v11.e(str3, "cdn");
+        k61.e(str3, "cdn");
         String d = e().d(str, str2, this.d.get());
         if (d == null) {
             throw new IOException("Can't prepare data for authorize request.");
@@ -301,7 +302,7 @@ public final class f {
         try {
             int responseCode = d2.getResponseCode();
             if (responseCode == 500) {
-                return d.C0127d.a;
+                return d.C0117d.a;
             }
             switch (responseCode) {
                 case 401:
@@ -311,28 +312,28 @@ public final class f {
                     return d.c.a;
                 default:
                     if (responseCode != 200) {
-                        return d.C0127d.a;
+                        return d.C0117d.a;
                     }
                     InputStreamReader inputStreamReader = new InputStreamReader(d2.getInputStream(), StandardCharsets.UTF_8);
-                    char[] cArr = new char[1024];
-                    o32 o32Var = new o32();
+                    char[] cArr = new char[Segment.SHARE_MINIMUM];
+                    fd2 fd2Var = new fd2();
                     StringBuilder sb = new StringBuilder();
                     while (true) {
                         int read = inputStreamReader.read(cArr);
-                        o32Var.m = read;
+                        fd2Var.m = read;
                         if (read <= 0) {
                             String a2 = this.c.a(sb.toString());
                             if (!TextUtils.isEmpty(a2)) {
                                 this.g.a(a2);
                             }
-                            cw2 b = this.c.b(sb.toString());
+                            s93 b = this.c.b(sb.toString());
                             if (b == null) {
                                 this.b.a("Chart", "auth protocol error");
-                                return d.C0127d.a;
+                                return d.C0117d.a;
                             }
                             this.e.b(b);
                             if (TextUtils.isEmpty(b.x)) {
-                                return d.C0127d.a;
+                                return d.C0117d.a;
                             }
                             this.h.b(b.x);
                             return !TextUtils.isEmpty(this.d.get()) ? h.a.a : h.b.a;
@@ -348,8 +349,8 @@ public final class f {
     public final h n(String str, String str2) {
         BufferedReader bufferedReader;
         String h;
-        v11.e(str, "login");
-        v11.e(str2, "email");
+        k61.e(str, "login");
+        k61.e(str2, "email");
         String h2 = h(str, str2);
         if (h2 == null) {
             throw new IOException("Can't prepare data for register request");
@@ -365,20 +366,20 @@ public final class f {
             InputStream errorStream = d.getErrorStream();
             if (errorStream != null) {
                 Charset charset = StandardCharsets.UTF_8;
-                v11.d(charset, "UTF_8");
-                bufferedReader = new BufferedReader(new InputStreamReader(errorStream, charset), 8192);
+                k61.d(charset, "UTF_8");
+                bufferedReader = new BufferedReader(new InputStreamReader(errorStream, charset), Segment.SIZE);
             } else {
                 bufferedReader = null;
             }
             if (bufferedReader != null) {
                 try {
-                    h = oo2.h(bufferedReader);
+                    h = s03.h(bufferedReader);
                 } finally {
                 }
             } else {
                 h = null;
             }
-            v00.a(bufferedReader, null);
+            q10.a(bufferedReader, null);
             if (h != null && h.length() != 0) {
                 return l(h);
             }
@@ -390,8 +391,8 @@ public final class f {
     }
 
     public final h o(String str, String str2) {
-        v11.e(str, "login");
-        v11.e(str2, "accessToken");
+        k61.e(str, "login");
+        k61.e(str2, "accessToken");
         String g = g(str, str2);
         if (g == null) {
             throw new IOException("Can't prepare data for register Google request.");

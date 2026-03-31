@@ -3,8 +3,9 @@
     android:textAppearance="@style/TextAppearance.AppCompat.Body2"
     android:textColor="?android:attr/textColorSecondary"
     android:gravity="start|center_vertical"
-    android:paddingLeft="?attr/listPreferredItemPaddingLeft"
-    android:paddingRight="?attr/listPreferredItemPaddingRight"
     android:layout_width="match_parent"
     android:layout_height="?attr/listPreferredItemHeightSmall"
-    android:maxLines="1"/>
+    android:maxLines="1"
+    android:textAlignment="viewStart"
+    android:paddingStart="?attr/listPreferredItemPaddingStart"
+    android:paddingEnd="?attr/listPreferredItemPaddingEnd"/>

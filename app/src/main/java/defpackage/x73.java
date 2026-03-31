@@ -1,62 +1,59 @@
 package defpackage;
 
-import android.os.DeadObjectException;
-import android.os.RemoteException;
-import com.google.android.gms.common.Feature;
-import com.google.android.gms.common.api.Status;
+import android.content.Context;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
+import java.util.Random;
+import java.util.zip.CRC32;
+import net.metaquotes.metatrader4.terminal.TerminalNative;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class x73 extends z63 {
-    private final cn2 b;
-    private final dn2 c;
-    private final fi2 d;
+public class x73 {
+    private String a(String str, long j) {
+        long nextLong;
+        long j2 = j - 1420070400;
+        if (str != null) {
+            CRC32 crc32 = new CRC32();
+            crc32.update(33);
+            crc32.update(str.getBytes());
+            nextLong = crc32.getValue();
+        } else {
+            nextLong = new Random(System.currentTimeMillis()).nextLong();
+        }
+        return Long.toString(j2 | ((nextLong & 33554431) << 32) | 4755801206503243776L);
+    }
 
-    public x73(int i, cn2 cn2Var, dn2 dn2Var, fi2 fi2Var) {
-        super(i);
-        this.c = dn2Var;
-        this.b = cn2Var;
-        this.d = fi2Var;
-        if (i == 2 && cn2Var.c()) {
-            throw new IllegalArgumentException("Best-effort write calls cannot pass methods that should auto-resolve missing features.");
+    public static synchronized String c(Context context) {
+        synchronized (x73.class) {
+            String str = null;
+            if (context == null) {
+                return null;
+            }
+            try {
+                String androidID = TerminalNative.getAndroidID();
+                if (androidID == null) {
+                    return null;
+                }
+                try {
+                    MessageDigest messageDigest = MessageDigest.getInstance("MD5");
+                    messageDigest.update(androidID.getBytes());
+                    byte[] digest = messageDigest.digest();
+                    StringBuilder sb = new StringBuilder();
+                    for (byte b : digest) {
+                        sb.append(Integer.toHexString(b & 255));
+                    }
+                    str = sb.toString();
+                } catch (NoSuchAlgorithmException unused) {
+                }
+                return str;
+            } catch (Throwable th) {
+                throw th;
+            }
         }
     }
 
-    @Override // defpackage.d83
-    public final void a(Status status) {
-        this.c.d(this.d.a(status));
-    }
-
-    @Override // defpackage.d83
-    public final void b(Exception exc) {
-        this.c.d(exc);
-    }
-
-    @Override // defpackage.d83
-    public final void c(n63 n63Var) {
-        try {
-            this.b.b(n63Var.v(), this.c);
-        } catch (DeadObjectException e) {
-            throw e;
-        } catch (RemoteException e2) {
-            a(d83.e(e2));
-        } catch (RuntimeException e3) {
-            this.c.d(e3);
-        }
-    }
-
-    @Override // defpackage.d83
-    public final void d(a63 a63Var, boolean z) {
-        a63Var.d(this.c, z);
-    }
-
-    @Override // defpackage.z63
-    public final boolean f(n63 n63Var) {
-        return this.b.c();
-    }
-
-    @Override // defpackage.z63
-    public final Feature[] g(n63 n63Var) {
-        return this.b.e();
+    public String b(Context context) {
+        return a(c(context), System.currentTimeMillis() / 1000);
     }
 }

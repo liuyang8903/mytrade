@@ -9,17 +9,16 @@ import android.util.AttributeSet;
 import android.view.View;
 import androidx.appcompat.widget.SwitchCompat;
 import defpackage.a7;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.lf0;
-import defpackage.xf0;
-import defpackage.z10;
+import defpackage.ai0;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.z20;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MaterialSwitch extends SwitchCompat {
-    private static final int w0 = b22.u;
-    private static final int[] x0 = {c02.x0};
+    private static final int w0 = lb2.s;
+    private static final int[] x0 = {m92.y0};
     private Drawable j0;
     private Drawable k0;
     private int l0;
@@ -35,23 +34,23 @@ public class MaterialSwitch extends SwitchCompat {
     private int[] v0;
 
     public MaterialSwitch(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.T);
+        this(context, attributeSet, m92.S);
     }
 
     private void r() {
-        this.j0 = xf0.c(this.j0, this.o0, getThumbTintMode());
-        this.k0 = xf0.c(this.k0, this.p0, this.q0);
+        this.j0 = ai0.c(this.j0, this.o0, getThumbTintMode());
+        this.k0 = ai0.c(this.k0, this.p0, this.q0);
         u();
         Drawable drawable = this.j0;
         Drawable drawable2 = this.k0;
         int i = this.l0;
-        super.setThumbDrawable(xf0.b(drawable, drawable2, i, i));
+        super.setThumbDrawable(ai0.b(drawable, drawable2, i, i));
         refreshDrawableState();
     }
 
     private void s() {
-        this.m0 = xf0.c(this.m0, this.r0, getTrackTintMode());
-        this.n0 = xf0.c(this.n0, this.s0, this.t0);
+        this.m0 = ai0.c(this.m0, this.r0, getTrackTintMode());
+        this.n0 = ai0.c(this.n0, this.s0, this.t0);
         u();
         Drawable drawable = this.m0;
         if (drawable != null && this.n0 != null) {
@@ -69,7 +68,7 @@ public class MaterialSwitch extends SwitchCompat {
         if (drawable == null || colorStateList == null) {
             return;
         }
-        lf0.n(drawable, z10.c(colorStateList.getColorForState(iArr, 0), colorStateList.getColorForState(iArr2, 0), f));
+        drawable.setTint(z20.c(colorStateList.getColorForState(iArr, 0), colorStateList.getColorForState(iArr2, 0), f));
     }
 
     private void u() {
@@ -155,8 +154,8 @@ public class MaterialSwitch extends SwitchCompat {
         if (this.k0 != null) {
             View.mergeDrawableStates(onCreateDrawableState, x0);
         }
-        this.u0 = xf0.j(onCreateDrawableState);
-        this.v0 = xf0.f(onCreateDrawableState);
+        this.u0 = ai0.j(onCreateDrawableState);
+        this.v0 = ai0.f(onCreateDrawableState);
         return onCreateDrawableState;
     }
 
@@ -250,7 +249,7 @@ public class MaterialSwitch extends SwitchCompat {
         /*
             r7 = this;
             int r4 = com.google.android.material.materialswitch.MaterialSwitch.w0
-            android.content.Context r8 = defpackage.qd1.c(r8, r9, r10, r4)
+            android.content.Context r8 = defpackage.ej1.d(r8, r9, r10, r4)
             r7.<init>(r8, r9, r10)
             r8 = -1
             r7.l0 = r8
@@ -266,35 +265,35 @@ public class MaterialSwitch extends SwitchCompat {
             android.content.res.ColorStateList r2 = super.getTrackTintList()
             r7.r0 = r2
             super.setTrackTintList(r1)
-            int[] r2 = defpackage.j22.o6
+            int[] r2 = defpackage.tb2.o6
             r6 = 0
             int[] r5 = new int[r6]
             r1 = r9
             r3 = r10
-            androidx.appcompat.widget.e0 r9 = defpackage.xo2.j(r0, r1, r2, r3, r4, r5)
-            int r10 = defpackage.j22.p6
+            androidx.appcompat.widget.e0 r9 = defpackage.z03.j(r0, r1, r2, r3, r4, r5)
+            int r10 = defpackage.tb2.p6
             android.graphics.drawable.Drawable r10 = r9.g(r10)
             r7.k0 = r10
-            int r10 = defpackage.j22.q6
+            int r10 = defpackage.tb2.q6
             int r10 = r9.f(r10, r8)
             r7.l0 = r10
-            int r10 = defpackage.j22.r6
+            int r10 = defpackage.tb2.r6
             android.content.res.ColorStateList r10 = r9.c(r10)
             r7.p0 = r10
-            int r10 = defpackage.j22.s6
+            int r10 = defpackage.tb2.s6
             int r10 = r9.k(r10, r8)
             android.graphics.PorterDuff$Mode r0 = android.graphics.PorterDuff.Mode.SRC_IN
-            android.graphics.PorterDuff$Mode r10 = defpackage.az2.p(r10, r0)
+            android.graphics.PorterDuff$Mode r10 = defpackage.vc3.n(r10, r0)
             r7.q0 = r10
-            int r10 = defpackage.j22.t6
+            int r10 = defpackage.tb2.t6
             android.graphics.drawable.Drawable r10 = r9.g(r10)
             r7.n0 = r10
-            int r10 = defpackage.j22.u6
+            int r10 = defpackage.tb2.u6
             android.content.res.ColorStateList r10 = r9.c(r10)
             r7.s0 = r10
-            int r10 = defpackage.j22.v6
+            int r10 = defpackage.tb2.v6
             int r8 = r9.k(r10, r8)
-            android.graphics.PorterDuff$Mode r8 = defpackage.az2.p(r8, r0)
+            android.graphics.PorterDuff$Mode r8 = defpackage.vc3.n(r8, r0)
             r7.t0 = r8
             r9.x()
             r7.setEnforceSwitchWidth(r6)

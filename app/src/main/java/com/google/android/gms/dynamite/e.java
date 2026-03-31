@@ -3,26 +3,26 @@ package com.google.android.gms.dynamite;
 import android.content.Context;
 import com.google.android.gms.dynamite.DynamiteModule;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class e implements DynamiteModule.b {
     e() {
     }
 
     @Override // com.google.android.gms.dynamite.DynamiteModule.b
-    public final DynamiteModule.b.C0071b a(Context context, String str, DynamiteModule.b.a aVar) {
-        DynamiteModule.b.C0071b c0071b = new DynamiteModule.b.C0071b();
+    public final DynamiteModule.b.C0065b a(Context context, String str, DynamiteModule.b.a aVar) {
+        DynamiteModule.b.C0065b c0065b = new DynamiteModule.b.C0065b();
         int b = aVar.b(context, str);
-        c0071b.a = b;
+        c0065b.a = b;
         if (b != 0) {
-            c0071b.c = -1;
-            return c0071b;
+            c0065b.c = -1;
+            return c0065b;
         }
         int a = aVar.a(context, str, true);
-        c0071b.b = a;
+        c0065b.b = a;
         if (a != 0) {
-            c0071b.c = 1;
+            c0065b.c = 1;
         }
-        return c0071b;
+        return c0065b;
     }
 }

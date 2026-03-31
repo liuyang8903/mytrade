@@ -1,80 +1,75 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.Intent;
-import android.os.Bundle;
-import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
-import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
-import com.google.android.gms.auth.api.signin.internal.SignInConfiguration;
-import com.google.android.gms.auth.api.signin.internal.SignInHubActivity;
-import com.google.android.gms.common.api.Status;
-import java.util.Iterator;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ha3 {
-    private static final f91 a = new f91("GoogleSignInCommon", new String[0]);
+public final class ha3 implements Comparable, Serializable {
+    public static final a o = new a(null);
+    private static final ha3 p = new ha3(0, 0);
+    private final long m;
+    private final long n;
 
-    public static Intent a(Context context, GoogleSignInOptions googleSignInOptions) {
-        a.a("getSignInIntent()", new Object[0]);
-        SignInConfiguration signInConfiguration = new SignInConfiguration(context.getPackageName(), googleSignInOptions);
-        Intent intent = new Intent("com.google.android.gms.auth.GOOGLE_SIGN_IN");
-        intent.setPackage(context.getPackageName());
-        intent.setClass(context, SignInHubActivity.class);
-        Bundle bundle = new Bundle();
-        bundle.putParcelable("config", signInConfiguration);
-        intent.putExtra("config", bundle);
-        return intent;
-    }
-
-    public static Intent b(Context context, GoogleSignInOptions googleSignInOptions) {
-        a.a("getFallbackSignInIntent()", new Object[0]);
-        Intent a2 = a(context, googleSignInOptions);
-        a2.setAction("com.google.android.gms.auth.APPAUTH_SIGN_IN");
-        return a2;
-    }
-
-    public static Intent c(Context context, GoogleSignInOptions googleSignInOptions) {
-        a.a("getNoImplementationSignInIntent()", new Object[0]);
-        Intent a2 = a(context, googleSignInOptions);
-        a2.setAction("com.google.android.gms.auth.NO_IMPL");
-        return a2;
-    }
-
-    public static pt1 d(ut0 ut0Var, Context context, boolean z) {
-        a.a("Signing out", new Object[0]);
-        g(context);
-        return z ? rt1.b(Status.r, ut0Var) : ut0Var.a(new ca3(ut0Var));
-    }
-
-    public static pt1 e(ut0 ut0Var, Context context, boolean z) {
-        a.a("Revoking access", new Object[0]);
-        String e = ki2.b(context).e();
-        g(context);
-        return z ? c93.a(e) : ut0Var.a(new fa3(ut0Var));
-    }
-
-    public static gu0 f(Intent intent) {
-        if (intent == null) {
-            return new gu0(null, Status.t);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
         }
-        Status status = (Status) intent.getParcelableExtra("googleSignInStatus");
-        GoogleSignInAccount googleSignInAccount = (GoogleSignInAccount) intent.getParcelableExtra("googleSignInAccount");
-        if (googleSignInAccount != null) {
-            return new gu0(googleSignInAccount, Status.r);
+
+        private a() {
         }
-        if (status == null) {
-            status = Status.t;
-        }
-        return new gu0(null, status);
     }
 
-    private static void g(Context context) {
-        ia3.a(context).b();
-        Iterator it = ut0.b().iterator();
-        while (it.hasNext()) {
-            ((ut0) it.next()).e();
+    private ha3(long j, long j2) {
+        this.m = j;
+        this.n = j2;
+    }
+
+    @Override // java.lang.Comparable
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
+    public int compareTo(ha3 ha3Var) {
+        int compare;
+        int compare2;
+        k61.e(ha3Var, "other");
+        long j = this.m;
+        if (j != ha3Var.m) {
+            compare2 = Long.compare(x63.d(j) ^ Long.MIN_VALUE, x63.d(ha3Var.m) ^ Long.MIN_VALUE);
+            return compare2;
         }
-        vt0.a();
+        compare = Long.compare(x63.d(this.n) ^ Long.MIN_VALUE, x63.d(ha3Var.n) ^ Long.MIN_VALUE);
+        return compare;
+    }
+
+    public final String e() {
+        byte[] bArr = new byte[36];
+        ia3.a(this.m, bArr, 0, 0, 4);
+        bArr[8] = 45;
+        ia3.a(this.m, bArr, 9, 4, 6);
+        bArr[13] = 45;
+        ia3.a(this.m, bArr, 14, 6, 8);
+        bArr[18] = 45;
+        ia3.a(this.n, bArr, 19, 0, 2);
+        bArr[23] = 45;
+        ia3.a(this.n, bArr, 24, 2, 8);
+        return vu2.u(bArr);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof ha3)) {
+            return false;
+        }
+        ha3 ha3Var = (ha3) obj;
+        return this.m == ha3Var.m && this.n == ha3Var.n;
+    }
+
+    public int hashCode() {
+        return ar0.a(this.m ^ this.n);
+    }
+
+    public String toString() {
+        return e();
     }
 }

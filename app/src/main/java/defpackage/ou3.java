@@ -1,31 +1,45 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Iterator;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ou3 implements nu3 {
-    public static final qo3 a;
-    public static final qo3 b;
-    public static final qo3 c;
+final class ou3 extends du3 {
+    final transient Object o;
 
-    static {
-        go3 a2 = new go3(yn3.a("com.google.android.gms.measurement")).b().a();
-        a = a2.f("measurement.collection.event_safelist", true);
-        b = a2.f("measurement.service.store_null_safelist", true);
-        c = a2.f("measurement.service.store_safelist", true);
+    ou3(Object obj) {
+        obj.getClass();
+        this.o = obj;
     }
 
-    @Override // defpackage.nu3
-    public final boolean a() {
-        return true;
+    @Override // defpackage.ut3
+    final int a(Object[] objArr, int i) {
+        objArr[0] = this.o;
+        return 1;
     }
 
-    @Override // defpackage.nu3
-    public final boolean b() {
-        return ((Boolean) b.b()).booleanValue();
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final boolean contains(Object obj) {
+        return this.o.equals(obj);
     }
 
-    @Override // defpackage.nu3
-    public final boolean c() {
-        return ((Boolean) c.b()).booleanValue();
+    @Override // defpackage.du3, java.util.Collection, java.util.Set
+    public final int hashCode() {
+        return this.o.hashCode();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public final /* synthetic */ Iterator iterator() {
+        return new eu3(this.o);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final int size() {
+        return 1;
+    }
+
+    @Override // java.util.AbstractCollection
+    public final String toString() {
+        return "[" + this.o.toString() + "]";
     }
 }

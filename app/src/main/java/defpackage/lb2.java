@@ -1,9 +1,54 @@
 package defpackage;
 
-import net.metaquotes.metatrader4.ui.journal.SendDescriptionFragment;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-public interface lb2 {
-    void c(SendDescriptionFragment sendDescriptionFragment);
+public abstract class lb2 {
+    public static final int A = 2132018328;
+    public static final int B = 2132018374;
+    public static final int C = 2132018375;
+    public static final int D = 2132018383;
+    public static final int E = 2132018395;
+    public static final int F = 2132018401;
+    public static final int G = 2132018397;
+    public static final int H = 2132018402;
+    public static final int I = 2132018407;
+    public static final int J = 2132018408;
+    public static final int K = 2132018409;
+    public static final int L = 2132018411;
+    public static final int M = 2132018414;
+    public static final int N = 2132018415;
+    public static final int O = 2132018416;
+    public static final int P = 2132018440;
+    public static final int Q = 2132018441;
+    public static final int R = 2132018451;
+    public static final int S = 2132018452;
+    public static final int T = 2132018453;
+    public static final int U = 2132018475;
+    public static final int V = 2132018483;
+    public static final int W = 2132018487;
+    public static final int a = 2132017533;
+    public static final int b = 2132017551;
+    public static final int c = 2132017641;
+    public static final int d = 2132017743;
+    public static final int e = 2132017753;
+    public static final int f = 2132017820;
+    public static final int g = 2132017868;
+    public static final int h = 2132018151;
+    public static final int i = 2132018152;
+    public static final int j = 2132018153;
+    public static final int k = 2132018154;
+    public static final int l = 2132018155;
+    public static final int m = 2132018156;
+    public static final int n = 2132018157;
+    public static final int o = 2132018159;
+    public static final int p = 2132018160;
+    public static final int q = 2132018161;
+    public static final int r = 2132018178;
+    public static final int s = 2132018226;
+    public static final int t = 2132018229;
+    public static final int u = 2132018262;
+    public static final int v = 2132018273;
+    public static final int w = 2132018275;
+    public static final int x = 2132018303;
+    public static final int y = 2132018323;
+    public static final int z = 2132018325;
 }

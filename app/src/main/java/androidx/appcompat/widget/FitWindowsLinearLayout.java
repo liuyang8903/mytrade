@@ -4,12 +4,12 @@ import android.content.Context;
 import android.graphics.Rect;
 import android.util.AttributeSet;
 import android.widget.LinearLayout;
-import defpackage.jn0;
+import defpackage.uq0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class FitWindowsLinearLayout extends LinearLayout {
-    private jn0 m;
+    private uq0 m;
 
     public FitWindowsLinearLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
@@ -17,14 +17,14 @@ public class FitWindowsLinearLayout extends LinearLayout {
 
     @Override // android.view.View
     protected boolean fitSystemWindows(Rect rect) {
-        jn0 jn0Var = this.m;
-        if (jn0Var != null) {
-            jn0Var.a(rect);
+        uq0 uq0Var = this.m;
+        if (uq0Var != null) {
+            uq0Var.a(rect);
         }
         return super.fitSystemWindows(rect);
     }
 
-    public void setOnFitSystemWindowsListener(jn0 jn0Var) {
-        this.m = jn0Var;
+    public void setOnFitSystemWindowsListener(uq0 uq0Var) {
+        this.m = uq0Var;
     }
 }

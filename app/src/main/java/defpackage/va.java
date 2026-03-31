@@ -1,36 +1,29 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class va extends xt1 {
-    private final long a;
-    private final zr2 b;
-    private final kj0 c;
+final class va extends gb1 {
+    private final String a;
+    private final String b;
 
-    va(long j, zr2 zr2Var, kj0 kj0Var) {
-        this.a = j;
-        if (zr2Var == null) {
-            throw new NullPointerException("Null transportContext");
+    va(String str, String str2) {
+        if (str == null) {
+            throw new NullPointerException("Null libraryName");
         }
-        this.b = zr2Var;
-        if (kj0Var == null) {
-            throw new NullPointerException("Null event");
+        this.a = str;
+        if (str2 == null) {
+            throw new NullPointerException("Null version");
         }
-        this.c = kj0Var;
+        this.b = str2;
     }
 
-    @Override // defpackage.xt1
-    public kj0 b() {
-        return this.c;
-    }
-
-    @Override // defpackage.xt1
-    public long c() {
+    @Override // defpackage.gb1
+    public String b() {
         return this.a;
     }
 
-    @Override // defpackage.xt1
-    public zr2 d() {
+    @Override // defpackage.gb1
+    public String c() {
         return this.b;
     }
 
@@ -38,9 +31,9 @@ final class va extends xt1 {
         if (obj == this) {
             return true;
         }
-        if (obj instanceof xt1) {
-            xt1 xt1Var = (xt1) obj;
-            if (this.a == xt1Var.c() && this.b.equals(xt1Var.d()) && this.c.equals(xt1Var.b())) {
+        if (obj instanceof gb1) {
+            gb1 gb1Var = (gb1) obj;
+            if (this.a.equals(gb1Var.b()) && this.b.equals(gb1Var.c())) {
                 return true;
             }
         }
@@ -48,11 +41,10 @@ final class va extends xt1 {
     }
 
     public int hashCode() {
-        long j = this.a;
-        return this.c.hashCode() ^ ((((((int) (j ^ (j >>> 32))) ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003);
+        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
     }
 
     public String toString() {
-        return "PersistedEvent{id=" + this.a + ", transportContext=" + this.b + ", event=" + this.c + "}";
+        return "LibraryVersion{libraryName=" + this.a + ", version=" + this.b + "}";
     }
 }

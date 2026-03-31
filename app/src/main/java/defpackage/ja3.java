@@ -1,24 +1,26 @@
 package defpackage;
 
-import android.os.Parcel;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ja3 extends d93 implements ka3 {
-    public ja3() {
-        super("com.google.android.gms.auth.api.signin.internal.IRevocationService");
-    }
-
-    @Override // defpackage.d93
-    protected final boolean e(int i, Parcel parcel, Parcel parcel2, int i2) {
-        if (i == 1) {
-            k();
-        } else {
-            if (i != 2) {
-                return false;
-            }
-            v();
+abstract class ja3 extends ia3 {
+    public static final void b(long j, byte[] bArr, int i, int i2, int i3) {
+        k61.e(bArr, "dst");
+        int i4 = 7 - i2;
+        int i5 = 8 - i3;
+        if (i5 > i4) {
+            return;
         }
-        return true;
+        while (true) {
+            int i6 = a01.a()[(int) ((j >> (i4 << 3)) & 255)];
+            int i7 = i + 1;
+            bArr[i] = (byte) (i6 >> 8);
+            i += 2;
+            bArr[i7] = (byte) i6;
+            if (i4 == i5) {
+                return;
+            } else {
+                i4--;
+            }
+        }
     }
 }

@@ -6,13 +6,13 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CheckBox;
 import android.widget.CompoundButton;
-import defpackage.dc;
-import defpackage.of1;
+import defpackage.ic;
+import defpackage.ml1;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class RiskWarningDisclaimerDialog extends dc implements CompoundButton.OnCheckedChangeListener, View.OnClickListener {
+public class RiskWarningDisclaimerDialog extends ic implements CompoundButton.OnCheckedChangeListener, View.OnClickListener {
     private View N0;
 
     protected void P2() {
@@ -24,13 +24,13 @@ public class RiskWarningDisclaimerDialog extends dc implements CompoundButton.On
         return layoutInflater.inflate(R.layout.fragment_disclaimer, viewGroup, false);
     }
 
-    @Override // defpackage.dc, androidx.fragment.app.f, androidx.fragment.app.Fragment
+    @Override // defpackage.ic, androidx.fragment.app.f, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         N2(R.string.risk_warning);
     }
 
-    @Override // defpackage.dc, androidx.fragment.app.Fragment
+    @Override // defpackage.ic, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         View findViewById = view.findViewById(R.id.accept_check);
@@ -52,7 +52,7 @@ public class RiskWarningDisclaimerDialog extends dc implements CompoundButton.On
         }
         View findViewById4 = view.findViewById(R.id.title);
         if (findViewById4 != null) {
-            findViewById4.setVisibility(of1.j() ? 0 : 8);
+            findViewById4.setVisibility(ml1.j() ? 0 : 8);
         }
     }
 

@@ -1,172 +1,234 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class s9 implements v40 {
-    public static final v40 a = new s9();
+import android.os.SystemClock;
+import defpackage.p71;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicLong;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a implements xo1 {
-        static final a a = new a();
-        private static final yl0 b = yl0.d("sdkVersion");
-        private static final yl0 c = yl0.d("model");
-        private static final yl0 d = yl0.d("hardware");
-        private static final yl0 e = yl0.d("device");
-        private static final yl0 f = yl0.d("product");
-        private static final yl0 g = yl0.d("osBuild");
-        private static final yl0 h = yl0.d("manufacturer");
-        private static final yl0 i = yl0.d("fingerprint");
-        private static final yl0 j = yl0.d("locale");
-        private static final yl0 k = yl0.d("country");
-        private static final yl0 l = yl0.d("mccMnc");
-        private static final yl0 m = yl0.d("applicationBuild");
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public final class s9 {
+    public static final a l = new a(null);
+    private final b a;
+    private hw2 b;
+    private w90 c;
+    private lv0 d;
+    private final Object e;
+    private final long f;
+    private final AtomicInteger g;
+    private AtomicLong h;
+    private fw2 i;
+    private boolean j;
+    private p71 k;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
 
         private a() {
         }
+    }
 
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(v4 v4Var, yo1 yo1Var) {
-            yo1Var.a(b, v4Var.m());
-            yo1Var.a(c, v4Var.j());
-            yo1Var.a(d, v4Var.f());
-            yo1Var.a(e, v4Var.d());
-            yo1Var.a(f, v4Var.l());
-            yo1Var.a(g, v4Var.k());
-            yo1Var.a(h, v4Var.h());
-            yo1Var.a(i, v4Var.e());
-            yo1Var.a(j, v4Var.g());
-            yo1Var.a(k, v4Var.c());
-            yo1Var.a(l, v4Var.i());
-            yo1Var.a(m, v4Var.b());
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface b {
+        long a();
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class c extends nw2 implements bw0 {
+        int n;
+
+        c(s80 s80Var) {
+            super(2, s80Var);
+        }
+
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            return s9.this.new c(s80Var);
+        }
+
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            Object e = l61.e();
+            int i = this.n;
+            if (i == 0) {
+                bf2.b(obj);
+                long j = s9.this.f;
+                this.n = 1;
+                if (zd0.b(j, this) == e) {
+                    return e;
+                }
+            } else {
+                if (i != 1) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                bf2.b(obj);
+            }
+            s9.this.e();
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(w90 w90Var, s80 s80Var) {
+            return ((c) create(w90Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class b implements xo1 {
-        static final b a = new b();
-        private static final yl0 b = yl0.d("logRequest");
+    public s9(long j, TimeUnit timeUnit, b bVar) {
+        k61.e(timeUnit, "timeUnit");
+        k61.e(bVar, "watch");
+        this.a = bVar;
+        this.e = new Object();
+        this.f = timeUnit.toMillis(j);
+        this.g = new AtomicInteger(0);
+        this.h = new AtomicLong(bVar.a());
+    }
 
-        private b() {
-        }
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final long b() {
+        return SystemClock.uptimeMillis();
+    }
 
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(sc scVar, yo1 yo1Var) {
-            yo1Var.a(b, scVar.c());
+    /* JADX INFO: Access modifiers changed from: private */
+    public final void e() {
+        synchronized (this.e) {
+            try {
+                if (this.a.a() - this.h.get() < this.f) {
+                    return;
+                }
+                if (this.g.get() != 0) {
+                    return;
+                }
+                lv0 lv0Var = this.d;
+                if (lv0Var == null) {
+                    throw new IllegalStateException("onAutoCloseCallback is null but it should  have been set before use. Please file a bug against Room at: https://issuetracker.google.com/issues/new?component=413107&template=1096568");
+                }
+                lv0Var.invoke();
+                fw2 fw2Var = this.i;
+                if (fw2Var != null && fw2Var.isOpen()) {
+                    fw2Var.close();
+                }
+                this.i = null;
+                b83 b83Var = b83.a;
+            } catch (Throwable th) {
+                throw th;
+            }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class c implements xo1 {
-        static final c a = new c();
-        private static final yl0 b = yl0.d("clientType");
-        private static final yl0 c = yl0.d("androidClientInfo");
-
-        private c() {
-        }
-
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(k00 k00Var, yo1 yo1Var) {
-            yo1Var.a(b, k00Var.c());
-            yo1Var.a(c, k00Var.b());
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class d implements xo1 {
-        static final d a = new d();
-        private static final yl0 b = yl0.d("eventTimeMs");
-        private static final yl0 c = yl0.d("eventCode");
-        private static final yl0 d = yl0.d("eventUptimeMs");
-        private static final yl0 e = yl0.d("sourceExtension");
-        private static final yl0 f = yl0.d("sourceExtensionJsonProto3");
-        private static final yl0 g = yl0.d("timezoneOffsetSeconds");
-        private static final yl0 h = yl0.d("networkConnectionInfo");
-
-        private d() {
-        }
-
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(u81 u81Var, yo1 yo1Var) {
-            yo1Var.e(b, u81Var.c());
-            yo1Var.a(c, u81Var.b());
-            yo1Var.e(d, u81Var.d());
-            yo1Var.a(e, u81Var.f());
-            yo1Var.a(f, u81Var.g());
-            yo1Var.e(g, u81Var.h());
-            yo1Var.a(h, u81Var.e());
+    public final void f() {
+        synchronized (this.e) {
+            try {
+                this.j = true;
+                p71 p71Var = this.k;
+                if (p71Var != null) {
+                    p71.a.a(p71Var, null, 1, null);
+                }
+                this.k = null;
+                fw2 fw2Var = this.i;
+                if (fw2Var != null) {
+                    fw2Var.close();
+                }
+                this.i = null;
+                b83 b83Var = b83.a;
+            } catch (Throwable th) {
+                throw th;
+            }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class e implements xo1 {
-        static final e a = new e();
-        private static final yl0 b = yl0.d("requestTimeMs");
-        private static final yl0 c = yl0.d("requestUptimeMs");
-        private static final yl0 d = yl0.d("clientInfo");
-        private static final yl0 e = yl0.d("logSource");
-        private static final yl0 f = yl0.d("logSourceName");
-        private static final yl0 g = yl0.d("logEvent");
-        private static final yl0 h = yl0.d("qosTier");
-
-        private e() {
+    public final void g() {
+        w90 w90Var;
+        p71 b2;
+        int decrementAndGet = this.g.decrementAndGet();
+        if (decrementAndGet < 0) {
+            throw new IllegalStateException("Unbalanced reference count.");
         }
-
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(a91 a91Var, yo1 yo1Var) {
-            yo1Var.e(b, a91Var.g());
-            yo1Var.e(c, a91Var.h());
-            yo1Var.a(d, a91Var.b());
-            yo1Var.a(e, a91Var.d());
-            yo1Var.a(f, a91Var.e());
-            yo1Var.a(g, a91Var.c());
-            yo1Var.a(h, a91Var.f());
+        this.h.set(this.a.a());
+        if (decrementAndGet == 0) {
+            w90 w90Var2 = this.c;
+            if (w90Var2 == null) {
+                k61.r("coroutineScope");
+                w90Var = null;
+            } else {
+                w90Var = w90Var2;
+            }
+            b2 = ci.b(w90Var, null, null, new c(null), 3, null);
+            this.k = b2;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class f implements xo1 {
-        static final f a = new f();
-        private static final yl0 b = yl0.d("networkType");
-        private static final yl0 c = yl0.d("mobileSubtype");
-
-        private f() {
-        }
-
-        @Override // defpackage.xo1
-        /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public void a(sm1 sm1Var, yo1 yo1Var) {
-            yo1Var.a(b, sm1Var.c());
-            yo1Var.a(c, sm1Var.b());
+    public final Object h(nv0 nv0Var) {
+        k61.e(nv0Var, "block");
+        try {
+            return nv0Var.invoke(j());
+        } finally {
+            g();
         }
     }
 
-    private s9() {
+    public final fw2 i() {
+        return this.i;
     }
 
-    @Override // defpackage.v40
-    public void a(fi0 fi0Var) {
-        b bVar = b.a;
-        fi0Var.a(sc.class, bVar);
-        fi0Var.a(ia.class, bVar);
-        e eVar = e.a;
-        fi0Var.a(a91.class, eVar);
-        fi0Var.a(sa.class, eVar);
-        c cVar = c.a;
-        fi0Var.a(k00.class, cVar);
-        fi0Var.a(ja.class, cVar);
-        a aVar = a.a;
-        fi0Var.a(v4.class, aVar);
-        fi0Var.a(fa.class, aVar);
-        d dVar = d.a;
-        fi0Var.a(u81.class, dVar);
-        fi0Var.a(ra.class, dVar);
-        f fVar = f.a;
-        fi0Var.a(sm1.class, fVar);
-        fi0Var.a(ua.class, fVar);
+    public final fw2 j() {
+        p71 p71Var = this.k;
+        hw2 hw2Var = null;
+        if (p71Var != null) {
+            p71.a.a(p71Var, null, 1, null);
+        }
+        this.k = null;
+        this.g.incrementAndGet();
+        if (this.j) {
+            throw new IllegalStateException("Attempting to open already closed database.");
+        }
+        synchronized (this.e) {
+            fw2 fw2Var = this.i;
+            if (fw2Var != null && fw2Var.isOpen()) {
+                return fw2Var;
+            }
+            hw2 hw2Var2 = this.b;
+            if (hw2Var2 == null) {
+                k61.r("delegateOpenHelper");
+            } else {
+                hw2Var = hw2Var2;
+            }
+            fw2 O = hw2Var.O();
+            this.i = O;
+            return O;
+        }
+    }
+
+    public final void k(w90 w90Var) {
+        k61.e(w90Var, "coroutineScope");
+        this.c = w90Var;
+    }
+
+    public final void l(hw2 hw2Var) {
+        k61.e(hw2Var, "delegateOpenHelper");
+        if (hw2Var instanceof x9) {
+            throw new IllegalArgumentException("Failed requirement.");
+        }
+        this.b = hw2Var;
+    }
+
+    public final void m(lv0 lv0Var) {
+        k61.e(lv0Var, "onAutoClose");
+        this.d = lv0Var;
+    }
+
+    public /* synthetic */ s9(long j, TimeUnit timeUnit, b bVar, int i, qc0 qc0Var) {
+        this(j, timeUnit, (i & 4) != 0 ? new b() { // from class: r9
+            @Override // s9.b
+            public final long a() {
+                long b2;
+                b2 = s9.b();
+                return b2;
+            }
+        } : bVar);
     }
 }

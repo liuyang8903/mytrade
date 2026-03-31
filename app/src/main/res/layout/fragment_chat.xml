@@ -76,7 +76,7 @@
                     <include layout="@layout/fast_scroll"/>
                 </FrameLayout>
                 <View
-                    android:background="@color/color_list_divider"
+                    android:background="?attr/channelsColorBorder"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
                 <Button
@@ -106,7 +106,7 @@
                 <LinearLayout
                     android:orientation="horizontal"
                     android:id="@+id/bottom_bar"
-                    android:background="@color/background"
+                    android:background="?attr/channelsColorBackgroundSecondary"
                     android:paddingLeft="4dp"
                     android:paddingRight="4dp"
                     android:layout_width="match_parent"

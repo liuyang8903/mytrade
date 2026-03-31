@@ -1,13 +1,16 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.util.SparseArray;
+import android.view.View;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface vc1 {
-    void a();
+public abstract class vc1 {
+    private static final SparseArray a = new SparseArray();
 
-    void b(gb gbVar);
-
-    void c(gb gbVar);
-
-    void d();
+    public static Object a(View view, Object obj, int i) {
+        Object tag = view.getTag(i);
+        view.setTag(i, obj);
+        return tag;
+    }
 }

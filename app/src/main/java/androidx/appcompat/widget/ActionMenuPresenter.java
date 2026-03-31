@@ -15,18 +15,18 @@ import androidx.appcompat.view.menu.ActionMenuItemView;
 import androidx.appcompat.view.menu.j;
 import androidx.appcompat.view.menu.k;
 import androidx.appcompat.widget.ActionMenuView;
-import defpackage.d02;
-import defpackage.i2;
-import defpackage.jf2;
-import defpackage.lf0;
-import defpackage.nq2;
-import defpackage.o2;
-import defpackage.q12;
+import defpackage.ab2;
+import defpackage.b2;
+import defpackage.h2;
+import defpackage.n92;
+import defpackage.pq2;
+import defpackage.rh0;
+import defpackage.z23;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a {
+class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements h2.a {
     private boolean A;
     private int B;
     private int C;
@@ -48,13 +48,13 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
     private boolean y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @SuppressLint({"BanParcelableUsage"})
     private static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         public int m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -90,10 +90,10 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends androidx.appcompat.view.menu.i {
         public a(Context context, androidx.appcompat.view.menu.m mVar, View view) {
-            super(context, mVar, view, false, d02.i);
+            super(context, mVar, view, false, n92.i);
             if (!((androidx.appcompat.view.menu.g) mVar.getItem()).l()) {
                 View view2 = ActionMenuPresenter.this.w;
                 f(view2 == null ? (View) ((androidx.appcompat.view.menu.a) ActionMenuPresenter.this).u : view2);
@@ -110,13 +110,13 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends ActionMenuItemView.b {
         b() {
         }
 
         @Override // androidx.appcompat.view.menu.ActionMenuItemView.b
-        public jf2 a() {
+        public pq2 a() {
             a aVar = ActionMenuPresenter.this.L;
             if (aVar != null) {
                 return aVar.c();
@@ -125,7 +125,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c implements Runnable {
         private e m;
 
@@ -146,10 +146,10 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class d extends AppCompatImageView implements ActionMenuView.a {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a extends t {
             final /* synthetic */ ActionMenuPresenter v;
 
@@ -160,7 +160,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
             }
 
             @Override // androidx.appcompat.widget.t
-            public jf2 b() {
+            public pq2 b() {
                 e eVar = ActionMenuPresenter.this.K;
                 if (eVar == null) {
                     return null;
@@ -186,12 +186,12 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
 
         public d(Context context) {
-            super(context, null, d02.h);
+            super(context, null, n92.h);
             setClickable(true);
             setFocusable(true);
             setVisibility(0);
             setEnabled(true);
-            nq2.a(this, getContentDescription());
+            z23.a(this, getContentDescription());
             setOnTouchListener(new a(this, ActionMenuPresenter.this));
         }
 
@@ -226,16 +226,16 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
                 int max = Math.max(width, height) / 2;
                 int paddingLeft = (width + (getPaddingLeft() - getPaddingRight())) / 2;
                 int paddingTop = (height + (getPaddingTop() - getPaddingBottom())) / 2;
-                lf0.l(background, paddingLeft - max, paddingTop - max, paddingLeft + max, paddingTop + max);
+                rh0.l(background, paddingLeft - max, paddingTop - max, paddingLeft + max, paddingTop + max);
             }
             return frame;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class e extends androidx.appcompat.view.menu.i {
         public e(Context context, androidx.appcompat.view.menu.e eVar, View view, boolean z) {
-            super(context, eVar, view, z, d02.i);
+            super(context, eVar, view, z, n92.i);
             h(8388613);
             j(ActionMenuPresenter.this.O);
         }
@@ -250,7 +250,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class f implements j.a {
         f() {
         }
@@ -281,7 +281,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
     }
 
     public ActionMenuPresenter(Context context) {
-        super(context, q12.c, q12.b);
+        super(context, ab2.c, ab2.b);
         this.J = new SparseBooleanArray();
         this.O = new f();
     }
@@ -353,7 +353,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
 
     public void I(Configuration configuration) {
         if (!this.E) {
-            this.D = i2.b(this.n).d();
+            this.D = b2.b(this.n).d();
         }
         androidx.appcompat.view.menu.e eVar = this.o;
         if (eVar != null) {
@@ -396,7 +396,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         return true;
     }
 
-    @Override // o2.a
+    @Override // h2.a
     public void a(boolean z) {
         if (z) {
             super.l(null);
@@ -424,7 +424,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
             ArrayList u = eVar.u();
             int size = u.size();
             for (int i = 0; i < size; i++) {
-                o2 b2 = ((androidx.appcompat.view.menu.g) u.get(i)).b();
+                h2 b2 = ((androidx.appcompat.view.menu.g) u.get(i)).b();
                 if (b2 != null) {
                     b2.h(this);
                 }
@@ -465,17 +465,22 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
         ((ActionMenuView) this.u).setOverflowReserved(this.z);
     }
 
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r3v0 */
+    /* JADX WARN: Type inference failed for: r3v1, types: [int] */
+    /* JADX WARN: Type inference failed for: r3v12 */
     @Override // androidx.appcompat.view.menu.j
     public boolean d() {
         ArrayList arrayList;
         int i;
         int i2;
         int i3;
+        boolean z;
         int i4;
         ActionMenuPresenter actionMenuPresenter = this;
         androidx.appcompat.view.menu.e eVar = actionMenuPresenter.o;
         View view = null;
-        int i5 = 0;
+        ?? r3 = 0;
         if (eVar != null) {
             arrayList = eVar.G();
             i = arrayList.size();
@@ -483,119 +488,117 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
             arrayList = null;
             i = 0;
         }
-        int i6 = actionMenuPresenter.D;
-        int i7 = actionMenuPresenter.C;
+        int i5 = actionMenuPresenter.D;
+        int i6 = actionMenuPresenter.C;
         int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(0, 0);
         ViewGroup viewGroup = (ViewGroup) actionMenuPresenter.u;
-        boolean z = false;
+        boolean z2 = false;
+        int i7 = 0;
         int i8 = 0;
-        int i9 = 0;
-        for (int i10 = 0; i10 < i; i10++) {
-            androidx.appcompat.view.menu.g gVar = (androidx.appcompat.view.menu.g) arrayList.get(i10);
+        for (int i9 = 0; i9 < i; i9++) {
+            androidx.appcompat.view.menu.g gVar = (androidx.appcompat.view.menu.g) arrayList.get(i9);
             if (gVar.o()) {
-                i8++;
+                i7++;
             } else if (gVar.n()) {
-                i9++;
+                i8++;
             } else {
-                z = true;
+                z2 = true;
             }
             if (actionMenuPresenter.H && gVar.isActionViewExpanded()) {
-                i6 = 0;
+                i5 = 0;
             }
         }
-        if (actionMenuPresenter.z && (z || i9 + i8 > i6)) {
-            i6--;
+        if (actionMenuPresenter.z && (z2 || i8 + i7 > i5)) {
+            i5--;
         }
-        int i11 = i6 - i8;
+        int i10 = i5 - i7;
         SparseBooleanArray sparseBooleanArray = actionMenuPresenter.J;
         sparseBooleanArray.clear();
         if (actionMenuPresenter.F) {
-            int i12 = actionMenuPresenter.I;
-            i3 = i7 / i12;
-            i2 = i12 + ((i7 % i12) / i3);
+            int i11 = actionMenuPresenter.I;
+            i3 = i6 / i11;
+            i2 = i11 + ((i6 % i11) / i3);
         } else {
             i2 = 0;
             i3 = 0;
         }
+        int i12 = 0;
         int i13 = 0;
-        int i14 = 0;
-        while (i13 < i) {
-            androidx.appcompat.view.menu.g gVar2 = (androidx.appcompat.view.menu.g) arrayList.get(i13);
+        while (i12 < i) {
+            androidx.appcompat.view.menu.g gVar2 = (androidx.appcompat.view.menu.g) arrayList.get(i12);
             if (gVar2.o()) {
                 View q = actionMenuPresenter.q(gVar2, view, viewGroup);
                 if (actionMenuPresenter.F) {
-                    i3 -= ActionMenuView.J(q, i2, i3, makeMeasureSpec, i5);
+                    i3 -= ActionMenuView.J(q, i2, i3, makeMeasureSpec, r3);
                 } else {
                     q.measure(makeMeasureSpec, makeMeasureSpec);
                 }
                 int measuredWidth = q.getMeasuredWidth();
-                i7 -= measuredWidth;
-                if (i14 == 0) {
-                    i14 = measuredWidth;
+                i6 -= measuredWidth;
+                if (i13 == 0) {
+                    i13 = measuredWidth;
                 }
                 int groupId = gVar2.getGroupId();
                 if (groupId != 0) {
                     sparseBooleanArray.put(groupId, true);
                 }
                 gVar2.u(true);
+                z = r3;
                 i4 = i;
             } else if (gVar2.n()) {
                 int groupId2 = gVar2.getGroupId();
-                boolean z2 = sparseBooleanArray.get(groupId2);
-                boolean z3 = (i11 > 0 || z2) && i7 > 0 && (!actionMenuPresenter.F || i3 > 0);
-                boolean z4 = z3;
+                boolean z3 = sparseBooleanArray.get(groupId2);
+                boolean z4 = (i10 > 0 || z3) && i6 > 0 && (!actionMenuPresenter.F || i3 > 0);
+                boolean z5 = z4;
                 i4 = i;
-                if (z3) {
+                if (z4) {
                     View q2 = actionMenuPresenter.q(gVar2, null, viewGroup);
                     if (actionMenuPresenter.F) {
                         int J = ActionMenuView.J(q2, i2, i3, makeMeasureSpec, 0);
                         i3 -= J;
                         if (J == 0) {
-                            z4 = false;
+                            z5 = false;
                         }
                     } else {
                         q2.measure(makeMeasureSpec, makeMeasureSpec);
                     }
-                    boolean z5 = z4;
+                    boolean z6 = z5;
                     int measuredWidth2 = q2.getMeasuredWidth();
-                    i7 -= measuredWidth2;
-                    if (i14 == 0) {
-                        i14 = measuredWidth2;
+                    i6 -= measuredWidth2;
+                    if (i13 == 0) {
+                        i13 = measuredWidth2;
                     }
-                    z3 = z5 & (!actionMenuPresenter.F ? i7 + i14 <= 0 : i7 < 0);
+                    z4 = z6 & (!actionMenuPresenter.F ? i6 + i13 <= 0 : i6 < 0);
                 }
-                if (z3 && groupId2 != 0) {
+                if (z4 && groupId2 != 0) {
                     sparseBooleanArray.put(groupId2, true);
-                } else if (z2) {
+                } else if (z3) {
                     sparseBooleanArray.put(groupId2, false);
-                    for (int i15 = 0; i15 < i13; i15++) {
-                        androidx.appcompat.view.menu.g gVar3 = (androidx.appcompat.view.menu.g) arrayList.get(i15);
+                    for (int i14 = 0; i14 < i12; i14++) {
+                        androidx.appcompat.view.menu.g gVar3 = (androidx.appcompat.view.menu.g) arrayList.get(i14);
                         if (gVar3.getGroupId() == groupId2) {
                             if (gVar3.l()) {
-                                i11++;
+                                i10++;
                             }
                             gVar3.u(false);
                         }
                     }
                 }
-                if (z3) {
-                    i11--;
+                if (z4) {
+                    i10--;
                 }
-                gVar2.u(z3);
+                gVar2.u(z4);
+                z = false;
             } else {
+                z = r3;
                 i4 = i;
-                gVar2.u(false);
-                i13++;
-                view = null;
-                actionMenuPresenter = this;
-                i = i4;
-                i5 = 0;
+                gVar2.u(z);
             }
-            i13++;
+            i12++;
+            r3 = z;
+            i = i4;
             view = null;
             actionMenuPresenter = this;
-            i = i4;
-            i5 = 0;
         }
         return true;
     }
@@ -604,7 +607,7 @@ class ActionMenuPresenter extends androidx.appcompat.view.menu.a implements o2.a
     public void i(Context context, androidx.appcompat.view.menu.e eVar) {
         super.i(context, eVar);
         Resources resources = context.getResources();
-        i2 b2 = i2.b(context);
+        b2 b2 = b2.b(context);
         if (!this.A) {
             this.z = b2.f();
         }

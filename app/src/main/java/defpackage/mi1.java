@@ -1,19 +1,6 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class mi1 {
-    private static final qk2 a = new qk2("NO_OWNER");
-    private static final qk2 b = new qk2("ALREADY_LOCKED_BY_OWNER");
-
-    public static final ki1 a(boolean z) {
-        return new li1(z);
-    }
-
-    public static /* synthetic */ ki1 b(boolean z, int i, Object obj) {
-        if ((i & 1) != 0) {
-            z = false;
-        }
-        return a(z);
-    }
+public abstract /* synthetic */ class mi1 {
 }

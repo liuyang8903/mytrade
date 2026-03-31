@@ -12,6 +12,7 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.AttributeSet;
 import android.util.TypedValue;
+import android.view.Gravity;
 import android.view.MotionEvent;
 import android.view.VelocityTracker;
 import android.view.View;
@@ -21,33 +22,32 @@ import android.view.ViewParent;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.customview.view.AbsSavedState;
 import com.google.android.material.sidesheet.SideSheetBehavior;
-import defpackage.b22;
-import defpackage.g03;
-import defpackage.gb;
-import defpackage.he2;
-import defpackage.iu0;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.j22;
-import defpackage.m1;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.p5;
-import defpackage.pd1;
-import defpackage.qx2;
-import defpackage.sd1;
-import defpackage.vc1;
-import defpackage.w12;
+import defpackage.ab3;
+import defpackage.bj1;
+import defpackage.c1;
+import defpackage.ci1;
+import defpackage.f1;
+import defpackage.gb2;
+import defpackage.gj1;
+import defpackage.hb3;
+import defpackage.he3;
+import defpackage.jp2;
+import defpackage.kb;
+import defpackage.lb2;
+import defpackage.q5;
+import defpackage.tb2;
+import defpackage.xi1;
+import defpackage.yi1;
 import java.lang.ref.WeakReference;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavior<V> implements vc1 {
-    private static final int L = w12.Y;
-    private static final int M = b22.x;
+public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavior<V> implements ci1 {
+    private static final int L = gb2.b0;
+    private static final int M = lb2.A;
     private int A;
     private int B;
     private int C;
@@ -55,53 +55,53 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
     private WeakReference E;
     private int F;
     private VelocityTracker G;
-    private pd1 H;
+    private bj1 H;
     private int I;
     private final Set J;
-    private final qx2.c K;
+    private final hb3.c K;
     private com.google.android.material.sidesheet.c m;
     private float n;
-    private nd1 o;
+    private yi1 o;
     private ColorStateList p;
-    private he2 q;
+    private jp2 q;
     private final c r;
     private float s;
     private boolean t;
     private int u;
     private int v;
-    private qx2 w;
+    private hb3 w;
     private boolean x;
     private float y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends qx2.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends hb3.c {
         a() {
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int a(View view, int i, int i2) {
-            return sd1.b(i, SideSheetBehavior.this.m.g(), SideSheetBehavior.this.m.f());
+            return gj1.b(i, SideSheetBehavior.this.m.g(), SideSheetBehavior.this.m.f());
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int b(View view, int i, int i2) {
             return view.getTop();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int d(View view) {
             return SideSheetBehavior.this.z + SideSheetBehavior.this.k0();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void j(int i) {
             if (i == 1 && SideSheetBehavior.this.t) {
                 SideSheetBehavior.this.G0(1);
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void k(View view, int i, int i2, int i3, int i4) {
             ViewGroup.MarginLayoutParams marginLayoutParams;
             View f0 = SideSheetBehavior.this.f0();
@@ -112,20 +112,20 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
             SideSheetBehavior.this.a0(view, i);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void l(View view, float f, float f2) {
             int W = SideSheetBehavior.this.W(view, f, f2);
             SideSheetBehavior sideSheetBehavior = SideSheetBehavior.this;
             sideSheetBehavior.L0(view, W, sideSheetBehavior.K0());
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean m(View view, int i) {
             return (SideSheetBehavior.this.u == 1 || SideSheetBehavior.this.D == null || SideSheetBehavior.this.D.get() != view) ? false : true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends AnimatorListenerAdapter {
         b() {
         }
@@ -140,7 +140,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c {
         private int a;
         private boolean b;
@@ -171,7 +171,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
             if (this.b) {
                 return;
             }
-            ix2.i0((View) SideSheetBehavior.this.D.get(), this.c);
+            ((View) SideSheetBehavior.this.D.get()).postOnAnimation(this.c);
             this.b = true;
         }
     }
@@ -203,9 +203,9 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
                 if (this.q == null || s0()) {
                     return;
                 }
-                he2.b v = this.q.v();
-                v.I(0.0f).z(0.0f);
-                O0(v.m());
+                jp2.b w = this.q.w();
+                w.I(0.0f).z(0.0f);
+                O0(w.m());
                 return;
             }
             if (i == 1) {
@@ -213,9 +213,9 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
                 if (this.q == null || r0()) {
                     return;
                 }
-                he2.b v2 = this.q.v();
-                v2.E(0.0f).v(0.0f);
-                O0(v2.m());
+                jp2.b w2 = this.q.w();
+                w2.E(0.0f).v(0.0f);
+                O0(w2.m());
                 return;
             }
             throw new IllegalArgumentException("Invalid sheet edge position value: " + i + ". Must be 0 or 1.");
@@ -223,7 +223,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
     }
 
     private void E0(View view, int i) {
-        D0(iu0.b(((CoordinatorLayout.e) view.getLayoutParams()).c, i) == 3 ? 1 : 0);
+        D0(Gravity.getAbsoluteGravity(((CoordinatorLayout.e) view.getLayoutParams()).c, i) == 3 ? 1 : 0);
     }
 
     private boolean H0() {
@@ -233,7 +233,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         return false;
     }
 
-    public static /* synthetic */ boolean I(SideSheetBehavior sideSheetBehavior, int i, View view, m1.a aVar) {
+    public static /* synthetic */ boolean I(SideSheetBehavior sideSheetBehavior, int i, View view, f1.a aVar) {
         sideSheetBehavior.F0(i);
         return true;
     }
@@ -246,11 +246,11 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
     }
 
     private boolean J0(View view) {
-        return (view.isShown() || ix2.q(view) != null) && this.t;
+        return (view.isShown() || ab3.o(view) != null) && this.t;
     }
 
     public static /* synthetic */ void K(SideSheetBehavior sideSheetBehavior, ViewGroup.MarginLayoutParams marginLayoutParams, int i, View view, ValueAnimator valueAnimator) {
-        sideSheetBehavior.m.o(marginLayoutParams, p5.c(i, 0, valueAnimator.getAnimatedFraction()));
+        sideSheetBehavior.m.o(marginLayoutParams, q5.c(i, 0, valueAnimator.getAnimatedFraction()));
         view.requestLayout();
     }
 
@@ -270,13 +270,13 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         if (weakReference == null || (view = (View) weakReference.get()) == null) {
             return;
         }
-        ix2.k0(view, 262144);
-        ix2.k0(view, 1048576);
+        ab3.d0(view, 262144);
+        ab3.d0(view, 1048576);
         if (this.u != 5) {
-            y0(view, j1.a.y, 5);
+            y0(view, c1.a.y, 5);
         }
         if (this.u != 3) {
-            y0(view, j1.a.w, 3);
+            y0(view, c1.a.w, 3);
         }
     }
 
@@ -295,10 +295,10 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         f0.requestLayout();
     }
 
-    private void O0(he2 he2Var) {
-        nd1 nd1Var = this.o;
-        if (nd1Var != null) {
-            nd1Var.setShapeAppearanceModel(he2Var);
+    private void O0(jp2 jp2Var) {
+        yi1 yi1Var = this.o;
+        if (yi1Var != null) {
+            yi1Var.setShapeAppearanceModel(jp2Var);
         }
     }
 
@@ -350,10 +350,10 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         this.E = null;
     }
 
-    private m1 Y(final int i) {
-        return new m1() { // from class: lf2
-            @Override // defpackage.m1
-            public final boolean a(View view, m1.a aVar) {
+    private f1 Y(final int i) {
+        return new f1() { // from class: rq2
+            @Override // defpackage.f1
+            public final boolean a(View view, f1.a aVar) {
                 return SideSheetBehavior.I(SideSheetBehavior.this, i, view, aVar);
             }
         };
@@ -363,12 +363,12 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         if (this.q == null) {
             return;
         }
-        nd1 nd1Var = new nd1(this.q);
-        this.o = nd1Var;
-        nd1Var.Q(context);
+        yi1 yi1Var = new yi1(this.q);
+        this.o = yi1Var;
+        yi1Var.W(context);
         ColorStateList colorStateList = this.p;
         if (colorStateList != null) {
-            this.o.b0(colorStateList);
+            this.o.i0(colorStateList);
             return;
         }
         TypedValue typedValue = new TypedValue();
@@ -384,14 +384,14 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         this.m.b(i);
         Iterator it = this.J.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
     }
 
     private void b0(View view) {
-        if (ix2.q(view) == null) {
-            ix2.t0(view, view.getResources().getString(L));
+        if (ab3.o(view) == null) {
+            ab3.l0(view, view.getResources().getString(L));
         }
     }
 
@@ -418,7 +418,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
             return null;
         }
         final int c2 = this.m.c(marginLayoutParams);
-        return new ValueAnimator.AnimatorUpdateListener() { // from class: nf2
+        return new ValueAnimator.AnimatorUpdateListener() { // from class: tq2
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
                 SideSheetBehavior.K(SideSheetBehavior.this, marginLayoutParams, c2, f0, valueAnimator);
@@ -460,12 +460,12 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
 
     private boolean v0(View view) {
         ViewParent parent = view.getParent();
-        return parent != null && parent.isLayoutRequested() && ix2.U(view);
+        return parent != null && parent.isLayoutRequested() && view.isAttachedToWindow();
     }
 
     private boolean w0(View view, int i, boolean z) {
         int l0 = l0(i);
-        qx2 p0 = p0();
+        hb3 p0 = p0();
         if (p0 != null) {
             return z ? p0.P(l0, view.getTop()) : p0.R(view, l0, view.getTop());
         }
@@ -481,8 +481,8 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         this.E = new WeakReference(findViewById);
     }
 
-    private void y0(View view, j1.a aVar, int i) {
-        ix2.m0(view, aVar, null, Y(i));
+    private void y0(View view, c1.a aVar, int i) {
+        ab3.f0(view, aVar, null, Y(i));
     }
 
     private void z0() {
@@ -513,7 +513,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         WeakReference weakReference = this.D;
         if (weakReference != null) {
             View view = (View) weakReference.get();
-            if (i == -1 || !ix2.V(view)) {
+            if (i == -1 || !view.isLaidOut()) {
                 return;
             }
             view.requestLayout();
@@ -541,7 +541,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         if (weakReference == null || weakReference.get() == null) {
             G0(i);
         } else {
-            A0((View) this.D.get(), new Runnable() { // from class: mf2
+            A0((View) this.D.get(), new Runnable() { // from class: sq2
                 @Override // java.lang.Runnable
                 public final void run() {
                     SideSheetBehavior.J(SideSheetBehavior.this, i);
@@ -566,7 +566,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         P0(view);
         Iterator it = this.J.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
         M0();
@@ -605,13 +605,13 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         return true;
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void a() {
-        pd1 pd1Var = this.H;
-        if (pd1Var == null) {
+        bj1 bj1Var = this.H;
+        if (bj1Var == null) {
             return;
         }
-        gb c2 = pd1Var.c();
+        kb c2 = bj1Var.c();
         if (c2 == null || Build.VERSION.SDK_INT < 34) {
             F0(5);
         } else {
@@ -619,32 +619,32 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         }
     }
 
-    @Override // defpackage.vc1
-    public void b(gb gbVar) {
-        pd1 pd1Var = this.H;
-        if (pd1Var == null) {
+    @Override // defpackage.ci1
+    public void b(kb kbVar) {
+        bj1 bj1Var = this.H;
+        if (bj1Var == null) {
             return;
         }
-        pd1Var.l(gbVar, h0());
+        bj1Var.l(kbVar, h0());
         N0();
     }
 
-    @Override // defpackage.vc1
-    public void c(gb gbVar) {
-        pd1 pd1Var = this.H;
-        if (pd1Var == null) {
+    @Override // defpackage.ci1
+    public void c(kb kbVar) {
+        bj1 bj1Var = this.H;
+        if (bj1Var == null) {
             return;
         }
-        pd1Var.j(gbVar);
+        bj1Var.j(kbVar);
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void d() {
-        pd1 pd1Var = this.H;
-        if (pd1Var == null) {
+        bj1 bj1Var = this.H;
+        if (bj1Var == null) {
             return;
         }
-        pd1Var.f();
+        bj1Var.f();
     }
 
     int d0() {
@@ -711,7 +711,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
 
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
     public boolean o(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
-        qx2 qx2Var;
+        hb3 hb3Var;
         if (!J0(view)) {
             this.x = true;
             return false;
@@ -730,7 +730,7 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
             this.x = false;
             return false;
         }
-        return (this.x || (qx2Var = this.w) == null || !qx2Var.Q(motionEvent)) ? false : true;
+        return (this.x || (hb3Var = this.w) == null || !hb3Var.Q(motionEvent)) ? false : true;
     }
 
     int o0() {
@@ -739,37 +739,37 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
 
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
     public boolean p(CoordinatorLayout coordinatorLayout, View view, int i) {
-        if (ix2.z(coordinatorLayout) && !ix2.z(view)) {
+        if (coordinatorLayout.getFitsSystemWindows() && !view.getFitsSystemWindows()) {
             view.setFitsSystemWindows(true);
         }
         if (this.D == null) {
             this.D = new WeakReference(view);
-            this.H = new pd1(view);
-            nd1 nd1Var = this.o;
-            if (nd1Var != null) {
-                ix2.u0(view, nd1Var);
-                nd1 nd1Var2 = this.o;
+            this.H = new bj1(view);
+            yi1 yi1Var = this.o;
+            if (yi1Var != null) {
+                view.setBackground(yi1Var);
+                yi1 yi1Var2 = this.o;
                 float f = this.s;
                 if (f == -1.0f) {
-                    f = ix2.w(view);
+                    f = view.getElevation();
                 }
-                nd1Var2.a0(f);
+                yi1Var2.h0(f);
             } else {
                 ColorStateList colorStateList = this.p;
                 if (colorStateList != null) {
-                    ix2.v0(view, colorStateList);
+                    ab3.n0(view, colorStateList);
                 }
             }
             P0(view);
             M0();
-            if (ix2.A(view) == 0) {
-                ix2.A0(view, 1);
+            if (view.getImportantForAccessibility() == 0) {
+                view.setImportantForAccessibility(1);
             }
             b0(view);
         }
         E0(view, i);
         if (this.w == null) {
-            this.w = qx2.p(coordinatorLayout, this.K);
+            this.w = hb3.p(coordinatorLayout, this.K);
         }
         int h = this.m.h(view);
         coordinatorLayout.M(view, i);
@@ -778,16 +778,16 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         this.z = view.getWidth();
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         this.C = marginLayoutParams != null ? this.m.a(marginLayoutParams) : 0;
-        ix2.a0(view, U(h, view));
+        ab3.T(view, U(h, view));
         x0(coordinatorLayout);
         Iterator it = this.J.iterator();
         while (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
         }
         return true;
     }
 
-    qx2 p0() {
+    hb3 p0() {
         return this.w;
     }
 
@@ -798,12 +798,12 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         return true;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         final int o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -854,21 +854,21 @@ public class SideSheetBehavior<V extends View> extends CoordinatorLayout.Behavio
         this.F = -1;
         this.J = new LinkedHashSet();
         this.K = new a();
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j22.t9);
-        int i = j22.v9;
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tb2.J9);
+        int i = tb2.L9;
         if (obtainStyledAttributes.hasValue(i)) {
-            this.p = md1.a(context, obtainStyledAttributes, i);
+            this.p = xi1.a(context, obtainStyledAttributes, i);
         }
-        if (obtainStyledAttributes.hasValue(j22.y9)) {
-            this.q = he2.e(context, attributeSet, 0, M).m();
+        if (obtainStyledAttributes.hasValue(tb2.O9)) {
+            this.q = jp2.e(context, attributeSet, 0, M).m();
         }
-        int i2 = j22.x9;
+        int i2 = tb2.N9;
         if (obtainStyledAttributes.hasValue(i2)) {
             B0(obtainStyledAttributes.getResourceId(i2, -1));
         }
         Z(context);
-        this.s = obtainStyledAttributes.getDimension(j22.u9, -1.0f);
-        C0(obtainStyledAttributes.getBoolean(j22.w9, true));
+        this.s = obtainStyledAttributes.getDimension(tb2.K9, -1.0f);
+        C0(obtainStyledAttributes.getBoolean(tb2.M9, true));
         obtainStyledAttributes.recycle();
         this.n = ViewConfiguration.get(context).getScaledMaximumFlingVelocity();
     }

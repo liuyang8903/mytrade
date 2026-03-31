@@ -4,46 +4,46 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
-import defpackage.e91;
-import defpackage.hn2;
-import defpackage.kg;
-import defpackage.l50;
-import defpackage.v11;
+import defpackage.ge1;
+import defpackage.k61;
+import defpackage.kz2;
+import defpackage.s60;
+import defpackage.sg;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class BroadcastReceiverConstraintTracker extends l50 {
+public abstract class BroadcastReceiverConstraintTracker extends s60 {
     private final BroadcastReceiver f;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public BroadcastReceiverConstraintTracker(Context context, hn2 hn2Var) {
-        super(context, hn2Var);
-        v11.e(context, "context");
-        v11.e(hn2Var, "taskExecutor");
+    public BroadcastReceiverConstraintTracker(Context context, kz2 kz2Var) {
+        super(context, kz2Var);
+        k61.e(context, "context");
+        k61.e(kz2Var, "taskExecutor");
         this.f = new BroadcastReceiver() { // from class: androidx.work.impl.constraints.trackers.BroadcastReceiverConstraintTracker$broadcastReceiver$1
             @Override // android.content.BroadcastReceiver
             public void onReceive(Context context2, Intent intent) {
-                v11.e(context2, "context");
-                v11.e(intent, "intent");
+                k61.e(context2, "context");
+                k61.e(intent, "intent");
                 BroadcastReceiverConstraintTracker.this.k(intent);
             }
         };
     }
 
-    @Override // defpackage.l50
+    @Override // defpackage.s60
     public void h() {
         String str;
-        e91 e = e91.e();
-        str = kg.a;
+        ge1 e = ge1.e();
+        str = sg.a;
         e.a(str, getClass().getSimpleName() + ": registering receiver");
         d().registerReceiver(this.f, j());
     }
 
-    @Override // defpackage.l50
+    @Override // defpackage.s60
     public void i() {
         String str;
-        e91 e = e91.e();
-        str = kg.a;
+        ge1 e = ge1.e();
+        str = sg.a;
         e.a(str, getClass().getSimpleName() + ": unregistering receiver");
         d().unregisterReceiver(this.f);
     }

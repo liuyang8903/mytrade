@@ -1,80 +1,69 @@
 package defpackage;
 
-import java.util.List;
+import android.app.Activity;
+import com.google.android.gms.common.ConnectionResult;
+import com.google.android.gms.common.a;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class fm3 extends br3 implements ns3 {
-    private static final fm3 zza;
-    private int zze;
-    private int zzf;
-    private gr3 zzg = br3.o();
+public final class fm3 extends yo3 {
+    private final b8 r;
+    private final zx0 s;
 
-    static {
-        fm3 fm3Var = new fm3();
-        zza = fm3Var;
-        br3.u(fm3.class, fm3Var);
+    fm3(mb1 mb1Var, zx0 zx0Var, a aVar) {
+        super(mb1Var, aVar);
+        this.r = new b8();
+        this.s = zx0Var;
+        this.m.g("ConnectionlessLifecycleHelper", this);
     }
 
-    private fm3() {
-    }
-
-    public static em3 C() {
-        return (em3) zza.v();
-    }
-
-    static /* synthetic */ void F(fm3 fm3Var, int i) {
-        fm3Var.zze |= 1;
-        fm3Var.zzf = i;
-    }
-
-    static /* synthetic */ void G(fm3 fm3Var, Iterable iterable) {
-        gr3 gr3Var = fm3Var.zzg;
-        if (!gr3Var.c()) {
-            fm3Var.zzg = br3.p(gr3Var);
+    public static void u(Activity activity, zx0 zx0Var, d6 d6Var) {
+        mb1 d = kb1.d(activity);
+        fm3 fm3Var = (fm3) d.l("ConnectionlessLifecycleHelper", fm3.class);
+        if (fm3Var == null) {
+            fm3Var = new fm3(d, zx0Var, a.m());
         }
-        hp3.k(iterable, fm3Var.zzg);
+        x42.m(d6Var, "ApiKey cannot be null");
+        fm3Var.r.add(d6Var);
+        zx0Var.b(fm3Var);
     }
 
-    public final int A() {
-        return this.zzf;
-    }
-
-    public final long B(int i) {
-        return this.zzg.a(i);
-    }
-
-    public final List E() {
-        return this.zzg;
-    }
-
-    public final boolean H() {
-        return (this.zze & 1) != 0;
-    }
-
-    @Override // defpackage.br3
-    protected final Object y(int i, Object obj, Object obj2) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    private final void v() {
+        if (this.r.isEmpty()) {
+            return;
         }
-        if (i2 == 2) {
-            return br3.t(zza, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0001\u0000\u0001င\u0000\u0002\u0014", new Object[]{"zze", "zzf", "zzg"});
-        }
-        if (i2 == 3) {
-            return new fm3();
-        }
-        wk3 wk3Var = null;
-        if (i2 == 4) {
-            return new em3(wk3Var);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zza;
+        this.s.b(this);
     }
 
-    public final int z() {
-        return this.zzg.size();
+    @Override // defpackage.kb1
+    public final void h() {
+        super.h();
+        v();
+    }
+
+    @Override // defpackage.yo3, defpackage.kb1
+    public final void j() {
+        super.j();
+        v();
+    }
+
+    @Override // defpackage.yo3, defpackage.kb1
+    public final void k() {
+        super.k();
+        this.s.c(this);
+    }
+
+    @Override // defpackage.yo3
+    protected final void m(ConnectionResult connectionResult, int i) {
+        this.s.D(connectionResult, i);
+    }
+
+    @Override // defpackage.yo3
+    protected final void n() {
+        this.s.E();
+    }
+
+    final b8 t() {
+        return this.r;
     }
 }

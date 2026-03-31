@@ -1,94 +1,67 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.Set;
+import android.app.AlarmManager;
+import android.app.PendingIntent;
+import android.content.Context;
+import android.content.Intent;
+import android.os.BaseBundle;
+import android.os.SystemClock;
+import android.text.TextUtils;
+import net.metaquotes.channels.Publisher;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class pd2 extends p implements Set, Serializable, g41 {
-    private static final a n = new a(null);
-    private static final pd2 o = new pd2(wb1.z.e());
-    private final wb1 m;
+public class pd2 {
+    private final o23 a;
+    private final im2 b;
+    private final e2 c;
+    private final yo2 d;
+    private final l4 e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
-            this();
+    public pd2(o23 o23Var, im2 im2Var, e2 e2Var, yo2 yo2Var, l4 l4Var) {
+        this.a = o23Var;
+        this.b = im2Var;
+        this.c = e2Var;
+        this.d = yo2Var;
+        this.e = l4Var;
+    }
+
+    public void a(BaseBundle baseBundle, Context context) {
+        String string = baseBundle.getString("registration_id");
+        String string2 = baseBundle.getString("error");
+        if (!TextUtils.isEmpty(string)) {
+            b(context, string);
         }
-
-        private a() {
+        if (string2 != null) {
+            if ("SERVICE_NOT_AVAILABLE".equals(string2)) {
+                long j = this.d.getLong("GCM.Backoff", 2000L);
+                Intent intent = new Intent("net.metaquotes.channels.intent.REGISTRATION");
+                ((AlarmManager) context.getSystemService("alarm")).set(3, SystemClock.elapsedRealtime() + j, PendingIntent.getBroadcast(context, 0, intent, 67108864));
+                this.d.putLong("GCM.Backoff", j * 2);
+                return;
+            }
+            if ("PHONE_REGISTRATION_ERROR".equals(string2) || "INVALID_PARAMETERS".equals(string2)) {
+                this.d.putInt("GCM.Status", 1);
+                this.e.a("MQID Failed");
+            } else if ("ACCOUNT_MISSING".equals(string2)) {
+                this.d.putInt("GCM.Status", 2);
+                this.e.a("MQID Failed");
+            } else if ("AUTHENTICATION_FAILED".equals(string2)) {
+                this.d.putInt("GCM.Status", 3);
+                this.e.a("MQID Failed");
+            }
         }
     }
 
-    public pd2(wb1 wb1Var) {
-        v11.e(wb1Var, "backing");
-        this.m = wb1Var;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean add(Object obj) {
-        return this.m.l(obj) >= 0;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean addAll(Collection collection) {
-        v11.e(collection, "elements");
-        this.m.o();
-        return super.addAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public void clear() {
-        this.m.clear();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean contains(Object obj) {
-        return this.m.containsKey(obj);
-    }
-
-    @Override // defpackage.p
-    public int f() {
-        return this.m.size();
-    }
-
-    public final Set h() {
-        this.m.n();
-        return size() > 0 ? this : o;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean isEmpty() {
-        return this.m.isEmpty();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
-    public Iterator iterator() {
-        return this.m.F();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean remove(Object obj) {
-        return this.m.O(obj);
-    }
-
-    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean removeAll(Collection collection) {
-        v11.e(collection, "elements");
-        this.m.o();
-        return super.removeAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean retainAll(Collection collection) {
-        v11.e(collection, "elements");
-        this.m.o();
-        return super.retainAll(collection);
-    }
-
-    public pd2() {
-        this(new wb1());
+    public void b(Context context, String str) {
+        if (!TextUtils.equals(this.a.b(), str)) {
+            this.c.L0();
+        }
+        this.a.a(str);
+        this.d.putLong("GCM.Backoff", 2000L);
+        this.d.putInt("GCM.Status", 0);
+        Publisher.publish(1009);
+        this.b.b(context, false);
     }
 }

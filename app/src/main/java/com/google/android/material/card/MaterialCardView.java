@@ -14,51 +14,51 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Checkable;
 import androidx.cardview.widget.CardView;
 import defpackage.a7;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.he2;
-import defpackage.ke2;
-import defpackage.od1;
+import defpackage.jp2;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.mp2;
+import defpackage.zi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class MaterialCardView extends CardView implements Checkable, ke2 {
+public class MaterialCardView extends CardView implements Checkable, mp2 {
     private final b v;
     private boolean w;
     private boolean x;
     private boolean y;
     private static final int[] z = {R.attr.state_checkable};
     private static final int[] A = {R.attr.state_checked};
-    private static final int[] B = {c02.s0};
-    private static final int C = b22.B;
+    private static final int[] B = {m92.t0};
+    private static final int C = lb2.E;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
     }
 
     public MaterialCardView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.O);
+        this(context, attributeSet, m92.L);
     }
 
     private RectF getBoundsAsRectF() {
         RectF rectF = new RectF();
-        rectF.set(this.v.l().getBounds());
+        rectF.set(this.v.j().getBounds());
         return rectF;
     }
 
     private void h() {
         if (Build.VERSION.SDK_INT > 26) {
-            this.v.k();
+            this.v.i();
         }
     }
 
     @Override // androidx.cardview.widget.CardView
     public ColorStateList getCardBackgroundColor() {
-        return this.v.m();
+        return this.v.k();
     }
 
     public ColorStateList getCardForegroundColor() {
-        return this.v.n();
+        return this.v.l();
     }
 
     float getCardViewRadius() {
@@ -66,78 +66,78 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     }
 
     public Drawable getCheckedIcon() {
-        return this.v.o();
+        return this.v.m();
     }
 
     public int getCheckedIconGravity() {
-        return this.v.p();
+        return this.v.n();
     }
 
     public int getCheckedIconMargin() {
-        return this.v.q();
+        return this.v.o();
     }
 
     public int getCheckedIconSize() {
-        return this.v.r();
+        return this.v.p();
     }
 
     public ColorStateList getCheckedIconTint() {
-        return this.v.s();
+        return this.v.q();
     }
 
     @Override // androidx.cardview.widget.CardView
     public int getContentPaddingBottom() {
-        return this.v.C().bottom;
+        return this.v.A().bottom;
     }
 
     @Override // androidx.cardview.widget.CardView
     public int getContentPaddingLeft() {
-        return this.v.C().left;
+        return this.v.A().left;
     }
 
     @Override // androidx.cardview.widget.CardView
     public int getContentPaddingRight() {
-        return this.v.C().right;
+        return this.v.A().right;
     }
 
     @Override // androidx.cardview.widget.CardView
     public int getContentPaddingTop() {
-        return this.v.C().top;
+        return this.v.A().top;
     }
 
     public float getProgress() {
-        return this.v.w();
+        return this.v.u();
     }
 
     @Override // androidx.cardview.widget.CardView
     public float getRadius() {
-        return this.v.u();
+        return this.v.s();
     }
 
     public ColorStateList getRippleColor() {
-        return this.v.x();
+        return this.v.v();
     }
 
-    public he2 getShapeAppearanceModel() {
-        return this.v.y();
+    public jp2 getShapeAppearanceModel() {
+        return this.v.w();
     }
 
     @Deprecated
     public int getStrokeColor() {
-        return this.v.z();
+        return this.v.x();
     }
 
     public ColorStateList getStrokeColorStateList() {
-        return this.v.A();
+        return this.v.y();
     }
 
     public int getStrokeWidth() {
-        return this.v.B();
+        return this.v.z();
     }
 
     public boolean i() {
         b bVar = this.v;
-        return bVar != null && bVar.F();
+        return bVar != null && bVar.D();
     }
 
     @Override // android.widget.Checkable
@@ -156,8 +156,8 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     @Override // android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.v.f0();
-        od1.f(this, this.v.l());
+        this.v.d0();
+        zi1.f(this, this.v.j());
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -194,7 +194,7 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     @Override // androidx.cardview.widget.CardView, android.widget.FrameLayout, android.view.View
     protected void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
-        this.v.J(getMeasuredWidth(), getMeasuredHeight());
+        this.v.H(getMeasuredWidth(), getMeasuredHeight());
     }
 
     @Override // android.view.View
@@ -205,9 +205,9 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
         if (this.w) {
-            if (!this.v.E()) {
+            if (!this.v.C()) {
                 Log.i("MaterialCardView", "Setting a custom background is not supported.");
-                this.v.K(true);
+                this.v.I(true);
             }
             super.setBackgroundDrawable(drawable);
         }
@@ -219,21 +219,21 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
 
     @Override // androidx.cardview.widget.CardView
     public void setCardBackgroundColor(int i) {
-        this.v.L(ColorStateList.valueOf(i));
+        this.v.J(ColorStateList.valueOf(i));
     }
 
     @Override // androidx.cardview.widget.CardView
     public void setCardElevation(float f) {
         super.setCardElevation(f);
-        this.v.h0();
+        this.v.f0();
     }
 
     public void setCardForegroundColor(ColorStateList colorStateList) {
-        this.v.M(colorStateList);
+        this.v.K(colorStateList);
     }
 
     public void setCheckable(boolean z2) {
-        this.v.N(z2);
+        this.v.L(z2);
     }
 
     @Override // android.widget.Checkable
@@ -244,41 +244,41 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     }
 
     public void setCheckedIcon(Drawable drawable) {
-        this.v.Q(drawable);
+        this.v.O(drawable);
     }
 
     public void setCheckedIconGravity(int i) {
-        if (this.v.p() != i) {
-            this.v.R(i);
+        if (this.v.n() != i) {
+            this.v.P(i);
         }
     }
 
     public void setCheckedIconMargin(int i) {
-        this.v.S(i);
+        this.v.Q(i);
     }
 
     public void setCheckedIconMarginResource(int i) {
         if (i != -1) {
-            this.v.S(getResources().getDimensionPixelSize(i));
+            this.v.Q(getResources().getDimensionPixelSize(i));
         }
     }
 
     public void setCheckedIconResource(int i) {
-        this.v.Q(a7.b(getContext(), i));
+        this.v.O(a7.b(getContext(), i));
     }
 
     public void setCheckedIconSize(int i) {
-        this.v.T(i);
+        this.v.R(i);
     }
 
     public void setCheckedIconSizeResource(int i) {
         if (i != 0) {
-            this.v.T(getResources().getDimensionPixelSize(i));
+            this.v.R(getResources().getDimensionPixelSize(i));
         }
     }
 
     public void setCheckedIconTint(ColorStateList colorStateList) {
-        this.v.U(colorStateList);
+        this.v.S(colorStateList);
     }
 
     @Override // android.view.View
@@ -286,7 +286,7 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
         super.setClickable(z2);
         b bVar = this.v;
         if (bVar != null) {
-            bVar.f0();
+            bVar.d0();
         }
     }
 
@@ -302,38 +302,38 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     @Override // androidx.cardview.widget.CardView
     public void setMaxCardElevation(float f) {
         super.setMaxCardElevation(f);
-        this.v.j0();
+        this.v.h0();
     }
 
     @Override // androidx.cardview.widget.CardView
     public void setPreventCornerOverlap(boolean z2) {
         super.setPreventCornerOverlap(z2);
-        this.v.j0();
-        this.v.g0();
+        this.v.h0();
+        this.v.e0();
     }
 
     public void setProgress(float f) {
-        this.v.W(f);
+        this.v.U(f);
     }
 
     @Override // androidx.cardview.widget.CardView
     public void setRadius(float f) {
         super.setRadius(f);
-        this.v.V(f);
+        this.v.T(f);
     }
 
     public void setRippleColor(ColorStateList colorStateList) {
-        this.v.X(colorStateList);
+        this.v.V(colorStateList);
     }
 
     public void setRippleColorResource(int i) {
-        this.v.X(a7.a(getContext(), i));
+        this.v.V(a7.a(getContext(), i));
     }
 
-    @Override // defpackage.ke2
-    public void setShapeAppearanceModel(he2 he2Var) {
-        setClipToOutline(he2Var.u(getBoundsAsRectF()));
-        this.v.Y(he2Var);
+    @Override // defpackage.mp2
+    public void setShapeAppearanceModel(jp2 jp2Var) {
+        setClipToOutline(jp2Var.v(getBoundsAsRectF()));
+        this.v.W(jp2Var);
     }
 
     public void setStrokeColor(int i) {
@@ -341,15 +341,15 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
     }
 
     public void setStrokeWidth(int i) {
-        this.v.a0(i);
+        this.v.Y(i);
         invalidate();
     }
 
     @Override // androidx.cardview.widget.CardView
     public void setUseCompatPadding(boolean z2) {
         super.setUseCompatPadding(z2);
-        this.v.j0();
-        this.v.g0();
+        this.v.h0();
+        this.v.e0();
     }
 
     @Override // android.widget.Checkable
@@ -358,7 +358,7 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
             this.x = !this.x;
             refreshDrawableState();
             h();
-            this.v.P(this.x, true);
+            this.v.N(this.x, true);
         }
     }
 
@@ -371,7 +371,7 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
         /*
             r6 = this;
             int r4 = com.google.android.material.card.MaterialCardView.C
-            android.content.Context r7 = defpackage.qd1.c(r7, r8, r9, r4)
+            android.content.Context r7 = defpackage.ej1.d(r7, r8, r9, r4)
             r6.<init>(r7, r8, r9)
             r7 = 0
             r6.x = r7
@@ -379,22 +379,22 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
             r0 = 1
             r6.w = r0
             android.content.Context r0 = r6.getContext()
-            int[] r2 = defpackage.j22.F5
+            int[] r2 = defpackage.tb2.C5
             int[] r5 = new int[r7]
             r1 = r8
             r3 = r9
-            android.content.res.TypedArray r7 = defpackage.xo2.i(r0, r1, r2, r3, r4, r5)
+            android.content.res.TypedArray r7 = defpackage.z03.i(r0, r1, r2, r3, r4, r5)
             com.google.android.material.card.b r8 = new com.google.android.material.card.b
             r8.<init>(r6, r1, r3, r4)
             r6.v = r8
             android.content.res.ColorStateList r9 = super.getCardBackgroundColor()
-            r8.L(r9)
+            r8.J(r9)
             int r9 = super.getContentPaddingLeft()
             int r0 = super.getContentPaddingTop()
             int r1 = super.getContentPaddingRight()
             int r2 = super.getContentPaddingBottom()
-            r8.b0(r9, r0, r1, r2)
-            r8.I(r7)
+            r8.Z(r9, r0, r1, r2)
+            r8.G(r7)
             r7.recycle()
             return
         */
@@ -403,11 +403,11 @@ public class MaterialCardView extends CardView implements Checkable, ke2 {
 
     @Override // androidx.cardview.widget.CardView
     public void setCardBackgroundColor(ColorStateList colorStateList) {
-        this.v.L(colorStateList);
+        this.v.J(colorStateList);
     }
 
     public void setStrokeColor(ColorStateList colorStateList) {
-        this.v.Z(colorStateList);
+        this.v.X(colorStateList);
         invalidate();
     }
 

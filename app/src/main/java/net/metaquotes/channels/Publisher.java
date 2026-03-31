@@ -2,20 +2,20 @@ package net.metaquotes.channels;
 
 import android.os.Handler;
 import android.os.Message;
-import defpackage.ty1;
+import defpackage.e82;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Publisher {
     static final /* synthetic */ boolean $assertionsDisabled = false;
     private static volatile Handler _sHandler;
     private static Message _sLast;
-    private static final Map<Integer, List<WeakReference<ty1>>> _sHandlers = new HashMap();
+    private static final Map<Integer, List<WeakReference<e82>>> _sHandlers = new HashMap();
     private static final Object _sLock = new Object();
 
     public static synchronized void clearLast(Message message) {
@@ -27,7 +27,7 @@ public class Publisher {
     }
 
     public static void notifyHandlers(int i, int i2, int i3, Object obj) {
-        List<WeakReference<ty1>> list;
+        List<WeakReference<e82>> list;
         synchronized (_sLock) {
             list = _sHandlers.get(Integer.valueOf(i));
         }
@@ -35,10 +35,10 @@ public class Publisher {
             return;
         }
         for (int i4 = 0; i4 < list.size(); i4++) {
-            ty1 ty1Var = list.get(i4).get();
-            if (ty1Var != null) {
+            e82 e82Var = list.get(i4).get();
+            if (e82Var != null) {
                 try {
-                    ty1Var.a(i2, i3, obj);
+                    e82Var.a(i2, i3, obj);
                 } catch (Exception e) {
                     e.printStackTrace();
                 }
@@ -76,14 +76,14 @@ public class Publisher {
         _sHandler = handler;
     }
 
-    public static void subscribe(int i, ty1 ty1Var) {
-        List<WeakReference<ty1>> list;
-        if (ty1Var == null) {
+    public static void subscribe(int i, e82 e82Var) {
+        List<WeakReference<e82>> list;
+        if (e82Var == null) {
             return;
         }
         synchronized (_sLock) {
             try {
-                Map<Integer, List<WeakReference<ty1>>> map = _sHandlers;
+                Map<Integer, List<WeakReference<e82>>> map = _sHandlers;
                 if (map.containsKey(Integer.valueOf(i))) {
                     list = map.get(Integer.valueOf(i));
                 } else {
@@ -92,7 +92,7 @@ public class Publisher {
                     list = arrayList;
                 }
                 if (list != null) {
-                    list.add(new WeakReference<>(ty1Var));
+                    list.add(new WeakReference<>(e82Var));
                 }
             } catch (Throwable th) {
                 throw th;
@@ -100,10 +100,10 @@ public class Publisher {
         }
     }
 
-    public static void unsubscribe(int i, ty1 ty1Var) {
+    public static void unsubscribe(int i, e82 e82Var) {
         synchronized (_sLock) {
             try {
-                List<WeakReference<ty1>> list = _sHandlers.get(Integer.valueOf(i));
+                List<WeakReference<e82>> list = _sHandlers.get(Integer.valueOf(i));
                 if (list == null) {
                     return;
                 }
@@ -112,10 +112,10 @@ public class Publisher {
                     if (size < 0) {
                         break;
                     }
-                    ty1 ty1Var2 = list.get(size).get();
-                    if (ty1Var2 == null) {
+                    e82 e82Var2 = list.get(size).get();
+                    if (e82Var2 == null) {
                         list.remove(size);
-                    } else if (ty1Var2 == ty1Var) {
+                    } else if (e82Var2 == e82Var) {
                         list.remove(size);
                         break;
                     }

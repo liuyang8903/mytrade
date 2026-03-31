@@ -8,10 +8,10 @@ import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.view.View;
 import android.widget.LinearLayout;
-import defpackage.of1;
+import defpackage.ml1;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TabBar extends LinearLayout implements View.OnClickListener {
     private static float o = -1.0f;
@@ -47,7 +47,7 @@ public class TabBar extends LinearLayout implements View.OnClickListener {
         }
         if (getChildAt(i) != null) {
             paint.setColor(p);
-            canvas.drawRect(i3, getMeasuredHeight() - of1.b(2.0f), r0.getWidth() + i3, getMeasuredHeight(), paint);
+            canvas.drawRect(i3, getMeasuredHeight() - ml1.b(2.0f), r0.getWidth() + i3, getMeasuredHeight(), paint);
         }
     }
 

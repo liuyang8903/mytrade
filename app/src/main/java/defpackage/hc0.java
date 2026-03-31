@@ -1,28 +1,23 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+
+/* JADX WARN: Method from annotation default annotation not found: i */
+/* JADX WARN: Method from annotation default annotation not found: n */
+/* JADX WARN: Method from annotation default annotation not found: nl */
+/* JADX WARN: Method from annotation default annotation not found: s */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+@Retention(RetentionPolicy.RUNTIME)
 /* loaded from: classes.dex */
-public final class hc0 implements my1 {
-    private my1 a;
+public @interface hc0 {
+    String c() default "";
 
-    public static void a(my1 my1Var, my1 my1Var2) {
-        b((hc0) my1Var, my1Var2);
-    }
+    String f() default "";
 
-    private static void b(hc0 hc0Var, my1 my1Var) {
-        nw1.b(my1Var);
-        if (hc0Var.a != null) {
-            throw new IllegalStateException();
-        }
-        hc0Var.a = my1Var;
-    }
+    int[] l() default {};
 
-    @Override // defpackage.ny1
-    public Object get() {
-        my1 my1Var = this.a;
-        if (my1Var != null) {
-            return my1Var.get();
-        }
-        throw new IllegalStateException();
-    }
+    String m() default "";
+
+    int v() default 2;
 }

@@ -1,101 +1,52 @@
 package defpackage;
 
-import defpackage.zr2;
-import java.util.Arrays;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class db extends zr2 {
-    private final String a;
-    private final byte[] b;
-    private final ax1 c;
+final class db extends tj2 {
+    private final i10 a;
+    private final Map b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends zr2.a {
-        private String a;
-        private byte[] b;
-        private ax1 c;
-
-        b() {
+    db(i10 i10Var, Map map) {
+        if (i10Var == null) {
+            throw new NullPointerException("Null clock");
         }
-
-        @Override // zr2.a
-        public zr2 a() {
-            String str = "";
-            if (this.a == null) {
-                str = " backendName";
-            }
-            if (this.c == null) {
-                str = str + " priority";
-            }
-            if (str.isEmpty()) {
-                return new db(this.a, this.b, this.c);
-            }
-            throw new IllegalStateException("Missing required properties:" + str);
+        this.a = i10Var;
+        if (map == null) {
+            throw new NullPointerException("Null values");
         }
-
-        @Override // zr2.a
-        public zr2.a b(String str) {
-            if (str == null) {
-                throw new NullPointerException("Null backendName");
-            }
-            this.a = str;
-            return this;
-        }
-
-        @Override // zr2.a
-        public zr2.a c(byte[] bArr) {
-            this.b = bArr;
-            return this;
-        }
-
-        @Override // zr2.a
-        public zr2.a d(ax1 ax1Var) {
-            if (ax1Var == null) {
-                throw new NullPointerException("Null priority");
-            }
-            this.c = ax1Var;
-            return this;
-        }
+        this.b = map;
     }
 
-    @Override // defpackage.zr2
-    public String b() {
+    @Override // defpackage.tj2
+    i10 e() {
         return this.a;
-    }
-
-    @Override // defpackage.zr2
-    public byte[] c() {
-        return this.b;
-    }
-
-    @Override // defpackage.zr2
-    public ax1 d() {
-        return this.c;
     }
 
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
         }
-        if (obj instanceof zr2) {
-            zr2 zr2Var = (zr2) obj;
-            if (this.a.equals(zr2Var.b())) {
-                if (Arrays.equals(this.b, zr2Var instanceof db ? ((db) zr2Var).b : zr2Var.c()) && this.c.equals(zr2Var.d())) {
-                    return true;
-                }
+        if (obj instanceof tj2) {
+            tj2 tj2Var = (tj2) obj;
+            if (this.a.equals(tj2Var.e()) && this.b.equals(tj2Var.h())) {
+                return true;
             }
         }
         return false;
     }
 
-    public int hashCode() {
-        return ((((this.a.hashCode() ^ 1000003) * 1000003) ^ Arrays.hashCode(this.b)) * 1000003) ^ this.c.hashCode();
+    @Override // defpackage.tj2
+    Map h() {
+        return this.b;
     }
 
-    private db(String str, byte[] bArr, ax1 ax1Var) {
-        this.a = str;
-        this.b = bArr;
-        this.c = ax1Var;
+    public int hashCode() {
+        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
+    }
+
+    public String toString() {
+        return "SchedulerConfig{clock=" + this.a + ", values=" + this.b + "}";
     }
 }

@@ -3,122 +3,122 @@ package androidx.lifecycle;
 import android.os.Bundle;
 import androidx.lifecycle.f0;
 import androidx.lifecycle.i;
-import defpackage.ay2;
-import defpackage.c41;
-import defpackage.gy2;
-import defpackage.j82;
-import defpackage.k82;
-import defpackage.p82;
-import defpackage.s32;
-import defpackage.tx2;
-import defpackage.u82;
-import defpackage.v11;
-import defpackage.z80;
+import defpackage.aj2;
+import defpackage.fj2;
+import defpackage.k61;
+import defpackage.kd2;
+import defpackage.kj2;
+import defpackage.la0;
+import defpackage.lb3;
+import defpackage.sb3;
+import defpackage.w81;
+import defpackage.yb3;
+import defpackage.zi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a0 {
-    public static final z80.c a;
-    public static final z80.c b;
-    public static final z80.c c;
+    public static final la0.c a;
+    public static final la0.c b;
+    public static final la0.c c;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a implements f0.c {
         a() {
         }
 
         @Override // androidx.lifecycle.f0.c
-        public /* synthetic */ tx2 a(Class cls) {
-            return ay2.b(this, cls);
+        public /* synthetic */ lb3 a(Class cls) {
+            return sb3.b(this, cls);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public /* synthetic */ tx2 b(Class cls, z80 z80Var) {
-            return ay2.c(this, cls, z80Var);
+        public /* synthetic */ lb3 b(Class cls, la0 la0Var) {
+            return sb3.c(this, cls, la0Var);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public tx2 c(c41 c41Var, z80 z80Var) {
-            v11.e(c41Var, "modelClass");
-            v11.e(z80Var, "extras");
-            return new k82();
+        public lb3 c(w81 w81Var, la0 la0Var) {
+            k61.e(w81Var, "modelClass");
+            k61.e(la0Var, "extras");
+            return new aj2();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class b implements z80.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b implements la0.c {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class c implements z80.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class c implements la0.c {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class d implements z80.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class d implements la0.c {
     }
 
     static {
-        z80.a aVar = z80.b;
+        la0.a aVar = la0.b;
         a = new b();
         b = new c();
         c = new d();
     }
 
-    public static final x a(z80 z80Var) {
-        v11.e(z80Var, "<this>");
-        u82 u82Var = (u82) z80Var.a(a);
-        if (u82Var == null) {
+    public static final x a(la0 la0Var) {
+        k61.e(la0Var, "<this>");
+        kj2 kj2Var = (kj2) la0Var.a(a);
+        if (kj2Var == null) {
             throw new IllegalArgumentException("CreationExtras must have a value by `SAVED_STATE_REGISTRY_OWNER_KEY`");
         }
-        gy2 gy2Var = (gy2) z80Var.a(b);
-        if (gy2Var == null) {
+        yb3 yb3Var = (yb3) la0Var.a(b);
+        if (yb3Var == null) {
             throw new IllegalArgumentException("CreationExtras must have a value by `VIEW_MODEL_STORE_OWNER_KEY`");
         }
-        Bundle bundle = (Bundle) z80Var.a(c);
-        String str = (String) z80Var.a(f0.c);
+        Bundle bundle = (Bundle) la0Var.a(c);
+        String str = (String) la0Var.a(f0.c);
         if (str != null) {
-            return b(u82Var, gy2Var, str, bundle);
+            return b(kj2Var, yb3Var, str, bundle);
         }
         throw new IllegalArgumentException("CreationExtras must have a value by `VIEW_MODEL_KEY`");
     }
 
-    private static final x b(u82 u82Var, gy2 gy2Var, String str, Bundle bundle) {
-        j82 d2 = d(u82Var);
-        k82 e = e(gy2Var);
-        x xVar = (x) e.m().get(str);
+    private static final x b(kj2 kj2Var, yb3 yb3Var, String str, Bundle bundle) {
+        zi2 d2 = d(kj2Var);
+        aj2 e = e(yb3Var);
+        x xVar = (x) e.g().get(str);
         if (xVar != null) {
             return xVar;
         }
         x a2 = x.c.a(d2.c(str), bundle);
-        e.m().put(str, a2);
+        e.g().put(str, a2);
         return a2;
     }
 
-    public static final void c(u82 u82Var) {
-        v11.e(u82Var, "<this>");
-        i.b b2 = u82Var.E().b();
+    public static final void c(kj2 kj2Var) {
+        k61.e(kj2Var, "<this>");
+        i.b b2 = kj2Var.G().b();
         if (b2 != i.b.n && b2 != i.b.o) {
             throw new IllegalArgumentException("Failed requirement.");
         }
-        if (u82Var.u().b("androidx.lifecycle.internal.SavedStateHandlesProvider") == null) {
-            j82 j82Var = new j82(u82Var.u(), (gy2) u82Var);
-            u82Var.u().c("androidx.lifecycle.internal.SavedStateHandlesProvider", j82Var);
-            u82Var.E().a(new y(j82Var));
+        if (kj2Var.u().b("androidx.lifecycle.internal.SavedStateHandlesProvider") == null) {
+            zi2 zi2Var = new zi2(kj2Var.u(), (yb3) kj2Var);
+            kj2Var.u().c("androidx.lifecycle.internal.SavedStateHandlesProvider", zi2Var);
+            kj2Var.G().a(new y(zi2Var));
         }
     }
 
-    public static final j82 d(u82 u82Var) {
-        v11.e(u82Var, "<this>");
-        p82.b b2 = u82Var.u().b("androidx.lifecycle.internal.SavedStateHandlesProvider");
-        j82 j82Var = b2 instanceof j82 ? (j82) b2 : null;
-        if (j82Var != null) {
-            return j82Var;
+    public static final zi2 d(kj2 kj2Var) {
+        k61.e(kj2Var, "<this>");
+        fj2.b b2 = kj2Var.u().b("androidx.lifecycle.internal.SavedStateHandlesProvider");
+        zi2 zi2Var = b2 instanceof zi2 ? (zi2) b2 : null;
+        if (zi2Var != null) {
+            return zi2Var;
         }
         throw new IllegalStateException("enableSavedStateHandles() wasn't called prior to createSavedStateHandle() call");
     }
 
-    public static final k82 e(gy2 gy2Var) {
-        v11.e(gy2Var, "<this>");
-        return (k82) f0.b.d(f0.b, gy2Var, new a(), null, 4, null).c("androidx.lifecycle.internal.SavedStateHandlesVM", s32.b(k82.class));
+    public static final aj2 e(yb3 yb3Var) {
+        k61.e(yb3Var, "<this>");
+        return (aj2) f0.b.d(f0.b, yb3Var, new a(), null, 4, null).c("androidx.lifecycle.internal.SavedStateHandlesVM", kd2.b(aj2.class));
     }
 }

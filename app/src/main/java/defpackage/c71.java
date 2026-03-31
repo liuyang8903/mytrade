@@ -1,80 +1,117 @@
 package defpackage;
 
-import java.util.Arrays;
-import java.util.Collection;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import androidx.recyclerview.widget.RecyclerView;
+import androidx.recyclerview.widget.e;
+import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class c71 {
-    public static final Object[] d(int i) {
-        if (i >= 0) {
-            return new Object[i];
+public abstract class c71 extends RecyclerView.h {
+    private List d = new ArrayList();
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class a extends e.b {
+        private final List a;
+        private final List b;
+
+        public a(List list, List list2) {
+            this.a = list;
+            this.b = list2;
         }
-        throw new IllegalArgumentException("capacity must be non-negative.");
+
+        @Override // androidx.recyclerview.widget.e.b
+        public boolean a(int i, int i2) {
+            return c71.this.I(this.a.get(i), this.b.get(i2));
+        }
+
+        @Override // androidx.recyclerview.widget.e.b
+        public boolean b(int i, int i2) {
+            return c71.this.J(this.a.get(i), this.b.get(i2));
+        }
+
+        @Override // androidx.recyclerview.widget.e.b
+        public Object c(int i, int i2) {
+            return c71.this.L(this.a.get(i), this.b.get(i2));
+        }
+
+        @Override // androidx.recyclerview.widget.e.b
+        public int d() {
+            return this.b.size();
+        }
+
+        @Override // androidx.recyclerview.widget.e.b
+        public int e() {
+            return this.a.size();
+        }
     }
 
-    public static final Object[] e(Object[] objArr, int i) {
-        v11.e(objArr, "<this>");
-        Object[] copyOf = Arrays.copyOf(objArr, i);
-        v11.d(copyOf, "copyOf(...)");
-        return copyOf;
+    protected abstract boolean I(Object obj, Object obj2);
+
+    protected abstract boolean J(Object obj, Object obj2);
+
+    public void K() {
+        S(new ArrayList());
     }
 
-    public static final void f(Object[] objArr, int i) {
-        v11.e(objArr, "<this>");
-        objArr[i] = null;
+    protected Object L(Object obj, Object obj2) {
+        return null;
     }
 
-    public static final void g(Object[] objArr, int i, int i2) {
-        v11.e(objArr, "<this>");
-        while (i < i2) {
-            f(objArr, i);
-            i++;
+    public Object M(int i) {
+        if (this.d.isEmpty() || i < 0 || i >= this.d.size()) {
+            return null;
         }
+        return this.d.get(i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final boolean h(Object[] objArr, int i, int i2, List list) {
-        if (i2 != list.size()) {
-            return false;
-        }
-        for (int i3 = 0; i3 < i2; i3++) {
-            if (!v11.a(objArr[i + i3], list.get(i3))) {
-                return false;
-            }
-        }
-        return true;
+    public List N() {
+        return this.d;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final int i(Object[] objArr, int i, int i2) {
-        int i3 = 1;
-        for (int i4 = 0; i4 < i2; i4++) {
-            Object obj = objArr[i + i4];
-            i3 = (i3 * 31) + (obj != null ? obj.hashCode() : 0);
-        }
-        return i3;
+    protected abstract int O(int i);
+
+    protected abstract void P(RecyclerView.d0 d0Var, Object obj);
+
+    protected boolean Q(RecyclerView.d0 d0Var, Object obj, List list) {
+        return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final String j(Object[] objArr, int i, int i2, Collection collection) {
-        StringBuilder sb = new StringBuilder((i2 * 3) + 2);
-        sb.append("[");
-        for (int i3 = 0; i3 < i2; i3++) {
-            if (i3 > 0) {
-                sb.append(", ");
-            }
-            Object obj = objArr[i + i3];
-            if (obj == collection) {
-                sb.append("(this Collection)");
-            } else {
-                sb.append(obj);
-            }
+    protected abstract RecyclerView.d0 R(View view, int i);
+
+    public final void S(List list) {
+        ArrayList arrayList = new ArrayList(list);
+        e.C0035e b = e.b(new a(this.d, arrayList));
+        this.d = arrayList;
+        b.d(this);
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.h
+    public final int a() {
+        return this.d.size();
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.h
+    public final void w(RecyclerView.d0 d0Var, int i) {
+        if (i < 0 || i >= this.d.size()) {
+            return;
         }
-        sb.append("]");
-        String sb2 = sb.toString();
-        v11.d(sb2, "toString(...)");
-        return sb2;
+        P(d0Var, this.d.get(i));
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.h
+    public void x(RecyclerView.d0 d0Var, int i, List list) {
+        if (i < 0 || i >= this.d.size() || Q(d0Var, this.d.get(i), list)) {
+            return;
+        }
+        P(d0Var, this.d.get(i));
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.h
+    public final RecyclerView.d0 y(ViewGroup viewGroup, int i) {
+        return R(LayoutInflater.from(viewGroup.getContext()).inflate(O(i), viewGroup, false), i);
     }
 }

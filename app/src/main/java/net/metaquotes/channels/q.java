@@ -4,9 +4,9 @@ import android.app.Activity;
 import android.content.Context;
 import android.view.View;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.cg;
+import defpackage.kg;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class q {
     protected Context a;
@@ -65,10 +65,10 @@ public abstract class q {
         return this;
     }
 
-    protected void m(cg cgVar) {
+    protected void m(kg kgVar) {
         Activity activity = this.b;
         if (activity instanceof FragmentActivity) {
-            cgVar.B2(((FragmentActivity) activity).Z(), cgVar.J2());
+            kgVar.A2(((FragmentActivity) activity).b0(), kgVar.I2());
         }
     }
 

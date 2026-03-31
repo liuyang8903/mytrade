@@ -4,16 +4,16 @@ import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
-import defpackage.t63;
+import defpackage.xm3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zabx extends BroadcastReceiver {
     Context a;
-    private final t63 b;
+    private final xm3 b;
 
-    public zabx(t63 t63Var) {
-        this.b = t63Var;
+    public zabx(xm3 xm3Var) {
+        this.b = xm3Var;
     }
 
     public final void a(Context context) {

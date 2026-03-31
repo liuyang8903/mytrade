@@ -17,6 +17,7 @@ import android.os.Parcelable;
 import android.util.AttributeSet;
 import android.util.Pair;
 import android.util.TypedValue;
+import android.view.Gravity;
 import android.view.Menu;
 import android.view.MenuInflater;
 import android.view.MenuItem;
@@ -32,47 +33,46 @@ import androidx.customview.view.AbsSavedState;
 import androidx.drawerlayout.widget.DrawerLayout;
 import com.google.android.material.internal.ScrimInsetsFrameLayout;
 import defpackage.a7;
-import defpackage.ak2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.c70;
-import defpackage.d02;
-import defpackage.dj;
-import defpackage.gb;
-import defpackage.gg0;
-import defpackage.he2;
-import defpackage.iu0;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.k23;
-import defpackage.l70;
-import defpackage.le2;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.od1;
-import defpackage.p5;
-import defpackage.pd1;
-import defpackage.vc1;
-import defpackage.wc1;
-import defpackage.z03;
-import defpackage.zl1;
+import defpackage.bf3;
+import defpackage.bj1;
+import defpackage.ci1;
+import defpackage.di1;
+import defpackage.ji0;
+import defpackage.jp2;
+import defpackage.kb;
+import defpackage.ks1;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.n92;
+import defpackage.np2;
+import defpackage.og3;
+import defpackage.q5;
+import defpackage.q80;
+import defpackage.tb2;
+import defpackage.uj;
+import defpackage.xi1;
+import defpackage.yi1;
+import defpackage.zi1;
+import defpackage.zv2;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
-    private static final int[] I = {R.attr.state_checked};
-    private static final int[] J = {-16842910};
-    private static final int K = b22.o;
+public class NavigationView extends ScrimInsetsFrameLayout implements ci1 {
+    private static final int[] K = {R.attr.state_checked};
+    private static final int[] L = {-16842910};
+    private static final int M = lb2.m;
     private boolean A;
-    private int B;
-    private final boolean C;
-    private final int D;
-    private final le2 E;
-    private final pd1 F;
-    private final wc1 G;
-    private final DrawerLayout.e H;
-    private final zl1 t;
+    private boolean B;
+    private boolean C;
+    private int D;
+    private final boolean E;
+    private final int F;
+    private final np2 G;
+    private final bj1 H;
+    private final di1 I;
+    private final DrawerLayout.e J;
+    private final ks1 t;
     private final com.google.android.material.internal.a u;
     private final int v;
     private final int[] w;
@@ -80,7 +80,7 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     private ViewTreeObserver.OnGlobalLayoutListener y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends DrawerLayout.f {
         a() {
         }
@@ -89,12 +89,12 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         public void a(View view) {
             NavigationView navigationView = NavigationView.this;
             if (view == navigationView) {
-                final wc1 wc1Var = navigationView.G;
-                Objects.requireNonNull(wc1Var);
-                view.post(new Runnable() { // from class: cm1
+                final di1 di1Var = navigationView.I;
+                Objects.requireNonNull(di1Var);
+                view.post(new Runnable() { // from class: os1
                     @Override // java.lang.Runnable
                     public final void run() {
-                        wc1.this.e();
+                        di1.this.e();
                     }
                 });
             }
@@ -104,13 +104,13 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         public void b(View view) {
             NavigationView navigationView = NavigationView.this;
             if (view == navigationView) {
-                navigationView.G.f();
-                NavigationView.this.s();
+                navigationView.I.f();
+                NavigationView.this.u();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements ViewTreeObserver.OnGlobalLayoutListener {
         c() {
         }
@@ -123,34 +123,39 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
             boolean z2 = NavigationView.this.w[1] == 0;
             NavigationView.this.u.D(z2);
             NavigationView navigationView2 = NavigationView.this;
-            navigationView2.setDrawTopInsetForeground(z2 && navigationView2.r());
-            NavigationView.this.setDrawLeftInsetForeground(NavigationView.this.w[0] == 0 || NavigationView.this.w[0] + NavigationView.this.getWidth() == 0);
-            Activity a = l70.a(NavigationView.this.getContext());
+            navigationView2.setDrawTopInsetForeground(z2 && navigationView2.t());
+            boolean z3 = NavigationView.this.getLayoutDirection() == 1;
+            boolean z4 = NavigationView.this.w[0] == 0 || NavigationView.this.w[0] + NavigationView.this.getWidth() == 0;
+            NavigationView navigationView3 = NavigationView.this;
+            navigationView3.setDrawLeftInsetForeground(z4 && (!z3 ? !navigationView3.s() : !navigationView3.r()));
+            Activity a = q80.a(NavigationView.this.getContext());
             if (a != null) {
-                Rect a2 = k23.a(a);
-                boolean z3 = a2.height() - NavigationView.this.getHeight() == NavigationView.this.w[1];
-                boolean z4 = Color.alpha(a.getWindow().getNavigationBarColor()) != 0;
-                NavigationView navigationView3 = NavigationView.this;
-                navigationView3.setDrawBottomInsetForeground(z3 && z4 && navigationView3.q());
-                if (a2.width() != NavigationView.this.w[0] && a2.width() - NavigationView.this.getWidth() != NavigationView.this.w[0]) {
+                Rect a2 = og3.a(a);
+                boolean z5 = a2.height() - NavigationView.this.getHeight() == NavigationView.this.w[1];
+                boolean z6 = Color.alpha(a.getWindow().getNavigationBarColor()) != 0;
+                NavigationView navigationView4 = NavigationView.this;
+                navigationView4.setDrawBottomInsetForeground(z5 && z6 && navigationView4.q());
+                boolean z7 = a2.width() == NavigationView.this.w[0] || a2.width() - NavigationView.this.getWidth() == NavigationView.this.w[0];
+                NavigationView navigationView5 = NavigationView.this;
+                if (!z7 || (!z3 ? !navigationView5.r() : !navigationView5.s())) {
                     z = false;
                 }
-                NavigationView.this.setDrawRightInsetForeground(z);
+                navigationView5.setDrawRightInsetForeground(z);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
     }
 
     public NavigationView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.l0);
+        this(context, attributeSet, m92.l0);
     }
 
     private MenuInflater getMenuInflater() {
         if (this.x == null) {
-            this.x = new ak2(getContext());
+            this.x = new zv2(getContext());
         }
         return this.x;
     }
@@ -161,44 +166,44 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
             return null;
         }
         ColorStateList a2 = a7.a(getContext(), typedValue.resourceId);
-        if (!getContext().getTheme().resolveAttribute(d02.v, typedValue, true)) {
+        if (!getContext().getTheme().resolveAttribute(n92.w, typedValue, true)) {
             return null;
         }
         int i2 = typedValue.data;
         int defaultColor = a2.getDefaultColor();
-        int[] iArr = J;
-        return new ColorStateList(new int[][]{iArr, I, FrameLayout.EMPTY_STATE_SET}, new int[]{a2.getColorForState(iArr, defaultColor), i2, defaultColor});
+        int[] iArr = L;
+        return new ColorStateList(new int[][]{iArr, K, FrameLayout.EMPTY_STATE_SET}, new int[]{a2.getColorForState(iArr, defaultColor), i2, defaultColor});
     }
 
     private Drawable l(e0 e0Var) {
-        return m(e0Var, md1.b(getContext(), e0Var, j22.R7));
+        return m(e0Var, xi1.b(getContext(), e0Var, tb2.k8));
     }
 
     private Drawable m(e0 e0Var, ColorStateList colorStateList) {
-        nd1 nd1Var = new nd1(he2.b(getContext(), e0Var.n(j22.P7, 0), e0Var.n(j22.Q7, 0)).m());
-        nd1Var.b0(colorStateList);
-        return new InsetDrawable((Drawable) nd1Var, e0Var.f(j22.U7, 0), e0Var.f(j22.V7, 0), e0Var.f(j22.T7, 0), e0Var.f(j22.S7, 0));
+        yi1 yi1Var = new yi1(jp2.b(getContext(), e0Var.n(tb2.i8, 0), e0Var.n(tb2.j8, 0)).m());
+        yi1Var.i0(colorStateList);
+        return new InsetDrawable((Drawable) yi1Var, e0Var.f(tb2.n8, 0), e0Var.f(tb2.o8, 0), e0Var.f(tb2.m8, 0), e0Var.f(tb2.l8, 0));
     }
 
     private boolean n(e0 e0Var) {
-        return e0Var.s(j22.P7) || e0Var.s(j22.Q7);
+        return e0Var.s(tb2.i8) || e0Var.s(tb2.j8);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void s() {
-        if (!this.C || this.B == 0) {
+    public void u() {
+        if (!this.E || this.D == 0) {
             return;
         }
-        this.B = 0;
-        t(getWidth(), getHeight());
+        this.D = 0;
+        v(getWidth(), getHeight());
     }
 
-    private void t(int i, int i2) {
+    private void v(int i, int i2) {
         if ((getParent() instanceof DrawerLayout) && (getLayoutParams() instanceof DrawerLayout.LayoutParams)) {
-            if ((this.B > 0 || this.C) && (getBackground() instanceof nd1)) {
-                boolean z = iu0.b(((DrawerLayout.LayoutParams) getLayoutParams()).a, ix2.C(this)) == 3;
-                nd1 nd1Var = (nd1) getBackground();
-                he2.b o = nd1Var.E().v().o(this.B);
+            if ((this.D > 0 || this.E) && (getBackground() instanceof yi1)) {
+                boolean z = Gravity.getAbsoluteGravity(((DrawerLayout.LayoutParams) getLayoutParams()).a, getLayoutDirection()) == 3;
+                yi1 yi1Var = (yi1) getBackground();
+                jp2.b o = yi1Var.K().w().o(this.D);
                 if (z) {
                     o.E(0.0f);
                     o.v(0.0f);
@@ -206,16 +211,16 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
                     o.I(0.0f);
                     o.z(0.0f);
                 }
-                he2 m = o.m();
-                nd1Var.setShapeAppearanceModel(m);
-                this.E.g(this, m);
-                this.E.f(this, new RectF(0.0f, 0.0f, i, i2));
-                this.E.i(this, true);
+                jp2 m = o.m();
+                yi1Var.setShapeAppearanceModel(m);
+                this.G.g(this, m);
+                this.G.f(this, new RectF(0.0f, 0.0f, i, i2));
+                this.G.i(this, true);
             }
         }
     }
 
-    private Pair u() {
+    private Pair w() {
         ViewParent parent = getParent();
         ViewGroup.LayoutParams layoutParams = getLayoutParams();
         if ((parent instanceof DrawerLayout) && (layoutParams instanceof DrawerLayout.LayoutParams)) {
@@ -224,49 +229,49 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         throw new IllegalStateException("NavigationView back progress requires the direct parent view to be a DrawerLayout.");
     }
 
-    private void v() {
+    private void x() {
         this.y = new c();
         getViewTreeObserver().addOnGlobalLayoutListener(this.y);
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void a() {
-        Pair u = u();
-        DrawerLayout drawerLayout = (DrawerLayout) u.first;
-        gb c2 = this.F.c();
+        Pair w = w();
+        DrawerLayout drawerLayout = (DrawerLayout) w.first;
+        kb c2 = this.H.c();
         if (c2 == null || Build.VERSION.SDK_INT < 34) {
             drawerLayout.g(this);
             return;
         }
-        this.F.h(c2, ((DrawerLayout.LayoutParams) u.second).a, gg0.b(drawerLayout, this), gg0.c(drawerLayout));
+        this.H.h(c2, ((DrawerLayout.LayoutParams) w.second).a, ji0.b(drawerLayout, this), ji0.c(drawerLayout));
     }
 
-    @Override // defpackage.vc1
-    public void b(gb gbVar) {
-        this.F.l(gbVar, ((DrawerLayout.LayoutParams) u().second).a);
-        if (this.C) {
-            this.B = p5.c(0, this.D, this.F.a(gbVar.a()));
-            t(getWidth(), getHeight());
+    @Override // defpackage.ci1
+    public void b(kb kbVar) {
+        this.H.l(kbVar, ((DrawerLayout.LayoutParams) w().second).a);
+        if (this.E) {
+            this.D = q5.c(0, this.F, this.H.a(kbVar.a()));
+            v(getWidth(), getHeight());
         }
     }
 
-    @Override // defpackage.vc1
-    public void c(gb gbVar) {
-        u();
-        this.F.j(gbVar);
+    @Override // defpackage.ci1
+    public void c(kb kbVar) {
+        w();
+        this.H.j(kbVar);
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void d() {
+        w();
+        this.H.f();
         u();
-        this.F.f();
-        s();
     }
 
     @Override // android.view.ViewGroup, android.view.View
     protected void dispatchDraw(Canvas canvas) {
-        this.E.e(canvas, new dj.a() { // from class: bm1
-            @Override // dj.a
+        this.G.e(canvas, new uj.a() { // from class: ns1
+            @Override // uj.a
             public final void a(Canvas canvas2) {
                 super/*android.widget.FrameLayout*/.dispatchDraw(canvas2);
             }
@@ -274,12 +279,12 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     }
 
     @Override // com.google.android.material.internal.ScrimInsetsFrameLayout
-    protected void e(z03 z03Var) {
-        this.u.k(z03Var);
+    protected void e(bf3 bf3Var) {
+        this.u.k(bf3Var);
     }
 
-    pd1 getBackHelper() {
-        return this.F;
+    bj1 getBackHelper() {
+        return this.H;
     }
 
     public MenuItem getCheckedItem() {
@@ -345,14 +350,14 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     @Override // com.google.android.material.internal.ScrimInsetsFrameLayout, android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
         ViewParent parent = getParent();
-        if ((parent instanceof DrawerLayout) && this.G.b()) {
+        if ((parent instanceof DrawerLayout) && this.I.b()) {
             DrawerLayout drawerLayout = (DrawerLayout) parent;
-            drawerLayout.O(this.H);
-            drawerLayout.b(this.H);
+            drawerLayout.O(this.J);
+            drawerLayout.b(this.J);
             if (drawerLayout.E(this)) {
-                this.G.e();
+                this.I.e();
             }
         }
     }
@@ -363,8 +368,9 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         getViewTreeObserver().removeOnGlobalLayoutListener(this.y);
         ViewParent parent = getParent();
         if (parent instanceof DrawerLayout) {
-            ((DrawerLayout) parent).O(this.H);
+            ((DrawerLayout) parent).O(this.J);
         }
+        this.I.f();
     }
 
     @Override // android.widget.FrameLayout, android.view.View
@@ -401,7 +407,7 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     @Override // android.view.View
     protected void onSizeChanged(int i, int i2, int i3, int i4) {
         super.onSizeChanged(i, i2, i3, i4);
-        t(i, i2);
+        v(i, i2);
     }
 
     public void p(int i) {
@@ -416,7 +422,11 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     }
 
     public boolean r() {
-        return this.z;
+        return this.C;
+    }
+
+    public boolean s() {
+        return this.B;
     }
 
     public void setBottomInsetScrimEnabled(boolean z) {
@@ -441,11 +451,15 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        od1.d(this, f);
+        zi1.d(this, f);
+    }
+
+    public void setEndInsetScrimEnabled(boolean z) {
+        this.C = z;
     }
 
     public void setForceCompatClippingEnabled(boolean z) {
-        this.E.h(this, z);
+        this.G.h(this, z);
     }
 
     public void setItemBackground(Drawable drawable) {
@@ -453,7 +467,7 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     }
 
     public void setItemBackgroundResource(int i) {
-        setItemBackground(c70.e(getContext(), i));
+        setItemBackground(getContext().getDrawable(i));
     }
 
     public void setItemHorizontalPadding(int i) {
@@ -513,6 +527,10 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         }
     }
 
+    public void setStartInsetScrimEnabled(boolean z) {
+        this.B = z;
+    }
+
     public void setSubheaderInsetEnd(int i) {
         this.u.V(i);
     }
@@ -525,12 +543,16 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         this.z = z;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    public boolean t() {
+        return this.z;
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         public Bundle o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -577,7 +599,7 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
     */
     public NavigationView(android.content.Context r17, android.util.AttributeSet r18, int r19) {
         /*
-            Method dump skipped, instructions count: 559
+            Method dump skipped, instructions count: 586
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.navigation.NavigationView.<init>(android.content.Context, android.util.AttributeSet, int):void");
@@ -592,19 +614,19 @@ public class NavigationView extends ScrimInsetsFrameLayout implements vc1 {
         throw new IllegalArgumentException("Called setCheckedItem(MenuItem) with an item that is not in the current menu.");
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements e.a {
         b() {
         }
 
         @Override // androidx.appcompat.view.menu.e.a
-        public boolean a(e eVar, MenuItem menuItem) {
+        public boolean a(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
             NavigationView.this.getClass();
             return false;
         }
 
         @Override // androidx.appcompat.view.menu.e.a
-        public void b(e eVar) {
+        public void b(androidx.appcompat.view.menu.e eVar) {
         }
     }
 

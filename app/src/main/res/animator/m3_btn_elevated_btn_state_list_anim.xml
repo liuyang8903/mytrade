@@ -7,12 +7,12 @@
             <set>
                 <objectAnimator
                     android:duration="@integer/m3_btn_anim_duration_ms"
-                    android:valueTo="@dimen/m3_btn_translation_z_hovered"
+                    android:valueTo="@dimen/m3_btn_elevated_translation_z_hovered"
                     android:valueType="floatType"
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_btn_elevated_btn_elevation"
+                    android:valueTo="@dimen/m3_comp_button_elevated_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -27,7 +27,7 @@
                     android:startDelay="@integer/m3_btn_anim_delay_ms"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_btn_elevated_btn_elevation"
+                    android:valueTo="@dimen/m3_comp_button_elevated_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -41,7 +41,7 @@
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_btn_disabled_elevation"
+                    android:valueTo="@dimen/m3_comp_button_elevated_disabled_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>

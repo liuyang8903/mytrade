@@ -3,19 +3,19 @@ package com.google.android.material.snackbar;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
-import defpackage.g03;
+import defpackage.he3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class a {
     private static a c;
     private final Object a = new Object();
-    private final Handler b = new Handler(Looper.getMainLooper(), new C0085a());
+    private final Handler b = new Handler(Looper.getMainLooper(), new C0080a());
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.snackbar.a$a, reason: collision with other inner class name */
-    class C0085a implements Handler.Callback {
-        C0085a() {
+    class C0080a implements Handler.Callback {
+        C0080a() {
         }
 
         @Override // android.os.Handler.Callback
@@ -24,17 +24,17 @@ class a {
                 return false;
             }
             a aVar = a.this;
-            g03.a(message.obj);
+            he3.a(message.obj);
             aVar.c(null);
             return true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface b {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c {
     }
 

@@ -7,15 +7,15 @@ import android.view.View;
 import androidx.lifecycle.i;
 import androidx.lifecycle.n;
 import androidx.lifecycle.w;
-import defpackage.p41;
-import defpackage.p61;
-import defpackage.uf2;
-import defpackage.v11;
+import defpackage.br2;
+import defpackage.k61;
+import defpackage.n91;
+import defpackage.ob1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ComponentActivity extends Activity implements p61, p41.a {
-    private final uf2 m = new uf2();
+public class ComponentActivity extends Activity implements ob1, n91.a {
+    private final br2 m = new br2(0, 1, null);
     private final n n = new n(this);
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
@@ -44,7 +44,7 @@ public class ComponentActivity extends Activity implements p61, p41.a {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    private final boolean G(java.lang.String[] r4) {
+    private final boolean I(java.lang.String[] r4) {
         /*
             r3 = this;
             r0 = 0
@@ -120,34 +120,34 @@ public class ComponentActivity extends Activity implements p61, p41.a {
         L5e:
             return r0
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.core.app.ComponentActivity.G(java.lang.String[]):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.core.app.ComponentActivity.I(java.lang.String[]):boolean");
     }
 
-    public i E() {
+    public i G() {
         return this.n;
     }
 
-    protected final boolean F(String[] strArr) {
-        return !G(strArr);
+    protected final boolean H(String[] strArr) {
+        return !I(strArr);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        v11.e(keyEvent, "event");
+        k61.e(keyEvent, "event");
         View decorView = getWindow().getDecorView();
-        v11.d(decorView, "window.decorView");
-        if (p41.d(decorView, keyEvent)) {
+        k61.d(decorView, "getDecorView(...)");
+        if (n91.d(decorView, keyEvent)) {
             return true;
         }
-        return p41.e(this, decorView, this, keyEvent);
+        return n91.e(this, decorView, this, keyEvent);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
     public boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
-        v11.e(keyEvent, "event");
+        k61.e(keyEvent, "event");
         View decorView = getWindow().getDecorView();
-        v11.d(decorView, "window.decorView");
-        if (p41.d(decorView, keyEvent)) {
+        k61.d(decorView, "getDecorView(...)");
+        if (n91.d(decorView, keyEvent)) {
             return true;
         }
         return super.dispatchKeyShortcutEvent(keyEvent);
@@ -161,14 +161,14 @@ public class ComponentActivity extends Activity implements p61, p41.a {
 
     @Override // android.app.Activity
     protected void onSaveInstanceState(Bundle bundle) {
-        v11.e(bundle, "outState");
+        k61.e(bundle, "outState");
         this.n.n(i.b.o);
         super.onSaveInstanceState(bundle);
     }
 
-    @Override // p41.a
-    public boolean w(KeyEvent keyEvent) {
-        v11.e(keyEvent, "event");
+    @Override // n91.a
+    public boolean x(KeyEvent keyEvent) {
+        k61.e(keyEvent, "event");
         return super.dispatchKeyEvent(keyEvent);
     }
 }

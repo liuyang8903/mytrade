@@ -1,6 +1,5 @@
 package net.metaquotes.channels;
 
-import android.app.AlertDialog;
 import android.content.DialogInterface;
 import android.content.Intent;
 import android.content.res.Resources;
@@ -24,50 +23,46 @@ import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.c21;
-import defpackage.c22;
-import defpackage.c61;
-import defpackage.cl;
-import defpackage.dx0;
-import defpackage.fb;
-import defpackage.fy;
-import defpackage.gm1;
-import defpackage.gn1;
-import defpackage.j02;
-import defpackage.jd0;
-import defpackage.jl1;
-import defpackage.kn;
-import defpackage.kt2;
-import defpackage.m42;
-import defpackage.n31;
-import defpackage.ns2;
-import defpackage.o5;
-import defpackage.oq1;
-import defpackage.p12;
-import defpackage.pq1;
-import defpackage.px0;
-import defpackage.r4;
-import defpackage.rv0;
-import defpackage.sb;
-import defpackage.sc1;
-import defpackage.sx0;
+import defpackage.b21;
+import defpackage.bb1;
+import defpackage.co;
+import defpackage.e21;
+import defpackage.e42;
+import defpackage.e82;
+import defpackage.ea2;
+import defpackage.f42;
+import defpackage.g53;
+import defpackage.ge2;
+import defpackage.gl0;
+import defpackage.h81;
+import defpackage.hb2;
+import defpackage.jb;
+import defpackage.l4;
+import defpackage.lf0;
+import defpackage.ma2;
+import defpackage.nu;
+import defpackage.ou;
+import defpackage.oz;
+import defpackage.p11;
+import defpackage.p5;
+import defpackage.pk2;
+import defpackage.py1;
+import defpackage.qy1;
+import defpackage.rr1;
+import defpackage.s61;
+import defpackage.s63;
+import defpackage.sc3;
+import defpackage.ss1;
+import defpackage.st1;
 import defpackage.t92;
-import defpackage.ti0;
-import defpackage.tv1;
-import defpackage.ty1;
-import defpackage.u02;
-import defpackage.ui1;
-import defpackage.uo2;
-import defpackage.uv1;
-import defpackage.ux0;
-import defpackage.v10;
-import defpackage.vt;
-import defpackage.wt;
-import defpackage.wy;
-import defpackage.x12;
-import defpackage.xy2;
-import defpackage.yp1;
+import defpackage.ul;
+import defpackage.v20;
+import defpackage.w03;
+import defpackage.wb;
+import defpackage.xy;
+import defpackage.za2;
+import defpackage.zh1;
+import defpackage.zx1;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -76,17 +71,17 @@ import java.util.regex.Pattern;
 import net.metaquotes.channels.ChatPropertiesFragment;
 import net.metaquotes.channels.k2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
-    public static final int H1 = c12.f0 + 1;
+public class ChatPropertiesFragment extends u1 implements View.OnClickListener {
+    public static final int H1 = ma2.c0 + 1;
     private static final Pattern I1 = Pattern.compile("^[a-zA-Z][a-zA-Z0-9_-]{4,63}$");
-    gn1 A1;
-    n31 B1;
-    sb C1;
-    private fy G1;
+    st1 A1;
+    h81 B1;
+    wb C1;
+    private xy G1;
     private long T0;
-    private wy U0;
+    private oz U0;
     private TextInput V0;
     private TextView W0;
     private EditText X0;
@@ -105,12 +100,12 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
     private Button o1;
     private TextView p1;
     private h s1;
-    d2 t1;
-    tv1 u1;
-    gm1 v1;
-    t92 w1;
-    r4 x1;
-    kt2 y1;
+    e2 t1;
+    e42 u1;
+    ss1 v1;
+    pk2 w1;
+    l4 x1;
+    s63 y1;
     k2 z1;
     private MaterialCheckedView j1 = null;
     private MaterialCheckedView k1 = null;
@@ -118,43 +113,43 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
     private Locale n1 = null;
     private Bitmap q1 = null;
     private h r1 = null;
-    private final ty1 D1 = new a();
-    private final ty1 E1 = new b();
-    private final ty1 F1 = new c();
+    private final e82 D1 = new a();
+    private final e82 E1 = new b();
+    private final e82 F1 = new c();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements e82 {
         a() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
-            new c21().a(ChatPropertiesFragment.this.H(), ChatPropertiesFragment.this);
+            new s61().a(ChatPropertiesFragment.this.H(), ChatPropertiesFragment.this);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements e82 {
         b() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
             short s;
-            ChatPropertiesFragment.this.n4(false);
+            ChatPropertiesFragment.this.m4(false);
             if (i == 0 || i == 2) {
-                ChatPropertiesFragment.this.V3();
+                ChatPropertiesFragment.this.U3();
             } else if (i == 1) {
                 if ((obj instanceof Long) && ((Long) obj).longValue() == ChatPropertiesFragment.this.T0) {
-                    ChatPropertiesFragment.this.V3();
+                    ChatPropertiesFragment.this.U3();
                 }
                 if (i2 == 30) {
-                    ChatPropertiesFragment.this.n4(false);
+                    ChatPropertiesFragment.this.m4(false);
                     ChatPropertiesFragment chatPropertiesFragment = ChatPropertiesFragment.this;
                     chatPropertiesFragment.v1.c(chatPropertiesFragment);
                 }
             } else if (i == 26) {
-                ChatPropertiesFragment.this.f4();
+                ChatPropertiesFragment.this.e4();
             } else if (i == 16 && i2 == -9 && (obj instanceof ChatUser)) {
                 ChatUser chatUser = (ChatUser) obj;
                 ChatPropertiesFragment chatPropertiesFragment2 = ChatPropertiesFragment.this;
@@ -162,77 +157,77 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
                 if (J == null || (s = J.type) == 1) {
                     return;
                 } else {
-                    ChatPropertiesFragment.this.N2(s == 2 ? ChatPropertiesFragment.this.p0(x12.A, chatUser.name) : ChatPropertiesFragment.this.p0(x12.p, chatUser.name));
+                    ChatPropertiesFragment.this.M2(s == 2 ? ChatPropertiesFragment.this.p0(hb2.A, chatUser.name) : ChatPropertiesFragment.this.p0(hb2.p, chatUser.name));
                 }
             }
             if (i == 13) {
                 if (obj instanceof ChatDialog) {
-                    ChatPropertiesFragment.this.X3((ChatDialog) obj);
+                    ChatPropertiesFragment.this.W3((ChatDialog) obj);
                 } else {
-                    ChatPropertiesFragment.this.M2(x12.u);
+                    ChatPropertiesFragment.this.L2(hb2.u);
                 }
             }
             if (i == 14) {
                 if (i2 < 0) {
-                    ChatPropertiesFragment.this.o4(obj);
+                    ChatPropertiesFragment.this.n4(obj);
                 } else {
-                    ChatPropertiesFragment.this.U3();
+                    ChatPropertiesFragment.this.T3();
                 }
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements e82 {
         c() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
             if (i == -13) {
-                ChatPropertiesFragment.this.M2(x12.J);
+                ChatPropertiesFragment.this.L2(hb2.J);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d implements pq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class d implements qy1 {
         d() {
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         public /* synthetic */ void a(Object obj) {
-            oq1.b(this, obj);
+            py1.b(this, obj);
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void b(Integer num) {
-            ChatPropertiesFragment.this.s3(num.intValue());
+            ChatPropertiesFragment.this.r3(num.intValue());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class e implements pq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class e implements qy1 {
         final /* synthetic */ ChatDialog a;
 
         e(ChatDialog chatDialog) {
             this.a = chatDialog;
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         public /* synthetic */ void a(Object obj) {
-            oq1.b(this, obj);
+            py1.b(this, obj);
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public void b(ti0 ti0Var) {
-            ChatPropertiesFragment.this.W3(ti0Var, this.a);
+        public void b(gl0 gl0Var) {
+            ChatPropertiesFragment.this.V3(gl0Var, this.a);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f implements DialogInterface.OnClickListener {
         final /* synthetic */ ChatDialog m;
         final /* synthetic */ ChatUser n;
@@ -273,7 +268,7 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g implements DialogInterface.OnClickListener {
         g() {
         }
@@ -281,19 +276,19 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         @Override // android.content.DialogInterface.OnClickListener
         public void onClick(DialogInterface dialogInterface, int i) {
             if (i == 0) {
-                vt.c(ChatPropertiesFragment.this, ChatPropertiesFragment.H1);
+                nu.c(ChatPropertiesFragment.this, ChatPropertiesFragment.H1);
             } else if (i == 1) {
-                vt.a(ChatPropertiesFragment.this, ChatPropertiesFragment.H1);
+                nu.a(ChatPropertiesFragment.this, ChatPropertiesFragment.H1);
             } else {
                 if (i != 2) {
                     return;
                 }
-                ChatPropertiesFragment.this.Z3();
+                ChatPropertiesFragment.this.Y3();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class h {
         private final String a;
         private final String b;
@@ -365,363 +360,195 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         }
     }
 
-    private void A3(View view) {
-        this.Z0 = view.findViewById(c12.i);
-        this.V0 = (TextInput) view.findViewById(c12.w1);
-        this.W0 = (TextView) view.findViewById(c12.x1);
-        this.X0 = (EditText) view.findViewById(c12.I0);
-        this.Y0 = (TextView) view.findViewById(c12.J0);
-        this.b1 = (EditText) view.findViewById(c12.X1);
-        this.c1 = (EditText) view.findViewById(c12.M1);
-        this.d1 = (LinearLayout) view.findViewById(c12.L1);
-        this.e1 = (TextView) view.findViewById(c12.N1);
-        this.f1 = (TextView) view.findViewById(c12.Y1);
-        this.j1 = (MaterialCheckedView) view.findViewById(c12.W1);
-        this.k1 = (MaterialCheckedView) view.findViewById(c12.g3);
-        this.l1 = (ValueField) view.findViewById(c12.Q1);
-        this.m1 = (MaterialCheckedView) view.findViewById(c12.E2);
-        this.p1 = (TextView) view.findViewById(c12.k2);
-        this.h1 = (TextView) view.findViewById(c12.o);
-        this.g1 = (ImageView) view.findViewById(c12.m);
-        this.i1 = (ProgressBar) view.findViewById(c12.n);
-        TextInput textInput = this.V0;
-        if (textInput != null) {
-            textInput.c(new px0() { // from class: xx
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void afterTextChanged(Editable editable) {
-                    ox0.a(this, editable);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.b(this, charSequence, i, i2, i3);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.c(this, charSequence, i, i2, i3);
-                }
-
-                @Override // defpackage.px0
-                public final void q(String str) {
-                    ChatPropertiesFragment.this.G3(str);
-                }
-            });
-            this.V0.setEnabled(false);
-        }
-        EditText editText = this.X0;
-        if (editText != null) {
-            editText.setEnabled(false);
-            this.X0.addTextChangedListener(new px0() { // from class: yx
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void afterTextChanged(Editable editable) {
-                    ox0.a(this, editable);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.b(this, charSequence, i, i2, i3);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.c(this, charSequence, i, i2, i3);
-                }
-
-                @Override // defpackage.px0
-                public final void q(String str) {
-                    ChatPropertiesFragment.this.H3(str);
-                }
-            });
-        }
-        this.b1.addTextChangedListener(new px0() { // from class: zx
-            @Override // android.text.TextWatcher
-            public /* synthetic */ void afterTextChanged(Editable editable) {
-                ox0.a(this, editable);
-            }
-
-            @Override // android.text.TextWatcher
-            public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                ox0.b(this, charSequence, i, i2, i3);
-            }
-
-            @Override // android.text.TextWatcher
-            public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                ox0.c(this, charSequence, i, i2, i3);
-            }
-
-            @Override // defpackage.px0
-            public final void q(String str) {
-                ChatPropertiesFragment.this.I3(str);
-            }
-        });
-        MaterialCheckedView materialCheckedView = this.j1;
-        if (materialCheckedView != null) {
-            materialCheckedView.setVisibility(8);
-            this.j1.setOnClickListener(new View.OnClickListener() { // from class: ay
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view2) {
-                    ChatPropertiesFragment.this.J3(view2);
-                }
-            });
-        }
-        MaterialCheckedView materialCheckedView2 = this.k1;
-        if (materialCheckedView2 != null) {
-            materialCheckedView2.setVisibility(8);
-            this.k1.setOnClickListener(new View.OnClickListener() { // from class: cy
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view2) {
-                    ChatPropertiesFragment.this.K3(view2);
-                }
-            });
-        }
-        MaterialCheckedView materialCheckedView3 = this.m1;
-        if (materialCheckedView3 != null) {
-            materialCheckedView3.setOnClickListener(new View.OnClickListener() { // from class: dy
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view2) {
-                    ChatPropertiesFragment.this.L3(view2);
-                }
-            });
-        }
-        ValueField valueField = this.l1;
-        if (valueField != null) {
-            valueField.setVisibility(8);
-            this.l1.setOnClickListener(this);
-        }
-        EditText editText2 = this.b1;
-        if (editText2 != null) {
-            editText2.setEnabled(false);
-        }
-        TextView textView = this.p1;
-        if (textView != null) {
-            textView.setVisibility(8);
-        }
-        ImageView imageView = this.g1;
-        if (imageView != null) {
-            imageView.setOnClickListener(this);
-        }
-        EditText editText3 = this.c1;
-        if (editText3 != null) {
-            editText3.addTextChangedListener(new px0() { // from class: ox
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void afterTextChanged(Editable editable) {
-                    ox0.a(this, editable);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.b(this, charSequence, i, i2, i3);
-                }
-
-                @Override // android.text.TextWatcher
-                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-                    ox0.c(this, charSequence, i, i2, i3);
-                }
-
-                @Override // defpackage.px0
-                public final void q(String str) {
-                    ChatPropertiesFragment.this.M3(str);
-                }
-            });
-            view.findViewById(c12.O1).setOnClickListener(new View.OnClickListener() { // from class: px
-                @Override // android.view.View.OnClickListener
-                public final void onClick(View view2) {
-                    ChatPropertiesFragment.this.N3(view2);
-                }
-            });
-        }
-    }
-
-    private boolean B3() {
+    private boolean A3() {
         MaterialCheckedView materialCheckedView = this.j1;
         return materialCheckedView != null && materialCheckedView.isChecked();
     }
 
-    private boolean D3() {
+    private boolean C3() {
         ChatDialog J = this.t1.J(this.T0);
         if (J == null) {
             return false;
         }
-        return (J.type == 1 || !J.hasPermissionAdmin() || J.isClosed()) ? this.s1.g != new h(x3(), u3(), v3(), B3(), E3(), this.n1, C3(), this.q1).g : !this.s1.equals(r2);
+        return (J.type == 1 || !J.hasPermissionAdmin() || J.isClosed()) ? this.s1.g != new h(w3(), t3(), u3(), A3(), D3(), this.n1, B3(), this.q1).g : !this.s1.equals(r2);
     }
 
-    private boolean E3() {
+    private boolean D3() {
         MaterialCheckedView materialCheckedView = this.k1;
         return materialCheckedView != null && materialCheckedView.isChecked();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void F3(ChatUser chatUser, dx0 dx0Var, Boolean bool) {
-        n4(false);
-        uo2.a(this.W0, Integer.valueOf(this.C1.c(chatUser) ? u02.u : 0));
+    public /* synthetic */ void E3(ChatUser chatUser, p11 p11Var, Boolean bool) {
+        m4(false);
+        w03.a(this.W0, Integer.valueOf(this.C1.c(chatUser) ? ea2.t : 0));
         if (!bool.booleanValue()) {
-            M2(x12.L);
+            L2(hb2.L);
         }
-        if (dx0Var != null) {
-            dx0Var.a();
+        if (p11Var != null) {
+            p11Var.a();
         }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void F3(String str) {
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void G3(String str) {
-        q4();
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void H3(String str) {
-        q4();
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void I3(String str) {
-        q4();
+    public /* synthetic */ void I3(View view) {
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void J3(View view) {
-        q4();
+        X3(this.k1.isChecked());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void K3(View view) {
-        Y3(this.k1.isChecked());
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void L3(View view) {
-        q4();
+    public /* synthetic */ void L3(String str) {
+        y3();
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void M3(String str) {
-        z3();
-        q4();
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void N3(View view) {
+    public /* synthetic */ void M3(View view) {
         if (TextUtils.isEmpty(this.c1.getText())) {
             return;
         }
-        xy2.f(N(), "https://www.mql5.com/en/channels/" + this.c1.getText().toString());
+        sc3.f(N(), "https://www.mql5.com/en/channels/" + this.c1.getText().toString());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void O3(Bitmap bitmap) {
-        c4(bitmap, x3(), false);
+    public /* synthetic */ void N3(Bitmap bitmap) {
+        b4(bitmap, w3(), false);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void P3(View view) {
-        i4();
+    public /* synthetic */ void O3(View view) {
+        h4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Q3(ChatUser chatUser, DialogInterface dialogInterface, int i) {
-        p3(chatUser, true);
+    public /* synthetic */ void P3(ChatUser chatUser, DialogInterface dialogInterface, int i) {
+        o3(chatUser, true);
         dialogInterface.dismiss();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void R3(ChatDialog chatDialog) {
-        this.v1.d(c12.v0, c12.J2, null);
+    public /* synthetic */ void Q3(ChatDialog chatDialog) {
+        this.v1.d(ma2.s0, ma2.E2, null);
         this.t1.F(chatDialog);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void S3(ChatUser chatUser, final ChatDialog chatDialog, DialogInterface dialogInterface, int i) {
-        q3(chatUser, true, new dx0() { // from class: tx
-            @Override // defpackage.dx0
+    public /* synthetic */ void R3(ChatUser chatUser, final ChatDialog chatDialog, DialogInterface dialogInterface, int i) {
+        p3(chatUser, true, new p11() { // from class: my
+            @Override // defpackage.p11
             public final void a() {
-                ChatPropertiesFragment.this.R3(chatDialog);
+                ChatPropertiesFragment.this.Q3(chatDialog);
             }
         });
         dialogInterface.dismiss();
     }
 
-    private void T3(int i, Bundle bundle) {
+    private void S3(int i, Bundle bundle) {
         NavHostFragment.o2(this).K(i, bundle);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
+    public void T3() {
+        s3();
+        this.v1.d(ma2.s0, ma2.E2, null);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
     public void U3() {
-        t3();
-        this.v1.d(c12.v0, c12.J2, null);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public void V3() {
         this.U0.X(this.T0);
-        e4();
-        new c21().a(H(), this);
+        d4();
+        new s61().a(H(), this);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void W3(ti0 ti0Var, ChatDialog chatDialog) {
-        n4(true);
-        if (ti0Var.c() == x12.Z) {
+    public void V3(gl0 gl0Var, ChatDialog chatDialog) {
+        m4(true);
+        if (gl0Var.c() == hb2.Z) {
             this.t1.x(this.T0);
             return;
         }
-        if (ti0Var.c() == x12.s) {
+        if (gl0Var.c() == hb2.s) {
             this.t1.w(this.T0);
             return;
         }
-        if (ti0Var.c() == x12.x || ti0Var.c() == x12.S1 || ti0Var.c() == x12.F) {
+        if (gl0Var.c() == hb2.x || gl0Var.c() == hb2.S1 || gl0Var.c() == hb2.F) {
             if (chatDialog.type != 1) {
-                this.x1.b(new c61().a(chatDialog.type));
+                this.x1.b(new bb1().a(chatDialog.type));
             }
             this.t1.F(chatDialog);
             return;
         }
-        int c2 = ti0Var.c();
-        int i = x12.l;
-        if (c2 != i && ti0Var.c() != x12.t0) {
-            if (ti0Var.c() == x12.D0) {
-                k4(this.t1.l1(chatDialog.titleUser));
+        int c2 = gl0Var.c();
+        int i = hb2.l;
+        if (c2 != i && gl0Var.c() != hb2.t0) {
+            if (gl0Var.c() == hb2.D0) {
+                j4(this.t1.l1(chatDialog.titleUser));
             }
         } else {
             ChatUser l1 = this.t1.l1(chatDialog.titleUser);
-            if (ti0Var.c() == i) {
-                j4(l1, chatDialog);
+            if (gl0Var.c() == i) {
+                i4(l1, chatDialog);
             } else {
-                p3(l1, false);
+                o3(l1, false);
             }
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void X3(ChatDialog chatDialog) {
+    public void W3(ChatDialog chatDialog) {
         Bundle bundle = new Bundle();
         bundle.putLong("chat_id", chatDialog.id);
-        jl1.a aVar = new jl1.a();
+        rr1.a aVar = new rr1.a();
         if (this.w1.a()) {
             n2();
         } else {
-            aVar.g(c12.J2, false);
+            aVar.g(ma2.E2, false);
         }
-        this.v1.b(this.w1.a() ? c12.z0 : c12.v0, c12.M2, bundle, aVar.a());
+        this.v1.b(this.w1.a() ? ma2.w0 : ma2.s0, ma2.H2, bundle, aVar.a());
     }
 
-    private void Y3(boolean z) {
+    private void X3(boolean z) {
         if (this.h1 != null) {
-            this.h1.setText(m42.b(i0(), "", z));
+            this.h1.setText(ge2.b(i0(), "", z));
         }
         ChatDialog J = this.t1.J(this.T0);
         if (this.d1 != null && J != null && J.type == 3 && J.hasPermissionAdmin() && !J.isClosed()) {
             this.d1.setVisibility(z ? 0 : 8);
         }
-        q4();
+        p4();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void Z3() {
-        c4(null, x3(), false);
-        q4();
+    public void Y3() {
+        b4(null, w3(), false);
+        p4();
     }
 
-    private boolean a4() {
+    private boolean Z3() {
         ChatDialog J = this.t1.J(this.T0);
         if (J == null || J.type == 1 || !J.hasPermissionAdmin() || J.isClosed()) {
             return false;
@@ -731,31 +558,31 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         if (resources == null) {
             return false;
         }
-        AlertDialog.Builder builder = new AlertDialog.Builder(H);
-        builder.setItems(this.r1.d() == null ? new CharSequence[]{resources.getString(x12.P0), resources.getString(x12.O0)} : new CharSequence[]{resources.getString(x12.P0), resources.getString(x12.O0), resources.getString(x12.H1)}, new g());
-        builder.show();
+        zh1 zh1Var = new zh1(H);
+        zh1Var.E(this.r1.d() == null ? new CharSequence[]{resources.getString(hb2.P0), resources.getString(hb2.O0)} : new CharSequence[]{resources.getString(hb2.P0), resources.getString(hb2.O0), resources.getString(hb2.H1)}, new g());
+        zh1Var.w();
         return true;
     }
 
-    private void b4(Locale locale) {
-        this.z1.a(this, NavHostFragment.o2(this), locale, new k2.a() { // from class: ux
+    private void a4(Locale locale) {
+        this.z1.a(this, NavHostFragment.o2(this), locale, new k2.a() { // from class: ny
             @Override // net.metaquotes.channels.k2.a
             public final void a(Locale locale2) {
-                ChatPropertiesFragment.this.d4(locale2);
+                ChatPropertiesFragment.this.c4(locale2);
             }
         });
     }
 
-    private void c4(Bitmap bitmap, String str, boolean z) {
+    private void b4(Bitmap bitmap, String str, boolean z) {
         this.q1 = bitmap;
         h hVar = this.r1;
         if (hVar != null) {
             hVar.j(bitmap);
         }
         if (this.g1 != null) {
-            fb fbVar = new fb(N(), ns2.b(str), str, bitmap);
-            fbVar.b();
-            this.g1.setImageDrawable(fbVar);
+            jb jbVar = new jb(N(), g53.b(str), str, bitmap);
+            jbVar.b();
+            this.g1.setImageDrawable(jbVar);
             this.g1.setVisibility(z ? 4 : 0);
         }
         ProgressBar progressBar = this.i1;
@@ -765,7 +592,7 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void d4(Locale locale) {
+    public void c4(Locale locale) {
         this.n1 = locale;
         h hVar = this.r1;
         if (hVar != null) {
@@ -778,10 +605,10 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
             this.n1 = this.y1.getDefault();
         }
         this.l1.setText(this.y1.d(this.n1, Locale.ENGLISH));
-        q4();
+        p4();
     }
 
-    private void e4() {
+    private void d4() {
         int i;
         String str;
         ChatDialog J = this.t1.J(this.T0);
@@ -798,12 +625,12 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
                 textInput.setEnabled(true);
                 this.V0.setVisibility(0);
                 short s = J.type;
-                this.V0.setLeftHint(m42.a(i0(), s != 2 ? s != 3 ? x12.z1 : x12.f : x12.Z0, true));
+                this.V0.setLeftHint(ge2.a(i0(), s != 2 ? s != 3 ? hb2.z1 : hb2.f : hb2.Z0, true));
             }
         }
         if (this.W0 != null) {
             if (J.type == 1) {
-                str = jd0.a(J);
+                str = lf0.a(J);
                 i = 0;
             } else {
                 i = (z || TextUtils.isEmpty(J.name)) ? 8 : 0;
@@ -867,24 +694,24 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         short s3 = J.type;
         if (s3 == 2) {
             if (J.isLimited()) {
-                K2(x12.I);
+                J2(hb2.I);
                 return;
             } else {
-                K2(x12.v0);
+                J2(hb2.v0);
                 return;
             }
         }
         if (s3 != 3) {
-            L2(jd0.a(J));
+            K2(lf0.a(J));
         } else if (J.isPublic()) {
-            K2(x12.W);
+            J2(hb2.W);
         } else {
-            K2(x12.V);
+            J2(hb2.V);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void f4() {
+    public void e4() {
         MaterialCheckedView materialCheckedView;
         ChatDialog J = this.t1.J(this.T0);
         if (J == null || (materialCheckedView = this.m1) == null) {
@@ -894,27 +721,27 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         this.m1.setVisibility((J.isHidden() && J.type == 3) ? 8 : 0);
     }
 
-    private void g4() {
+    private void f4() {
         if (this.T0 == 0) {
-            this.T0 = new cl(L()).e();
+            this.T0 = new ul(L()).e();
         }
         ChatDialog J = this.t1.J(this.T0);
         if (J == null) {
-            t3();
+            s3();
             return;
         }
         if (this.r1 == null) {
-            this.r1 = y3(J);
+            this.r1 = x3(J);
         }
         if (this.s1 == null) {
             this.s1 = this.r1;
         }
         int i = 8;
         this.Z0.setVisibility(J.type != 1 && J.canInviteUser() && this.A1.a() ? 0 : 8);
-        this.Z0.setOnClickListener(new View.OnClickListener() { // from class: vx
+        this.Z0.setOnClickListener(new View.OnClickListener() { // from class: oy
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                ChatPropertiesFragment.this.P3(view);
+                ChatPropertiesFragment.this.O3(view);
             }
         });
         this.h1.setVisibility(8);
@@ -927,14 +754,14 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
             this.c1.setText(J.inviteLink);
         }
         boolean c2 = this.C1.c(this.t1.l1(J.titleUser));
-        uo2.a(this.W0, Integer.valueOf(c2 ? u02.u : 0));
+        w03.a(this.W0, Integer.valueOf(c2 ? ea2.t : 0));
         if (!c2) {
-            uo2.a(this.W0, Integer.valueOf(J.isVerified() ? u02.T : 0));
+            w03.a(this.W0, Integer.valueOf(J.isVerified() ? ea2.S : 0));
         }
-        h4(this.r1);
+        g4(this.r1);
     }
 
-    private void h4(h hVar) {
+    private void g4(h hVar) {
         TextInput textInput = this.V0;
         if (textInput != null) {
             textInput.setText(hVar.g());
@@ -963,21 +790,21 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         MaterialCheckedView materialCheckedView = this.k1;
         if (materialCheckedView != null) {
             materialCheckedView.setChecked(hVar.i());
-            Y3(this.k1.isChecked());
+            X3(this.k1.isChecked());
         }
         MaterialCheckedView materialCheckedView2 = this.j1;
         if (materialCheckedView2 != null) {
             materialCheckedView2.setChecked(hVar.h());
         }
-        if (this.G1.m().f() == null) {
-            this.G1.o(hVar.h);
+        if (this.G1.g().f() == null) {
+            this.G1.h(hVar.h);
         }
-        d4(hVar.f);
+        c4(hVar.f);
         this.U0.n();
-        q4();
+        p4();
     }
 
-    private void i4() {
+    private void h4() {
         FragmentActivity H = H();
         View s0 = s0();
         if (H == null || s0 == null) {
@@ -999,76 +826,77 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         }
     }
 
-    private void j4(final ChatUser chatUser, final ChatDialog chatDialog) {
-        n4(false);
-        new sc1(R1(), c22.b).p(p0(x12.n, chatUser.name)).B(x12.l, new DialogInterface.OnClickListener() { // from class: qx
+    private void i4(final ChatUser chatUser, final ChatDialog chatDialog) {
+        m4(false);
+        new zh1(R1()).u(p0(hb2.n, chatUser.name)).K(hb2.l, new DialogInterface.OnClickListener() { // from class: jy
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i) {
-                ChatPropertiesFragment.this.Q3(chatUser, dialogInterface, i);
+                ChatPropertiesFragment.this.P3(chatUser, dialogInterface, i);
             }
-        }).l(x12.m, new DialogInterface.OnClickListener() { // from class: rx
+        }).M(hb2.m, new DialogInterface.OnClickListener() { // from class: ky
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i) {
-                ChatPropertiesFragment.this.S3(chatUser, chatDialog, dialogInterface, i);
+                ChatPropertiesFragment.this.R3(chatUser, chatDialog, dialogInterface, i);
             }
-        }).q();
+        }).w();
     }
 
-    private void k4(ChatUser chatUser) {
-        n4(false);
+    private void j4(ChatUser chatUser) {
+        m4(false);
         if (chatUser == null) {
             return;
         }
-        kn l3 = new kn().l3(chatUser);
-        l3.B2(M(), l3.q0());
+        co k3 = new co().k3(chatUser);
+        k3.A2(M(), k3.q0());
     }
 
-    private void l4() {
+    private void k4() {
         FragmentActivity H = H();
         ChatDialog J = this.t1.J(this.T0);
         if (H == null || J == null) {
             return;
         }
-        List w3 = w3();
-        int i = c12.q2;
+        List v3 = v3();
+        int i = ma2.l2;
         View findViewById = H.findViewById(i);
         if (findViewById == null && s0() != null && s0().getRootView() != null) {
             findViewById = s0().getRootView().findViewById(i);
         }
-        this.u1.b(new uv1(H).f(w3).g(new e(J)), findViewById);
+        this.u1.c(new f42(H).f(v3).g(new e(J)), findViewById);
     }
 
-    private void m4() {
-        o5.v(this.e1);
+    private void l4() {
+        p5.v(this.e1);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void n4(boolean z) {
+    public void m4(boolean z) {
         if (z) {
-            o5.j(this.a1, 50);
+            p5.j(this.a1, 50);
         } else {
-            o5.h(this.a1, 50);
+            p5.h(this.a1, 50);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void o4(Object obj) {
+    public void n4(Object obj) {
         String str = obj instanceof ChatDialog ? ((ChatDialog) obj).name : "??";
-        final ux0 C2 = new ux0().C2(u02.q, j02.u);
-        C2.D2(p0(x12.E, str)).E2(o0(x12.A1), new View.OnClickListener() { // from class: wx
-            @Override // android.view.View.OnClickListener
-            public final void onClick(View view) {
-                ux0.this.n2();
+        zh1 zh1Var = new zh1(Q1());
+        zh1Var.G(p0(hb2.E, str));
+        zh1Var.M(hb2.A1, new DialogInterface.OnClickListener() { // from class: py
+            @Override // android.content.DialogInterface.OnClickListener
+            public final void onClick(DialogInterface dialogInterface, int i) {
+                dialogInterface.dismiss();
             }
         });
-        C2.B2(c0(), null);
+        zh1Var.w();
     }
 
-    private void p3(ChatUser chatUser, boolean z) {
-        q3(chatUser, z, null);
+    private void o3(ChatUser chatUser, boolean z) {
+        p3(chatUser, z, null);
     }
 
-    private void p4() {
+    private void o4() {
         ChatDialog J = this.t1.J(this.T0);
         if (J == null) {
             return;
@@ -1095,47 +923,47 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
             isLimited = materialCheckedView2.isChecked();
         }
         boolean z3 = isLimited;
-        String x3 = x3();
-        String u3 = u3();
-        int a2 = wt.a(this.n1);
+        String w3 = w3();
+        String t3 = t3();
+        int a2 = ou.a(this.n1);
         String str = J.inviteLink;
         if (this.c1 != null && z2 && J.type == 3 && J.hasPermissionAdmin() && !J.isClosed() && !TextUtils.isEmpty(this.c1.getText()) && !I1.matcher(this.c1.getText()).matches()) {
-            m4();
+            l4();
             return;
         }
-        n4(true);
+        m4(true);
         EditText editText2 = this.c1;
         if (editText2 != null) {
             str = z2 ? editText2.getText().toString() : "";
         }
-        z3();
+        y3();
         this.t1.c1(this.T0, this.q1);
-        this.t1.y(this.T0, x3, z2, z3, false, u3, obj, str, a2);
+        this.t1.y(this.T0, w3, z2, z3, false, t3, obj, str, a2);
     }
 
-    private void q3(final ChatUser chatUser, boolean z, final dx0 dx0Var) {
-        this.C1.d(chatUser, z, new sx0() { // from class: sx
-            @Override // defpackage.sx0
+    private void p3(final ChatUser chatUser, boolean z, final p11 p11Var) {
+        this.C1.d(chatUser, z, new e21() { // from class: ly
+            @Override // defpackage.e21
             public final void a(Object obj) {
-                ChatPropertiesFragment.this.F3(chatUser, dx0Var, (Boolean) obj);
+                ChatPropertiesFragment.this.E3(chatUser, p11Var, (Boolean) obj);
             }
         });
     }
 
-    private void q4() {
+    private void p4() {
         Button button = this.o1;
         if (button != null) {
-            button.setEnabled(r3());
-            this.o1.setVisibility(D3() ? 0 : 8);
+            button.setEnabled(q3());
+            this.o1.setVisibility(C3() ? 0 : 8);
         }
     }
 
-    private boolean r3() {
-        return this.V0.getVisibility() == 8 || x3().length() >= 1;
+    private boolean q3() {
+        return this.V0.getVisibility() == 8 || w3().length() >= 1;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void s3(int i) {
+    public void r3(int i) {
         FragmentActivity H = H();
         int[] iArr = new int[1];
         ChatUser O = this.t1.O(this.T0, i, iArr);
@@ -1152,16 +980,16 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         }
         if ((iArr[0] & 4) == 0 || J.hasPermissionAdmin()) {
             if ((iArr[0] & 2) == 0 || J.hasPermissionAdmin()) {
-                AlertDialog.Builder builder = new AlertDialog.Builder(H);
+                zh1 zh1Var = new zh1(H);
                 int i2 = iArr[0];
-                builder.setTitle(x12.T).setSingleChoiceItems(new CharSequence[]{H.getString(x12.g), H.getString(x12.Q), H.getString(x12.B0), H.getString(x12.X), H.getString(x12.Y)}, i2 != 1 ? i2 != 3 ? i2 != 7 ? 3 : 0 : 1 : 2, new f(J, O));
-                builder.setNegativeButton(x12.d, (DialogInterface.OnClickListener) null);
-                builder.create().show();
+                zh1Var.R(hb2.T).Q(new CharSequence[]{H.getString(hb2.g), H.getString(hb2.Q), H.getString(hb2.B0), H.getString(hb2.X), H.getString(hb2.Y)}, i2 != 1 ? i2 != 3 ? i2 != 7 ? 3 : 0 : 1 : 2, new f(J, O));
+                zh1Var.I(hb2.d, null);
+                zh1Var.a().show();
             }
         }
     }
 
-    private void t3() {
+    private void s3() {
         if (this.w1.a()) {
             this.v1.c(this);
         } else {
@@ -1169,17 +997,17 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         }
     }
 
-    private String u3() {
+    private String t3() {
         EditText editText = this.X0;
         return editText == null ? "" : editText.getText().toString().trim();
     }
 
-    private String v3() {
+    private String u3() {
         EditText editText = this.b1;
         return editText == null ? "" : editText.getText().toString().trim();
     }
 
-    private List w3() {
+    private List v3() {
         ArrayList arrayList = new ArrayList();
         ChatDialog J = this.t1.J(this.T0);
         if (J == null) {
@@ -1190,49 +1018,233 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         boolean hasPermissionAdmin = J.hasPermissionAdmin();
         boolean isClosed = J.isClosed();
         boolean z2 = J.type == 3;
-        int i = this.C1.c(l1) ? x12.t0 : x12.l;
+        int i = this.C1.c(l1) ? hb2.t0 : hb2.l;
         if (z) {
             if (!J.isMql5SystemUser()) {
-                int i2 = j02.A;
-                arrayList.add(new ti0(i, i2));
-                arrayList.add(new ti0(x12.D0, i2));
+                int i2 = t92.z;
+                arrayList.add(new gl0(i, i2));
+                arrayList.add(new gl0(hb2.D0, i2));
             }
-            arrayList.add(new ti0(x12.x, j02.A));
+            arrayList.add(new gl0(hb2.x, t92.z));
             return arrayList;
         }
         if (hasPermissionAdmin) {
             if (isClosed) {
-                arrayList.add(new ti0(x12.Z));
+                arrayList.add(new gl0(hb2.Z));
             } else {
-                arrayList.add(new ti0(x12.s));
+                arrayList.add(new gl0(hb2.s));
             }
-            arrayList.add(new ti0(x12.F, j02.A));
+            arrayList.add(new gl0(hb2.F, t92.z));
             return arrayList;
         }
         if (z2) {
-            arrayList.add(new ti0(x12.S1, j02.A));
+            arrayList.add(new gl0(hb2.S1, t92.z));
             return arrayList;
         }
-        arrayList.add(new ti0(x12.F, j02.A));
+        arrayList.add(new gl0(hb2.F, t92.z));
         return arrayList;
     }
 
-    private String x3() {
+    private String w3() {
         TextInput textInput = this.V0;
         return textInput == null ? "" : textInput.getText().toString().trim();
     }
 
-    private h y3(ChatDialog chatDialog) {
-        return new h(chatDialog.name, chatDialog.description, chatDialog.links, chatDialog.isLimited(), chatDialog.isPublic(), wt.c(chatDialog.language), chatDialog.isMuted(), this.t1.Y(chatDialog, true));
+    private h x3(ChatDialog chatDialog) {
+        return new h(chatDialog.name, chatDialog.description, chatDialog.links, chatDialog.isLimited(), chatDialog.isPublic(), ou.c(chatDialog.language), chatDialog.isMuted(), this.t1.Y(chatDialog, true));
     }
 
-    private void z3() {
-        o5.p(this.e1);
+    private void y3() {
+        p5.p(this.e1);
     }
 
-    public boolean C3() {
+    private void z3(View view) {
+        this.Z0 = view.findViewById(ma2.i);
+        this.V0 = (TextInput) view.findViewById(ma2.r1);
+        this.W0 = (TextView) view.findViewById(ma2.s1);
+        this.X0 = (EditText) view.findViewById(ma2.F0);
+        this.Y0 = (TextView) view.findViewById(ma2.G0);
+        this.b1 = (EditText) view.findViewById(ma2.S1);
+        this.c1 = (EditText) view.findViewById(ma2.H1);
+        this.d1 = (LinearLayout) view.findViewById(ma2.G1);
+        this.e1 = (TextView) view.findViewById(ma2.I1);
+        this.f1 = (TextView) view.findViewById(ma2.T1);
+        this.j1 = (MaterialCheckedView) view.findViewById(ma2.R1);
+        this.k1 = (MaterialCheckedView) view.findViewById(ma2.b3);
+        this.l1 = (ValueField) view.findViewById(ma2.L1);
+        this.m1 = (MaterialCheckedView) view.findViewById(ma2.z2);
+        this.p1 = (TextView) view.findViewById(ma2.f2);
+        this.h1 = (TextView) view.findViewById(ma2.o);
+        this.g1 = (ImageView) view.findViewById(ma2.m);
+        this.i1 = (ProgressBar) view.findViewById(ma2.n);
+        TextInput textInput = this.V0;
+        if (textInput != null) {
+            textInput.c(new b21() { // from class: qy
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void afterTextChanged(Editable editable) {
+                    a21.a(this, editable);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.b(this, charSequence, i, i2, i3);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.c(this, charSequence, i, i2, i3);
+                }
+
+                @Override // defpackage.b21
+                public final void q(String str) {
+                    ChatPropertiesFragment.this.F3(str);
+                }
+            });
+            this.V0.setEnabled(false);
+        }
+        EditText editText = this.X0;
+        if (editText != null) {
+            editText.setEnabled(false);
+            this.X0.addTextChangedListener(new b21() { // from class: ry
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void afterTextChanged(Editable editable) {
+                    a21.a(this, editable);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.b(this, charSequence, i, i2, i3);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.c(this, charSequence, i, i2, i3);
+                }
+
+                @Override // defpackage.b21
+                public final void q(String str) {
+                    ChatPropertiesFragment.this.G3(str);
+                }
+            });
+        }
+        this.b1.addTextChangedListener(new b21() { // from class: sy
+            @Override // android.text.TextWatcher
+            public /* synthetic */ void afterTextChanged(Editable editable) {
+                a21.a(this, editable);
+            }
+
+            @Override // android.text.TextWatcher
+            public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                a21.b(this, charSequence, i, i2, i3);
+            }
+
+            @Override // android.text.TextWatcher
+            public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                a21.c(this, charSequence, i, i2, i3);
+            }
+
+            @Override // defpackage.b21
+            public final void q(String str) {
+                ChatPropertiesFragment.this.H3(str);
+            }
+        });
+        MaterialCheckedView materialCheckedView = this.j1;
+        if (materialCheckedView != null) {
+            materialCheckedView.setVisibility(8);
+            this.j1.setOnClickListener(new View.OnClickListener() { // from class: ty
+                @Override // android.view.View.OnClickListener
+                public final void onClick(View view2) {
+                    ChatPropertiesFragment.this.I3(view2);
+                }
+            });
+        }
+        MaterialCheckedView materialCheckedView2 = this.k1;
+        if (materialCheckedView2 != null) {
+            materialCheckedView2.setVisibility(8);
+            this.k1.setOnClickListener(new View.OnClickListener() { // from class: uy
+                @Override // android.view.View.OnClickListener
+                public final void onClick(View view2) {
+                    ChatPropertiesFragment.this.J3(view2);
+                }
+            });
+        }
+        MaterialCheckedView materialCheckedView3 = this.m1;
+        if (materialCheckedView3 != null) {
+            materialCheckedView3.setOnClickListener(new View.OnClickListener() { // from class: vy
+                @Override // android.view.View.OnClickListener
+                public final void onClick(View view2) {
+                    ChatPropertiesFragment.this.K3(view2);
+                }
+            });
+        }
+        ValueField valueField = this.l1;
+        if (valueField != null) {
+            valueField.setVisibility(8);
+            this.l1.setOnClickListener(this);
+        }
+        EditText editText2 = this.b1;
+        if (editText2 != null) {
+            editText2.setEnabled(false);
+        }
+        TextView textView = this.p1;
+        if (textView != null) {
+            textView.setVisibility(8);
+        }
+        ImageView imageView = this.g1;
+        if (imageView != null) {
+            imageView.setOnClickListener(this);
+        }
+        EditText editText3 = this.c1;
+        if (editText3 != null) {
+            editText3.addTextChangedListener(new b21() { // from class: hy
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void afterTextChanged(Editable editable) {
+                    a21.a(this, editable);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.b(this, charSequence, i, i2, i3);
+                }
+
+                @Override // android.text.TextWatcher
+                public /* synthetic */ void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+                    a21.c(this, charSequence, i, i2, i3);
+                }
+
+                @Override // defpackage.b21
+                public final void q(String str) {
+                    ChatPropertiesFragment.this.L3(str);
+                }
+            });
+            view.findViewById(ma2.J1).setOnClickListener(new View.OnClickListener() { // from class: iy
+                @Override // android.view.View.OnClickListener
+                public final void onClick(View view2) {
+                    ChatPropertiesFragment.this.M3(view2);
+                }
+            });
+        }
+    }
+
+    public boolean B3() {
         MaterialCheckedView materialCheckedView = this.m1;
         return materialCheckedView != null && materialCheckedView.isChecked();
+    }
+
+    @Override // net.metaquotes.channels.i
+    public void I2(Menu menu, MenuInflater menuInflater) {
+        ChatDialog J = this.t1.J(this.T0);
+        if (J == null || J.isPreSubscribe()) {
+            return;
+        }
+        MenuItem add = menu.add(0, ma2.l2, 0, hb2.i1);
+        add.setIcon(new v20(N()).c(ea2.x));
+        add.setEnabled(true);
+        add.setShowAsAction(2);
+        View actionView = add.getActionView();
+        if (actionView != null) {
+            actionView.setContentDescription(i0().getString(hb2.H0));
+        }
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -1241,13 +1253,13 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
         if (i2 == -1 && i == H1 && intent != null) {
             try {
                 Uri data = intent.getData();
-                Bitmap s = d2.s(H(), data);
+                Bitmap s = e2.s(H(), data);
                 if (s != null) {
-                    this.G1.o(s);
+                    this.G1.h(s);
                     Bundle bundle = new Bundle();
-                    bundle.putSerializable("VIEW_MODEL_CLASS", fy.class);
-                    bundle.putInt("NAV_BACK_STACK", c12.d0);
-                    T3(c12.Q2, bundle);
+                    bundle.putSerializable("VIEW_MODEL_CLASS", xy.class);
+                    bundle.putInt("NAV_BACK_STACK", ma2.a0);
+                    S3(ma2.L2, bundle);
                     return;
                 }
                 this.B1.a("Chat", "unable to read avatar image from \"" + data + "\"");
@@ -1255,25 +1267,9 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
                 this.B1.a("Chat", "unable to process avatar image: out of memory");
                 System.gc();
                 if (H() != null) {
-                    M2(x12.i);
+                    L2(hb2.i);
                 }
             }
-        }
-    }
-
-    @Override // net.metaquotes.channels.i
-    public void J2(Menu menu, MenuInflater menuInflater) {
-        ChatDialog J = this.t1.J(this.T0);
-        if (J == null || J.isPreSubscribe()) {
-            return;
-        }
-        MenuItem add = menu.add(0, c12.q2, 0, x12.i1);
-        add.setIcon(new v10(N()).c(u02.y));
-        add.setEnabled(true);
-        add.setShowAsAction(2);
-        View actionView = add.getActionView();
-        if (actionView != null) {
-            actionView.setContentDescription(i0().getString(x12.H0));
         }
     }
 
@@ -1284,35 +1280,35 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        return layoutInflater.inflate(p12.v, viewGroup, false);
+        return layoutInflater.inflate(za2.v, viewGroup, false);
     }
 
     @Override // androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
-        if (menuItem.getItemId() != c12.q2) {
+        if (menuItem.getItemId() != ma2.l2) {
             return super.c1(menuItem);
         }
-        l4();
+        k4();
         return true;
     }
 
     @Override // net.metaquotes.channels.i, androidx.fragment.app.f, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        g4();
+        f4();
         this.t1.N(this.T0);
         Publisher.subscribe(1041, this.F1);
         Publisher.subscribe(1020, this.E1);
         Publisher.subscribe(1030, this.D1);
+        d4();
         e4();
-        f4();
-        new c21().a(H(), this);
+        new s61().a(H(), this);
     }
 
     @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
-        this.r1 = new h(x3(), u3(), v3(), B3(), E3(), this.n1, C3(), this.q1);
+        this.r1 = new h(w3(), t3(), u3(), A3(), D3(), this.n1, B3(), this.q1);
         Publisher.unsubscribe(1030, this.D1);
         Publisher.unsubscribe(1020, this.E1);
         Publisher.unsubscribe(1041, this.F1);
@@ -1321,25 +1317,25 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
     @Override // net.metaquotes.channels.i, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        ui1 s = NavHostFragment.o2(this).s(c12.d0);
-        this.G1 = (fy) new androidx.lifecycle.f0(s, rv0.a(R1(), s)).b(fy.class);
-        View inflate = LayoutInflater.from(view.getContext()).inflate(p12.O, (ViewGroup) view, false);
-        A3(inflate);
-        RecyclerView recyclerView = (RecyclerView) view.findViewById(c12.o3);
+        e1.j(view).c().a();
+        this.G1 = (xy) new androidx.lifecycle.f0(NavHostFragment.o2(this).s(ma2.a0)).b(xy.class);
+        View inflate = LayoutInflater.from(view.getContext()).inflate(za2.N, (ViewGroup) view, false);
+        z3(inflate);
+        RecyclerView recyclerView = (RecyclerView) view.findViewById(ma2.j3);
         recyclerView.h(new androidx.recyclerview.widget.f(view.getContext(), 1));
-        wy wyVar = new wy(N(), this.t1);
-        this.U0 = wyVar;
-        wyVar.P(inflate);
+        oz ozVar = new oz(N(), this.t1);
+        this.U0 = ozVar;
+        ozVar.P(inflate);
         this.U0.W(new d());
         recyclerView.setAdapter(this.U0);
-        this.a1 = view.findViewById(c12.b2);
-        Button button = (Button) view.findViewById(c12.R3);
+        this.a1 = view.findViewById(ma2.W1);
+        Button button = (Button) view.findViewById(ma2.L3);
         this.o1 = button;
         button.setOnClickListener(this);
-        this.G1.m().j(t0(), new yp1() { // from class: nx
-            @Override // defpackage.yp1
+        this.G1.g().j(t0(), new zx1() { // from class: gy
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                ChatPropertiesFragment.this.O3((Bitmap) obj);
+                ChatPropertiesFragment.this.N3((Bitmap) obj);
             }
         });
     }
@@ -1350,16 +1346,16 @@ public class ChatPropertiesFragment extends t1 implements View.OnClickListener {
             return;
         }
         int id = view.getId();
-        if (id == c12.m) {
-            a4();
+        if (id == ma2.m) {
+            Z3();
             return;
         }
-        if (id == c12.f) {
-            t3();
-        } else if (id == c12.Q1) {
-            b4(this.n1);
-        } else if (id == c12.R3) {
-            p4();
+        if (id == ma2.f) {
+            s3();
+        } else if (id == ma2.L1) {
+            a4(this.n1);
+        } else if (id == ma2.L3) {
+            o4();
         }
     }
 }

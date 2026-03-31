@@ -4,10 +4,10 @@ import android.content.Context;
 import android.content.ServiceConnection;
 import android.os.HandlerThread;
 import com.google.android.gms.common.ConnectionResult;
-import defpackage.uu3;
+import defpackage.xa4;
 import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class d {
     private static final Object a = new Object();
@@ -47,11 +47,11 @@ public abstract class d {
         }
     }
 
-    protected abstract ConnectionResult c(uu3 uu3Var, ServiceConnection serviceConnection, String str, Executor executor);
+    protected abstract ConnectionResult c(xa4 xa4Var, ServiceConnection serviceConnection, String str, Executor executor);
 
-    protected abstract void d(uu3 uu3Var, ServiceConnection serviceConnection, String str);
+    protected abstract void d(xa4 xa4Var, ServiceConnection serviceConnection, String str);
 
     public final void e(String str, String str2, int i, ServiceConnection serviceConnection, String str3, boolean z) {
-        d(new uu3(str, str2, 4225, z), serviceConnection, str3);
+        d(new xa4(str, str2, 4225, z), serviceConnection, str3);
     }
 }

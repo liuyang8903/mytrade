@@ -11,14 +11,14 @@ import java.io.FileOutputStream;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ZipFileWorker extends Worker {
     public ZipFileWorker(Context context, WorkerParameters workerParameters) {
         super(context, workerParameters);
     }
 
-    private c.a q(String str) {
+    private c.a u(String str) {
         File file = new File(str);
         String str2 = str + ".zip";
         FileOutputStream fileOutputStream = new FileOutputStream(str2);
@@ -38,6 +38,7 @@ public class ZipFileWorker extends Worker {
                         zipOutputStream.write(bArr, 0, read);
                     }
                     fileInputStream.close();
+                    zipOutputStream.closeEntry();
                     zipOutputStream.close();
                     fileOutputStream.close();
                     return !file.delete() ? c.a.a() : c.a.d(new b.a().h("FILE_PATH", str2).a());
@@ -56,9 +57,9 @@ public class ZipFileWorker extends Worker {
     }
 
     @Override // androidx.work.Worker
-    public c.a o() {
+    public c.a q() {
         try {
-            return q(e().f("FILE_PATH"));
+            return u(e().f("FILE_PATH"));
         } catch (Exception unused) {
             return c.a.a();
         }

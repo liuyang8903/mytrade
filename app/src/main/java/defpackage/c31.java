@@ -1,27 +1,38 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
-import java.util.concurrent.Future;
+import android.content.Context;
+import java.nio.ByteBuffer;
+import net.metaquotes.metatrader4.R;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class c31 {
-    public static final c30 a(t21 t21Var) {
-        return e31.a(t21Var);
+public class c31 extends g31 {
+    public c31(Context context) {
+        super(context);
     }
 
-    public static final void c(z70 z70Var, CancellationException cancellationException) {
-        e31.c(z70Var, cancellationException);
+    @Override // m41.c
+    public int a(int i) {
+        return R.string.period;
     }
 
-    public static final void e(wi wiVar, Future future) {
-        d31.a(wiVar, future);
+    @Override // m41.c
+    public int getCount() {
+        return 1;
     }
 
-    public static final void f(z70 z70Var) {
-        e31.e(z70Var);
+    @Override // m41.c
+    public int getType(int i) {
+        return 1;
     }
 
-    public static final void g(t21 t21Var) {
-        e31.f(t21Var);
+    @Override // defpackage.g31
+    public void k(int i, Object obj, ByteBuffer byteBuffer) {
+        byteBuffer.asIntBuffer().put(((Integer) obj).intValue());
+    }
+
+    @Override // defpackage.g31
+    public String r(int i, ByteBuffer byteBuffer) {
+        return String.valueOf(byteBuffer.asIntBuffer().get());
     }
 }

@@ -2,20 +2,21 @@ package androidx.emoji2.text;
 
 import android.graphics.Typeface;
 import android.util.SparseArray;
-import defpackage.mf1;
-import defpackage.ow1;
-import defpackage.xq2;
+import defpackage.b52;
+import defpackage.j33;
+import defpackage.kl1;
 import java.nio.ByteBuffer;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class l {
-    private final mf1 a;
+    private final kl1 a;
     private final char[] b;
-    private final a c = new a(1024);
+    private final a c = new a(Segment.SHARE_MINIMUM);
     private final Typeface d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         private final SparseArray a;
         private m b;
@@ -54,15 +55,15 @@ public final class l {
         }
     }
 
-    private l(Typeface typeface, mf1 mf1Var) {
+    private l(Typeface typeface, kl1 kl1Var) {
         this.d = typeface;
-        this.a = mf1Var;
-        this.b = new char[mf1Var.k() * 2];
-        a(mf1Var);
+        this.a = kl1Var;
+        this.b = new char[kl1Var.k() * 2];
+        a(kl1Var);
     }
 
-    private void a(mf1 mf1Var) {
-        int k = mf1Var.k();
+    private void a(kl1 kl1Var) {
+        int k = kl1Var.k();
         for (int i = 0; i < k; i++) {
             m mVar = new m(this, i);
             Character.toChars(mVar.f(), this.b, i * 2);
@@ -72,10 +73,10 @@ public final class l {
 
     public static l b(Typeface typeface, ByteBuffer byteBuffer) {
         try {
-            xq2.a("EmojiCompat.MetadataRepo.create");
+            j33.a("EmojiCompat.MetadataRepo.create");
             return new l(typeface, k.b(byteBuffer));
         } finally {
-            xq2.b();
+            j33.b();
         }
     }
 
@@ -83,7 +84,7 @@ public final class l {
         return this.b;
     }
 
-    public mf1 d() {
+    public kl1 d() {
         return this.a;
     }
 
@@ -100,8 +101,8 @@ public final class l {
     }
 
     void h(m mVar) {
-        ow1.h(mVar, "emoji metadata cannot be null");
-        ow1.b(mVar.c() > 0, "invalid metadata codepoint length");
+        b52.h(mVar, "emoji metadata cannot be null");
+        b52.b(mVar.c() > 0, "invalid metadata codepoint length");
         this.c.c(mVar, 0, mVar.c() - 1);
     }
 }

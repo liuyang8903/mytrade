@@ -1,25 +1,93 @@
 package defpackage;
 
-import android.R;
+import defpackage.bb;
+import defpackage.e22;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class f22 {
-    public static final int[] a = {R.attr.color, R.attr.alpha, R.attr.lStar, net.metaquotes.metatrader4.R.attr.alpha, net.metaquotes.metatrader4.R.attr.lStar};
-    public static final int[] b = {net.metaquotes.metatrader4.R.attr.fontProviderAuthority, net.metaquotes.metatrader4.R.attr.fontProviderCerts, net.metaquotes.metatrader4.R.attr.fontProviderFetchStrategy, net.metaquotes.metatrader4.R.attr.fontProviderFetchTimeout, net.metaquotes.metatrader4.R.attr.fontProviderPackage, net.metaquotes.metatrader4.R.attr.fontProviderQuery, net.metaquotes.metatrader4.R.attr.fontProviderSystemFontFamily};
-    public static final int[] c = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.font, net.metaquotes.metatrader4.R.attr.fontStyle, net.metaquotes.metatrader4.R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.fontWeight, net.metaquotes.metatrader4.R.attr.ttcIndex};
-    public static final int[] d = {R.attr.startColor, R.attr.endColor, R.attr.type, R.attr.centerX, R.attr.centerY, R.attr.gradientRadius, R.attr.tileMode, R.attr.centerColor, R.attr.startX, R.attr.startY, R.attr.endX, R.attr.endY};
-    public static final int[] e = {R.attr.color, R.attr.offset};
-    public static final int[] f = {R.attr.orientation, R.attr.clipToPadding, R.attr.descendantFocusability, net.metaquotes.metatrader4.R.attr.fastScrollEnabled, net.metaquotes.metatrader4.R.attr.fastScrollHorizontalThumbDrawable, net.metaquotes.metatrader4.R.attr.fastScrollHorizontalTrackDrawable, net.metaquotes.metatrader4.R.attr.fastScrollVerticalThumbDrawable, net.metaquotes.metatrader4.R.attr.fastScrollVerticalTrackDrawable, net.metaquotes.metatrader4.R.attr.layoutManager, net.metaquotes.metatrader4.R.attr.reverseLayout, net.metaquotes.metatrader4.R.attr.spanCount, net.metaquotes.metatrader4.R.attr.stackFromEnd};
-    public static final int g = 0;
-    public static final int h = 1;
-    public static final int i = 2;
-    public static final int j = 3;
-    public static final int k = 4;
-    public static final int l = 5;
-    public static final int m = 6;
-    public static final int n = 7;
-    public static final int o = 8;
-    public static final int p = 9;
-    public static final int q = 10;
-    public static final int r = 11;
+    public static f22 a = a().a();
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a {
+        public abstract f22 a();
+
+        public abstract a b(String str);
+
+        public abstract a c(long j);
+
+        public abstract a d(String str);
+
+        public abstract a e(String str);
+
+        public abstract a f(String str);
+
+        public abstract a g(e22.a aVar);
+
+        public abstract a h(long j);
+    }
+
+    public static a a() {
+        return new bb.b().h(0L).g(e22.a.ATTEMPT_MIGRATION).c(0L);
+    }
+
+    public abstract String b();
+
+    public abstract long c();
+
+    public abstract String d();
+
+    public abstract String e();
+
+    public abstract String f();
+
+    public abstract e22.a g();
+
+    public abstract long h();
+
+    public boolean i() {
+        return g() == e22.a.REGISTER_ERROR;
+    }
+
+    public boolean j() {
+        return g() == e22.a.NOT_GENERATED || g() == e22.a.ATTEMPT_MIGRATION;
+    }
+
+    public boolean k() {
+        return g() == e22.a.REGISTERED;
+    }
+
+    public boolean l() {
+        return g() == e22.a.UNREGISTERED;
+    }
+
+    public boolean m() {
+        return g() == e22.a.ATTEMPT_MIGRATION;
+    }
+
+    public abstract a n();
+
+    public f22 o(String str, long j, long j2) {
+        return n().b(str).c(j).h(j2).a();
+    }
+
+    public f22 p() {
+        return n().b(null).a();
+    }
+
+    public f22 q(String str) {
+        return n().e(str).g(e22.a.REGISTER_ERROR).a();
+    }
+
+    public f22 r() {
+        return n().g(e22.a.NOT_GENERATED).a();
+    }
+
+    public f22 s(String str, String str2, long j, String str3, long j2) {
+        return n().d(str).g(e22.a.REGISTERED).b(str3).f(str2).c(j2).h(j).a();
+    }
+
+    public f22 t(String str) {
+        return n().d(str).g(e22.a.UNREGISTERED).a();
+    }
 }

@@ -1,18 +1,18 @@
 package androidx.work;
 
 import androidx.work.b;
-import defpackage.v11;
-import defpackage.y01;
+import defpackage.j51;
+import defpackage.k61;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class OverwritingInputMerger extends y01 {
-    @Override // defpackage.y01
+public final class OverwritingInputMerger extends j51 {
+    @Override // defpackage.j51
     public b a(List list) {
-        v11.e(list, "inputs");
+        k61.e(list, "inputs");
         b.a aVar = new b.a();
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         Iterator it = list.iterator();

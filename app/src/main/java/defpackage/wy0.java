@@ -1,64 +1,49 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.List;
-import net.metaquotes.metatrader4.R;
-import net.metaquotes.metatrader4.types.IndicatorInfo;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.util.Log;
+import java.lang.reflect.InvocationTargetException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class wy0 extends xy0 {
-    private final IndicatorInfo.GraphInfo b;
+public abstract class wy0 {
 
-    public wy0(Context context) {
-        super(context);
-        this.b = new IndicatorInfo.GraphInfo();
-    }
-
-    @Override // d01.c
-    public int a(int i) {
-        return 0;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public int b(IndicatorInfo indicatorInfo) {
-        return 4;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public void c(int i, IndicatorInfo indicatorInfo, IndicatorInfo.GraphInfo graphInfo) {
-        IndicatorInfo.GraphInfo graphInfo2;
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list == null || (graphInfo2 = list.get(0)) == null) {
-            return;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        public static Handler a(Looper looper) {
+            return Handler.createAsync(looper);
         }
-        graphInfo2.width = graphInfo.width;
-        graphInfo2.colors[i] = graphInfo.colors[0];
     }
 
-    @Override // d01.c
-    public int getCount() {
-        return 0;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        return 0;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public IndicatorInfo.GraphInfo h(int i, IndicatorInfo indicatorInfo) {
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list != null) {
-            this.b.a(list.get(0));
-            int[] iArr = this.b.colors;
-            iArr[0] = iArr[i];
+    public static Handler a(Looper looper) {
+        if (Build.VERSION.SDK_INT >= 28) {
+            return a.a(looper);
         }
-        return this.b;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public String j(Context context, int i) {
-        return i != 0 ? i != 1 ? i != 2 ? context.getString(R.string.mfi_down_vol_up) : context.getString(R.string.mfi_up_vol_down) : context.getString(R.string.mfi_down_vol_down) : context.getString(R.string.mfi_up_vol_up);
+        try {
+            return (Handler) Handler.class.getDeclaredConstructor(Looper.class, Handler.Callback.class, Boolean.TYPE).newInstance(looper, null, Boolean.TRUE);
+        } catch (IllegalAccessException e) {
+            e = e;
+            Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", e);
+            return new Handler(looper);
+        } catch (InstantiationException e2) {
+            e = e2;
+            Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", e);
+            return new Handler(looper);
+        } catch (NoSuchMethodException e3) {
+            e = e3;
+            Log.w("HandlerCompat", "Unable to invoke Handler(Looper, Callback, boolean) constructor", e);
+            return new Handler(looper);
+        } catch (InvocationTargetException e4) {
+            Throwable cause = e4.getCause();
+            if (cause instanceof RuntimeException) {
+                throw ((RuntimeException) cause);
+            }
+            if (cause instanceof Error) {
+                throw ((Error) cause);
+            }
+            throw new RuntimeException(cause);
+        }
     }
 }

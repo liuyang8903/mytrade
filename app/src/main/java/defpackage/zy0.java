@@ -1,38 +1,140 @@
 package defpackage;
 
-import android.content.Context;
-import java.nio.ByteBuffer;
-import net.metaquotes.metatrader4.R;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.CancellationException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class zy0 extends xy0 {
-    public zy0(Context context) {
-        super(context);
+public final class zy0 extends az0 implements yd0 {
+    private final Handler o;
+    private final String p;
+    private final boolean q;
+    private final zy0 r;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements Runnable {
+        final /* synthetic */ mj m;
+        final /* synthetic */ zy0 n;
+
+        public a(mj mjVar, zy0 zy0Var) {
+            this.m = mjVar;
+            this.n = zy0Var;
+        }
+
+        @Override // java.lang.Runnable
+        public final void run() {
+            this.m.i(this.n, b83.a);
+        }
     }
 
-    @Override // d01.c
-    public int a(int i) {
-        return i == 0 ? R.string.period : R.string.apply_to;
+    private zy0(Handler handler, String str, boolean z) {
+        super(null);
+        this.o = handler;
+        this.p = str;
+        this.q = z;
+        this.r = z ? this : new zy0(handler, str, true);
     }
 
-    @Override // d01.c
-    public int getCount() {
-        return 2;
+    private final void w0(f90 f90Var, Runnable runnable) {
+        x71.c(f90Var, new CancellationException("The task was rejected, the handler underlying the dispatcher '" + this + "' was closed"));
+        dg0.b().m0(f90Var, runnable);
     }
 
-    @Override // d01.c
-    public int getType(int i) {
-        return i == 0 ? 1 : 4;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void y0(zy0 zy0Var, Runnable runnable) {
+        zy0Var.o.removeCallbacks(runnable);
     }
 
-    @Override // defpackage.xy0
-    public void k(int i, Object obj, ByteBuffer byteBuffer) {
-        byteBuffer.asIntBuffer().put(((Integer) obj).intValue());
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final b83 z0(zy0 zy0Var, Runnable runnable, Throwable th) {
+        zy0Var.o.removeCallbacks(runnable);
+        return b83.a;
     }
 
-    @Override // defpackage.xy0
-    public String r(int i, ByteBuffer byteBuffer) {
-        return String.valueOf(byteBuffer.asIntBuffer().get());
+    @Override // defpackage.yd0
+    public void E(long j, mj mjVar) {
+        final a aVar = new a(mjVar, this);
+        if (this.o.postDelayed(aVar, jc2.d(j, 4611686018427387903L))) {
+            mjVar.f(new nv0() { // from class: xy0
+                @Override // defpackage.nv0
+                public final Object invoke(Object obj) {
+                    b83 z0;
+                    z0 = zy0.z0(zy0.this, aVar, (Throwable) obj);
+                    return z0;
+                }
+            });
+        } else {
+            w0(mjVar.getContext(), aVar);
+        }
+    }
+
+    public boolean equals(Object obj) {
+        if (!(obj instanceof zy0)) {
+            return false;
+        }
+        zy0 zy0Var = (zy0) obj;
+        return zy0Var.o == this.o && zy0Var.q == this.q;
+    }
+
+    public int hashCode() {
+        return System.identityHashCode(this.o) ^ (this.q ? 1231 : 1237);
+    }
+
+    @Override // defpackage.m90
+    public void m0(f90 f90Var, Runnable runnable) {
+        if (this.o.post(runnable)) {
+            return;
+        }
+        w0(f90Var, runnable);
+    }
+
+    @Override // defpackage.m90
+    public boolean o0(f90 f90Var) {
+        return (this.q && k61.a(Looper.myLooper(), this.o.getLooper())) ? false : true;
+    }
+
+    @Override // defpackage.m90
+    public String toString() {
+        String t0 = t0();
+        if (t0 != null) {
+            return t0;
+        }
+        String str = this.p;
+        if (str == null) {
+            str = this.o.toString();
+        }
+        if (!this.q) {
+            return str;
+        }
+        return str + ".immediate";
+    }
+
+    @Override // defpackage.yd0
+    public og0 w(long j, final Runnable runnable, f90 f90Var) {
+        if (this.o.postDelayed(runnable, jc2.d(j, 4611686018427387903L))) {
+            return new og0() { // from class: yy0
+                @Override // defpackage.og0
+                public final void f() {
+                    zy0.y0(zy0.this, runnable);
+                }
+            };
+        }
+        w0(f90Var, runnable);
+        return bw1.m;
+    }
+
+    @Override // defpackage.lg1
+    /* renamed from: x0, reason: merged with bridge method [inline-methods] */
+    public zy0 s0() {
+        return this.r;
+    }
+
+    public /* synthetic */ zy0(Handler handler, String str, int i, qc0 qc0Var) {
+        this(handler, (i & 2) != 0 ? null : str);
+    }
+
+    public zy0(Handler handler, String str) {
+        this(handler, str, false);
     }
 }

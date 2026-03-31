@@ -1,26 +1,11 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class gt3 {
-    gt3() {
-    }
+public interface gt3 {
+    boolean a(String str);
 
-    abstract int a(Object obj);
+    void m(String str, rt3 rt3Var);
 
-    abstract int b(Object obj);
-
-    abstract Object c(Object obj);
-
-    abstract Object d(Object obj, Object obj2);
-
-    abstract Object e();
-
-    abstract void f(Object obj, int i, long j);
-
-    abstract void g(Object obj);
-
-    abstract void h(Object obj, Object obj2);
-
-    abstract void i(Object obj, zt3 zt3Var);
+    rt3 n(String str);
 }

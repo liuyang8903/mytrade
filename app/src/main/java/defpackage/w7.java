@@ -1,29 +1,39 @@
 package defpackage;
 
-import android.animation.TypeEvaluator;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class w7 implements TypeEvaluator {
-    private static final w7 a = new w7();
+final class w7 implements Iterator, b91 {
+    private final Object[] m;
+    private int n;
 
-    public static w7 b() {
-        return a;
+    public w7(Object[] objArr) {
+        k61.e(objArr, "array");
+        this.m = objArr;
     }
 
-    @Override // android.animation.TypeEvaluator
-    /* renamed from: a, reason: merged with bridge method [inline-methods] */
-    public Integer evaluate(float f, Integer num, Integer num2) {
-        int intValue = num.intValue();
-        float f2 = ((intValue >> 24) & 255) / 255.0f;
-        int intValue2 = num2.intValue();
-        float pow = (float) Math.pow(((intValue >> 16) & 255) / 255.0f, 2.2d);
-        float pow2 = (float) Math.pow(((intValue >> 8) & 255) / 255.0f, 2.2d);
-        float pow3 = (float) Math.pow((intValue & 255) / 255.0f, 2.2d);
-        float pow4 = (float) Math.pow(((intValue2 >> 16) & 255) / 255.0f, 2.2d);
-        float f3 = f2 + (((((intValue2 >> 24) & 255) / 255.0f) - f2) * f);
-        float pow5 = pow2 + ((((float) Math.pow(((intValue2 >> 8) & 255) / 255.0f, 2.2d)) - pow2) * f);
-        float pow6 = pow3 + (f * (((float) Math.pow((intValue2 & 255) / 255.0f, 2.2d)) - pow3));
-        return Integer.valueOf((Math.round(((float) Math.pow(pow + ((pow4 - pow) * f), 0.45454545454545453d)) * 255.0f) << 16) | (Math.round(f3 * 255.0f) << 24) | (Math.round(((float) Math.pow(pow5, 0.45454545454545453d)) * 255.0f) << 8) | Math.round(((float) Math.pow(pow6, 0.45454545454545453d)) * 255.0f));
+    @Override // java.util.Iterator
+    public boolean hasNext() {
+        return this.n < this.m.length;
+    }
+
+    @Override // java.util.Iterator
+    public Object next() {
+        try {
+            Object[] objArr = this.m;
+            int i = this.n;
+            this.n = i + 1;
+            return objArr[i];
+        } catch (ArrayIndexOutOfBoundsException e) {
+            this.n--;
+            throw new NoSuchElementException(e.getMessage());
+        }
+    }
+
+    @Override // java.util.Iterator
+    public void remove() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

@@ -1,36 +1,49 @@
 package defpackage;
 
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class d23 {
-    private final List a;
+    private static final d23 c = new a().a();
+    private final long a;
+    private final long b;
 
-    public d23(List list) {
-        v11.e(list, "displayFeatures");
-        this.a = list;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        private long a = 0;
+        private long b = 0;
+
+        a() {
+        }
+
+        public d23 a() {
+            return new d23(this.a, this.b);
+        }
+
+        public a b(long j) {
+            this.b = j;
+            return this;
+        }
+
+        public a c(long j) {
+            this.a = j;
+            return this;
+        }
     }
 
-    public final List a() {
+    d23(long j, long j2) {
+        this.a = j;
+        this.b = j2;
+    }
+
+    public static a c() {
+        return new a();
+    }
+
+    public long a() {
+        return this.b;
+    }
+
+    public long b() {
         return this.a;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj == null || !v11.a(d23.class, obj.getClass())) {
-            return false;
-        }
-        return v11.a(this.a, ((d23) obj).a);
-    }
-
-    public int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public String toString() {
-        return j10.X(this.a, ", ", "WindowLayoutInfo{ DisplayFeatures[", "] }", 0, null, null, 56, null);
     }
 }

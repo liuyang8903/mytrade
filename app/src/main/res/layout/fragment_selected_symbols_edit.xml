@@ -26,6 +26,7 @@
             android:id="@+id/symbols"
             android:background="@color/transparent"
             android:visibility="gone"
+            android:clipToPadding="false"
             android:layout_width="match_parent"
             android:layout_height="0px"
             android:listSelector="@drawable/list_selector"

@@ -2,9 +2,9 @@ package com.google.android.gms.fido.fido2.api.common;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.he3;
+import defpackage.lu3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public enum zzay implements Parcelable {
     USER_VERIFICATION_REQUIRED("required"),
@@ -15,8 +15,8 @@ public enum zzay implements Parcelable {
         @Override // android.os.Parcelable.Creator
         public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
             try {
-                return zzay.a(parcel.readString());
-            } catch (he3 e) {
+                return zzay.d(parcel.readString());
+            } catch (lu3 e) {
                 throw new RuntimeException(e);
             }
         }
@@ -32,13 +32,13 @@ public enum zzay implements Parcelable {
         this.m = str;
     }
 
-    public static zzay a(String str) {
+    public static zzay d(String str) {
         for (zzay zzayVar : values()) {
             if (str.equals(zzayVar.m)) {
                 return zzayVar;
             }
         }
-        throw new he3(str);
+        throw new lu3(str);
     }
 
     @Override // android.os.Parcelable

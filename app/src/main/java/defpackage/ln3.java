@@ -1,52 +1,24 @@
 package defpackage;
 
-import android.content.Context;
+import com.google.android.gms.common.Feature;
+import defpackage.hz2;
+import defpackage.v5;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ln3 extends ho3 {
-    private final Context a;
-    private final zo3 b;
+final class ln3 extends hz2 {
+    final /* synthetic */ hz2.a d;
 
-    ln3(Context context, zo3 zo3Var) {
-        if (context == null) {
-            throw new NullPointerException("Null context");
-        }
-        this.a = context;
-        this.b = zo3Var;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    ln3(hz2.a aVar, Feature[] featureArr, boolean z, int i) {
+        super(featureArr, z, i);
+        this.d = aVar;
     }
 
-    @Override // defpackage.ho3
-    final Context a() {
-        return this.a;
-    }
-
-    @Override // defpackage.ho3
-    final zo3 b() {
-        return this.b;
-    }
-
-    public final boolean equals(Object obj) {
-        zo3 zo3Var;
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof ho3) {
-            ho3 ho3Var = (ho3) obj;
-            if (this.a.equals(ho3Var.a()) && ((zo3Var = this.b) != null ? zo3Var.equals(ho3Var.b()) : ho3Var.b() == null)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        int hashCode = (this.a.hashCode() ^ 1000003) * 1000003;
-        zo3 zo3Var = this.b;
-        return hashCode ^ (zo3Var == null ? 0 : zo3Var.hashCode());
-    }
-
-    public final String toString() {
-        return "FlagsContext{context=" + this.a.toString() + ", hermeticFileOverrides=" + String.valueOf(this.b) + "}";
+    @Override // defpackage.hz2
+    protected final void b(v5.b bVar, iz2 iz2Var) {
+        td2 td2Var;
+        td2Var = this.d.a;
+        td2Var.accept(bVar, iz2Var);
     }
 }

@@ -1,33 +1,14 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import com.google.android.gms.common.ConnectionResult;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ct3 implements Runnable {
-    final /* synthetic */ bn2 m;
-    final /* synthetic */ ut3 n;
+public final class ct3 extends Exception {
+    public final ConnectionResult m;
 
-    ct3(ut3 ut3Var, bn2 bn2Var) {
-        this.n = ut3Var;
-        this.m = bn2Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        Object obj;
-        xq1 xq1Var;
-        xq1 xq1Var2;
-        obj = this.n.b;
-        synchronized (obj) {
-            try {
-                ut3 ut3Var = this.n;
-                xq1Var = ut3Var.c;
-                if (xq1Var != null) {
-                    xq1Var2 = ut3Var.c;
-                    xq1Var2.a(this.m.i());
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
+    public ct3(ConnectionResult connectionResult) {
+        x42.b(connectionResult.p0(), "ResolvableConnectionException can only be created with a connection result containing a resolution.");
+        this.m = connectionResult;
     }
 }

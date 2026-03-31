@@ -4,10 +4,10 @@ import android.content.Context;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.PopupWindow;
-import defpackage.v22;
-import defpackage.vv1;
+import defpackage.fc2;
+import defpackage.g42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class AppCompatPopupWindow extends PopupWindow {
     private static final boolean b = false;
@@ -19,12 +19,12 @@ class AppCompatPopupWindow extends PopupWindow {
     }
 
     private void a(Context context, AttributeSet attributeSet, int i, int i2) {
-        e0 v = e0.v(context, attributeSet, v22.i2, i, i2);
-        int i3 = v22.k2;
+        e0 v = e0.v(context, attributeSet, fc2.i2, i, i2);
+        int i3 = fc2.k2;
         if (v.s(i3)) {
             b(v.a(i3, false));
         }
-        setBackgroundDrawable(v.g(v22.j2));
+        setBackgroundDrawable(v.g(fc2.j2));
         v.x();
     }
 
@@ -32,7 +32,7 @@ class AppCompatPopupWindow extends PopupWindow {
         if (b) {
             this.a = z;
         } else {
-            vv1.a(this, z);
+            g42.a(this, z);
         }
     }
 

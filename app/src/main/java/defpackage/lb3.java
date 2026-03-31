@@ -1,82 +1,46 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.Map;
+import java.io.Closeable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class lb3 {
-    private String a;
-    private final long b;
-    private final Map c;
+public abstract class lb3 {
+    private final ob3 a = new ob3();
 
-    public lb3(String str, long j, Map map) {
-        this.a = str;
-        this.b = j;
-        HashMap hashMap = new HashMap();
-        this.c = hashMap;
-        if (map != null) {
-            hashMap.putAll(map);
+    public /* synthetic */ void b(Closeable closeable) {
+        k61.e(closeable, "closeable");
+        ob3 ob3Var = this.a;
+        if (ob3Var != null) {
+            ob3Var.d(closeable);
         }
     }
 
-    public final long a() {
-        return this.b;
+    public final void c(String str, AutoCloseable autoCloseable) {
+        k61.e(str, "key");
+        k61.e(autoCloseable, "closeable");
+        ob3 ob3Var = this.a;
+        if (ob3Var != null) {
+            ob3Var.e(str, autoCloseable);
+        }
     }
 
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public final lb3 clone() {
-        return new lb3(this.a, this.b, new HashMap(this.c));
+    public final void d() {
+        ob3 ob3Var = this.a;
+        if (ob3Var != null) {
+            ob3Var.f();
+        }
+        f();
     }
 
-    public final Object c(String str) {
-        if (this.c.containsKey(str)) {
-            return this.c.get(str);
+    public final AutoCloseable e(String str) {
+        k61.e(str, "key");
+        ob3 ob3Var = this.a;
+        if (ob3Var != null) {
+            return ob3Var.h(str);
         }
         return null;
     }
 
-    public final String d() {
-        return this.a;
-    }
-
-    public final Map e() {
-        return this.c;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof lb3)) {
-            return false;
-        }
-        lb3 lb3Var = (lb3) obj;
-        if (this.b == lb3Var.b && this.a.equals(lb3Var.a)) {
-            return this.c.equals(lb3Var.c);
-        }
-        return false;
-    }
-
-    public final void f(String str) {
-        this.a = str;
-    }
-
-    public final void g(String str, Object obj) {
-        if (obj == null) {
-            this.c.remove(str);
-        } else {
-            this.c.put(str, obj);
-        }
-    }
-
-    public final int hashCode() {
-        int hashCode = this.a.hashCode();
-        long j = this.b;
-        return (((hashCode * 31) + ((int) (j ^ (j >>> 32)))) * 31) + this.c.hashCode();
-    }
-
-    public final String toString() {
-        return "Event{name='" + this.a + "', timestamp=" + this.b + ", params=" + this.c.toString() + "}";
+    protected void f() {
     }
 }

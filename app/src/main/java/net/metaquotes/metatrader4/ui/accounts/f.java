@@ -1,11 +1,11 @@
 package net.metaquotes.metatrader4.ui.accounts;
 
-import defpackage.e62;
+import defpackage.jg2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class f {
-    public static void a(AllocDemoAccountFragment allocDemoAccountFragment, e62 e62Var) {
-        allocDemoAccountFragment.L0 = e62Var;
+    public static void a(AllocDemoAccountFragment allocDemoAccountFragment, jg2 jg2Var) {
+        allocDemoAccountFragment.L0 = jg2Var;
     }
 }

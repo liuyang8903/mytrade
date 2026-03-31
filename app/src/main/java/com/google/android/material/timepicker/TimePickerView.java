@@ -10,43 +10,43 @@ import android.widget.Checkable;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.google.android.material.chip.Chip;
-import defpackage.b12;
-import defpackage.o12;
+import defpackage.la2;
+import defpackage.ya2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class TimePickerView extends ConstraintLayout {
-    private final Chip J;
     private final Chip K;
-    private final ClockHandView L;
-    private final ClockFaceView M;
-    private final MaterialButtonToggleGroup N;
-    private final View.OnClickListener O;
+    private final Chip L;
+    private final ClockHandView M;
+    private final ClockFaceView N;
+    private final MaterialButtonToggleGroup O;
+    private final View.OnClickListener P;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         a() {
         }
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            TimePickerView.A(TimePickerView.this);
+            TimePickerView.C(TimePickerView.this);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends GestureDetector.SimpleOnGestureListener {
         b() {
         }
 
         @Override // android.view.GestureDetector.SimpleOnGestureListener, android.view.GestureDetector.OnDoubleTapListener
         public boolean onDoubleTap(MotionEvent motionEvent) {
-            TimePickerView.B(TimePickerView.this);
+            TimePickerView.D(TimePickerView.this);
             return false;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements View.OnTouchListener {
         final /* synthetic */ GestureDetector m;
 
@@ -64,11 +64,11 @@ class TimePickerView extends ConstraintLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface d {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface e {
     }
 
@@ -76,58 +76,58 @@ class TimePickerView extends ConstraintLayout {
         this(context, attributeSet, 0);
     }
 
-    static /* synthetic */ e A(TimePickerView timePickerView) {
+    static /* synthetic */ e C(TimePickerView timePickerView) {
         timePickerView.getClass();
         return null;
     }
 
-    static /* synthetic */ d B(TimePickerView timePickerView) {
+    static /* synthetic */ d D(TimePickerView timePickerView) {
         timePickerView.getClass();
         return null;
     }
 
-    private void C() {
-        Chip chip = this.J;
-        int i = b12.i0;
+    private void E() {
+        Chip chip = this.K;
+        int i = la2.n0;
         chip.setTag(i, 12);
-        this.K.setTag(i, 10);
-        this.J.setOnClickListener(this.O);
-        this.K.setOnClickListener(this.O);
-        this.J.setAccessibilityClassName("android.view.View");
+        this.L.setTag(i, 10);
+        this.K.setOnClickListener(this.P);
+        this.L.setOnClickListener(this.P);
         this.K.setAccessibilityClassName("android.view.View");
+        this.L.setAccessibilityClassName("android.view.View");
     }
 
-    private void D() {
+    private void F() {
         c cVar = new c(new GestureDetector(getContext(), new b()));
-        this.J.setOnTouchListener(cVar);
         this.K.setOnTouchListener(cVar);
+        this.L.setOnTouchListener(cVar);
     }
 
     @Override // android.view.View
     protected void onVisibilityChanged(View view, int i) {
         super.onVisibilityChanged(view, i);
         if (view == this && i == 0) {
-            this.K.sendAccessibilityEvent(8);
+            this.L.sendAccessibilityEvent(8);
         }
     }
 
     public TimePickerView(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        this.O = new a();
-        LayoutInflater.from(context).inflate(o12.r, this);
-        this.M = (ClockFaceView) findViewById(b12.k);
-        MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) findViewById(b12.n);
-        this.N = materialButtonToggleGroup;
-        materialButtonToggleGroup.b(new MaterialButtonToggleGroup.d() { // from class: com.google.android.material.timepicker.d
-            @Override // com.google.android.material.button.MaterialButtonToggleGroup.d
+        this.P = new a();
+        LayoutInflater.from(context).inflate(ya2.t, this);
+        this.N = (ClockFaceView) findViewById(la2.k);
+        MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) findViewById(la2.n);
+        this.O = materialButtonToggleGroup;
+        materialButtonToggleGroup.q(new MaterialButtonToggleGroup.b() { // from class: com.google.android.material.timepicker.d
+            @Override // com.google.android.material.button.MaterialButtonToggleGroup.b
             public final void a(MaterialButtonToggleGroup materialButtonToggleGroup2, int i2, boolean z) {
                 TimePickerView.this.getClass();
             }
         });
-        this.J = (Chip) findViewById(b12.q);
-        this.K = (Chip) findViewById(b12.o);
-        this.L = (ClockHandView) findViewById(b12.l);
-        D();
-        C();
+        this.K = (Chip) findViewById(la2.q);
+        this.L = (Chip) findViewById(la2.o);
+        this.M = (ClockHandView) findViewById(la2.l);
+        F();
+        E();
     }
 }

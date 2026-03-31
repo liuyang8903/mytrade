@@ -2,102 +2,97 @@ package com.google.android.material.bottomnavigation;
 
 import android.content.Context;
 import android.util.AttributeSet;
+import android.view.MotionEvent;
 import android.view.View;
-import android.widget.FrameLayout;
 import androidx.appcompat.widget.e0;
 import com.google.android.material.navigation.NavigationBarView;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.c70;
-import defpackage.i02;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.o02;
-import defpackage.wf;
-import defpackage.xo2;
+import com.google.android.material.navigation.e;
+import defpackage.bf3;
+import defpackage.fg;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.tb2;
+import defpackage.vc3;
 import defpackage.z03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class BottomNavigationView extends NavigationBarView {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements az2.d {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements vc3.d {
         a() {
         }
 
-        @Override // az2.d
-        public z03 a(View view, z03 z03Var, az2.e eVar) {
-            eVar.d += z03Var.i();
-            boolean z = ix2.C(view) == 1;
-            int j = z03Var.j();
-            int k = z03Var.k();
-            eVar.a += z ? k : j;
+        @Override // vc3.d
+        public bf3 a(View view, bf3 bf3Var, vc3.e eVar) {
+            eVar.d += bf3Var.j();
+            boolean z = view.getLayoutDirection() == 1;
+            int k = bf3Var.k();
+            int l = bf3Var.l();
+            eVar.a += z ? l : k;
             int i = eVar.c;
             if (!z) {
-                j = k;
+                k = l;
             }
-            eVar.c = i + j;
+            eVar.c = i + k;
             eVar.a(view);
-            return z03Var;
+            return bf3Var;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b extends NavigationBarView.b {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c extends NavigationBarView.c {
     }
 
     public BottomNavigationView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.f);
+        this(context, attributeSet, m92.d);
     }
 
-    private void e(Context context) {
-        View view = new View(context);
-        view.setBackgroundColor(c70.c(context, i02.a));
-        view.setLayoutParams(new FrameLayout.LayoutParams(-1, getResources().getDimensionPixelSize(o02.g)));
-        addView(view);
+    private void h() {
+        vc3.e(this, new a());
     }
 
-    private void f() {
-        az2.e(this, new a());
-    }
-
-    private int g(int i) {
+    private int i(int i) {
         int suggestedMinimumHeight = getSuggestedMinimumHeight();
         if (View.MeasureSpec.getMode(i) == 1073741824 || suggestedMinimumHeight <= 0) {
             return i;
         }
-        return View.MeasureSpec.makeMeasureSpec(Math.min(View.MeasureSpec.getSize(i), suggestedMinimumHeight + getPaddingTop() + getPaddingBottom()), 1073741824);
-    }
-
-    private boolean h() {
-        return false;
+        return View.MeasureSpec.makeMeasureSpec(Math.max(View.MeasureSpec.getSize(i), suggestedMinimumHeight + getPaddingTop() + getPaddingBottom()), Integer.MIN_VALUE);
     }
 
     @Override // com.google.android.material.navigation.NavigationBarView
-    protected com.google.android.material.navigation.b c(Context context) {
-        return new wf(context);
+    protected e c(Context context) {
+        return new fg(context);
     }
 
     @Override // com.google.android.material.navigation.NavigationBarView
     public int getMaxItemCount() {
-        return 5;
+        return 6;
     }
 
     @Override // android.widget.FrameLayout, android.view.View
     protected void onMeasure(int i, int i2) {
-        super.onMeasure(i, g(i2));
+        super.onMeasure(i, i(i2));
+        if (View.MeasureSpec.getMode(i2) != 1073741824) {
+            setMeasuredDimension(getMeasuredWidth(), Math.max(getMeasuredHeight(), getSuggestedMinimumHeight() + getPaddingTop() + getPaddingBottom()));
+        }
+    }
+
+    @Override // android.view.View
+    public boolean onTouchEvent(MotionEvent motionEvent) {
+        super.onTouchEvent(motionEvent);
+        return true;
     }
 
     public void setItemHorizontalTranslationEnabled(boolean z) {
-        wf wfVar = (wf) getMenuView();
-        if (wfVar.n() != z) {
-            wfVar.setItemHorizontalTranslationEnabled(z);
+        fg fgVar = (fg) getMenuView();
+        if (fgVar.s() != z) {
+            fgVar.setItemHorizontalTranslationEnabled(z);
             getPresenter().c(false);
         }
     }
@@ -113,22 +108,18 @@ public class BottomNavigationView extends NavigationBarView {
     }
 
     public BottomNavigationView(Context context, AttributeSet attributeSet, int i) {
-        this(context, attributeSet, i, b22.k);
+        this(context, attributeSet, i, lb2.i);
     }
 
     public BottomNavigationView(Context context, AttributeSet attributeSet, int i, int i2) {
         super(context, attributeSet, i, i2);
-        Context context2 = getContext();
-        e0 j = xo2.j(context2, attributeSet, j22.J0, i, i2, new int[0]);
-        setItemHorizontalTranslationEnabled(j.a(j22.M0, true));
-        int i3 = j22.K0;
+        e0 j = z03.j(getContext(), attributeSet, tb2.A0, i, i2, new int[0]);
+        setItemHorizontalTranslationEnabled(j.a(tb2.C0, true));
+        int i3 = tb2.B0;
         if (j.s(i3)) {
             setMinimumHeight(j.f(i3, 0));
         }
-        if (j.a(j22.L0, true) && h()) {
-            e(context2);
-        }
         j.x();
-        f();
+        h();
     }
 }

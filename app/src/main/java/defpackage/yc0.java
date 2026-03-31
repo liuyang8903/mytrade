@@ -1,50 +1,55 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Build;
-import android.os.Environment;
-import android.os.StatFs;
-import android.text.format.Formatter;
-import java.io.File;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yc0 {
-    private final String c(Context context) {
-        File[] g = c70.g(context, null);
-        v11.d(g, "getExternalFilesDirs(...)");
-        if (g.length <= 1) {
-            return null;
-        }
-        StatFs statFs = new StatFs(g[1].getPath());
-        return Formatter.formatFileSize(context, statFs.getAvailableBlocksLong() * statFs.getBlockSizeLong());
+public final class yc0 extends vm0 implements Executor {
+    public static final yc0 p = new yc0();
+    private static final m90 q;
+
+    static {
+        int e;
+        g83 g83Var = g83.o;
+        e = ny2.e("kotlinx.coroutines.io.parallelism", jc2.a(64, ly2.a()), 0, 0, 12, null);
+        q = m90.r0(g83Var, e, null, 2, null);
     }
 
-    private final String d(Context context) {
-        StatFs statFs = new StatFs(Environment.getDataDirectory().getPath());
-        String formatFileSize = Formatter.formatFileSize(context, statFs.getAvailableBlocksLong() * statFs.getBlockSizeLong());
-        v11.d(formatFileSize, "formatFileSize(...)");
-        return formatFileSize;
+    private yc0() {
     }
 
-    public final String a(Context context) {
-        String str;
-        v11.e(context, "context");
-        try {
-            String d = d(context);
-            String c = c(context);
-            if (c == null) {
-                str = "";
-            } else {
-                str = ", External: " + c;
-            }
-            return "Free space: Internal: " + d + str;
-        } catch (Exception unused) {
-            return "Unknown";
-        }
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public void close() {
+        throw new IllegalStateException("Cannot be invoked on Dispatchers.IO");
     }
 
-    public final String b() {
-        return "Device: " + Build.BRAND + " " + Build.DEVICE + " (" + Build.DISPLAY + "), OS: " + Build.VERSION.RELEASE + " (" + Build.VERSION.CODENAME + "), SDK: " + Build.VERSION.SDK_INT;
+    @Override // java.util.concurrent.Executor
+    public void execute(Runnable runnable) {
+        m0(fk0.m, runnable);
+    }
+
+    @Override // defpackage.m90
+    public void m0(f90 f90Var, Runnable runnable) {
+        q.m0(f90Var, runnable);
+    }
+
+    @Override // defpackage.m90
+    public void n0(f90 f90Var, Runnable runnable) {
+        q.n0(f90Var, runnable);
+    }
+
+    @Override // defpackage.m90
+    public m90 q0(int i, String str) {
+        return g83.o.q0(i, str);
+    }
+
+    @Override // defpackage.m90
+    public String toString() {
+        return "Dispatchers.IO";
+    }
+
+    @Override // defpackage.vm0
+    public Executor s0() {
+        return this;
     }
 }

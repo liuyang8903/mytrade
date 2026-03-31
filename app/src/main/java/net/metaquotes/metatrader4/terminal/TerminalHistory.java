@@ -2,18 +2,17 @@ package net.metaquotes.metatrader4.terminal;
 
 import android.app.ActivityManager;
 import android.content.Context;
-import defpackage.ji2;
-import defpackage.sy1;
-import defpackage.y10;
+import defpackage.d82;
+import defpackage.eu2;
+import defpackage.y20;
 import java.util.List;
-import net.metaquotes.metatrader4.MT4Application;
 import net.metaquotes.metatrader4.tools.MQString;
 import net.metaquotes.metatrader4.types.ChartColorInfo;
 import net.metaquotes.metatrader4.types.ChartWindowInfo;
 import net.metaquotes.metatrader4.types.IndicatorDescription;
 import net.metaquotes.metatrader4.types.IndicatorInfo;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalHistory extends TerminalTrade {
     private static ChartRenderer j;
@@ -23,16 +22,16 @@ public abstract class TerminalHistory extends TerminalTrade {
     private String d;
     private int e;
     private boolean f;
-    private final sy1 g;
+    private final d82 g;
     private boolean h;
-    private final sy1 i;
+    private final d82 i;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             TerminalHistory.this.c = i;
             if (obj == null || !(obj instanceof MQString)) {
@@ -51,12 +50,12 @@ public abstract class TerminalHistory extends TerminalTrade {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements d82 {
         b() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             TerminalHistory.this.V();
         }
@@ -81,15 +80,15 @@ public abstract class TerminalHistory extends TerminalTrade {
         if (this.h) {
             return;
         }
-        StringBuilder o = ji2.o();
-        if (o == null) {
+        StringBuilder n = eu2.n();
+        if (n == null) {
             return;
         }
-        o.append("charts.dat");
-        boolean loadChart = loadChart(o.toString(), y10.a(TerminalNative._sAppContext));
+        n.append("charts.dat");
+        boolean loadChart = loadChart(n.toString(), y20.a(TerminalNative._sAppContext));
         this.h = loadChart;
         if (loadChart && (r0 = net.metaquotes.metatrader4.terminal.a.r0()) != null) {
-            y10.c(r0, TerminalNative._sAppContext);
+            y20.c(r0, TerminalNative._sAppContext);
         }
     }
 
@@ -131,9 +130,6 @@ public abstract class TerminalHistory extends TerminalTrade {
 
     public ChartRenderer a0() {
         ChartRenderer chartRenderer;
-        if (!MT4Application.g()) {
-            return null;
-        }
         synchronized (k) {
             try {
                 if (j == null) {
@@ -279,14 +275,14 @@ public abstract class TerminalHistory extends TerminalTrade {
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalTrade, net.metaquotes.metatrader4.terminal.TerminalSelected, net.metaquotes.metatrader4.terminal.TerminalSymbols, net.metaquotes.metatrader4.terminal.TerminalNetwork
     public boolean s(String str, long j2) {
-        StringBuilder i;
-        if (!super.s(str, j2) || (i = ji2.i(str)) == null || !initialize(this.b, i.toString())) {
+        StringBuilder h;
+        if (!super.s(str, j2) || (h = eu2.h(str)) == null || !initialize(this.b, h.toString())) {
             return false;
         }
-        StringBuilder o = ji2.o();
-        if (o != null) {
-            o.append("indicator.dat");
-            if (!initializeIndicators(o.toString())) {
+        StringBuilder n = eu2.n();
+        if (n != null) {
+            n.append("indicator.dat");
+            if (!initializeIndicators(n.toString())) {
                 return false;
             }
         }

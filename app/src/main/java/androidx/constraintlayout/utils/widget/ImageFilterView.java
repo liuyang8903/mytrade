@@ -5,6 +5,7 @@ import android.content.res.TypedArray;
 import android.graphics.Canvas;
 import android.graphics.ColorMatrix;
 import android.graphics.ColorMatrixColorFilter;
+import android.graphics.Matrix;
 import android.graphics.Outline;
 import android.graphics.Path;
 import android.graphics.RectF;
@@ -15,45 +16,52 @@ import android.view.View;
 import android.view.ViewOutlineProvider;
 import android.widget.ImageView;
 import androidx.appcompat.widget.AppCompatImageView;
-import defpackage.o22;
+import defpackage.a7;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ImageFilterView extends AppCompatImageView {
+    LayerDrawable A;
+    float B;
+    float C;
+    float D;
+    float E;
     private c p;
     private boolean q;
-    private float r;
-    private float s;
+    private Drawable r;
+    private Drawable s;
     private float t;
-    private Path u;
-    ViewOutlineProvider v;
-    RectF w;
-    Drawable[] x;
-    LayerDrawable y;
+    private float u;
+    private float v;
+    private Path w;
+    ViewOutlineProvider x;
+    RectF y;
+    Drawable[] z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends ViewOutlineProvider {
         a() {
         }
 
         @Override // android.view.ViewOutlineProvider
         public void getOutline(View view, Outline outline) {
-            outline.setRoundRect(0, 0, ImageFilterView.this.getWidth(), ImageFilterView.this.getHeight(), (Math.min(r3, r4) * ImageFilterView.this.s) / 2.0f);
+            outline.setRoundRect(0, 0, ImageFilterView.this.getWidth(), ImageFilterView.this.getHeight(), (Math.min(r3, r4) * ImageFilterView.this.u) / 2.0f);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends ViewOutlineProvider {
         b() {
         }
 
         @Override // android.view.ViewOutlineProvider
         public void getOutline(View view, Outline outline) {
-            outline.setRoundRect(0, 0, ImageFilterView.this.getWidth(), ImageFilterView.this.getHeight(), ImageFilterView.this.t);
+            outline.setRoundRect(0, 0, ImageFilterView.this.getWidth(), ImageFilterView.this.getHeight(), ImageFilterView.this.v);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         float[] a = new float[20];
         ColorMatrix b = new ColorMatrix();
@@ -210,46 +218,111 @@ public class ImageFilterView extends AppCompatImageView {
         super(context, attributeSet);
         this.p = new c();
         this.q = true;
-        this.r = 0.0f;
-        this.s = 0.0f;
-        this.t = Float.NaN;
+        this.r = null;
+        this.s = null;
+        this.t = 0.0f;
+        this.u = 0.0f;
+        this.v = Float.NaN;
+        this.z = new Drawable[2];
+        this.B = Float.NaN;
+        this.C = Float.NaN;
+        this.D = Float.NaN;
+        this.E = Float.NaN;
         e(context, attributeSet);
     }
 
     private void e(Context context, AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.r3);
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.H5);
             int indexCount = obtainStyledAttributes.getIndexCount();
-            Drawable drawable = obtainStyledAttributes.getDrawable(o22.s3);
+            this.r = obtainStyledAttributes.getDrawable(yb2.I5);
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.u3) {
-                    this.r = obtainStyledAttributes.getFloat(index, 0.0f);
-                } else if (index == o22.z3) {
+                if (index == yb2.L5) {
+                    this.t = obtainStyledAttributes.getFloat(index, 0.0f);
+                } else if (index == yb2.U5) {
                     setWarmth(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.y3) {
+                } else if (index == yb2.T5) {
                     setSaturation(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.t3) {
+                } else if (index == yb2.K5) {
                     setContrast(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.w3) {
+                } else if (index == yb2.J5) {
+                    setBrightness(obtainStyledAttributes.getFloat(index, 0.0f));
+                } else if (index == yb2.R5) {
                     setRound(obtainStyledAttributes.getDimension(index, 0.0f));
-                } else if (index == o22.x3) {
+                } else if (index == yb2.S5) {
                     setRoundPercent(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.v3) {
+                } else if (index == yb2.Q5) {
                     setOverlay(obtainStyledAttributes.getBoolean(index, this.q));
+                } else if (index == yb2.M5) {
+                    setImagePanX(obtainStyledAttributes.getFloat(index, this.B));
+                } else if (index == yb2.N5) {
+                    setImagePanY(obtainStyledAttributes.getFloat(index, this.C));
+                } else if (index == yb2.O5) {
+                    setImageRotate(obtainStyledAttributes.getFloat(index, this.E));
+                } else if (index == yb2.P5) {
+                    setImageZoom(obtainStyledAttributes.getFloat(index, this.D));
                 }
             }
             obtainStyledAttributes.recycle();
-            if (drawable != null) {
-                Drawable[] drawableArr = new Drawable[2];
-                this.x = drawableArr;
-                drawableArr[0] = getDrawable();
-                this.x[1] = drawable;
-                LayerDrawable layerDrawable = new LayerDrawable(this.x);
-                this.y = layerDrawable;
-                layerDrawable.getDrawable(1).setAlpha((int) (this.r * 255.0f));
-                super.setImageDrawable(this.y);
+            Drawable drawable = getDrawable();
+            this.s = drawable;
+            if (this.r == null || drawable == null) {
+                Drawable drawable2 = getDrawable();
+                this.s = drawable2;
+                if (drawable2 != null) {
+                    Drawable[] drawableArr = this.z;
+                    Drawable mutate = drawable2.mutate();
+                    this.s = mutate;
+                    drawableArr[0] = mutate;
+                    return;
+                }
+                return;
             }
+            Drawable[] drawableArr2 = this.z;
+            Drawable mutate2 = getDrawable().mutate();
+            this.s = mutate2;
+            drawableArr2[0] = mutate2;
+            this.z[1] = this.r.mutate();
+            LayerDrawable layerDrawable = new LayerDrawable(this.z);
+            this.A = layerDrawable;
+            layerDrawable.getDrawable(1).setAlpha((int) (this.t * 255.0f));
+            if (!this.q) {
+                this.A.getDrawable(0).setAlpha((int) ((1.0f - this.t) * 255.0f));
+            }
+            super.setImageDrawable(this.A);
+        }
+    }
+
+    private void f() {
+        if (Float.isNaN(this.B) && Float.isNaN(this.C) && Float.isNaN(this.D) && Float.isNaN(this.E)) {
+            return;
+        }
+        float f = Float.isNaN(this.B) ? 0.0f : this.B;
+        float f2 = Float.isNaN(this.C) ? 0.0f : this.C;
+        float f3 = Float.isNaN(this.D) ? 1.0f : this.D;
+        float f4 = Float.isNaN(this.E) ? 0.0f : this.E;
+        Matrix matrix = new Matrix();
+        matrix.reset();
+        float intrinsicWidth = getDrawable().getIntrinsicWidth();
+        float intrinsicHeight = getDrawable().getIntrinsicHeight();
+        float width = getWidth();
+        float height = getHeight();
+        float f5 = f3 * (intrinsicWidth * height < intrinsicHeight * width ? width / intrinsicWidth : height / intrinsicHeight);
+        matrix.postScale(f5, f5);
+        float f6 = intrinsicWidth * f5;
+        float f7 = f5 * intrinsicHeight;
+        matrix.postTranslate((((f * (width - f6)) + width) - f6) * 0.5f, (((f2 * (height - f7)) + height) - f7) * 0.5f);
+        matrix.postRotate(f4, width / 2.0f, height / 2.0f);
+        setImageMatrix(matrix);
+        setScaleType(ImageView.ScaleType.MATRIX);
+    }
+
+    private void g() {
+        if (Float.isNaN(this.B) && Float.isNaN(this.C) && Float.isNaN(this.D) && Float.isNaN(this.E)) {
+            setScaleType(ImageView.ScaleType.FIT_CENTER);
+        } else {
+            f();
         }
     }
 
@@ -271,15 +344,31 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public float getCrossfade() {
-        return this.r;
-    }
-
-    public float getRound() {
         return this.t;
     }
 
+    public float getImagePanX() {
+        return this.B;
+    }
+
+    public float getImagePanY() {
+        return this.C;
+    }
+
+    public float getImageRotate() {
+        return this.E;
+    }
+
+    public float getImageZoom() {
+        return this.D;
+    }
+
+    public float getRound() {
+        return this.v;
+    }
+
     public float getRoundPercent() {
-        return this.s;
+        return this.u;
     }
 
     public float getSaturation() {
@@ -288,6 +377,24 @@ public class ImageFilterView extends AppCompatImageView {
 
     public float getWarmth() {
         return this.p.g;
+    }
+
+    @Override // android.view.View
+    public void layout(int i, int i2, int i3, int i4) {
+        super.layout(i, i2, i3, i4);
+        f();
+    }
+
+    public void setAltImageResource(int i) {
+        Drawable mutate = a7.b(getContext(), i).mutate();
+        this.r = mutate;
+        Drawable[] drawableArr = this.z;
+        drawableArr[0] = this.s;
+        drawableArr[1] = mutate;
+        LayerDrawable layerDrawable = new LayerDrawable(this.z);
+        this.A = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.t);
     }
 
     public void setBrightness(float f) {
@@ -303,44 +410,98 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public void setCrossfade(float f) {
-        this.r = f;
-        if (this.x != null) {
+        this.t = f;
+        if (this.z != null) {
             if (!this.q) {
-                this.y.getDrawable(0).setAlpha((int) ((1.0f - this.r) * 255.0f));
+                this.A.getDrawable(0).setAlpha((int) ((1.0f - this.t) * 255.0f));
             }
-            this.y.getDrawable(1).setAlpha((int) (this.r * 255.0f));
-            super.setImageDrawable(this.y);
+            this.A.getDrawable(1).setAlpha((int) (this.t * 255.0f));
+            super.setImageDrawable(this.A);
         }
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
+    public void setImageDrawable(Drawable drawable) {
+        if (this.r == null || drawable == null) {
+            super.setImageDrawable(drawable);
+            return;
+        }
+        Drawable mutate = drawable.mutate();
+        this.s = mutate;
+        Drawable[] drawableArr = this.z;
+        drawableArr[0] = mutate;
+        drawableArr[1] = this.r;
+        LayerDrawable layerDrawable = new LayerDrawable(this.z);
+        this.A = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.t);
+    }
+
+    public void setImagePanX(float f) {
+        this.B = f;
+        g();
+    }
+
+    public void setImagePanY(float f) {
+        this.C = f;
+        g();
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
+    public void setImageResource(int i) {
+        if (this.r == null) {
+            super.setImageResource(i);
+            return;
+        }
+        Drawable mutate = a7.b(getContext(), i).mutate();
+        this.s = mutate;
+        Drawable[] drawableArr = this.z;
+        drawableArr[0] = mutate;
+        drawableArr[1] = this.r;
+        LayerDrawable layerDrawable = new LayerDrawable(this.z);
+        this.A = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.t);
+    }
+
+    public void setImageRotate(float f) {
+        this.E = f;
+        g();
+    }
+
+    public void setImageZoom(float f) {
+        this.D = f;
+        g();
     }
 
     public void setRound(float f) {
         if (Float.isNaN(f)) {
-            this.t = f;
-            float f2 = this.s;
-            this.s = -1.0f;
+            this.v = f;
+            float f2 = this.u;
+            this.u = -1.0f;
             setRoundPercent(f2);
             return;
         }
-        boolean z = this.t != f;
-        this.t = f;
+        boolean z = this.v != f;
+        this.v = f;
         if (f != 0.0f) {
-            if (this.u == null) {
-                this.u = new Path();
-            }
             if (this.w == null) {
-                this.w = new RectF();
+                this.w = new Path();
             }
-            if (this.v == null) {
+            if (this.y == null) {
+                this.y = new RectF();
+            }
+            if (this.x == null) {
                 b bVar = new b();
-                this.v = bVar;
+                this.x = bVar;
                 setOutlineProvider(bVar);
             }
             setClipToOutline(true);
-            this.w.set(0.0f, 0.0f, getWidth(), getHeight());
-            this.u.reset();
-            Path path = this.u;
-            RectF rectF = this.w;
-            float f3 = this.t;
+            this.y.set(0.0f, 0.0f, getWidth(), getHeight());
+            this.w.reset();
+            Path path = this.w;
+            RectF rectF = this.y;
+            float f3 = this.v;
             path.addRoundRect(rectF, f3, f3, Path.Direction.CW);
         } else {
             setClipToOutline(false);
@@ -351,27 +512,27 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public void setRoundPercent(float f) {
-        boolean z = this.s != f;
-        this.s = f;
+        boolean z = this.u != f;
+        this.u = f;
         if (f != 0.0f) {
-            if (this.u == null) {
-                this.u = new Path();
-            }
             if (this.w == null) {
-                this.w = new RectF();
+                this.w = new Path();
             }
-            if (this.v == null) {
+            if (this.y == null) {
+                this.y = new RectF();
+            }
+            if (this.x == null) {
                 a aVar = new a();
-                this.v = aVar;
+                this.x = aVar;
                 setOutlineProvider(aVar);
             }
             setClipToOutline(true);
             int width = getWidth();
             int height = getHeight();
-            float min = (Math.min(width, height) * this.s) / 2.0f;
-            this.w.set(0.0f, 0.0f, width, height);
-            this.u.reset();
-            this.u.addRoundRect(this.w, min, min, Path.Direction.CW);
+            float min = (Math.min(width, height) * this.u) / 2.0f;
+            this.y.set(0.0f, 0.0f, width, height);
+            this.w.reset();
+            this.w.addRoundRect(this.y, min, min, Path.Direction.CW);
         } else {
             setClipToOutline(false);
         }
@@ -396,9 +557,16 @@ public class ImageFilterView extends AppCompatImageView {
         super(context, attributeSet, i);
         this.p = new c();
         this.q = true;
-        this.r = 0.0f;
-        this.s = 0.0f;
-        this.t = Float.NaN;
+        this.r = null;
+        this.s = null;
+        this.t = 0.0f;
+        this.u = 0.0f;
+        this.v = Float.NaN;
+        this.z = new Drawable[2];
+        this.B = Float.NaN;
+        this.C = Float.NaN;
+        this.D = Float.NaN;
+        this.E = Float.NaN;
         e(context, attributeSet);
     }
 }

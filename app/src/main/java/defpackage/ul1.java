@@ -1,72 +1,25 @@
 package defpackage;
 
-import android.view.View;
-import java.lang.ref.WeakReference;
+import androidx.work.OverwritingInputMerger;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ul1 {
-    public static final ul1 a = new ul1();
+public final class ul1 extends pl1 {
+    public static final ul1 c = new ul1();
 
     private ul1() {
+        super(16, 17);
     }
 
-    public static final ij1 c(View view) {
-        v11.e(view, "view");
-        ij1 d = a.d(view);
-        if (d != null) {
-            return d;
-        }
-        throw new IllegalStateException("View " + view + " does not have a NavController set");
-    }
-
-    private final ij1 d(View view) {
-        return (ij1) wb2.l(wb2.p(wb2.d(view, new lr0() { // from class: sl1
-            @Override // defpackage.lr0
-            public final Object g(Object obj) {
-                View e;
-                e = ul1.e((View) obj);
-                return e;
-            }
-        }), new lr0() { // from class: tl1
-            @Override // defpackage.lr0
-            public final Object g(Object obj) {
-                ij1 f;
-                f = ul1.f((View) obj);
-                return f;
-            }
-        }));
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final View e(View view) {
-        v11.e(view, "it");
-        Object parent = view.getParent();
-        if (parent instanceof View) {
-            return (View) parent;
-        }
-        return null;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final ij1 f(View view) {
-        v11.e(view, "it");
-        return a.g(view);
-    }
-
-    private final ij1 g(View view) {
-        Object tag = view.getTag(w02.a);
-        if (tag instanceof WeakReference) {
-            return (ij1) ((WeakReference) tag).get();
-        }
-        if (tag instanceof ij1) {
-            return (ij1) tag;
-        }
-        return null;
-    }
-
-    public static final void h(View view, ij1 ij1Var) {
-        v11.e(view, "view");
-        view.setTag(w02.a, ij1Var);
+    @Override // defpackage.pl1
+    public void b(fw2 fw2Var) {
+        k61.e(fw2Var, "db");
+        fw2Var.r(vu2.n("UPDATE WorkSpec\n                SET input_merger_class_name = '" + OverwritingInputMerger.class.getName() + "'\n                WHERE input_merger_class_name IS NULL\n                "));
+        fw2Var.r("CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (\n                `id` TEXT NOT NULL,\n                `state` INTEGER NOT NULL,\n                `worker_class_name` TEXT NOT NULL,\n                `input_merger_class_name` TEXT NOT NULL,\n                `input` BLOB NOT NULL,\n                `output` BLOB NOT NULL,\n                `initial_delay` INTEGER NOT NULL,\n                `interval_duration` INTEGER NOT NULL,\n                `flex_duration` INTEGER NOT NULL,\n                `run_attempt_count` INTEGER NOT NULL,\n                `backoff_policy` INTEGER NOT NULL,\n                `backoff_delay_duration` INTEGER NOT NULL,\n                `last_enqueue_time` INTEGER NOT NULL,\n                `minimum_retention_duration` INTEGER NOT NULL,\n                `schedule_requested_at` INTEGER NOT NULL,\n                `run_in_foreground` INTEGER NOT NULL,\n                `out_of_quota_policy` INTEGER NOT NULL,\n                `period_count` INTEGER NOT NULL DEFAULT 0,\n                `generation` INTEGER NOT NULL DEFAULT 0,\n                `required_network_type` INTEGER NOT NULL,\n                `requires_charging` INTEGER NOT NULL,\n                `requires_device_idle` INTEGER NOT NULL,\n                `requires_battery_not_low` INTEGER NOT NULL,\n                `requires_storage_not_low` INTEGER NOT NULL,\n                `trigger_content_update_delay` INTEGER NOT NULL,\n                `trigger_max_content_delay` INTEGER NOT NULL,\n                `content_uri_triggers` BLOB NOT NULL,\n                PRIMARY KEY(`id`)\n                )");
+        fw2Var.r("INSERT INTO `_new_WorkSpec` (\n            `id`,\n            `state`,\n            `worker_class_name`,\n            `input_merger_class_name`,\n            `input`,\n            `output`,\n            `initial_delay`,\n            `interval_duration`,\n            `flex_duration`,\n            `run_attempt_count`,\n            `backoff_policy`,\n            `backoff_delay_duration`,\n            `last_enqueue_time`,\n            `minimum_retention_duration`,\n            `schedule_requested_at`,\n            `run_in_foreground`,\n            `out_of_quota_policy`,\n            `period_count`,\n            `generation`,\n            `required_network_type`,\n            `requires_charging`,\n            `requires_device_idle`,\n            `requires_battery_not_low`,\n            `requires_storage_not_low`,\n            `trigger_content_update_delay`,\n            `trigger_max_content_delay`,\n            `content_uri_triggers`\n            ) SELECT\n            `id`,\n            `state`,\n            `worker_class_name`,\n            `input_merger_class_name`,\n            `input`,\n            `output`,\n            `initial_delay`,\n            `interval_duration`,\n            `flex_duration`,\n            `run_attempt_count`,\n            `backoff_policy`,\n            `backoff_delay_duration`,\n            `last_enqueue_time`,\n            `minimum_retention_duration`,\n            `schedule_requested_at`,\n            `run_in_foreground`,\n            `out_of_quota_policy`,\n            `period_count`,\n            `generation`,\n            `required_network_type`,\n            `requires_charging`,\n            `requires_device_idle`,\n            `requires_battery_not_low`,\n            `requires_storage_not_low`,\n            `trigger_content_update_delay`,\n            `trigger_max_content_delay`,\n            `content_uri_triggers`\n            FROM `WorkSpec`");
+        fw2Var.r("DROP TABLE `WorkSpec`");
+        fw2Var.r("ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`");
+        fw2Var.r("CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at`ON `WorkSpec` (`schedule_requested_at`)");
+        fw2Var.r("CREATE INDEX IF NOT EXISTS `index_WorkSpec_last_enqueue_time` ON`WorkSpec` (`last_enqueue_time`)");
     }
 }

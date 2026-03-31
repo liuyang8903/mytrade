@@ -1,17 +1,24 @@
 package defpackage;
 
-import com.google.firebase.components.ComponentRegistrar;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface e40 {
-    public static final e40 a = new e40() { // from class: d40
-        @Override // defpackage.e40
-        public final List a(ComponentRegistrar componentRegistrar) {
-            return componentRegistrar.getComponents();
-        }
-    };
+public final class e40 implements s80 {
+    public static final e40 m = new e40();
 
-    List a(ComponentRegistrar componentRegistrar);
+    private e40() {
+    }
+
+    @Override // defpackage.s80
+    public f90 getContext() {
+        throw new IllegalStateException("This continuation is already complete");
+    }
+
+    @Override // defpackage.s80
+    public void resumeWith(Object obj) {
+        throw new IllegalStateException("This continuation is already complete");
+    }
+
+    public String toString() {
+        return "This continuation is already complete";
+    }
 }

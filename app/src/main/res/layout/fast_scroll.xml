@@ -10,7 +10,8 @@
     android:layout_marginRight="8dp"
     android:layout_marginBottom="8dp"
     android:scaleX="0"
-    android:scaleY="0">
+    android:scaleY="0"
+    android:paddingVertical="2dp">
     <ImageButton
         android:layout_gravity="center"
         android:id="@+id/fast_scroll_button"
@@ -35,5 +36,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:includeFontPadding="false"
+        android:paddingHorizontal="6dp"
+        android:paddingVertical="2dp"
         style="@style/TextCaption"/>
 </FrameLayout>

@@ -11,20 +11,20 @@ import android.view.ActionMode;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
-import defpackage.d02;
-import defpackage.ea;
-import defpackage.so2;
-import defpackage.wp2;
+import defpackage.i23;
+import defpackage.ja;
+import defpackage.n92;
+import defpackage.v03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class AppCompatButton extends Button implements ea, wp2 {
+public class AppCompatButton extends Button implements ja, i23 {
     private final d m;
     private final p n;
     private i o;
 
     public AppCompatButton(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.n);
+        this(context, attributeSet, n92.n);
     }
 
     private i getEmojiTextViewHelper() {
@@ -107,7 +107,7 @@ public class AppCompatButton extends Button implements ea, wp2 {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return so2.t(super.getCustomSelectionActionModeCallback());
+        return v03.q(super.getCustomSelectionActionModeCallback());
     }
 
     public ColorStateList getSupportBackgroundTintList() {
@@ -171,7 +171,7 @@ public class AppCompatButton extends Button implements ea, wp2 {
         getEmojiTextViewHelper().d(z);
     }
 
-    @Override // android.widget.TextView, defpackage.ea
+    @Override // android.widget.TextView, defpackage.ja
     public void setAutoSizeTextTypeUniformWithConfiguration(int i, int i2, int i3, int i4) {
         if (h0.c) {
             super.setAutoSizeTextTypeUniformWithConfiguration(i, i2, i3, i4);
@@ -195,7 +195,7 @@ public class AppCompatButton extends Button implements ea, wp2 {
         }
     }
 
-    @Override // android.widget.TextView, defpackage.ea
+    @Override // android.widget.TextView, defpackage.ja
     public void setAutoSizeTextTypeWithDefaults(int i) {
         if (h0.c) {
             super.setAutoSizeTextTypeWithDefaults(i);
@@ -227,7 +227,7 @@ public class AppCompatButton extends Button implements ea, wp2 {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(so2.u(this, callback));
+        super.setCustomSelectionActionModeCallback(v03.r(this, callback));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -260,13 +260,13 @@ public class AppCompatButton extends Button implements ea, wp2 {
         }
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         this.n.w(colorStateList);
         this.n.b();
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         this.n.x(mode);
         this.n.b();

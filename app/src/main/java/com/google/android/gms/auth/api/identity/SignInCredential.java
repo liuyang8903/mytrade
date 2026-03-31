@@ -5,11 +5,11 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.fido.fido2.api.common.PublicKeyCredential;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public final class SignInCredential extends AbstractSafeParcelable {
@@ -25,7 +25,7 @@ public final class SignInCredential extends AbstractSafeParcelable {
     private final PublicKeyCredential u;
 
     SignInCredential(String str, String str2, String str3, String str4, Uri uri, String str5, String str6, String str7, PublicKeyCredential publicKeyCredential) {
-        this.m = (String) kw1.l(str);
+        this.m = (String) x42.l(str);
         this.n = str2;
         this.o = str3;
         this.p = str4;
@@ -36,66 +36,66 @@ public final class SignInCredential extends AbstractSafeParcelable {
         this.u = publicKeyCredential;
     }
 
-    public String c0() {
-        return this.n;
-    }
-
-    public String d0() {
-        return this.p;
-    }
-
     public boolean equals(Object obj) {
         if (!(obj instanceof SignInCredential)) {
             return false;
         }
         SignInCredential signInCredential = (SignInCredential) obj;
-        return sp1.a(this.m, signInCredential.m) && sp1.a(this.n, signInCredential.n) && sp1.a(this.o, signInCredential.o) && sp1.a(this.p, signInCredential.p) && sp1.a(this.q, signInCredential.q) && sp1.a(this.r, signInCredential.r) && sp1.a(this.s, signInCredential.s) && sp1.a(this.t, signInCredential.t) && sp1.a(this.u, signInCredential.u);
-    }
-
-    public String g0() {
-        return this.o;
-    }
-
-    public String h0() {
-        return this.s;
+        return rx1.a(this.m, signInCredential.m) && rx1.a(this.n, signInCredential.n) && rx1.a(this.o, signInCredential.o) && rx1.a(this.p, signInCredential.p) && rx1.a(this.q, signInCredential.q) && rx1.a(this.r, signInCredential.r) && rx1.a(this.s, signInCredential.s) && rx1.a(this.t, signInCredential.t) && rx1.a(this.u, signInCredential.u);
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n, this.o, this.p, this.q, this.r, this.s, this.t, this.u);
+        return rx1.b(this.m, this.n, this.o, this.p, this.q, this.r, this.s, this.t, this.u);
     }
 
-    public String i0() {
+    public String m0() {
+        return this.n;
+    }
+
+    public String n0() {
+        return this.p;
+    }
+
+    public String o0() {
+        return this.o;
+    }
+
+    public String p0() {
+        return this.s;
+    }
+
+    public String q0() {
         return this.m;
     }
 
-    public String j0() {
+    public String r0() {
         return this.r;
     }
 
-    public String k0() {
+    public String s0() {
         return this.t;
     }
 
-    public Uri l0() {
+    public Uri t0() {
         return this.q;
     }
 
-    public PublicKeyCredential m0() {
+    public PublicKeyCredential u0() {
         return this.u;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, i0(), false);
-        z72.t(parcel, 2, c0(), false);
-        z72.t(parcel, 3, g0(), false);
-        z72.t(parcel, 4, d0(), false);
-        z72.r(parcel, 5, l0(), i, false);
-        z72.t(parcel, 6, j0(), false);
-        z72.t(parcel, 7, h0(), false);
-        z72.t(parcel, 8, k0(), false);
-        z72.r(parcel, 9, m0(), i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, q0(), false);
+        pi2.t(parcel, 2, m0(), false);
+        pi2.t(parcel, 3, o0(), false);
+        pi2.t(parcel, 4, n0(), false);
+        pi2.r(parcel, 5, t0(), i, false);
+        pi2.t(parcel, 6, r0(), false);
+        pi2.t(parcel, 7, p0(), false);
+        pi2.t(parcel, 8, s0(), false);
+        pi2.r(parcel, 9, u0(), i, false);
+        pi2.b(parcel, a);
     }
 }

@@ -1,17 +1,30 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class ag1 extends rf1 {
-    public static final ag1 c = new ag1();
+import android.content.ActivityNotFoundException;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import net.metaquotes.metatrader4.tools.Journal;
 
-    private ag1() {
-        super(7, 8);
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class ag1 {
+    private boolean b(Context context, String str, boolean z) {
+        try {
+            Intent intent = new Intent("android.intent.action.VIEW");
+            intent.setData(Uri.parse(str));
+            context.startActivity(intent);
+            return true;
+        } catch (ActivityNotFoundException unused) {
+            Journal.add("WebBrowser", "No browser to show site");
+            return false;
+        } catch (SecurityException e) {
+            Journal.add("WebBrowser", "Unable to start activity: " + e.getMessage());
+            return false;
+        }
     }
 
-    @Override // defpackage.rf1
-    public void a(hk2 hk2Var) {
-        v11.e(hk2Var, "db");
-        hk2Var.o("\n    CREATE INDEX IF NOT EXISTS `index_WorkSpec_period_start_time` ON `workspec`(`period_start_time`)\n    ");
+    public boolean a(Context context, String str) {
+        return b(context, str, true);
     }
 }

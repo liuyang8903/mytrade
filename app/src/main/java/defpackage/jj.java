@@ -1,237 +1,86 @@
 package defpackage;
 
-import java.util.ArrayList;
+import defpackage.jm2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class jj extends c03 {
-    ArrayList k;
-    private int l;
+public abstract class jj {
 
-    public jj(o50 o50Var, int i) {
-        super(o50Var);
-        this.k = new ArrayList();
-        this.f = i;
-        q();
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends nw2 implements bw0 {
+        int n;
+        private /* synthetic */ Object o;
+        final /* synthetic */ p71 p;
+        final /* synthetic */ bw0 q;
 
-    private void q() {
-        o50 o50Var;
-        o50 o50Var2 = this.b;
-        o50 I = o50Var2.I(this.f);
-        while (true) {
-            o50 o50Var3 = I;
-            o50Var = o50Var2;
-            o50Var2 = o50Var3;
-            if (o50Var2 == null) {
-                break;
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        /* renamed from: jj$a$a, reason: collision with other inner class name */
+        static final class C0106a extends x91 implements nv0 {
+            final /* synthetic */ dr2 m;
+
+            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+            C0106a(dr2 dr2Var) {
+                super(1);
+                this.m = dr2Var;
+            }
+
+            public final void a(Throwable th) {
+                jm2.a.a(this.m, null, 1, null);
+            }
+
+            @Override // defpackage.nv0
+            public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+                a((Throwable) obj);
+                return b83.a;
+            }
+        }
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        a(p71 p71Var, bw0 bw0Var, s80 s80Var) {
+            super(2, s80Var);
+            this.p = p71Var;
+            this.q = bw0Var;
+        }
+
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            a aVar = new a(this.p, this.q, s80Var);
+            aVar.o = obj;
+            return aVar;
+        }
+
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            Object e = l61.e();
+            int i = this.n;
+            if (i == 0) {
+                bf2.b(obj);
+                dr2 dr2Var = (dr2) this.o;
+                this.p.h0(new C0106a(dr2Var));
+                bw0 bw0Var = this.q;
+                this.n = 1;
+                if (bw0Var.invoke(dr2Var, this) == e) {
+                    return e;
+                }
             } else {
-                I = o50Var2.I(this.f);
+                if (i != 1) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                bf2.b(obj);
             }
+            return b83.a;
         }
-        this.b = o50Var;
-        this.k.add(o50Var.K(this.f));
-        o50 G = o50Var.G(this.f);
-        while (G != null) {
-            this.k.add(G.K(this.f));
-            G = G.G(this.f);
-        }
-        ArrayList arrayList = this.k;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            c03 c03Var = (c03) obj;
-            int i2 = this.f;
-            if (i2 == 0) {
-                c03Var.b.c = this;
-            } else if (i2 == 1) {
-                c03Var.b.d = this;
-            }
-        }
-        if (this.f == 0 && ((p50) this.b.H()).c1() && this.k.size() > 1) {
-            ArrayList arrayList2 = this.k;
-            this.b = ((c03) arrayList2.get(arrayList2.size() - 1)).b;
-        }
-        this.l = this.f == 0 ? this.b.y() : this.b.M();
-    }
 
-    private o50 r() {
-        for (int i = 0; i < this.k.size(); i++) {
-            c03 c03Var = (c03) this.k.get(i);
-            if (c03Var.b.P() != 8) {
-                return c03Var.b;
-            }
-        }
-        return null;
-    }
-
-    private o50 s() {
-        for (int size = this.k.size() - 1; size >= 0; size--) {
-            c03 c03Var = (c03) this.k.get(size);
-            if (c03Var.b.P() != 8) {
-                return c03Var.b;
-            }
-        }
-        return null;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:116:0x01b9, code lost:
-    
-        if (r2 != r7) goto L121;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:117:0x01e5, code lost:
-    
-        r12 = r25;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:120:0x01e1, code lost:
-    
-        r12 = r25 + 1;
-        r7 = r2;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:128:0x01df, code lost:
-    
-        if (r2 != r7) goto L121;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:297:0x0416, code lost:
-    
-        r1 = r1 - r9;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:73:0x00d6, code lost:
-    
-        if (r2.j != false) goto L58;
-     */
-    @Override // defpackage.c03, defpackage.nc0
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public void a(defpackage.nc0 r27) {
-        /*
-            Method dump skipped, instructions count: 1086
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.jj.a(nc0):void");
-    }
-
-    @Override // defpackage.c03
-    void d() {
-        ArrayList arrayList = this.k;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((c03) obj).d();
-        }
-        int size2 = this.k.size();
-        if (size2 < 1) {
-            return;
-        }
-        o50 o50Var = ((c03) this.k.get(0)).b;
-        o50 o50Var2 = ((c03) this.k.get(size2 - 1)).b;
-        if (this.f == 0) {
-            h50 h50Var = o50Var.D;
-            h50 h50Var2 = o50Var2.F;
-            tc0 i2 = i(h50Var, 0);
-            int c = h50Var.c();
-            o50 r = r();
-            if (r != null) {
-                c = r.D.c();
-            }
-            if (i2 != null) {
-                b(this.h, i2, c);
-            }
-            tc0 i3 = i(h50Var2, 0);
-            int c2 = h50Var2.c();
-            o50 s = s();
-            if (s != null) {
-                c2 = s.F.c();
-            }
-            if (i3 != null) {
-                b(this.i, i3, -c2);
-            }
-        } else {
-            h50 h50Var3 = o50Var.E;
-            h50 h50Var4 = o50Var2.G;
-            tc0 i4 = i(h50Var3, 1);
-            int c3 = h50Var3.c();
-            o50 r2 = r();
-            if (r2 != null) {
-                c3 = r2.E.c();
-            }
-            if (i4 != null) {
-                b(this.h, i4, c3);
-            }
-            tc0 i5 = i(h50Var4, 1);
-            int c4 = h50Var4.c();
-            o50 s2 = s();
-            if (s2 != null) {
-                c4 = s2.G.c();
-            }
-            if (i5 != null) {
-                b(this.i, i5, -c4);
-            }
-        }
-        this.h.a = this;
-        this.i.a = this;
-    }
-
-    @Override // defpackage.c03
-    public void e() {
-        for (int i = 0; i < this.k.size(); i++) {
-            ((c03) this.k.get(i)).e();
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(dr2 dr2Var, s80 s80Var) {
+            return ((a) create(dr2Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
-    @Override // defpackage.c03
-    void f() {
-        this.c = null;
-        ArrayList arrayList = this.k;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            ((c03) obj).f();
-        }
-    }
-
-    @Override // defpackage.c03
-    public long j() {
-        int size = this.k.size();
-        long j = 0;
-        for (int i = 0; i < size; i++) {
-            j = j + r4.h.f + ((c03) this.k.get(i)).j() + r4.i.f;
-        }
-        return j;
-    }
-
-    @Override // defpackage.c03
-    boolean m() {
-        int size = this.k.size();
-        for (int i = 0; i < size; i++) {
-            if (!((c03) this.k.get(i)).m()) {
-                return false;
-            }
-        }
-        return true;
-    }
-
-    public String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append("ChainRun ");
-        sb.append(this.f == 0 ? "horizontal : " : "vertical : ");
-        String sb2 = sb.toString();
-        ArrayList arrayList = this.k;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            sb2 = ((sb2 + "<") + ((c03) obj)) + "> ";
-        }
-        return sb2;
+    public static final nr0 a(p71 p71Var, bw0 bw0Var) {
+        k61.e(p71Var, "controller");
+        k61.e(bw0Var, "block");
+        return cr2.a(new a(p71Var, bw0Var, null));
     }
 }

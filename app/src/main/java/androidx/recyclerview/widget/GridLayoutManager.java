@@ -9,9 +9,9 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.j1;
+import defpackage.c1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class GridLayoutManager extends LinearLayoutManager {
     boolean I;
@@ -24,7 +24,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     final Rect P;
     private boolean Q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a extends b {
         @Override // androidx.recyclerview.widget.GridLayoutManager.b
         public int e(int i, int i2) {
@@ -37,7 +37,7 @@ public class GridLayoutManager extends LinearLayoutManager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class b {
         final SparseIntArray a = new SparseIntArray();
         final SparseIntArray b = new SparseIntArray();
@@ -88,63 +88,38 @@ public class GridLayoutManager extends LinearLayoutManager {
             return e;
         }
 
-        /* JADX WARN: Removed duplicated region for block: B:11:0x002e  */
-        /* JADX WARN: Removed duplicated region for block: B:23:0x0044  */
-        /* JADX WARN: Removed duplicated region for block: B:26:? A[RETURN, SYNTHETIC] */
-        /*
-            Code decompiled incorrectly, please refer to instructions dump.
-            To view partially-correct code enable 'Show inconsistent code' option in preferences
-        */
-        public int d(int r7, int r8) {
-            /*
-                r6 = this;
-                boolean r0 = r6.d
-                r1 = 0
-                if (r0 == 0) goto L25
-                android.util.SparseIntArray r0 = r6.b
-                int r0 = a(r0, r7)
-                r2 = -1
-                if (r0 == r2) goto L25
-                android.util.SparseIntArray r2 = r6.b
-                int r2 = r2.get(r0)
-                int r3 = r0 + 1
-                int r4 = r6.c(r0, r8)
-                int r0 = r6.f(r0)
-                int r4 = r4 + r0
-                if (r4 != r8) goto L28
-                int r2 = r2 + 1
-            L23:
-                r4 = 0
-                goto L28
-            L25:
-                r2 = 0
-                r3 = 0
-                goto L23
-            L28:
-                int r0 = r6.f(r7)
-            L2c:
-                if (r3 >= r7) goto L41
-                int r5 = r6.f(r3)
-                int r4 = r4 + r5
-                if (r4 != r8) goto L39
-                int r2 = r2 + 1
-                r4 = 0
-                goto L3e
-            L39:
-                if (r4 <= r8) goto L3e
-                int r2 = r2 + 1
-                r4 = r5
-            L3e:
-                int r3 = r3 + 1
-                goto L2c
-            L41:
-                int r4 = r4 + r0
-                if (r4 <= r8) goto L46
-                int r2 = r2 + 1
-            L46:
-                return r2
-            */
-            throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.GridLayoutManager.b.d(int, int):int");
+        public int d(int i, int i2) {
+            int i3;
+            int i4;
+            int i5;
+            int a;
+            if (!this.d || (a = a(this.b, i)) == -1) {
+                i3 = 0;
+                i4 = 0;
+                i5 = 0;
+            } else {
+                i3 = this.b.get(a);
+                i4 = a + 1;
+                i5 = c(a, i2) + f(a);
+                if (i5 == i2) {
+                    i3++;
+                    i5 = 0;
+                }
+            }
+            int f = f(i);
+            while (i4 < i) {
+                int f2 = f(i4);
+                i5 += f2;
+                if (i5 == i2) {
+                    i3++;
+                    i5 = 0;
+                } else if (i5 > i2) {
+                    i3++;
+                    i5 = f2;
+                }
+                i4++;
+            }
+            return i5 + f > i2 ? i3 + 1 : i3;
         }
 
         public abstract int e(int i, int i2);
@@ -177,9 +152,9 @@ public class GridLayoutManager extends LinearLayoutManager {
         int i4;
         int i5 = 0;
         if (z) {
+            i4 = 1;
             i3 = i;
             i2 = 0;
-            i4 = 1;
         } else {
             i2 = i - 1;
             i3 = -1;
@@ -518,18 +493,18 @@ public class GridLayoutManager extends LinearLayoutManager {
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
-    public void V0(RecyclerView.v vVar, RecyclerView.a0 a0Var, View view, j1 j1Var) {
+    public void V0(RecyclerView.v vVar, RecyclerView.a0 a0Var, View view, c1 c1Var) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
         if (!(layoutParams instanceof LayoutParams)) {
-            super.U0(view, j1Var);
+            super.U0(view, c1Var);
             return;
         }
         LayoutParams layoutParams2 = (LayoutParams) layoutParams;
         int d3 = d3(vVar, a0Var, layoutParams2.a());
         if (this.s == 0) {
-            j1Var.r0(j1.f.a(layoutParams2.e(), layoutParams2.f(), d3, 1, false, false));
+            c1Var.x0(c1.g.a(layoutParams2.e(), layoutParams2.f(), d3, 1, false, false));
         } else {
-            j1Var.r0(j1.f.a(d3, 1, layoutParams2.e(), layoutParams2.f(), false, false));
+            c1Var.x0(c1.g.a(d3, 1, layoutParams2.e(), layoutParams2.f(), false, false));
         }
     }
 
@@ -679,7 +654,7 @@ public class GridLayoutManager extends LinearLayoutManager {
     */
     void w2(androidx.recyclerview.widget.RecyclerView.v r18, androidx.recyclerview.widget.RecyclerView.a0 r19, androidx.recyclerview.widget.LinearLayoutManager.c r20, androidx.recyclerview.widget.LinearLayoutManager.b r21) {
         /*
-            Method dump skipped, instructions count: 554
+            Method dump skipped, instructions count: 553
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.GridLayoutManager.w2(androidx.recyclerview.widget.RecyclerView$v, androidx.recyclerview.widget.RecyclerView$a0, androidx.recyclerview.widget.LinearLayoutManager$c, androidx.recyclerview.widget.LinearLayoutManager$b):void");
@@ -705,7 +680,7 @@ public class GridLayoutManager extends LinearLayoutManager {
         a3();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends RecyclerView.LayoutParams {
         int e;
         int f;

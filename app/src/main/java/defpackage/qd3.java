@@ -1,85 +1,30 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.AbstractCollection;
-import java.util.Arrays;
-import java.util.Collection;
+import android.content.Context;
+import android.os.PowerManager;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class qd3 extends AbstractCollection implements Serializable {
-    private static final Object[] m = new Object[0];
+public abstract class qd3 {
+    private static final String a;
 
-    qd3() {
+    static {
+        String i = ge1.i("WakeLocks");
+        k61.d(i, "tagWithPrefix(...)");
+        a = i;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean add(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean addAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final void clear() {
-        throw new UnsupportedOperationException();
-    }
-
-    abstract int d(Object[] objArr, int i);
-
-    int f() {
-        throw new UnsupportedOperationException();
-    }
-
-    int h() {
-        throw new UnsupportedOperationException();
-    }
-
-    Object[] i() {
-        return null;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean remove(Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean removeAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final boolean retainAll(Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray() {
-        return toArray(m);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection
-    public final Object[] toArray(Object[] objArr) {
-        objArr.getClass();
-        int size = size();
-        int length = objArr.length;
-        if (length < size) {
-            Object[] i = i();
-            if (i != null) {
-                return Arrays.copyOfRange(i, h(), f(), objArr.getClass());
-            }
-            if (length != 0) {
-                objArr = Arrays.copyOf(objArr, 0);
-            }
-            objArr = Arrays.copyOf(objArr, size);
-        } else if (length > size) {
-            objArr[size] = null;
+    public static final PowerManager.WakeLock a(Context context, String str) {
+        k61.e(context, "context");
+        k61.e(str, "tag");
+        Object systemService = context.getApplicationContext().getSystemService("power");
+        k61.c(systemService, "null cannot be cast to non-null type android.os.PowerManager");
+        String str2 = "WorkManager: " + str;
+        PowerManager.WakeLock newWakeLock = ((PowerManager) systemService).newWakeLock(1, str2);
+        rd3 rd3Var = rd3.a;
+        synchronized (rd3Var) {
         }
-        d(objArr, 0);
-        return objArr;
+        k61.b(newWakeLock);
+        return newWakeLock;
     }
 }

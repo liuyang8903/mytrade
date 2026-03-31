@@ -1,170 +1,136 @@
 package defpackage;
 
-import defpackage.a91;
-import java.util.List;
+import defpackage.fm0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class sa extends a91 {
-    private final long a;
+final class sa extends fm0 {
     private final long b;
-    private final k00 c;
-    private final Integer d;
-    private final String e;
-    private final List f;
-    private final rz1 g;
+    private final int c;
+    private final int d;
+    private final long e;
+    private final int f;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends a91.a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends fm0.a {
         private Long a;
-        private Long b;
-        private k00 c;
-        private Integer d;
-        private String e;
-        private List f;
-        private rz1 g;
+        private Integer b;
+        private Integer c;
+        private Long d;
+        private Integer e;
 
         b() {
         }
 
-        @Override // a91.a
-        public a91 a() {
+        @Override // fm0.a
+        fm0 a() {
             String str = "";
             if (this.a == null) {
-                str = " requestTimeMs";
+                str = " maxStorageSizeInBytes";
             }
             if (this.b == null) {
-                str = str + " requestUptimeMs";
+                str = str + " loadBatchSize";
+            }
+            if (this.c == null) {
+                str = str + " criticalSectionEnterTimeoutMs";
+            }
+            if (this.d == null) {
+                str = str + " eventCleanUpAge";
+            }
+            if (this.e == null) {
+                str = str + " maxBlobByteSizePerRow";
             }
             if (str.isEmpty()) {
-                return new sa(this.a.longValue(), this.b.longValue(), this.c, this.d, this.e, this.f, this.g);
+                return new sa(this.a.longValue(), this.b.intValue(), this.c.intValue(), this.d.longValue(), this.e.intValue());
             }
             throw new IllegalStateException("Missing required properties:" + str);
         }
 
-        @Override // a91.a
-        public a91.a b(k00 k00Var) {
-            this.c = k00Var;
+        @Override // fm0.a
+        fm0.a b(int i) {
+            this.c = Integer.valueOf(i);
             return this;
         }
 
-        @Override // a91.a
-        public a91.a c(List list) {
-            this.f = list;
+        @Override // fm0.a
+        fm0.a c(long j) {
+            this.d = Long.valueOf(j);
             return this;
         }
 
-        @Override // a91.a
-        a91.a d(Integer num) {
-            this.d = num;
+        @Override // fm0.a
+        fm0.a d(int i) {
+            this.b = Integer.valueOf(i);
             return this;
         }
 
-        @Override // a91.a
-        a91.a e(String str) {
-            this.e = str;
+        @Override // fm0.a
+        fm0.a e(int i) {
+            this.e = Integer.valueOf(i);
             return this;
         }
 
-        @Override // a91.a
-        public a91.a f(rz1 rz1Var) {
-            this.g = rz1Var;
-            return this;
-        }
-
-        @Override // a91.a
-        public a91.a g(long j) {
+        @Override // fm0.a
+        fm0.a f(long j) {
             this.a = Long.valueOf(j);
             return this;
         }
-
-        @Override // a91.a
-        public a91.a h(long j) {
-            this.b = Long.valueOf(j);
-            return this;
-        }
     }
 
-    @Override // defpackage.a91
-    public k00 b() {
-        return this.c;
-    }
-
-    @Override // defpackage.a91
-    public List c() {
-        return this.f;
-    }
-
-    @Override // defpackage.a91
-    public Integer d() {
+    @Override // defpackage.fm0
+    int b() {
         return this.d;
     }
 
-    @Override // defpackage.a91
-    public String e() {
+    @Override // defpackage.fm0
+    long c() {
         return this.e;
     }
 
+    @Override // defpackage.fm0
+    int d() {
+        return this.c;
+    }
+
+    @Override // defpackage.fm0
+    int e() {
+        return this.f;
+    }
+
     public boolean equals(Object obj) {
-        k00 k00Var;
-        Integer num;
-        String str;
-        List list;
-        rz1 rz1Var;
         if (obj == this) {
             return true;
         }
-        if (obj instanceof a91) {
-            a91 a91Var = (a91) obj;
-            if (this.a == a91Var.g() && this.b == a91Var.h() && ((k00Var = this.c) != null ? k00Var.equals(a91Var.b()) : a91Var.b() == null) && ((num = this.d) != null ? num.equals(a91Var.d()) : a91Var.d() == null) && ((str = this.e) != null ? str.equals(a91Var.e()) : a91Var.e() == null) && ((list = this.f) != null ? list.equals(a91Var.c()) : a91Var.c() == null) && ((rz1Var = this.g) != null ? rz1Var.equals(a91Var.f()) : a91Var.f() == null)) {
+        if (obj instanceof fm0) {
+            fm0 fm0Var = (fm0) obj;
+            if (this.b == fm0Var.f() && this.c == fm0Var.d() && this.d == fm0Var.b() && this.e == fm0Var.c() && this.f == fm0Var.e()) {
                 return true;
             }
         }
         return false;
     }
 
-    @Override // defpackage.a91
-    public rz1 f() {
-        return this.g;
-    }
-
-    @Override // defpackage.a91
-    public long g() {
-        return this.a;
-    }
-
-    @Override // defpackage.a91
-    public long h() {
+    @Override // defpackage.fm0
+    long f() {
         return this.b;
     }
 
     public int hashCode() {
-        long j = this.a;
-        long j2 = this.b;
-        int i = (((((int) (j ^ (j >>> 32))) ^ 1000003) * 1000003) ^ ((int) (j2 ^ (j2 >>> 32)))) * 1000003;
-        k00 k00Var = this.c;
-        int hashCode = (i ^ (k00Var == null ? 0 : k00Var.hashCode())) * 1000003;
-        Integer num = this.d;
-        int hashCode2 = (hashCode ^ (num == null ? 0 : num.hashCode())) * 1000003;
-        String str = this.e;
-        int hashCode3 = (hashCode2 ^ (str == null ? 0 : str.hashCode())) * 1000003;
-        List list = this.f;
-        int hashCode4 = (hashCode3 ^ (list == null ? 0 : list.hashCode())) * 1000003;
-        rz1 rz1Var = this.g;
-        return hashCode4 ^ (rz1Var != null ? rz1Var.hashCode() : 0);
+        long j = this.b;
+        int i = (((((((int) (j ^ (j >>> 32))) ^ 1000003) * 1000003) ^ this.c) * 1000003) ^ this.d) * 1000003;
+        long j2 = this.e;
+        return ((i ^ ((int) (j2 ^ (j2 >>> 32)))) * 1000003) ^ this.f;
     }
 
     public String toString() {
-        return "LogRequest{requestTimeMs=" + this.a + ", requestUptimeMs=" + this.b + ", clientInfo=" + this.c + ", logSource=" + this.d + ", logSourceName=" + this.e + ", logEvents=" + this.f + ", qosTier=" + this.g + "}";
+        return "EventStoreConfig{maxStorageSizeInBytes=" + this.b + ", loadBatchSize=" + this.c + ", criticalSectionEnterTimeoutMs=" + this.d + ", eventCleanUpAge=" + this.e + ", maxBlobByteSizePerRow=" + this.f + "}";
     }
 
-    private sa(long j, long j2, k00 k00Var, Integer num, String str, List list, rz1 rz1Var) {
-        this.a = j;
-        this.b = j2;
-        this.c = k00Var;
-        this.d = num;
-        this.e = str;
-        this.f = list;
-        this.g = rz1Var;
+    private sa(long j, int i, int i2, long j2, int i3) {
+        this.b = j;
+        this.c = i;
+        this.d = i2;
+        this.e = j2;
+        this.f = i3;
     }
 }

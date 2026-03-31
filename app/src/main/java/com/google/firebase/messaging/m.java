@@ -3,46 +3,46 @@ package com.google.firebase.messaging;
 import android.os.Bundle;
 import android.util.Base64;
 import android.util.Log;
-import defpackage.bn2;
-import defpackage.km0;
-import defpackage.mn2;
-import defpackage.o70;
-import defpackage.oy1;
-import defpackage.rx1;
-import defpackage.xm0;
+import defpackage.gz2;
+import defpackage.iq0;
+import defpackage.pz2;
+import defpackage.t80;
+import defpackage.v62;
+import defpackage.vp0;
+import defpackage.z72;
 import java.io.IOException;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.concurrent.ExecutionException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class m {
-    private final km0 a;
+    private final vp0 a;
     private final o b;
     private final com.google.android.gms.cloudmessaging.a c;
-    private final oy1 d;
-    private final oy1 e;
-    private final xm0 f;
+    private final z72 d;
+    private final z72 e;
+    private final iq0 f;
 
-    m(km0 km0Var, o oVar, oy1 oy1Var, oy1 oy1Var2, xm0 xm0Var) {
-        this(km0Var, oVar, new com.google.android.gms.cloudmessaging.a(km0Var.j()), oy1Var, oy1Var2, xm0Var);
+    m(vp0 vp0Var, o oVar, z72 z72Var, z72 z72Var2, iq0 iq0Var) {
+        this(vp0Var, oVar, new com.google.android.gms.cloudmessaging.a(vp0Var.j()), z72Var, z72Var2, iq0Var);
     }
 
-    public static /* synthetic */ String a(m mVar, bn2 bn2Var) {
+    public static /* synthetic */ String a(m mVar, gz2 gz2Var) {
         mVar.getClass();
-        return mVar.g((Bundle) bn2Var.j(IOException.class));
+        return mVar.g((Bundle) gz2Var.j(IOException.class));
     }
 
     private static String b(byte[] bArr) {
         return Base64.encodeToString(bArr, 11);
     }
 
-    private bn2 c(bn2 bn2Var) {
-        return bn2Var.f(new rx1(), new o70() { // from class: com.google.firebase.messaging.l
-            @Override // defpackage.o70
-            public final Object a(bn2 bn2Var2) {
-                return m.a(m.this, bn2Var2);
+    private gz2 c(gz2 gz2Var) {
+        return gz2Var.f(new v62(), new t80() { // from class: com.google.firebase.messaging.l
+            @Override // defpackage.t80
+            public final Object a(gz2 gz2Var2) {
+                return m.a(m.this, gz2Var2);
             }
         });
     }
@@ -98,8 +98,8 @@ class m {
             r5.putString(r4, r3)
             java.lang.String r4 = "subtype"
             r5.putString(r4, r3)
-            km0 r3 = r2.a
-            gn0 r3 = r3.m()
+            vp0 r3 = r2.a
+            rq0 r3 = r3.m()
             java.lang.String r3 = r3.c()
             java.lang.String r4 = "gmp_app_id"
             r5.putString(r4, r3)
@@ -123,10 +123,10 @@ class m {
             java.lang.String r3 = "firebase-app-name-hash"
             java.lang.String r4 = r2.d()
             r5.putString(r3, r4)
-            xm0 r3 = r2.f     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
+            iq0 r3 = r2.f     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
             r4 = 0
-            bn2 r3 = r3.a(r4)     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
-            java.lang.Object r3 = defpackage.mn2.a(r3)     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
+            gz2 r3 = r3.a(r4)     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
+            java.lang.Object r3 = defpackage.pz2.a(r3)     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
             com.google.firebase.installations.g r3 = (com.google.firebase.installations.g) r3     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
             java.lang.String r3 = r3.b()     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
             boolean r4 = android.text.TextUtils.isEmpty(r3)     // Catch: java.lang.InterruptedException -> L76 java.util.concurrent.ExecutionException -> L78
@@ -148,9 +148,9 @@ class m {
             java.lang.String r4 = "Failed to get FIS auth token"
             android.util.Log.e(r0, r4, r3)
         L85:
-            xm0 r3 = r2.f
-            bn2 r3 = r3.getId()
-            java.lang.Object r3 = defpackage.mn2.a(r3)
+            iq0 r3 = r2.f
+            gz2 r3 = r3.getId()
+            java.lang.Object r3 = defpackage.pz2.a(r3)
             java.lang.String r3 = (java.lang.String) r3
             java.lang.String r4 = "appid"
             r5.putString(r4, r3)
@@ -158,24 +158,24 @@ class m {
             r3.<init>()
             java.lang.String r4 = "fcm-"
             r3.append(r4)
-            java.lang.String r4 = "24.1.2"
+            java.lang.String r4 = "25.0.1"
             r3.append(r4)
             java.lang.String r3 = r3.toString()
             java.lang.String r4 = "cliv"
             r5.putString(r4, r3)
-            oy1 r3 = r2.e
+            z72 r3 = r2.e
             java.lang.Object r3 = r3.get()
-            av0 r3 = (defpackage.av0) r3
-            oy1 r4 = r2.d
+            hz0 r3 = (defpackage.hz0) r3
+            z72 r4 = r2.d
             java.lang.Object r4 = r4.get()
-            wv2 r4 = (defpackage.wv2) r4
+            m93 r4 = (defpackage.m93) r4
             if (r3 == 0) goto Le2
             if (r4 == 0) goto Le2
             java.lang.String r0 = "fire-iid"
-            av0$a r3 = r3.b(r0)
-            av0$a r0 = av0.a.NONE
+            hz0$a r3 = r3.b(r0)
+            hz0$a r0 = hz0.a.NONE
             if (r3 == r0) goto Le2
-            int r3 = r3.b()
+            int r3 = r3.e()
             java.lang.String r3 = java.lang.Integer.toString(r3)
             java.lang.String r0 = "Firebase-Client-Log-Type"
             r5.putString(r0, r3)
@@ -188,46 +188,46 @@ class m {
         throw new UnsupportedOperationException("Method not decompiled: com.google.firebase.messaging.m.i(java.lang.String, java.lang.String, android.os.Bundle):void");
     }
 
-    private bn2 k(String str, String str2, Bundle bundle) {
+    private gz2 k(String str, String str2, Bundle bundle) {
         try {
             i(str, str2, bundle);
             return this.c.c(bundle);
         } catch (InterruptedException | ExecutionException e) {
-            return mn2.d(e);
+            return pz2.d(e);
         }
     }
 
-    bn2 e() {
+    gz2 e() {
         return this.c.a();
     }
 
-    bn2 f() {
+    gz2 f() {
         return c(k(o.c(this.a), "*", new Bundle()));
     }
 
-    bn2 j(boolean z) {
+    gz2 j(boolean z) {
         return this.c.d(z);
     }
 
-    bn2 l(String str, String str2) {
+    gz2 l(String str, String str2) {
         Bundle bundle = new Bundle();
         bundle.putString("gcm.topic", "/topics/" + str2);
         return c(k(str, "/topics/" + str2, bundle));
     }
 
-    bn2 m(String str, String str2) {
+    gz2 m(String str, String str2) {
         Bundle bundle = new Bundle();
         bundle.putString("gcm.topic", "/topics/" + str2);
         bundle.putString("delete", "1");
         return c(k(str, "/topics/" + str2, bundle));
     }
 
-    m(km0 km0Var, o oVar, com.google.android.gms.cloudmessaging.a aVar, oy1 oy1Var, oy1 oy1Var2, xm0 xm0Var) {
-        this.a = km0Var;
+    m(vp0 vp0Var, o oVar, com.google.android.gms.cloudmessaging.a aVar, z72 z72Var, z72 z72Var2, iq0 iq0Var) {
+        this.a = vp0Var;
         this.b = oVar;
         this.c = aVar;
-        this.d = oy1Var;
-        this.e = oy1Var2;
-        this.f = xm0Var;
+        this.d = z72Var;
+        this.e = z72Var2;
+        this.f = iq0Var;
     }
 }

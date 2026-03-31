@@ -1,16 +1,10 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.Intent;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface n61 {
-    void g(String str, l61 l61Var);
-
-    l61 l(String str, Class cls);
-
-    Activity n();
-
-    void startActivityForResult(Intent intent, int i);
+public abstract class n61 extends m61 {
+    public static Object e() {
+        return y90.m;
+    }
 }

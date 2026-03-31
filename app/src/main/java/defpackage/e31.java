@@ -1,46 +1,98 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
+import android.content.Context;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
+import java.util.List;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.types.IndicatorInfo;
 
-/* JADX INFO: Access modifiers changed from: package-private */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class e31 {
-    public static final c30 a(t21 t21Var) {
-        return new w21(t21Var);
+public class e31 extends g31 {
+    public e31(Context context) {
+        super(context);
     }
 
-    public static /* synthetic */ c30 b(t21 t21Var, int i, Object obj) {
-        if ((i & 1) != 0) {
-            t21Var = null;
+    @Override // m41.c
+    public int a(int i) {
+        if (i == 0) {
+            return R.string.period;
         }
-        return c31.a(t21Var);
-    }
-
-    public static final void c(z70 z70Var, CancellationException cancellationException) {
-        t21 t21Var = (t21) z70Var.b(t21.d);
-        if (t21Var != null) {
-            t21Var.c(cancellationException);
+        if (i == 1) {
+            return R.string.indicator_deviation;
         }
-    }
-
-    public static /* synthetic */ void d(z70 z70Var, CancellationException cancellationException, int i, Object obj) {
-        if ((i & 1) != 0) {
-            cancellationException = null;
+        if (i == 2) {
+            return R.string.shift;
         }
-        c31.c(z70Var, cancellationException);
-    }
-
-    public static final void e(z70 z70Var) {
-        t21 t21Var = (t21) z70Var.b(t21.d);
-        if (t21Var != null) {
-            c31.g(t21Var);
+        if (i != 3) {
+            return 0;
         }
+        return R.string.apply_to;
     }
 
-    public static final void f(t21 t21Var) {
-        if (!t21Var.a()) {
-            throw t21Var.r();
+    @Override // defpackage.g31, m41.c
+    public int b(IndicatorInfo indicatorInfo) {
+        return 1;
+    }
+
+    @Override // defpackage.g31, m41.c
+    public String d(int i, IndicatorInfo indicatorInfo) {
+        if (i == 2) {
+            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
+            if (list != null) {
+                return String.valueOf(list.get(0).shift);
+            }
+            return null;
+        }
+        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
+        wrap.order(ByteOrder.nativeOrder());
+        if (i == 0) {
+            return String.valueOf(wrap.asIntBuffer().get());
+        }
+        if (i != 1) {
+            return null;
+        }
+        wrap.position(4);
+        return c03.f(wrap.asDoubleBuffer().get(), 3);
+    }
+
+    @Override // m41.c
+    public int getCount() {
+        return 4;
+    }
+
+    @Override // m41.c
+    public int getType(int i) {
+        if (i == 0) {
+            return 1;
+        }
+        if (i == 1) {
+            return 6;
+        }
+        if (i != 2) {
+            return i != 3 ? 0 : 4;
+        }
+        return 2;
+    }
+
+    @Override // defpackage.g31, m41.c
+    public void i(int i, Object obj, IndicatorInfo indicatorInfo) {
+        if (i == 2) {
+            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
+            if (list != null) {
+                list.get(0).shift = ((Integer) obj).intValue();
+                return;
+            }
+            return;
+        }
+        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
+        wrap.order(ByteOrder.nativeOrder());
+        if (i == 0) {
+            wrap.asIntBuffer().put(((Integer) obj).intValue());
+        } else if (i == 1) {
+            wrap.position(4);
+            wrap.asDoubleBuffer().put(((Double) obj).doubleValue());
         }
     }
 }

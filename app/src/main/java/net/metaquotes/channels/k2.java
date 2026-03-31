@@ -1,17 +1,17 @@
 package net.metaquotes.channels;
 
-import defpackage.ij1;
-import defpackage.p61;
+import defpackage.ob1;
+import defpackage.qp1;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface k2 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         void a(Locale locale);
     }
 
-    void a(p61 p61Var, ij1 ij1Var, Locale locale, a aVar);
+    void a(ob1 ob1Var, qp1 qp1Var, Locale locale, a aVar);
 }

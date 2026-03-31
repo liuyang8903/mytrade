@@ -13,7 +13,6 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.StateListDrawable;
-import android.os.Build;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -40,18 +39,20 @@ import androidx.recyclerview.widget.h;
 import androidx.recyclerview.widget.p;
 import androidx.recyclerview.widget.t;
 import androidx.recyclerview.widget.u;
-import defpackage.b02;
-import defpackage.f22;
-import defpackage.g03;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.jm1;
-import defpackage.km1;
-import defpackage.mg1;
-import defpackage.n02;
-import defpackage.ow1;
-import defpackage.px2;
-import defpackage.xq2;
+import defpackage.ab3;
+import defpackage.b52;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.f0;
+import defpackage.gb3;
+import defpackage.he3;
+import defpackage.j33;
+import defpackage.l92;
+import defpackage.nm1;
+import defpackage.pb2;
+import defpackage.vs1;
+import defpackage.ws1;
+import defpackage.x92;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
@@ -59,17 +60,19 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import net.metaquotes.channels.ChatMessage;
+import okio.Segment;
+import okio.internal.Buffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class RecyclerView extends ViewGroup implements jm1 {
+public class RecyclerView extends ViewGroup implements vs1 {
     private static final int[] N0 = {R.attr.nestedScrollingEnabled};
-    static final boolean O0;
-    static final boolean P0;
-    static final boolean Q0;
-    static final boolean R0;
-    private static final boolean S0;
-    private static final boolean T0;
+    static final boolean O0 = false;
+    static final boolean P0 = true;
+    static final boolean Q0 = true;
+    static final boolean R0 = true;
+    private static final boolean S0 = false;
+    private static final boolean T0 = false;
     private static final Class[] U0;
     static final Interpolator V0;
     final ArrayList A;
@@ -79,7 +82,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     private s C;
     private final int[] C0;
     boolean D;
-    private km1 D0;
+    private ws1 D0;
     boolean E;
     private final int[] E0;
     boolean F;
@@ -149,7 +152,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     final List z;
     boolean z0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -171,7 +174,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a0 {
         private SparseArray b;
         int m;
@@ -231,7 +234,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -246,11 +249,11 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class b0 {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Interpolator {
         c() {
         }
@@ -262,7 +265,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c0 implements Runnable {
         private int m;
         private int n;
@@ -293,7 +296,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
         private void c() {
             RecyclerView.this.removeCallbacks(this);
-            ix2.i0(RecyclerView.this, this);
+            ab3.b0(RecyclerView.this, this);
         }
 
         public void b(int i, int i2) {
@@ -334,9 +337,6 @@ public class RecyclerView extends ViewGroup implements jm1 {
             this.m = 0;
             RecyclerView.this.setScrollState(2);
             this.o.startScroll(0, 0, i, i2, i4);
-            if (Build.VERSION.SDK_INT < 23) {
-                this.o.computeScrollOffset();
-            }
             d();
         }
 
@@ -466,7 +466,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements u.b {
         d() {
         }
@@ -502,7 +502,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class d0 {
         private static final List t = Collections.EMPTY_LIST;
         public final View a;
@@ -569,7 +569,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             if (i != -1) {
                 this.p = i;
             } else {
-                this.p = ix2.A(this.a);
+                this.p = ab3.x(this.a);
             }
             recyclerView.o1(this, 4);
         }
@@ -643,7 +643,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
         void a(Object obj) {
             if (obj == null) {
-                b(1024);
+                b(Segment.SHARE_MINIMUM);
             } else if ((1024 & this.j) == 0) {
                 g();
                 this.k.add(obj);
@@ -676,7 +676,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
 
         boolean h() {
-            return (this.j & 16) == 0 && ix2.S(this.a);
+            return (this.j & 16) == 0 && ab3.M(this.a);
         }
 
         void i(int i, int i2, boolean z) {
@@ -725,7 +725,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
 
         List q() {
-            if ((this.j & 1024) != 0) {
+            if ((this.j & Segment.SHARE_MINIMUM) != 0) {
                 return t;
             }
             List list = this.k;
@@ -790,7 +790,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
 
         public final boolean w() {
-            return (this.j & 16) == 0 && !ix2.S(this.a);
+            return (this.j & 16) == 0 && !ab3.M(this.a);
         }
 
         boolean x() {
@@ -806,7 +806,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements c.b {
         e() {
         }
@@ -900,34 +900,34 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class f implements a.InterfaceC0034a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class f implements a.InterfaceC0033a {
         f() {
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void a(int i, int i2) {
             RecyclerView.this.G0(i, i2);
             RecyclerView.this.w0 = true;
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void b(a.b bVar) {
             i(bVar);
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void c(int i, int i2, Object obj) {
             RecyclerView.this.B1(i, i2, obj);
             RecyclerView.this.x0 = true;
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void d(a.b bVar) {
             i(bVar);
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public d0 e(int i) {
             d0 b0 = RecyclerView.this.b0(i, true);
             if (b0 == null || RecyclerView.this.q.n(b0.a)) {
@@ -936,19 +936,19 @@ public class RecyclerView extends ViewGroup implements jm1 {
             return b0;
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void f(int i, int i2) {
             RecyclerView.this.H0(i, i2, false);
             RecyclerView.this.w0 = true;
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void g(int i, int i2) {
             RecyclerView.this.F0(i, i2);
             RecyclerView.this.w0 = true;
         }
 
-        @Override // androidx.recyclerview.widget.a.InterfaceC0034a
+        @Override // androidx.recyclerview.widget.a.InterfaceC0033a
         public void h(int i, int i2) {
             RecyclerView.this.H0(i, i2, true);
             RecyclerView recyclerView = RecyclerView.this;
@@ -979,7 +979,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class g {
         static final /* synthetic */ int[] a;
 
@@ -997,7 +997,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class i extends Observable {
         i() {
         }
@@ -1047,19 +1047,19 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface k {
         int a(int i, int i2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class l {
         protected EdgeEffect a(RecyclerView recyclerView, int i) {
             return new EdgeEffect(recyclerView.getContext());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class n implements m.b {
         n() {
         }
@@ -1078,19 +1078,19 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface q {
         void b(View view);
 
         void d(View view);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class r {
         public abstract boolean a(int i, int i2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface s {
         void a(RecyclerView recyclerView, MotionEvent motionEvent);
 
@@ -1099,12 +1099,12 @@ public class RecyclerView extends ViewGroup implements jm1 {
         void e(boolean z);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class u {
         SparseArray a = new SparseArray();
         private int b = 0;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         static class a {
             final ArrayList a = new ArrayList();
             int b = 5;
@@ -1200,11 +1200,11 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface w {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class x extends j {
         x() {
         }
@@ -1267,7 +1267,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             if (RecyclerView.Q0) {
                 RecyclerView recyclerView = RecyclerView.this;
                 if (recyclerView.E && recyclerView.D) {
-                    ix2.i0(recyclerView, recyclerView.t);
+                    ab3.b0(recyclerView, recyclerView.t);
                     return;
                 }
             }
@@ -1277,7 +1277,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class z {
         private RecyclerView b;
         private p c;
@@ -1288,7 +1288,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         private int a = -1;
         private final a g = new a(0, 0);
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static class a {
             private int a;
             private int b;
@@ -1360,7 +1360,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public interface b {
             PointF d(int i);
         }
@@ -1499,13 +1499,6 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     static {
-        int i2 = Build.VERSION.SDK_INT;
-        O0 = false;
-        P0 = i2 >= 23;
-        Q0 = true;
-        R0 = true;
-        S0 = false;
-        T0 = false;
         Class cls = Integer.TYPE;
         U0 = new Class[]{Context.class, AttributeSet.class, cls, cls};
         V0 = new c();
@@ -1531,7 +1524,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
         AccessibilityEvent obtain = AccessibilityEvent.obtain();
         obtain.setEventType(2048);
-        defpackage.c0.b(obtain, i2);
+        f0.b(obtain, i2);
         sendAccessibilityEventUnchecked(obtain);
     }
 
@@ -1602,9 +1595,9 @@ public class RecyclerView extends ViewGroup implements jm1 {
                 d0 i02 = i0(this.q.f(i3));
                 if (!i02.L() && !this.r.i(i02)) {
                     int e2 = m.e(i02);
-                    boolean r2 = i02.r(8192);
+                    boolean r2 = i02.r(Segment.SIZE);
                     if (!r2) {
-                        e2 |= 4096;
+                        e2 |= Buffer.SEGMENTING_THRESHOLD;
                     }
                     m.c u2 = this.b0.u(this.t0, i02, e2, i02.q());
                     if (r2) {
@@ -1779,13 +1772,13 @@ public class RecyclerView extends ViewGroup implements jm1 {
     private void U0(float r7, float r8, float r9, float r10) {
         /*
             r6 = this;
-            r0 = 1065353216(0x3f800000, float:1.0)
-            r1 = 1
-            r2 = 0
-            int r3 = (r8 > r2 ? 1 : (r8 == r2 ? 0 : -1))
-            if (r3 >= 0) goto L21
+            r0 = 0
+            int r1 = (r8 > r0 ? 1 : (r8 == r0 ? 0 : -1))
+            r2 = 1065353216(0x3f800000, float:1.0)
+            r3 = 1
+            if (r1 >= 0) goto L21
             r6.N()
-            android.widget.EdgeEffect r3 = r6.U
+            android.widget.EdgeEffect r1 = r6.U
             float r4 = -r8
             int r5 = r6.getWidth()
             float r5 = (float) r5
@@ -1793,67 +1786,67 @@ public class RecyclerView extends ViewGroup implements jm1 {
             int r5 = r6.getHeight()
             float r5 = (float) r5
             float r9 = r9 / r5
-            float r9 = r0 - r9
-            defpackage.wg0.c(r3, r4, r9)
+            float r9 = r2 - r9
+            defpackage.bj0.c(r1, r4, r9)
         L1f:
-            r9 = 1
+            r9 = r3
             goto L3c
         L21:
-            int r3 = (r8 > r2 ? 1 : (r8 == r2 ? 0 : -1))
-            if (r3 <= 0) goto L3b
+            int r1 = (r8 > r0 ? 1 : (r8 == r0 ? 0 : -1))
+            if (r1 <= 0) goto L3b
             r6.O()
-            android.widget.EdgeEffect r3 = r6.W
+            android.widget.EdgeEffect r1 = r6.W
             int r4 = r6.getWidth()
             float r4 = (float) r4
             float r4 = r8 / r4
             int r5 = r6.getHeight()
             float r5 = (float) r5
             float r9 = r9 / r5
-            defpackage.wg0.c(r3, r4, r9)
+            defpackage.bj0.c(r1, r4, r9)
             goto L1f
         L3b:
             r9 = 0
         L3c:
-            int r3 = (r10 > r2 ? 1 : (r10 == r2 ? 0 : -1))
-            if (r3 >= 0) goto L56
+            int r1 = (r10 > r0 ? 1 : (r10 == r0 ? 0 : -1))
+            if (r1 >= 0) goto L56
             r6.P()
             android.widget.EdgeEffect r9 = r6.V
-            float r0 = -r10
-            int r3 = r6.getHeight()
-            float r3 = (float) r3
-            float r0 = r0 / r3
-            int r3 = r6.getWidth()
-            float r3 = (float) r3
-            float r7 = r7 / r3
-            defpackage.wg0.c(r9, r0, r7)
+            float r1 = -r10
+            int r2 = r6.getHeight()
+            float r2 = (float) r2
+            float r1 = r1 / r2
+            int r2 = r6.getWidth()
+            float r2 = (float) r2
+            float r7 = r7 / r2
+            defpackage.bj0.c(r9, r1, r7)
             goto L72
         L56:
-            int r3 = (r10 > r2 ? 1 : (r10 == r2 ? 0 : -1))
-            if (r3 <= 0) goto L71
+            int r1 = (r10 > r0 ? 1 : (r10 == r0 ? 0 : -1))
+            if (r1 <= 0) goto L71
             r6.M()
             android.widget.EdgeEffect r9 = r6.a0
-            int r3 = r6.getHeight()
-            float r3 = (float) r3
-            float r3 = r10 / r3
+            int r1 = r6.getHeight()
+            float r1 = (float) r1
+            float r1 = r10 / r1
             int r4 = r6.getWidth()
             float r4 = (float) r4
             float r7 = r7 / r4
-            float r0 = r0 - r7
-            defpackage.wg0.c(r9, r3, r0)
+            float r2 = r2 - r7
+            defpackage.bj0.c(r9, r1, r2)
             goto L72
         L71:
-            r1 = r9
+            r3 = r9
         L72:
-            if (r1 != 0) goto L7e
-            int r7 = (r8 > r2 ? 1 : (r8 == r2 ? 0 : -1))
+            if (r3 != 0) goto L7e
+            int r7 = (r8 > r0 ? 1 : (r8 == r0 ? 0 : -1))
             if (r7 != 0) goto L7e
-            int r7 = (r10 > r2 ? 1 : (r10 == r2 ? 0 : -1))
+            int r7 = (r10 > r0 ? 1 : (r10 == r0 ? 0 : -1))
             if (r7 == 0) goto L7d
             goto L7e
         L7d:
             return
         L7e:
-            defpackage.ix2.h0(r6)
+            defpackage.ab3.a0(r6)
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.RecyclerView.U0(float, float, float, float):void");
@@ -1975,7 +1968,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             z2 |= this.a0.isFinished();
         }
         if (z2) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 
@@ -2048,9 +2041,9 @@ public class RecyclerView extends ViewGroup implements jm1 {
         a0Var.o = -1;
     }
 
-    private km1 getScrollingChildHelper() {
+    private ws1 getScrollingChildHelper() {
         if (this.D0 == null) {
-            this.D0 = new km1(this);
+            this.D0 = new ws1(this);
         }
         return this.D0;
     }
@@ -2201,8 +2194,8 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     private void s0() {
-        if (ix2.B(this) == 0) {
-            ix2.C0(this, 8);
+        if (ab3.y(this) == 0) {
+            ab3.s0(this, 8);
         }
     }
 
@@ -2517,7 +2510,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         for (int size = this.H0.size() - 1; size >= 0; size--) {
             d0 d0Var = (d0) this.H0.get(size);
             if (d0Var.a.getParent() == this && !d0Var.L() && (i2 = d0Var.q) != -1) {
-                ix2.A0(d0Var.a, i2);
+                ab3.q0(d0Var.a, i2);
                 d0Var.q = -1;
             }
         }
@@ -2604,7 +2597,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         if (this.z0 || !this.D) {
             return;
         }
-        ix2.i0(this, this.I0);
+        ab3.b0(this, this.I0);
         this.z0 = true;
     }
 
@@ -2677,7 +2670,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     void V0(d0 d0Var, m.c cVar) {
-        d0Var.H(0, 8192);
+        d0Var.H(0, Segment.SIZE);
         if (this.t0.i && d0Var.A() && !d0Var.x() && !d0Var.L()) {
             this.r.c(e0(d0Var), d0Var);
         }
@@ -2753,7 +2746,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         if (i2 == 0 && i3 == 0) {
             return;
         }
-        ix2.h0(this);
+        ab3.a0(this);
     }
 
     public d0 a0(long j2) {
@@ -3072,7 +3065,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             canvas.restoreToCount(save4);
         }
         if ((z2 || this.b0 == null || this.A.size() <= 0 || !this.b0.p()) ? z2 : true) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 
@@ -3397,7 +3390,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         iArr6[0] = iArr6[0] + i16;
         iArr6[1] = iArr6[1] + i18;
         if (getOverScrollMode() != 2) {
-            if (motionEvent != null && !mg1.a(motionEvent, 8194)) {
+            if (motionEvent != null && !nm1.a(motionEvent, 8194)) {
                 U0(motionEvent.getX(), i12, motionEvent.getY(), i14);
             }
             u(i2, i3);
@@ -3421,11 +3414,11 @@ public class RecyclerView extends ViewGroup implements jm1 {
     void l1(int i2, int i3, int[] iArr) {
         v1();
         K0();
-        xq2.a("RV Scroll");
+        j33.a("RV Scroll");
         R(this.t0);
         int C1 = i2 != 0 ? this.y.C1(i2, this.n, this.t0) : 0;
         int E1 = i3 != 0 ? this.y.E1(i3, this.n, this.t0) : 0;
-        xq2.b();
+        j33.b();
         e1();
         L0();
         x1(false);
@@ -3491,7 +3484,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
     boolean o1(d0 d0Var, int i2) {
         if (!x0()) {
-            ix2.A0(d0Var.a, i2);
+            ab3.q0(d0Var.a, i2);
             return true;
         }
         d0Var.q = i2;
@@ -3522,7 +3515,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             if (r2 != 0) goto L14
             goto L15
         L14:
-            r1 = 0
+            r1 = r0
         L15:
             r5.G = r1
             androidx.recyclerview.widget.RecyclerView$p r1 = r5.y
@@ -3540,7 +3533,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             androidx.recyclerview.widget.h r1 = new androidx.recyclerview.widget.h
             r1.<init>()
             r5.r0 = r1
-            android.view.Display r1 = defpackage.ix2.v(r5)
+            android.view.Display r1 = defpackage.ab3.t(r5)
             boolean r2 = r5.isInEditMode()
             if (r2 != 0) goto L4e
             if (r1 == 0) goto L4e
@@ -3620,7 +3613,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         Lb:
             int r0 = r6.getAction()
             r2 = 8
-            if (r0 != r2) goto L7a
+            if (r0 != r2) goto L78
             int r0 = r6.getSource()
             r0 = r0 & 2
             r2 = 0
@@ -3633,7 +3626,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             float r0 = -r0
             goto L2d
         L2c:
-            r0 = 0
+            r0 = r2
         L2d:
             androidx.recyclerview.widget.RecyclerView$p r3 = r5.y
             boolean r3 = r3.q()
@@ -3642,7 +3635,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             float r3 = r6.getAxisValue(r3)
             goto L64
         L3c:
-            r3 = 0
+            r3 = r2
             goto L64
         L3e:
             int r0 = r6.getSource()
@@ -3661,16 +3654,16 @@ public class RecyclerView extends ViewGroup implements jm1 {
             boolean r3 = r3.q()
             if (r3 == 0) goto L62
             r3 = r0
-            r0 = 0
+            r0 = r2
             goto L64
         L62:
-            r0 = 0
-            goto L3c
+            r0 = r2
+            r3 = r0
         L64:
             int r4 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
             if (r4 != 0) goto L6c
             int r2 = (r3 > r2 ? 1 : (r3 == r2 ? 0 : -1))
-            if (r2 == 0) goto L7a
+            if (r2 == 0) goto L78
         L6c:
             float r2 = r5.n0
             float r3 = r3 * r2
@@ -3680,7 +3673,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             int r0 = (int) r0
             r3 = 1
             r5.C0(r2, r0, r6, r3)
-        L7a:
+        L78:
             return r1
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.RecyclerView.onGenericMotionEvent(android.view.MotionEvent):boolean");
@@ -3780,9 +3773,9 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
     @Override // android.view.ViewGroup, android.view.View
     protected void onLayout(boolean z2, int i2, int i3, int i4, int i5) {
-        xq2.a("RV OnLayout");
+        j33.a("RV OnLayout");
         C();
-        xq2.b();
+        j33.b();
         this.G = true;
     }
 
@@ -3938,7 +3931,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         if (!x0()) {
             return false;
         }
-        int a2 = accessibilityEvent != null ? defpackage.c0.a(accessibilityEvent) : 0;
+        int a2 = accessibilityEvent != null ? f0.a(accessibilityEvent) : 0;
         this.L |= a2 != 0 ? a2 : 0;
         return true;
     }
@@ -4048,7 +4041,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
     public void setAccessibilityDelegateCompat(androidx.recyclerview.widget.p pVar) {
         this.A0 = pVar;
-        ix2.q0(this, pVar);
+        ab3.j0(this, pVar);
     }
 
     public void setAdapter(h hVar) {
@@ -4079,7 +4072,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     public void setEdgeEffectFactory(l lVar) {
-        ow1.g(lVar);
+        b52.g(lVar);
         this.T = lVar;
         v0();
     }
@@ -4301,14 +4294,14 @@ public class RecyclerView extends ViewGroup implements jm1 {
             z2 |= this.a0.isFinished();
         }
         if (z2) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 
     void u0(StateListDrawable stateListDrawable, Drawable drawable, StateListDrawable stateListDrawable2, Drawable drawable2) {
         if (stateListDrawable != null && drawable != null && stateListDrawable2 != null && drawable2 != null) {
             Resources resources = getContext().getResources();
-            new androidx.recyclerview.widget.g(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(n02.a), resources.getDimensionPixelSize(n02.c), resources.getDimensionPixelOffset(n02.b));
+            new androidx.recyclerview.widget.g(this, stateListDrawable, drawable, stateListDrawable2, drawable2, resources.getDimensionPixelSize(x92.a), resources.getDimensionPixelSize(x92.c), resources.getDimensionPixelOffset(x92.b));
         } else {
             throw new IllegalArgumentException("Trying to set fast scroller without both required drawables." + Q());
         }
@@ -4328,22 +4321,22 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
     void v() {
         if (!this.G || this.P) {
-            xq2.a("RV FullInvalidate");
+            j33.a("RV FullInvalidate");
             C();
-            xq2.b();
+            j33.b();
             return;
         }
         if (this.p.p()) {
             if (!this.p.o(4) || this.p.o(11)) {
                 if (this.p.p()) {
-                    xq2.a("RV FullInvalidate");
+                    j33.a("RV FullInvalidate");
                     C();
-                    xq2.b();
+                    j33.b();
                     return;
                 }
                 return;
             }
-            xq2.a("RV PartialInvalidate");
+            j33.a("RV PartialInvalidate");
             v1();
             K0();
             this.p.w();
@@ -4356,7 +4349,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             }
             x1(true);
             L0();
-            xq2.b();
+            j33.b();
         }
     }
 
@@ -4386,7 +4379,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     void x(int i2, int i3) {
-        setMeasuredDimension(p.t(i2, getPaddingLeft() + getPaddingRight(), ix2.E(this)), p.t(i3, getPaddingTop() + getPaddingBottom(), ix2.D(this)));
+        setMeasuredDimension(p.t(i2, getPaddingLeft() + getPaddingRight(), ab3.B(this)), p.t(i3, getPaddingTop() + getPaddingBottom(), ab3.A(this)));
     }
 
     public boolean x0() {
@@ -4445,15 +4438,15 @@ public class RecyclerView extends ViewGroup implements jm1 {
     }
 
     public RecyclerView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, b02.a);
+        this(context, attributeSet, l92.a);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         Parcelable o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -4541,8 +4534,8 @@ public class RecyclerView extends ViewGroup implements jm1 {
         setFocusableInTouchMode(true);
         ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
         this.j0 = viewConfiguration.getScaledTouchSlop();
-        this.n0 = px2.f(viewConfiguration, context);
-        this.o0 = px2.j(viewConfiguration, context);
+        this.n0 = gb3.f(viewConfiguration, context);
+        this.o0 = gb3.j(viewConfiguration, context);
         this.l0 = viewConfiguration.getScaledMinimumFlingVelocity();
         this.m0 = viewConfiguration.getScaledMaximumFlingVelocity();
         setWillNotDraw(getOverScrollMode() == 2);
@@ -4550,35 +4543,35 @@ public class RecyclerView extends ViewGroup implements jm1 {
         r0();
         t0();
         s0();
-        if (ix2.A(this) == 0) {
-            ix2.A0(this, 1);
+        if (ab3.x(this) == 0) {
+            ab3.q0(this, 1);
         }
         this.N = (AccessibilityManager) getContext().getSystemService("accessibility");
         setAccessibilityDelegateCompat(new androidx.recyclerview.widget.p(this));
-        int[] iArr = f22.f;
+        int[] iArr = pb2.f;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, i2, 0);
-        ix2.o0(this, context, iArr, attributeSet, obtainStyledAttributes, i2, 0);
-        String string = obtainStyledAttributes.getString(f22.o);
-        if (obtainStyledAttributes.getInt(f22.i, -1) == -1) {
+        ab3.h0(this, context, iArr, attributeSet, obtainStyledAttributes, i2, 0);
+        String string = obtainStyledAttributes.getString(pb2.o);
+        if (obtainStyledAttributes.getInt(pb2.i, -1) == -1) {
             setDescendantFocusability(262144);
         }
-        this.s = obtainStyledAttributes.getBoolean(f22.h, true);
-        boolean z2 = obtainStyledAttributes.getBoolean(f22.j, false);
+        this.s = obtainStyledAttributes.getBoolean(pb2.h, true);
+        boolean z2 = obtainStyledAttributes.getBoolean(pb2.j, false);
         this.F = z2;
         if (z2) {
-            u0((StateListDrawable) obtainStyledAttributes.getDrawable(f22.m), obtainStyledAttributes.getDrawable(f22.n), (StateListDrawable) obtainStyledAttributes.getDrawable(f22.k), obtainStyledAttributes.getDrawable(f22.l));
+            u0((StateListDrawable) obtainStyledAttributes.getDrawable(pb2.m), obtainStyledAttributes.getDrawable(pb2.n), (StateListDrawable) obtainStyledAttributes.getDrawable(pb2.k), obtainStyledAttributes.getDrawable(pb2.l));
         }
         obtainStyledAttributes.recycle();
         w(context, string, attributeSet, i2, 0);
         int[] iArr2 = N0;
         TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, iArr2, i2, 0);
-        ix2.o0(this, context, iArr2, attributeSet, obtainStyledAttributes2, i2, 0);
+        ab3.h0(this, context, iArr2, attributeSet, obtainStyledAttributes2, i2, 0);
         boolean z3 = obtainStyledAttributes2.getBoolean(0, true);
         obtainStyledAttributes2.recycle();
         setNestedScrollingEnabled(z3);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
         d0 a;
         final Rect b;
@@ -4646,7 +4639,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         throw new IllegalStateException("RecyclerView has no LayoutManager" + Q());
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class j {
         public void c(int i, int i2, Object obj) {
             b(i, i2);
@@ -4671,13 +4664,13 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class h {
         private final i a = new i();
         private boolean b = false;
         private a c = a.ALLOW;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public enum a {
             ALLOW,
             PREVENT_WHEN_EMPTY,
@@ -4718,7 +4711,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
                     d0Var.e = i(i);
                 }
                 d0Var.H(1, 519);
-                xq2.a("RV OnBindView");
+                j33.a("RV OnBindView");
             }
             d0Var.s = this;
             x(d0Var, i, d0Var.q());
@@ -4728,7 +4721,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
                 if (layoutParams instanceof LayoutParams) {
                     ((LayoutParams) layoutParams).c = true;
                 }
-                xq2.b();
+                j33.b();
             }
         }
 
@@ -4739,7 +4732,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
         public final d0 g(ViewGroup viewGroup, int i) {
             try {
-                xq2.a("RV CreateView");
+                j33.a("RV CreateView");
                 d0 y = y(viewGroup, i);
                 if (y.a.getParent() != null) {
                     throw new IllegalStateException("ViewHolder views must not be attached when created. Ensure that you are not passing 'true' to the attachToRoot parameter of LayoutInflater.inflate(..., boolean attachToRoot)");
@@ -4747,7 +4740,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
                 y.f = i;
                 return y;
             } finally {
-                xq2.b();
+                j33.b();
             }
         }
 
@@ -4834,7 +4827,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class m {
         private b a = null;
         private ArrayList b = new ArrayList();
@@ -4843,17 +4836,17 @@ public class RecyclerView extends ViewGroup implements jm1 {
         private long e = 250;
         private long f = 250;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public interface a {
             void a();
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         interface b {
             void a(d0 d0Var);
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static class c {
             public int a;
             public int b;
@@ -4916,7 +4909,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             if (this.b.size() <= 0) {
                 this.b.clear();
             } else {
-                g03.a(this.b.get(0));
+                he3.a(this.b.get(0));
                 throw null;
             }
         }
@@ -4977,7 +4970,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class p {
         androidx.recyclerview.widget.c a;
         RecyclerView b;
@@ -4998,7 +4991,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         private int q;
         private int r;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements t.b {
             a() {
             }
@@ -5029,7 +5022,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class b implements t.b {
             b() {
             }
@@ -5060,12 +5053,12 @@ public class RecyclerView extends ViewGroup implements jm1 {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public interface c {
             void a(int i, int i2);
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static class d {
             public int a;
             public int b;
@@ -5121,7 +5114,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
             this.a.d(i);
         }
 
-        /* JADX WARN: Code restructure failed: missing block: B:11:0x0019, code lost:
+        /* JADX WARN: Code restructure failed: missing block: B:11:0x0018, code lost:
         
             if (r5 == 1073741824) goto L14;
          */
@@ -5138,40 +5131,41 @@ public class RecyclerView extends ViewGroup implements jm1 {
                 r1 = -1
                 r2 = -2147483648(0xffffffff80000000, float:-0.0)
                 r3 = 1073741824(0x40000000, float:2.0)
-                if (r8 == 0) goto L1e
-                if (r7 < 0) goto L13
+                if (r8 == 0) goto L1d
+                if (r7 < 0) goto L12
             L10:
-                r5 = 1073741824(0x40000000, float:2.0)
-                goto L31
-            L13:
-                if (r7 != r1) goto L1b
-                if (r5 == r2) goto L23
-                if (r5 == 0) goto L1b
-                if (r5 == r3) goto L23
-            L1b:
-                r5 = 0
-                r7 = 0
-                goto L31
-            L1e:
-                if (r7 < 0) goto L21
+                r5 = r3
+                goto L30
+            L12:
+                if (r7 != r1) goto L1a
+                if (r5 == r2) goto L22
+                if (r5 == 0) goto L1a
+                if (r5 == r3) goto L22
+            L1a:
+                r5 = r6
+                r7 = r5
+                goto L30
+            L1d:
+                if (r7 < 0) goto L20
                 goto L10
-            L21:
-                if (r7 != r1) goto L25
-            L23:
+            L20:
+                if (r7 != r1) goto L24
+            L22:
                 r7 = r4
-                goto L31
-            L25:
-                if (r7 != r0) goto L1b
+                goto L30
+            L24:
+                if (r7 != r0) goto L1a
                 if (r5 == r2) goto L2e
-                if (r5 != r3) goto L2c
+                if (r5 != r3) goto L2b
                 goto L2e
-            L2c:
-                r5 = 0
-                goto L23
+            L2b:
+                r7 = r4
+                r5 = r6
+                goto L30
             L2e:
-                r5 = -2147483648(0xffffffff80000000, float:-0.0)
-                goto L23
-            L31:
+                r7 = r4
+                r5 = r2
+            L30:
                 int r4 = android.view.View.MeasureSpec.makeMeasureSpec(r7, r5)
                 return r4
             */
@@ -5250,11 +5244,11 @@ public class RecyclerView extends ViewGroup implements jm1 {
 
         public static d n0(Context context, AttributeSet attributeSet, int i, int i2) {
             d dVar = new d();
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f22.f, i, i2);
-            dVar.a = obtainStyledAttributes.getInt(f22.g, 1);
-            dVar.b = obtainStyledAttributes.getInt(f22.q, 1);
-            dVar.c = obtainStyledAttributes.getBoolean(f22.p, false);
-            dVar.d = obtainStyledAttributes.getBoolean(f22.r, false);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, pb2.f, i, i2);
+            dVar.a = obtainStyledAttributes.getInt(pb2.g, 1);
+            dVar.b = obtainStyledAttributes.getInt(pb2.q, 1);
+            dVar.c = obtainStyledAttributes.getBoolean(pb2.p, false);
+            dVar.d = obtainStyledAttributes.getBoolean(pb2.r, false);
             obtainStyledAttributes.recycle();
             return dVar;
         }
@@ -5438,31 +5432,31 @@ public class RecyclerView extends ViewGroup implements jm1 {
                 return;
             }
             int i3 = Integer.MIN_VALUE;
-            int i4 = Integer.MIN_VALUE;
-            int i5 = Integer.MAX_VALUE;
+            int i4 = Integer.MAX_VALUE;
+            int i5 = Integer.MIN_VALUE;
             int i6 = Integer.MAX_VALUE;
             for (int i7 = 0; i7 < P; i7++) {
                 View O = O(i7);
                 Rect rect = this.b.u;
                 V(O, rect);
                 int i8 = rect.left;
-                if (i8 < i5) {
-                    i5 = i8;
+                if (i8 < i6) {
+                    i6 = i8;
                 }
                 int i9 = rect.right;
                 if (i9 > i3) {
                     i3 = i9;
                 }
                 int i10 = rect.top;
-                if (i10 < i6) {
-                    i6 = i10;
+                if (i10 < i4) {
+                    i4 = i10;
                 }
                 int i11 = rect.bottom;
-                if (i11 > i4) {
-                    i4 = i11;
+                if (i11 > i5) {
+                    i5 = i11;
                 }
             }
-            this.b.u.set(i5, i6, i3, i4);
+            this.b.u.set(i6, i4, i3, i5);
             I1(this.b.u, i, i2);
         }
 
@@ -5588,38 +5582,38 @@ public class RecyclerView extends ViewGroup implements jm1 {
             return recyclerView != null && recyclerView.s;
         }
 
-        void S0(j1 j1Var) {
+        void S0(c1 c1Var) {
             RecyclerView recyclerView = this.b;
-            T0(recyclerView.n, recyclerView.t0, j1Var);
+            T0(recyclerView.n, recyclerView.t0, c1Var);
         }
 
         public int T(v vVar, a0 a0Var) {
             return -1;
         }
 
-        public void T0(v vVar, a0 a0Var, j1 j1Var) {
+        public void T0(v vVar, a0 a0Var, c1 c1Var) {
             if (this.b.canScrollVertically(-1) || this.b.canScrollHorizontally(-1)) {
-                j1Var.a(8192);
-                j1Var.L0(true);
+                c1Var.a(Segment.SIZE);
+                c1Var.R0(true);
             }
             if (this.b.canScrollVertically(1) || this.b.canScrollHorizontally(1)) {
-                j1Var.a(4096);
-                j1Var.L0(true);
+                c1Var.a(Buffer.SEGMENTING_THRESHOLD);
+                c1Var.R0(true);
             }
-            j1Var.q0(j1.e.b(p0(vVar, a0Var), T(vVar, a0Var), A0(vVar, a0Var), q0(vVar, a0Var)));
+            c1Var.w0(c1.f.b(p0(vVar, a0Var), T(vVar, a0Var), A0(vVar, a0Var), q0(vVar, a0Var)));
         }
 
         public int U(View view) {
             return view.getBottom() + N(view);
         }
 
-        void U0(View view, j1 j1Var) {
+        void U0(View view, c1 c1Var) {
             d0 i0 = RecyclerView.i0(view);
             if (i0 == null || i0.x() || this.a.n(i0.a)) {
                 return;
             }
             RecyclerView recyclerView = this.b;
-            V0(recyclerView.n, recyclerView.t0, view, j1Var);
+            V0(recyclerView.n, recyclerView.t0, view, c1Var);
         }
 
         public void V(View view, Rect rect) {
@@ -5685,7 +5679,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         public abstract void d1(v vVar, a0 a0Var);
 
         public int e0() {
-            return ix2.C(this.b);
+            return ab3.z(this.b);
         }
 
         public int f0(View view) {
@@ -5697,7 +5691,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
 
         public int g0() {
-            return ix2.D(this.b);
+            return ab3.A(this.b);
         }
 
         public boolean g1(RecyclerView recyclerView, View view, View view2) {
@@ -5709,7 +5703,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
 
         public int h0() {
-            return ix2.E(this.b);
+            return ab3.B(this.b);
         }
 
         public boolean h1(RecyclerView recyclerView, a0 a0Var, View view, View view2) {
@@ -6069,7 +6063,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         public void b1(RecyclerView recyclerView, int i, int i2) {
         }
 
-        public void V0(v vVar, a0 a0Var, View view, j1 j1Var) {
+        public void V0(v vVar, a0 a0Var, View view, c1 c1Var) {
         }
 
         public void Z0(RecyclerView recyclerView, int i, int i2, int i3) {
@@ -6079,7 +6073,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public final class v {
         final ArrayList a;
         ArrayList b;
@@ -6120,18 +6114,18 @@ public class RecyclerView extends ViewGroup implements jm1 {
         private void b(d0 d0Var) {
             if (RecyclerView.this.w0()) {
                 View view = d0Var.a;
-                if (ix2.A(view) == 0) {
-                    ix2.A0(view, 1);
+                if (ab3.x(view) == 0) {
+                    ab3.q0(view, 1);
                 }
                 androidx.recyclerview.widget.p pVar = RecyclerView.this.A0;
                 if (pVar == null) {
                     return;
                 }
-                defpackage.b0 n = pVar.n();
+                e0 n = pVar.n();
                 if (n instanceof p.a) {
                     ((p.a) n).o(view);
                 }
-                ix2.q0(view, n);
+                ab3.j0(view, n);
             }
         }
 
@@ -6226,23 +6220,21 @@ public class RecyclerView extends ViewGroup implements jm1 {
                     this.c.add(size, d0Var);
                     z = true;
                 }
-                if (!z) {
+                if (z) {
+                    z2 = false;
+                } else {
                     a(d0Var, true);
-                    r1 = z;
-                    RecyclerView.this.r.q(d0Var);
-                    if (r1 && !z2 && h) {
-                        d0Var.s = null;
-                        d0Var.r = null;
-                        return;
-                    }
-                    return;
                 }
                 r1 = z;
+            } else {
+                z2 = false;
             }
-            z2 = false;
             RecyclerView.this.r.q(d0Var);
-            if (r1) {
+            if (r1 || z2 || !h) {
+                return;
             }
+            d0Var.s = null;
+            d0Var.r = null;
         }
 
         void D(View view) {
@@ -6349,8 +6341,8 @@ public class RecyclerView extends ViewGroup implements jm1 {
             View view = d0Var.a;
             androidx.recyclerview.widget.p pVar = RecyclerView.this.A0;
             if (pVar != null) {
-                defpackage.b0 n = pVar.n();
-                ix2.q0(view, n instanceof p.a ? ((p.a) n).n(view) : null);
+                e0 n = pVar.n();
+                ab3.j0(view, n instanceof p.a ? ((p.a) n).n(view) : null);
             }
             if (z) {
                 g(d0Var);
@@ -6401,7 +6393,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         void g(d0 d0Var) {
             RecyclerView.this.getClass();
             if (RecyclerView.this.z.size() > 0) {
-                g03.a(RecyclerView.this.z.get(0));
+                he3.a(RecyclerView.this.z.get(0));
                 throw null;
             }
             h hVar = RecyclerView.this.x;
@@ -6647,7 +6639,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class y implements s {
         @Override // androidx.recyclerview.widget.RecyclerView.s
         public void e(boolean z) {
@@ -6671,7 +6663,7 @@ public class RecyclerView extends ViewGroup implements jm1 {
     public void setRecyclerListener(w wVar) {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class o {
         public void f(Rect rect, int i, RecyclerView recyclerView) {
             rect.set(0, 0, 0, 0);
@@ -6696,12 +6688,11 @@ public class RecyclerView extends ViewGroup implements jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class t {
-        public void a(RecyclerView recyclerView, int i) {
-        }
+        public abstract void b(RecyclerView recyclerView, int i, int i2);
 
-        public void b(RecyclerView recyclerView, int i, int i2) {
+        public void a(RecyclerView recyclerView, int i) {
         }
     }
 

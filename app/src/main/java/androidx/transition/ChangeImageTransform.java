@@ -15,18 +15,18 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import androidx.transition.Transition;
 import androidx.transition.x;
-import defpackage.a12;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.ka2;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangeImageTransform extends Transition {
     private static final String[] Z = {"android:changeImageTransform:matrix", "android:changeImageTransform:bounds"};
     private static final TypeEvaluator a0 = new a();
     private static final Property b0 = new b(Matrix.class, "animatedTransform");
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements TypeEvaluator {
         a() {
         }
@@ -38,7 +38,7 @@ public class ChangeImageTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends Property {
         b(Class cls, String str) {
             super(cls, str);
@@ -57,7 +57,7 @@ public class ChangeImageTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class c {
         static final /* synthetic */ int[] a;
 
@@ -75,8 +75,8 @@ public class ChangeImageTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class d extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class d extends AnimatorListenerAdapter implements Transition.g {
         private final ImageView a;
         private final Matrix b;
         private final Matrix c;
@@ -90,7 +90,7 @@ public class ChangeImageTransform extends Transition {
 
         private void h() {
             ImageView imageView = this.a;
-            int i = a12.g;
+            int i = ka2.g;
             Matrix matrix = (Matrix) imageView.getTag(i);
             if (matrix != null) {
                 i.a(this.a, matrix);
@@ -99,28 +99,28 @@ public class ChangeImageTransform extends Transition {
         }
 
         private void i(Matrix matrix) {
-            this.a.setTag(a12.g, matrix);
+            this.a.setTag(ka2.g, matrix);
             i.a(this.a, this.c);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
             if (this.d) {
                 i(this.b);
             }
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
             h();
         }
@@ -155,15 +155,15 @@ public class ChangeImageTransform extends Transition {
             this.d = false;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
         }
     }
@@ -172,7 +172,7 @@ public class ChangeImageTransform extends Transition {
         super(context, attributeSet);
     }
 
-    private void o0(y yVar, boolean z) {
+    private void t0(y yVar, boolean z) {
         View view = yVar.b;
         if ((view instanceof ImageView) && view.getVisibility() == 0) {
             ImageView imageView = (ImageView) view;
@@ -181,15 +181,15 @@ public class ChangeImageTransform extends Transition {
             }
             Map map = yVar.a;
             map.put("android:changeImageTransform:bounds", new Rect(view.getLeft(), view.getTop(), view.getRight(), view.getBottom()));
-            Matrix matrix = z ? (Matrix) imageView.getTag(a12.g) : null;
+            Matrix matrix = z ? (Matrix) imageView.getTag(ka2.g) : null;
             if (matrix == null) {
-                matrix = q0(imageView);
+                matrix = v0(imageView);
             }
             map.put("android:changeImageTransform:matrix", matrix);
         }
     }
 
-    private static Matrix p0(ImageView imageView) {
+    private static Matrix u0(ImageView imageView) {
         Drawable drawable = imageView.getDrawable();
         int intrinsicWidth = drawable.getIntrinsicWidth();
         float width = imageView.getWidth();
@@ -206,27 +206,27 @@ public class ChangeImageTransform extends Transition {
         return matrix;
     }
 
-    private static Matrix q0(ImageView imageView) {
+    private static Matrix v0(ImageView imageView) {
         Drawable drawable = imageView.getDrawable();
         if (drawable.getIntrinsicWidth() <= 0 || drawable.getIntrinsicHeight() <= 0) {
             return new Matrix(imageView.getImageMatrix());
         }
         int i = c.a[imageView.getScaleType().ordinal()];
-        return i != 1 ? i != 2 ? new Matrix(imageView.getImageMatrix()) : p0(imageView) : t0(imageView);
+        return i != 1 ? i != 2 ? new Matrix(imageView.getImageMatrix()) : u0(imageView) : y0(imageView);
     }
 
-    private ObjectAnimator r0(ImageView imageView, Matrix matrix, Matrix matrix2) {
+    private ObjectAnimator w0(ImageView imageView, Matrix matrix, Matrix matrix2) {
         return ObjectAnimator.ofObject(imageView, (Property<ImageView, V>) b0, new x.b(), matrix, matrix2);
     }
 
-    private ObjectAnimator s0(ImageView imageView) {
+    private ObjectAnimator x0(ImageView imageView) {
         Property property = b0;
         TypeEvaluator typeEvaluator = a0;
         Matrix matrix = j.a;
         return ObjectAnimator.ofObject(imageView, (Property<ImageView, V>) property, typeEvaluator, matrix, matrix);
     }
 
-    private static Matrix t0(ImageView imageView) {
+    private static Matrix y0(ImageView imageView) {
         Drawable drawable = imageView.getDrawable();
         Matrix matrix = new Matrix();
         matrix.postScale(imageView.getWidth() / drawable.getIntrinsicWidth(), imageView.getHeight() / drawable.getIntrinsicHeight());
@@ -234,22 +234,22 @@ public class ChangeImageTransform extends Transition {
     }
 
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return Z;
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar, false);
+    public void m(y yVar) {
+        t0(yVar, false);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
-        o0(yVar, true);
+    public void p(y yVar) {
+        t0(yVar, true);
     }
 
     @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
         if (yVar == null || yVar2 == null) {
             return null;
         }
@@ -269,7 +269,7 @@ public class ChangeImageTransform extends Transition {
         int intrinsicWidth = drawable.getIntrinsicWidth();
         int intrinsicHeight = drawable.getIntrinsicHeight();
         if (intrinsicWidth <= 0 || intrinsicHeight <= 0) {
-            return s0(imageView);
+            return x0(imageView);
         }
         if (matrix == null) {
             matrix = j.a;
@@ -278,11 +278,11 @@ public class ChangeImageTransform extends Transition {
             matrix2 = j.a;
         }
         b0.set(imageView, matrix);
-        ObjectAnimator r0 = r0(imageView, matrix, matrix2);
+        ObjectAnimator w0 = w0(imageView, matrix, matrix2);
         d dVar = new d(imageView, matrix, matrix2);
-        r0.addListener(dVar);
-        r0.addPauseListener(dVar);
-        b(dVar);
-        return r0;
+        w0.addListener(dVar);
+        w0.addPauseListener(dVar);
+        a(dVar);
+        return w0;
     }
 }

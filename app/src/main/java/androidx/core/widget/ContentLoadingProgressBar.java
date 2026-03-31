@@ -5,7 +5,7 @@ import android.util.AttributeSet;
 import android.widget.ProgressBar;
 import androidx.core.widget.ContentLoadingProgressBar;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ContentLoadingProgressBar extends ProgressBar {
     long m;
@@ -21,13 +21,13 @@ public class ContentLoadingProgressBar extends ProgressBar {
         this.n = false;
         this.o = false;
         this.p = false;
-        this.q = new Runnable() { // from class: y60
+        this.q = new Runnable() { // from class: e80
             @Override // java.lang.Runnable
             public final void run() {
                 ContentLoadingProgressBar.b(ContentLoadingProgressBar.this);
             }
         };
-        this.r = new Runnable() { // from class: z60
+        this.r = new Runnable() { // from class: f80
             @Override // java.lang.Runnable
             public final void run() {
                 ContentLoadingProgressBar.a(ContentLoadingProgressBar.this);

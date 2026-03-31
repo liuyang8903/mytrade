@@ -2,12 +2,12 @@ package com.google.android.gms.measurement.internal;
 
 import android.os.RemoteException;
 import android.text.TextUtils;
-import defpackage.fj3;
-import defpackage.kw1;
+import defpackage.jz3;
+import defpackage.x42;
 import java.util.Collections;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class p7 implements Runnable {
     final /* synthetic */ AtomicReference m;
@@ -28,12 +28,12 @@ final class p7 implements Runnable {
     public final void run() {
         AtomicReference atomicReference;
         y7 y7Var;
-        fj3 fj3Var;
+        jz3 jz3Var;
         synchronized (this.m) {
             try {
                 try {
                     y7Var = this.q;
-                    fj3Var = y7Var.d;
+                    jz3Var = y7Var.d;
                 } finally {
                     this.m.notify();
                 }
@@ -42,16 +42,16 @@ final class p7 implements Runnable {
                 this.m.set(Collections.EMPTY_LIST);
                 atomicReference = this.m;
             }
-            if (fj3Var == null) {
+            if (jz3Var == null) {
                 y7Var.a.b().r().d("(legacy) Failed to get conditional properties; not connected to service", null, this.n, this.o);
                 this.m.set(Collections.EMPTY_LIST);
                 return;
             }
             if (TextUtils.isEmpty(null)) {
-                kw1.l(this.p);
-                this.m.set(fj3Var.G(this.n, this.o, this.p));
+                x42.l(this.p);
+                this.m.set(jz3Var.G(this.n, this.o, this.p));
             } else {
-                this.m.set(fj3Var.y(null, this.n, this.o));
+                this.m.set(jz3Var.y(null, this.n, this.o));
             }
             this.q.E();
             atomicReference = this.m;

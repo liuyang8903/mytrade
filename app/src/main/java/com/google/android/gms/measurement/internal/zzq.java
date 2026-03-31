@@ -4,11 +4,11 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.x42;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zzq extends AbstractSafeParcelable {
     public static final Parcelable.Creator<zzq> CREATOR = new p9();
@@ -38,7 +38,7 @@ public final class zzq extends AbstractSafeParcelable {
     public final int z;
 
     zzq(String str, String str2, String str3, long j, String str4, long j2, long j3, String str5, boolean z, boolean z2, String str6, long j4, long j5, int i, boolean z3, boolean z4, String str7, Boolean bool, long j6, List list, String str8, String str9, String str10, String str11) {
-        kw1.f(str);
+        x42.f(str);
         this.m = str;
         this.n = true == TextUtils.isEmpty(str2) ? null : str2;
         this.o = str3;
@@ -67,32 +67,32 @@ public final class zzq extends AbstractSafeParcelable {
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 2, this.m, false);
-        z72.t(parcel, 3, this.n, false);
-        z72.t(parcel, 4, this.o, false);
-        z72.t(parcel, 5, this.p, false);
-        z72.o(parcel, 6, this.q);
-        z72.o(parcel, 7, this.r);
-        z72.t(parcel, 8, this.s, false);
-        z72.c(parcel, 9, this.t);
-        z72.c(parcel, 10, this.u);
-        z72.o(parcel, 11, this.v);
-        z72.t(parcel, 12, this.w, false);
-        z72.o(parcel, 13, this.x);
-        z72.o(parcel, 14, this.y);
-        z72.l(parcel, 15, this.z);
-        z72.c(parcel, 16, this.A);
-        z72.c(parcel, 18, this.B);
-        z72.t(parcel, 19, this.C, false);
-        z72.d(parcel, 21, this.D, false);
-        z72.o(parcel, 22, this.E);
-        z72.v(parcel, 23, this.F, false);
-        z72.t(parcel, 24, this.G, false);
-        z72.t(parcel, 25, this.H, false);
-        z72.t(parcel, 26, this.I, false);
-        z72.t(parcel, 27, this.J, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 2, this.m, false);
+        pi2.t(parcel, 3, this.n, false);
+        pi2.t(parcel, 4, this.o, false);
+        pi2.t(parcel, 5, this.p, false);
+        pi2.o(parcel, 6, this.q);
+        pi2.o(parcel, 7, this.r);
+        pi2.t(parcel, 8, this.s, false);
+        pi2.c(parcel, 9, this.t);
+        pi2.c(parcel, 10, this.u);
+        pi2.o(parcel, 11, this.v);
+        pi2.t(parcel, 12, this.w, false);
+        pi2.o(parcel, 13, this.x);
+        pi2.o(parcel, 14, this.y);
+        pi2.l(parcel, 15, this.z);
+        pi2.c(parcel, 16, this.A);
+        pi2.c(parcel, 18, this.B);
+        pi2.t(parcel, 19, this.C, false);
+        pi2.d(parcel, 21, this.D, false);
+        pi2.o(parcel, 22, this.E);
+        pi2.v(parcel, 23, this.F, false);
+        pi2.t(parcel, 24, this.G, false);
+        pi2.t(parcel, 25, this.H, false);
+        pi2.t(parcel, 26, this.I, false);
+        pi2.t(parcel, 27, this.J, false);
+        pi2.b(parcel, a);
     }
 
     zzq(String str, String str2, String str3, String str4, long j, long j2, String str5, boolean z, boolean z2, long j3, String str6, long j4, long j5, int i, boolean z3, boolean z4, String str7, Boolean bool, long j6, List list, String str8, String str9, String str10, String str11) {

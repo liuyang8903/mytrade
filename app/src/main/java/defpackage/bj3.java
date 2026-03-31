@@ -1,26 +1,63 @@
 package defpackage;
 
-import android.app.Activity;
+import androidx.work.b;
+import defpackage.vh3;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class bj3 extends ni3 {
-    final /* synthetic */ Activity q;
-    final /* synthetic */ ng3 r;
-    final /* synthetic */ ej3 s;
+public interface bj3 {
+    int A();
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    bj3(ej3 ej3Var, Activity activity, ng3 ng3Var) {
-        super(ej3Var.m, true);
-        this.s = ej3Var;
-        this.q = activity;
-        this.r = ng3Var;
-    }
+    void a(String str);
 
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.s.m.i;
-        ((eh3) kw1.l(eh3Var)).onActivitySaveInstanceState(rp1.V(this.q), this.r, this.n);
-    }
+    void b(String str);
+
+    int c(String str, long j);
+
+    List d(String str);
+
+    nr0 e();
+
+    List f(long j);
+
+    List g(int i);
+
+    void h(String str, int i);
+
+    int i(vh3.c cVar, String str);
+
+    List j();
+
+    void k(String str, b bVar);
+
+    void l(String str, long j);
+
+    List m();
+
+    List n(String str);
+
+    List o();
+
+    nr0 p(List list);
+
+    vh3.c q(String str);
+
+    aj3 r(String str);
+
+    int s(String str);
+
+    void t(aj3 aj3Var);
+
+    int u(String str);
+
+    List v(String str);
+
+    int w(String str);
+
+    int x();
+
+    void y(String str, int i);
+
+    List z(int i);
 }

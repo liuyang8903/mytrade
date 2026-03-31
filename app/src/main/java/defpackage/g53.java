@@ -1,28 +1,33 @@
 package defpackage;
 
-import android.content.Context;
+import android.text.TextUtils;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class g53 {
-    private static final g53 b = new g53();
-    private ns1 a = null;
-
-    public static ns1 a(Context context) {
-        return b.b(context);
+public abstract class g53 {
+    private static String a(String str, String str2, int i) {
+        if (i >= str.length()) {
+            return str2;
+        }
+        char charAt = str.charAt(i);
+        if (!Character.isHighSurrogate(charAt) || i + 1 >= str.length()) {
+            return str2 + charAt;
+        }
+        return str2 + str.substring(i, i + 2);
     }
 
-    public final synchronized ns1 b(Context context) {
-        try {
-            if (this.a == null) {
-                if (context.getApplicationContext() != null) {
-                    context = context.getApplicationContext();
-                }
-                this.a = new ns1(context);
+    public static String b(String str) {
+        String str2;
+        if (TextUtils.isEmpty(str)) {
+            str2 = "??";
+        } else {
+            str2 = a(str, "", 0);
+            int indexOf = str.indexOf(32);
+            if (indexOf > 0) {
+                str2 = a(str, str2, indexOf + 1);
             }
-        } catch (Throwable th) {
-            throw th;
         }
-        return this.a;
+        return str2.toUpperCase(Locale.ROOT);
     }
 }

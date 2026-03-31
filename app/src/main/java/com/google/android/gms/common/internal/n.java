@@ -2,25 +2,25 @@ package com.google.android.gms.common.internal;
 
 import android.os.IBinder;
 import android.os.Parcel;
-import defpackage.fx0;
-import defpackage.gx0;
+import defpackage.r11;
+import defpackage.s11;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class n implements gx0 {
+final class n implements s11 {
     private final IBinder e;
 
     n(IBinder iBinder) {
         this.e = iBinder;
     }
 
-    @Override // defpackage.gx0
-    public final void C(fx0 fx0Var, GetServiceRequest getServiceRequest) {
+    @Override // defpackage.s11
+    public final void C(r11 r11Var, GetServiceRequest getServiceRequest) {
         Parcel obtain = Parcel.obtain();
         Parcel obtain2 = Parcel.obtain();
         try {
             obtain.writeInterfaceToken("com.google.android.gms.common.internal.IGmsServiceBroker");
-            obtain.writeStrongBinder(fx0Var != null ? fx0Var.asBinder() : null);
+            obtain.writeStrongBinder(r11Var != null ? r11Var.asBinder() : null);
             if (getServiceRequest != null) {
                 obtain.writeInt(1);
                 x.a(getServiceRequest, obtain, 0);

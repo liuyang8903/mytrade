@@ -3,10 +3,10 @@ package com.google.firebase.messaging;
 import android.content.Context;
 import android.os.Build;
 import android.util.Log;
-import defpackage.bn2;
-import defpackage.c8;
-import defpackage.dn2;
-import defpackage.mn2;
+import defpackage.gz2;
+import defpackage.iz2;
+import defpackage.pz2;
+import defpackage.z7;
 import java.io.IOException;
 import java.util.ArrayDeque;
 import java.util.Map;
@@ -16,7 +16,7 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class g0 {
     private static final long i = TimeUnit.HOURS.toSeconds(8);
@@ -26,7 +26,7 @@ class g0 {
     private final FirebaseMessaging d;
     private final ScheduledExecutorService f;
     private final e0 h;
-    private final Map e = new c8();
+    private final Map e = new z7();
     private boolean g = false;
 
     private g0(FirebaseMessaging firebaseMessaging, o oVar, e0 e0Var, m mVar, Context context, ScheduledExecutorService scheduledExecutorService) {
@@ -42,9 +42,9 @@ class g0 {
         return new g0(firebaseMessaging, oVar, e0.a(context, scheduledExecutorService), mVar, context, scheduledExecutorService);
     }
 
-    private static void b(bn2 bn2Var) {
+    private static void b(gz2 gz2Var) {
         try {
-            mn2.b(bn2Var, 30L, TimeUnit.SECONDS);
+            pz2.b(gz2Var, 30L, TimeUnit.SECONDS);
         } catch (InterruptedException | TimeoutException e) {
             throw new IOException("SERVICE_NOT_AVAILABLE", e);
         } catch (ExecutionException e2) {
@@ -67,8 +67,8 @@ class g0 {
         b(this.c.m(this.d.j(), str));
     }
 
-    static bn2 e(final FirebaseMessaging firebaseMessaging, final o oVar, final m mVar, final Context context, final ScheduledExecutorService scheduledExecutorService) {
-        return mn2.c(scheduledExecutorService, new Callable() { // from class: com.google.firebase.messaging.f0
+    static gz2 e(final FirebaseMessaging firebaseMessaging, final o oVar, final m mVar, final Context context, final ScheduledExecutorService scheduledExecutorService) {
+        return pz2.c(scheduledExecutorService, new Callable() { // from class: com.google.firebase.messaging.f0
             @Override // java.util.concurrent.Callable
             public final Object call() {
                 return g0.a(context, scheduledExecutorService, firebaseMessaging, oVar, mVar);
@@ -89,9 +89,9 @@ class g0 {
                 String e = d0Var.e();
                 if (this.e.containsKey(e)) {
                     ArrayDeque arrayDeque = (ArrayDeque) this.e.get(e);
-                    dn2 dn2Var = (dn2) arrayDeque.poll();
-                    if (dn2Var != null) {
-                        dn2Var.c(null);
+                    iz2 iz2Var = (iz2) arrayDeque.poll();
+                    if (iz2Var != null) {
+                        iz2Var.c(null);
                     }
                     if (arrayDeque.isEmpty()) {
                         this.e.remove(e);

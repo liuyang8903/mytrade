@@ -3,22 +3,22 @@ package com.google.firebase.installations;
 import android.text.TextUtils;
 import com.google.firebase.installations.c;
 import com.google.firebase.installations.d;
-import defpackage.bn2;
-import defpackage.bq2;
-import defpackage.dn2;
-import defpackage.g03;
-import defpackage.h11;
-import defpackage.km0;
-import defpackage.kw1;
-import defpackage.mn2;
-import defpackage.oy1;
-import defpackage.sm0;
-import defpackage.u51;
-import defpackage.xm0;
-import defpackage.y22;
-import defpackage.yt1;
-import defpackage.zt1;
-import defpackage.zx0;
+import defpackage.dq0;
+import defpackage.e22;
+import defpackage.f22;
+import defpackage.gz2;
+import defpackage.he3;
+import defpackage.ic2;
+import defpackage.iq0;
+import defpackage.iz2;
+import defpackage.j21;
+import defpackage.n23;
+import defpackage.pz2;
+import defpackage.s51;
+import defpackage.sa1;
+import defpackage.vp0;
+import defpackage.x42;
+import defpackage.z72;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;
@@ -29,17 +29,17 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class c implements xm0 {
+public class c implements iq0 {
     private static final Object m = new Object();
     private static final ThreadFactory n = new a();
-    private final km0 a;
-    private final sm0 b;
-    private final yt1 c;
+    private final vp0 a;
+    private final dq0 b;
+    private final e22 c;
     private final i d;
-    private final u51 e;
-    private final y22 f;
+    private final sa1 e;
+    private final ic2 f;
     private final Object g;
     private final ExecutorService h;
     private final Executor i;
@@ -47,7 +47,7 @@ public class c implements xm0 {
     private Set k;
     private final List l;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ThreadFactory {
         private final AtomicInteger a = new AtomicInteger(1);
 
@@ -60,77 +60,77 @@ public class c implements xm0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class b {
         static final /* synthetic */ int[] a;
         static final /* synthetic */ int[] b;
 
         static {
-            int[] iArr = new int[bq2.b.values().length];
+            int[] iArr = new int[n23.b.values().length];
             b = iArr;
             try {
-                iArr[bq2.b.OK.ordinal()] = 1;
+                iArr[n23.b.OK.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                b[bq2.b.BAD_CONFIG.ordinal()] = 2;
+                b[n23.b.BAD_CONFIG.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                b[bq2.b.AUTH_ERROR.ordinal()] = 3;
+                b[n23.b.AUTH_ERROR.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
-            int[] iArr2 = new int[h11.b.values().length];
+            int[] iArr2 = new int[s51.b.values().length];
             a = iArr2;
             try {
-                iArr2[h11.b.OK.ordinal()] = 1;
+                iArr2[s51.b.OK.ordinal()] = 1;
             } catch (NoSuchFieldError unused4) {
             }
             try {
-                a[h11.b.BAD_CONFIG.ordinal()] = 2;
+                a[s51.b.BAD_CONFIG.ordinal()] = 2;
             } catch (NoSuchFieldError unused5) {
             }
         }
     }
 
-    c(final km0 km0Var, oy1 oy1Var, ExecutorService executorService, Executor executor) {
-        this(executorService, executor, km0Var, new sm0(km0Var.j(), oy1Var), new yt1(km0Var), i.c(), new u51(new oy1() { // from class: tm0
-            @Override // defpackage.oy1
+    c(final vp0 vp0Var, z72 z72Var, ExecutorService executorService, Executor executor) {
+        this(executorService, executor, vp0Var, new dq0(vp0Var.j(), z72Var), new e22(vp0Var), i.c(), new sa1(new z72() { // from class: eq0
+            @Override // defpackage.z72
             public final Object get() {
-                return c.e(km0.this);
+                return c.e(vp0.this);
             }
-        }), new y22());
+        }), new ic2());
     }
 
     private synchronized void A(String str) {
         this.j = str;
     }
 
-    private synchronized void B(zt1 zt1Var, zt1 zt1Var2) {
-        if (this.k.size() != 0 && !TextUtils.equals(zt1Var.d(), zt1Var2.d())) {
+    private synchronized void B(f22 f22Var, f22 f22Var2) {
+        if (this.k.size() != 0 && !TextUtils.equals(f22Var.d(), f22Var2.d())) {
             Iterator it = this.k.iterator();
             if (it.hasNext()) {
-                g03.a(it.next());
-                zt1Var2.d();
+                he3.a(it.next());
+                f22Var2.d();
                 throw null;
             }
         }
     }
 
-    public static /* synthetic */ zx0 e(km0 km0Var) {
-        return new zx0(km0Var);
+    public static /* synthetic */ j21 e(vp0 vp0Var) {
+        return new j21(vp0Var);
     }
 
-    private bn2 f() {
-        dn2 dn2Var = new dn2();
-        h(new e(this.d, dn2Var));
-        return dn2Var.a();
+    private gz2 f() {
+        iz2 iz2Var = new iz2();
+        h(new e(this.d, iz2Var));
+        return iz2Var.a();
     }
 
-    private bn2 g() {
-        dn2 dn2Var = new dn2();
-        h(new f(dn2Var));
-        return dn2Var.a();
+    private gz2 g() {
+        iz2 iz2Var = new iz2();
+        h(new f(iz2Var));
+        return iz2Var.a();
     }
 
     private void h(h hVar) {
@@ -150,7 +150,7 @@ public class c implements xm0 {
     public void i(boolean r3) {
         /*
             r2 = this;
-            zt1 r0 = r2.r()
+            f22 r0 = r2.r()
             boolean r1 = r0.i()     // Catch: com.google.firebase.installations.d -> L1d
             if (r1 != 0) goto L24
             boolean r1 = r0.l()     // Catch: com.google.firebase.installations.d -> L1d
@@ -168,10 +168,10 @@ public class c implements xm0 {
             r3 = move-exception
             goto L61
         L1f:
-            zt1 r3 = r2.k(r0)     // Catch: com.google.firebase.installations.d -> L1d
+            f22 r3 = r2.k(r0)     // Catch: com.google.firebase.installations.d -> L1d
             goto L28
         L24:
-            zt1 r3 = r2.x(r0)     // Catch: com.google.firebase.installations.d -> L1d
+            f22 r3 = r2.x(r0)     // Catch: com.google.firebase.installations.d -> L1d
         L28:
             r2.u(r3)
             r2.B(r0, r3)
@@ -207,12 +207,12 @@ public class c implements xm0 {
 
     /* JADX INFO: Access modifiers changed from: private */
     public final void j(final boolean z) {
-        zt1 s = s();
+        f22 s = s();
         if (z) {
             s = s.p();
         }
         z(s);
-        this.i.execute(new Runnable() { // from class: vm0
+        this.i.execute(new Runnable() { // from class: gq0
             @Override // java.lang.Runnable
             public final void run() {
                 c.this.i(z);
@@ -220,42 +220,42 @@ public class c implements xm0 {
         });
     }
 
-    private zt1 k(zt1 zt1Var) {
-        bq2 e = this.b.e(l(), zt1Var.d(), t(), zt1Var.f());
+    private f22 k(f22 f22Var) {
+        n23 e = this.b.e(l(), f22Var.d(), t(), f22Var.f());
         int i = b.b[e.b().ordinal()];
         if (i == 1) {
-            return zt1Var.o(e.c(), e.d(), this.d.b());
+            return f22Var.o(e.c(), e.d(), this.d.b());
         }
         if (i == 2) {
-            return zt1Var.q("BAD CONFIG");
+            return f22Var.q("BAD CONFIG");
         }
         if (i != 3) {
             throw new d("Firebase Installations Service is unavailable. Please try again later.", d.a.UNAVAILABLE);
         }
         A(null);
-        return zt1Var.r();
+        return f22Var.r();
     }
 
     private synchronized String n() {
         return this.j;
     }
 
-    private zx0 o() {
-        return (zx0) this.e.get();
+    private j21 o() {
+        return (j21) this.e.get();
     }
 
     public static c p() {
-        return q(km0.k());
+        return q(vp0.k());
     }
 
-    public static c q(km0 km0Var) {
-        kw1.b(km0Var != null, "Null is not a valid value of FirebaseApp.");
-        return (c) km0Var.i(xm0.class);
+    public static c q(vp0 vp0Var) {
+        x42.b(vp0Var != null, "Null is not a valid value of FirebaseApp.");
+        return (c) vp0Var.i(iq0.class);
     }
 
     /* JADX WARN: Finally extract failed */
-    private zt1 r() {
-        zt1 d;
+    private f22 r() {
+        f22 d;
         synchronized (m) {
             try {
                 com.google.firebase.installations.b a2 = com.google.firebase.installations.b.a(this.a.j(), "generatefid.lock");
@@ -278,8 +278,8 @@ public class c implements xm0 {
     }
 
     /* JADX WARN: Finally extract failed */
-    private zt1 s() {
-        zt1 d;
+    private f22 s() {
+        f22 d;
         synchronized (m) {
             try {
                 com.google.firebase.installations.b a2 = com.google.firebase.installations.b.a(this.a.j(), "generatefid.lock");
@@ -305,12 +305,12 @@ public class c implements xm0 {
     }
 
     /* JADX WARN: Finally extract failed */
-    private void u(zt1 zt1Var) {
+    private void u(f22 f22Var) {
         synchronized (m) {
             try {
                 com.google.firebase.installations.b a2 = com.google.firebase.installations.b.a(this.a.j(), "generatefid.lock");
                 try {
-                    this.c.b(zt1Var);
+                    this.c.b(f22Var);
                     if (a2 != null) {
                         a2.b();
                     }
@@ -327,29 +327,29 @@ public class c implements xm0 {
     }
 
     private void v() {
-        kw1.g(m(), "Please set your Application ID. A valid Firebase App ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
-        kw1.g(t(), "Please set your Project ID. A valid Firebase Project ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
-        kw1.g(l(), "Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.");
-        kw1.b(i.h(m()), "Please set your Application ID. A valid Firebase App ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
-        kw1.b(i.g(l()), "Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.");
+        x42.g(m(), "Please set your Application ID. A valid Firebase App ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
+        x42.g(t(), "Please set your Project ID. A valid Firebase Project ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
+        x42.g(l(), "Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.");
+        x42.b(i.h(m()), "Please set your Application ID. A valid Firebase App ID is required to communicate with Firebase server APIs: It identifies your application with Firebase.Please refer to https://firebase.google.com/support/privacy/init-options.");
+        x42.b(i.g(l()), "Please set a valid API key. A Firebase API key is required to communicate with Firebase server APIs: It authenticates your project with Google.Please refer to https://firebase.google.com/support/privacy/init-options.");
     }
 
-    private String w(zt1 zt1Var) {
-        if ((!this.a.l().equals("CHIME_ANDROID_SDK") && !this.a.t()) || !zt1Var.m()) {
+    private String w(f22 f22Var) {
+        if ((!this.a.l().equals("CHIME_ANDROID_SDK") && !this.a.t()) || !f22Var.m()) {
             return this.f.a();
         }
         String f = o().f();
         return TextUtils.isEmpty(f) ? this.f.a() : f;
     }
 
-    private zt1 x(zt1 zt1Var) {
-        h11 d = this.b.d(l(), zt1Var.d(), t(), m(), (zt1Var.d() == null || zt1Var.d().length() != 11) ? null : o().i());
+    private f22 x(f22 f22Var) {
+        s51 d = this.b.d(l(), f22Var.d(), t(), m(), (f22Var.d() == null || f22Var.d().length() != 11) ? null : o().i());
         int i = b.a[d.e().ordinal()];
         if (i == 1) {
-            return zt1Var.s(d.c(), d.d(), this.d.b(), d.b().c(), d.b().d());
+            return f22Var.s(d.c(), d.d(), this.d.b(), d.b().c(), d.b().d());
         }
         if (i == 2) {
-            return zt1Var.q("BAD CONFIG");
+            return f22Var.q("BAD CONFIG");
         }
         throw new d("Firebase Installations Service is unavailable. Please try again later.", d.a.UNAVAILABLE);
     }
@@ -369,12 +369,12 @@ public class c implements xm0 {
         }
     }
 
-    private void z(zt1 zt1Var) {
+    private void z(f22 f22Var) {
         synchronized (this.g) {
             try {
                 Iterator it = this.l.iterator();
                 while (it.hasNext()) {
-                    if (((h) it.next()).a(zt1Var)) {
+                    if (((h) it.next()).a(f22Var)) {
                         it.remove();
                     }
                 }
@@ -384,11 +384,11 @@ public class c implements xm0 {
         }
     }
 
-    @Override // defpackage.xm0
-    public bn2 a(final boolean z) {
+    @Override // defpackage.iq0
+    public gz2 a(final boolean z) {
         v();
-        bn2 f = f();
-        this.h.execute(new Runnable() { // from class: wm0
+        gz2 f = f();
+        this.h.execute(new Runnable() { // from class: hq0
             @Override // java.lang.Runnable
             public final void run() {
                 c.this.j(z);
@@ -397,15 +397,15 @@ public class c implements xm0 {
         return f;
     }
 
-    @Override // defpackage.xm0
-    public bn2 getId() {
+    @Override // defpackage.iq0
+    public gz2 getId() {
         v();
         String n2 = n();
         if (n2 != null) {
-            return mn2.e(n2);
+            return pz2.e(n2);
         }
-        bn2 g = g();
-        this.h.execute(new Runnable() { // from class: um0
+        gz2 g = g();
+        this.h.execute(new Runnable() { // from class: fq0
             @Override // java.lang.Runnable
             public final void run() {
                 c.this.j(false);
@@ -426,16 +426,16 @@ public class c implements xm0 {
         return this.a.m().e();
     }
 
-    c(ExecutorService executorService, Executor executor, km0 km0Var, sm0 sm0Var, yt1 yt1Var, i iVar, u51 u51Var, y22 y22Var) {
+    c(ExecutorService executorService, Executor executor, vp0 vp0Var, dq0 dq0Var, e22 e22Var, i iVar, sa1 sa1Var, ic2 ic2Var) {
         this.g = new Object();
         this.k = new HashSet();
         this.l = new ArrayList();
-        this.a = km0Var;
-        this.b = sm0Var;
-        this.c = yt1Var;
+        this.a = vp0Var;
+        this.b = dq0Var;
+        this.c = e22Var;
         this.d = iVar;
-        this.e = u51Var;
-        this.f = y22Var;
+        this.e = sa1Var;
+        this.f = ic2Var;
         this.h = executorService;
         this.i = executor;
     }

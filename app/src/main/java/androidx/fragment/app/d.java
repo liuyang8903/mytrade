@@ -12,18 +12,18 @@ import androidx.fragment.app.d;
 import androidx.fragment.app.g;
 import androidx.fragment.app.t;
 import androidx.fragment.app.y;
-import defpackage.ar1;
-import defpackage.bj;
-import defpackage.c8;
-import defpackage.g03;
-import defpackage.it1;
-import defpackage.ix2;
-import defpackage.j10;
-import defpackage.lr0;
-import defpackage.ms2;
-import defpackage.rx2;
-import defpackage.v11;
-import defpackage.z41;
+import defpackage.ab3;
+import defpackage.bz1;
+import defpackage.f53;
+import defpackage.he3;
+import defpackage.i12;
+import defpackage.j20;
+import defpackage.jb3;
+import defpackage.k61;
+import defpackage.nv0;
+import defpackage.sj;
+import defpackage.x91;
+import defpackage.z7;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Iterator;
@@ -33,27 +33,27 @@ import java.util.ListIterator;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class d extends y {
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class a extends b {
         private final boolean c;
         private boolean d;
         private g.a e;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public a(y.c cVar, bj bjVar, boolean z) {
-            super(cVar, bjVar);
-            v11.e(cVar, "operation");
-            v11.e(bjVar, "signal");
+        public a(y.c cVar, sj sjVar, boolean z) {
+            super(cVar, sjVar);
+            k61.e(cVar, "operation");
+            k61.e(sjVar, "signal");
             this.c = z;
         }
 
         public final g.a e(Context context) {
-            v11.e(context, "context");
+            k61.e(context, "context");
             if (this.d) {
                 return this.e;
             }
@@ -64,16 +64,16 @@ public final class d extends y {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         private final y.c a;
-        private final bj b;
+        private final sj b;
 
-        public b(y.c cVar, bj bjVar) {
-            v11.e(cVar, "operation");
-            v11.e(bjVar, "signal");
+        public b(y.c cVar, sj sjVar) {
+            k61.e(cVar, "operation");
+            k61.e(sjVar, "signal");
             this.a = cVar;
-            this.b = bjVar;
+            this.b = sjVar;
         }
 
         public final void a() {
@@ -84,14 +84,14 @@ public final class d extends y {
             return this.a;
         }
 
-        public final bj c() {
+        public final sj c() {
             return this.b;
         }
 
         public final boolean d() {
             y.c.b.a aVar = y.c.b.m;
             View view = this.a.h().U;
-            v11.d(view, "operation.fragment.mView");
+            k61.d(view, "operation.fragment.mView");
             y.c.b a = aVar.a(view);
             y.c.b g = this.a.g();
             if (a == g) {
@@ -103,18 +103,18 @@ public final class d extends y {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class c extends b {
         private final Object c;
         private final boolean d;
         private final Object e;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public c(y.c cVar, bj bjVar, boolean z, boolean z2) {
-            super(cVar, bjVar);
+        public c(y.c cVar, sj sjVar, boolean z, boolean z2) {
+            super(cVar, sjVar);
             Object j0;
-            v11.e(cVar, "operation");
-            v11.e(bjVar, "signal");
+            k61.e(cVar, "operation");
+            k61.e(sjVar, "signal");
             y.c.b g = cVar.g();
             y.c.b bVar = y.c.b.VISIBLE;
             if (g == bVar) {
@@ -170,26 +170,26 @@ public final class d extends y {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.fragment.app.d$d, reason: collision with other inner class name */
-    static final class C0020d extends z41 implements lr0 {
-        final /* synthetic */ Collection n;
+    static final class C0019d extends x91 implements nv0 {
+        final /* synthetic */ Collection m;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        C0020d(Collection collection) {
+        C0019d(Collection collection) {
             super(1);
-            this.n = collection;
+            this.m = collection;
         }
 
-        @Override // defpackage.lr0
+        @Override // defpackage.nv0
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
-        public final Boolean g(Map.Entry entry) {
-            v11.e(entry, "entry");
-            return Boolean.valueOf(j10.M(this.n, ix2.L((View) entry.getValue())));
+        public final Boolean invoke(Map.Entry entry) {
+            k61.e(entry, "entry");
+            return Boolean.valueOf(j20.Q(this.m, ab3.G((View) entry.getValue())));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class e extends AnimatorListenerAdapter {
         final /* synthetic */ View b;
         final /* synthetic */ boolean c;
@@ -205,13 +205,13 @@ public final class d extends y {
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationEnd(Animator animator) {
-            v11.e(animator, "anim");
+            k61.e(animator, "anim");
             d.this.q().endViewTransition(this.b);
             if (this.c) {
                 y.c.b g = this.d.g();
                 View view = this.b;
-                v11.d(view, "viewToAnimate");
-                g.b(view);
+                k61.d(view, "viewToAnimate");
+                g.e(view);
             }
             this.e.a();
             if (FragmentManager.J0(2)) {
@@ -220,7 +220,7 @@ public final class d extends y {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class f implements Animation.AnimationListener {
         final /* synthetic */ y.c a;
         final /* synthetic */ d b;
@@ -236,15 +236,15 @@ public final class d extends y {
 
         /* JADX INFO: Access modifiers changed from: private */
         public static final void b(d dVar, View view, a aVar) {
-            v11.e(dVar, "this$0");
-            v11.e(aVar, "$animationInfo");
+            k61.e(dVar, "this$0");
+            k61.e(aVar, "$animationInfo");
             dVar.q().endViewTransition(view);
             aVar.a();
         }
 
         @Override // android.view.animation.Animation.AnimationListener
         public void onAnimationEnd(Animation animation) {
-            v11.e(animation, "animation");
+            k61.e(animation, "animation");
             ViewGroup q = this.b.q();
             final d dVar = this.b;
             final View view = this.c;
@@ -262,12 +262,12 @@ public final class d extends y {
 
         @Override // android.view.animation.Animation.AnimationListener
         public void onAnimationRepeat(Animation animation) {
-            v11.e(animation, "animation");
+            k61.e(animation, "animation");
         }
 
         @Override // android.view.animation.Animation.AnimationListener
         public void onAnimationStart(Animation animation) {
-            v11.e(animation, "animation");
+            k61.e(animation, "animation");
             if (FragmentManager.J0(2)) {
                 Log.v("FragmentManager", "Animation from operation " + this.a + " has reached onAnimationStart.");
             }
@@ -277,14 +277,14 @@ public final class d extends y {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public d(ViewGroup viewGroup) {
         super(viewGroup);
-        v11.e(viewGroup, "container");
+        k61.e(viewGroup, "container");
     }
 
     private final void D(y.c cVar) {
         View view = cVar.h().U;
         y.c.b g = cVar.g();
-        v11.d(view, "view");
-        g.b(view);
+        k61.d(view, "view");
+        g.e(view);
     }
 
     private final void E(ArrayList arrayList, View view) {
@@ -296,7 +296,7 @@ public final class d extends y {
             return;
         }
         ViewGroup viewGroup = (ViewGroup) view;
-        if (rx2.a(viewGroup)) {
+        if (jb3.c(viewGroup)) {
             if (arrayList.contains(view)) {
                 return;
             }
@@ -307,7 +307,7 @@ public final class d extends y {
         for (int i = 0; i < childCount; i++) {
             View childAt = viewGroup.getChildAt(i);
             if (childAt.getVisibility() == 0) {
-                v11.d(childAt, "child");
+                k61.d(childAt, "child");
                 E(arrayList, childAt);
             }
         }
@@ -315,9 +315,9 @@ public final class d extends y {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void F(List list, y.c cVar, d dVar) {
-        v11.e(list, "$awaitingContainerChanges");
-        v11.e(cVar, "$operation");
-        v11.e(dVar, "this$0");
+        k61.e(list, "$awaitingContainerChanges");
+        k61.e(cVar, "$operation");
+        k61.e(dVar, "this$0");
         if (list.contains(cVar)) {
             list.remove(cVar);
             dVar.D(cVar);
@@ -325,9 +325,9 @@ public final class d extends y {
     }
 
     private final void G(Map map, View view) {
-        String L = ix2.L(view);
-        if (L != null) {
-            map.put(L, view);
+        String G = ab3.G(view);
+        if (G != null) {
+            map.put(G, view);
         }
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup = (ViewGroup) view;
@@ -335,17 +335,17 @@ public final class d extends y {
             for (int i = 0; i < childCount; i++) {
                 View childAt = viewGroup.getChildAt(i);
                 if (childAt.getVisibility() == 0) {
-                    v11.d(childAt, "child");
+                    k61.d(childAt, "child");
                     G(map, childAt);
                 }
             }
         }
     }
 
-    private final void H(c8 c8Var, Collection collection) {
-        Set entrySet = c8Var.entrySet();
-        v11.d(entrySet, "entries");
-        j10.B(entrySet, new C0020d(collection));
+    private final void H(z7 z7Var, Collection collection) {
+        Set entrySet = z7Var.entrySet();
+        k61.d(entrySet, "entries");
+        j20.F(entrySet, new C0019d(collection));
     }
 
     private final void I(List list, List list2, boolean z, Map map) {
@@ -359,7 +359,7 @@ public final class d extends y {
             if (aVar.d()) {
                 aVar.a();
             } else {
-                v11.d(context, "context");
+                k61.d(context, "context");
                 g.a e2 = aVar.e(context);
                 if (e2 == null) {
                     aVar.a();
@@ -370,7 +370,7 @@ public final class d extends y {
                     } else {
                         final y.c b2 = aVar.b();
                         Fragment h = b2.h();
-                        if (v11.a(map.get(b2), Boolean.TRUE)) {
+                        if (k61.a(map.get(b2), Boolean.TRUE)) {
                             if (FragmentManager.J0(2)) {
                                 Log.v("FragmentManager", "Ignoring Animator set on " + h + " as this Fragment was involved in a Transition.");
                             }
@@ -388,8 +388,8 @@ public final class d extends y {
                             if (FragmentManager.J0(2)) {
                                 Log.v("FragmentManager", "Animator from operation " + b2 + " has started.");
                             }
-                            aVar.c().b(new bj.a() { // from class: lb0
-                                @Override // bj.a
+                            aVar.c().b(new sj.a() { // from class: jd0
+                                @Override // sj.a
                                 public final void onCancel() {
                                     d.J(animator, b2);
                                 }
@@ -419,7 +419,7 @@ public final class d extends y {
                 aVar2.a();
             } else {
                 final View view2 = h2.U;
-                v11.d(context, "context");
+                k61.d(context, "context");
                 g.a e3 = aVar2.e(context);
                 if (e3 == null) {
                     throw new IllegalStateException("Required value was null.");
@@ -440,8 +440,8 @@ public final class d extends y {
                         Log.v("FragmentManager", "Animation from operation " + b3 + " has started.");
                     }
                 }
-                aVar2.c().b(new bj.a() { // from class: androidx.fragment.app.b
-                    @Override // bj.a
+                aVar2.c().b(new sj.a() { // from class: androidx.fragment.app.b
+                    @Override // sj.a
                     public final void onCancel() {
                         d.K(view2, this, aVar2, b3);
                     }
@@ -452,7 +452,7 @@ public final class d extends y {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void J(Animator animator, y.c cVar) {
-        v11.e(cVar, "$operation");
+        k61.e(cVar, "$operation");
         animator.end();
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "Animator from operation " + cVar + " has been canceled.");
@@ -461,9 +461,9 @@ public final class d extends y {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void K(View view, d dVar, a aVar, y.c cVar) {
-        v11.e(dVar, "this$0");
-        v11.e(aVar, "$animationInfo");
-        v11.e(cVar, "$operation");
+        k61.e(dVar, "this$0");
+        k61.e(aVar, "$animationInfo");
+        k61.e(cVar, "$operation");
         view.clearAnimation();
         dVar.q().endViewTransition(view);
         aVar.a();
@@ -484,6 +484,7 @@ public final class d extends y {
         Object obj3;
         String str3;
         Object obj4;
+        boolean z2;
         ArrayList arrayList2;
         View view3;
         ArrayList arrayList3;
@@ -492,7 +493,7 @@ public final class d extends y {
         ArrayList arrayList4;
         LinkedHashMap linkedHashMap2;
         View view4;
-        it1 a2;
+        i12 a2;
         int i;
         final View view5;
         d dVar = this;
@@ -538,11 +539,11 @@ public final class d extends y {
             final Rect rect = new Rect();
             ArrayList arrayList7 = new ArrayList();
             ArrayList arrayList8 = new ArrayList();
-            c8 c8Var = new c8();
+            z7 z7Var = new z7();
             Iterator it2 = list.iterator();
             Object obj9 = null;
             View view7 = null;
-            boolean z2 = false;
+            boolean z3 = false;
             while (true) {
                 obj = obj9;
                 str = "FragmentManager";
@@ -558,16 +559,16 @@ public final class d extends y {
                     arrayList7 = arrayList7;
                     obj9 = obj;
                     view7 = view;
-                    c8Var = c8Var;
+                    z7Var = z7Var;
                 } else {
                     Object u = tVar.u(tVar.f(cVar6.g()));
                     ArrayList m0 = cVar2.h().m0();
-                    v11.d(m0, "lastIn.fragment.sharedElementSourceNames");
+                    k61.d(m0, "lastIn.fragment.sharedElementSourceNames");
                     ArrayList m02 = cVar.h().m0();
-                    v11.d(m02, "firstOut.fragment.sharedElementSourceNames");
+                    k61.d(m02, "firstOut.fragment.sharedElementSourceNames");
                     ArrayList n0 = cVar.h().n0();
                     LinkedHashMap linkedHashMap4 = linkedHashMap3;
-                    v11.d(n0, "firstOut.fragment.sharedElementTargetNames");
+                    k61.d(n0, "firstOut.fragment.sharedElementTargetNames");
                     int size3 = n0.size();
                     View view8 = view6;
                     int i4 = 0;
@@ -583,21 +584,21 @@ public final class d extends y {
                         n0 = arrayList9;
                     }
                     ArrayList n02 = cVar2.h().n0();
-                    v11.d(n02, "lastIn.fragment.sharedElementTargetNames");
+                    k61.d(n02, "lastIn.fragment.sharedElementTargetNames");
                     if (z) {
                         cVar.h().Q();
                         cVar2.h().T();
-                        a2 = ms2.a(null, null);
+                        a2 = f53.a(null, null);
                     } else {
                         cVar.h().T();
                         cVar2.h().Q();
-                        a2 = ms2.a(null, null);
+                        a2 = f53.a(null, null);
                     }
-                    g03.a(a2.a());
-                    g03.a(a2.b());
+                    he3.a(a2.a());
+                    he3.a(a2.b());
                     int i6 = 0;
                     for (int size4 = m0.size(); i6 < size4; size4 = size4) {
-                        c8Var.put((String) m0.get(i6), (String) n02.get(i6));
+                        z7Var.put((String) m0.get(i6), (String) n02.get(i6));
                         i6++;
                     }
                     if (FragmentManager.J0(2)) {
@@ -616,26 +617,26 @@ public final class d extends y {
                             i8++;
                         }
                     }
-                    c8 c8Var2 = new c8();
+                    z7 z7Var2 = new z7();
                     View view9 = cVar.h().U;
-                    v11.d(view9, "firstOut.fragment.mView");
-                    dVar.G(c8Var2, view9);
-                    c8Var2.q(m0);
-                    c8Var.q(c8Var2.keySet());
-                    final c8 c8Var3 = new c8();
+                    k61.d(view9, "firstOut.fragment.mView");
+                    dVar.G(z7Var2, view9);
+                    z7Var2.q(m0);
+                    z7Var.q(z7Var2.keySet());
+                    final z7 z7Var3 = new z7();
                     View view10 = cVar2.h().U;
-                    v11.d(view10, "lastIn.fragment.mView");
-                    dVar.G(c8Var3, view10);
-                    c8Var3.q(n02);
-                    c8Var3.q(c8Var.values());
-                    r.c(c8Var, c8Var3);
-                    Set keySet = c8Var.keySet();
-                    v11.d(keySet, "sharedElementNameMapping.keys");
-                    dVar.H(c8Var2, keySet);
-                    Collection values = c8Var.values();
-                    v11.d(values, "sharedElementNameMapping.values");
-                    dVar.H(c8Var3, values);
-                    if (c8Var.isEmpty()) {
+                    k61.d(view10, "lastIn.fragment.mView");
+                    dVar.G(z7Var3, view10);
+                    z7Var3.q(n02);
+                    z7Var3.q(z7Var.values());
+                    r.c(z7Var, z7Var3);
+                    Set keySet = z7Var.keySet();
+                    k61.d(keySet, "sharedElementNameMapping.keys");
+                    dVar.H(z7Var2, keySet);
+                    Collection values = z7Var.values();
+                    k61.d(values, "sharedElementNameMapping.values");
+                    dVar.H(z7Var3, values);
+                    if (z7Var.isEmpty()) {
                         arrayList7.clear();
                         arrayList8.clear();
                         view7 = view;
@@ -643,32 +644,32 @@ public final class d extends y {
                         view6 = view8;
                         obj9 = null;
                     } else {
-                        c8 c8Var4 = c8Var;
-                        r.a(cVar2.h(), cVar.h(), z, c8Var2, true);
-                        ar1.a(dVar.q(), new Runnable() { // from class: mb0
+                        z7 z7Var4 = z7Var;
+                        r.a(cVar2.h(), cVar.h(), z, z7Var2, true);
+                        bz1.a(dVar.q(), new Runnable() { // from class: kd0
                             @Override // java.lang.Runnable
                             public final void run() {
-                                d.P(y.c.this, cVar, z, c8Var3);
+                                d.P(y.c.this, cVar, z, z7Var3);
                             }
                         });
-                        arrayList7.addAll(c8Var2.values());
+                        arrayList7.addAll(z7Var2.values());
                         if (m0.isEmpty()) {
                             i = 0;
                         } else {
                             i = 0;
-                            View view11 = (View) c8Var2.get((String) m0.get(0));
+                            View view11 = (View) z7Var2.get((String) m0.get(0));
                             tVar.p(u, view11);
                             view = view11;
                         }
-                        arrayList8.addAll(c8Var3.values());
-                        if (!n02.isEmpty() && (view5 = (View) c8Var3.get((String) n02.get(i))) != null) {
-                            ar1.a(dVar.q(), new Runnable() { // from class: nb0
+                        arrayList8.addAll(z7Var3.values());
+                        if (!n02.isEmpty() && (view5 = (View) z7Var3.get((String) n02.get(i))) != null) {
+                            bz1.a(dVar.q(), new Runnable() { // from class: ld0
                                 @Override // java.lang.Runnable
                                 public final void run() {
                                     d.M(t.this, view5, rect);
                                 }
                             });
-                            z2 = true;
+                            z3 = true;
                         }
                         view4 = view8;
                         tVar.s(u, view4, arrayList7);
@@ -681,7 +682,7 @@ public final class d extends y {
                         linkedHashMap2.put(cVar2, bool);
                         obj9 = u;
                         view7 = view;
-                        c8Var = c8Var4;
+                        z7Var = z7Var4;
                         arrayList7 = arrayList7;
                     }
                 }
@@ -689,8 +690,9 @@ public final class d extends y {
                 linkedHashMap3 = linkedHashMap2;
                 arrayList8 = arrayList4;
             }
-            c8 c8Var5 = c8Var;
+            z7 z7Var5 = z7Var;
             ArrayList arrayList11 = arrayList8;
+            boolean z4 = true;
             LinkedHashMap linkedHashMap5 = linkedHashMap3;
             View view12 = view6;
             ArrayList arrayList12 = arrayList7;
@@ -706,20 +708,20 @@ public final class d extends y {
                 } else {
                     Object f2 = tVar.f(cVar7.h());
                     y.c b2 = cVar7.b();
-                    boolean z3 = obj != null && (b2 == cVar || b2 == cVar2);
+                    boolean z5 = obj != null && (b2 == cVar || b2 == cVar2);
                     if (f2 != null) {
                         LinkedHashMap linkedHashMap6 = linkedHashMap5;
                         final ArrayList arrayList14 = new ArrayList();
                         Iterator it4 = it3;
                         View view13 = b2.h().U;
                         Object obj14 = obj12;
-                        v11.d(view13, "operation.fragment.mView");
+                        k61.d(view13, "operation.fragment.mView");
                         dVar.E(arrayList14, view13);
-                        if (z3) {
+                        if (z5) {
                             if (b2 == cVar) {
-                                arrayList14.removeAll(j10.t0(arrayList12));
+                                arrayList14.removeAll(j20.A0(arrayList12));
                             } else {
-                                arrayList14.removeAll(j10.t0(arrayList11));
+                                arrayList14.removeAll(j20.A0(arrayList11));
                             }
                         }
                         if (arrayList14.isEmpty()) {
@@ -733,6 +735,7 @@ public final class d extends y {
                             cVar3 = b2;
                             view3 = view;
                             obj3 = obj14;
+                            z2 = true;
                             arrayList3 = arrayList12;
                             obj5 = obj;
                         } else {
@@ -743,6 +746,7 @@ public final class d extends y {
                             obj3 = obj14;
                             str3 = str;
                             obj4 = obj13;
+                            z2 = true;
                             arrayList2 = arrayList11;
                             view3 = view;
                             arrayList3 = arrayList12;
@@ -754,7 +758,7 @@ public final class d extends y {
                                 ArrayList arrayList15 = new ArrayList(arrayList14);
                                 arrayList15.remove(cVar3.h().U);
                                 tVar.m(obj2, cVar3.h().U, arrayList15);
-                                ar1.a(q(), new Runnable() { // from class: ob0
+                                bz1.a(q(), new Runnable() { // from class: md0
                                     @Override // java.lang.Runnable
                                     public final void run() {
                                         d.N(arrayList14);
@@ -766,7 +770,7 @@ public final class d extends y {
                         }
                         if (cVar3.g() == y.c.b.VISIBLE) {
                             arrayList13.addAll(arrayList14);
-                            if (z2) {
+                            if (z3) {
                                 tVar.o(obj2, rect);
                             }
                         } else {
@@ -780,6 +784,7 @@ public final class d extends y {
                             linkedHashMap5 = linkedHashMap;
                             obj = obj5;
                             arrayList12 = arrayList3;
+                            z4 = z2;
                             view12 = view2;
                             str = str3;
                             dVar = this;
@@ -790,20 +795,23 @@ public final class d extends y {
                             obj = obj5;
                             obj12 = obj3;
                             arrayList12 = arrayList3;
+                            z4 = z2;
                             view12 = view2;
                             str = str3;
                             it3 = it4;
                         }
                         view = view3;
                         arrayList11 = arrayList2;
-                    } else if (!z3) {
+                    } else if (!z5) {
                         linkedHashMap5.put(b2, Boolean.FALSE);
                         cVar7.a();
                     }
                 }
+                z4 = true;
             }
             ArrayList arrayList16 = arrayList12;
             ArrayList arrayList17 = arrayList11;
+            boolean z6 = z4;
             linkedHashMap3 = linkedHashMap5;
             String str4 = str;
             Object obj15 = obj;
@@ -823,10 +831,10 @@ public final class d extends y {
                     final c cVar8 = (c) obj17;
                     Object h = cVar8.h();
                     final y.c b3 = cVar8.b();
-                    boolean z4 = obj15 != null && (b3 == cVar || b3 == cVar2);
-                    if (h == null && !z4) {
+                    boolean z7 = (obj15 == null || !(b3 == cVar || b3 == cVar2)) ? false : z6;
+                    if (h == null && !z7) {
                         str2 = str4;
-                    } else if (ix2.V(q())) {
+                    } else if (ab3.P(q())) {
                         str2 = str4;
                         tVar.q(cVar8.b().h(), j, cVar8.c(), new Runnable() { // from class: androidx.fragment.app.c
                             @Override // java.lang.Runnable
@@ -846,7 +854,7 @@ public final class d extends y {
                     str4 = str2;
                 }
                 String str5 = str4;
-                if (ix2.V(q())) {
+                if (ab3.P(q())) {
                     r.d(arrayList13, 4);
                     ArrayList l = tVar.l(arrayList17);
                     if (FragmentManager.J0(2)) {
@@ -857,9 +865,9 @@ public final class d extends y {
                         while (i10 < size8) {
                             Object obj18 = arrayList16.get(i10);
                             i10++;
-                            v11.d(obj18, "sharedElementFirstOutViews");
+                            k61.d(obj18, "sharedElementFirstOutViews");
                             View view14 = (View) obj18;
-                            Log.v(str5, "View: " + view14 + " Name: " + ix2.L(view14));
+                            Log.v(str5, "View: " + view14 + " Name: " + ab3.G(view14));
                         }
                         arrayList = arrayList16;
                         Log.v(str5, ">>>>> SharedElementLastInViews <<<<<");
@@ -868,15 +876,15 @@ public final class d extends y {
                         while (i11 < size9) {
                             Object obj19 = arrayList17.get(i11);
                             i11++;
-                            v11.d(obj19, "sharedElementLastInViews");
+                            k61.d(obj19, "sharedElementLastInViews");
                             View view15 = (View) obj19;
-                            Log.v(str5, "View: " + view15 + " Name: " + ix2.L(view15));
+                            Log.v(str5, "View: " + view15 + " Name: " + ab3.G(view15));
                         }
                     } else {
                         arrayList = arrayList16;
                     }
                     tVar.c(q(), j);
-                    tVar.r(q(), arrayList, arrayList17, l, c8Var5);
+                    tVar.r(q(), arrayList, arrayList17, l, z7Var5);
                     r.d(arrayList13, 0);
                     tVar.t(obj15, arrayList, arrayList17);
                     return linkedHashMap3;
@@ -888,21 +896,21 @@ public final class d extends y {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void M(t tVar, View view, Rect rect) {
-        v11.e(tVar, "$impl");
-        v11.e(rect, "$lastInEpicenterRect");
+        k61.e(tVar, "$impl");
+        k61.e(rect, "$lastInEpicenterRect");
         tVar.h(view, rect);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void N(ArrayList arrayList) {
-        v11.e(arrayList, "$transitioningViews");
+        k61.e(arrayList, "$transitioningViews");
         r.d(arrayList, 4);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void O(c cVar, y.c cVar2) {
-        v11.e(cVar, "$transitionInfo");
-        v11.e(cVar2, "$operation");
+        k61.e(cVar, "$transitionInfo");
+        k61.e(cVar2, "$operation");
         cVar.a();
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "Transition for operation " + cVar2 + " has completed");
@@ -910,13 +918,13 @@ public final class d extends y {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final void P(y.c cVar, y.c cVar2, boolean z, c8 c8Var) {
-        v11.e(c8Var, "$lastInViews");
-        r.a(cVar.h(), cVar2.h(), z, c8Var, false);
+    public static final void P(y.c cVar, y.c cVar2, boolean z, z7 z7Var) {
+        k61.e(z7Var, "$lastInViews");
+        r.a(cVar.h(), cVar2.h(), z, z7Var, false);
     }
 
     private final void Q(List list) {
-        Fragment h = ((y.c) j10.Y(list)).h();
+        Fragment h = ((y.c) j20.e0(list)).h();
         Iterator it = list.iterator();
         while (it.hasNext()) {
             y.c cVar = (y.c) it.next();
@@ -936,7 +944,7 @@ public final class d extends y {
     public void j(List list, boolean z) {
         y.c cVar;
         y.c cVar2;
-        v11.e(list, "operations");
+        k61.e(list, "operations");
         Iterator it = list.iterator();
         while (true) {
             cVar = null;
@@ -948,7 +956,7 @@ public final class d extends y {
             y.c cVar3 = (y.c) cVar2;
             y.c.b.a aVar = y.c.b.m;
             View view = cVar3.h().U;
-            v11.d(view, "operation.fragment.mView");
+            k61.d(view, "operation.fragment.mView");
             y.c.b a2 = aVar.a(view);
             y.c.b bVar = y.c.b.VISIBLE;
             if (a2 == bVar && cVar3.g() != bVar) {
@@ -965,7 +973,7 @@ public final class d extends y {
             y.c cVar5 = (y.c) previous;
             y.c.b.a aVar2 = y.c.b.m;
             View view2 = cVar5.h().U;
-            v11.d(view2, "operation.fragment.mView");
+            k61.d(view2, "operation.fragment.mView");
             y.c.b a3 = aVar2.a(view2);
             y.c.b bVar2 = y.c.b.VISIBLE;
             if (a3 != bVar2 && cVar5.g() == bVar2) {
@@ -979,62 +987,62 @@ public final class d extends y {
         }
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = new ArrayList();
-        final List r0 = j10.r0(list);
+        final List y0 = j20.y0(list);
         Q(list);
         Iterator it2 = list.iterator();
         while (it2.hasNext()) {
             final y.c cVar7 = (y.c) it2.next();
-            bj bjVar = new bj();
-            cVar7.l(bjVar);
-            arrayList.add(new a(cVar7, bjVar, z));
-            bj bjVar2 = new bj();
-            cVar7.l(bjVar2);
+            sj sjVar = new sj();
+            cVar7.l(sjVar);
+            arrayList.add(new a(cVar7, sjVar, z));
+            sj sjVar2 = new sj();
+            cVar7.l(sjVar2);
             boolean z2 = false;
             if (z) {
                 if (cVar7 != cVar4) {
-                    arrayList2.add(new c(cVar7, bjVar2, z, z2));
-                    cVar7.c(new Runnable() { // from class: kb0
+                    arrayList2.add(new c(cVar7, sjVar2, z, z2));
+                    cVar7.c(new Runnable() { // from class: id0
                         @Override // java.lang.Runnable
                         public final void run() {
-                            d.F(r0, cVar7, this);
+                            d.F(y0, cVar7, this);
                         }
                     });
                 }
                 z2 = true;
-                arrayList2.add(new c(cVar7, bjVar2, z, z2));
-                cVar7.c(new Runnable() { // from class: kb0
+                arrayList2.add(new c(cVar7, sjVar2, z, z2));
+                cVar7.c(new Runnable() { // from class: id0
                     @Override // java.lang.Runnable
                     public final void run() {
-                        d.F(r0, cVar7, this);
+                        d.F(y0, cVar7, this);
                     }
                 });
             } else {
                 if (cVar7 != cVar6) {
-                    arrayList2.add(new c(cVar7, bjVar2, z, z2));
-                    cVar7.c(new Runnable() { // from class: kb0
+                    arrayList2.add(new c(cVar7, sjVar2, z, z2));
+                    cVar7.c(new Runnable() { // from class: id0
                         @Override // java.lang.Runnable
                         public final void run() {
-                            d.F(r0, cVar7, this);
+                            d.F(y0, cVar7, this);
                         }
                     });
                 }
                 z2 = true;
-                arrayList2.add(new c(cVar7, bjVar2, z, z2));
-                cVar7.c(new Runnable() { // from class: kb0
+                arrayList2.add(new c(cVar7, sjVar2, z, z2));
+                cVar7.c(new Runnable() { // from class: id0
                     @Override // java.lang.Runnable
                     public final void run() {
-                        d.F(r0, cVar7, this);
+                        d.F(y0, cVar7, this);
                     }
                 });
             }
         }
-        Map L = L(arrayList2, r0, z, cVar4, cVar6);
-        I(arrayList, r0, L.containsValue(Boolean.TRUE), L);
-        Iterator it3 = r0.iterator();
+        Map L = L(arrayList2, y0, z, cVar4, cVar6);
+        I(arrayList, y0, L.containsValue(Boolean.TRUE), L);
+        Iterator it3 = y0.iterator();
         while (it3.hasNext()) {
             D((y.c) it3.next());
         }
-        r0.clear();
+        y0.clear();
         if (FragmentManager.J0(2)) {
             Log.v("FragmentManager", "Completed executing operations from " + cVar4 + " to " + cVar6);
         }

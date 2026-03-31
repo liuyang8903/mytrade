@@ -1,7 +1,7 @@
 package com.google.android.datatransport.cct;
 
-import defpackage.ci0;
-import defpackage.gi0;
+import defpackage.pk0;
+import defpackage.tk0;
 import java.nio.charset.Charset;
 import java.util.Arrays;
 import java.util.Collections;
@@ -9,9 +9,9 @@ import java.util.HashSet;
 import java.util.Set;
 import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class a implements ci0 {
+public final class a implements pk0 {
     static final String c;
     static final String d;
     private static final String e;
@@ -28,7 +28,7 @@ public final class a implements ci0 {
         d = a2;
         String a3 = e.a("AzSCki82AwsLzKd5O8zo", "IayckHiZRO1EFl1aGoK");
         e = a3;
-        f = Collections.unmodifiableSet(new HashSet(Arrays.asList(gi0.b("proto"), gi0.b("json"))));
+        f = Collections.unmodifiableSet(new HashSet(Arrays.asList(tk0.b("proto"), tk0.b("json"))));
         g = new a(a, null);
         h = new a(a2, a3);
     }
@@ -58,7 +58,7 @@ public final class a implements ci0 {
         return new a(str2, str3);
     }
 
-    @Override // defpackage.ci0
+    @Override // defpackage.pk0
     public Set a() {
         return f;
     }
@@ -83,12 +83,12 @@ public final class a implements ci0 {
         return this.a;
     }
 
-    @Override // defpackage.wc0
+    @Override // defpackage.we0
     public byte[] getExtras() {
         return b();
     }
 
-    @Override // defpackage.wc0
+    @Override // defpackage.we0
     public String getName() {
         return "cct";
     }

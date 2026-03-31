@@ -1,324 +1,316 @@
 package defpackage;
 
-import android.graphics.SurfaceTexture;
+import android.content.ContentProviderClient;
+import android.content.ContentUris;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.content.pm.ProviderInfo;
+import android.content.pm.Signature;
+import android.content.res.Resources;
+import android.database.Cursor;
+import android.graphics.Typeface;
+import android.net.Uri;
+import android.os.Build;
+import android.os.CancellationSignal;
+import android.os.RemoteException;
+import android.util.Log;
+import defpackage.ys0;
 import java.util.ArrayList;
-import javax.microedition.khronos.egl.EGL10;
-import javax.microedition.khronos.egl.EGLConfig;
-import javax.microedition.khronos.egl.EGLContext;
-import javax.microedition.khronos.egl.EGLDisplay;
-import javax.microedition.khronos.egl.EGLSurface;
-import javax.microedition.khronos.opengles.GL10;
-import net.metaquotes.metatrader4.tools.Journal;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.Comparator;
+import java.util.List;
+import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ps0 {
-    private EGL10 a = null;
-    private EGLDisplay b = null;
-    private EGLContext c = null;
-    private EGLConfig d = null;
-    private EGLSurface e = null;
-    private boolean f = false;
-    private final int[] g = {0};
-
-    private EGLConfig a() {
-        EGLDisplay eGLDisplay;
-        int[] iArr = {12324, 5, 12323, 6, 12322, 5, 12339, 4, 12352, 4, 12344};
-        int[] iArr2 = new int[1];
-        EGL10 egl10 = this.a;
-        EGLConfig eGLConfig = null;
-        if (egl10 == null || (eGLDisplay = this.b) == null) {
-            return null;
+abstract class ps0 {
+    private static final bf1 a = new bf1(2);
+    private static final Comparator b = new Comparator() { // from class: ns0
+        @Override // java.util.Comparator
+        public final int compare(Object obj, Object obj2) {
+            return ps0.a((byte[]) obj, (byte[]) obj2);
         }
-        int i = 0;
-        try {
-            boolean eglChooseConfig = egl10.eglChooseConfig(eGLDisplay, iArr, null, 0, iArr2);
-            if (!eglChooseConfig) {
-                Journal.add("ChartView", "GLES config choose failed [%d]", Integer.valueOf(this.a.eglGetError()));
-            }
-            int i2 = iArr2[0];
-            if (i2 == 0) {
-                Journal.add("ChartView", "Can't find config matching specs");
+    };
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    interface a {
+        Cursor a(Uri uri, String[] strArr, String str, String[] strArr2, String str2, CancellationSignal cancellationSignal);
+
+        void close();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class b implements a {
+        private final ContentProviderClient a;
+
+        b(Context context, Uri uri) {
+            this.a = context.getContentResolver().acquireUnstableContentProviderClient(uri);
+        }
+
+        @Override // ps0.a
+        public Cursor a(Uri uri, String[] strArr, String str, String[] strArr2, String str2, CancellationSignal cancellationSignal) {
+            ContentProviderClient contentProviderClient = this.a;
+            if (contentProviderClient == null) {
                 return null;
             }
-            EGLConfig[] eGLConfigArr = new EGLConfig[i2];
             try {
-                if (!this.a.eglChooseConfig(this.b, iArr, eGLConfigArr, i2, iArr2)) {
-                    Journal.add("ChartView", "GLES config choose failed [%d]. Second attempt", Integer.valueOf(this.a.eglGetError()));
-                }
-                ArrayList arrayList = new ArrayList();
-                ArrayList arrayList2 = new ArrayList();
-                ArrayList arrayList3 = new ArrayList();
-                ArrayList arrayList4 = new ArrayList();
-                int i3 = 0;
-                while (i3 < i2) {
-                    EGLConfig eGLConfig2 = eGLConfigArr[i3];
-                    int g = g(eGLConfig2, 12324, -1);
-                    int g2 = g(eGLConfig2, 12323, -1);
-                    int g3 = g(eGLConfig2, 12322, -1);
-                    EGLConfig eGLConfig3 = eGLConfig;
-                    int g4 = g(eGLConfig2, 12321, -1);
-                    if ((g(eGLConfig2, 12339, i) & 4) == 4) {
-                        if (g == 8 && g2 == 8 && g3 == 8) {
-                            if (g4 == 0) {
-                                arrayList.add(eGLConfig2);
-                            } else {
-                                arrayList3.add(eGLConfig2);
-                            }
-                        }
-                        if (g == 5 && g2 == 6 && g3 == 5) {
-                            if (g4 == 0) {
-                                arrayList2.add(eGLConfig2);
-                            } else {
-                                arrayList4.add(eGLConfig2);
-                            }
-                        }
-                    }
-                    i3++;
-                    eGLConfig = eGLConfig3;
-                    i = 0;
-                }
-                EGLConfig eGLConfig4 = eGLConfig;
-                if (!arrayList.isEmpty()) {
-                    return (EGLConfig) arrayList.get(0);
-                }
-                if (!arrayList2.isEmpty()) {
-                    return (EGLConfig) arrayList2.get(0);
-                }
-                if (!arrayList3.isEmpty()) {
-                    return (EGLConfig) arrayList3.get(0);
-                }
-                if (!arrayList4.isEmpty()) {
-                    return (EGLConfig) arrayList4.get(0);
-                }
-                Journal.add("ChartView", "Can't create surface");
-                return eGLConfig4;
-            } catch (IllegalArgumentException unused) {
-                Journal.add("ChartView", "GLES config choose failed [%d]. Second attempt", Integer.valueOf(this.a.eglGetError()));
+                return contentProviderClient.query(uri, strArr, str, strArr2, str2, cancellationSignal);
+            } catch (RemoteException e) {
+                Log.w("FontsProvider", "Unable to query the content provider", e);
                 return null;
-            } catch (Throwable th) {
-                if (!eglChooseConfig) {
-                    Journal.add("ChartView", "GLES config choose failed [%d]. Second attempt", Integer.valueOf(this.a.eglGetError()));
-                }
-                throw th;
             }
-        } catch (IllegalArgumentException unused2) {
-            Journal.add("ChartView", "GLES config choose failed [%d]", Integer.valueOf(this.a.eglGetError()));
-            return null;
-        } catch (Throwable th2) {
-            Journal.add("ChartView", "GLES config choose failed [%d]", Integer.valueOf(this.a.eglGetError()));
-            throw th2;
+        }
+
+        @Override // ps0.a
+        public void close() {
+            ContentProviderClient contentProviderClient = this.a;
+            if (contentProviderClient != null) {
+                contentProviderClient.release();
+            }
         }
     }
 
-    private int g(EGLConfig eGLConfig, int i, int i2) {
-        int[] iArr = new int[1];
-        EGL10 egl10 = this.a;
-        return (egl10 == null || !egl10.eglGetConfigAttrib(this.b, eGLConfig, i, iArr)) ? i2 : iArr[0];
-    }
+    /* JADX INFO: Access modifiers changed from: private */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class c implements a {
+        private final ContentProviderClient a;
 
-    public boolean b() {
-        EGLContext eGLContext = EGL10.EGL_NO_CONTEXT;
-        if (this.d == null || this.a == null) {
-            return false;
+        c(Context context, Uri uri) {
+            this.a = context.getContentResolver().acquireUnstableContentProviderClient(uri);
         }
-        d();
-        try {
+
+        @Override // ps0.a
+        public Cursor a(Uri uri, String[] strArr, String str, String[] strArr2, String str2, CancellationSignal cancellationSignal) {
+            ContentProviderClient contentProviderClient = this.a;
+            if (contentProviderClient == null) {
+                return null;
+            }
             try {
-                EGLContext eglCreateContext = this.a.eglCreateContext(this.b, this.d, eGLContext, new int[]{12440, 2, 12344});
-                this.c = eglCreateContext;
-                if (eglCreateContext == null || eglCreateContext == eGLContext) {
-                    Journal.add("ChartView", "Can't create context [%d].", Integer.valueOf(this.a.eglGetError()));
-                    this.c = null;
-                }
+                return contentProviderClient.query(uri, strArr, str, strArr2, str2, cancellationSignal);
+            } catch (RemoteException e) {
+                Log.w("FontsProvider", "Unable to query the content provider", e);
+                return null;
+            }
+        }
+
+        @Override // ps0.a
+        public void close() {
+            ContentProviderClient contentProviderClient = this.a;
+            if (contentProviderClient != null) {
+                us0.a(contentProviderClient);
+            }
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class d {
+        String a;
+        String b;
+        List c;
+
+        d(String str, String str2, List list) {
+            this.a = str;
+            this.b = str2;
+            this.c = list;
+        }
+
+        public boolean equals(Object obj) {
+            if (this == obj) {
                 return true;
-            } catch (IllegalArgumentException unused) {
-                this.c = null;
-                Journal.add("ChartView", "Can't create context [%d].", Integer.valueOf(this.a.eglGetError()));
-                this.c = null;
+            }
+            if (!(obj instanceof d)) {
                 return false;
             }
-        } catch (Throwable th) {
-            EGLContext eGLContext2 = this.c;
-            if (eGLContext2 == null || eGLContext2 == eGLContext) {
-                Journal.add("ChartView", "Can't create context [%d].", Integer.valueOf(this.a.eglGetError()));
-                this.c = null;
-            }
-            throw th;
+            d dVar = (d) obj;
+            return Objects.equals(this.a, dVar.a) && Objects.equals(this.b, dVar.b) && Objects.equals(this.c, dVar.c);
+        }
+
+        public int hashCode() {
+            return Objects.hash(this.a, this.b, this.c);
         }
     }
 
-    public boolean c(SurfaceTexture surfaceTexture) {
-        EGLDisplay eGLDisplay;
-        EGLSurface eGLSurface = EGL10.EGL_NO_SURFACE;
-        e();
-        if (surfaceTexture == null || this.a == null || (eGLDisplay = this.b) == null || eGLDisplay.equals(EGL10.EGL_NO_DISPLAY)) {
+    public static /* synthetic */ int a(byte[] bArr, byte[] bArr2) {
+        if (bArr.length != bArr2.length) {
+            return bArr.length - bArr2.length;
+        }
+        for (int i = 0; i < bArr.length; i++) {
+            byte b2 = bArr[i];
+            byte b3 = bArr2[i];
+            if (b2 != b3) {
+                return b2 - b3;
+            }
+        }
+        return 0;
+    }
+
+    private static List b(Signature[] signatureArr) {
+        ArrayList arrayList = new ArrayList();
+        for (Signature signature : signatureArr) {
+            arrayList.add(signature.toByteArray());
+        }
+        return arrayList;
+    }
+
+    private static boolean c(List list, List list2) {
+        if (list.size() != list2.size()) {
             return false;
         }
-        this.a.eglWaitGL();
-        try {
-            try {
-                EGLSurface eglCreateWindowSurface = this.a.eglCreateWindowSurface(this.b, this.d, surfaceTexture, null);
-                this.e = eglCreateWindowSurface;
-                if (eglCreateWindowSurface == null || eglCreateWindowSurface == eGLSurface) {
-                    Journal.add("ChartView", "Can't create surface [%d]", Integer.valueOf(this.a.eglGetError()));
-                }
-                return true;
-            } catch (IllegalArgumentException unused) {
-                this.e = null;
-                Journal.add("ChartView", "Can't create surface [%d]", Integer.valueOf(this.a.eglGetError()));
+        for (int i = 0; i < list.size(); i++) {
+            if (!Arrays.equals((byte[]) list.get(i), (byte[]) list2.get(i))) {
                 return false;
             }
-        } catch (Throwable th) {
-            EGLSurface eGLSurface2 = this.e;
-            if (eGLSurface2 == null || eGLSurface2 == eGLSurface) {
-                Journal.add("ChartView", "Can't create surface [%d]", Integer.valueOf(this.a.eglGetError()));
-            }
-            throw th;
         }
-    }
-
-    public void d() {
-        EGLContext eGLContext;
-        EGLContext eGLContext2;
-        EGL10 egl10;
-        if (this.b != null && (eGLContext = this.c) != null && eGLContext != (eGLContext2 = EGL10.EGL_NO_CONTEXT) && (egl10 = this.a) != null) {
-            if (eGLContext.equals(egl10.eglGetCurrentContext())) {
-                EGL10 egl102 = this.a;
-                EGLDisplay eGLDisplay = this.b;
-                EGLSurface eGLSurface = EGL10.EGL_NO_SURFACE;
-                egl102.eglMakeCurrent(eGLDisplay, eGLSurface, eGLSurface, eGLContext2);
-            }
-            this.a.eglDestroyContext(this.b, this.c);
-        }
-        this.c = null;
-    }
-
-    public void e() {
-        EGLSurface eGLSurface;
-        EGL10 egl10;
-        try {
-            EGLSurface eGLSurface2 = this.e;
-            if (eGLSurface2 != null && eGLSurface2 != (eGLSurface = EGL10.EGL_NO_SURFACE) && (egl10 = this.a) != null) {
-                if (eGLSurface2.equals(egl10.eglGetCurrentSurface(12377))) {
-                    this.a.eglMakeCurrent(this.b, eGLSurface, eGLSurface, EGL10.EGL_NO_CONTEXT);
-                }
-                this.a.eglDestroySurface(this.b, this.e);
-            }
-            this.e = null;
-        } catch (IllegalArgumentException unused) {
-            this.e = null;
-        } catch (Throwable th) {
-            this.e = null;
-            throw th;
-        }
-    }
-
-    public int f() {
-        EGL10 egl10 = this.a;
-        if (egl10 == null) {
-            return -1;
-        }
-        try {
-            egl10.eglSwapBuffers(this.b, this.e);
-            return this.a.eglGetError();
-        } catch (IllegalArgumentException unused) {
-            return -1;
-        }
-    }
-
-    public GL10 h() {
-        EGLContext eGLContext = this.c;
-        if (eGLContext == null) {
-            return null;
-        }
-        return (GL10) eGLContext.getGL();
-    }
-
-    public boolean i(int[] iArr) {
-        EGLDisplay eGLDisplay;
-        EGLSurface eGLSurface;
-        EGL10 egl10 = this.a;
-        if (egl10 == null || (eGLDisplay = this.b) == null || (eGLSurface = this.e) == null || iArr == null || iArr.length != 2 || !egl10.eglQuerySurface(eGLDisplay, eGLSurface, 12375, this.g)) {
-            return false;
-        }
-        int[] iArr2 = this.g;
-        iArr[0] = iArr2[0];
-        if (!this.a.eglQuerySurface(this.b, this.e, 12374, iArr2)) {
-            return false;
-        }
-        iArr[1] = this.g[0];
         return true;
     }
 
-    public boolean j() {
-        if (this.f) {
-            return true;
-        }
-        EGL10 egl10 = (EGL10) EGLContext.getEGL();
-        this.a = egl10;
-        if (this.d != null) {
-            egl10.eglWaitGL();
-        }
-        EGL10 egl102 = this.a;
-        EGLDisplay eGLDisplay = EGL10.EGL_NO_DISPLAY;
-        EGLDisplay eglGetDisplay = egl102.eglGetDisplay(eGLDisplay);
-        this.b = eglGetDisplay;
-        if (eglGetDisplay == eGLDisplay) {
-            Journal.add("ChartView", "Can get GLES display");
-            return false;
-        }
+    private static List d(qs0 qs0Var, Resources resources) {
+        return qs0Var.b() != null ? qs0Var.b() : xs0.c(resources, qs0Var.c());
+    }
+
+    static ys0.a e(Context context, List list, CancellationSignal cancellationSignal) {
+        String h;
+        Typeface h2;
+        g33.c("FontProvider.getFontFamilyResult");
         try {
-            if (!this.a.eglInitialize(eglGetDisplay, new int[]{2, 0})) {
+            ArrayList arrayList = new ArrayList();
+            for (int i = 0; i < list.size(); i++) {
+                qs0 qs0Var = (qs0) list.get(i);
+                if (Build.VERSION.SDK_INT < 31 || (h2 = a63.h((h = qs0Var.h()))) == null || a63.j(h2) == null) {
+                    ProviderInfo f = f(context.getPackageManager(), qs0Var, context.getResources());
+                    if (f == null) {
+                        return ys0.a.b(1, null);
+                    }
+                    arrayList.add(g(context, qs0Var, f.authority, cancellationSignal));
+                } else {
+                    arrayList.add(new ys0.b[]{new ys0.b(h, qs0Var.i())});
+                }
             }
-            EGLConfig a = a();
-            this.d = a;
-            if (a != null) {
-                this.f = true;
-                return true;
+            return ys0.a.a(0, arrayList);
+        } finally {
+            g33.f();
+        }
+    }
+
+    static ProviderInfo f(PackageManager packageManager, qs0 qs0Var, Resources resources) {
+        g33.c("FontProvider.getProvider");
+        try {
+            List d2 = d(qs0Var, resources);
+            d dVar = new d(qs0Var.e(), qs0Var.f(), d2);
+            ProviderInfo providerInfo = (ProviderInfo) a.c(dVar);
+            if (providerInfo != null) {
+                return providerInfo;
+            }
+            String e = qs0Var.e();
+            ProviderInfo resolveContentProvider = packageManager.resolveContentProvider(e, 0);
+            if (resolveContentProvider == null) {
+                throw new PackageManager.NameNotFoundException("No package found for authority: " + e);
+            }
+            if (!resolveContentProvider.packageName.equals(qs0Var.f())) {
+                throw new PackageManager.NameNotFoundException("Found content provider " + e + ", but package was not " + qs0Var.f());
+            }
+            List b2 = b(packageManager.getPackageInfo(resolveContentProvider.packageName, 64).signatures);
+            Collections.sort(b2, b);
+            for (int i = 0; i < d2.size(); i++) {
+                ArrayList arrayList = new ArrayList((Collection) d2.get(i));
+                Collections.sort(arrayList, b);
+                if (c(b2, arrayList)) {
+                    a.d(dVar, resolveContentProvider);
+                    return resolveContentProvider;
+                }
+            }
+            g33.f();
+            return null;
+        } finally {
+            g33.f();
+        }
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r16v1 */
+    /* JADX WARN: Type inference failed for: r16v10 */
+    /* JADX WARN: Type inference failed for: r16v2, types: [ps0$a] */
+    static ys0.b[] g(Context context, qs0 qs0Var, String str, CancellationSignal cancellationSignal) {
+        ?? r16;
+        String[] strArr;
+        a aVar;
+        a aVar2;
+        Uri withAppendedId;
+        boolean z;
+        g33.c("FontProvider.query");
+        try {
+            ArrayList arrayList = new ArrayList();
+            Uri build = new Uri.Builder().scheme("content").authority(str).build();
+            Uri build2 = new Uri.Builder().scheme("content").authority(str).appendPath("file").build();
+            a a2 = os0.a(context, build);
+            Cursor cursor = null;
+            try {
+                strArr = new String[]{"_id", "file_id", "font_ttc_index", "font_variation_settings", "font_weight", "font_italic", "result_code"};
+                g33.c("ContentQueryWrapper.query");
+            } catch (Throwable th) {
+                th = th;
+                r16 = a2;
             }
             try {
-                this.a.eglTerminate(this.b);
-            } catch (IllegalArgumentException unused) {
+                try {
+                    cursor = a2.a(build, strArr, "query = ?", new String[]{qs0Var.g()}, null, cancellationSignal);
+                    if (cursor == null || cursor.getCount() <= 0) {
+                        aVar = a2;
+                    } else {
+                        int columnIndex = cursor.getColumnIndex("result_code");
+                        ArrayList arrayList2 = new ArrayList();
+                        int columnIndex2 = cursor.getColumnIndex("_id");
+                        int columnIndex3 = cursor.getColumnIndex("file_id");
+                        int columnIndex4 = cursor.getColumnIndex("font_ttc_index");
+                        int columnIndex5 = cursor.getColumnIndex("font_weight");
+                        int columnIndex6 = cursor.getColumnIndex("font_italic");
+                        while (cursor.moveToNext()) {
+                            int i = columnIndex != -1 ? cursor.getInt(columnIndex) : 0;
+                            int i2 = columnIndex4 != -1 ? cursor.getInt(columnIndex4) : 0;
+                            if (columnIndex3 == -1) {
+                                aVar2 = a2;
+                                withAppendedId = ContentUris.withAppendedId(build, cursor.getLong(columnIndex2));
+                            } else {
+                                aVar2 = a2;
+                                withAppendedId = ContentUris.withAppendedId(build2, cursor.getLong(columnIndex3));
+                            }
+                            int i3 = columnIndex5 != -1 ? cursor.getInt(columnIndex5) : 400;
+                            if (columnIndex6 != -1) {
+                                z = true;
+                                if (cursor.getInt(columnIndex6) == 1) {
+                                    arrayList2.add(ys0.b.a(withAppendedId, i2, i3, z, i));
+                                    a2 = aVar2;
+                                }
+                            }
+                            z = false;
+                            arrayList2.add(ys0.b.a(withAppendedId, i2, i3, z, i));
+                            a2 = aVar2;
+                        }
+                        aVar = a2;
+                        arrayList = arrayList2;
+                    }
+                    if (cursor != null) {
+                        cursor.close();
+                    }
+                    aVar.close();
+                    return (ys0.b[]) arrayList.toArray(new ys0.b[0]);
+                } finally {
+                }
+            } catch (Throwable th2) {
+                th = th2;
+                r16 = context;
+                if (cursor != null) {
+                    cursor.close();
+                }
+                r16.close();
+                throw th;
             }
-            this.b = null;
-            return false;
-        } catch (IllegalArgumentException unused2) {
-            return false;
         } finally {
-            Journal.add("ChartView", "Can initialize GLES display");
-            this.b = null;
+            g33.f();
         }
-    }
-
-    public void k() {
-        EGL10 egl10;
-        d();
-        e();
-        EGLDisplay eGLDisplay = this.b;
-        if (eGLDisplay != null) {
-            if (eGLDisplay != EGL10.EGL_NO_DISPLAY && (egl10 = this.a) != null) {
-                egl10.eglTerminate(eGLDisplay);
-            }
-            this.b = null;
-        }
-        this.a = null;
-        this.f = false;
-    }
-
-    public boolean l() {
-        EGLSurface eGLSurface;
-        EGLContext eGLContext;
-        EGL10 egl10 = this.a;
-        if (egl10 == null || (eGLSurface = this.e) == null || eGLSurface == EGL10.EGL_NO_SURFACE || this.d == null || (eGLContext = this.c) == null || eGLContext == EGL10.EGL_NO_CONTEXT) {
-            return false;
-        }
-        if (eGLContext.equals(egl10.eglGetCurrentContext()) && this.e.equals(this.a.eglGetCurrentSurface(12377))) {
-            return true;
-        }
-        EGL10 egl102 = this.a;
-        EGLDisplay eGLDisplay = this.b;
-        EGLSurface eGLSurface2 = this.e;
-        return egl102.eglMakeCurrent(eGLDisplay, eGLSurface2, eGLSurface2, this.c);
     }
 }

@@ -11,8 +11,6 @@ import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.PorterDuff;
 import android.graphics.Shader;
-import android.graphics.drawable.AdaptiveIconDrawable;
-import android.graphics.drawable.Drawable;
 import android.graphics.drawable.Icon;
 import android.net.Uri;
 import android.os.Build;
@@ -20,7 +18,7 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import android.util.Log;
 import androidx.versionedparcelable.CustomVersionedParcelable;
-import defpackage.tp1;
+import defpackage.sx1;
 import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
@@ -29,7 +27,7 @@ import java.io.InputStream;
 import java.lang.reflect.InvocationTargetException;
 import java.nio.charset.Charset;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class IconCompat extends CustomVersionedParcelable {
     static final PorterDuff.Mode k = PorterDuff.Mode.SRC_IN;
@@ -44,7 +42,7 @@ public class IconCompat extends CustomVersionedParcelable {
     public String i;
     public String j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static int a(Object obj) {
             if (Build.VERSION.SDK_INT >= 28) {
@@ -118,11 +116,7 @@ public class IconCompat extends CustomVersionedParcelable {
             }
         }
 
-        static Drawable e(Icon icon, Context context) {
-            return icon.loadDrawable(context);
-        }
-
-        static Icon f(IconCompat iconCompat, Context context) {
+        static Icon e(IconCompat iconCompat, Context context) {
             Icon createWithBitmap;
             switch (iconCompat.a) {
                 case -1:
@@ -147,7 +141,7 @@ public class IconCompat extends CustomVersionedParcelable {
                         createWithBitmap = Icon.createWithBitmap(IconCompat.a((Bitmap) iconCompat.b, false));
                         break;
                     } else {
-                        createWithBitmap = b.b((Bitmap) iconCompat.b);
+                        createWithBitmap = b.a((Bitmap) iconCompat.b);
                         break;
                     }
                 case 6:
@@ -167,7 +161,7 @@ public class IconCompat extends CustomVersionedParcelable {
                             createWithBitmap = Icon.createWithBitmap(IconCompat.a(BitmapFactory.decodeStream(i2), false));
                             break;
                         } else {
-                            createWithBitmap = b.b(BitmapFactory.decodeStream(i2));
+                            createWithBitmap = b.a(BitmapFactory.decodeStream(i2));
                             break;
                         }
                     }
@@ -184,18 +178,14 @@ public class IconCompat extends CustomVersionedParcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
-        static Drawable a(Drawable drawable, Drawable drawable2) {
-            return new AdaptiveIconDrawable(drawable, drawable2);
-        }
-
-        static Icon b(Bitmap bitmap) {
+        static Icon a(Bitmap bitmap) {
             return Icon.createWithAdaptiveBitmap(bitmap);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         static int a(Object obj) {
             return ((Icon) obj).getResId();
@@ -214,7 +204,7 @@ public class IconCompat extends CustomVersionedParcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d {
         static Icon a(Uri uri) {
             return Icon.createWithAdaptiveBitmapContentUri(uri);
@@ -262,14 +252,14 @@ public class IconCompat extends CustomVersionedParcelable {
     }
 
     public static IconCompat b(Bitmap bitmap) {
-        tp1.c(bitmap);
+        sx1.c(bitmap);
         IconCompat iconCompat = new IconCompat(1);
         iconCompat.b = bitmap;
         return iconCompat;
     }
 
     public static IconCompat c(Resources resources, String str, int i) {
-        tp1.c(str);
+        sx1.c(str);
         if (i == 0) {
             throw new IllegalArgumentException("Drawable resource ID must not be 0");
         }
@@ -309,7 +299,7 @@ public class IconCompat extends CustomVersionedParcelable {
 
     public Bitmap d() {
         int i = this.a;
-        if (i == -1 && Build.VERSION.SDK_INT >= 23) {
+        if (i == -1) {
             Object obj = this.b;
             if (obj instanceof Bitmap) {
                 return (Bitmap) obj;
@@ -327,7 +317,7 @@ public class IconCompat extends CustomVersionedParcelable {
 
     public int e() {
         int i = this.a;
-        if (i == -1 && Build.VERSION.SDK_INT >= 23) {
+        if (i == -1) {
             return a.a(this.b);
         }
         if (i == 2) {
@@ -338,7 +328,7 @@ public class IconCompat extends CustomVersionedParcelable {
 
     public String f() {
         int i = this.a;
-        if (i == -1 && Build.VERSION.SDK_INT >= 23) {
+        if (i == -1) {
             return a.b(this.b);
         }
         if (i == 2) {
@@ -350,12 +340,12 @@ public class IconCompat extends CustomVersionedParcelable {
 
     public int g() {
         int i = this.a;
-        return (i != -1 || Build.VERSION.SDK_INT < 23) ? i : a.c(this.b);
+        return i == -1 ? a.c(this.b) : i;
     }
 
     public Uri h() {
         int i = this.a;
-        if (i == -1 && Build.VERSION.SDK_INT >= 23) {
+        if (i == -1) {
             return a.d(this.b);
         }
         if (i == 4 || i == 6) {
@@ -466,10 +456,7 @@ public class IconCompat extends CustomVersionedParcelable {
     }
 
     public Icon m(Context context) {
-        if (Build.VERSION.SDK_INT >= 23) {
-            return a.f(this, context);
-        }
-        throw new UnsupportedOperationException("This method is only supported on API level 23+");
+        return a.e(this, context);
     }
 
     public String toString() {

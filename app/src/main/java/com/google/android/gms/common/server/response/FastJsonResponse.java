@@ -3,34 +3,34 @@ package com.google.android.gms.common.server.response;
 import android.os.Parcel;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.common.server.converter.zaa;
-import defpackage.bc1;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.vb;
-import defpackage.x31;
-import defpackage.z72;
+import defpackage.jh1;
+import defpackage.pi2;
+import defpackage.r81;
+import defpackage.rx1;
+import defpackage.x42;
+import defpackage.zb;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class FastJsonResponse {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
-        Object v(Object obj);
+        Object B(Object obj);
     }
 
-    protected static final Object g(Field field, Object obj) {
-        return field.w != null ? field.n0(obj) : obj;
+    protected static final Object f(Field field, Object obj) {
+        return field.w != null ? field.v0(obj) : obj;
     }
 
-    private static final void h(StringBuilder sb, Field field, Object obj) {
+    private static final void g(StringBuilder sb, Field field, Object obj) {
         int i = field.n;
         if (i == 11) {
             Class cls = field.t;
-            kw1.l(cls);
+            x42.l(cls);
             sb.append(((FastJsonResponse) cls.cast(obj)).toString());
         } else {
             if (i != 7) {
@@ -38,7 +38,7 @@ public abstract class FastJsonResponse {
                 return;
             }
             sb.append("\"");
-            sb.append(x31.a((String) obj));
+            sb.append(r81.a((String) obj));
             sb.append("\"");
         }
     }
@@ -50,7 +50,7 @@ public abstract class FastJsonResponse {
         if (field.t == null) {
             return c(str);
         }
-        kw1.r(c(str) == null, "Concrete field shouldn't be value object: %s", field.r);
+        x42.r(c(str) == null, "Concrete field shouldn't be value object: %s", field.r);
         try {
             return getClass().getMethod("get" + Character.toUpperCase(str.charAt(0)) + str.substring(1), null).invoke(this, null);
         } catch (Exception e) {
@@ -60,9 +60,9 @@ public abstract class FastJsonResponse {
 
     protected abstract Object c(String str);
 
-    protected boolean e(Field field) {
+    protected boolean d(Field field) {
         if (field.p != 11) {
-            return f(field.r);
+            return e(field.r);
         }
         if (field.q) {
             throw new UnsupportedOperationException("Concrete type arrays not supported");
@@ -70,15 +70,15 @@ public abstract class FastJsonResponse {
         throw new UnsupportedOperationException("Concrete types not supported");
     }
 
-    protected abstract boolean f(String str);
+    protected abstract boolean e(String str);
 
     public String toString() {
         Map a2 = a();
         StringBuilder sb = new StringBuilder(100);
         for (String str : a2.keySet()) {
             Field field = (Field) a2.get(str);
-            if (e(field)) {
-                Object g = g(field, b(field));
+            if (d(field)) {
+                Object f = f(field, b(field));
                 if (sb.length() == 0) {
                     sb.append("{");
                 } else {
@@ -87,24 +87,24 @@ public abstract class FastJsonResponse {
                 sb.append("\"");
                 sb.append(str);
                 sb.append("\":");
-                if (g != null) {
+                if (f != null) {
                     switch (field.p) {
                         case 8:
                             sb.append("\"");
-                            sb.append(vb.a((byte[]) g));
+                            sb.append(zb.a((byte[]) f));
                             sb.append("\"");
                             break;
                         case 9:
                             sb.append("\"");
-                            sb.append(vb.b((byte[]) g));
+                            sb.append(zb.b((byte[]) f));
                             sb.append("\"");
                             break;
                         case 10:
-                            bc1.a(sb, (HashMap) g);
+                            jh1.a(sb, (HashMap) f);
                             break;
                         default:
                             if (field.o) {
-                                ArrayList arrayList = (ArrayList) g;
+                                ArrayList arrayList = (ArrayList) f;
                                 sb.append("[");
                                 int size = arrayList.size();
                                 for (int i = 0; i < size; i++) {
@@ -113,13 +113,13 @@ public abstract class FastJsonResponse {
                                     }
                                     Object obj = arrayList.get(i);
                                     if (obj != null) {
-                                        h(sb, field, obj);
+                                        g(sb, field, obj);
                                     }
                                 }
                                 sb.append("]");
                                 break;
                             } else {
-                                h(sb, field, g);
+                                g(sb, field, f);
                                 break;
                             }
                     }
@@ -136,7 +136,7 @@ public abstract class FastJsonResponse {
         return sb.toString();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class Field<I, O> extends AbstractSafeParcelable {
         public static final com.google.android.gms.common.server.response.a CREATOR = new com.google.android.gms.common.server.response.a();
         private final int m;
@@ -169,75 +169,48 @@ public abstract class FastJsonResponse {
             if (zaaVar == null) {
                 this.w = null;
             } else {
-                this.w = zaaVar.d0();
+                this.w = zaaVar.n0();
             }
         }
 
-        public static Field c0(String str, int i) {
+        public static Field m0(String str, int i) {
             return new Field(8, false, 8, false, str, i, null, null);
         }
 
-        public static Field d0(String str, int i, Class cls) {
+        public static Field n0(String str, int i, Class cls) {
             return new Field(11, false, 11, false, str, i, cls, null);
         }
 
-        public static Field g0(String str, int i, Class cls) {
+        public static Field o0(String str, int i, Class cls) {
             return new Field(11, true, 11, true, str, i, cls, null);
         }
 
-        public static Field h0(String str, int i) {
+        public static Field p0(String str, int i) {
             return new Field(0, false, 0, false, str, i, null, null);
         }
 
-        public static Field i0(String str, int i) {
+        public static Field q0(String str, int i) {
             return new Field(7, false, 7, false, str, i, null, null);
         }
 
-        public static Field j0(String str, int i) {
+        public static Field r0(String str, int i) {
             return new Field(7, true, 7, true, str, i, null, null);
         }
 
-        public int k0() {
+        public int s0() {
             return this.s;
         }
 
-        final zaa l0() {
+        final zaa t0() {
             a aVar = this.w;
             if (aVar == null) {
                 return null;
             }
-            return zaa.c0(aVar);
-        }
-
-        public final Object n0(Object obj) {
-            kw1.l(this.w);
-            return this.w.v(obj);
-        }
-
-        final String o0() {
-            String str = this.u;
-            if (str == null) {
-                return null;
-            }
-            return str;
-        }
-
-        public final Map p0() {
-            kw1.l(this.u);
-            kw1.l(this.v);
-            return (Map) kw1.l(this.v.d0(this.u));
-        }
-
-        public final void q0(zan zanVar) {
-            this.v = zanVar;
-        }
-
-        public final boolean r0() {
-            return this.w != null;
+            return zaa.m0(aVar);
         }
 
         public final String toString() {
-            sp1.a a = sp1.c(this).a("versionCode", Integer.valueOf(this.m)).a("typeIn", Integer.valueOf(this.n)).a("typeInArray", Boolean.valueOf(this.o)).a("typeOut", Integer.valueOf(this.p)).a("typeOutArray", Boolean.valueOf(this.q)).a("outputFieldName", this.r).a("safeParcelFieldId", Integer.valueOf(this.s)).a("concreteTypeName", o0());
+            rx1.a a = rx1.c(this).a("versionCode", Integer.valueOf(this.m)).a("typeIn", Integer.valueOf(this.n)).a("typeInArray", Boolean.valueOf(this.o)).a("typeOut", Integer.valueOf(this.p)).a("typeOutArray", Boolean.valueOf(this.q)).a("outputFieldName", this.r).a("safeParcelFieldId", Integer.valueOf(this.s)).a("concreteTypeName", w0());
             Class cls = this.t;
             if (cls != null) {
                 a.a("concreteType.class", cls.getCanonicalName());
@@ -249,20 +222,47 @@ public abstract class FastJsonResponse {
             return a.toString();
         }
 
+        public final Object v0(Object obj) {
+            x42.l(this.w);
+            return this.w.B(obj);
+        }
+
+        final String w0() {
+            String str = this.u;
+            if (str == null) {
+                return null;
+            }
+            return str;
+        }
+
         @Override // android.os.Parcelable
         public final void writeToParcel(Parcel parcel, int i) {
             int i2 = this.m;
-            int a = z72.a(parcel);
-            z72.l(parcel, 1, i2);
-            z72.l(parcel, 2, this.n);
-            z72.c(parcel, 3, this.o);
-            z72.l(parcel, 4, this.p);
-            z72.c(parcel, 5, this.q);
-            z72.t(parcel, 6, this.r, false);
-            z72.l(parcel, 7, k0());
-            z72.t(parcel, 8, o0(), false);
-            z72.r(parcel, 9, l0(), i, false);
-            z72.b(parcel, a);
+            int a = pi2.a(parcel);
+            pi2.l(parcel, 1, i2);
+            pi2.l(parcel, 2, this.n);
+            pi2.c(parcel, 3, this.o);
+            pi2.l(parcel, 4, this.p);
+            pi2.c(parcel, 5, this.q);
+            pi2.t(parcel, 6, this.r, false);
+            pi2.l(parcel, 7, s0());
+            pi2.t(parcel, 8, w0(), false);
+            pi2.r(parcel, 9, t0(), i, false);
+            pi2.b(parcel, a);
+        }
+
+        public final Map x0() {
+            x42.l(this.u);
+            x42.l(this.v);
+            return (Map) x42.l(this.v.n0(this.u));
+        }
+
+        public final void y0(zan zanVar) {
+            this.v = zanVar;
+        }
+
+        public final boolean z0() {
+            return this.w != null;
         }
 
         protected Field(int i, boolean z, int i2, boolean z2, String str, int i3, Class cls, a aVar) {

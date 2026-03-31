@@ -1,22 +1,53 @@
 package defpackage;
 
-import android.animation.TimeInterpolator;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class n52 implements TimeInterpolator {
-    private final TimeInterpolator a;
+public abstract class n52 {
 
-    public n52(TimeInterpolator timeInterpolator) {
-        this.a = timeInterpolator;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        private final String a;
+
+        public a(String str) {
+            k61.e(str, "name");
+            this.a = str;
+        }
+
+        public final String a() {
+            return this.a;
+        }
+
+        public boolean equals(Object obj) {
+            if (obj instanceof a) {
+                return k61.a(this.a, ((a) obj).a);
+            }
+            return false;
+        }
+
+        public int hashCode() {
+            return this.a.hashCode();
+        }
+
+        public String toString() {
+            return this.a;
+        }
     }
 
-    public static TimeInterpolator a(boolean z, TimeInterpolator timeInterpolator) {
-        return z ? timeInterpolator : new n52(timeInterpolator);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b {
     }
 
-    @Override // android.animation.TimeInterpolator
-    public float getInterpolation(float f) {
-        return 1.0f - this.a.getInterpolation(f);
+    public abstract Map a();
+
+    public abstract Object b(a aVar);
+
+    public final jo1 c() {
+        return new jo1(lh1.r(a()), false);
+    }
+
+    public final n52 d() {
+        return new jo1(lh1.r(a()), true);
     }
 }

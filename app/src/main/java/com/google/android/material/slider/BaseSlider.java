@@ -9,6 +9,7 @@ import android.content.res.ColorStateList;
 import android.content.res.Resources;
 import android.content.res.TypedArray;
 import android.graphics.Canvas;
+import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.Path;
 import android.graphics.PorterDuff;
@@ -22,6 +23,7 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
+import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.KeyEvent;
@@ -29,127 +31,158 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.ViewGroup;
+import android.view.ViewOverlay;
 import android.view.ViewParent;
 import android.view.ViewTreeObserver;
 import android.view.accessibility.AccessibilityManager;
+import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.SeekBar;
 import com.google.android.material.slider.BaseSlider;
 import defpackage.a7;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.g03;
-import defpackage.he2;
-import defpackage.i02;
-import defpackage.ix2;
-import defpackage.iy2;
-import defpackage.j1;
-import defpackage.j22;
-import defpackage.lf0;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.o02;
-import defpackage.p5;
-import defpackage.qd1;
-import defpackage.qg1;
-import defpackage.rq2;
-import defpackage.sd1;
-import defpackage.uc0;
-import defpackage.v22;
-import defpackage.w12;
-import defpackage.xf0;
-import defpackage.xo2;
-import defpackage.y41;
-import defpackage.zk0;
+import defpackage.ab3;
+import defpackage.ai0;
+import defpackage.ai1;
+import defpackage.c1;
+import defpackage.d33;
+import defpackage.ej1;
+import defpackage.gb2;
+import defpackage.gj1;
+import defpackage.he3;
+import defpackage.jp2;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.nn0;
+import defpackage.q5;
+import defpackage.rh0;
+import defpackage.rm1;
+import defpackage.s92;
+import defpackage.tb2;
+import defpackage.ue0;
+import defpackage.vc3;
+import defpackage.w91;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.yi1;
+import defpackage.z03;
 import java.math.BigDecimal;
 import java.math.MathContext;
+import java.text.NumberFormat;
+import java.text.ParseException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
+import okio.Segment;
+import okio.internal.Buffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
-    private static final String H0 = "BaseSlider";
-    static final int I0 = b22.Q;
-    private static final int J0 = c02.Y;
-    private static final int K0 = c02.b0;
-    private static final int L0 = c02.f0;
-    private static final int M0 = c02.d0;
+    private static final String h1 = "BaseSlider";
+    static final int i1 = lb2.T;
+    private static final int j1 = m92.Y;
+    private static final int k1 = m92.b0;
+    private static final int l1 = m92.f0;
+    private static final int m1 = m92.d0;
     private boolean A;
-    private final RectF A0;
+    private float A0;
     private ValueAnimator B;
-    private final nd1 B0;
+    private float[] B0;
     private ValueAnimator C;
-    private Drawable C0;
+    private int C0;
     private final int D;
-    private List D0;
+    private int D0;
     private int E;
-    private float E0;
+    private int E0;
     private int F;
     private int F0;
     private int G;
-    private final ViewTreeObserver.OnScrollChangedListener G0;
+    private boolean G0;
     private int H;
+    private boolean H0;
     private int I;
+    private boolean I0;
     private int J;
+    private ColorStateList J0;
     private int K;
+    private ColorStateList K0;
     private int L;
+    private ColorStateList L0;
     private int M;
+    private ColorStateList M0;
     private int N;
+    private ColorStateList N0;
     private int O;
+    private final Path O0;
     private int P;
+    private final RectF P0;
     private int Q;
+    private final RectF Q0;
     private int R;
+    private final RectF R0;
     private int S;
+    private final RectF S0;
     private int T;
+    private final Rect T0;
     private int U;
+    private final RectF U0;
     private int V;
+    private final Rect V0;
     private int W;
+    private final Matrix W0;
+    private final yi1 X0;
+    private Drawable Y0;
+    private List Z0;
     private int a0;
+    private float a1;
     private int b0;
-    private float c0;
-    private MotionEvent d0;
-    private boolean e0;
-    private float f0;
-    private float g0;
-    private ArrayList h0;
-    private int i0;
-    private int j0;
-    private float k0;
-    private float[] l0;
+    private int b1;
+    private int c0;
+    private final int c1;
+    private boolean d0;
+    private final ViewTreeObserver.OnScrollChangedListener d1;
+    private Drawable e0;
+    private final ViewTreeObserver.OnGlobalLayoutListener e1;
+    private boolean f0;
+    private final Runnable f1;
+    private Drawable g0;
+    private boolean g1;
+    private boolean h0;
+    private ColorStateList i0;
+    private Drawable j0;
+    private boolean k0;
+    private Drawable l0;
     private final Paint m;
     private boolean m0;
     private final Paint n;
-    private int n0;
+    private ColorStateList n0;
     private final Paint o;
     private int o0;
     private final Paint p;
     private int p0;
     private final Paint q;
-    private boolean q0;
+    private int q0;
     private final Paint r;
-    private boolean r0;
+    private float r0;
     private final Paint s;
-    private boolean s0;
-    private final e t;
-    private ColorStateList t0;
+    private float s0;
+    private final c t;
+    private MotionEvent t0;
     private final AccessibilityManager u;
-    private ColorStateList u0;
-    private d v;
-    private ColorStateList v0;
+    private boolean u0;
+    private b v;
+    private float v0;
     private int w;
-    private ColorStateList w0;
+    private float w0;
     private final List x;
-    private ColorStateList x0;
+    private ArrayList x0;
     private final List y;
-    private final Path y0;
+    private int y0;
     private final List z;
-    private final RectF z0;
+    private int z0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SliderState extends View.BaseSavedState {
         public static final Parcelable.Creator<SliderState> CREATOR = new a();
         float m;
@@ -158,7 +191,7 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         float p;
         boolean q;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -206,83 +239,44 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements ValueAnimator.AnimatorUpdateListener {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends AnimatorListenerAdapter {
         a() {
-        }
-
-        @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-        public void onAnimationUpdate(ValueAnimator valueAnimator) {
-            float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-            Iterator it = BaseSlider.this.x.iterator();
-            while (it.hasNext()) {
-                ((rq2) it.next()).B0(floatValue);
-            }
-            ix2.h0(BaseSlider.this);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends AnimatorListenerAdapter {
-        b() {
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
         public void onAnimationEnd(Animator animator) {
             super.onAnimationEnd(animator);
-            iy2 j = az2.j(BaseSlider.this);
+            ViewOverlay V = BaseSlider.this.V();
+            if (V == null) {
+                return;
+            }
             Iterator it = BaseSlider.this.x.iterator();
             while (it.hasNext()) {
-                j.b((rq2) it.next());
+                V.remove((d33) it.next());
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static /* synthetic */ class c {
-        static final /* synthetic */ int[] a;
-
-        static {
-            int[] iArr = new int[f.values().length];
-            a = iArr;
-            try {
-                iArr[f.NONE.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
-            }
-            try {
-                a[f.LEFT.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
-            }
-            try {
-                a[f.RIGHT.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
-            }
-            try {
-                a[f.BOTH.ordinal()] = 4;
-            } catch (NoSuchFieldError unused4) {
-            }
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class e extends zk0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class c extends nn0 {
         private final BaseSlider q;
         final Rect r;
 
-        e(BaseSlider baseSlider) {
+        c(BaseSlider baseSlider) {
             super(baseSlider);
             this.r = new Rect();
             this.q = baseSlider;
         }
 
         private String Y(int i) {
-            return i == this.q.getValues().size() + (-1) ? this.q.getContext().getString(w12.m) : i == 0 ? this.q.getContext().getString(w12.n) : "";
+            return i == this.q.getValues().size() + (-1) ? this.q.getContext().getString(gb2.l) : i == 0 ? this.q.getContext().getString(gb2.m) : "";
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected int B(float f, float f2) {
             for (int i = 0; i < this.q.getValues().size(); i++) {
-                this.q.r0(i, this.r);
+                this.q.S0(i, this.r);
                 if (this.r.contains((int) f, (int) f2)) {
                     return i;
                 }
@@ -290,22 +284,22 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
             return -1;
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected void C(List list) {
             for (int i = 0; i < this.q.getValues().size(); i++) {
                 list.add(Integer.valueOf(i));
             }
         }
 
-        @Override // defpackage.zk0
+        @Override // defpackage.nn0
         protected boolean L(int i, int i2, Bundle bundle) {
             if (!this.q.isEnabled()) {
                 return false;
             }
             if (i2 != 4096 && i2 != 8192) {
                 if (i2 == 16908349 && bundle != null && bundle.containsKey("android.view.accessibility.action.ARGUMENT_PROGRESS_VALUE")) {
-                    if (this.q.p0(i, bundle.getFloat("android.view.accessibility.action.ARGUMENT_PROGRESS_VALUE"))) {
-                        this.q.s0();
+                    if (this.q.Q0(i, bundle.getFloat("android.view.accessibility.action.ARGUMENT_PROGRESS_VALUE"))) {
+                        this.q.T0();
                         this.q.postInvalidate();
                         E(i);
                         return true;
@@ -313,58 +307,75 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
                 }
                 return false;
             }
-            float l = this.q.l(20);
+            float u = this.q.u(20);
             if (i2 == 8192) {
-                l = -l;
+                u = -u;
             }
-            if (this.q.Q()) {
-                l = -l;
+            if (this.q.p0()) {
+                u = -u;
             }
-            if (!this.q.p0(i, sd1.a(this.q.getValues().get(i).floatValue() + l, this.q.getValueFrom(), this.q.getValueTo()))) {
+            if (!this.q.Q0(i, gj1.a(this.q.getValues().get(i).floatValue() + u, this.q.getValueFrom(), this.q.getValueTo()))) {
                 return false;
             }
-            this.q.s0();
+            this.q.setActiveThumbIndex(i);
+            this.q.J0();
+            this.q.T0();
             this.q.postInvalidate();
             E(i);
             return true;
         }
 
-        @Override // defpackage.zk0
-        protected void P(int i, j1 j1Var) {
-            j1Var.b(j1.a.L);
+        @Override // defpackage.nn0
+        protected void P(int i, c1 c1Var) {
+            c1Var.b(c1.a.L);
             List<Float> values = this.q.getValues();
-            float floatValue = values.get(i).floatValue();
+            Float f = values.get(i);
+            float floatValue = f.floatValue();
             float valueFrom = this.q.getValueFrom();
             float valueTo = this.q.getValueTo();
             if (this.q.isEnabled()) {
                 if (floatValue > valueFrom) {
-                    j1Var.a(8192);
+                    c1Var.a(Segment.SIZE);
                 }
                 if (floatValue < valueTo) {
-                    j1Var.a(4096);
+                    c1Var.a(Buffer.SEGMENTING_THRESHOLD);
                 }
             }
-            j1Var.I0(j1.g.a(1, valueFrom, valueTo, floatValue));
-            j1Var.o0(SeekBar.class.getName());
+            NumberFormat numberInstance = NumberFormat.getNumberInstance();
+            numberInstance.setMaximumFractionDigits(2);
+            try {
+                valueFrom = numberInstance.parse(numberInstance.format(valueFrom)).floatValue();
+                valueTo = numberInstance.parse(numberInstance.format(valueTo)).floatValue();
+                floatValue = numberInstance.parse(numberInstance.format(floatValue)).floatValue();
+            } catch (ParseException unused) {
+                Log.w(BaseSlider.h1, String.format("Error parsing value(%s), valueFrom(%s), and valueTo(%s) into a float.", f, Float.valueOf(valueFrom), Float.valueOf(valueTo)));
+            }
+            c1Var.O0(c1.h.a(1, valueFrom, valueTo, floatValue));
+            c1Var.u0(SeekBar.class.getName());
             StringBuilder sb = new StringBuilder();
             if (this.q.getContentDescription() != null) {
                 sb.append(this.q.getContentDescription());
                 sb.append(",");
             }
-            String A = this.q.A(floatValue);
-            String string = this.q.getContext().getString(w12.o);
+            String Q = this.q.Q(floatValue);
+            String string = this.q.getContext().getString(gb2.n);
             if (values.size() > 1) {
                 string = Y(i);
             }
-            sb.append(String.format(Locale.US, "%s, %s", string, A));
-            j1Var.s0(sb.toString());
-            this.q.r0(i, this.r);
-            j1Var.j0(this.r);
+            CharSequence F = ab3.F(this.q);
+            if (TextUtils.isEmpty(F)) {
+                sb.append(String.format(Locale.getDefault(), "%s, %s", string, Q));
+            } else {
+                c1Var.W0(F);
+            }
+            c1Var.y0(sb.toString());
+            this.q.S0(i, this.r);
+            c1Var.p0(this.r);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private enum f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private enum d {
         BOTH,
         LEFT,
         RIGHT,
@@ -372,647 +383,89 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public BaseSlider(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.o0);
+        this(context, attributeSet, m92.p0);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public String A(float f2) {
-        if (J()) {
-            throw null;
-        }
-        return String.format(((float) ((int) f2)) == f2 ? "%.0f" : "%.2f", Float.valueOf(f2));
-    }
-
-    private void A0() {
-        if (this.f0 >= this.g0) {
-            throw new IllegalStateException(String.format("valueFrom(%s) must be smaller than valueTo(%s)", Float.valueOf(this.f0), Float.valueOf(this.g0)));
-        }
-    }
-
-    private float[] B() {
-        float floatValue = ((Float) this.h0.get(0)).floatValue();
-        ArrayList arrayList = this.h0;
-        float floatValue2 = ((Float) arrayList.get(arrayList.size() - 1)).floatValue();
-        if (this.h0.size() == 1) {
-            floatValue = this.f0;
-        }
-        float b0 = b0(floatValue);
-        float b02 = b0(floatValue2);
-        return Q() ? new float[]{b02, b0} : new float[]{b0, b02};
-    }
-
-    private void B0() {
-        if (this.g0 <= this.f0) {
-            throw new IllegalStateException(String.format("valueTo(%s) must be greater than valueFrom(%s)", Float.valueOf(this.g0), Float.valueOf(this.f0)));
-        }
-    }
-
-    private static float C(ValueAnimator valueAnimator, float f2) {
-        if (valueAnimator == null || !valueAnimator.isRunning()) {
-            return f2;
-        }
-        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-        valueAnimator.cancel();
-        return floatValue;
-    }
-
-    private void C0() {
-        ArrayList arrayList = this.h0;
-        int size = arrayList.size();
-        int i = 0;
-        while (i < size) {
-            Object obj = arrayList.get(i);
-            i++;
-            Float f2 = (Float) obj;
-            if (f2.floatValue() < this.f0 || f2.floatValue() > this.g0) {
-                throw new IllegalStateException(String.format("Slider value(%s) must be greater or equal to valueFrom(%s), and lower or equal to valueTo(%s)", f2, Float.valueOf(this.f0), Float.valueOf(this.g0)));
-            }
-            if (this.k0 > 0.0f && !D0(f2.floatValue())) {
-                throw new IllegalStateException(String.format("Value(%s) must be equal to valueFrom(%s) plus a multiple of stepSize(%s) when using stepSize(%s)", f2, Float.valueOf(this.f0), Float.valueOf(this.k0), Float.valueOf(this.k0)));
-            }
-        }
-    }
-
-    private float D(int i, float f2) {
-        float minSeparation = getMinSeparation();
-        if (this.F0 == 0) {
-            minSeparation = q(minSeparation);
-        }
-        if (Q()) {
-            minSeparation = -minSeparation;
-        }
-        int i2 = i + 1;
-        int i3 = i - 1;
-        return sd1.a(f2, i3 < 0 ? this.f0 : ((Float) this.h0.get(i3)).floatValue() + minSeparation, i2 >= this.h0.size() ? this.g0 : ((Float) this.h0.get(i2)).floatValue() - minSeparation);
-    }
-
-    private boolean D0(float f2) {
-        return O(new BigDecimal(Float.toString(f2)).subtract(new BigDecimal(Float.toString(this.f0)), MathContext.DECIMAL64).doubleValue());
-    }
-
-    private int E(ColorStateList colorStateList) {
-        return colorStateList.getColorForState(getDrawableState(), colorStateList.getDefaultColor());
-    }
-
-    private float E0(float f2) {
-        return (b0(f2) * this.p0) + this.P;
-    }
-
-    private float[] F(float f2, float f3) {
-        return new float[]{f2, f2, f3, f3, f3, f3, f2, f2};
-    }
-
-    private void F0() {
-        float f2 = this.k0;
-        if (f2 == 0.0f) {
+    private void A(d33 d33Var) {
+        ViewGroup i = vc3.i(this);
+        if (i == null) {
             return;
         }
-        if (((int) f2) != f2) {
-            Log.w(H0, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "stepSize", Float.valueOf(f2)));
-        }
-        float f3 = this.f0;
-        if (((int) f3) != f3) {
-            Log.w(H0, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "valueFrom", Float.valueOf(f3)));
-        }
-        float f4 = this.g0;
-        if (((int) f4) != f4) {
-            Log.w(H0, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "valueTo", Float.valueOf(f4)));
-        }
+        i.getOverlay().remove(d33Var);
+        d33Var.I0(i);
     }
 
-    private float G() {
-        double o0 = o0(this.E0);
-        if (Q()) {
-            o0 = 1.0d - o0;
-        }
-        float f2 = this.g0;
-        return (float) ((o0 * (f2 - r3)) + this.f0);
-    }
-
-    private float H() {
-        float f2 = this.E0;
-        if (Q()) {
-            f2 = 1.0f - f2;
-        }
-        float f3 = this.g0;
-        float f4 = this.f0;
-        return (f2 * (f3 - f4)) + f4;
-    }
-
-    private boolean I() {
-        return this.T > 0;
-    }
-
-    private Drawable K(Drawable drawable) {
-        Drawable newDrawable = drawable.mutate().getConstantState().newDrawable();
-        h(newDrawable);
-        return newDrawable;
-    }
-
-    private void L() {
-        this.m.setStrokeWidth(this.O);
-        this.n.setStrokeWidth(this.O);
-    }
-
-    private boolean M() {
-        for (ViewParent parent = getParent(); parent instanceof ViewGroup; parent = parent.getParent()) {
-            ViewGroup viewGroup = (ViewGroup) parent;
-            if ((viewGroup.canScrollVertically(1) || viewGroup.canScrollVertically(-1)) && viewGroup.shouldDelayChildPressedState()) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    private static boolean N(MotionEvent motionEvent) {
-        return motionEvent.getToolType(0) == 3;
-    }
-
-    private boolean O(double d2) {
-        double doubleValue = new BigDecimal(Double.toString(d2)).divide(new BigDecimal(Float.toString(this.k0)), MathContext.DECIMAL64).doubleValue();
-        return Math.abs(((double) Math.round(doubleValue)) - doubleValue) < 1.0E-4d;
-    }
-
-    private boolean P(MotionEvent motionEvent) {
-        return !N(motionEvent) && M();
-    }
-
-    private boolean R() {
-        Rect rect = new Rect();
-        az2.i(this).getHitRect(rect);
-        return getLocalVisibleRect(rect);
-    }
-
-    private void S(Resources resources) {
-        this.L = resources.getDimensionPixelSize(o02.T0);
-        int dimensionPixelOffset = resources.getDimensionPixelOffset(o02.S0);
-        this.E = dimensionPixelOffset;
-        this.P = dimensionPixelOffset;
-        this.F = resources.getDimensionPixelSize(o02.O0);
-        this.G = resources.getDimensionPixelSize(o02.R0);
-        int i = o02.Q0;
-        this.H = resources.getDimensionPixelSize(i);
-        this.I = resources.getDimensionPixelSize(i);
-        this.J = resources.getDimensionPixelSize(o02.P0);
-        this.b0 = resources.getDimensionPixelSize(o02.N0);
-    }
-
-    private void T() {
-        if (this.k0 <= 0.0f) {
-            return;
-        }
-        x0();
-        int min = Math.min((int) (((this.g0 - this.f0) / this.k0) + 1.0f), (this.p0 / this.J) + 1);
-        float[] fArr = this.l0;
-        if (fArr == null || fArr.length != min * 2) {
-            this.l0 = new float[min * 2];
-        }
-        float f2 = this.p0 / (min - 1);
-        for (int i = 0; i < min * 2; i += 2) {
-            float[] fArr2 = this.l0;
-            fArr2[i] = this.P + ((i / 2.0f) * f2);
-            fArr2[i + 1] = m();
-        }
-    }
-
-    private void U(Canvas canvas, int i, int i2) {
-        Canvas canvas2;
-        if (m0()) {
-            int b0 = (int) (this.P + (b0(((Float) this.h0.get(this.j0)).floatValue()) * i));
-            if (Build.VERSION.SDK_INT < 28) {
-                int i3 = this.S;
-                canvas2 = canvas;
-                canvas2.clipRect(b0 - i3, i2 - i3, b0 + i3, i3 + i2, Region.Op.UNION);
-            } else {
-                canvas2 = canvas;
-            }
-            canvas2.drawCircle(b0, i2, this.S, this.p);
-        }
-    }
-
-    private void V(Canvas canvas, int i) {
-        if (this.W <= 0) {
-            return;
-        }
-        if (this.h0.size() >= 1) {
-            ArrayList arrayList = this.h0;
-            float floatValue = ((Float) arrayList.get(arrayList.size() - 1)).floatValue();
-            float f2 = this.g0;
-            if (floatValue < f2) {
-                canvas.drawPoint(E0(f2), i, this.s);
-            }
-        }
-        if (this.h0.size() > 1) {
-            float floatValue2 = ((Float) this.h0.get(0)).floatValue();
-            float f3 = this.f0;
-            if (floatValue2 > f3) {
-                canvas.drawPoint(E0(f3), i, this.s);
-            }
-        }
-    }
-
-    private void W(Canvas canvas) {
-        if (!this.m0 || this.k0 <= 0.0f) {
-            return;
-        }
-        float[] B = B();
-        int ceil = (int) Math.ceil(B[0] * ((this.l0.length / 2.0f) - 1.0f));
-        int floor = (int) Math.floor(B[1] * ((this.l0.length / 2.0f) - 1.0f));
-        if (ceil > 0) {
-            canvas.drawPoints(this.l0, 0, ceil * 2, this.q);
-        }
-        if (ceil <= floor) {
-            canvas.drawPoints(this.l0, ceil * 2, ((floor - ceil) + 1) * 2, this.r);
-        }
-        int i = (floor + 1) * 2;
-        float[] fArr = this.l0;
-        if (i < fArr.length) {
-            canvas.drawPoints(fArr, i, fArr.length - i, this.q);
-        }
-    }
-
-    private boolean X() {
-        int max = this.E + Math.max(Math.max(Math.max((this.Q / 2) - this.F, 0), Math.max((this.O - this.G) / 2, 0)), Math.max(Math.max(this.n0 - this.H, 0), Math.max(this.o0 - this.I, 0)));
-        if (this.P == max) {
-            return false;
-        }
-        this.P = max;
-        if (!ix2.V(this)) {
-            return true;
-        }
-        v0(getWidth());
-        return true;
-    }
-
-    private boolean Y() {
-        int max = Math.max(this.L, Math.max(this.O + getPaddingTop() + getPaddingBottom(), this.R + getPaddingTop() + getPaddingBottom()));
-        if (max == this.M) {
-            return false;
-        }
-        this.M = max;
-        return true;
-    }
-
-    private boolean Z(int i) {
-        int i2 = this.j0;
-        int c2 = (int) sd1.c(i2 + i, 0L, this.h0.size() - 1);
-        this.j0 = c2;
-        if (c2 == i2) {
-            return false;
-        }
-        if (this.i0 != -1) {
-            this.i0 = c2;
-        }
-        s0();
-        postInvalidate();
-        return true;
-    }
-
-    private boolean a0(int i) {
-        if (Q()) {
+    private boolean A0(int i) {
+        if (p0() || s0()) {
             i = i == Integer.MIN_VALUE ? Integer.MAX_VALUE : -i;
         }
-        return Z(i);
+        return z0(i);
     }
 
-    private float b0(float f2) {
-        float f3 = this.f0;
-        float f4 = (f2 - f3) / (this.g0 - f3);
-        return Q() ? 1.0f - f4 : f4;
-    }
-
-    private Boolean c0(int i, KeyEvent keyEvent) {
-        if (i == 61) {
-            return keyEvent.hasNoModifiers() ? Boolean.valueOf(Z(1)) : keyEvent.isShiftPressed() ? Boolean.valueOf(Z(-1)) : Boolean.FALSE;
-        }
-        if (i != 66) {
-            if (i != 81) {
-                if (i == 69) {
-                    Z(-1);
-                    return Boolean.TRUE;
-                }
-                if (i != 70) {
-                    switch (i) {
-                        case 21:
-                            a0(-1);
-                            break;
-                        case 22:
-                            a0(1);
-                            break;
-                    }
-                    return Boolean.TRUE;
-                }
-            }
-            Z(1);
-            return Boolean.TRUE;
-        }
-        this.i0 = this.j0;
-        postInvalidate();
-        return Boolean.TRUE;
-    }
-
-    private void d0() {
-        Iterator it = this.z.iterator();
-        if (it.hasNext()) {
-            g03.a(it.next());
-            throw null;
-        }
-    }
-
-    private void e0() {
-        Iterator it = this.z.iterator();
-        if (it.hasNext()) {
-            g03.a(it.next());
-            throw null;
-        }
-    }
-
-    private void g0(rq2 rq2Var, float f2) {
-        int b0 = (this.P + ((int) (b0(f2) * this.p0))) - (rq2Var.getIntrinsicWidth() / 2);
-        int m = m() - (this.b0 + (this.R / 2));
-        rq2Var.setBounds(b0, m - rq2Var.getIntrinsicHeight(), rq2Var.getIntrinsicWidth() + b0, m);
-        Rect rect = new Rect(rq2Var.getBounds());
-        uc0.c(az2.i(this), this, rect);
-        rq2Var.setBounds(rect);
-    }
-
-    private void h(Drawable drawable) {
-        int intrinsicWidth = drawable.getIntrinsicWidth();
-        int intrinsicHeight = drawable.getIntrinsicHeight();
-        if (intrinsicWidth == -1 && intrinsicHeight == -1) {
-            drawable.setBounds(0, 0, this.Q, this.R);
-        } else {
-            float max = Math.max(this.Q, this.R) / Math.max(intrinsicWidth, intrinsicHeight);
-            drawable.setBounds(0, 0, (int) (intrinsicWidth * max), (int) (intrinsicHeight * max));
-        }
-    }
-
-    private void h0(Context context, AttributeSet attributeSet, int i) {
-        TypedArray i2 = xo2.i(context, attributeSet, j22.z9, i, I0, new int[0]);
-        this.w = i2.getResourceId(j22.H9, b22.T);
-        this.f0 = i2.getFloat(j22.C9, 0.0f);
-        this.g0 = i2.getFloat(j22.D9, 1.0f);
-        setValues(Float.valueOf(this.f0));
-        this.k0 = i2.getFloat(j22.B9, 0.0f);
-        this.K = (int) Math.ceil(i2.getDimension(j22.I9, (float) Math.ceil(az2.g(getContext(), 48))));
-        int i3 = j22.X9;
-        boolean hasValue = i2.hasValue(i3);
-        int i4 = hasValue ? i3 : j22.Z9;
-        if (!hasValue) {
-            i3 = j22.Y9;
-        }
-        ColorStateList a2 = md1.a(context, i2, i4);
-        if (a2 == null) {
-            a2 = a7.a(context, i02.k);
-        }
-        setTrackInactiveTintList(a2);
-        ColorStateList a3 = md1.a(context, i2, i3);
-        if (a3 == null) {
-            a3 = a7.a(context, i02.h);
-        }
-        setTrackActiveTintList(a3);
-        this.B0.b0(md1.a(context, i2, j22.J9));
-        int i5 = j22.N9;
-        if (i2.hasValue(i5)) {
-            setThumbStrokeColor(md1.a(context, i2, i5));
-        }
-        setThumbStrokeWidth(i2.getDimension(j22.O9, 0.0f));
-        ColorStateList a4 = md1.a(context, i2, j22.E9);
-        if (a4 == null) {
-            a4 = a7.a(context, i02.i);
-        }
-        setHaloTintList(a4);
-        this.m0 = i2.getBoolean(j22.W9, true);
-        int i6 = j22.R9;
-        boolean hasValue2 = i2.hasValue(i6);
-        int i7 = hasValue2 ? i6 : j22.T9;
-        if (!hasValue2) {
-            i6 = j22.S9;
-        }
-        ColorStateList a5 = md1.a(context, i2, i7);
-        if (a5 == null) {
-            a5 = a7.a(context, i02.j);
-        }
-        setTickInactiveTintList(a5);
-        ColorStateList a6 = md1.a(context, i2, i6);
-        if (a6 == null) {
-            a6 = a7.a(context, i02.g);
-        }
-        setTickActiveTintList(a6);
-        setThumbTrackGapSize(i2.getDimensionPixelSize(j22.P9, 0));
-        setTrackStopIndicatorSize(i2.getDimensionPixelSize(j22.ca, 0));
-        setTrackInsideCornerSize(i2.getDimensionPixelSize(j22.ba, 0));
-        int dimensionPixelSize = i2.getDimensionPixelSize(j22.M9, 0) * 2;
-        int dimensionPixelSize2 = i2.getDimensionPixelSize(j22.Q9, dimensionPixelSize);
-        int dimensionPixelSize3 = i2.getDimensionPixelSize(j22.L9, dimensionPixelSize);
-        setThumbWidth(dimensionPixelSize2);
-        setThumbHeight(dimensionPixelSize3);
-        setHaloRadius(i2.getDimensionPixelSize(j22.F9, 0));
-        setThumbElevation(i2.getDimension(j22.K9, 0.0f));
-        setTrackHeight(i2.getDimensionPixelSize(j22.aa, 0));
-        setTickActiveRadius(i2.getDimensionPixelSize(j22.U9, this.W / 2));
-        setTickInactiveRadius(i2.getDimensionPixelSize(j22.V9, this.W / 2));
-        setLabelBehavior(i2.getInt(j22.G9, 0));
-        if (!i2.getBoolean(j22.A9, true)) {
-            setEnabled(false);
-        }
-        i2.recycle();
-    }
-
-    private void i(rq2 rq2Var) {
-        rq2Var.A0(az2.i(this));
-    }
-
-    private void i0(int i) {
-        d dVar = this.v;
-        if (dVar == null) {
-            this.v = new d(this, null);
-        } else {
-            removeCallbacks(dVar);
-        }
-        this.v.a(i);
-        postDelayed(this.v, 200L);
-    }
-
-    private Float j(int i) {
-        float l = this.r0 ? l(20) : k();
-        if (i == 21) {
-            if (!Q()) {
-                l = -l;
-            }
-            return Float.valueOf(l);
-        }
-        if (i == 22) {
-            if (Q()) {
-                l = -l;
-            }
-            return Float.valueOf(l);
-        }
-        if (i == 69) {
-            return Float.valueOf(-l);
-        }
-        if (i == 70 || i == 81) {
-            return Float.valueOf(l);
-        }
-        return null;
-    }
-
-    private void j0(rq2 rq2Var, float f2) {
-        rq2Var.C0(A(f2));
-        g0(rq2Var, f2);
-        az2.j(this).a(rq2Var);
-    }
-
-    private float k() {
-        float f2 = this.k0;
-        if (f2 == 0.0f) {
-            return 1.0f;
-        }
-        return f2;
-    }
-
-    private void k0(ArrayList arrayList) {
-        if (arrayList.isEmpty()) {
-            throw new IllegalArgumentException("At least one value must be set");
-        }
-        Collections.sort(arrayList);
-        if (this.h0.size() == arrayList.size() && this.h0.equals(arrayList)) {
-            return;
-        }
-        this.h0 = arrayList;
-        this.s0 = true;
-        this.j0 = 0;
-        s0();
-        o();
-        s();
-        postInvalidate();
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public float l(int i) {
-        float k = k();
-        return (this.g0 - this.f0) / k <= i ? k : Math.round(r1 / r4) * k;
-    }
-
-    private boolean l0() {
-        return this.N == 3;
-    }
-
-    private int m() {
-        return (this.M / 2) + ((this.N == 1 || l0()) ? ((rq2) this.x.get(0)).getIntrinsicHeight() : 0);
-    }
-
-    private boolean m0() {
-        return this.q0 || !(getBackground() instanceof RippleDrawable);
-    }
-
-    private ValueAnimator n(boolean z) {
-        int f2;
-        TimeInterpolator g;
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(C(z ? this.C : this.B, z ? 0.0f : 1.0f), z ? 1.0f : 0.0f);
-        if (z) {
-            f2 = qg1.f(getContext(), J0, 83);
-            g = qg1.g(getContext(), L0, p5.e);
-        } else {
-            f2 = qg1.f(getContext(), K0, v22.F0);
-            g = qg1.g(getContext(), M0, p5.c);
-        }
-        ofFloat.setDuration(f2);
-        ofFloat.setInterpolator(g);
-        ofFloat.addUpdateListener(new a());
-        return ofFloat;
-    }
-
-    private boolean n0(float f2) {
-        return p0(this.i0, f2);
-    }
-
-    private void o() {
-        if (this.x.size() > this.h0.size()) {
-            List<rq2> subList = this.x.subList(this.h0.size(), this.x.size());
-            for (rq2 rq2Var : subList) {
-                if (ix2.U(this)) {
-                    p(rq2Var);
-                }
-            }
-            subList.clear();
-        }
-        while (true) {
-            if (this.x.size() >= this.h0.size()) {
-                break;
-            }
-            rq2 u0 = rq2.u0(getContext(), null, 0, this.w);
-            this.x.add(u0);
-            if (ix2.U(this)) {
-                i(u0);
-            }
-        }
-        int i = this.x.size() != 1 ? 1 : 0;
-        Iterator it = this.x.iterator();
-        while (it.hasNext()) {
-            ((rq2) it.next()).m0(i);
-        }
-    }
-
-    private double o0(float f2) {
-        float f3 = this.k0;
-        if (f3 <= 0.0f) {
-            return f2;
-        }
-        return Math.round(f2 * r0) / ((int) ((this.g0 - this.f0) / f3));
-    }
-
-    private void p(rq2 rq2Var) {
-        iy2 j = az2.j(this);
-        if (j != null) {
-            j.b(rq2Var);
-            rq2Var.w0(az2.i(this));
-        }
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public boolean p0(int i, float f2) {
-        this.j0 = i;
-        if (Math.abs(f2 - ((Float) this.h0.get(i)).floatValue()) < 1.0E-4d) {
-            return false;
-        }
-        this.h0.set(i, Float.valueOf(D(i, f2)));
-        r(i);
-        return true;
-    }
-
-    private float q(float f2) {
-        if (f2 == 0.0f) {
+    private float B(float f) {
+        if (f == 0.0f) {
             return 0.0f;
         }
-        float f3 = (f2 - this.P) / this.p0;
-        float f4 = this.f0;
-        return (f3 * (f4 - this.g0)) + f4;
+        float f2 = (f - this.Q) / this.F0;
+        float f3 = this.v0;
+        return (f2 * (f3 - this.w0)) + f3;
     }
 
-    private boolean q0() {
-        return n0(G());
+    private float B0(float f) {
+        float f2 = this.v0;
+        float f3 = (f - f2) / (this.w0 - f2);
+        return (p0() || s0()) ? 1.0f - f3 : f3;
     }
 
-    private void r(int i) {
+    private void C(int i) {
         Iterator it = this.y.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
-            ((Float) this.h0.get(i)).floatValue();
+            he3.a(it.next());
+            ((Float) this.x0.get(i)).floatValue();
             throw null;
         }
         AccessibilityManager accessibilityManager = this.u;
         if (accessibilityManager == null || !accessibilityManager.isEnabled()) {
             return;
         }
-        i0(i);
+        I0(i);
     }
 
-    private void s() {
+    private Boolean C0(int i, KeyEvent keyEvent) {
+        if (i == 61) {
+            return keyEvent.hasNoModifiers() ? Boolean.valueOf(z0(1)) : keyEvent.isShiftPressed() ? Boolean.valueOf(z0(-1)) : Boolean.FALSE;
+        }
+        if (i != 66) {
+            if (i != 81) {
+                if (i == 69) {
+                    z0(-1);
+                    return Boolean.TRUE;
+                }
+                if (i != 70) {
+                    switch (i) {
+                        case 21:
+                            A0(-1);
+                            break;
+                        case 22:
+                            A0(1);
+                            break;
+                    }
+                    return Boolean.TRUE;
+                }
+            }
+            z0(1);
+            return Boolean.TRUE;
+        }
+        this.y0 = this.z0;
+        postInvalidate();
+        return Boolean.TRUE;
+    }
+
+    private void D() {
         Iterator it = this.y.iterator();
         while (it.hasNext()) {
-            g03.a(it.next());
-            Iterator it2 = this.h0.iterator();
+            he3.a(it.next());
+            Iterator it2 = this.x0.iterator();
             if (it2.hasNext()) {
                 ((Float) it2.next()).floatValue();
                 throw null;
@@ -1020,237 +473,215 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public void s0() {
-        if (m0() || getMeasuredWidth() <= 0) {
-            return;
-        }
-        Drawable background = getBackground();
-        if (background instanceof RippleDrawable) {
-            int b0 = (int) ((b0(((Float) this.h0.get(this.j0)).floatValue()) * this.p0) + this.P);
-            int m = m();
-            int i = this.S;
-            lf0.l(background, b0 - i, m - i, b0 + i, m + i);
+    private void D0() {
+        Iterator it = this.z.iterator();
+        if (it.hasNext()) {
+            he3.a(it.next());
+            throw null;
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:29:0x00a1  */
-    /* JADX WARN: Removed duplicated region for block: B:32:0x00b7 A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:47:0x00ce  */
+    /* JADX WARN: Removed duplicated region for block: B:50:0x00d6  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    private void t(android.graphics.Canvas r12, int r13, int r14) {
+    private void E(android.graphics.Canvas r17, int r18, int r19) {
         /*
-            Method dump skipped, instructions count: 211
+            Method dump skipped, instructions count: 253
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.slider.BaseSlider.t(android.graphics.Canvas, int, int):void");
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.slider.BaseSlider.E(android.graphics.Canvas, int, int):void");
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public void t0() {
-        int i = this.N;
-        if (i == 0 || i == 1) {
-            if (this.i0 == -1 || !isEnabled()) {
-                y();
-                return;
-            } else {
-                x();
-                return;
-            }
+    private void E0() {
+        Iterator it = this.z.iterator();
+        if (it.hasNext()) {
+            he3.a(it.next());
+            throw null;
         }
-        if (i == 2) {
-            y();
-            return;
-        }
-        if (i != 3) {
-            throw new IllegalArgumentException("Unexpected labelBehavior: " + this.N);
-        }
-        if (isEnabled() && R()) {
-            x();
+    }
+
+    private void F(float f, float f2, float f3, float f4, Canvas canvas, RectF rectF, d dVar) {
+        if (f2 - f > getTrackCornerSize() - this.U) {
+            rectF.set(f, f3, f2, f4);
         } else {
-            y();
+            rectF.setEmpty();
         }
+        a1(canvas, this.m, rectF, getTrackCornerSize(), dVar);
     }
 
-    private void u(Canvas canvas, int i, int i2) {
-        float[] B = B();
-        float f2 = i;
-        float f3 = this.P + (B[1] * f2);
-        if (f3 < r2 + i) {
-            if (I()) {
-                float f4 = i2;
-                int i3 = this.O;
-                this.z0.set(f3 + this.T, f4 - (i3 / 2.0f), this.P + i + (i3 / 2.0f), f4 + (i3 / 2.0f));
-                u0(canvas, this.m, this.z0, f.RIGHT);
-            } else {
-                this.m.setStyle(Paint.Style.STROKE);
-                this.m.setStrokeCap(Paint.Cap.ROUND);
-                float f5 = i2;
-                canvas.drawLine(f3, f5, this.P + i, f5, this.m);
-            }
+    private void G(Canvas canvas, int i, int i2) {
+        float[] R = R();
+        float f = i2;
+        int i3 = this.P;
+        float f2 = f - (i3 / 2.0f);
+        float f3 = f + (i3 / 2.0f);
+        float f4 = i;
+        F(this.Q - getTrackCornerSize(), (this.Q + (R[0] * f4)) - this.U, f2, f3, canvas, this.Q0, d.LEFT);
+        F(this.Q + (R[1] * f4) + this.U, r13 + i + getTrackCornerSize(), f2, f3, canvas, this.R0, d.RIGHT);
+    }
+
+    private void G0(d33 d33Var, float f) {
+        r(d33Var, f);
+        if (s0()) {
+            RectF rectF = new RectF(this.T0);
+            this.W0.mapRect(rectF);
+            rectF.round(this.T0);
         }
-        int i4 = this.P;
-        float f6 = (B[0] * f2) + i4;
-        if (f6 > i4) {
-            if (!I()) {
-                this.m.setStyle(Paint.Style.STROKE);
-                this.m.setStrokeCap(Paint.Cap.ROUND);
-                float f7 = i2;
-                canvas.drawLine(this.P, f7, f6, f7, this.m);
+        ue0.c(vc3.i(this), this, this.T0);
+        d33Var.setBounds(this.T0);
+    }
+
+    private void H(Canvas canvas, float f, float f2) {
+        ArrayList arrayList = this.x0;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            float m12 = m1(((Float) obj).floatValue());
+            float f3 = this.U + (this.R / 2.0f);
+            if (f >= m12 - f3 && f <= m12 + f3) {
                 return;
             }
-            RectF rectF = this.z0;
-            float f8 = this.P;
-            int i5 = this.O;
-            float f9 = i2;
-            rectF.set(f8 - (i5 / 2.0f), f9 - (i5 / 2.0f), f6 - this.T, f9 + (i5 / 2.0f));
-            u0(canvas, this.m, this.z0, f.LEFT);
+        }
+        if (s0()) {
+            canvas.drawPoint(f2, f, this.s);
+        } else {
+            canvas.drawPoint(f, f2, this.s);
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:11:0x0053  */
-    /* JADX WARN: Removed duplicated region for block: B:8:0x0042  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    private void u0(android.graphics.Canvas r9, android.graphics.Paint r10, android.graphics.RectF r11, com.google.android.material.slider.BaseSlider.f r12) {
-        /*
-            r8 = this;
-            int r0 = r8.O
-            float r1 = (float) r0
-            r2 = 1073741824(0x40000000, float:2.0)
-            float r1 = r1 / r2
-            float r0 = (float) r0
-            float r0 = r0 / r2
-            int[] r3 = com.google.android.material.slider.BaseSlider.c.a
-            int r4 = r12.ordinal()
-            r4 = r3[r4]
-            r5 = 3
-            r6 = 2
-            r7 = 1
-            if (r4 == r7) goto L22
-            if (r4 == r6) goto L1e
-            if (r4 == r5) goto L1a
-            goto L26
-        L1a:
-            int r1 = r8.a0
-            float r1 = (float) r1
-            goto L26
-        L1e:
-            int r0 = r8.a0
-        L20:
-            float r0 = (float) r0
-            goto L26
-        L22:
-            int r0 = r8.a0
-            float r1 = (float) r0
-            goto L20
-        L26:
-            android.graphics.Paint$Style r4 = android.graphics.Paint.Style.FILL
-            r10.setStyle(r4)
-            android.graphics.Paint$Cap r4 = android.graphics.Paint.Cap.BUTT
-            r10.setStrokeCap(r4)
-            r10.setAntiAlias(r7)
-            android.graphics.Path r4 = r8.y0
-            r4.reset()
-            float r4 = r11.width()
-            float r7 = r1 + r0
-            int r4 = (r4 > r7 ? 1 : (r4 == r7 ? 0 : -1))
-            if (r4 < 0) goto L53
-            android.graphics.Path r12 = r8.y0
-            float[] r0 = r8.F(r1, r0)
-            android.graphics.Path$Direction r1 = android.graphics.Path.Direction.CW
-            r12.addRoundRect(r11, r0, r1)
-            android.graphics.Path r11 = r8.y0
-            r9.drawPath(r11, r10)
-            return
-        L53:
-            float r4 = java.lang.Math.min(r1, r0)
-            float r0 = java.lang.Math.max(r1, r0)
-            r9.save()
-            android.graphics.Path r1 = r8.y0
-            android.graphics.Path$Direction r7 = android.graphics.Path.Direction.CW
-            r1.addRoundRect(r11, r4, r4, r7)
-            android.graphics.Path r1 = r8.y0
-            r9.clipPath(r1)
-            int r12 = r12.ordinal()
-            r12 = r3[r12]
-            if (r12 == r6) goto L98
-            if (r12 == r5) goto L88
-            android.graphics.RectF r12 = r8.A0
-            float r1 = r11.centerX()
-            float r1 = r1 - r0
-            float r2 = r11.top
-            float r3 = r11.centerX()
-            float r3 = r3 + r0
-            float r11 = r11.bottom
-            r12.set(r1, r2, r3, r11)
-            goto La6
-        L88:
-            android.graphics.RectF r12 = r8.A0
-            float r1 = r11.right
-            float r2 = r2 * r0
-            float r2 = r1 - r2
-            float r3 = r11.top
-            float r11 = r11.bottom
-            r12.set(r2, r3, r1, r11)
-            goto La6
-        L98:
-            android.graphics.RectF r12 = r8.A0
-            float r1 = r11.left
-            float r3 = r11.top
-            float r2 = r2 * r0
-            float r2 = r2 + r1
-            float r11 = r11.bottom
-            r12.set(r1, r3, r2, r11)
-        La6:
-            android.graphics.RectF r11 = r8.A0
-            r9.drawRoundRect(r11, r0, r0, r10)
-            r9.restore()
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.slider.BaseSlider.u0(android.graphics.Canvas, android.graphics.Paint, android.graphics.RectF, com.google.android.material.slider.BaseSlider$f):void");
+    private void H0(Context context, AttributeSet attributeSet, int i) {
+        TypedArray i2 = z03.i(context, attributeSet, tb2.P9, i, i1, new int[0]);
+        setOrientation(i2.getInt(tb2.R9, 0));
+        this.w = i2.getResourceId(tb2.Z9, lb2.W);
+        this.v0 = i2.getFloat(tb2.T9, 0.0f);
+        this.w0 = i2.getFloat(tb2.U9, 1.0f);
+        setValues(Float.valueOf(this.v0));
+        setCentered(i2.getBoolean(tb2.V9, false));
+        this.A0 = i2.getFloat(tb2.S9, 0.0f);
+        this.K = (int) Math.ceil(i2.getDimension(tb2.aa, ai1.e(context)));
+        int i3 = tb2.qa;
+        boolean hasValue = i2.hasValue(i3);
+        int i4 = hasValue ? i3 : tb2.sa;
+        if (!hasValue) {
+            i3 = tb2.ra;
+        }
+        ColorStateList a2 = xi1.a(context, i2, i4);
+        if (a2 == null) {
+            a2 = a7.a(context, s92.j);
+        }
+        setTrackInactiveTintList(a2);
+        ColorStateList a3 = xi1.a(context, i2, i3);
+        if (a3 == null) {
+            a3 = a7.a(context, s92.g);
+        }
+        setTrackActiveTintList(a3);
+        this.X0.i0(xi1.a(context, i2, tb2.ba));
+        int i5 = tb2.fa;
+        if (i2.hasValue(i5)) {
+            setThumbStrokeColor(xi1.a(context, i2, i5));
+        }
+        setThumbStrokeWidth(i2.getDimension(tb2.ga, 0.0f));
+        ColorStateList a4 = xi1.a(context, i2, tb2.W9);
+        if (a4 == null) {
+            a4 = a7.a(context, s92.h);
+        }
+        setHaloTintList(a4);
+        int i6 = tb2.oa;
+        this.C0 = i2.hasValue(i6) ? i2.getInt(i6, -1) : x(i2.getBoolean(tb2.pa, true));
+        int i7 = tb2.ja;
+        boolean hasValue2 = i2.hasValue(i7);
+        int i8 = hasValue2 ? i7 : tb2.la;
+        if (!hasValue2) {
+            i7 = tb2.ka;
+        }
+        ColorStateList a5 = xi1.a(context, i2, i8);
+        if (a5 == null) {
+            a5 = a7.a(context, s92.i);
+        }
+        setTickInactiveTintList(a5);
+        ColorStateList a6 = xi1.a(context, i2, i7);
+        if (a6 == null) {
+            a6 = a7.a(context, s92.f);
+        }
+        setTickActiveTintList(a6);
+        setThumbTrackGapSize(i2.getDimensionPixelSize(tb2.ha, 0));
+        setTrackStopIndicatorSize(i2.getDimensionPixelSize(tb2.Da, 0));
+        setTrackCornerSize(i2.getDimensionPixelSize(tb2.ta, -1));
+        setTrackInsideCornerSize(i2.getDimensionPixelSize(tb2.Ca, 0));
+        setTrackIconActiveStart(xi1.e(context, i2, tb2.xa));
+        setTrackIconActiveEnd(xi1.e(context, i2, tb2.wa));
+        setTrackIconActiveColor(xi1.a(context, i2, tb2.va));
+        setTrackIconInactiveStart(xi1.e(context, i2, tb2.Aa));
+        setTrackIconInactiveEnd(xi1.e(context, i2, tb2.za));
+        setTrackIconInactiveColor(xi1.a(context, i2, tb2.ya));
+        setTrackIconSize(i2.getDimensionPixelSize(tb2.Ba, 0));
+        int dimensionPixelSize = i2.getDimensionPixelSize(tb2.ea, 0) * 2;
+        int dimensionPixelSize2 = i2.getDimensionPixelSize(tb2.ia, dimensionPixelSize);
+        int dimensionPixelSize3 = i2.getDimensionPixelSize(tb2.da, dimensionPixelSize);
+        setThumbWidth(dimensionPixelSize2);
+        setThumbHeight(dimensionPixelSize3);
+        setHaloRadius(i2.getDimensionPixelSize(tb2.X9, 0));
+        setThumbElevation(i2.getDimension(tb2.ca, 0.0f));
+        setTrackHeight(i2.getDimensionPixelSize(tb2.ua, 0));
+        setTickActiveRadius(i2.getDimensionPixelSize(tb2.ma, this.a0 / 2));
+        setTickInactiveRadius(i2.getDimensionPixelSize(tb2.na, this.a0 / 2));
+        setLabelBehavior(i2.getInt(tb2.Y9, 0));
+        if (!i2.getBoolean(tb2.Q9, true)) {
+            setEnabled(false);
+        }
+        i2.recycle();
     }
 
-    private void v(Canvas canvas, int i, int i2, float f2, Drawable drawable) {
+    private void I(Canvas canvas, int i, int i2, float f, Drawable drawable) {
         canvas.save();
-        canvas.translate((this.P + ((int) (b0(f2) * i))) - (drawable.getBounds().width() / 2.0f), i2 - (drawable.getBounds().height() / 2.0f));
+        if (s0()) {
+            canvas.concat(this.W0);
+        }
+        canvas.translate((this.Q + ((int) (B0(f) * i))) - (drawable.getBounds().width() / 2.0f), i2 - (drawable.getBounds().height() / 2.0f));
         drawable.draw(canvas);
         canvas.restore();
     }
 
-    private void v0(int i) {
-        this.p0 = Math.max(i - (this.P * 2), 0);
-        T();
+    private void I0(int i) {
+        b bVar = this.v;
+        if (bVar == null) {
+            this.v = new b(this, null);
+        } else {
+            removeCallbacks(bVar);
+        }
+        this.v.a(i);
+        postDelayed(this.v, 200L);
     }
 
-    private void w(Canvas canvas, int i, int i2) {
+    private void J(Canvas canvas, int i, int i2) {
         Canvas canvas2;
         int i3;
         int i4;
         int i5 = 0;
-        while (i5 < this.h0.size()) {
-            float floatValue = ((Float) this.h0.get(i5)).floatValue();
-            Drawable drawable = this.C0;
+        while (i5 < this.x0.size()) {
+            float floatValue = ((Float) this.x0.get(i5)).floatValue();
+            Drawable drawable = this.Y0;
             if (drawable != null) {
                 canvas2 = canvas;
                 i3 = i;
                 i4 = i2;
-                v(canvas2, i3, i4, floatValue, drawable);
+                I(canvas2, i3, i4, floatValue, drawable);
             } else {
                 canvas2 = canvas;
                 i3 = i;
                 i4 = i2;
-                if (i5 < this.D0.size()) {
-                    v(canvas2, i3, i4, floatValue, (Drawable) this.D0.get(i5));
+                if (i5 < this.Z0.size()) {
+                    I(canvas2, i3, i4, floatValue, (Drawable) this.Z0.get(i5));
                 } else {
                     if (!isEnabled()) {
-                        canvas2.drawCircle(this.P + (b0(floatValue) * i3), i4, getThumbRadius(), this.o);
+                        canvas2.drawCircle(this.Q + (B0(floatValue) * i3), i4, getThumbRadius(), this.o);
                     }
-                    v(canvas2, i3, i4, floatValue, this.B0);
+                    I(canvas2, i3, i4, floatValue, this.X0);
                 }
             }
             i5++;
@@ -1260,105 +691,1091 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         }
     }
 
-    private void w0() {
-        boolean Y = Y();
-        boolean X = X();
-        if (Y) {
-            requestLayout();
-        } else if (X) {
-            postInvalidate();
+    private void K(int i, int i2, Canvas canvas, Paint paint) {
+        while (i < i2) {
+            float f = s0() ? this.B0[i + 1] : this.B0[i];
+            if (!m0(f) && (!g0() || !l0(f))) {
+                float[] fArr = this.B0;
+                canvas.drawPoint(fArr[i], fArr[i + 1], paint);
+            }
+            i += 2;
         }
     }
 
-    private void x() {
+    private void K0(d33 d33Var, float f) {
+        d33Var.P0(Q(f));
+        G0(d33Var, f);
+        ViewOverlay V = V();
+        if (V == null) {
+            return;
+        }
+        V.add(d33Var);
+    }
+
+    private void L(Canvas canvas, RectF rectF, Drawable drawable) {
+        if (s0()) {
+            this.W0.mapRect(rectF);
+        }
+        rectF.round(this.V0);
+        drawable.setBounds(this.V0);
+        drawable.draw(canvas);
+    }
+
+    private void L0(ArrayList arrayList) {
+        if (arrayList.isEmpty()) {
+            throw new IllegalArgumentException("At least one value must be set");
+        }
+        Collections.sort(arrayList);
+        if (this.x0.size() == arrayList.size() && this.x0.equals(arrayList)) {
+            return;
+        }
+        this.x0 = arrayList;
+        this.I0 = true;
+        this.z0 = 0;
+        T0();
+        z();
+        D();
+        postInvalidate();
+    }
+
+    private void M(Canvas canvas, RectF rectF, RectF rectF2) {
+        if (d0()) {
+            if (this.x0.size() > 1) {
+                Log.w(h1, "Track icons can only be used when only 1 thumb is present.");
+            }
+            o(canvas, rectF, this.e0, true);
+            o(canvas, rectF2, this.j0, true);
+            o(canvas, rectF, this.g0, false);
+            o(canvas, rectF2, this.l0, false);
+        }
+    }
+
+    private boolean M0() {
+        return this.O == 3;
+    }
+
+    private void N() {
         if (!this.A) {
             this.A = true;
-            ValueAnimator n = n(true);
-            this.B = n;
+            ValueAnimator y = y(true);
+            this.B = y;
             this.C = null;
-            n.start();
+            y.start();
         }
         Iterator it = this.x.iterator();
-        for (int i = 0; i < this.h0.size() && it.hasNext(); i++) {
-            if (i != this.j0) {
-                j0((rq2) it.next(), ((Float) this.h0.get(i)).floatValue());
+        for (int i = 0; i < this.x0.size() && it.hasNext(); i++) {
+            if (i != this.z0) {
+                K0((d33) it.next(), ((Float) this.x0.get(i)).floatValue());
             }
         }
         if (!it.hasNext()) {
-            throw new IllegalStateException(String.format("Not enough labels(%d) to display all the values(%d)", Integer.valueOf(this.x.size()), Integer.valueOf(this.h0.size())));
+            throw new IllegalStateException(String.format("Not enough labels(%d) to display all the values(%d)", Integer.valueOf(this.x.size()), Integer.valueOf(this.x0.size())));
         }
-        j0((rq2) it.next(), ((Float) this.h0.get(this.j0)).floatValue());
+        K0((d33) it.next(), ((Float) this.x0.get(this.z0)).floatValue());
     }
 
-    private void x0() {
-        if (this.s0) {
-            A0();
-            B0();
-            z0();
-            C0();
-            y0();
-            F0();
-            this.s0 = false;
-        }
+    private boolean N0() {
+        return this.G0 || !(getBackground() instanceof RippleDrawable);
     }
 
-    private void y() {
+    private void O() {
         if (this.A) {
             this.A = false;
-            ValueAnimator n = n(false);
-            this.C = n;
+            ValueAnimator y = y(false);
+            this.C = y;
             this.B = null;
-            n.addListener(new b());
+            y.addListener(new a());
             this.C.start();
         }
     }
 
-    private void y0() {
-        float minSeparation = getMinSeparation();
-        if (minSeparation < 0.0f) {
-            throw new IllegalStateException(String.format("minSeparation(%s) must be greater or equal to 0", Float.valueOf(minSeparation)));
-        }
-        float f2 = this.k0;
-        if (f2 <= 0.0f || minSeparation <= 0.0f) {
-            return;
-        }
-        if (this.F0 != 1) {
-            throw new IllegalStateException(String.format("minSeparation(%s) cannot be set as a dimension when using stepSize(%s)", Float.valueOf(minSeparation), Float.valueOf(this.k0)));
-        }
-        if (minSeparation < f2 || !O(minSeparation)) {
-            throw new IllegalStateException(String.format("minSeparation(%s) must be greater or equal and a multiple of stepSize(%s) when using stepSize(%s)", Float.valueOf(minSeparation), Float.valueOf(this.k0), Float.valueOf(this.k0)));
-        }
+    private boolean O0(float f) {
+        return Q0(this.y0, f);
     }
 
-    private void z(int i) {
+    private void P(int i) {
         if (i == 1) {
-            Z(Integer.MAX_VALUE);
+            z0(Integer.MAX_VALUE);
             return;
         }
         if (i == 2) {
-            Z(Integer.MIN_VALUE);
+            z0(Integer.MIN_VALUE);
         } else if (i == 17) {
-            a0(Integer.MAX_VALUE);
+            A0(Integer.MAX_VALUE);
         } else {
             if (i != 66) {
                 return;
             }
-            a0(Integer.MIN_VALUE);
+            A0(Integer.MIN_VALUE);
         }
     }
 
-    private void z0() {
-        if (this.k0 > 0.0f && !D0(this.g0)) {
-            throw new IllegalStateException(String.format("The stepSize(%s) must be 0, or a factor of the valueFrom(%s)-valueTo(%s) range", Float.valueOf(this.k0), Float.valueOf(this.f0), Float.valueOf(this.g0)));
+    private double P0(float f) {
+        float f2 = this.A0;
+        if (f2 <= 0.0f) {
+            return f;
+        }
+        return Math.round(f * r0) / ((int) ((this.w0 - this.v0) / f2));
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public String Q(float f) {
+        if (c0()) {
+            throw null;
+        }
+        return String.format(((float) ((int) f)) == f ? "%.0f" : "%.2f", Float.valueOf(f));
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public boolean Q0(int i, float f) {
+        this.z0 = i;
+        if (Math.abs(f - ((Float) this.x0.get(i)).floatValue()) < 1.0E-4d) {
+            return false;
+        }
+        this.x0.set(i, Float.valueOf(T(i, f)));
+        C(i);
+        return true;
+    }
+
+    private float[] R() {
+        float floatValue = ((Float) this.x0.get(0)).floatValue();
+        ArrayList arrayList = this.x0;
+        float floatValue2 = ((Float) arrayList.get(arrayList.size() - 1)).floatValue();
+        if (this.x0.size() == 1) {
+            floatValue = this.v0;
+        }
+        float B0 = B0(floatValue);
+        float B02 = B0(floatValue2);
+        if (g0()) {
+            float min = Math.min(0.5f, B02);
+            B02 = Math.max(0.5f, B02);
+            B0 = min;
+        }
+        return (g0() || !(p0() || s0())) ? new float[]{B0, B02} : new float[]{B02, B0};
+    }
+
+    private boolean R0() {
+        return O0(Z());
+    }
+
+    private static float S(ValueAnimator valueAnimator, float f) {
+        if (valueAnimator == null || !valueAnimator.isRunning()) {
+            return f;
+        }
+        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+        valueAnimator.cancel();
+        return floatValue;
+    }
+
+    private float T(int i, float f) {
+        float minSeparation = getMinSeparation();
+        if (this.b1 == 0) {
+            minSeparation = B(minSeparation);
+        }
+        if (p0() || s0()) {
+            minSeparation = -minSeparation;
+        }
+        int i2 = i + 1;
+        int i3 = i - 1;
+        return gj1.a(f, i3 < 0 ? this.v0 : ((Float) this.x0.get(i3)).floatValue() + minSeparation, i2 >= this.x0.size() ? this.w0 : ((Float) this.x0.get(i2)).floatValue() - minSeparation);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void T0() {
+        if (N0() || getMeasuredWidth() <= 0) {
+            return;
+        }
+        Drawable background = getBackground();
+        if (background instanceof RippleDrawable) {
+            float B0 = (B0(((Float) this.x0.get(this.z0)).floatValue()) * this.F0) + this.Q;
+            int v = v();
+            int i = this.T;
+            float[] fArr = {B0 - i, v - i, B0 + i, v + i};
+            if (s0()) {
+                this.W0.mapPoints(fArr);
+            }
+            background.setHotspotBounds((int) fArr[0], (int) fArr[1], (int) fArr[2], (int) fArr[3]);
         }
     }
 
-    public boolean J() {
+    private int U(ColorStateList colorStateList) {
+        return colorStateList.getColorForState(getDrawableState(), colorStateList.getDefaultColor());
+    }
+
+    private void U0() {
+        float f;
+        boolean s0 = s0();
+        boolean p0 = p0();
+        float f2 = 0.5f;
+        if (s0 && p0) {
+            f = 0.5f;
+            f2 = -0.2f;
+        } else {
+            f = 1.2f;
+            if (s0) {
+                f2 = 1.2f;
+                f = 0.5f;
+            }
+        }
+        Iterator it = this.x.iterator();
+        while (it.hasNext()) {
+            ((d33) it.next()).M0(f2, f);
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public ViewOverlay V() {
+        ViewGroup i = vc3.i(this);
+        if (i == null) {
+            return null;
+        }
+        return i.getOverlay();
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public void V0() {
+        U0();
+        int i = this.O;
+        if (i == 0 || i == 1) {
+            if (this.y0 == -1 || !isEnabled()) {
+                O();
+                return;
+            } else {
+                N();
+                return;
+            }
+        }
+        if (i == 2) {
+            O();
+            return;
+        }
+        if (i != 3) {
+            throw new IllegalArgumentException("Unexpected labelBehavior: " + this.O);
+        }
+        if (isEnabled() && q0()) {
+            N();
+        } else {
+            O();
+        }
+    }
+
+    private float[] W(float f, float f2) {
+        return s0() ? new float[]{f, f, f, f, f2, f2, f2, f2} : new float[]{f, f, f2, f2, f2, f2, f, f};
+    }
+
+    private void W0() {
+        float v = v();
+        this.W0.reset();
+        this.W0.setRotate(90.0f, v, v);
+    }
+
+    private int X() {
+        return (int) (((this.w0 - this.v0) / this.A0) + 1.0f);
+    }
+
+    private void X0() {
+        if (b0()) {
+            int i = this.R;
+            this.V = i;
+            this.W = this.U;
+            int round = Math.round(i * 0.5f);
+            int i2 = this.R - round;
+            setThumbWidth(round);
+            setThumbTrackGapSize(this.U - (i2 / 2));
+        }
+    }
+
+    private int Y() {
+        return (this.F0 / this.J) + 1;
+    }
+
+    private void Y0() {
+        h1();
+        int i = 0;
+        if (this.A0 <= 0.0f) {
+            Z0(0);
+            return;
+        }
+        int i2 = this.C0;
+        if (i2 == 0) {
+            i = Math.min(X(), Y());
+        } else if (i2 == 1) {
+            int X = X();
+            if (X <= Y()) {
+                i = X;
+            }
+        } else if (i2 != 2) {
+            throw new IllegalStateException("Unexpected tickVisibilityMode: " + this.C0);
+        }
+        Z0(i);
+    }
+
+    private float Z() {
+        double P0 = P0(this.a1);
+        if (p0() || s0()) {
+            P0 = 1.0d - P0;
+        }
+        float f = this.w0;
+        return (float) ((P0 * (f - r3)) + this.v0);
+    }
+
+    private void Z0(int i) {
+        if (i == 0) {
+            this.B0 = null;
+            return;
+        }
+        float[] fArr = this.B0;
+        if (fArr == null || fArr.length != i * 2) {
+            this.B0 = new float[i * 2];
+        }
+        float f = this.F0 / (i - 1);
+        float v = v();
+        for (int i2 = 0; i2 < i * 2; i2 += 2) {
+            float[] fArr2 = this.B0;
+            fArr2[i2] = this.Q + ((i2 / 2.0f) * f);
+            fArr2[i2 + 1] = v;
+        }
+        if (s0()) {
+            this.W0.mapPoints(this.B0);
+        }
+    }
+
+    public static /* synthetic */ void a(BaseSlider baseSlider) {
+        baseSlider.setActiveThumbIndex(-1);
+        baseSlider.invalidate();
+    }
+
+    private float a0() {
+        float f = this.a1;
+        if (p0() || s0()) {
+            f = 1.0f - f;
+        }
+        float f2 = this.w0;
+        float f3 = this.v0;
+        return (f * (f2 - f3)) + f3;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:14:0x0039  */
+    /* JADX WARN: Removed duplicated region for block: B:17:0x0047  */
+    /* JADX WARN: Removed duplicated region for block: B:20:0x005b  */
+    /* JADX WARN: Removed duplicated region for block: B:22:0x006c  */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    private void a1(android.graphics.Canvas r7, android.graphics.Paint r8, android.graphics.RectF r9, float r10, com.google.android.material.slider.BaseSlider.d r11) {
+        /*
+            r6 = this;
+            boolean r0 = r9.isEmpty()
+            if (r0 == 0) goto L7
+            return
+        L7:
+            float r0 = r6.s(r10)
+            float r10 = r6.p(r10)
+            int r1 = r11.ordinal()
+            r2 = 2
+            r3 = 1
+            if (r1 == r3) goto L26
+            if (r1 == r2) goto L22
+            r4 = 3
+            if (r1 == r4) goto L1d
+            goto L29
+        L1d:
+            int r10 = r6.c0
+            float r0 = (float) r10
+        L20:
+            float r10 = (float) r10
+            goto L29
+        L22:
+            int r0 = r6.c0
+            float r0 = (float) r0
+            goto L29
+        L26:
+            int r10 = r6.c0
+            goto L20
+        L29:
+            android.graphics.Paint$Style r1 = android.graphics.Paint.Style.FILL
+            r8.setStyle(r1)
+            android.graphics.Paint$Cap r1 = android.graphics.Paint.Cap.BUTT
+            r8.setStrokeCap(r1)
+            boolean r1 = r6.b0()
+            if (r1 == 0) goto L3c
+            r8.setAntiAlias(r3)
+        L3c:
+            android.graphics.RectF r1 = new android.graphics.RectF
+            r1.<init>(r9)
+            boolean r4 = r6.s0()
+            if (r4 == 0) goto L4c
+            android.graphics.Matrix r4 = r6.W0
+            r4.mapRect(r1)
+        L4c:
+            android.graphics.Path r4 = r6.O0
+            r4.reset()
+            float r4 = r9.width()
+            float r5 = r0 + r10
+            int r4 = (r4 > r5 ? 1 : (r4 == r5 ? 0 : -1))
+            if (r4 < 0) goto L6c
+            android.graphics.Path r9 = r6.O0
+            float[] r10 = r6.W(r0, r10)
+            android.graphics.Path$Direction r11 = android.graphics.Path.Direction.CW
+            r9.addRoundRect(r1, r10, r11)
+            android.graphics.Path r9 = r6.O0
+            r7.drawPath(r9, r8)
+            return
+        L6c:
+            float r4 = java.lang.Math.min(r0, r10)
+            float r10 = java.lang.Math.max(r0, r10)
+            r7.save()
+            android.graphics.Path r0 = r6.O0
+            android.graphics.Path$Direction r5 = android.graphics.Path.Direction.CW
+            r0.addRoundRect(r1, r4, r4, r5)
+            android.graphics.Path r0 = r6.O0
+            r7.clipPath(r0)
+            int r11 = r11.ordinal()
+            r0 = 1073741824(0x40000000, float:2.0)
+            if (r11 == r3) goto Lb0
+            if (r11 == r2) goto La1
+            android.graphics.RectF r11 = r6.S0
+            float r0 = r9.centerX()
+            float r0 = r0 - r10
+            float r1 = r9.top
+            float r2 = r9.centerX()
+            float r2 = r2 + r10
+            float r9 = r9.bottom
+            r11.set(r0, r1, r2, r9)
+            goto Lbd
+        La1:
+            android.graphics.RectF r11 = r6.S0
+            float r1 = r9.right
+            float r0 = r0 * r10
+            float r0 = r1 - r0
+            float r2 = r9.top
+            float r9 = r9.bottom
+            r11.set(r0, r2, r1, r9)
+            goto Lbd
+        Lb0:
+            android.graphics.RectF r11 = r6.S0
+            float r1 = r9.left
+            float r2 = r9.top
+            float r0 = r0 * r10
+            float r0 = r0 + r1
+            float r9 = r9.bottom
+            r11.set(r1, r2, r0, r9)
+        Lbd:
+            boolean r9 = r6.s0()
+            if (r9 == 0) goto Lca
+            android.graphics.Matrix r9 = r6.W0
+            android.graphics.RectF r11 = r6.S0
+            r9.mapRect(r11)
+        Lca:
+            android.graphics.RectF r9 = r6.S0
+            r7.drawRoundRect(r9, r10, r10, r8)
+            r7.restore()
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.slider.BaseSlider.a1(android.graphics.Canvas, android.graphics.Paint, android.graphics.RectF, float, com.google.android.material.slider.BaseSlider$d):void");
+    }
+
+    public static /* synthetic */ void b(BaseSlider baseSlider, ValueAnimator valueAnimator) {
+        baseSlider.getClass();
+        float floatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
+        Iterator it = baseSlider.x.iterator();
+        while (it.hasNext()) {
+            ((d33) it.next()).O0(floatValue);
+        }
+        baseSlider.postInvalidateOnAnimation();
+    }
+
+    private boolean b0() {
+        return this.U > 0;
+    }
+
+    private void b1() {
+        Drawable drawable = this.g0;
+        if (drawable != null) {
+            if (!this.h0 && this.i0 != null) {
+                this.g0 = rh0.r(drawable).mutate();
+                this.h0 = true;
+            }
+            if (this.h0) {
+                this.g0.setTintList(this.i0);
+            }
+        }
+    }
+
+    private void c1() {
+        Drawable drawable = this.e0;
+        if (drawable != null) {
+            if (!this.f0 && this.i0 != null) {
+                this.e0 = rh0.r(drawable).mutate();
+                this.f0 = true;
+            }
+            if (this.f0) {
+                this.e0.setTintList(this.i0);
+            }
+        }
+    }
+
+    private boolean d0() {
+        return (this.e0 == null && this.g0 == null && this.j0 == null && this.l0 == null) ? false : true;
+    }
+
+    private void d1() {
+        Drawable drawable = this.l0;
+        if (drawable != null) {
+            if (!this.m0 && this.n0 != null) {
+                this.l0 = rh0.r(drawable).mutate();
+                this.m0 = true;
+            }
+            if (this.m0) {
+                this.l0.setTintList(this.n0);
+            }
+        }
+    }
+
+    private Drawable e0(Drawable drawable) {
+        Drawable newDrawable = drawable.mutate().getConstantState().newDrawable();
+        m(newDrawable);
+        return newDrawable;
+    }
+
+    private void e1() {
+        Drawable drawable = this.j0;
+        if (drawable != null) {
+            if (!this.k0 && this.n0 != null) {
+                this.j0 = rh0.r(drawable).mutate();
+                this.k0 = true;
+            }
+            if (this.k0) {
+                this.j0.setTintList(this.n0);
+            }
+        }
+    }
+
+    private void f0() {
+        this.m.setStrokeWidth(this.P);
+        this.n.setStrokeWidth(this.P);
+    }
+
+    private void f1(int i) {
+        this.F0 = Math.max(i - (this.Q * 2), 0);
+        Y0();
+    }
+
+    private void g1(boolean z) {
+        boolean y0 = y0();
+        boolean x0 = x0();
+        if (s0()) {
+            W0();
+        }
+        if (y0 || z) {
+            requestLayout();
+        } else if (x0) {
+            postInvalidate();
+        }
+    }
+
+    private boolean h0() {
+        for (ViewParent parent = getParent(); parent instanceof ViewGroup; parent = parent.getParent()) {
+            ViewGroup viewGroup = (ViewGroup) parent;
+            if ((viewGroup.canScrollHorizontally(1) || viewGroup.canScrollHorizontally(-1)) && viewGroup.shouldDelayChildPressedState()) {
+                return true;
+            }
+        }
         return false;
     }
 
-    final boolean Q() {
-        return ix2.C(this) == 1;
+    private void h1() {
+        if (this.I0) {
+            k1();
+            j1();
+            i1();
+            n1();
+            this.I0 = false;
+        }
+    }
+
+    private boolean i0() {
+        for (ViewParent parent = getParent(); parent instanceof ViewGroup; parent = parent.getParent()) {
+            ViewGroup viewGroup = (ViewGroup) parent;
+            if ((viewGroup.canScrollVertically(1) || viewGroup.canScrollVertically(-1)) && viewGroup.shouldDelayChildPressedState()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private void i1() {
+        float minSeparation = getMinSeparation();
+        if (minSeparation < 0.0f) {
+            throw new IllegalStateException(String.format("minSeparation(%s) must be greater or equal to 0", Float.valueOf(minSeparation)));
+        }
+        float f = this.A0;
+        if (f <= 0.0f || minSeparation <= 0.0f) {
+            return;
+        }
+        if (this.b1 != 1) {
+            throw new IllegalStateException(String.format("minSeparation(%s) cannot be set as a dimension when using stepSize(%s)", Float.valueOf(minSeparation), Float.valueOf(this.A0)));
+        }
+        if (minSeparation < f || !k0(minSeparation)) {
+            throw new IllegalStateException(String.format("minSeparation(%s) must be greater or equal and a multiple of stepSize(%s) when using stepSize(%s)", Float.valueOf(minSeparation), Float.valueOf(this.A0), Float.valueOf(this.A0)));
+        }
+    }
+
+    private static boolean j0(MotionEvent motionEvent) {
+        return motionEvent.getToolType(0) == 3;
+    }
+
+    private void j1() {
+        if (this.A0 > 0.0f && !l1(this.w0)) {
+            throw new IllegalStateException(String.format("The stepSize(%s) must be 0, or a factor of the valueFrom(%s)-valueTo(%s) range", Float.valueOf(this.A0), Float.valueOf(this.v0), Float.valueOf(this.w0)));
+        }
+    }
+
+    private boolean k0(double d2) {
+        double doubleValue = new BigDecimal(Double.toString(d2)).divide(new BigDecimal(Float.toString(this.A0)), MathContext.DECIMAL64).doubleValue();
+        return Math.abs(((double) Math.round(doubleValue)) - doubleValue) < 1.0E-4d;
+    }
+
+    private void k1() {
+        if (this.v0 >= this.w0) {
+            throw new IllegalStateException(String.format("valueFrom(%s) must be smaller than valueTo(%s)", Float.valueOf(this.v0), Float.valueOf(this.w0)));
+        }
+        ArrayList arrayList = this.x0;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            Float f = (Float) obj;
+            if (f.floatValue() < this.v0 || f.floatValue() > this.w0) {
+                throw new IllegalStateException(String.format("Slider value(%s) must be greater or equal to valueFrom(%s), and lower or equal to valueTo(%s)", f, Float.valueOf(this.v0), Float.valueOf(this.w0)));
+            }
+            if (this.A0 > 0.0f && !l1(f.floatValue())) {
+                throw new IllegalStateException(String.format("Value(%s) must be equal to valueFrom(%s) plus a multiple of stepSize(%s) when using stepSize(%s)", f, Float.valueOf(this.v0), Float.valueOf(this.A0), Float.valueOf(this.A0)));
+            }
+        }
+    }
+
+    private boolean l0(float f) {
+        float f2 = this.U + (this.R / 2.0f);
+        float f3 = (this.F0 + (this.Q * 2)) / 2.0f;
+        return f >= f3 - f2 && f <= f3 + f2;
+    }
+
+    private boolean l1(float f) {
+        return k0(new BigDecimal(Float.toString(f)).subtract(new BigDecimal(Float.toString(this.v0)), MathContext.DECIMAL64).doubleValue());
+    }
+
+    private void m(Drawable drawable) {
+        int intrinsicWidth = drawable.getIntrinsicWidth();
+        int intrinsicHeight = drawable.getIntrinsicHeight();
+        if (intrinsicWidth == -1 && intrinsicHeight == -1) {
+            drawable.setBounds(0, 0, this.R, this.S);
+        } else {
+            float max = Math.max(this.R, this.S) / Math.max(intrinsicWidth, intrinsicHeight);
+            drawable.setBounds(0, 0, (int) (intrinsicWidth * max), (int) (intrinsicHeight * max));
+        }
+    }
+
+    private boolean m0(float f) {
+        float f2 = this.U + (this.R / 2.0f);
+        Iterator it = this.x0.iterator();
+        if (it.hasNext()) {
+            float m12 = m1(((Float) it.next()).floatValue());
+            if (f >= m12 - f2 && f <= m12 + f2) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private float m1(float f) {
+        return (B0(f) * this.F0) + this.Q;
+    }
+
+    private void n(d33 d33Var) {
+        d33Var.N0(vc3.i(this));
+    }
+
+    private boolean n0(MotionEvent motionEvent) {
+        return !j0(motionEvent) && h0();
+    }
+
+    private void n1() {
+        float f = this.A0;
+        if (f == 0.0f) {
+            return;
+        }
+        if (((int) f) != f) {
+            Log.w(h1, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "stepSize", Float.valueOf(f)));
+        }
+        float f2 = this.v0;
+        if (((int) f2) != f2) {
+            Log.w(h1, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "valueFrom", Float.valueOf(f2)));
+        }
+        float f3 = this.w0;
+        if (((int) f3) != f3) {
+            Log.w(h1, String.format("Floating point value used for %s(%s). Using floats can have rounding errors which may result in incorrect values. Instead, consider using integers with a custom LabelFormatter to display the value correctly.", "valueTo", Float.valueOf(f3)));
+        }
+    }
+
+    private void o(Canvas canvas, RectF rectF, Drawable drawable, boolean z) {
+        if (drawable != null) {
+            w(rectF, this.U0, this.o0, this.p0, z);
+            if (this.U0.isEmpty()) {
+                return;
+            }
+            L(canvas, this.U0, drawable);
+        }
+    }
+
+    private boolean o0(MotionEvent motionEvent) {
+        return !j0(motionEvent) && i0();
+    }
+
+    private float p(float f) {
+        if (this.x0.isEmpty() || !b0()) {
+            return f;
+        }
+        float m12 = m1(((Float) this.x0.get((p0() || s0()) ? 0 : this.x0.size() - 1)).floatValue()) - this.Q;
+        int i = this.F0;
+        return m12 > ((float) i) - f ? Math.max(i - m12, this.c0) : f;
+    }
+
+    private Float q(int i) {
+        float u = this.H0 ? u(20) : t();
+        if (i == 69) {
+            return Float.valueOf(-u);
+        }
+        if (i == 70 || i == 81) {
+            return Float.valueOf(u);
+        }
+        switch (i) {
+            case 19:
+                if (s0()) {
+                    return Float.valueOf(u);
+                }
+                return null;
+            case 20:
+                if (s0()) {
+                    return Float.valueOf(-u);
+                }
+                return null;
+            case 21:
+                if (!p0()) {
+                    u = -u;
+                }
+                return Float.valueOf(u);
+            case 22:
+                if (p0()) {
+                    u = -u;
+                }
+                return Float.valueOf(u);
+            default:
+                return null;
+        }
+    }
+
+    private boolean q0() {
+        Rect rect = new Rect();
+        vc3.i(this).getHitRect(rect);
+        return getLocalVisibleRect(rect) && r0();
+    }
+
+    private void r(d33 d33Var, float f) {
+        int B0;
+        int intrinsicWidth;
+        int v;
+        int intrinsicHeight;
+        int i;
+        if (s0()) {
+            B0 = (this.Q + ((int) (B0(f) * this.F0))) - (d33Var.getIntrinsicHeight() / 2);
+            intrinsicWidth = d33Var.getIntrinsicHeight() + B0;
+            if (!p0()) {
+                int v2 = v() + this.q0 + (this.S / 2);
+                v = d33Var.getIntrinsicWidth() + v2;
+                i = v2;
+                this.T0.set(B0, i, intrinsicWidth, v);
+            }
+            v = v() - (this.q0 + (this.S / 2));
+            intrinsicHeight = d33Var.getIntrinsicWidth();
+        } else {
+            B0 = (this.Q + ((int) (B0(f) * this.F0))) - (d33Var.getIntrinsicWidth() / 2);
+            intrinsicWidth = d33Var.getIntrinsicWidth() + B0;
+            v = v() - (this.q0 + (this.S / 2));
+            intrinsicHeight = d33Var.getIntrinsicHeight();
+        }
+        i = v - intrinsicHeight;
+        this.T0.set(B0, i, intrinsicWidth, v);
+    }
+
+    private boolean r0() {
+        return Build.VERSION.SDK_INT >= 24 ? this.g1 : isShown();
+    }
+
+    private float s(float f) {
+        if (this.x0.isEmpty() || !b0()) {
+            return f;
+        }
+        float m12 = m1(((Float) this.x0.get((p0() || s0()) ? this.x0.size() - 1 : 0)).floatValue()) - this.Q;
+        return m12 < f ? Math.max(m12, this.c0) : f;
+    }
+
+    private float t() {
+        float f = this.A0;
+        if (f == 0.0f) {
+            return 1.0f;
+        }
+        return f;
+    }
+
+    private void t0(Resources resources) {
+        this.M = resources.getDimensionPixelSize(y92.b1);
+        int dimensionPixelOffset = resources.getDimensionPixelOffset(y92.a1);
+        this.E = dimensionPixelOffset;
+        this.Q = dimensionPixelOffset;
+        this.F = resources.getDimensionPixelSize(y92.W0);
+        this.G = resources.getDimensionPixelSize(y92.Z0);
+        int i = y92.Y0;
+        this.H = resources.getDimensionPixelSize(i);
+        this.I = resources.getDimensionPixelSize(i);
+        this.J = resources.getDimensionPixelSize(y92.X0);
+        this.q0 = resources.getDimensionPixelSize(y92.V0);
+        this.p0 = resources.getDimensionPixelOffset(y92.W);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public float u(int i) {
+        float t = t();
+        return (this.w0 - this.v0) / t <= i ? t : Math.round(r1 / r4) * t;
+    }
+
+    private void u0(Canvas canvas, int i, int i2) {
+        Canvas canvas2;
+        if (N0()) {
+            float[] fArr = {this.Q + (B0(((Float) this.x0.get(this.z0)).floatValue()) * i), i2};
+            if (s0()) {
+                this.W0.mapPoints(fArr);
+            }
+            if (Build.VERSION.SDK_INT < 28) {
+                float f = fArr[0];
+                int i3 = this.T;
+                float f2 = fArr[1];
+                canvas2 = canvas;
+                canvas2.clipRect(f - i3, f2 - i3, f + i3, f2 + i3, Region.Op.UNION);
+            } else {
+                canvas2 = canvas;
+            }
+            canvas2.drawCircle(fArr[0], fArr[1], this.T, this.p);
+        }
+    }
+
+    private int v() {
+        return (this.N / 2) + ((this.O == 1 || M0()) ? ((d33) this.x.get(0)).getIntrinsicHeight() : 0);
+    }
+
+    private void v0(Canvas canvas, int i) {
+        if (this.a0 <= 0 || this.x0.isEmpty()) {
+            return;
+        }
+        ArrayList arrayList = this.x0;
+        float floatValue = ((Float) arrayList.get(arrayList.size() - 1)).floatValue();
+        float f = this.w0;
+        if (floatValue < f) {
+            H(canvas, m1(f), i);
+        }
+        if (g0() || (this.x0.size() > 1 && ((Float) this.x0.get(0)).floatValue() > this.v0)) {
+            H(canvas, m1(this.v0), i);
+        }
+    }
+
+    private void w(RectF rectF, RectF rectF2, int i, int i2, boolean z) {
+        if (rectF.right - rectF.left < (i2 * 2) + i) {
+            rectF2.setEmpty();
+            return;
+        }
+        float f = z ^ (p0() || s0()) ? rectF.left + i2 : (rectF.right - i2) - i;
+        float f2 = i;
+        float v = v() - (f2 / 2.0f);
+        rectF2.set(f, v, f + f2, f2 + v);
+    }
+
+    private void w0(Canvas canvas) {
+        float[] fArr = this.B0;
+        if (fArr == null || fArr.length == 0) {
+            return;
+        }
+        float[] R = R();
+        int ceil = (int) Math.ceil(R[0] * ((this.B0.length / 2.0f) - 1.0f));
+        int floor = (int) Math.floor(R[1] * ((this.B0.length / 2.0f) - 1.0f));
+        if (ceil > 0) {
+            K(0, ceil * 2, canvas, this.q);
+        }
+        if (ceil <= floor) {
+            K(ceil * 2, (floor + 1) * 2, canvas, this.r);
+        }
+        int i = (floor + 1) * 2;
+        float[] fArr2 = this.B0;
+        if (i < fArr2.length) {
+            K(i, fArr2.length, canvas, this.q);
+        }
+    }
+
+    private int x(boolean z) {
+        return z ? 0 : 2;
+    }
+
+    private boolean x0() {
+        int max = this.E + Math.max(Math.max(Math.max((this.R / 2) - this.F, 0), Math.max((this.P - this.G) / 2, 0)), Math.max(Math.max(this.D0 - this.H, 0), Math.max(this.E0 - this.I, 0)));
+        if (this.Q == max) {
+            return false;
+        }
+        this.Q = max;
+        if (!isLaidOut()) {
+            return true;
+        }
+        f1(s0() ? getHeight() : getWidth());
+        return true;
+    }
+
+    private ValueAnimator y(boolean z) {
+        int f;
+        TimeInterpolator g;
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(S(z ? this.C : this.B, z ? 0.0f : 1.0f), z ? 1.0f : 0.0f);
+        if (z) {
+            f = rm1.f(getContext(), j1, 83);
+            g = rm1.g(getContext(), l1, q5.e);
+        } else {
+            f = rm1.f(getContext(), k1, 117);
+            g = rm1.g(getContext(), m1, q5.c);
+        }
+        ofFloat.setDuration(f);
+        ofFloat.setInterpolator(g);
+        ofFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: com.google.android.material.slider.a
+            @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+            public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+                BaseSlider.b(BaseSlider.this, valueAnimator);
+            }
+        });
+        return ofFloat;
+    }
+
+    private boolean y0() {
+        int paddingTop;
+        int paddingBottom;
+        if (s0()) {
+            paddingTop = getPaddingLeft();
+            paddingBottom = getPaddingRight();
+        } else {
+            paddingTop = getPaddingTop();
+            paddingBottom = getPaddingBottom();
+        }
+        int i = paddingTop + paddingBottom;
+        int max = Math.max(this.M, Math.max(this.P + i, this.S + i));
+        if (max == this.N) {
+            return false;
+        }
+        this.N = max;
+        return true;
+    }
+
+    private void z() {
+        if (this.x.size() > this.x0.size()) {
+            List<d33> subList = this.x.subList(this.x0.size(), this.x.size());
+            for (d33 d33Var : subList) {
+                if (isAttachedToWindow()) {
+                    A(d33Var);
+                }
+            }
+            subList.clear();
+        }
+        while (true) {
+            if (this.x.size() >= this.x0.size()) {
+                break;
+            }
+            d33 G0 = d33.G0(getContext(), null, 0, this.w);
+            this.x.add(G0);
+            if (isAttachedToWindow()) {
+                n(G0);
+            }
+        }
+        int i = this.x.size() != 1 ? 1 : 0;
+        Iterator it = this.x.iterator();
+        while (it.hasNext()) {
+            ((d33) it.next()).v0(i);
+        }
+    }
+
+    private boolean z0(int i) {
+        int i2 = this.z0;
+        int c2 = (int) gj1.c(i2 + i, 0L, this.x0.size() - 1);
+        this.z0 = c2;
+        if (c2 == i2) {
+            return false;
+        }
+        if (this.y0 != -1) {
+            this.y0 = c2;
+        }
+        T0();
+        postInvalidate();
+        return true;
+    }
+
+    protected boolean F0() {
+        if (this.y0 != -1) {
+            return true;
+        }
+        float a0 = a0();
+        float m12 = m1(a0);
+        this.y0 = 0;
+        float abs = Math.abs(((Float) this.x0.get(0)).floatValue() - a0);
+        for (int i = 1; i < this.x0.size(); i++) {
+            float abs2 = Math.abs(((Float) this.x0.get(i)).floatValue() - a0);
+            float m13 = m1(((Float) this.x0.get(i)).floatValue());
+            if (Float.compare(abs2, abs) > 0) {
+                break;
+            }
+            boolean z = p0() || s0() ? m13 - m12 > 0.0f : m13 - m12 < 0.0f;
+            if (Float.compare(abs2, abs) < 0) {
+                this.y0 = i;
+            } else {
+                if (Float.compare(abs2, abs) != 0) {
+                    continue;
+                } else {
+                    if (Math.abs(m13 - m12) < this.D) {
+                        this.y0 = -1;
+                        return false;
+                    }
+                    if (z) {
+                        this.y0 = i;
+                    }
+                }
+            }
+            abs = abs2;
+        }
+        return this.y0 != -1;
+    }
+
+    public void J0() {
+        removeCallbacks(this.f1);
+        postDelayed(this.f1, this.c1);
+    }
+
+    void S0(int i, Rect rect) {
+        int B0 = this.Q + ((int) (B0(getValues().get(i).floatValue()) * this.F0));
+        int v = v();
+        int max = Math.max(this.R / 2, this.K / 2);
+        int max2 = Math.max(this.S / 2, this.K / 2);
+        RectF rectF = new RectF(B0 - max, v - max2, B0 + max, v + max2);
+        if (s0()) {
+            this.W0.mapRect(rectF);
+        }
+        rect.set((int) rectF.left, (int) rectF.top, (int) rectF.right, (int) rectF.bottom);
+    }
+
+    public boolean c0() {
+        return false;
     }
 
     @Override // android.view.View
@@ -1374,56 +1791,25 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     @Override // android.view.View
     protected void drawableStateChanged() {
         super.drawableStateChanged();
-        this.m.setColor(E(this.x0));
-        this.n.setColor(E(this.w0));
-        this.q.setColor(E(this.v0));
-        this.r.setColor(E(this.u0));
-        this.s.setColor(E(this.w0));
-        for (rq2 rq2Var : this.x) {
-            if (rq2Var.isStateful()) {
-                rq2Var.setState(getDrawableState());
+        this.m.setColor(U(this.N0));
+        this.n.setColor(U(this.M0));
+        this.q.setColor(U(this.L0));
+        this.r.setColor(U(this.K0));
+        this.s.setColor(U(this.L0));
+        for (d33 d33Var : this.x) {
+            if (d33Var.isStateful()) {
+                d33Var.setState(getDrawableState());
             }
         }
-        if (this.B0.isStateful()) {
-            this.B0.setState(getDrawableState());
+        if (this.X0.isStateful()) {
+            this.X0.setState(getDrawableState());
         }
-        this.p.setColor(E(this.t0));
+        this.p.setColor(U(this.J0));
         this.p.setAlpha(63);
     }
 
-    protected boolean f0() {
-        if (this.i0 != -1) {
-            return true;
-        }
-        float H = H();
-        float E0 = E0(H);
-        this.i0 = 0;
-        float abs = Math.abs(((Float) this.h0.get(0)).floatValue() - H);
-        for (int i = 1; i < this.h0.size(); i++) {
-            float abs2 = Math.abs(((Float) this.h0.get(i)).floatValue() - H);
-            float E02 = E0(((Float) this.h0.get(i)).floatValue());
-            if (Float.compare(abs2, abs) > 0) {
-                break;
-            }
-            boolean z = !Q() ? E02 - E0 >= 0.0f : E02 - E0 <= 0.0f;
-            if (Float.compare(abs2, abs) < 0) {
-                this.i0 = i;
-            } else {
-                if (Float.compare(abs2, abs) != 0) {
-                    continue;
-                } else {
-                    if (Math.abs(E02 - E0) < this.D) {
-                        this.i0 = -1;
-                        return false;
-                    }
-                    if (z) {
-                        this.i0 = i;
-                    }
-                }
-            }
-            abs = abs2;
-        }
-        return this.i0 != -1;
+    public boolean g0() {
+        return this.d0;
     }
 
     @Override // android.view.View
@@ -1436,23 +1822,23 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public int getActiveThumbIndex() {
-        return this.i0;
+        return this.y0;
     }
 
     public int getFocusedThumbIndex() {
-        return this.j0;
+        return this.z0;
     }
 
     public int getHaloRadius() {
-        return this.S;
+        return this.T;
     }
 
     public ColorStateList getHaloTintList() {
-        return this.t0;
+        return this.J0;
     }
 
     public int getLabelBehavior() {
-        return this.N;
+        return this.O;
     }
 
     protected float getMinSeparation() {
@@ -1460,172 +1846,216 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public float getStepSize() {
-        return this.k0;
+        return this.A0;
     }
 
     public float getThumbElevation() {
-        return this.B0.w();
+        return this.X0.C();
     }
 
     public int getThumbHeight() {
-        return this.R;
+        return this.S;
     }
 
     public int getThumbRadius() {
-        return this.Q / 2;
+        return this.R / 2;
     }
 
     public ColorStateList getThumbStrokeColor() {
-        return this.B0.F();
+        return this.X0.L();
     }
 
     public float getThumbStrokeWidth() {
-        return this.B0.H();
+        return this.X0.N();
     }
 
     public ColorStateList getThumbTintList() {
-        return this.B0.x();
+        return this.X0.D();
     }
 
     public int getThumbTrackGapSize() {
-        return this.T;
+        return this.U;
     }
 
     public int getThumbWidth() {
-        return this.Q;
+        return this.R;
     }
 
     public int getTickActiveRadius() {
-        return this.n0;
+        return this.D0;
     }
 
     public ColorStateList getTickActiveTintList() {
-        return this.u0;
+        return this.K0;
     }
 
     public int getTickInactiveRadius() {
-        return this.o0;
+        return this.E0;
     }
 
     public ColorStateList getTickInactiveTintList() {
-        return this.v0;
+        return this.L0;
     }
 
     public ColorStateList getTickTintList() {
-        if (this.v0.equals(this.u0)) {
-            return this.u0;
+        if (this.L0.equals(this.K0)) {
+            return this.K0;
         }
         throw new IllegalStateException("The inactive and active ticks are different colors. Use the getTickColorInactive() and getTickColorActive() methods instead.");
     }
 
+    public int getTickVisibilityMode() {
+        return this.C0;
+    }
+
     public ColorStateList getTrackActiveTintList() {
-        return this.w0;
+        return this.M0;
+    }
+
+    public int getTrackCornerSize() {
+        int i = this.b0;
+        return i == -1 ? this.P / 2 : i;
     }
 
     public int getTrackHeight() {
-        return this.O;
-    }
-
-    public ColorStateList getTrackInactiveTintList() {
-        return this.x0;
-    }
-
-    public int getTrackInsideCornerSize() {
-        return this.a0;
-    }
-
-    public int getTrackSidePadding() {
         return this.P;
     }
 
+    public ColorStateList getTrackIconActiveColor() {
+        return this.i0;
+    }
+
+    public Drawable getTrackIconActiveEnd() {
+        return this.g0;
+    }
+
+    public Drawable getTrackIconActiveStart() {
+        return this.e0;
+    }
+
+    public ColorStateList getTrackIconInactiveColor() {
+        return this.n0;
+    }
+
+    public Drawable getTrackIconInactiveEnd() {
+        return this.l0;
+    }
+
+    public Drawable getTrackIconInactiveStart() {
+        return this.j0;
+    }
+
+    public int getTrackIconSize() {
+        return this.o0;
+    }
+
+    public ColorStateList getTrackInactiveTintList() {
+        return this.N0;
+    }
+
+    public int getTrackInsideCornerSize() {
+        return this.c0;
+    }
+
+    public int getTrackSidePadding() {
+        return this.Q;
+    }
+
     public int getTrackStopIndicatorSize() {
-        return this.W;
+        return this.a0;
     }
 
     public ColorStateList getTrackTintList() {
-        if (this.x0.equals(this.w0)) {
-            return this.w0;
+        if (this.N0.equals(this.M0)) {
+            return this.M0;
         }
         throw new IllegalStateException("The inactive and active parts of the track are different colors. Use the getInactiveTrackColor() and getActiveTrackColor() methods instead.");
     }
 
     public int getTrackWidth() {
-        return this.p0;
+        return this.F0;
     }
 
     public float getValueFrom() {
-        return this.f0;
+        return this.v0;
     }
 
     public float getValueTo() {
-        return this.g0;
+        return this.w0;
     }
 
     List<Float> getValues() {
-        return new ArrayList(this.h0);
+        return new ArrayList(this.x0);
     }
 
     @Override // android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        getViewTreeObserver().addOnScrollChangedListener(this.G0);
+        this.g1 = isShown();
+        getViewTreeObserver().addOnScrollChangedListener(this.d1);
+        getViewTreeObserver().addOnGlobalLayoutListener(this.e1);
         Iterator it = this.x.iterator();
         while (it.hasNext()) {
-            i((rq2) it.next());
+            n((d33) it.next());
         }
     }
 
     @Override // android.view.View
     protected void onDetachedFromWindow() {
-        d dVar = this.v;
-        if (dVar != null) {
-            removeCallbacks(dVar);
+        b bVar = this.v;
+        if (bVar != null) {
+            removeCallbacks(bVar);
         }
         this.A = false;
         Iterator it = this.x.iterator();
         while (it.hasNext()) {
-            p((rq2) it.next());
+            A((d33) it.next());
         }
-        getViewTreeObserver().removeOnScrollChangedListener(this.G0);
+        getViewTreeObserver().removeOnScrollChangedListener(this.d1);
+        getViewTreeObserver().removeOnGlobalLayoutListener(this.e1);
         super.onDetachedFromWindow();
     }
 
     @Override // android.view.View
     protected void onDraw(Canvas canvas) {
-        if (this.s0) {
-            x0();
-            T();
+        if (this.I0) {
+            h1();
+            Y0();
         }
         super.onDraw(canvas);
-        int m = m();
-        float floatValue = ((Float) this.h0.get(0)).floatValue();
-        ArrayList arrayList = this.h0;
-        float floatValue2 = ((Float) arrayList.get(arrayList.size() - 1)).floatValue();
-        if (floatValue2 < this.g0 || (this.h0.size() > 1 && floatValue > this.f0)) {
-            u(canvas, this.p0, m);
+        int v = v();
+        G(canvas, this.F0, v);
+        E(canvas, this.F0, v);
+        if (p0() || s0()) {
+            M(canvas, this.P0, this.Q0);
+        } else {
+            M(canvas, this.P0, this.R0);
         }
-        if (floatValue2 > this.f0) {
-            t(canvas, this.p0, m);
+        w0(canvas);
+        v0(canvas, v);
+        if ((this.u0 || isFocused()) && isEnabled()) {
+            u0(canvas, this.F0, v);
         }
-        W(canvas);
-        V(canvas, m);
-        if ((this.e0 || isFocused()) && isEnabled()) {
-            U(canvas, this.p0, m);
-        }
-        t0();
-        w(canvas, this.p0, m);
+        V0();
+        J(canvas, this.F0, v);
     }
 
     @Override // android.view.View
     protected void onFocusChanged(boolean z, int i, Rect rect) {
         super.onFocusChanged(z, i, rect);
         if (z) {
-            z(i);
-            this.t.V(this.j0);
+            P(i);
+            this.t.V(this.z0);
         } else {
-            this.i0 = -1;
-            this.t.o(this.j0);
+            this.y0 = -1;
+            this.t.o(this.z0);
         }
+    }
+
+    @Override // android.view.View
+    public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+        accessibilityNodeInfo.setVisibleToUser(false);
     }
 
     @Override // android.view.View, android.view.KeyEvent.Callback
@@ -1633,18 +2063,18 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         if (!isEnabled()) {
             return super.onKeyDown(i, keyEvent);
         }
-        if (this.h0.size() == 1) {
-            this.i0 = 0;
+        if (this.x0.size() == 1) {
+            this.y0 = 0;
         }
-        if (this.i0 == -1) {
-            Boolean c0 = c0(i, keyEvent);
-            return c0 != null ? c0.booleanValue() : super.onKeyDown(i, keyEvent);
+        if (this.y0 == -1) {
+            Boolean C0 = C0(i, keyEvent);
+            return C0 != null ? C0.booleanValue() : super.onKeyDown(i, keyEvent);
         }
-        this.r0 |= keyEvent.isLongPress();
-        Float j = j(i);
-        if (j != null) {
-            if (n0(((Float) this.h0.get(this.i0)).floatValue() + j.floatValue())) {
-                s0();
+        this.H0 |= keyEvent.isLongPress();
+        Float q = q(i);
+        if (q != null) {
+            if (O0(((Float) this.x0.get(this.y0)).floatValue() + q.floatValue())) {
+                T0();
                 postInvalidate();
             }
             return true;
@@ -1652,10 +2082,10 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         if (i != 23) {
             if (i == 61) {
                 if (keyEvent.hasNoModifiers()) {
-                    return Z(1);
+                    return z0(1);
                 }
                 if (keyEvent.isShiftPressed()) {
-                    return Z(-1);
+                    return z0(-1);
                 }
                 return false;
             }
@@ -1663,30 +2093,35 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
                 return super.onKeyDown(i, keyEvent);
             }
         }
-        this.i0 = -1;
+        this.y0 = -1;
         postInvalidate();
         return true;
     }
 
     @Override // android.view.View, android.view.KeyEvent.Callback
     public boolean onKeyUp(int i, KeyEvent keyEvent) {
-        this.r0 = false;
+        this.H0 = false;
         return super.onKeyUp(i, keyEvent);
     }
 
     @Override // android.view.View
     protected void onMeasure(int i, int i2) {
-        super.onMeasure(i, View.MeasureSpec.makeMeasureSpec(this.M + ((this.N == 1 || l0()) ? ((rq2) this.x.get(0)).getIntrinsicHeight() : 0), 1073741824));
+        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(this.N + ((this.O == 1 || M0()) ? ((d33) this.x.get(0)).getIntrinsicHeight() : 0), 1073741824);
+        if (s0()) {
+            super.onMeasure(makeMeasureSpec, i2);
+        } else {
+            super.onMeasure(i, makeMeasureSpec);
+        }
     }
 
     @Override // android.view.View
     protected void onRestoreInstanceState(Parcelable parcelable) {
         SliderState sliderState = (SliderState) parcelable;
         super.onRestoreInstanceState(sliderState.getSuperState());
-        this.f0 = sliderState.m;
-        this.g0 = sliderState.n;
-        k0(sliderState.o);
-        this.k0 = sliderState.p;
+        this.v0 = sliderState.m;
+        this.w0 = sliderState.n;
+        L0(sliderState.o);
+        this.A0 = sliderState.p;
         if (sliderState.q) {
             requestFocus();
         }
@@ -1695,60 +2130,82 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     @Override // android.view.View
     protected Parcelable onSaveInstanceState() {
         SliderState sliderState = new SliderState(super.onSaveInstanceState());
-        sliderState.m = this.f0;
-        sliderState.n = this.g0;
-        sliderState.o = new ArrayList(this.h0);
-        sliderState.p = this.k0;
+        sliderState.m = this.v0;
+        sliderState.n = this.w0;
+        sliderState.o = new ArrayList(this.x0);
+        sliderState.p = this.A0;
         sliderState.q = hasFocus();
         return sliderState;
     }
 
     @Override // android.view.View
     protected void onSizeChanged(int i, int i2, int i3, int i4) {
-        v0(i);
-        s0();
+        if (s0()) {
+            i = i2;
+        }
+        f1(i);
+        T0();
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:10:0x0033, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:17:0x004d, code lost:
     
-        if (r2 != 3) goto L56;
+        if (r3 != 3) goto L78;
      */
     @Override // android.view.View
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public boolean onTouchEvent(android.view.MotionEvent r6) {
+    public boolean onTouchEvent(android.view.MotionEvent r7) {
         /*
-            Method dump skipped, instructions count: 306
+            Method dump skipped, instructions count: 360
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.slider.BaseSlider.onTouchEvent(android.view.MotionEvent):boolean");
     }
 
     @Override // android.view.View
+    public void onVisibilityAggregated(boolean z) {
+        super.onVisibilityAggregated(z);
+        this.g1 = z;
+    }
+
+    @Override // android.view.View
     protected void onVisibilityChanged(View view, int i) {
-        iy2 j;
+        ViewOverlay V;
         super.onVisibilityChanged(view, i);
-        if (i == 0 || (j = az2.j(this)) == null) {
+        if (i == 0 || (V = V()) == null) {
             return;
         }
         Iterator it = this.x.iterator();
         while (it.hasNext()) {
-            j.b((rq2) it.next());
+            V.remove((d33) it.next());
         }
     }
 
-    void r0(int i, Rect rect) {
-        int b0 = this.P + ((int) (b0(getValues().get(i).floatValue()) * this.p0));
-        int m = m();
-        int max = Math.max(this.Q / 2, this.K / 2);
-        int max2 = Math.max(this.R / 2, this.K / 2);
-        rect.set(b0 - max, m - max2, b0 + max, m + max2);
+    final boolean p0() {
+        return getLayoutDirection() == 1;
+    }
+
+    public boolean s0() {
+        return this.L == 1;
     }
 
     protected void setActiveThumbIndex(int i) {
-        this.i0 = i;
+        this.y0 = i;
+    }
+
+    public void setCentered(boolean z) {
+        if (this.d0 == z) {
+            return;
+        }
+        this.d0 = z;
+        if (z) {
+            setValues(Float.valueOf((this.v0 + this.w0) / 2.0f));
+        } else {
+            setValues(Float.valueOf(this.v0));
+        }
+        g1(true);
     }
 
     void setCustomThumbDrawable(int i) {
@@ -1770,24 +2227,24 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setFocusedThumbIndex(int i) {
-        if (i < 0 || i >= this.h0.size()) {
+        if (i < 0 || i >= this.x0.size()) {
             throw new IllegalArgumentException("index out of range");
         }
-        this.j0 = i;
+        this.z0 = i;
         this.t.V(i);
         postInvalidate();
     }
 
     public void setHaloRadius(int i) {
-        if (i == this.S) {
+        if (i == this.T) {
             return;
         }
-        this.S = i;
+        this.T = i;
         Drawable background = getBackground();
-        if (m0() || !(background instanceof RippleDrawable)) {
+        if (N0() || !(background instanceof RippleDrawable)) {
             postInvalidate();
         } else {
-            xf0.m((RippleDrawable) background, this.S);
+            ai0.m((RippleDrawable) background, this.T);
         }
     }
 
@@ -1796,46 +2253,54 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setHaloTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.t0)) {
+        if (colorStateList.equals(this.J0)) {
             return;
         }
-        this.t0 = colorStateList;
+        this.J0 = colorStateList;
         Drawable background = getBackground();
-        if (!m0() && (background instanceof RippleDrawable)) {
+        if (!N0() && (background instanceof RippleDrawable)) {
             ((RippleDrawable) background).setColor(colorStateList);
             return;
         }
-        this.p.setColor(E(colorStateList));
+        this.p.setColor(U(colorStateList));
         this.p.setAlpha(63);
         invalidate();
     }
 
     public void setLabelBehavior(int i) {
-        if (this.N != i) {
-            this.N = i;
-            requestLayout();
+        if (this.O != i) {
+            this.O = i;
+            g1(true);
         }
+    }
+
+    public void setOrientation(int i) {
+        if (this.L == i) {
+            return;
+        }
+        this.L = i;
+        g1(true);
     }
 
     protected void setSeparationUnit(int i) {
-        this.F0 = i;
-        this.s0 = true;
+        this.b1 = i;
+        this.I0 = true;
         postInvalidate();
     }
 
-    public void setStepSize(float f2) {
-        if (f2 < 0.0f) {
-            throw new IllegalArgumentException(String.format("The stepSize(%s) must be 0, or a factor of the valueFrom(%s)-valueTo(%s) range", Float.valueOf(f2), Float.valueOf(this.f0), Float.valueOf(this.g0)));
+    public void setStepSize(float f) {
+        if (f < 0.0f) {
+            throw new IllegalArgumentException(String.format("The stepSize(%s) must be 0, or a factor of the valueFrom(%s)-valueTo(%s) range", Float.valueOf(f), Float.valueOf(this.v0), Float.valueOf(this.w0)));
         }
-        if (this.k0 != f2) {
-            this.k0 = f2;
-            this.s0 = true;
+        if (this.A0 != f) {
+            this.A0 = f;
+            this.I0 = true;
             postInvalidate();
         }
     }
 
-    public void setThumbElevation(float f2) {
-        this.B0.a0(f2);
+    public void setThumbElevation(float f) {
+        this.X0.h0(f);
     }
 
     public void setThumbElevationResource(int i) {
@@ -1843,20 +2308,20 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setThumbHeight(int i) {
-        if (i == this.R) {
+        if (i == this.S) {
             return;
         }
-        this.R = i;
-        this.B0.setBounds(0, 0, this.Q, i);
-        Drawable drawable = this.C0;
+        this.S = i;
+        this.X0.setBounds(0, 0, this.R, i);
+        Drawable drawable = this.Y0;
         if (drawable != null) {
-            h(drawable);
+            m(drawable);
         }
-        Iterator it = this.D0.iterator();
+        Iterator it = this.Z0.iterator();
         while (it.hasNext()) {
-            h((Drawable) it.next());
+            m((Drawable) it.next());
         }
-        w0();
+        g1(false);
     }
 
     public void setThumbHeightResource(int i) {
@@ -1874,7 +2339,7 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setThumbStrokeColor(ColorStateList colorStateList) {
-        this.B0.l0(colorStateList);
+        this.X0.u0(colorStateList);
         postInvalidate();
     }
 
@@ -1884,8 +2349,8 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         }
     }
 
-    public void setThumbStrokeWidth(float f2) {
-        this.B0.m0(f2);
+    public void setThumbStrokeWidth(float f) {
+        this.X0.v0(f);
         postInvalidate();
     }
 
@@ -1896,37 +2361,37 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setThumbTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.B0.x())) {
+        if (colorStateList.equals(this.X0.D())) {
             return;
         }
-        this.B0.b0(colorStateList);
+        this.X0.i0(colorStateList);
         invalidate();
     }
 
     public void setThumbTrackGapSize(int i) {
-        if (this.T == i) {
+        if (this.U == i) {
             return;
         }
-        this.T = i;
+        this.U = i;
         invalidate();
     }
 
     public void setThumbWidth(int i) {
-        if (i == this.Q) {
+        if (i == this.R) {
             return;
         }
-        this.Q = i;
-        this.B0.setShapeAppearanceModel(he2.a().q(0, this.Q / 2.0f).m());
-        this.B0.setBounds(0, 0, this.Q, this.R);
-        Drawable drawable = this.C0;
+        this.R = i;
+        this.X0.setShapeAppearanceModel(jp2.a().q(0, this.R / 2.0f).m());
+        this.X0.setBounds(0, 0, this.R, this.S);
+        Drawable drawable = this.Y0;
         if (drawable != null) {
-            h(drawable);
+            m(drawable);
         }
-        Iterator it = this.D0.iterator();
+        Iterator it = this.Z0.iterator();
         while (it.hasNext()) {
-            h((Drawable) it.next());
+            m((Drawable) it.next());
         }
-        w0();
+        g1(false);
     }
 
     public void setThumbWidthResource(int i) {
@@ -1934,36 +2399,36 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
     }
 
     public void setTickActiveRadius(int i) {
-        if (this.n0 != i) {
-            this.n0 = i;
+        if (this.D0 != i) {
+            this.D0 = i;
             this.r.setStrokeWidth(i * 2);
-            w0();
+            g1(false);
         }
     }
 
     public void setTickActiveTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.u0)) {
+        if (colorStateList.equals(this.K0)) {
             return;
         }
-        this.u0 = colorStateList;
-        this.r.setColor(E(colorStateList));
+        this.K0 = colorStateList;
+        this.r.setColor(U(colorStateList));
         invalidate();
     }
 
     public void setTickInactiveRadius(int i) {
-        if (this.o0 != i) {
-            this.o0 = i;
+        if (this.E0 != i) {
+            this.E0 = i;
             this.q.setStrokeWidth(i * 2);
-            w0();
+            g1(false);
         }
     }
 
     public void setTickInactiveTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.v0)) {
+        if (colorStateList.equals(this.L0)) {
             return;
         }
-        this.v0 = colorStateList;
-        this.q.setColor(E(colorStateList));
+        this.L0 = colorStateList;
+        this.q.setColor(U(colorStateList));
         invalidate();
     }
 
@@ -1972,53 +2437,132 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         setTickActiveTintList(colorStateList);
     }
 
-    public void setTickVisible(boolean z) {
-        if (this.m0 != z) {
-            this.m0 = z;
+    public void setTickVisibilityMode(int i) {
+        if (this.C0 != i) {
+            this.C0 = i;
             postInvalidate();
         }
     }
 
+    public void setTickVisible(boolean z) {
+        setTickVisibilityMode(x(z));
+    }
+
     public void setTrackActiveTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.w0)) {
+        if (colorStateList.equals(this.M0)) {
             return;
         }
-        this.w0 = colorStateList;
-        this.n.setColor(E(colorStateList));
-        this.s.setColor(E(this.w0));
+        this.M0 = colorStateList;
+        this.n.setColor(U(colorStateList));
+        invalidate();
+    }
+
+    public void setTrackCornerSize(int i) {
+        if (this.b0 == i) {
+            return;
+        }
+        this.b0 = i;
         invalidate();
     }
 
     public void setTrackHeight(int i) {
-        if (this.O != i) {
-            this.O = i;
-            L();
-            w0();
+        if (this.P != i) {
+            this.P = i;
+            f0();
+            g1(false);
         }
     }
 
-    public void setTrackInactiveTintList(ColorStateList colorStateList) {
-        if (colorStateList.equals(this.x0)) {
+    public void setTrackIconActiveColor(ColorStateList colorStateList) {
+        if (colorStateList == this.i0) {
             return;
         }
-        this.x0 = colorStateList;
-        this.m.setColor(E(colorStateList));
+        this.i0 = colorStateList;
+        c1();
+        b1();
+        invalidate();
+    }
+
+    public void setTrackIconActiveEnd(Drawable drawable) {
+        if (drawable == this.g0) {
+            return;
+        }
+        this.g0 = drawable;
+        this.h0 = false;
+        b1();
+        invalidate();
+    }
+
+    public void setTrackIconActiveStart(Drawable drawable) {
+        if (drawable == this.e0) {
+            return;
+        }
+        this.e0 = drawable;
+        this.f0 = false;
+        c1();
+        invalidate();
+    }
+
+    public void setTrackIconInactiveColor(ColorStateList colorStateList) {
+        if (colorStateList == this.n0) {
+            return;
+        }
+        this.n0 = colorStateList;
+        e1();
+        d1();
+        invalidate();
+    }
+
+    public void setTrackIconInactiveEnd(Drawable drawable) {
+        if (drawable == this.l0) {
+            return;
+        }
+        this.l0 = drawable;
+        this.m0 = false;
+        d1();
+        invalidate();
+    }
+
+    public void setTrackIconInactiveStart(Drawable drawable) {
+        if (drawable == this.j0) {
+            return;
+        }
+        this.j0 = drawable;
+        this.k0 = false;
+        e1();
+        invalidate();
+    }
+
+    public void setTrackIconSize(int i) {
+        if (this.o0 == i) {
+            return;
+        }
+        this.o0 = i;
+        invalidate();
+    }
+
+    public void setTrackInactiveTintList(ColorStateList colorStateList) {
+        if (colorStateList.equals(this.N0)) {
+            return;
+        }
+        this.N0 = colorStateList;
+        this.m.setColor(U(colorStateList));
         invalidate();
     }
 
     public void setTrackInsideCornerSize(int i) {
-        if (this.a0 == i) {
+        if (this.c0 == i) {
             return;
         }
-        this.a0 = i;
+        this.c0 = i;
         invalidate();
     }
 
     public void setTrackStopIndicatorSize(int i) {
-        if (this.W == i) {
+        if (this.a0 == i) {
             return;
         }
-        this.W = i;
+        this.a0 = i;
         this.s.setStrokeWidth(i);
         invalidate();
     }
@@ -2028,29 +2572,29 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         setTrackActiveTintList(colorStateList);
     }
 
-    public void setValueFrom(float f2) {
-        this.f0 = f2;
-        this.s0 = true;
+    public void setValueFrom(float f) {
+        this.v0 = f;
+        this.I0 = true;
         postInvalidate();
     }
 
-    public void setValueTo(float f2) {
-        this.g0 = f2;
-        this.s0 = true;
+    public void setValueTo(float f) {
+        this.w0 = f;
+        this.I0 = true;
         postInvalidate();
     }
 
     void setValues(Float... fArr) {
         ArrayList arrayList = new ArrayList();
         Collections.addAll(arrayList, fArr);
-        k0(arrayList);
+        L0(arrayList);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class d implements Runnable {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class b implements Runnable {
         int m;
 
-        private d() {
+        private b() {
             this.m = -1;
         }
 
@@ -2063,40 +2607,64 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
             BaseSlider.this.t.W(this.m, 4);
         }
 
-        /* synthetic */ d(BaseSlider baseSlider, a aVar) {
+        /* synthetic */ b(BaseSlider baseSlider, a aVar) {
             this();
         }
     }
 
     public BaseSlider(Context context, AttributeSet attributeSet, int i) {
-        super(qd1.c(context, attributeSet, i, I0), attributeSet, i);
+        super(ej1.d(context, attributeSet, i, i1), attributeSet, i);
+        int recommendedTimeoutMillis;
         this.x = new ArrayList();
         this.y = new ArrayList();
         this.z = new ArrayList();
         this.A = false;
-        this.U = -1;
         this.V = -1;
-        this.e0 = false;
-        this.h0 = new ArrayList();
-        this.i0 = -1;
-        this.j0 = -1;
-        this.k0 = 0.0f;
-        this.m0 = true;
-        this.r0 = false;
-        this.y0 = new Path();
-        this.z0 = new RectF();
-        this.A0 = new RectF();
-        nd1 nd1Var = new nd1();
-        this.B0 = nd1Var;
-        this.D0 = Collections.EMPTY_LIST;
-        this.F0 = 0;
-        this.G0 = new ViewTreeObserver.OnScrollChangedListener() { // from class: com.google.android.material.slider.a
+        this.W = -1;
+        this.d0 = false;
+        this.f0 = false;
+        this.h0 = false;
+        this.k0 = false;
+        this.m0 = false;
+        this.u0 = false;
+        this.x0 = new ArrayList();
+        this.y0 = -1;
+        this.z0 = -1;
+        this.A0 = 0.0f;
+        this.H0 = false;
+        this.O0 = new Path();
+        this.P0 = new RectF();
+        this.Q0 = new RectF();
+        this.R0 = new RectF();
+        this.S0 = new RectF();
+        this.T0 = new Rect();
+        this.U0 = new RectF();
+        this.V0 = new Rect();
+        this.W0 = new Matrix();
+        yi1 yi1Var = new yi1();
+        this.X0 = yi1Var;
+        this.Z0 = Collections.EMPTY_LIST;
+        this.b1 = 0;
+        this.d1 = new ViewTreeObserver.OnScrollChangedListener() { // from class: com.google.android.material.slider.b
             @Override // android.view.ViewTreeObserver.OnScrollChangedListener
             public final void onScrollChanged() {
-                BaseSlider.this.t0();
+                BaseSlider.this.V0();
+            }
+        };
+        this.e1 = new ViewTreeObserver.OnGlobalLayoutListener() { // from class: com.google.android.material.slider.c
+            @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
+            public final void onGlobalLayout() {
+                BaseSlider.this.V0();
+            }
+        };
+        this.f1 = new Runnable() { // from class: com.google.android.material.slider.d
+            @Override // java.lang.Runnable
+            public final void run() {
+                BaseSlider.a(BaseSlider.this);
             }
         };
         Context context2 = getContext();
+        this.g1 = isShown();
         this.m = new Paint();
         this.n = new Paint();
         Paint paint = new Paint(1);
@@ -2121,37 +2689,60 @@ abstract class BaseSlider<S extends BaseSlider<S, L, T>, L, T> extends View {
         this.s = paint5;
         paint5.setStyle(style);
         paint5.setStrokeCap(cap);
-        S(context2.getResources());
-        h0(context2, attributeSet, i);
+        t0(context2.getResources());
+        H0(context2, attributeSet, i);
         setFocusable(true);
         setClickable(true);
-        nd1Var.i0(2);
+        yi1Var.q0(2);
         this.D = ViewConfiguration.get(context2).getScaledTouchSlop();
-        e eVar = new e(this);
-        this.t = eVar;
-        ix2.q0(this, eVar);
-        this.u = (AccessibilityManager) getContext().getSystemService("accessibility");
+        c cVar = new c(this);
+        this.t = cVar;
+        ab3.j0(this, cVar);
+        AccessibilityManager accessibilityManager = (AccessibilityManager) getContext().getSystemService("accessibility");
+        this.u = accessibilityManager;
+        if (Build.VERSION.SDK_INT < 29) {
+            this.c1 = 120000;
+        } else {
+            recommendedTimeoutMillis = accessibilityManager.getRecommendedTimeoutMillis(10000, 6);
+            this.c1 = recommendedTimeoutMillis;
+        }
     }
 
     void setCustomThumbDrawable(Drawable drawable) {
-        this.C0 = K(drawable);
-        this.D0.clear();
+        this.Y0 = e0(drawable);
+        this.Z0.clear();
         postInvalidate();
     }
 
     void setValues(List<Float> list) {
-        k0(new ArrayList(list));
+        L0(new ArrayList(list));
     }
 
     void setCustomThumbDrawablesForValues(Drawable... drawableArr) {
-        this.C0 = null;
-        this.D0 = new ArrayList();
+        this.Y0 = null;
+        this.Z0 = new ArrayList();
         for (Drawable drawable : drawableArr) {
-            this.D0.add(K(drawable));
+            this.Z0.add(e0(drawable));
         }
         postInvalidate();
     }
 
-    public void setLabelFormatter(y41 y41Var) {
+    public void setTrackIconActiveEnd(int i) {
+        setTrackIconActiveEnd(i != 0 ? a7.b(getContext(), i) : null);
+    }
+
+    public void setTrackIconActiveStart(int i) {
+        setTrackIconActiveStart(i != 0 ? a7.b(getContext(), i) : null);
+    }
+
+    public void setTrackIconInactiveEnd(int i) {
+        setTrackIconInactiveEnd(i != 0 ? a7.b(getContext(), i) : null);
+    }
+
+    public void setTrackIconInactiveStart(int i) {
+        setTrackIconInactiveStart(i != 0 ? a7.b(getContext(), i) : null);
+    }
+
+    public void setLabelFormatter(w91 w91Var) {
     }
 }

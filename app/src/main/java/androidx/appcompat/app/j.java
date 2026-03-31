@@ -22,24 +22,24 @@ import androidx.appcompat.widget.ActionBarContainer;
 import androidx.appcompat.widget.ActionBarContextView;
 import androidx.appcompat.widget.ActionBarOverlayLayout;
 import androidx.appcompat.widget.Toolbar;
-import defpackage.ak2;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.g03;
-import defpackage.i2;
-import defpackage.ix2;
-import defpackage.m2;
-import defpackage.my2;
-import defpackage.ny2;
-import defpackage.oy2;
-import defpackage.py2;
-import defpackage.qa0;
-import defpackage.qy2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.b2;
+import defpackage.dc3;
+import defpackage.ec3;
+import defpackage.f2;
+import defpackage.fc2;
+import defpackage.fc3;
+import defpackage.gc3;
+import defpackage.hc3;
+import defpackage.he3;
+import defpackage.n92;
+import defpackage.na2;
+import defpackage.oc0;
+import defpackage.zv2;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class j extends ActionBar implements ActionBarOverlayLayout.d {
     private static final Interpolator D = new AccelerateInterpolator();
@@ -49,19 +49,19 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     private Activity c;
     ActionBarOverlayLayout d;
     ActionBarContainer e;
-    qa0 f;
+    oc0 f;
     ActionBarContextView g;
     View h;
     private boolean k;
     d l;
-    m2 m;
-    m2.a n;
+    f2 m;
+    f2.a n;
     private boolean o;
     private boolean q;
     boolean t;
     boolean u;
     private boolean v;
-    ny2 x;
+    ec3 x;
     private boolean y;
     boolean z;
     private ArrayList i = new ArrayList();
@@ -70,16 +70,16 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     private int r = 0;
     boolean s = true;
     private boolean w = true;
-    final oy2 A = new a();
-    final oy2 B = new b();
-    final qy2 C = new c();
+    final fc3 A = new a();
+    final fc3 B = new b();
+    final hc3 C = new c();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends py2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends gc3 {
         a() {
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void b(View view) {
             View view2;
             j jVar = j.this;
@@ -94,17 +94,17 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             jVar2.w();
             ActionBarOverlayLayout actionBarOverlayLayout = j.this.d;
             if (actionBarOverlayLayout != null) {
-                ix2.n0(actionBarOverlayLayout);
+                ab3.g0(actionBarOverlayLayout);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends py2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends gc3 {
         b() {
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void b(View view) {
             j jVar = j.this;
             jVar.x = null;
@@ -112,25 +112,25 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements qy2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements hc3 {
         c() {
         }
 
-        @Override // defpackage.qy2
+        @Override // defpackage.hc3
         public void a(View view) {
             ((View) j.this.e.getParent()).invalidate();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public class d extends m2 implements e.a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public class d extends f2 implements e.a {
         private final Context o;
         private final androidx.appcompat.view.menu.e p;
-        private m2.a q;
+        private f2.a q;
         private WeakReference r;
 
-        public d(Context context, m2.a aVar) {
+        public d(Context context, f2.a aVar) {
             this.o = context;
             this.q = aVar;
             androidx.appcompat.view.menu.e X = new androidx.appcompat.view.menu.e(context).X(1);
@@ -140,7 +140,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
 
         @Override // androidx.appcompat.view.menu.e.a
         public boolean a(androidx.appcompat.view.menu.e eVar, MenuItem menuItem) {
-            m2.a aVar = this.q;
+            f2.a aVar = this.q;
             if (aVar != null) {
                 return aVar.a(this, menuItem);
             }
@@ -156,7 +156,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             j.this.g.l();
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void c() {
             j jVar = j.this;
             if (jVar.l != this) {
@@ -177,7 +177,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             j.this.l = null;
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public View d() {
             WeakReference weakReference = this.r;
             if (weakReference != null) {
@@ -186,27 +186,27 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             return null;
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public Menu e() {
             return this.p;
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public MenuInflater f() {
-            return new ak2(this.o);
+            return new zv2(this.o);
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public CharSequence g() {
             return j.this.g.getSubtitle();
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public CharSequence i() {
             return j.this.g.getTitle();
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void k() {
             if (j.this.l != this) {
                 return;
@@ -219,38 +219,38 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             }
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public boolean l() {
             return j.this.g.j();
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void m(View view) {
             j.this.g.setCustomView(view);
             this.r = new WeakReference(view);
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void n(int i) {
             o(j.this.a.getResources().getString(i));
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void o(CharSequence charSequence) {
             j.this.g.setSubtitle(charSequence);
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void q(int i) {
             r(j.this.a.getResources().getString(i));
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void r(CharSequence charSequence) {
             j.this.g.setTitle(charSequence);
         }
 
-        @Override // defpackage.m2
+        @Override // defpackage.f2
         public void s(boolean z) {
             super.s(z);
             j.this.g.setTitleOptional(z);
@@ -288,32 +288,32 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     private void C(View view) {
-        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(d12.q);
+        ActionBarOverlayLayout actionBarOverlayLayout = (ActionBarOverlayLayout) view.findViewById(na2.q);
         this.d = actionBarOverlayLayout;
         if (actionBarOverlayLayout != null) {
             actionBarOverlayLayout.setActionBarVisibilityCallback(this);
         }
-        this.f = z(view.findViewById(d12.a));
-        this.g = (ActionBarContextView) view.findViewById(d12.f);
-        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(d12.c);
+        this.f = z(view.findViewById(na2.a));
+        this.g = (ActionBarContextView) view.findViewById(na2.f);
+        ActionBarContainer actionBarContainer = (ActionBarContainer) view.findViewById(na2.c);
         this.e = actionBarContainer;
-        qa0 qa0Var = this.f;
-        if (qa0Var == null || this.g == null || actionBarContainer == null) {
+        oc0 oc0Var = this.f;
+        if (oc0Var == null || this.g == null || actionBarContainer == null) {
             throw new IllegalStateException(getClass().getSimpleName() + " can only be used with a compatible window decor layout");
         }
-        this.a = qa0Var.e();
-        boolean z = (this.f.q() & 4) != 0;
+        this.a = oc0Var.getContext();
+        boolean z = (this.f.p() & 4) != 0;
         if (z) {
             this.k = true;
         }
-        i2 b2 = i2.b(this.a);
+        b2 b2 = b2.b(this.a);
         I(b2.a() || z);
         G(b2.e());
-        TypedArray obtainStyledAttributes = this.a.obtainStyledAttributes(null, v22.a, d02.c, 0);
-        if (obtainStyledAttributes.getBoolean(v22.k, false)) {
+        TypedArray obtainStyledAttributes = this.a.obtainStyledAttributes(null, fc2.a, n92.c, 0);
+        if (obtainStyledAttributes.getBoolean(fc2.k, false)) {
             H(true);
         }
-        int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(v22.i, 0);
+        int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(fc2.i, 0);
         if (dimensionPixelSize != 0) {
             F(dimensionPixelSize);
         }
@@ -324,14 +324,14 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
         this.q = z;
         if (z) {
             this.e.setTabContainer(null);
-            this.f.j(null);
+            this.f.i(null);
         } else {
-            this.f.j(null);
+            this.f.i(null);
             this.e.setTabContainer(null);
         }
         boolean z2 = false;
         boolean z3 = A() == 2;
-        this.f.t(!this.q && z3);
+        this.f.s(!this.q && z3);
         ActionBarOverlayLayout actionBarOverlayLayout = this.d;
         if (!this.q && z3) {
             z2 = true;
@@ -378,9 +378,9 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    private qa0 z(View view) {
-        if (view instanceof qa0) {
-            return (qa0) view;
+    private oc0 z(View view) {
+        if (view instanceof oc0) {
+            return (oc0) view;
         }
         if (view instanceof Toolbar) {
             return ((Toolbar) view).getWrapper();
@@ -392,7 +392,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     public int A() {
-        return this.f.n();
+        return this.f.m();
     }
 
     public void D(boolean z) {
@@ -400,15 +400,15 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     public void E(int i, int i2) {
-        int q = this.f.q();
+        int p = this.f.p();
         if ((i2 & 4) != 0) {
             this.k = true;
         }
-        this.f.l((i & i2) | ((~i2) & q));
+        this.f.k((i & i2) | ((~i2) & p));
     }
 
     public void F(float f) {
-        ix2.y0(this.e, f);
+        ab3.p0(this.e, f);
     }
 
     public void H(boolean z) {
@@ -420,7 +420,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     public void I(boolean z) {
-        this.f.p(z);
+        this.f.o(z);
     }
 
     @Override // androidx.appcompat.widget.ActionBarOverlayLayout.d
@@ -447,17 +447,17 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
 
     @Override // androidx.appcompat.widget.ActionBarOverlayLayout.d
     public void e() {
-        ny2 ny2Var = this.x;
-        if (ny2Var != null) {
-            ny2Var.a();
+        ec3 ec3Var = this.x;
+        if (ec3Var != null) {
+            ec3Var.a();
             this.x = null;
         }
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean g() {
-        qa0 qa0Var = this.f;
-        if (qa0Var == null || !qa0Var.k()) {
+        oc0 oc0Var = this.f;
+        if (oc0Var == null || !oc0Var.j()) {
             return false;
         }
         this.f.collapseActionView();
@@ -473,20 +473,20 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
         if (this.p.size() <= 0) {
             return;
         }
-        g03.a(this.p.get(0));
+        he3.a(this.p.get(0));
         throw null;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public int i() {
-        return this.f.q();
+        return this.f.p();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public Context j() {
         if (this.b == null) {
             TypedValue typedValue = new TypedValue();
-            this.a.getTheme().resolveAttribute(d02.e, typedValue, true);
+            this.a.getTheme().resolveAttribute(n92.e, typedValue, true);
             int i = typedValue.resourceId;
             if (i != 0) {
                 this.b = new ContextThemeWrapper(this.a, i);
@@ -499,7 +499,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
 
     @Override // androidx.appcompat.app.ActionBar
     public void l(Configuration configuration) {
-        G(i2.b(this.a).e());
+        G(b2.b(this.a).e());
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -528,12 +528,12 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
 
     @Override // androidx.appcompat.app.ActionBar
     public void r(boolean z) {
-        ny2 ny2Var;
+        ec3 ec3Var;
         this.y = z;
-        if (z || (ny2Var = this.x) == null) {
+        if (z || (ec3Var = this.x) == null) {
             return;
         }
-        ny2Var.a();
+        ec3Var.a();
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -542,7 +542,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public m2 t(m2.a aVar) {
+    public f2 t(f2.a aVar) {
         d dVar = this.l;
         if (dVar != null) {
             dVar.c();
@@ -561,8 +561,8 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
     }
 
     public void u(boolean z) {
-        my2 o;
-        my2 f;
+        dc3 n;
+        dc3 f;
         if (z) {
             K();
         } else {
@@ -580,19 +580,19 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
             }
         }
         if (z) {
-            f = this.f.o(4, 100L);
-            o = this.g.f(0, 200L);
+            f = this.f.n(4, 100L);
+            n = this.g.f(0, 200L);
         } else {
-            o = this.f.o(0, 200L);
+            n = this.f.n(0, 200L);
             f = this.g.f(8, 100L);
         }
-        ny2 ny2Var = new ny2();
-        ny2Var.d(f, o);
-        ny2Var.h();
+        ec3 ec3Var = new ec3();
+        ec3Var.d(f, n);
+        ec3Var.h();
     }
 
     void w() {
-        m2.a aVar = this.n;
+        f2.a aVar = this.n;
         if (aVar != null) {
             aVar.b(this.m);
             this.m = null;
@@ -602,9 +602,9 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
 
     public void x(boolean z) {
         View view;
-        ny2 ny2Var = this.x;
-        if (ny2Var != null) {
-            ny2Var.a();
+        ec3 ec3Var = this.x;
+        if (ec3Var != null) {
+            ec3Var.a();
         }
         if (this.r != 0 || (!this.y && !z)) {
             this.A.b(null);
@@ -612,31 +612,31 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
         }
         this.e.setAlpha(1.0f);
         this.e.setTransitioning(true);
-        ny2 ny2Var2 = new ny2();
+        ec3 ec3Var2 = new ec3();
         float f = -this.e.getHeight();
         if (z) {
             this.e.getLocationInWindow(new int[]{0, 0});
             f -= r5[1];
         }
-        my2 l = ix2.e(this.e).l(f);
+        dc3 l = ab3.e(this.e).l(f);
         l.j(this.C);
-        ny2Var2.c(l);
+        ec3Var2.c(l);
         if (this.s && (view = this.h) != null) {
-            ny2Var2.c(ix2.e(view).l(f));
+            ec3Var2.c(ab3.e(view).l(f));
         }
-        ny2Var2.f(D);
-        ny2Var2.e(250L);
-        ny2Var2.g(this.A);
-        this.x = ny2Var2;
-        ny2Var2.h();
+        ec3Var2.f(D);
+        ec3Var2.e(250L);
+        ec3Var2.g(this.A);
+        this.x = ec3Var2;
+        ec3Var2.h();
     }
 
     public void y(boolean z) {
         View view;
         View view2;
-        ny2 ny2Var = this.x;
-        if (ny2Var != null) {
-            ny2Var.a();
+        ec3 ec3Var = this.x;
+        if (ec3Var != null) {
+            ec3Var.a();
         }
         this.e.setVisibility(0);
         if (this.r == 0 && (this.y || z)) {
@@ -647,19 +647,19 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
                 f -= r5[1];
             }
             this.e.setTranslationY(f);
-            ny2 ny2Var2 = new ny2();
-            my2 l = ix2.e(this.e).l(0.0f);
+            ec3 ec3Var2 = new ec3();
+            dc3 l = ab3.e(this.e).l(0.0f);
             l.j(this.C);
-            ny2Var2.c(l);
+            ec3Var2.c(l);
             if (this.s && (view2 = this.h) != null) {
                 view2.setTranslationY(f);
-                ny2Var2.c(ix2.e(this.h).l(0.0f));
+                ec3Var2.c(ab3.e(this.h).l(0.0f));
             }
-            ny2Var2.f(E);
-            ny2Var2.e(250L);
-            ny2Var2.g(this.B);
-            this.x = ny2Var2;
-            ny2Var2.h();
+            ec3Var2.f(E);
+            ec3Var2.e(250L);
+            ec3Var2.g(this.B);
+            this.x = ec3Var2;
+            ec3Var2.h();
         } else {
             this.e.setAlpha(1.0f);
             this.e.setTranslationY(0.0f);
@@ -670,7 +670,7 @@ public class j extends ActionBar implements ActionBarOverlayLayout.d {
         }
         ActionBarOverlayLayout actionBarOverlayLayout = this.d;
         if (actionBarOverlayLayout != null) {
-            ix2.n0(actionBarOverlayLayout);
+            ab3.g0(actionBarOverlayLayout);
         }
     }
 

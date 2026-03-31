@@ -1,24 +1,52 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class ii3 extends ni3 {
-    final /* synthetic */ String q;
-    final /* synthetic */ Object r;
-    final /* synthetic */ gj3 s;
+import android.os.Handler;
+import android.os.Looper;
+import java.util.concurrent.Executor;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    ii3(gj3 gj3Var, boolean z, int i, String str, Object obj, Object obj2, Object obj3) {
-        super(gj3Var, false);
-        this.s = gj3Var;
-        this.q = str;
-        this.r = obj;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class ii3 implements kz2 {
+    private final on2 a;
+    private final m90 b;
+    final Handler c = new Handler(Looper.getMainLooper());
+    private final Executor d = new a();
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements Executor {
+        a() {
+        }
+
+        @Override // java.util.concurrent.Executor
+        public void execute(Runnable runnable) {
+            ii3.this.c.post(runnable);
+        }
     }
 
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.s.i;
-        ((eh3) kw1.l(eh3Var)).logHealthData(5, this.q, rp1.V(this.r), rp1.V(null), rp1.V(null));
+    public ii3(Executor executor) {
+        on2 on2Var = new on2(executor);
+        this.a = on2Var;
+        this.b = ym0.b(on2Var);
+    }
+
+    @Override // defpackage.kz2
+    public m90 a() {
+        return this.b;
+    }
+
+    @Override // defpackage.kz2
+    public Executor b() {
+        return this.d;
+    }
+
+    @Override // defpackage.kz2
+    public /* synthetic */ void d(Runnable runnable) {
+        jz2.a(this, runnable);
+    }
+
+    @Override // defpackage.kz2
+    /* renamed from: e, reason: merged with bridge method [inline-methods] */
+    public on2 c() {
+        return this.a;
     }
 }

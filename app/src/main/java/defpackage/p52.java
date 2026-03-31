@@ -1,130 +1,19 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.PorterDuff;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
+import defpackage.n52;
+import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class p52 extends Drawable implements ke2, up2 {
-    private b m;
-
-    @Override // android.graphics.drawable.Drawable
-    /* renamed from: a, reason: merged with bridge method [inline-methods] */
-    public p52 mutate() {
-        this.m = new b(this.m);
-        return this;
+public abstract class p52 {
+    public static final n52 a() {
+        return new jo1(null, true, 1, null);
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void draw(Canvas canvas) {
-        b bVar = this.m;
-        if (bVar.b) {
-            bVar.a.draw(canvas);
-        }
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public Drawable.ConstantState getConstantState() {
-        return this.m;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getOpacity() {
-        return this.m.a.getOpacity();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public boolean isStateful() {
-        return true;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    protected void onBoundsChange(Rect rect) {
-        super.onBoundsChange(rect);
-        this.m.a.setBounds(rect);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    protected boolean onStateChange(int[] iArr) {
-        boolean onStateChange = super.onStateChange(iArr);
-        if (this.m.a.setState(iArr)) {
-            onStateChange = true;
-        }
-        boolean f = r52.f(iArr);
-        b bVar = this.m;
-        if (bVar.b == f) {
-            return onStateChange;
-        }
-        bVar.b = f;
-        return true;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setAlpha(int i) {
-        this.m.a.setAlpha(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setColorFilter(ColorFilter colorFilter) {
-        this.m.a.setColorFilter(colorFilter);
-    }
-
-    @Override // defpackage.ke2
-    public void setShapeAppearanceModel(he2 he2Var) {
-        this.m.a.setShapeAppearanceModel(he2Var);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setTint(int i) {
-        this.m.a.setTint(i);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setTintList(ColorStateList colorStateList) {
-        this.m.a.setTintList(colorStateList);
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setTintMode(PorterDuff.Mode mode) {
-        this.m.a.setTintMode(mode);
-    }
-
-    public p52(he2 he2Var) {
-        this(new b(new nd1(he2Var)));
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends Drawable.ConstantState {
-        nd1 a;
-        boolean b;
-
-        public b(nd1 nd1Var) {
-            this.a = nd1Var;
-            this.b = false;
-        }
-
-        @Override // android.graphics.drawable.Drawable.ConstantState
-        /* renamed from: a, reason: merged with bridge method [inline-methods] */
-        public p52 newDrawable() {
-            return new p52(new b(this));
-        }
-
-        @Override // android.graphics.drawable.Drawable.ConstantState
-        public int getChangingConfigurations() {
-            return 0;
-        }
-
-        public b(b bVar) {
-            this.a = (nd1) bVar.a.getConstantState().newDrawable();
-            this.b = bVar.b;
-        }
-    }
-
-    private p52(b bVar) {
-        this.m = bVar;
+    public static final jo1 b(n52.b... bVarArr) {
+        k61.e(bVarArr, "pairs");
+        jo1 jo1Var = new jo1(null, false, 1, null);
+        jo1Var.g((n52.b[]) Arrays.copyOf(bVarArr, bVarArr.length));
+        return jo1Var;
     }
 }

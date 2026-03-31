@@ -1,16 +1,15 @@
 package defpackage;
 
-import net.metaquotes.channels.b2;
-import net.metaquotes.metatrader4.notification.FCMService;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class il0 {
-    public static void a(FCMService fCMService, b2 b2Var) {
-        fCMService.x = b2Var;
-    }
-
-    public static void b(FCMService fCMService, pe1 pe1Var) {
-        fCMService.w = pe1Var;
+    public static Object a(Object obj, Class cls) {
+        if (obj instanceof xw0) {
+            return cls.cast(obj);
+        }
+        if (obj instanceof yw0) {
+            return a(((yw0) obj).e(), cls);
+        }
+        throw new IllegalStateException(String.format("Given component holder %s does not implement %s or %s", obj.getClass(), xw0.class, yw0.class));
     }
 }

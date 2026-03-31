@@ -5,15 +5,15 @@ import android.graphics.Bitmap;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.RatingBar;
-import defpackage.d02;
+import defpackage.n92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AppCompatRatingBar extends RatingBar {
     private final l m;
 
     public AppCompatRatingBar(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.G);
+        this(context, attributeSet, n92.H);
     }
 
     @Override // android.widget.RatingBar, android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View

@@ -1,73 +1,35 @@
 package defpackage;
 
 import java.util.Iterator;
-import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ym2 implements vb2 {
-    private final vb2 a;
-    private final lr0 b;
+public abstract class ym2 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a implements Iterator, f41 {
-        private final Iterator m;
-        private int n = -1;
-        private Object o;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements um2 {
+        final /* synthetic */ bw0 a;
 
-        a() {
-            this.m = ym2.this.a.iterator();
+        public a(bw0 bw0Var) {
+            this.a = bw0Var;
         }
 
-        private final void b() {
-            if (this.m.hasNext()) {
-                Object next = this.m.next();
-                if (((Boolean) ym2.this.b.g(next)).booleanValue()) {
-                    this.n = 1;
-                    this.o = next;
-                    return;
-                }
-            }
-            this.n = 0;
-        }
-
-        @Override // java.util.Iterator
-        public boolean hasNext() {
-            if (this.n == -1) {
-                b();
-            }
-            return this.n == 1;
-        }
-
-        @Override // java.util.Iterator
-        public Object next() {
-            if (this.n == -1) {
-                b();
-            }
-            if (this.n == 0) {
-                throw new NoSuchElementException();
-            }
-            Object obj = this.o;
-            this.o = null;
-            this.n = -1;
-            return obj;
-        }
-
-        @Override // java.util.Iterator
-        public void remove() {
-            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        @Override // defpackage.um2
+        public Iterator iterator() {
+            return ym2.a(this.a);
         }
     }
 
-    public ym2(vb2 vb2Var, lr0 lr0Var) {
-        v11.e(vb2Var, "sequence");
-        v11.e(lr0Var, "predicate");
-        this.a = vb2Var;
-        this.b = lr0Var;
+    public static final Iterator a(bw0 bw0Var) {
+        k61.e(bw0Var, "block");
+        vm2 vm2Var = new vm2();
+        vm2Var.h(l61.a(bw0Var, vm2Var, vm2Var));
+        return vm2Var;
     }
 
-    @Override // defpackage.vb2
-    public Iterator iterator() {
-        return new a();
+    public static um2 b(bw0 bw0Var) {
+        k61.e(bw0Var, "block");
+        return new a(bw0Var);
     }
 }

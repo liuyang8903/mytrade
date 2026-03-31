@@ -1,40 +1,27 @@
 package defpackage;
 
-import defpackage.b52;
-import defpackage.wi;
-import java.util.concurrent.ExecutionException;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class xp2 implements Runnable {
-    private final j71 m;
-    private final wi n;
+public final class xp2 extends a0 {
+    public long a = -1;
+    public s80 b;
 
-    public xp2(j71 j71Var, wi wiVar) {
-        v11.e(j71Var, "futureToObserve");
-        v11.e(wiVar, "continuation");
-        this.m = j71Var;
-        this.n = wiVar;
+    @Override // defpackage.a0
+    /* renamed from: c, reason: merged with bridge method [inline-methods] */
+    public boolean a(vp2 vp2Var) {
+        if (this.a >= 0) {
+            return false;
+        }
+        this.a = vp2Var.Z();
+        return true;
     }
 
-    @Override // java.lang.Runnable
-    public void run() {
-        Throwable f;
-        Object e;
-        if (this.m.isCancelled()) {
-            wi.a.a(this.n, null, 1, null);
-            return;
-        }
-        try {
-            wi wiVar = this.n;
-            b52.a aVar = b52.m;
-            e = a53.e(this.m);
-            wiVar.i(b52.a(e));
-        } catch (ExecutionException e2) {
-            wi wiVar2 = this.n;
-            b52.a aVar2 = b52.m;
-            f = a53.f(e2);
-            wiVar2.i(b52.a(g52.a(f)));
-        }
+    @Override // defpackage.a0
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
+    public s80[] b(vp2 vp2Var) {
+        long j = this.a;
+        this.a = -1L;
+        this.b = null;
+        return vp2Var.Y(j);
     }
 }

@@ -7,348 +7,400 @@ import android.graphics.drawable.Drawable;
 import android.graphics.drawable.InsetDrawable;
 import android.graphics.drawable.LayerDrawable;
 import android.graphics.drawable.RippleDrawable;
-import android.os.Build;
-import defpackage.az2;
-import defpackage.c02;
-import defpackage.gd1;
-import defpackage.he2;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.ke2;
-import defpackage.lf0;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.p52;
-import defpackage.r52;
+import defpackage.jp2;
+import defpackage.ks2;
+import defpackage.lf2;
+import defpackage.m92;
+import defpackage.mp2;
+import defpackage.pi1;
+import defpackage.rt2;
+import defpackage.tb2;
+import defpackage.vc3;
+import defpackage.xi1;
+import defpackage.yi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class a {
-    private static final boolean u;
-    private static final boolean v;
     private final MaterialButton a;
-    private he2 b;
-    private int c;
-    private int d;
-    private int e;
+    private jp2 b;
+    private rt2 c;
+    private ks2 d;
+    private yi1.d e;
     private int f;
     private int g;
     private int h;
-    private PorterDuff.Mode i;
-    private ColorStateList j;
-    private ColorStateList k;
-    private ColorStateList l;
-    private Drawable m;
-    private boolean q;
-    private LayerDrawable s;
-    private int t;
-    private boolean n = false;
-    private boolean o = false;
-    private boolean p = false;
-    private boolean r = true;
+    private int i;
+    private int j;
+    private int k;
+    private PorterDuff.Mode l;
+    private ColorStateList m;
+    private ColorStateList n;
+    private ColorStateList o;
+    private Drawable p;
+    private boolean t;
+    private LayerDrawable v;
+    private int w;
+    private boolean q = false;
+    private boolean r = false;
+    private boolean s = false;
+    private boolean u = true;
 
-    static {
-        int i = Build.VERSION.SDK_INT;
-        u = true;
-        v = i <= 22;
-    }
-
-    a(MaterialButton materialButton, he2 he2Var) {
+    a(MaterialButton materialButton, jp2 jp2Var) {
         this.a = materialButton;
-        this.b = he2Var;
+        this.b = jp2Var;
     }
 
-    private void G(int i, int i2) {
-        int H = ix2.H(this.a);
+    private void L(int i, int i2) {
+        int paddingStart = this.a.getPaddingStart();
         int paddingTop = this.a.getPaddingTop();
-        int G = ix2.G(this.a);
+        int paddingEnd = this.a.getPaddingEnd();
         int paddingBottom = this.a.getPaddingBottom();
-        int i3 = this.e;
-        int i4 = this.f;
-        this.f = i2;
-        this.e = i;
-        if (!this.o) {
-            H();
+        int i3 = this.h;
+        int i4 = this.i;
+        this.i = i2;
+        this.h = i;
+        if (!this.r) {
+            M();
         }
-        ix2.F0(this.a, H, (paddingTop + i) - i3, G, (paddingBottom + i2) - i4);
+        this.a.setPaddingRelative(paddingStart, (paddingTop + i) - i3, paddingEnd, (paddingBottom + i2) - i4);
     }
 
-    private void H() {
+    private void M() {
         this.a.setInternalBackground(a());
-        nd1 f = f();
-        if (f != null) {
-            f.a0(this.t);
-            f.setState(this.a.getDrawableState());
+        yi1 g = g();
+        if (g != null) {
+            g.h0(this.w);
+            g.setState(this.a.getDrawableState());
         }
     }
 
-    private void I(he2 he2Var) {
-        if (v && !this.o) {
-            int H = ix2.H(this.a);
-            int paddingTop = this.a.getPaddingTop();
-            int G = ix2.G(this.a);
-            int paddingBottom = this.a.getPaddingBottom();
-            H();
-            ix2.F0(this.a, H, paddingTop, G, paddingBottom);
-            return;
+    private void N() {
+        yi1 g = g();
+        if (g != null) {
+            rt2 rt2Var = this.c;
+            if (rt2Var != null) {
+                g.r0(rt2Var);
+            } else {
+                g.setShapeAppearanceModel(this.b);
+            }
+            ks2 ks2Var = this.d;
+            if (ks2Var != null) {
+                g.g0(ks2Var);
+            }
         }
-        if (f() != null) {
-            f().setShapeAppearanceModel(he2Var);
+        yi1 p = p();
+        if (p != null) {
+            rt2 rt2Var2 = this.c;
+            if (rt2Var2 != null) {
+                p.r0(rt2Var2);
+            } else {
+                p.setShapeAppearanceModel(this.b);
+            }
+            ks2 ks2Var2 = this.d;
+            if (ks2Var2 != null) {
+                p.g0(ks2Var2);
+            }
         }
-        if (n() != null) {
-            n().setShapeAppearanceModel(he2Var);
-        }
-        if (e() != null) {
-            e().setShapeAppearanceModel(he2Var);
-        }
-    }
-
-    private void K() {
-        nd1 f = f();
-        nd1 n = n();
+        mp2 f = f();
         if (f != null) {
-            f.k0(this.h, this.k);
-            if (n != null) {
-                n.j0(this.h, this.n ? gd1.d(this.a, c02.w) : 0);
+            f.setShapeAppearanceModel(this.b);
+            if (f instanceof yi1) {
+                yi1 yi1Var = (yi1) f;
+                rt2 rt2Var3 = this.c;
+                if (rt2Var3 != null) {
+                    yi1Var.r0(rt2Var3);
+                }
+                ks2 ks2Var3 = this.d;
+                if (ks2Var3 != null) {
+                    yi1Var.g0(ks2Var3);
+                }
             }
         }
     }
 
-    private InsetDrawable L(Drawable drawable) {
-        return new InsetDrawable(drawable, this.c, this.e, this.d, this.f);
+    private void O() {
+        yi1 g = g();
+        yi1 p = p();
+        if (g != null) {
+            g.t0(this.k, this.n);
+            if (p != null) {
+                p.s0(this.k, this.q ? pi1.d(this.a, m92.p) : 0);
+            }
+        }
+    }
+
+    private InsetDrawable P(Drawable drawable) {
+        return new InsetDrawable(drawable, this.f, this.h, this.g, this.i);
     }
 
     private Drawable a() {
-        nd1 nd1Var = new nd1(this.b);
-        nd1Var.Q(this.a.getContext());
-        lf0.o(nd1Var, this.j);
-        PorterDuff.Mode mode = this.i;
+        yi1 yi1Var = new yi1(this.b);
+        rt2 rt2Var = this.c;
+        if (rt2Var != null) {
+            yi1Var.r0(rt2Var);
+        }
+        ks2 ks2Var = this.d;
+        if (ks2Var != null) {
+            yi1Var.g0(ks2Var);
+        }
+        yi1.d dVar = this.e;
+        if (dVar != null) {
+            yi1Var.k0(dVar);
+        }
+        yi1Var.W(this.a.getContext());
+        yi1Var.setTintList(this.m);
+        PorterDuff.Mode mode = this.l;
         if (mode != null) {
-            lf0.p(nd1Var, mode);
+            yi1Var.setTintMode(mode);
         }
-        nd1Var.k0(this.h, this.k);
-        nd1 nd1Var2 = new nd1(this.b);
-        nd1Var2.setTint(0);
-        nd1Var2.j0(this.h, this.n ? gd1.d(this.a, c02.w) : 0);
-        if (u) {
-            nd1 nd1Var3 = new nd1(this.b);
-            this.m = nd1Var3;
-            lf0.n(nd1Var3, -1);
-            RippleDrawable rippleDrawable = new RippleDrawable(r52.e(this.l), L(new LayerDrawable(new Drawable[]{nd1Var2, nd1Var})), this.m);
-            this.s = rippleDrawable;
-            return rippleDrawable;
+        yi1Var.t0(this.k, this.n);
+        yi1 yi1Var2 = new yi1(this.b);
+        rt2 rt2Var2 = this.c;
+        if (rt2Var2 != null) {
+            yi1Var2.r0(rt2Var2);
         }
-        p52 p52Var = new p52(this.b);
-        this.m = p52Var;
-        lf0.o(p52Var, r52.e(this.l));
-        LayerDrawable layerDrawable = new LayerDrawable(new Drawable[]{nd1Var2, nd1Var, this.m});
-        this.s = layerDrawable;
-        return L(layerDrawable);
+        ks2 ks2Var2 = this.d;
+        if (ks2Var2 != null) {
+            yi1Var2.g0(ks2Var2);
+        }
+        yi1Var2.setTint(0);
+        yi1Var2.s0(this.k, this.q ? pi1.d(this.a, m92.p) : 0);
+        yi1 yi1Var3 = new yi1(this.b);
+        this.p = yi1Var3;
+        rt2 rt2Var3 = this.c;
+        if (rt2Var3 != null) {
+            yi1Var3.r0(rt2Var3);
+        }
+        ks2 ks2Var3 = this.d;
+        if (ks2Var3 != null) {
+            ((yi1) this.p).g0(ks2Var3);
+        }
+        this.p.setTint(-1);
+        RippleDrawable rippleDrawable = new RippleDrawable(lf2.d(this.o), P(new LayerDrawable(new Drawable[]{yi1Var2, yi1Var})), this.p);
+        this.v = rippleDrawable;
+        return rippleDrawable;
     }
 
-    private nd1 g(boolean z) {
-        LayerDrawable layerDrawable = this.s;
+    private yi1 h(boolean z) {
+        LayerDrawable layerDrawable = this.v;
         if (layerDrawable == null || layerDrawable.getNumberOfLayers() <= 0) {
             return null;
         }
-        return u ? (nd1) ((LayerDrawable) ((InsetDrawable) this.s.getDrawable(0)).getDrawable()).getDrawable(!z ? 1 : 0) : (nd1) this.s.getDrawable(!z ? 1 : 0);
+        return (yi1) ((LayerDrawable) ((InsetDrawable) this.v.getDrawable(0)).getDrawable()).getDrawable(!z ? 1 : 0);
     }
 
-    private nd1 n() {
-        return g(true);
+    private yi1 p() {
+        return h(true);
     }
 
-    void A(boolean z) {
-        this.n = z;
-        K();
+    public void A(int i) {
+        L(this.h, i);
     }
 
-    void B(ColorStateList colorStateList) {
-        if (this.k != colorStateList) {
-            this.k = colorStateList;
-            K();
-        }
+    public void B(int i) {
+        L(i, this.i);
     }
 
-    void C(int i) {
-        if (this.h != i) {
-            this.h = i;
-            K();
-        }
-    }
-
-    void D(ColorStateList colorStateList) {
-        if (this.j != colorStateList) {
-            this.j = colorStateList;
-            if (f() != null) {
-                lf0.o(f(), this.j);
+    void C(ColorStateList colorStateList) {
+        if (this.o != colorStateList) {
+            this.o = colorStateList;
+            if (this.a.getBackground() instanceof RippleDrawable) {
+                ((RippleDrawable) this.a.getBackground()).setColor(lf2.d(colorStateList));
             }
         }
     }
 
-    void E(PorterDuff.Mode mode) {
-        if (this.i != mode) {
-            this.i = mode;
-            if (f() == null || this.i == null) {
+    void D(jp2 jp2Var) {
+        this.b = jp2Var;
+        this.c = null;
+        N();
+    }
+
+    void E(boolean z) {
+        this.q = z;
+        O();
+    }
+
+    void F(rt2 rt2Var) {
+        this.c = rt2Var;
+        N();
+    }
+
+    void G(ColorStateList colorStateList) {
+        if (this.n != colorStateList) {
+            this.n = colorStateList;
+            O();
+        }
+    }
+
+    void H(int i) {
+        if (this.k != i) {
+            this.k = i;
+            O();
+        }
+    }
+
+    void I(ColorStateList colorStateList) {
+        if (this.m != colorStateList) {
+            this.m = colorStateList;
+            if (g() != null) {
+                g().setTintList(this.m);
+            }
+        }
+    }
+
+    void J(PorterDuff.Mode mode) {
+        if (this.l != mode) {
+            this.l = mode;
+            if (g() == null || this.l == null) {
                 return;
             }
-            lf0.p(f(), this.i);
+            g().setTintMode(this.l);
         }
     }
 
-    void F(boolean z) {
-        this.r = z;
-    }
-
-    void J(int i, int i2) {
-        Drawable drawable = this.m;
-        if (drawable != null) {
-            drawable.setBounds(this.c, this.e, i2 - this.d, i - this.f);
-        }
+    void K(boolean z) {
+        this.u = z;
     }
 
     int b() {
-        return this.g;
-    }
-
-    public int c() {
-        return this.f;
-    }
-
-    public int d() {
-        return this.e;
-    }
-
-    public ke2 e() {
-        LayerDrawable layerDrawable = this.s;
-        if (layerDrawable == null || layerDrawable.getNumberOfLayers() <= 1) {
-            return null;
-        }
-        return this.s.getNumberOfLayers() > 2 ? (ke2) this.s.getDrawable(2) : (ke2) this.s.getDrawable(1);
-    }
-
-    nd1 f() {
-        return g(false);
-    }
-
-    ColorStateList h() {
-        return this.l;
-    }
-
-    he2 i() {
-        return this.b;
-    }
-
-    ColorStateList j() {
-        return this.k;
-    }
-
-    int k() {
-        return this.h;
-    }
-
-    ColorStateList l() {
         return this.j;
     }
 
-    PorterDuff.Mode m() {
+    ks2 c() {
+        return this.d;
+    }
+
+    public int d() {
         return this.i;
     }
 
-    boolean o() {
+    public int e() {
+        return this.h;
+    }
+
+    public mp2 f() {
+        LayerDrawable layerDrawable = this.v;
+        if (layerDrawable == null || layerDrawable.getNumberOfLayers() <= 1) {
+            return null;
+        }
+        return this.v.getNumberOfLayers() > 2 ? (mp2) this.v.getDrawable(2) : (mp2) this.v.getDrawable(1);
+    }
+
+    yi1 g() {
+        return h(false);
+    }
+
+    ColorStateList i() {
         return this.o;
     }
 
-    boolean p() {
-        return this.q;
+    jp2 j() {
+        return this.b;
+    }
+
+    rt2 k() {
+        return this.c;
+    }
+
+    ColorStateList l() {
+        return this.n;
+    }
+
+    int m() {
+        return this.k;
+    }
+
+    ColorStateList n() {
+        return this.m;
+    }
+
+    PorterDuff.Mode o() {
+        return this.l;
     }
 
     boolean q() {
         return this.r;
     }
 
-    void r(TypedArray typedArray) {
-        this.c = typedArray.getDimensionPixelOffset(j22.M4, 0);
-        this.d = typedArray.getDimensionPixelOffset(j22.N4, 0);
-        this.e = typedArray.getDimensionPixelOffset(j22.O4, 0);
-        this.f = typedArray.getDimensionPixelOffset(j22.P4, 0);
-        int i = j22.T4;
+    boolean r() {
+        return this.t;
+    }
+
+    boolean s() {
+        return this.u;
+    }
+
+    void t(TypedArray typedArray) {
+        this.f = typedArray.getDimensionPixelOffset(tb2.A4, 0);
+        this.g = typedArray.getDimensionPixelOffset(tb2.B4, 0);
+        this.h = typedArray.getDimensionPixelOffset(tb2.C4, 0);
+        this.i = typedArray.getDimensionPixelOffset(tb2.D4, 0);
+        int i = tb2.H4;
         if (typedArray.hasValue(i)) {
             int dimensionPixelSize = typedArray.getDimensionPixelSize(i, -1);
-            this.g = dimensionPixelSize;
-            z(this.b.w(dimensionPixelSize));
-            this.p = true;
+            this.j = dimensionPixelSize;
+            D(this.b.x(dimensionPixelSize));
+            this.s = true;
         }
-        this.h = typedArray.getDimensionPixelSize(j22.d5, 0);
-        this.i = az2.p(typedArray.getInt(j22.S4, -1), PorterDuff.Mode.SRC_IN);
-        this.j = md1.a(this.a.getContext(), typedArray, j22.R4);
-        this.k = md1.a(this.a.getContext(), typedArray, j22.c5);
-        this.l = md1.a(this.a.getContext(), typedArray, j22.b5);
-        this.q = typedArray.getBoolean(j22.Q4, false);
-        this.t = typedArray.getDimensionPixelSize(j22.U4, 0);
-        this.r = typedArray.getBoolean(j22.e5, true);
-        int H = ix2.H(this.a);
+        this.k = typedArray.getDimensionPixelSize(tb2.T4, 0);
+        this.l = vc3.n(typedArray.getInt(tb2.G4, -1), PorterDuff.Mode.SRC_IN);
+        this.m = xi1.a(this.a.getContext(), typedArray, tb2.F4);
+        this.n = xi1.a(this.a.getContext(), typedArray, tb2.S4);
+        this.o = xi1.a(this.a.getContext(), typedArray, tb2.Q4);
+        this.t = typedArray.getBoolean(tb2.E4, false);
+        this.w = typedArray.getDimensionPixelSize(tb2.I4, 0);
+        this.u = typedArray.getBoolean(tb2.U4, true);
+        int paddingStart = this.a.getPaddingStart();
         int paddingTop = this.a.getPaddingTop();
-        int G = ix2.G(this.a);
+        int paddingEnd = this.a.getPaddingEnd();
         int paddingBottom = this.a.getPaddingBottom();
-        if (typedArray.hasValue(j22.L4)) {
-            t();
+        if (typedArray.hasValue(tb2.y4)) {
+            v();
         } else {
-            H();
+            M();
         }
-        ix2.F0(this.a, H + this.c, paddingTop + this.e, G + this.d, paddingBottom + this.f);
+        this.a.setPaddingRelative(paddingStart + this.f, paddingTop + this.h, paddingEnd + this.g, paddingBottom + this.i);
     }
 
-    void s(int i) {
-        if (f() != null) {
-            f().setTint(i);
+    void u(int i) {
+        if (g() != null) {
+            g().setTint(i);
         }
     }
 
-    void t() {
-        this.o = true;
-        this.a.setSupportBackgroundTintList(this.j);
-        this.a.setSupportBackgroundTintMode(this.i);
+    void v() {
+        this.r = true;
+        this.a.setSupportBackgroundTintList(this.m);
+        this.a.setSupportBackgroundTintMode(this.l);
     }
 
-    void u(boolean z) {
-        this.q = z;
+    void w(boolean z) {
+        this.t = z;
     }
 
-    void v(int i) {
-        if (this.p && this.g == i) {
+    void x(int i) {
+        if (this.s && this.j == i) {
             return;
         }
-        this.g = i;
-        this.p = true;
-        z(this.b.w(i));
+        this.j = i;
+        this.s = true;
+        D(this.b.x(i));
     }
 
-    public void w(int i) {
-        G(this.e, i);
-    }
-
-    public void x(int i) {
-        G(i, this.f);
-    }
-
-    void y(ColorStateList colorStateList) {
-        if (this.l != colorStateList) {
-            this.l = colorStateList;
-            boolean z = u;
-            if (z && (this.a.getBackground() instanceof RippleDrawable)) {
-                ((RippleDrawable) this.a.getBackground()).setColor(r52.e(colorStateList));
-            } else {
-                if (z || !(this.a.getBackground() instanceof p52)) {
-                    return;
-                }
-                ((p52) this.a.getBackground()).setTintList(r52.e(colorStateList));
-            }
+    void y(yi1.d dVar) {
+        this.e = dVar;
+        yi1 g = g();
+        if (g != null) {
+            g.k0(dVar);
         }
     }
 
-    void z(he2 he2Var) {
-        this.b = he2Var;
-        I(he2Var);
+    void z(ks2 ks2Var) {
+        this.d = ks2Var;
+        if (this.c != null) {
+            N();
+        }
     }
 }

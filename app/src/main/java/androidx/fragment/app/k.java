@@ -7,10 +7,10 @@ import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.s22;
-import defpackage.tq0;
+import defpackage.cc2;
+import defpackage.ru0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class k implements LayoutInflater.Factory2 {
     final FragmentManager m;
@@ -34,12 +34,12 @@ class k implements LayoutInflater.Factory2 {
             return null;
         }
         String attributeValue = attributeSet.getAttributeValue(null, "class");
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, s22.a);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, cc2.a);
         if (attributeValue == null) {
-            attributeValue = obtainStyledAttributes.getString(s22.b);
+            attributeValue = obtainStyledAttributes.getString(cc2.b);
         }
-        int resourceId = obtainStyledAttributes.getResourceId(s22.c, -1);
-        String string = obtainStyledAttributes.getString(s22.d);
+        int resourceId = obtainStyledAttributes.getResourceId(cc2.c, -1);
+        String string = obtainStyledAttributes.getString(cc2.d);
         obtainStyledAttributes.recycle();
         if (attributeValue == null || !i.b(context.getClassLoader(), attributeValue)) {
             return null;
@@ -85,7 +85,7 @@ class k implements LayoutInflater.Factory2 {
             }
         }
         ViewGroup viewGroup = (ViewGroup) view;
-        tq0.g(g0, viewGroup);
+        ru0.g(g0, viewGroup);
         g0.T = viewGroup;
         u.m();
         u.j();
@@ -103,7 +103,7 @@ class k implements LayoutInflater.Factory2 {
         return g0.U;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnAttachStateChangeListener {
         final /* synthetic */ o m;
 

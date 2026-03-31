@@ -5,13 +5,13 @@ import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Looper;
 import com.google.android.gms.common.internal.b;
-import defpackage.fj3;
+import defpackage.jz3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class f3 extends com.google.android.gms.common.internal.b {
-    public f3(Context context, Looper looper, b.a aVar, b.InterfaceC0070b interfaceC0070b) {
-        super(context, looper, 93, aVar, interfaceC0070b, null);
+    public f3(Context context, Looper looper, b.a aVar, b.InterfaceC0064b interfaceC0064b) {
+        super(context, looper, 93, aVar, interfaceC0064b, null);
     }
 
     @Override // com.google.android.gms.common.internal.b
@@ -24,7 +24,7 @@ public final class f3 extends com.google.android.gms.common.internal.b {
         return "com.google.android.gms.measurement.START";
     }
 
-    @Override // com.google.android.gms.common.internal.b
+    @Override // com.google.android.gms.common.internal.b, v5.f
     public final int k() {
         return com.google.android.gms.common.d.a;
     }
@@ -35,6 +35,6 @@ public final class f3 extends com.google.android.gms.common.internal.b {
             return null;
         }
         IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.measurement.internal.IMeasurementService");
-        return queryLocalInterface instanceof fj3 ? (fj3) queryLocalInterface : new a3(iBinder);
+        return queryLocalInterface instanceof jz3 ? (jz3) queryLocalInterface : new a3(iBinder);
     }
 }

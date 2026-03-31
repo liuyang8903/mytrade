@@ -1,9 +1,21 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface t51 {
-    boolean a();
+public final class t51 implements do0 {
+    private static final t51 b = new t51(null);
+    private final Object a;
 
-    Object getValue();
+    private t51(Object obj) {
+        this.a = obj;
+    }
+
+    public static do0 a(Object obj) {
+        return new t51(w42.c(obj, "instance cannot be null"));
+    }
+
+    @Override // defpackage.y72
+    public Object get() {
+        return this.a;
+    }
 }

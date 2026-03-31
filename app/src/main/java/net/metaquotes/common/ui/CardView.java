@@ -11,10 +11,10 @@ import android.os.Handler;
 import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.widget.FrameLayout;
-import defpackage.l22;
+import defpackage.vb2;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CardView extends FrameLayout {
     private int A;
@@ -38,7 +38,7 @@ public class CardView extends FrameLayout {
     private boolean y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -64,7 +64,7 @@ public class CardView extends FrameLayout {
 
     private void b(Context context, AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, l22.D);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, vb2.D);
             this.n = obtainStyledAttributes.getColor(2, this.n);
             this.o = obtainStyledAttributes.getDimension(5, this.o);
             this.p = obtainStyledAttributes.getDimension(4, this.p);

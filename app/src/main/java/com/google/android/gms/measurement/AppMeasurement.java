@@ -7,22 +7,22 @@ import com.google.android.gms.common.util.VisibleForTesting;
 import com.google.android.gms.internal.measurement.zzcl;
 import com.google.android.gms.measurement.internal.n4;
 import com.google.firebase.analytics.FirebaseAnalytics;
-import defpackage.kw1;
-import defpackage.qm3;
-import defpackage.vo3;
+import defpackage.u24;
+import defpackage.x42;
+import defpackage.y44;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class AppMeasurement {
     private static volatile AppMeasurement b;
     private final c a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class ConditionalUserProperty {
 
         @Keep
@@ -74,23 +74,23 @@ public class AppMeasurement {
         public Object mValue;
 
         ConditionalUserProperty(Bundle bundle) {
-            kw1.l(bundle);
-            this.mAppId = (String) qm3.a(bundle, "app_id", String.class, null);
-            this.mOrigin = (String) qm3.a(bundle, "origin", String.class, null);
-            this.mName = (String) qm3.a(bundle, "name", String.class, null);
-            this.mValue = qm3.a(bundle, "value", Object.class, null);
-            this.mTriggerEventName = (String) qm3.a(bundle, "trigger_event_name", String.class, null);
-            this.mTriggerTimeout = ((Long) qm3.a(bundle, "trigger_timeout", Long.class, 0L)).longValue();
-            this.mTimedOutEventName = (String) qm3.a(bundle, "timed_out_event_name", String.class, null);
-            this.mTimedOutEventParams = (Bundle) qm3.a(bundle, "timed_out_event_params", Bundle.class, null);
-            this.mTriggeredEventName = (String) qm3.a(bundle, "triggered_event_name", String.class, null);
-            this.mTriggeredEventParams = (Bundle) qm3.a(bundle, "triggered_event_params", Bundle.class, null);
-            this.mTimeToLive = ((Long) qm3.a(bundle, "time_to_live", Long.class, 0L)).longValue();
-            this.mExpiredEventName = (String) qm3.a(bundle, "expired_event_name", String.class, null);
-            this.mExpiredEventParams = (Bundle) qm3.a(bundle, "expired_event_params", Bundle.class, null);
-            this.mActive = ((Boolean) qm3.a(bundle, "active", Boolean.class, Boolean.FALSE)).booleanValue();
-            this.mCreationTimestamp = ((Long) qm3.a(bundle, "creation_timestamp", Long.class, 0L)).longValue();
-            this.mTriggeredTimestamp = ((Long) qm3.a(bundle, "triggered_timestamp", Long.class, 0L)).longValue();
+            x42.l(bundle);
+            this.mAppId = (String) u24.a(bundle, "app_id", String.class, null);
+            this.mOrigin = (String) u24.a(bundle, "origin", String.class, null);
+            this.mName = (String) u24.a(bundle, "name", String.class, null);
+            this.mValue = u24.a(bundle, "value", Object.class, null);
+            this.mTriggerEventName = (String) u24.a(bundle, "trigger_event_name", String.class, null);
+            this.mTriggerTimeout = ((Long) u24.a(bundle, "trigger_timeout", Long.class, 0L)).longValue();
+            this.mTimedOutEventName = (String) u24.a(bundle, "timed_out_event_name", String.class, null);
+            this.mTimedOutEventParams = (Bundle) u24.a(bundle, "timed_out_event_params", Bundle.class, null);
+            this.mTriggeredEventName = (String) u24.a(bundle, "triggered_event_name", String.class, null);
+            this.mTriggeredEventParams = (Bundle) u24.a(bundle, "triggered_event_params", Bundle.class, null);
+            this.mTimeToLive = ((Long) u24.a(bundle, "time_to_live", Long.class, 0L)).longValue();
+            this.mExpiredEventName = (String) u24.a(bundle, "expired_event_name", String.class, null);
+            this.mExpiredEventParams = (Bundle) u24.a(bundle, "expired_event_params", Bundle.class, null);
+            this.mActive = ((Boolean) u24.a(bundle, "active", Boolean.class, Boolean.FALSE)).booleanValue();
+            this.mCreationTimestamp = ((Long) u24.a(bundle, "creation_timestamp", Long.class, 0L)).longValue();
+            this.mTriggeredTimestamp = ((Long) u24.a(bundle, "triggered_timestamp", Long.class, 0L)).longValue();
         }
     }
 
@@ -98,16 +98,16 @@ public class AppMeasurement {
         this.a = new a(n4Var);
     }
 
-    /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
+    /* JADX WARN: Unreachable blocks removed: 1, instructions: 1 */
     @Keep
     @Deprecated
     public static AppMeasurement getInstance(Context context) {
         if (b == null) {
             synchronized (AppMeasurement.class) {
                 if (b == null) {
-                    vo3 vo3Var = (vo3) FirebaseAnalytics.class.getDeclaredMethod("getScionFrontendApiImplementation", Context.class, Bundle.class).invoke(null, context, null);
-                    if (vo3Var != null) {
-                        b = new AppMeasurement(vo3Var);
+                    y44 y44Var = (y44) FirebaseAnalytics.class.getDeclaredMethod("getScionFrontendApiImplementation", Context.class, Bundle.class).invoke(null, context, null);
+                    if (y44Var != null) {
+                        b = new AppMeasurement(y44Var);
                     } else {
                         b = new AppMeasurement(n4.H(context, new zzcl(0L, 0L, true, null, null, null, null, null), null));
                     }
@@ -186,7 +186,7 @@ public class AppMeasurement {
 
     @Keep
     public void setConditionalUserProperty(ConditionalUserProperty conditionalUserProperty) {
-        kw1.l(conditionalUserProperty);
+        x42.l(conditionalUserProperty);
         c cVar = this.a;
         Bundle bundle = new Bundle();
         String str = conditionalUserProperty.mAppId;
@@ -203,7 +203,7 @@ public class AppMeasurement {
         }
         Object obj = conditionalUserProperty.mValue;
         if (obj != null) {
-            qm3.b(bundle, obj);
+            u24.b(bundle, obj);
         }
         String str4 = conditionalUserProperty.mTriggerEventName;
         if (str4 != null) {
@@ -241,7 +241,7 @@ public class AppMeasurement {
         cVar.o(bundle);
     }
 
-    public AppMeasurement(vo3 vo3Var) {
-        this.a = new b(vo3Var);
+    public AppMeasurement(y44 y44Var) {
+        this.a = new b(y44Var);
     }
 }

@@ -7,19 +7,18 @@ import android.content.pm.PackageManager;
 import android.os.Binder;
 import android.os.Bundle;
 import android.util.Log;
-import defpackage.bn2;
-import defpackage.dn2;
-import defpackage.lu1;
-import defpackage.mn2;
-import defpackage.rx1;
+import defpackage.gz2;
+import defpackage.iz2;
+import defpackage.pz2;
+import defpackage.q22;
+import defpackage.v62;
 import java.util.concurrent.Executor;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class r {
-    public static /* synthetic */ void a(Context context, boolean z, dn2 dn2Var) {
-        Object systemService;
+    public static /* synthetic */ void a(Context context, boolean z, iz2 iz2Var) {
         String notificationDelegate;
         try {
             if (!b(context)) {
@@ -27,8 +26,7 @@ abstract class r {
                 return;
             }
             t.e(context, true);
-            systemService = context.getSystemService((Class<Object>) NotificationManager.class);
-            NotificationManager notificationManager = (NotificationManager) systemService;
+            NotificationManager notificationManager = (NotificationManager) context.getSystemService(NotificationManager.class);
             if (z) {
                 notificationManager.setNotificationDelegate("com.google.android.gms");
             } else {
@@ -38,7 +36,7 @@ abstract class r {
                 }
             }
         } finally {
-            dn2Var.e(null);
+            iz2Var.e(null);
         }
     }
 
@@ -50,13 +48,12 @@ abstract class r {
         if (t.c(context)) {
             return;
         }
-        e(new rx1(), context, f(context));
+        e(new v62(), context, f(context));
     }
 
     static boolean d(Context context) {
-        Object systemService;
         String notificationDelegate;
-        if (!lu1.g()) {
+        if (!q22.g()) {
             if (Log.isLoggable("FirebaseMessaging", 3)) {
                 Log.d("FirebaseMessaging", "Platform doesn't support proxying.");
             }
@@ -66,8 +63,7 @@ abstract class r {
             Log.e("FirebaseMessaging", "error retrieving notification delegate for package " + context.getPackageName());
             return false;
         }
-        systemService = context.getSystemService((Class<Object>) NotificationManager.class);
-        notificationDelegate = ((NotificationManager) systemService).getNotificationDelegate();
+        notificationDelegate = ((NotificationManager) context.getSystemService(NotificationManager.class)).getNotificationDelegate();
         if (!"com.google.android.gms".equals(notificationDelegate)) {
             return false;
         }
@@ -78,18 +74,18 @@ abstract class r {
         return true;
     }
 
-    static bn2 e(Executor executor, final Context context, final boolean z) {
-        if (!lu1.g()) {
-            return mn2.e(null);
+    static gz2 e(Executor executor, final Context context, final boolean z) {
+        if (!q22.g()) {
+            return pz2.e(null);
         }
-        final dn2 dn2Var = new dn2();
+        final iz2 iz2Var = new iz2();
         executor.execute(new Runnable() { // from class: com.google.firebase.messaging.q
             @Override // java.lang.Runnable
             public final void run() {
-                r.a(context, z, dn2Var);
+                r.a(context, z, iz2Var);
             }
         });
-        return dn2Var.a();
+        return iz2Var.a();
     }
 
     private static boolean f(Context context) {

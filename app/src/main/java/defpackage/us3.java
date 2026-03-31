@@ -1,32 +1,45 @@
 package defpackage;
 
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.ConcurrentMap;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.Bundle;
+import android.util.Log;
+import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class us3 {
-    private static final us3 c = new us3();
-    private final ConcurrentMap b = new ConcurrentHashMap();
-    private final ys3 a = new es3();
+public abstract class us3 {
+    private static final Object a = new Object();
+    private static boolean b;
+    private static String c;
+    private static int d;
 
-    private us3() {
+    public static int a(Context context) {
+        b(context);
+        return d;
     }
 
-    public static us3 a() {
-        return c;
-    }
-
-    public final xs3 b(Class cls) {
-        ir3.f(cls, "messageType");
-        xs3 xs3Var = (xs3) this.b.get(cls);
-        if (xs3Var != null) {
-            return xs3Var;
+    private static void b(Context context) {
+        Bundle bundle;
+        synchronized (a) {
+            try {
+                if (b) {
+                    return;
+                }
+                b = true;
+                try {
+                    bundle = il3.a(context).c(context.getPackageName(), ChatMessage.IS_IMAGE).metaData;
+                } catch (PackageManager.NameNotFoundException e) {
+                    Log.wtf("MetadataValueReader", "This should never happen.", e);
+                }
+                if (bundle == null) {
+                    return;
+                }
+                c = bundle.getString("com.google.app.id");
+                d = bundle.getInt("com.google.android.gms.version");
+            } catch (Throwable th) {
+                throw th;
+            }
         }
-        xs3 a = this.a.a(cls);
-        ir3.f(cls, "messageType");
-        ir3.f(a, "schema");
-        xs3 xs3Var2 = (xs3) this.b.putIfAbsent(cls, a);
-        return xs3Var2 == null ? a : xs3Var2;
     }
 }

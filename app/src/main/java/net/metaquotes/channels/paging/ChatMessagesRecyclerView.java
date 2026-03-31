@@ -3,43 +3,30 @@ package net.metaquotes.channels.paging;
 import android.content.Context;
 import android.util.AttributeSet;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.cw;
+import defpackage.uw;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChatMessagesRecyclerView extends RecyclerView {
-    private final cw W0;
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends RecyclerView.t {
-        a() {
-        }
-
-        @Override // androidx.recyclerview.widget.RecyclerView.t
-        public void a(RecyclerView recyclerView, int i) {
-            ChatMessagesRecyclerView chatMessagesRecyclerView = ChatMessagesRecyclerView.this;
-            chatMessagesRecyclerView.setItemAnimator(i == 0 ? chatMessagesRecyclerView.W0 : null);
-        }
-    }
+    private final uw W0;
 
     public ChatMessagesRecyclerView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.W0 = new cw();
-        D1();
+        this.W0 = new uw();
+        C1();
     }
 
-    private void D1() {
+    private void C1() {
         setItemAnimator(this.W0);
-        l(new a());
     }
 
-    public boolean E1() {
+    public boolean D1() {
         return getScrollState() == 0;
     }
 
     public ChatMessagesRecyclerView(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        this.W0 = new cw();
-        D1();
+        this.W0 = new uw();
+        C1();
     }
 }

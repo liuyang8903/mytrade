@@ -1,71 +1,126 @@
 package defpackage;
 
-import android.graphics.Rect;
+import android.view.MotionEvent;
+import android.view.View;
+import android.widget.ImageView;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import androidx.constraintlayout.widget.Guideline;
+import java.util.Calendar;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.tools.Settings;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class hg {
-    private final int a;
-    private final int b;
-    private final int c;
-    private final int d;
+public class hg implements View.OnTouchListener, View.OnClickListener {
+    private long n;
+    private final Guideline o;
+    private final View p;
+    private final View q;
+    private final ImageView r;
+    private final String m = "BOTTOM_GUIDE_PERCENT";
+    private float s = 0.0f;
+    private float t = 0.0f;
+    private boolean u = false;
+    private float v = 0.5f;
+    private int w = 0;
 
-    public hg(int i, int i2, int i3, int i4) {
-        this.a = i;
-        this.b = i2;
-        this.c = i3;
-        this.d = i4;
+    public hg(Guideline guideline, View view, View view2) {
+        this.o = guideline;
+        this.p = view;
+        this.q = view2;
+        View findViewById = view.findViewById(R.id.bottom_hide);
+        if (findViewById != null) {
+            findViewById.setOnClickListener(this);
+            findViewById.setOnTouchListener(this);
+        }
+        this.r = (ImageView) view.findViewById(R.id.bottom_hide_icon);
     }
 
-    public final int a() {
-        return this.d - this.b;
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void b(ConstraintLayout.LayoutParams layoutParams) {
+        f(layoutParams.c);
     }
 
-    public final int b() {
-        return this.a;
+    private void f(float f) {
+        if (f >= (this.p.getMeasuredHeight() - (this.q.getMeasuredHeight() * 1.0f)) / this.p.getMeasuredHeight()) {
+            this.u = true;
+            this.r.setImageResource(R.drawable.ic_bottom_expand);
+        } else if (this.u) {
+            this.u = false;
+            this.r.setImageResource(R.drawable.ic_bottom_hide);
+        }
     }
 
-    public final int c() {
-        return this.b;
+    public void c() {
+        final ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) this.o.getLayoutParams();
+        float f = 0.5f;
+        float b = Settings.b("BOTTOM_GUIDE_PERCENT", 0.5f);
+        if (b > 0.1f && b < 0.98f) {
+            f = b;
+        }
+        layoutParams.c = f;
+        this.o.setLayoutParams(layoutParams);
+        this.p.post(new Runnable() { // from class: gg
+            @Override // java.lang.Runnable
+            public final void run() {
+                hg.this.b(layoutParams);
+            }
+        });
     }
 
-    public final int d() {
-        return this.c - this.a;
+    public void d() {
+        Settings.n("BOTTOM_GUIDE_PERCENT", ((ConstraintLayout.LayoutParams) this.o.getLayoutParams()).c);
     }
 
-    public final boolean e() {
-        return a() == 0 && d() == 0;
+    public void e(int i) {
+        this.w = i;
     }
 
-    public boolean equals(Object obj) {
-        if (this == obj) {
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) this.o.getLayoutParams();
+        if (this.u) {
+            layoutParams.c = this.v;
+        } else {
+            this.v = layoutParams.c;
+            layoutParams.c = (this.p.getMeasuredHeight() - (this.q.getMeasuredHeight() * 1.0f)) / this.p.getMeasuredHeight();
+        }
+        this.o.setLayoutParams(layoutParams);
+        boolean z = this.u;
+        this.u = !z;
+        this.r.setImageResource(!z ? R.drawable.ic_bottom_expand : R.drawable.ic_bottom_hide);
+    }
+
+    @Override // android.view.View.OnTouchListener
+    public boolean onTouch(View view, MotionEvent motionEvent) {
+        int actionMasked = motionEvent.getActionMasked();
+        if (actionMasked == 0) {
+            if (view != null && view.isClickable()) {
+                view.setBackgroundResource(R.color.drawer_background_other);
+            }
+            this.n = Calendar.getInstance().getTimeInMillis();
+            this.s = motionEvent.getRawY();
+            this.t = ((ConstraintLayout.LayoutParams) this.o.getLayoutParams()).c;
             return true;
         }
-        if (!v11.a(hg.class, obj == null ? null : obj.getClass())) {
+        if (actionMasked == 1) {
+            if (view != null && view.isClickable()) {
+                view.setBackground(null);
+            }
+            if (Calendar.getInstance().getTimeInMillis() - this.n > 200 || view == null || !view.isClickable()) {
+                f(((ConstraintLayout.LayoutParams) this.o.getLayoutParams()).c);
+            } else {
+                view.performClick();
+            }
+            return true;
+        }
+        if (actionMasked != 2) {
             return false;
         }
-        if (obj == null) {
-            throw new NullPointerException("null cannot be cast to non-null type androidx.window.core.Bounds");
-        }
-        hg hgVar = (hg) obj;
-        return this.a == hgVar.a && this.b == hgVar.b && this.c == hgVar.c && this.d == hgVar.d;
-    }
-
-    public final Rect f() {
-        return new Rect(this.a, this.b, this.c, this.d);
-    }
-
-    public int hashCode() {
-        return (((((this.a * 31) + this.b) * 31) + this.c) * 31) + this.d;
-    }
-
-    public String toString() {
-        return ((Object) hg.class.getSimpleName()) + " { [" + this.a + ',' + this.b + ',' + this.c + ',' + this.d + "] }";
-    }
-
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public hg(Rect rect) {
-        this(rect.left, rect.top, rect.right, rect.bottom);
-        v11.e(rect, "rect");
+        float measuredHeight = (this.p.getMeasuredHeight() - (this.q.getMeasuredHeight() * 1.0f)) / this.p.getMeasuredHeight();
+        ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) this.o.getLayoutParams();
+        layoutParams.c = Math.min(Math.max(this.t + ((motionEvent.getRawY() - this.s) / this.p.getMeasuredHeight()), (this.w * 1.0f) / this.p.getMeasuredHeight()), measuredHeight);
+        this.o.setLayoutParams(layoutParams);
+        return true;
     }
 }

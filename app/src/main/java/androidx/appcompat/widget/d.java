@@ -4,13 +4,12 @@ import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.ix2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class d {
     private final View a;
@@ -30,15 +29,15 @@ class d {
         }
         c0 c0Var = this.f;
         c0Var.a();
-        ColorStateList t = ix2.t(this.a);
-        if (t != null) {
+        ColorStateList r = ab3.r(this.a);
+        if (r != null) {
             c0Var.d = true;
-            c0Var.a = t;
+            c0Var.a = r;
         }
-        PorterDuff.Mode u = ix2.u(this.a);
-        if (u != null) {
+        PorterDuff.Mode s = ab3.s(this.a);
+        if (s != null) {
             c0Var.c = true;
-            c0Var.b = u;
+            c0Var.b = s;
         }
         if (!c0Var.d && !c0Var.c) {
             return false;
@@ -48,8 +47,7 @@ class d {
     }
 
     private boolean k() {
-        int i = Build.VERSION.SDK_INT;
-        return i > 21 ? this.d != null : i == 21;
+        return this.d != null;
     }
 
     void b() {
@@ -88,12 +86,12 @@ class d {
 
     void e(AttributeSet attributeSet, int i) {
         Context context = this.a.getContext();
-        int[] iArr = v22.W3;
+        int[] iArr = fc2.a4;
         e0 v = e0.v(context, attributeSet, iArr, i, 0);
         View view = this.a;
-        ix2.o0(view, view.getContext(), iArr, attributeSet, v.r(), i, 0);
+        ab3.h0(view, view.getContext(), iArr, attributeSet, v.r(), i, 0);
         try {
-            int i2 = v22.X3;
+            int i2 = fc2.b4;
             if (v.s(i2)) {
                 this.c = v.n(i2, -1);
                 ColorStateList f = this.b.f(this.a.getContext(), this.c);
@@ -101,13 +99,13 @@ class d {
                     h(f);
                 }
             }
-            int i3 = v22.Y3;
+            int i3 = fc2.c4;
             if (v.s(i3)) {
-                ix2.v0(this.a, v.c(i3));
+                ab3.n0(this.a, v.c(i3));
             }
-            int i4 = v22.Z3;
+            int i4 = fc2.d4;
             if (v.s(i4)) {
-                ix2.w0(this.a, r.e(v.k(i4, -1), null));
+                ab3.o0(this.a, r.e(v.k(i4, -1), null));
             }
             v.x();
         } catch (Throwable th) {

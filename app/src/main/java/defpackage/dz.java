@@ -1,18 +1,30 @@
 package defpackage;
 
-import defpackage.qi0;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface dz {
-    List a(List list, qi0.a aVar);
+public final class dz extends f30 {
+    private final String f;
+    private final String g;
+    private final af2 h;
 
-    void b(List list, qi0.a aVar);
+    public dz(String str, String str2, af2 af2Var) {
+        k61.e(str, "login");
+        k61.e(str2, "email");
+        k61.e(af2Var, "callback");
+        this.f = str;
+        this.g = str2;
+        this.h = af2Var;
+    }
 
-    List c();
+    public final af2 a() {
+        return this.h;
+    }
 
-    void d(String str, f52 f52Var);
+    public final String b() {
+        return this.g;
+    }
 
-    void e(long j, sx0 sx0Var);
+    public final String c() {
+        return this.f;
+    }
 }

@@ -10,12 +10,12 @@ import android.view.accessibility.AccessibilityEvent;
 import android.widget.Checkable;
 import androidx.appcompat.widget.AppCompatImageButton;
 import androidx.customview.view.AbsSavedState;
-import defpackage.b0;
-import defpackage.d02;
-import defpackage.ix2;
-import defpackage.j1;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.n92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CheckableImageButton extends AppCompatImageButton implements Checkable {
     private static final int[] s = {R.attr.state_checked};
@@ -23,12 +23,12 @@ public class CheckableImageButton extends AppCompatImageButton implements Checka
     private boolean q;
     private boolean r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         boolean o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -72,27 +72,27 @@ public class CheckableImageButton extends AppCompatImageButton implements Checka
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends e0 {
         a() {
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public void f(View view, AccessibilityEvent accessibilityEvent) {
             super.f(view, accessibilityEvent);
             accessibilityEvent.setChecked(CheckableImageButton.this.isChecked());
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.m0(CheckableImageButton.this.a());
-            j1Var.n0(CheckableImageButton.this.isChecked());
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.s0(CheckableImageButton.this.a());
+            c1Var.t0(CheckableImageButton.this.isChecked());
         }
     }
 
     public CheckableImageButton(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.B);
+        this(context, attributeSet, n92.C);
     }
 
     public boolean a() {
@@ -168,6 +168,6 @@ public class CheckableImageButton extends AppCompatImageButton implements Checka
         super(context, attributeSet, i);
         this.q = true;
         this.r = true;
-        ix2.q0(this, new a());
+        ab3.j0(this, new a());
     }
 }

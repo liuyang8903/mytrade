@@ -3,7 +3,7 @@ package com.google.android.gms.fido.u2f.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public enum ErrorCode implements Parcelable {
@@ -19,7 +19,7 @@ public enum ErrorCode implements Parcelable {
     public static final Parcelable.Creator<ErrorCode> CREATOR = new Parcelable.Creator() { // from class: com.google.android.gms.fido.u2f.api.common.c
         @Override // android.os.Parcelable.Creator
         public final /* synthetic */ Object createFromParcel(Parcel parcel) {
-            return ErrorCode.b(parcel.readInt());
+            return ErrorCode.e(parcel.readInt());
         }
 
         @Override // android.os.Parcelable.Creator
@@ -32,7 +32,7 @@ public enum ErrorCode implements Parcelable {
         this.m = i;
     }
 
-    public static ErrorCode b(int i) {
+    public static ErrorCode e(int i) {
         for (ErrorCode errorCode : values()) {
             if (i == errorCode.m) {
                 return errorCode;
@@ -41,7 +41,7 @@ public enum ErrorCode implements Parcelable {
         return OTHER_ERROR;
     }
 
-    public int a() {
+    public int d() {
         return this.m;
     }
 

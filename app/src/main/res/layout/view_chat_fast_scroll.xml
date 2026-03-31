@@ -8,7 +8,8 @@
     android:layout_height="wrap_content"
     android:animateLayoutChanges="true"
     android:scaleX="0"
-    android:scaleY="0">
+    android:scaleY="0"
+    android:paddingVertical="2dp">
     <ImageButton
         android:layout_gravity="center"
         android:id="@+id/fast_scroll_button"

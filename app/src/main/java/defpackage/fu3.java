@@ -1,12 +1,47 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class fu3 implements eu3 {
-    public static final qo3 a = new go3(yn3.a("com.google.android.gms.measurement")).a().f("measurement.service.click_identifier_control", false);
+import java.util.List;
 
-    @Override // defpackage.eu3
-    public final boolean a() {
-        return ((Boolean) a.b()).booleanValue();
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public final class fu3 extends hu3 {
+    public fu3() {
+        this.a.add(cw3.BITWISE_AND);
+        this.a.add(cw3.BITWISE_LEFT_SHIFT);
+        this.a.add(cw3.BITWISE_NOT);
+        this.a.add(cw3.BITWISE_OR);
+        this.a.add(cw3.BITWISE_RIGHT_SHIFT);
+        this.a.add(cw3.BITWISE_UNSIGNED_RIGHT_SHIFT);
+        this.a.add(cw3.BITWISE_XOR);
+    }
+
+    @Override // defpackage.hu3
+    public final rt3 a(String str, v14 v14Var, List list) {
+        cw3 cw3Var = cw3.ADD;
+        switch (i34.e(str).ordinal()) {
+            case 4:
+                i34.h(cw3.BITWISE_AND.name(), 2, list);
+                return new ss3(Double.valueOf(i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue()) & i34.b(v14Var.b((rt3) list.get(1)).e().doubleValue())));
+            case 5:
+                i34.h(cw3.BITWISE_LEFT_SHIFT.name(), 2, list);
+                return new ss3(Double.valueOf(i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue()) << ((int) (i34.d(v14Var.b((rt3) list.get(1)).e().doubleValue()) & 31))));
+            case 6:
+                i34.h(cw3.BITWISE_NOT.name(), 1, list);
+                return new ss3(Double.valueOf(~i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue())));
+            case 7:
+                i34.h(cw3.BITWISE_OR.name(), 2, list);
+                return new ss3(Double.valueOf(i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue()) | i34.b(v14Var.b((rt3) list.get(1)).e().doubleValue())));
+            case 8:
+                i34.h(cw3.BITWISE_RIGHT_SHIFT.name(), 2, list);
+                return new ss3(Double.valueOf(i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue()) >> ((int) (i34.d(v14Var.b((rt3) list.get(1)).e().doubleValue()) & 31))));
+            case 9:
+                i34.h(cw3.BITWISE_UNSIGNED_RIGHT_SHIFT.name(), 2, list);
+                return new ss3(Double.valueOf(i34.d(v14Var.b((rt3) list.get(0)).e().doubleValue()) >>> ((int) (i34.d(v14Var.b((rt3) list.get(1)).e().doubleValue()) & 31))));
+            case 10:
+                i34.h(cw3.BITWISE_XOR.name(), 2, list);
+                return new ss3(Double.valueOf(i34.b(v14Var.b((rt3) list.get(0)).e().doubleValue()) ^ i34.b(v14Var.b((rt3) list.get(1)).e().doubleValue())));
+            default:
+                return super.b(str);
+        }
     }
 }

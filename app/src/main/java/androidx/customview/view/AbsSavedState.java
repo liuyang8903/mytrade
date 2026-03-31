@@ -4,7 +4,7 @@ import android.annotation.SuppressLint;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"BanParcelableUsage"})
 /* loaded from: classes.dex */
 public abstract class AbsSavedState implements Parcelable {
@@ -13,7 +13,7 @@ public abstract class AbsSavedState implements Parcelable {
     };
     public static final Parcelable.Creator<AbsSavedState> CREATOR = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Parcelable.ClassLoaderCreator {
         a() {
         }

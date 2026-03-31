@@ -1,43 +1,33 @@
 package defpackage;
 
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class j02 {
-    public static final int A = 2131100753;
-    public static final int B = 2131100755;
-    public static final int C = 2131100760;
-    public static final int D = 2131100804;
-    public static final int E = 2131100805;
-    public static final int F = 2131100808;
-    public static final int G = 2131100811;
-    public static final int H = 2131100831;
-    public static final int I = 2131100834;
-    public static final int J = 2131100854;
-    public static final int K = 2131100858;
-    public static final int L = 2131100869;
-    public static final int a = 2131099683;
-    public static final int b = 2131099684;
-    public static final int c = 2131099708;
-    public static final int d = 2131099770;
-    public static final int e = 2131099771;
-    public static final int f = 2131099803;
-    public static final int g = 2131099804;
-    public static final int h = 2131099805;
-    public static final int i = 2131099809;
-    public static final int j = 2131099810;
-    public static final int k = 2131099814;
-    public static final int l = 2131099815;
-    public static final int m = 2131099817;
-    public static final int n = 2131099818;
-    public static final int o = 2131099823;
-    public static final int p = 2131099824;
-    public static final int q = 2131099827;
-    public static final int r = 2131099828;
-    public static final int s = 2131099834;
-    public static final int t = 2131099873;
-    public static final int u = 2131099917;
-    public static final int v = 2131100612;
-    public static final int w = 2131100619;
-    public static final int x = 2131100620;
-    public static final int y = 2131100624;
-    public static final int z = 2131100741;
+public final class j02 {
+    public static final j02 m = new j02("RUN_AS_NON_EXPEDITED_WORK_REQUEST", 0);
+    public static final j02 n = new j02("DROP_WORK_REQUEST", 1);
+    private static final /* synthetic */ j02[] o;
+    private static final /* synthetic */ ll0 p;
+
+    static {
+        j02[] d = d();
+        o = d;
+        p = ml0.a(d);
+    }
+
+    private j02(String str, int i) {
+    }
+
+    private static final /* synthetic */ j02[] d() {
+        return new j02[]{m, n};
+    }
+
+    public static j02 valueOf(String str) {
+        return (j02) Enum.valueOf(j02.class, str);
+    }
+
+    public static j02[] values() {
+        return (j02[]) o.clone();
+    }
 }

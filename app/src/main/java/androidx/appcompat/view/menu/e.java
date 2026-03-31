@@ -17,18 +17,18 @@ import android.view.KeyEvent;
 import android.view.MenuItem;
 import android.view.SubMenu;
 import android.view.View;
-import defpackage.c70;
-import defpackage.o2;
-import defpackage.zj2;
+import defpackage.h2;
+import defpackage.i80;
+import defpackage.yv2;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class e implements zj2 {
+public class e implements yv2 {
     private static final int[] M = {1, 4, 5, 3, 2, 0};
     Drawable A;
     View B;
@@ -57,14 +57,14 @@ public class e implements zj2 {
     private ArrayList v = new ArrayList();
     private boolean w = true;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         boolean a(e eVar, MenuItem menuItem);
 
         void b(e eVar);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
         boolean a(g gVar);
     }
@@ -109,7 +109,7 @@ public class e implements zj2 {
                 this.z = charSequence;
             }
             if (i2 > 0) {
-                this.A = c70.e(w(), i2);
+                this.A = i80.e(w(), i2);
             } else if (drawable != null) {
                 this.A = drawable;
             }
@@ -124,7 +124,7 @@ public class e implements zj2 {
 
     /* JADX WARN: Code restructure failed: missing block: B:5:0x0019, code lost:
     
-        if (defpackage.px2.l(android.view.ViewConfiguration.get(r2.m), r2.m) != false) goto L9;
+        if (defpackage.gb3.l(android.view.ViewConfiguration.get(r2.m), r2.m) != false) goto L9;
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -142,7 +142,7 @@ public class e implements zj2 {
             android.content.Context r3 = r2.m
             android.view.ViewConfiguration r3 = android.view.ViewConfiguration.get(r3)
             android.content.Context r1 = r2.m
-            boolean r3 = defpackage.px2.l(r3, r1)
+            boolean r3 = defpackage.gb3.l(r3, r1)
             if (r3 == 0) goto L1c
             goto L1d
         L1c:
@@ -328,7 +328,7 @@ public class e implements zj2 {
             return false;
         }
         boolean k = gVar.k();
-        o2 b2 = gVar.b();
+        h2 b2 = gVar.b();
         boolean z = b2 != null && b2.a();
         if (gVar.j()) {
             boolean expandActionView = gVar.expandActionView() | k;

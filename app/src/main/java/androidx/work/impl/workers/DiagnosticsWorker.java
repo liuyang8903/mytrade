@@ -5,29 +5,29 @@ import androidx.work.Worker;
 import androidx.work.WorkerParameters;
 import androidx.work.c;
 import androidx.work.impl.WorkDatabase;
-import defpackage.b43;
-import defpackage.cd0;
-import defpackage.e91;
-import defpackage.j43;
-import defpackage.l33;
-import defpackage.ol2;
-import defpackage.p33;
-import defpackage.v11;
+import defpackage.bj3;
+import defpackage.ef0;
+import defpackage.ge1;
+import defpackage.hi3;
+import defpackage.k61;
+import defpackage.kk3;
+import defpackage.li3;
+import defpackage.qx2;
 import java.util.List;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class DiagnosticsWorker extends Worker {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public DiagnosticsWorker(Context context, WorkerParameters workerParameters) {
         super(context, workerParameters);
-        v11.e(context, "context");
-        v11.e(workerParameters, "parameters");
+        k61.e(context, "context");
+        k61.e(workerParameters, "parameters");
     }
 
     @Override // androidx.work.Worker
-    public c.a o() {
+    public c.a q() {
         String str;
         String str2;
         String d;
@@ -37,46 +37,46 @@ public final class DiagnosticsWorker extends Worker {
         String str5;
         String str6;
         String d3;
-        l33 m = l33.m(a());
-        v11.d(m, "getInstance(applicationContext)");
+        hi3 m = hi3.m(a());
+        k61.d(m, "getInstance(...)");
         WorkDatabase r = m.r();
-        v11.d(r, "workManager.workDatabase");
-        b43 K = r.K();
-        p33 I = r.I();
-        j43 L = r.L();
-        ol2 H = r.H();
-        List f = K.f(m.k().a().a() - TimeUnit.DAYS.toMillis(1L));
-        List m2 = K.m();
-        List z = K.z(200);
+        k61.d(r, "getWorkDatabase(...)");
+        bj3 W = r.W();
+        li3 U = r.U();
+        kk3 X = r.X();
+        qx2 T = r.T();
+        List f = W.f(m.k().a().a() - TimeUnit.DAYS.toMillis(1L));
+        List m2 = W.m();
+        List z = W.z(200);
         if (!f.isEmpty()) {
-            e91 e = e91.e();
-            str5 = cd0.a;
+            ge1 e = ge1.e();
+            str5 = ef0.a;
             e.f(str5, "Recently completed work:\n\n");
-            e91 e2 = e91.e();
-            str6 = cd0.a;
-            d3 = cd0.d(I, L, H, f);
+            ge1 e2 = ge1.e();
+            str6 = ef0.a;
+            d3 = ef0.d(U, X, T, f);
             e2.f(str6, d3);
         }
         if (!m2.isEmpty()) {
-            e91 e3 = e91.e();
-            str3 = cd0.a;
+            ge1 e3 = ge1.e();
+            str3 = ef0.a;
             e3.f(str3, "Running work:\n\n");
-            e91 e4 = e91.e();
-            str4 = cd0.a;
-            d2 = cd0.d(I, L, H, m2);
+            ge1 e4 = ge1.e();
+            str4 = ef0.a;
+            d2 = ef0.d(U, X, T, m2);
             e4.f(str4, d2);
         }
         if (!z.isEmpty()) {
-            e91 e5 = e91.e();
-            str = cd0.a;
+            ge1 e5 = ge1.e();
+            str = ef0.a;
             e5.f(str, "Enqueued work:\n\n");
-            e91 e6 = e91.e();
-            str2 = cd0.a;
-            d = cd0.d(I, L, H, z);
+            ge1 e6 = ge1.e();
+            str2 = ef0.a;
+            d = ef0.d(U, X, T, z);
             e6.f(str2, d);
         }
         c.a c = c.a.c();
-        v11.d(c, "success()");
+        k61.d(c, "success(...)");
         return c;
     }
 }

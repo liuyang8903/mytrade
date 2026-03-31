@@ -1,10 +1,10 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.g53;
-import defpackage.ns1;
+import defpackage.il3;
+import defpackage.n02;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class a4 {
     final n4 a;
@@ -15,7 +15,7 @@ public final class a4 {
 
     final boolean a() {
         try {
-            ns1 a = g53.a(this.a.f());
+            n02 a = il3.a(this.a.f());
             if (a != null) {
                 return a.e("com.android.vending", ChatMessage.IS_IMAGE).versionCode >= 80837300;
             }

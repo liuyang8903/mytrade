@@ -20,21 +20,20 @@ import android.widget.ImageView;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.circularreveal.c;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.jf0;
-import defpackage.og1;
-import defpackage.p5;
-import defpackage.pg1;
-import defpackage.rd1;
-import defpackage.t5;
-import defpackage.w7;
-import defpackage.wv1;
-import defpackage.yz;
+import defpackage.fj1;
+import defpackage.h42;
+import defpackage.la2;
+import defpackage.ph0;
+import defpackage.pm1;
+import defpackage.q00;
+import defpackage.q5;
+import defpackage.qm1;
+import defpackage.t7;
+import defpackage.u5;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public abstract class FabTransformationBehavior extends ExpandableTransformationBehavior {
@@ -45,7 +44,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     private float s;
     private float t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         final /* synthetic */ boolean a;
         final /* synthetic */ View b;
@@ -77,7 +76,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements ValueAnimator.AnimatorUpdateListener {
         final /* synthetic */ View a;
 
@@ -91,7 +90,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends AnimatorListenerAdapter {
         final /* synthetic */ com.google.android.material.circularreveal.c a;
         final /* synthetic */ Drawable b;
@@ -112,7 +111,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends AnimatorListenerAdapter {
         final /* synthetic */ com.google.android.material.circularreveal.c a;
 
@@ -128,10 +127,10 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class e {
-        public og1 a;
-        public wv1 b;
+        public pm1 a;
+        public h42 b;
 
         protected e() {
         }
@@ -145,13 +144,13 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     }
 
     private ViewGroup O(View view) {
-        View findViewById = view.findViewById(b12.F);
+        View findViewById = view.findViewById(la2.E);
         return findViewById != null ? j0(findViewById) : ((view instanceof TransformationChildLayout) || (view instanceof TransformationChildCard)) ? j0(((ViewGroup) view).getChildAt(0)) : j0(view);
     }
 
-    private void P(View view, e eVar, pg1 pg1Var, pg1 pg1Var2, float f, float f2, float f3, float f4, RectF rectF) {
-        float W = W(eVar, pg1Var, f, f3);
-        float W2 = W(eVar, pg1Var2, f2, f4);
+    private void P(View view, e eVar, qm1 qm1Var, qm1 qm1Var2, float f, float f2, float f3, float f4, RectF rectF) {
+        float W = W(eVar, qm1Var, f, f3);
+        float W2 = W(eVar, qm1Var2, f2, f4);
         Rect rect = this.o;
         view.getWindowVisibleDisplayFrame(rect);
         RectF rectF2 = this.p;
@@ -169,8 +168,8 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     }
 
     private Pair R(float f, float f2, boolean z, e eVar) {
-        pg1 h;
-        pg1 h2;
+        qm1 h;
+        qm1 h2;
         if (f == 0.0f || f2 == 0.0f) {
             h = eVar.a.h("translationXLinear");
             h2 = eVar.a.h("translationYLinear");
@@ -184,25 +183,25 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         return new Pair(h, h2);
     }
 
-    private float S(View view, View view2, wv1 wv1Var) {
+    private float S(View view, View view2, h42 h42Var) {
         RectF rectF = this.p;
         RectF rectF2 = this.q;
         Q(view, rectF);
         X(view2, rectF2);
-        rectF2.offset(-U(view, view2, wv1Var), 0.0f);
+        rectF2.offset(-U(view, view2, h42Var), 0.0f);
         return rectF.centerX() - rectF2.left;
     }
 
-    private float T(View view, View view2, wv1 wv1Var) {
+    private float T(View view, View view2, h42 h42Var) {
         RectF rectF = this.p;
         RectF rectF2 = this.q;
         Q(view, rectF);
         X(view2, rectF2);
-        rectF2.offset(0.0f, -V(view, view2, wv1Var));
+        rectF2.offset(0.0f, -V(view, view2, h42Var));
         return rectF.centerY() - rectF2.top;
     }
 
-    private float U(View view, View view2, wv1 wv1Var) {
+    private float U(View view, View view2, h42 h42Var) {
         float centerX;
         float centerX2;
         float f;
@@ -210,7 +209,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         RectF rectF2 = this.q;
         Q(view, rectF);
         X(view2, rectF2);
-        int i = wv1Var.a & 7;
+        int i = h42Var.a & 7;
         if (i == 1) {
             centerX = rectF2.centerX();
             centerX2 = rectF.centerX();
@@ -220,16 +219,16 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         } else {
             if (i != 5) {
                 f = 0.0f;
-                return f + wv1Var.b;
+                return f + h42Var.b;
             }
             centerX = rectF2.right;
             centerX2 = rectF.right;
         }
         f = centerX - centerX2;
-        return f + wv1Var.b;
+        return f + h42Var.b;
     }
 
-    private float V(View view, View view2, wv1 wv1Var) {
+    private float V(View view, View view2, h42 h42Var) {
         float centerY;
         float centerY2;
         float f;
@@ -237,7 +236,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         RectF rectF2 = this.q;
         Q(view, rectF);
         X(view2, rectF2);
-        int i = wv1Var.a & 112;
+        int i = h42Var.a & 112;
         if (i == 16) {
             centerY = rectF2.centerY();
             centerY2 = rectF.centerY();
@@ -247,20 +246,20 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         } else {
             if (i != 80) {
                 f = 0.0f;
-                return f + wv1Var.c;
+                return f + h42Var.c;
             }
             centerY = rectF2.bottom;
             centerY2 = rectF.bottom;
         }
         f = centerY - centerY2;
-        return f + wv1Var.c;
+        return f + h42Var.c;
     }
 
-    private float W(e eVar, pg1 pg1Var, float f, float f2) {
-        long c2 = pg1Var.c();
-        long d2 = pg1Var.d();
-        pg1 h = eVar.a.h("expansion");
-        return p5.a(f, f2, pg1Var.e().getInterpolation((((h.c() + h.d()) + 17) - c2) / d2));
+    private float W(e eVar, qm1 qm1Var, float f, float f2) {
+        long c2 = qm1Var.c();
+        long d2 = qm1Var.d();
+        qm1 h = eVar.a.h("expansion");
+        return q5.a(f, f2, qm1Var.e().getInterpolation((((h.c() + h.d()) + 17) - c2) / d2));
     }
 
     private void X(View view, RectF rectF) {
@@ -273,17 +272,14 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     private void Y(View view, View view2, boolean z, boolean z2, e eVar, List list, List list2) {
         ViewGroup O;
         ObjectAnimator ofFloat;
-        if (view2 instanceof ViewGroup) {
-            if (((view2 instanceof com.google.android.material.circularreveal.c) && com.google.android.material.circularreveal.b.j == 0) || (O = O(view2)) == null) {
-                return;
-            }
+        if ((view2 instanceof ViewGroup) && (O = O(view2)) != null) {
             if (z) {
                 if (!z2) {
-                    yz.a.set(O, Float.valueOf(0.0f));
+                    q00.a.set(O, Float.valueOf(0.0f));
                 }
-                ofFloat = ObjectAnimator.ofFloat(O, (Property<ViewGroup, Float>) yz.a, 1.0f);
+                ofFloat = ObjectAnimator.ofFloat(O, (Property<ViewGroup, Float>) q00.a, 1.0f);
             } else {
-                ofFloat = ObjectAnimator.ofFloat(O, (Property<ViewGroup, Float>) yz.a, 0.0f);
+                ofFloat = ObjectAnimator.ofFloat(O, (Property<ViewGroup, Float>) q00.a, 0.0f);
             }
             eVar.a.h("contentFade").a(ofFloat);
             list.add(ofFloat);
@@ -305,7 +301,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
             } else {
                 ofInt = ObjectAnimator.ofInt(cVar, (Property<com.google.android.material.circularreveal.c, Integer>) c.d.a, h0);
             }
-            ofInt.setEvaluator(w7.b());
+            ofInt.setEvaluator(t7.b());
             eVar.a.h("color").a(ofInt);
             list.add(ofInt);
         }
@@ -315,8 +311,8 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         float U = U(view, view2, eVar.b);
         float V = V(view, view2, eVar.b);
         Pair R = R(U, V, z, eVar);
-        pg1 pg1Var = (pg1) R.first;
-        pg1 pg1Var2 = (pg1) R.second;
+        qm1 qm1Var = (qm1) R.first;
+        qm1 qm1Var2 = (qm1) R.second;
         Property property = View.TRANSLATION_X;
         if (!z) {
             U = this.s;
@@ -327,22 +323,22 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
             V = this.t;
         }
         ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(view, (Property<View, Float>) property2, V);
-        pg1Var.a(ofFloat);
-        pg1Var2.a(ofFloat2);
+        qm1Var.a(ofFloat);
+        qm1Var2.a(ofFloat2);
         list.add(ofFloat);
         list.add(ofFloat2);
     }
 
     private void b0(View view, View view2, boolean z, boolean z2, e eVar, List list, List list2) {
         ObjectAnimator ofFloat;
-        float w = ix2.w(view2) - ix2.w(view);
+        float elevation = view2.getElevation() - view.getElevation();
         if (z) {
             if (!z2) {
-                view2.setTranslationZ(-w);
+                view2.setTranslationZ(-elevation);
             }
             ofFloat = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_Z, 0.0f);
         } else {
-            ofFloat = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_Z, -w);
+            ofFloat = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_Z, -elevation);
         }
         eVar.a.h("elevation").a(ofFloat);
         list.add(ofFloat);
@@ -355,9 +351,9 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
             com.google.android.material.circularreveal.c cVar = (com.google.android.material.circularreveal.c) view2;
             float S = S(view, view2, eVar.b);
             float T = T(view, view2, eVar.b);
-            ((FloatingActionButton) view).i(this.o);
+            ((FloatingActionButton) view).h(this.o);
             float width = this.o.width() / 2.0f;
-            pg1 h = eVar.a.h("expansion");
+            qm1 h = eVar.a.h("expansion");
             if (z) {
                 if (!z2) {
                     cVar.setRevealInfo(new c.e(S, T, width));
@@ -365,7 +361,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
                 if (z2) {
                     width = cVar.getRevealInfo().c;
                 }
-                animator = com.google.android.material.circularreveal.a.a(cVar, S, T, rd1.b(S, T, 0.0f, 0.0f, f, f2));
+                animator = com.google.android.material.circularreveal.a.a(cVar, S, T, fj1.c(S, T, 0.0f, 0.0f, f, f2));
                 animator.addListener(new d(cVar));
                 f0(view2, h.c(), (int) S, (int) T, width, list);
             } else {
@@ -397,9 +393,9 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
                 if (!z2) {
                     drawable.setAlpha(255);
                 }
-                ofInt = ObjectAnimator.ofInt(drawable, (Property<Drawable, Integer>) jf0.b, 0);
+                ofInt = ObjectAnimator.ofInt(drawable, (Property<Drawable, Integer>) ph0.a, 0);
             } else {
-                ofInt = ObjectAnimator.ofInt(drawable, (Property<Drawable, Integer>) jf0.b, 255);
+                ofInt = ObjectAnimator.ofInt(drawable, (Property<Drawable, Integer>) ph0.a, 255);
             }
             ofInt.addUpdateListener(new b(view2));
             eVar.a.h("iconFade").a(ofInt);
@@ -428,15 +424,15 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
     }
 
     private void g0(View view, View view2, boolean z, boolean z2, e eVar, List list, List list2, RectF rectF) {
-        pg1 pg1Var;
-        pg1 pg1Var2;
+        qm1 qm1Var;
+        qm1 qm1Var2;
         ObjectAnimator ofFloat;
         ObjectAnimator ofFloat2;
         float U = U(view, view2, eVar.b);
         float V = V(view, view2, eVar.b);
         Pair R = R(U, V, z, eVar);
-        pg1 pg1Var3 = (pg1) R.first;
-        pg1 pg1Var4 = (pg1) R.second;
+        qm1 qm1Var3 = (qm1) R.first;
+        qm1 qm1Var4 = (qm1) R.second;
         if (z) {
             if (!z2) {
                 view2.setTranslationX(-U);
@@ -444,25 +440,25 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
             }
             ofFloat = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_X, 0.0f);
             ofFloat2 = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_Y, 0.0f);
-            pg1Var = pg1Var4;
-            pg1Var2 = pg1Var3;
-            P(view2, eVar, pg1Var2, pg1Var, -U, -V, 0.0f, 0.0f, rectF);
+            qm1Var = qm1Var4;
+            qm1Var2 = qm1Var3;
+            P(view2, eVar, qm1Var2, qm1Var, -U, -V, 0.0f, 0.0f, rectF);
         } else {
-            pg1Var = pg1Var4;
-            pg1Var2 = pg1Var3;
+            qm1Var = qm1Var4;
+            qm1Var2 = qm1Var3;
             ofFloat = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_X, -U);
             ofFloat2 = ObjectAnimator.ofFloat(view2, (Property<View, Float>) View.TRANSLATION_Y, -V);
         }
-        pg1Var2.a(ofFloat);
-        pg1Var.a(ofFloat2);
+        qm1Var2.a(ofFloat);
+        qm1Var.a(ofFloat2);
         list.add(ofFloat);
         list.add(ofFloat2);
     }
 
     private int h0(View view) {
-        ColorStateList t = ix2.t(view);
-        if (t != null) {
-            return t.getColorForState(view.getDrawableState(), t.getDefaultColor());
+        ColorStateList backgroundTintList = view.getBackgroundTintList();
+        if (backgroundTintList != null) {
+            return backgroundTintList.getColorForState(view.getDrawableState(), backgroundTintList.getDefaultColor());
         }
         return 0;
     }
@@ -494,7 +490,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         Z(view, view2, z, z2, i0, arrayList, arrayList2);
         Y(view, view2, z, z2, i0, arrayList, arrayList2);
         AnimatorSet animatorSet = new AnimatorSet();
-        t5.a(animatorSet, arrayList);
+        u5.a(animatorSet, arrayList);
         animatorSet.addListener(new a(z, view2, view));
         int size = arrayList2.size();
         for (int i = 0; i < size; i++) {

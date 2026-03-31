@@ -1,56 +1,67 @@
 package defpackage;
 
-import java.util.concurrent.ExecutionException;
+import defpackage.f90;
+import java.util.concurrent.CancellationException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class p71 {
+public interface p71 extends f90.b {
+    public static final b d = b.m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class a extends z41 implements lr0 {
-        final /* synthetic */ j71 n;
-
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(j71 j71Var) {
-            super(1);
-            this.n = j71Var;
-        }
-
-        public final void a(Throwable th) {
-            this.n.cancel(false);
-        }
-
-        @Override // defpackage.lr0
-        public /* bridge */ /* synthetic */ Object g(Object obj) {
-            a((Throwable) obj);
-            return qu2.a;
-        }
-    }
-
-    public static final Object b(j71 j71Var, n70 n70Var) {
-        try {
-            if (j71Var.isDone()) {
-                return t.j(j71Var);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public static /* synthetic */ void a(p71 p71Var, CancellationException cancellationException, int i, Object obj) {
+            if (obj != null) {
+                throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: cancel");
             }
-            xi xiVar = new xi(w11.b(n70Var), 1);
-            j71Var.a(new yp2(j71Var, xiVar), rd0.INSTANCE);
-            xiVar.k(new a(j71Var));
-            Object z = xiVar.z();
-            if (z == w11.c()) {
-                la0.c(n70Var);
+            if ((i & 1) != 0) {
+                cancellationException = null;
             }
-            return z;
-        } catch (ExecutionException e) {
-            throw c(e);
+            p71Var.e(cancellationException);
+        }
+
+        public static Object b(p71 p71Var, Object obj, bw0 bw0Var) {
+            return f90.b.a.a(p71Var, obj, bw0Var);
+        }
+
+        public static f90.b c(p71 p71Var, f90.c cVar) {
+            return f90.b.a.b(p71Var, cVar);
+        }
+
+        public static f90 d(p71 p71Var, f90.c cVar) {
+            return f90.b.a.c(p71Var, cVar);
+        }
+
+        public static f90 e(p71 p71Var, f90 f90Var) {
+            return f90.b.a.d(p71Var, f90Var);
         }
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final Throwable c(ExecutionException executionException) {
-        Throwable cause = executionException.getCause();
-        if (cause == null) {
-            v11.n();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b implements f90.c {
+        static final /* synthetic */ b m = new b();
+
+        private b() {
         }
-        return cause;
     }
+
+    boolean b();
+
+    boolean d0();
+
+    void e(CancellationException cancellationException);
+
+    n00 g0(p00 p00Var);
+
+    og0 h0(nv0 nv0Var);
+
+    boolean isCancelled();
+
+    og0 l(boolean z, boolean z2, nv0 nv0Var);
+
+    boolean start();
+
+    Object t(s80 s80Var);
+
+    CancellationException v();
 }

@@ -1,16 +1,36 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.List;
+import defpackage.hb;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class n23 {
-    public abstract rr1 a();
 
-    public final n23 b(br1 br1Var) {
-        return c(Collections.singletonList(br1Var));
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a {
+        public abstract n23 a();
+
+        public abstract a b(b bVar);
+
+        public abstract a c(String str);
+
+        public abstract a d(long j);
     }
 
-    public abstract n23 c(List list);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum b {
+        OK,
+        BAD_CONFIG,
+        AUTH_ERROR
+    }
+
+    public static a a() {
+        return new hb.b().d(0L);
+    }
+
+    public abstract b b();
+
+    public abstract String c();
+
+    public abstract long d();
 }

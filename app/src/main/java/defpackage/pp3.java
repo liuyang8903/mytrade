@@ -1,18 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class pp3 implements rp3 {
-    pp3() {
+final class pp3 extends mp3 {
+    private final rp3 o;
+
+    pp3(rp3 rp3Var, int i) {
+        super(rp3Var.size(), i);
+        this.o = rp3Var;
     }
 
-    @Override // java.util.Iterator
-    public final /* synthetic */ Object next() {
-        return Byte.valueOf(a());
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        throw new UnsupportedOperationException();
+    @Override // defpackage.mp3
+    protected final Object c(int i) {
+        return this.o.get(i);
     }
 }

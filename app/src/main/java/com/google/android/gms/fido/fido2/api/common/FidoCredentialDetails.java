@@ -3,11 +3,11 @@ package com.google.android.gms.fido.fido2.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class FidoCredentialDetails extends AbstractSafeParcelable {
     public static final Parcelable.Creator<FidoCredentialDetails> CREATOR = new y();
@@ -27,51 +27,51 @@ public class FidoCredentialDetails extends AbstractSafeParcelable {
         this.r = z2;
     }
 
-    public byte[] c0() {
-        return this.p;
-    }
-
-    public boolean d0() {
-        return this.q;
-    }
-
     public boolean equals(Object obj) {
         if (!(obj instanceof FidoCredentialDetails)) {
             return false;
         }
         FidoCredentialDetails fidoCredentialDetails = (FidoCredentialDetails) obj;
-        return sp1.a(this.m, fidoCredentialDetails.m) && sp1.a(this.n, fidoCredentialDetails.n) && Arrays.equals(this.o, fidoCredentialDetails.o) && Arrays.equals(this.p, fidoCredentialDetails.p) && this.q == fidoCredentialDetails.q && this.r == fidoCredentialDetails.r;
-    }
-
-    public boolean g0() {
-        return this.r;
-    }
-
-    public String h0() {
-        return this.n;
+        return rx1.a(this.m, fidoCredentialDetails.m) && rx1.a(this.n, fidoCredentialDetails.n) && Arrays.equals(this.o, fidoCredentialDetails.o) && Arrays.equals(this.p, fidoCredentialDetails.p) && this.q == fidoCredentialDetails.q && this.r == fidoCredentialDetails.r;
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n, this.o, this.p, Boolean.valueOf(this.q), Boolean.valueOf(this.r));
+        return rx1.b(this.m, this.n, this.o, this.p, Boolean.valueOf(this.q), Boolean.valueOf(this.r));
     }
 
-    public byte[] i0() {
+    public byte[] m0() {
+        return this.p;
+    }
+
+    public boolean n0() {
+        return this.q;
+    }
+
+    public boolean o0() {
+        return this.r;
+    }
+
+    public String p0() {
+        return this.n;
+    }
+
+    public byte[] q0() {
         return this.o;
     }
 
-    public String j0() {
+    public String r0() {
         return this.m;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, j0(), false);
-        z72.t(parcel, 2, h0(), false);
-        z72.f(parcel, 3, i0(), false);
-        z72.f(parcel, 4, c0(), false);
-        z72.c(parcel, 5, d0());
-        z72.c(parcel, 6, g0());
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, r0(), false);
+        pi2.t(parcel, 2, p0(), false);
+        pi2.f(parcel, 3, q0(), false);
+        pi2.f(parcel, 4, m0(), false);
+        pi2.c(parcel, 5, n0());
+        pi2.c(parcel, 6, o0());
+        pi2.b(parcel, a);
     }
 }

@@ -61,7 +61,9 @@
         android:paddingRight="@dimen/chat_dialog_margin_hrz"
         android:paddingBottom="@dimen/chat_dialog_padding_vrt"
         android:layout_width="match_parent"
-        android:layout_height="match_parent">
+        android:layout_height="match_parent"
+        android:paddingHorizontal="@dimen/chat_dialog_margin_hrz"
+        android:paddingVertical="@dimen/chat_dialog_padding_vrt">
         <ImageView
             android:id="@+id/icon"
             android:layout_width="@dimen/chat_dialog_icon_size"
@@ -114,7 +116,8 @@
                 android:layout_height="16dp"
                 android:layout_marginLeft="4dp"
                 android:layout_marginRight="4dp"
-                android:src="@drawable/ic_mute"/>
+                android:src="@drawable/ic_mute"
+                android:layout_marginHorizontal="4dp"/>
         </LinearLayout>
         <TextView
             android:textSize="@dimen/chat_dialog_text_size"
@@ -149,9 +152,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             app:barrierDirection="left"
-            app:constraint_referenced_ids="time, subscribers_count"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent"/>
+            app:constraint_referenced_ids="time, subscribers_count"/>
         <TextView
             android:textSize="@dimen/chat_dialog_time_size"
             android:textColor="@color/chat_dialog_time_text_color"

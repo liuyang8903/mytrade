@@ -2,12 +2,12 @@ package net.metaquotes.metatrader4.tools;
 
 import android.content.Context;
 import android.util.Log;
-import defpackage.yc0;
+import defpackage.af0;
 import java.io.File;
 import java.util.Calendar;
 import net.metaquotes.common.tools.Keep;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public class Journal {
@@ -60,11 +60,11 @@ public class Journal {
 
     public static void initialize(Context context) {
         int i = Calendar.getInstance().get(1);
-        yc0 yc0Var = new yc0();
+        af0 af0Var = new af0();
         add("Startup", "MetaTrader 4 for Android");
         add("Startup", "Copyright 2001-" + i + ", MetaQuotes Ltd.");
-        add("Startup", yc0Var.b());
-        add("Startup", yc0Var.a(context));
+        add("Startup", af0Var.b());
+        add("Startup", af0Var.a(context));
         add("Startup", "Kernel: " + System.getProperty("os.version"));
     }
 

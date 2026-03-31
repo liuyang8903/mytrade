@@ -1,75 +1,99 @@
 package defpackage;
 
-import java.lang.annotation.Annotation;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.Map;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yl0 {
-    private final String a;
-    private final Map b;
+public abstract class yl0 extends m90 {
+    private long o;
+    private boolean p;
+    private v7 q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class b {
-        private final String a;
-        private Map b = null;
-
-        b(String str) {
-            this.a = str;
+    public static /* synthetic */ void t0(yl0 yl0Var, boolean z, int i, Object obj) {
+        if (obj != null) {
+            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: decrementUseCount");
         }
-
-        public yl0 a() {
-            return new yl0(this.a, this.b == null ? Collections.EMPTY_MAP : Collections.unmodifiableMap(new HashMap(this.b)));
+        if ((i & 1) != 0) {
+            z = false;
         }
+        yl0Var.s0(z);
+    }
 
-        public b b(Annotation annotation) {
-            if (this.b == null) {
-                this.b = new HashMap();
-            }
-            this.b.put(annotation.annotationType(), annotation);
-            return this;
+    private final long u0(boolean z) {
+        return z ? 4294967296L : 1L;
+    }
+
+    public static /* synthetic */ void y0(yl0 yl0Var, boolean z, int i, Object obj) {
+        if (obj != null) {
+            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: incrementUseCount");
         }
-    }
-
-    public static b a(String str) {
-        return new b(str);
-    }
-
-    public static yl0 d(String str) {
-        return new yl0(str, Collections.EMPTY_MAP);
-    }
-
-    public String b() {
-        return this.a;
-    }
-
-    public Annotation c(Class cls) {
-        return (Annotation) this.b.get(cls);
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if ((i & 1) != 0) {
+            z = false;
         }
-        if (!(obj instanceof yl0)) {
+        yl0Var.x0(z);
+    }
+
+    public final boolean A0() {
+        v7 v7Var = this.q;
+        if (v7Var != null) {
+            return v7Var.isEmpty();
+        }
+        return true;
+    }
+
+    public abstract long B0();
+
+    public final boolean C0() {
+        ag0 ag0Var;
+        v7 v7Var = this.q;
+        if (v7Var == null || (ag0Var = (ag0) v7Var.x()) == null) {
             return false;
         }
-        yl0 yl0Var = (yl0) obj;
-        return this.a.equals(yl0Var.a) && this.b.equals(yl0Var.b);
+        ag0Var.run();
+        return true;
     }
 
-    public int hashCode() {
-        return (this.a.hashCode() * 31) + this.b.hashCode();
+    public boolean D0() {
+        return false;
     }
 
-    public String toString() {
-        return "FieldDescriptor{name=" + this.a + ", properties=" + this.b.values() + "}";
+    @Override // defpackage.m90
+    public final m90 q0(int i, String str) {
+        tb1.a(i);
+        return tb1.b(this, str);
     }
 
-    private yl0(String str, Map map) {
-        this.a = str;
-        this.b = map;
+    public final void s0(boolean z) {
+        long u0 = this.o - u0(z);
+        this.o = u0;
+        if (u0 <= 0 && this.p) {
+            shutdown();
+        }
+    }
+
+    public abstract void shutdown();
+
+    public final void v0(ag0 ag0Var) {
+        v7 v7Var = this.q;
+        if (v7Var == null) {
+            v7Var = new v7();
+            this.q = v7Var;
+        }
+        v7Var.addLast(ag0Var);
+    }
+
+    protected long w0() {
+        v7 v7Var = this.q;
+        return (v7Var == null || v7Var.isEmpty()) ? Long.MAX_VALUE : 0L;
+    }
+
+    public final void x0(boolean z) {
+        this.o += u0(z);
+        if (z) {
+            return;
+        }
+        this.p = true;
+    }
+
+    public final boolean z0() {
+        return this.o >= u0(true);
     }
 }

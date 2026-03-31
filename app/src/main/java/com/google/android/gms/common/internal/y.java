@@ -9,52 +9,52 @@ import android.os.IBinder;
 import android.os.Message;
 import android.os.StrictMode;
 import com.google.android.gms.common.ConnectionResult;
-import defpackage.e50;
-import defpackage.uu3;
-import defpackage.vg3;
-import defpackage.yc3;
+import defpackage.cd4;
+import defpackage.ct3;
+import defpackage.k60;
+import defpackage.xa4;
 import defpackage.zw3;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class y implements ServiceConnection, zw3 {
+final class y implements ServiceConnection, cd4 {
     private final Map a = new HashMap();
     private int b = 2;
     private boolean c;
     private IBinder d;
-    private final uu3 e;
+    private final xa4 e;
     private ComponentName f;
     final /* synthetic */ a0 g;
 
-    public y(a0 a0Var, uu3 uu3Var) {
+    public y(a0 a0Var, xa4 xa4Var) {
         this.g = a0Var;
-        this.e = uu3Var;
+        this.e = xa4Var;
     }
 
     static /* bridge */ /* synthetic */ ConnectionResult d(y yVar, String str, Executor executor) {
         Context context;
-        e50 e50Var;
+        k60 k60Var;
         Context context2;
-        e50 e50Var2;
+        k60 k60Var2;
         Context context3;
         Handler handler;
         Handler handler2;
         long j;
         try {
-            uu3 uu3Var = yVar.e;
+            xa4 xa4Var = yVar.e;
             context = yVar.g.h;
-            Intent b = uu3Var.b(context);
+            Intent b = xa4Var.b(context);
             yVar.b = 3;
-            StrictMode.VmPolicy a = vg3.a();
+            StrictMode.VmPolicy a = zw3.a();
             try {
                 a0 a0Var = yVar.g;
-                e50Var = a0Var.k;
+                k60Var = a0Var.k;
                 context2 = a0Var.h;
-                boolean d = e50Var.d(context2, str, b, yVar, 4225, executor);
+                boolean d = k60Var.d(context2, str, b, yVar, 4225, executor);
                 yVar.c = d;
                 if (d) {
                     handler = yVar.g.i;
@@ -69,9 +69,9 @@ final class y implements ServiceConnection, zw3 {
                 yVar.b = 2;
                 try {
                     a0 a0Var2 = yVar.g;
-                    e50Var2 = a0Var2.k;
+                    k60Var2 = a0Var2.k;
                     context3 = a0Var2.h;
-                    e50Var2.c(context3, yVar);
+                    k60Var2.c(context3, yVar);
                 } catch (IllegalArgumentException unused) {
                 }
                 ConnectionResult connectionResult2 = new ConnectionResult(16);
@@ -81,7 +81,7 @@ final class y implements ServiceConnection, zw3 {
                 StrictMode.setVmPolicy(a);
                 throw th;
             }
-        } catch (yc3 e) {
+        } catch (ct3 e) {
             return e.m;
         }
     }
@@ -108,15 +108,15 @@ final class y implements ServiceConnection, zw3 {
 
     public final void g(String str) {
         Handler handler;
-        e50 e50Var;
+        k60 k60Var;
         Context context;
-        uu3 uu3Var = this.e;
+        xa4 xa4Var = this.e;
         handler = this.g.i;
-        handler.removeMessages(1, uu3Var);
+        handler.removeMessages(1, xa4Var);
         a0 a0Var = this.g;
-        e50Var = a0Var.k;
+        k60Var = a0Var.k;
         context = a0Var.h;
-        e50Var.c(context, this);
+        k60Var.c(context, this);
         this.c = false;
         this.b = 2;
     }

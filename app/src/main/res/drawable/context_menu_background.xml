@@ -3,7 +3,7 @@
     <item android:gravity="bottom">
         <shape android:shape="rectangle">
             <corners android:radius="8dp"/>
-            <solid android:color="@color/chat_fast_scroll_background"/>
+            <solid android:color="?attr/channelsColorBackgroundSecondary"/>
         </shape>
     </item>
 </layer-list>

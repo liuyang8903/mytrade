@@ -16,24 +16,27 @@ import android.view.accessibility.AccessibilityEvent;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.l;
 import com.google.android.material.carousel.CarouselLayoutManager;
-import com.google.android.material.carousel.f;
-import defpackage.j22;
-import defpackage.o02;
-import defpackage.ow1;
-import defpackage.p5;
-import defpackage.sd1;
-import defpackage.z10;
+import com.google.android.material.carousel.c;
+import com.google.android.material.carousel.e;
+import defpackage.b52;
+import defpackage.gj1;
+import defpackage.pb2;
+import defpackage.q5;
+import defpackage.tb2;
+import defpackage.vj;
+import defpackage.y92;
+import defpackage.z20;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class CarouselLayoutManager extends RecyclerView.p implements com.google.android.material.carousel.b, RecyclerView.z.b {
+public class CarouselLayoutManager extends RecyclerView.p implements vj, RecyclerView.z.b {
     private int A;
     private Map B;
-    private com.google.android.material.carousel.c C;
+    private com.google.android.material.carousel.b C;
     private final View.OnLayoutChangeListener D;
     private int E;
     private int F;
@@ -43,11 +46,11 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     int u;
     private boolean v;
     private final c w;
-    private com.google.android.material.carousel.d x;
-    private g y;
-    private f z;
+    private com.google.android.material.carousel.c x;
+    private f y;
+    private e z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends l {
         a(Context context) {
             super(context);
@@ -77,7 +80,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class b {
         final View a;
         final float b;
@@ -92,7 +95,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends RecyclerView.o {
         private final Paint a;
         private List b;
@@ -108,11 +111,11 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         @Override // androidx.recyclerview.widget.RecyclerView.o
         public void k(Canvas canvas, RecyclerView recyclerView, RecyclerView.a0 a0Var) {
             super.k(canvas, recyclerView, a0Var);
-            this.a.setStrokeWidth(recyclerView.getResources().getDimension(o02.C));
-            for (f.c cVar : this.b) {
-                this.a.setColor(z10.c(-65281, -16776961, cVar.c));
+            this.a.setStrokeWidth(recyclerView.getResources().getDimension(y92.D));
+            for (e.c cVar : this.b) {
+                this.a.setColor(z20.c(-65281, -16776961, cVar.c));
                 if (((CarouselLayoutManager) recyclerView.getLayoutManager()).g()) {
-                    canvas.drawLine(cVar.b, ((CarouselLayoutManager) recyclerView.getLayoutManager()).C2(), cVar.b, ((CarouselLayoutManager) recyclerView.getLayoutManager()).x2(), this.a);
+                    canvas.drawLine(cVar.b, ((CarouselLayoutManager) recyclerView.getLayoutManager()).C2(), cVar.b, ((CarouselLayoutManager) recyclerView.getLayoutManager()).y2(), this.a);
                 } else {
                     canvas.drawLine(((CarouselLayoutManager) recyclerView.getLayoutManager()).z2(), cVar.b, ((CarouselLayoutManager) recyclerView.getLayoutManager()).A2(), cVar.b, this.a);
                 }
@@ -124,52 +127,52 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d {
-        final f.c a;
-        final f.c b;
+        final e.c a;
+        final e.c b;
 
-        d(f.c cVar, f.c cVar2) {
-            ow1.a(cVar.a <= cVar2.a);
+        d(e.c cVar, e.c cVar2) {
+            b52.a(cVar.a <= cVar2.a);
             this.a = cVar;
             this.b = cVar2;
         }
     }
 
     public CarouselLayoutManager() {
-        this(new i());
+        this(new h());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int A2() {
-        return this.C.j();
+        return this.C.h();
     }
 
     private int B2() {
-        return this.C.k();
+        return this.C.i();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int C2() {
-        return this.C.l();
+        return this.C.j();
     }
 
     private int D2() {
-        if (S() || !this.x.f()) {
+        if (S()) {
             return 0;
         }
-        return w2() == 1 ? i0() : k0();
+        return x2() == 1 ? i0() : k0();
     }
 
-    private int E2(int i, f fVar) {
-        return H2() ? (int) (((p2() - fVar.h().a) - (i * fVar.f())) - (fVar.f() / 2.0f)) : (int) (((i * fVar.f()) - fVar.a().a) + (fVar.f() / 2.0f));
+    private int E2(int i, e eVar) {
+        return H2() ? (int) (((p2() - eVar.i().a) - (i * eVar.g())) - (eVar.g() / 2.0f)) : (int) (((i * eVar.g()) - eVar.b().a) + (eVar.g() / 2.0f));
     }
 
-    private int F2(int i, f fVar) {
+    private int F2(int i, e eVar) {
         int i2 = Integer.MAX_VALUE;
-        for (f.c cVar : fVar.e()) {
-            float f = (i * fVar.f()) + (fVar.f() / 2.0f);
-            int p2 = (H2() ? (int) ((p2() - cVar.a) - f) : (int) (f - cVar.a)) - this.s;
+        for (e.c cVar : eVar.f()) {
+            float g = (i * eVar.g()) + (eVar.g() / 2.0f);
+            int p2 = (H2() ? (int) ((p2() - cVar.a) - g) : (int) (g - cVar.a)) - this.s;
             if (Math.abs(i2) > Math.abs(p2)) {
                 i2 = p2;
             }
@@ -179,32 +182,32 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
 
     private static d G2(List list, float f, boolean z) {
         float f2 = Float.MAX_VALUE;
-        float f3 = Float.MAX_VALUE;
-        float f4 = Float.MAX_VALUE;
-        float f5 = -3.4028235E38f;
         int i = -1;
         int i2 = -1;
         int i3 = -1;
         int i4 = -1;
+        float f3 = -3.4028235E38f;
+        float f4 = Float.MAX_VALUE;
+        float f5 = Float.MAX_VALUE;
         for (int i5 = 0; i5 < list.size(); i5++) {
-            f.c cVar = (f.c) list.get(i5);
+            e.c cVar = (e.c) list.get(i5);
             float f6 = z ? cVar.b : cVar.a;
             float abs = Math.abs(f6 - f);
             if (f6 <= f && abs <= f2) {
                 i = i5;
                 f2 = abs;
             }
-            if (f6 > f && abs <= f3) {
+            if (f6 > f && abs <= f4) {
                 i3 = i5;
-                f3 = abs;
+                f4 = abs;
             }
-            if (f6 <= f4) {
+            if (f6 <= f5) {
                 i2 = i5;
-                f4 = f6;
-            }
-            if (f6 > f5) {
-                i4 = i5;
                 f5 = f6;
+            }
+            if (f6 > f3) {
+                i4 = i5;
+                f3 = f6;
             }
         }
         if (i == -1) {
@@ -213,16 +216,16 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (i3 == -1) {
             i3 = i4;
         }
-        return new d((f.c) list.get(i), (f.c) list.get(i3));
+        return new d((e.c) list.get(i), (e.c) list.get(i3));
     }
 
     private boolean I2(float f, d dVar) {
-        float b2 = b2(f, u2(f, dVar) / 2.0f);
+        float b2 = b2(f, v2(f, dVar) / 2.0f);
         return H2() ? b2 < 0.0f : b2 > ((float) p2());
     }
 
     private boolean J2(float f, d dVar) {
-        float a2 = a2(f, u2(f, dVar) / 2.0f);
+        float a2 = a2(f, v2(f, dVar) / 2.0f);
         return H2() ? a2 > ((float) p2()) : a2 < 0.0f;
     }
 
@@ -240,29 +243,29 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     private b L2(RecyclerView.v vVar, float f, int i) {
         View o = vVar.o(i);
         G0(o, 0, 0);
-        float a2 = a2(f, this.z.f() / 2.0f);
-        d G2 = G2(this.z.g(), a2, false);
-        return new b(o, a2, f2(o, a2, G2), G2);
+        float a2 = a2(f, this.z.g() / 2.0f);
+        d G2 = G2(this.z.h(), a2, false);
+        return new b(o, a2, f2(a2, G2), G2);
     }
 
     private float M2(View view, float f, float f2, Rect rect) {
         float a2 = a2(f, f2);
-        d G2 = G2(this.z.g(), a2, false);
-        float f22 = f2(view, a2, G2);
+        d G2 = G2(this.z.h(), a2, false);
+        float f22 = f2(a2, G2);
         super.V(view, rect);
         W2(view, a2, G2);
-        this.C.o(view, rect, f2, f22);
+        this.C.m(view, rect, f2, f22);
         return f22;
     }
 
     private void N2(RecyclerView.v vVar) {
         View o = vVar.o(0);
         G0(o, 0, 0);
-        f g = this.x.g(this, o);
+        e g = this.x.g(this, o);
         if (H2()) {
-            g = f.n(g, p2());
+            g = e.p(g, p2());
         }
-        this.y = g.f(this, g, r2(), t2(), D2());
+        this.y = f.f(this, g, r2(), u2(), D2(), this.x.e());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -275,7 +278,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         while (P() > 0) {
             View O = O(0);
             float q2 = q2(O);
-            if (!J2(q2, G2(this.z.g(), q2, true))) {
+            if (!J2(q2, G2(this.z.h(), q2, true))) {
                 break;
             } else {
                 s1(O, vVar);
@@ -284,7 +287,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         while (P() - 1 >= 0) {
             View O2 = O(P() - 1);
             float q22 = q2(O2);
-            if (!I2(q22, G2(this.z.g(), q22, true))) {
+            if (!I2(q22, G2(this.z.h(), q22, true))) {
                 return;
             } else {
                 s1(O2, vVar);
@@ -299,22 +302,25 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (this.y == null) {
             N2(vVar);
         }
+        if (a() <= s2(this.y).n()) {
+            return 0;
+        }
         int j2 = j2(i, this.s, this.t, this.u);
         this.s += j2;
         X2(this.y);
-        float f = this.z.f() / 2.0f;
+        float g = this.z.g() / 2.0f;
         float g2 = g2(m0(O(0)));
         Rect rect = new Rect();
-        float f2 = H2() ? this.z.h().b : this.z.a().b;
-        float f3 = Float.MAX_VALUE;
+        float f = H2() ? this.z.i().b : this.z.b().b;
+        float f2 = Float.MAX_VALUE;
         for (int i2 = 0; i2 < P(); i2++) {
             View O = O(i2);
-            float abs = Math.abs(f2 - M2(O, g2, f, rect));
-            if (O != null && abs < f3) {
+            float abs = Math.abs(f - M2(O, g2, g, rect));
+            if (O != null && abs < f2) {
                 this.F = m0(O);
-                f3 = abs;
+                f2 = abs;
             }
-            g2 = a2(g2, this.z.f());
+            g2 = a2(g2, this.z.g());
         }
         m2(vVar, a0Var);
         return j2;
@@ -330,10 +336,10 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
 
     public static /* synthetic */ void T1(final CarouselLayoutManager carouselLayoutManager, View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
         carouselLayoutManager.getClass();
-        if (i == i5 && i2 == i6 && i3 == i7 && i4 == i8) {
+        if (i3 - i == i7 - i5 && i4 - i2 == i8 - i6) {
             return;
         }
-        view.post(new Runnable() { // from class: fj
+        view.post(new Runnable() { // from class: xj
             @Override // java.lang.Runnable
             public final void run() {
                 CarouselLayoutManager.this.O2();
@@ -343,43 +349,43 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
 
     private void T2(Context context, AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, j22.p1);
-            S2(obtainStyledAttributes.getInt(j22.q1, 0));
-            V2(obtainStyledAttributes.getInt(j22.s8, 0));
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, tb2.c1);
+            S2(obtainStyledAttributes.getInt(tb2.d1, 0));
+            V2(obtainStyledAttributes.getInt(pb2.g, 0));
             obtainStyledAttributes.recycle();
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     private void W2(View view, float f, d dVar) {
-        if (view instanceof h) {
-            f.c cVar = dVar.a;
+        if (view instanceof g) {
+            e.c cVar = dVar.a;
             float f2 = cVar.c;
-            f.c cVar2 = dVar.b;
-            float b2 = p5.b(f2, cVar2.c, cVar.a, cVar2.a, f);
+            e.c cVar2 = dVar.b;
+            float b2 = q5.b(f2, cVar2.c, cVar.a, cVar2.a, f);
             float height = view.getHeight();
             float width = view.getWidth();
-            RectF f3 = this.C.f(height, width, p5.b(0.0f, height / 2.0f, 0.0f, 1.0f, b2), p5.b(0.0f, width / 2.0f, 0.0f, 1.0f, b2));
-            float f22 = f2(view, f, dVar);
-            RectF rectF = new RectF(f22 - (f3.width() / 2.0f), f22 - (f3.height() / 2.0f), f22 + (f3.width() / 2.0f), (f3.height() / 2.0f) + f22);
-            RectF rectF2 = new RectF(z2(), C2(), A2(), x2());
-            if (this.x.f()) {
-                this.C.a(f3, rectF, rectF2);
+            RectF e = this.C.e(height, width, q5.b(0.0f, height / 2.0f, 0.0f, 1.0f, b2), q5.b(0.0f, width / 2.0f, 0.0f, 1.0f, b2));
+            float f22 = f2(f, dVar);
+            RectF rectF = new RectF(f22 - (e.width() / 2.0f), f22 - (e.height() / 2.0f), f22 + (e.width() / 2.0f), (e.height() / 2.0f) + f22);
+            RectF rectF2 = new RectF(z2(), C2(), A2(), y2());
+            if (this.x.e() == c.a.CONTAINED) {
+                this.C.a(e, rectF, rectF2);
             }
-            this.C.n(f3, rectF, rectF2);
-            ((h) view).setMaskRectF(f3);
+            this.C.l(e, rectF, rectF2);
+            ((g) view).setMaskRectF(e);
         }
     }
 
-    private void X2(g gVar) {
+    private void X2(f fVar) {
         int i = this.u;
         int i2 = this.t;
         if (i <= i2) {
-            this.z = H2() ? gVar.h() : gVar.l();
+            this.z = s2(fVar);
         } else {
-            this.z = gVar.j(this.s, i2, i);
+            this.z = fVar.j(this.s, i2, i);
         }
-        this.w.l(this.z.g());
+        this.w.l(this.z.h());
     }
 
     private void Y2() {
@@ -395,10 +401,11 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     }
 
     private void Z1(View view, int i, b bVar) {
-        float f = this.z.f() / 2.0f;
+        float g = this.z.g() / 2.0f;
         k(view, i);
-        float f2 = bVar.c;
-        this.C.m(view, (int) (f2 - f), (int) (f2 + f));
+        G0(view, 0, 0);
+        float f = bVar.c;
+        this.C.k(view, (int) (f - g), (int) (f + g));
         W2(view, bVar.b, bVar.d);
     }
 
@@ -438,13 +445,16 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     private void d2(RecyclerView.v vVar, RecyclerView.a0 a0Var, int i) {
         float g2 = g2(i);
         while (i < a0Var.b()) {
-            b L2 = L2(vVar, g2, i);
-            if (I2(L2.c, L2.d)) {
+            float a2 = a2(g2, this.z.g() / 2.0f);
+            d G2 = G2(this.z.h(), a2, false);
+            float f2 = f2(a2, G2);
+            if (I2(f2, G2)) {
                 return;
             }
-            g2 = a2(g2, this.z.f());
-            if (!J2(L2.c, L2.d)) {
-                Z1(L2.a, -1, L2);
+            g2 = a2(g2, this.z.g());
+            if (!J2(f2, G2)) {
+                View o = vVar.o(i);
+                Z1(o, -1, new b(o, a2, f2, G2));
             }
             i++;
         }
@@ -453,41 +463,43 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     private void e2(RecyclerView.v vVar, int i) {
         float g2 = g2(i);
         while (i >= 0) {
-            b L2 = L2(vVar, g2, i);
-            if (J2(L2.c, L2.d)) {
+            float a2 = a2(g2, this.z.g() / 2.0f);
+            d G2 = G2(this.z.h(), a2, false);
+            float f2 = f2(a2, G2);
+            if (J2(f2, G2)) {
                 return;
             }
-            g2 = b2(g2, this.z.f());
-            if (!I2(L2.c, L2.d)) {
-                Z1(L2.a, 0, L2);
+            g2 = b2(g2, this.z.g());
+            if (!I2(f2, G2)) {
+                View o = vVar.o(i);
+                Z1(o, 0, new b(o, a2, f2, G2));
             }
             i--;
         }
     }
 
-    private float f2(View view, float f, d dVar) {
-        f.c cVar = dVar.a;
+    private float f2(float f, d dVar) {
+        e.c cVar = dVar.a;
         float f2 = cVar.b;
-        f.c cVar2 = dVar.b;
-        float b2 = p5.b(f2, cVar2.b, cVar.a, cVar2.a, f);
-        if (dVar.b != this.z.c() && dVar.a != this.z.j()) {
+        e.c cVar2 = dVar.b;
+        float b2 = q5.b(f2, cVar2.b, cVar.a, cVar2.a, f);
+        if (dVar.b != this.z.d() && dVar.a != this.z.k()) {
             return b2;
         }
-        float e = this.C.e((RecyclerView.LayoutParams) view.getLayoutParams()) / this.z.f();
-        f.c cVar3 = dVar.b;
-        return b2 + ((f - cVar3.a) * ((1.0f - cVar3.c) + e));
+        e.c cVar3 = dVar.b;
+        return b2 + ((f - cVar3.a) * (1.0f - cVar3.c));
     }
 
     private float g2(int i) {
-        return a2(B2() - this.s, this.z.f() * i);
+        return a2(B2() - this.s, this.z.g() * i);
     }
 
-    private int h2(RecyclerView.a0 a0Var, g gVar) {
+    private int h2(RecyclerView.a0 a0Var, f fVar) {
         boolean H2 = H2();
-        f l = H2 ? gVar.l() : gVar.h();
-        f.c a2 = H2 ? l.a() : l.h();
-        int b2 = (int) (((((a0Var.b() - 1) * l.f()) * (H2 ? -1.0f : 1.0f)) - (a2.a - B2())) + (y2() - a2.a) + (H2 ? -a2.g : a2.h));
-        return H2 ? Math.min(0, b2) : Math.max(0, b2);
+        e l = H2 ? fVar.l() : fVar.h();
+        e.c b2 = H2 ? l.b() : l.i();
+        int b3 = (int) (((((a0Var.b() - 1) * l.g()) * (H2 ? -1.0f : 1.0f)) - (b2.a - B2())) + (((H2 ? -1 : 1) * b2.d) / 2.0f));
+        return H2 ? Math.min(0, b3) : Math.max(0, b3);
     }
 
     private static int j2(int i, int i2, int i3, int i4) {
@@ -495,14 +507,14 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         return i5 < i3 ? i3 - i2 : i5 > i4 ? i4 - i2 : i;
     }
 
-    private int k2(g gVar) {
+    private int k2(f fVar) {
         boolean H2 = H2();
-        f h = H2 ? gVar.h() : gVar.l();
-        return (int) (B2() - b2((H2 ? h.h() : h.a()).a, h.f() / 2.0f));
+        e h = H2 ? fVar.h() : fVar.l();
+        return (int) (B2() - b2((H2 ? h.i() : h.b()).a, h.g() / 2.0f));
     }
 
     private int l2(int i) {
-        int w2 = w2();
+        int x2 = x2();
         if (i == 1) {
             return -1;
         }
@@ -510,22 +522,22 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
             return 1;
         }
         if (i == 17) {
-            if (w2 == 0) {
+            if (x2 == 0) {
                 return H2() ? 1 : -1;
             }
             return Integer.MIN_VALUE;
         }
         if (i == 33) {
-            return w2 == 1 ? -1 : Integer.MIN_VALUE;
+            return x2 == 1 ? -1 : Integer.MIN_VALUE;
         }
         if (i == 66) {
-            if (w2 == 0) {
+            if (x2 == 0) {
                 return H2() ? -1 : 1;
             }
             return Integer.MIN_VALUE;
         }
         if (i == 130) {
-            return w2 == 1 ? 1 : Integer.MIN_VALUE;
+            return x2 == 1 ? 1 : Integer.MIN_VALUE;
         }
         Log.d("CarouselLayoutManager", "Unknown focus request:" + i);
         return Integer.MIN_VALUE;
@@ -579,38 +591,38 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         return i + i2;
     }
 
-    private f s2(int i) {
-        f fVar;
-        Map map = this.B;
-        return (map == null || (fVar = (f) map.get(Integer.valueOf(sd1.b(i, 0, Math.max(0, a() + (-1)))))) == null) ? this.y.g() : fVar;
+    private e s2(f fVar) {
+        return H2() ? fVar.h() : fVar.l();
     }
 
-    private int t2() {
-        if (S() || !this.x.f()) {
+    private e t2(int i) {
+        e eVar;
+        Map map = this.B;
+        return (map == null || (eVar = (e) map.get(Integer.valueOf(gj1.b(i, 0, Math.max(0, a() + (-1)))))) == null) ? this.y.g() : eVar;
+    }
+
+    private int u2() {
+        if (S()) {
             return 0;
         }
-        return w2() == 1 ? l0() : j0();
+        return x2() == 1 ? l0() : j0();
     }
 
-    private float u2(float f, d dVar) {
-        f.c cVar = dVar.a;
+    private float v2(float f, d dVar) {
+        e.c cVar = dVar.a;
         float f2 = cVar.d;
-        f.c cVar2 = dVar.b;
-        return p5.b(f2, cVar2.d, cVar.b, cVar2.b, f);
+        e.c cVar2 = dVar.b;
+        return q5.b(f2, cVar2.d, cVar.b, cVar2.b, f);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public int x2() {
-        return this.C.g();
-    }
-
-    private int y2() {
-        return this.C.h();
+    public int y2() {
+        return this.C.f();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int z2() {
-        return this.C.i();
+        return this.C.g();
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
@@ -637,8 +649,8 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (this.y == null) {
             return;
         }
-        this.s = E2(i, s2(i));
-        this.A = sd1.b(i, 0, Math.max(0, a() - 1));
+        this.s = E2(i, t2(i));
+        this.A = gj1.b(i, 0, Math.max(0, a() - 1));
         X2(this.y);
         z1();
     }
@@ -653,7 +665,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
     public void G0(View view, int i, int i2) {
-        if (!(view instanceof h)) {
+        if (!(view instanceof g)) {
             throw new IllegalStateException("All children of a RecyclerView using CarouselLayoutManager must use MaskableFrameLayout as their root ViewGroup.");
         }
         RecyclerView.LayoutParams layoutParams = (RecyclerView.LayoutParams) view.getLayoutParams();
@@ -661,10 +673,10 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         p(view, rect);
         int i3 = i + rect.left + rect.right;
         int i4 = i2 + rect.top + rect.bottom;
-        g gVar = this.y;
-        float f = (gVar == null || this.C.a != 0) ? ((ViewGroup.MarginLayoutParams) layoutParams).width : gVar.g().f();
-        g gVar2 = this.y;
-        view.measure(RecyclerView.p.Q(t0(), u0(), j0() + k0() + ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin + ((ViewGroup.MarginLayoutParams) layoutParams).rightMargin + i3, (int) f, q()), RecyclerView.p.Q(c0(), d0(), l0() + i0() + ((ViewGroup.MarginLayoutParams) layoutParams).topMargin + ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin + i4, (int) ((gVar2 == null || this.C.a != 1) ? ((ViewGroup.MarginLayoutParams) layoutParams).height : gVar2.g().f()), r()));
+        f fVar = this.y;
+        float g = (fVar == null || this.C.a != 0) ? ((ViewGroup.MarginLayoutParams) layoutParams).width : fVar.g().g();
+        f fVar2 = this.y;
+        view.measure(RecyclerView.p.Q(t0(), u0(), j0() + k0() + ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin + ((ViewGroup.MarginLayoutParams) layoutParams).rightMargin + i3, (int) g, q()), RecyclerView.p.Q(c0(), d0(), l0() + i0() + ((ViewGroup.MarginLayoutParams) layoutParams).topMargin + ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin + i4, (int) ((fVar2 == null || this.C.a != 1) ? ((ViewGroup.MarginLayoutParams) layoutParams).height : fVar2.g().g()), r()));
     }
 
     boolean H2() {
@@ -679,7 +691,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     @Override // androidx.recyclerview.widget.RecyclerView.p
     public void M0(RecyclerView recyclerView) {
         super.M0(recyclerView);
-        this.x.e(recyclerView.getContext());
+        this.x.f(recyclerView.getContext());
         O2();
         recyclerView.addOnLayoutChangeListener(this.D);
     }
@@ -731,8 +743,8 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         O2();
     }
 
-    public void U2(com.google.android.material.carousel.d dVar) {
-        this.x = dVar;
+    public void U2(com.google.android.material.carousel.c cVar) {
+        this.x = cVar;
         O2();
     }
 
@@ -743,9 +755,9 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (g()) {
             centerY = rect.centerX();
         }
-        float u2 = u2(centerY, G2(this.z.g(), centerY, true));
-        float width = g() ? (rect.width() - u2) / 2.0f : 0.0f;
-        float height = g() ? 0.0f : (rect.height() - u2) / 2.0f;
+        float v2 = v2(centerY, G2(this.z.h(), centerY, true));
+        float width = g() ? (rect.width() - v2) / 2.0f : 0.0f;
+        float height = g() ? 0.0f : (rect.height() - v2) / 2.0f;
         rect.set((int) (rect.left + width), (int) (rect.top + height), (int) (rect.right - width), (int) (rect.bottom - height));
     }
 
@@ -754,9 +766,9 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
             throw new IllegalArgumentException("invalid orientation:" + i);
         }
         m(null);
-        com.google.android.material.carousel.c cVar = this.C;
-        if (cVar == null || i != cVar.a) {
-            this.C = com.google.android.material.carousel.c.c(this, i);
+        com.google.android.material.carousel.b bVar = this.C;
+        if (bVar == null || i != bVar.a) {
+            this.C = com.google.android.material.carousel.b.c(this, i);
             O2();
         }
     }
@@ -768,17 +780,23 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
+    public void Y0(RecyclerView recyclerView) {
+        super.Y0(recyclerView);
+        Y2();
+    }
+
+    @Override // androidx.recyclerview.widget.RecyclerView.p
     public void a1(RecyclerView recyclerView, int i, int i2) {
         super.a1(recyclerView, i, i2);
         Y2();
     }
 
-    @Override // com.google.android.material.carousel.b
+    @Override // defpackage.vj
     public int b() {
         return t0();
     }
 
-    @Override // com.google.android.material.carousel.b
+    @Override // defpackage.vj
     public int c() {
         return c0();
     }
@@ -788,8 +806,8 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (this.y == null) {
             return null;
         }
-        int v2 = v2(i, s2(i));
-        return g() ? new PointF(v2, 0.0f) : new PointF(0.0f, v2);
+        int w2 = w2(i, t2(i));
+        return g() ? new PointF(w2, 0.0f) : new PointF(0.0f, w2);
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
@@ -800,8 +818,9 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
             return;
         }
         boolean H2 = H2();
-        boolean z = this.y == null;
-        if (z) {
+        f fVar = this.y;
+        boolean z = fVar == null;
+        if (z || fVar.g().a() != p2()) {
             N2(vVar);
         }
         int k2 = k2(this.y);
@@ -816,12 +835,12 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
             this.B = this.y.i(a(), this.t, this.u, H2());
             int i = this.F;
             if (i != -1) {
-                this.s = E2(i, s2(i));
+                this.s = E2(i, t2(i));
             }
         }
         int i2 = this.s;
         this.s = i2 + j2(0, i2, this.t, this.u);
-        this.A = sd1.b(this.A, 0, a0Var.b());
+        this.A = gj1.b(this.A, 0, a0Var.b());
         X2(this.y);
         C(vVar);
         m2(vVar, a0Var);
@@ -839,18 +858,18 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         Z2();
     }
 
-    @Override // com.google.android.material.carousel.b
+    @Override // defpackage.vj
     public int f() {
         return this.G;
     }
 
-    @Override // com.google.android.material.carousel.b
+    @Override // defpackage.vj
     public boolean g() {
         return this.C.a == 0;
     }
 
     int i2(int i) {
-        return (int) (this.s - E2(i, s2(i)));
+        return (int) (this.s - E2(i, t2(i)));
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
@@ -863,20 +882,16 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         return !g();
     }
 
-    int v2(int i, f fVar) {
-        return E2(i, fVar) - this.s;
-    }
-
     @Override // androidx.recyclerview.widget.RecyclerView.p
     public int w(RecyclerView.a0 a0Var) {
         if (P() == 0 || this.y == null || a() <= 1) {
             return 0;
         }
-        return (int) (t0() * (this.y.g().f() / y(a0Var)));
+        return (int) (t0() * (this.y.g().g() / y(a0Var)));
     }
 
-    public int w2() {
-        return this.C.a;
+    int w2(int i, e eVar) {
+        return E2(i, eVar) - this.s;
     }
 
     @Override // androidx.recyclerview.widget.RecyclerView.p
@@ -889,6 +904,10 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         return true;
     }
 
+    public int x2() {
+        return this.C.a;
+    }
+
     @Override // androidx.recyclerview.widget.RecyclerView.p
     public int y(RecyclerView.a0 a0Var) {
         return this.u - this.t;
@@ -897,7 +916,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
     @Override // androidx.recyclerview.widget.RecyclerView.p
     public boolean y1(RecyclerView recyclerView, View view, Rect rect, boolean z, boolean z2) {
         int F2;
-        if (this.y == null || (F2 = F2(m0(view), s2(m0(view)))) == 0) {
+        if (this.y == null || (F2 = F2(m0(view), t2(m0(view)))) == 0) {
             return false;
         }
         R2(recyclerView, F2(m0(view), this.y.j(this.s + j2(F2, this.s, this.t, this.u), this.t, this.u)));
@@ -909,18 +928,18 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         if (P() == 0 || this.y == null || a() <= 1) {
             return 0;
         }
-        return (int) (c0() * (this.y.g().f() / B(a0Var)));
+        return (int) (c0() * (this.y.g().g() / B(a0Var)));
     }
 
-    public CarouselLayoutManager(com.google.android.material.carousel.d dVar) {
-        this(dVar, 0);
+    public CarouselLayoutManager(com.google.android.material.carousel.c cVar) {
+        this(cVar, 0);
     }
 
-    public CarouselLayoutManager(com.google.android.material.carousel.d dVar, int i) {
+    public CarouselLayoutManager(com.google.android.material.carousel.c cVar, int i) {
         this.v = false;
         this.w = new c();
         this.A = 0;
-        this.D = new View.OnLayoutChangeListener() { // from class: ej
+        this.D = new View.OnLayoutChangeListener() { // from class: wj
             @Override // android.view.View.OnLayoutChangeListener
             public final void onLayoutChange(View view, int i2, int i3, int i4, int i5, int i6, int i7, int i8, int i9) {
                 CarouselLayoutManager.T1(CarouselLayoutManager.this, view, i2, i3, i4, i5, i6, i7, i8, i9);
@@ -928,7 +947,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         };
         this.F = -1;
         this.G = 0;
-        U2(dVar);
+        U2(cVar);
         V2(i);
     }
 
@@ -937,7 +956,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         this.v = false;
         this.w = new c();
         this.A = 0;
-        this.D = new View.OnLayoutChangeListener() { // from class: ej
+        this.D = new View.OnLayoutChangeListener() { // from class: wj
             @Override // android.view.View.OnLayoutChangeListener
             public final void onLayoutChange(View view, int i22, int i3, int i4, int i5, int i6, int i7, int i8, int i9) {
                 CarouselLayoutManager.T1(CarouselLayoutManager.this, view, i22, i3, i4, i5, i6, i7, i8, i9);
@@ -945,7 +964,7 @@ public class CarouselLayoutManager extends RecyclerView.p implements com.google.
         };
         this.F = -1;
         this.G = 0;
-        U2(new i());
+        U2(new h());
         T2(context, attributeSet);
     }
 }

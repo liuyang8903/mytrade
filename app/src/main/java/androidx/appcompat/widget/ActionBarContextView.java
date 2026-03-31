@@ -9,15 +9,15 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.m2;
-import defpackage.my2;
-import defpackage.q12;
-import defpackage.v22;
+import defpackage.ab2;
+import defpackage.ab3;
+import defpackage.dc3;
+import defpackage.f2;
+import defpackage.fc2;
+import defpackage.n92;
+import defpackage.na2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ActionBarContextView extends androidx.appcompat.widget.a {
     private TextView A;
@@ -33,12 +33,12 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     private View y;
     private LinearLayout z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
-        final /* synthetic */ m2 m;
+        final /* synthetic */ f2 m;
 
-        a(m2 m2Var) {
-            this.m = m2Var;
+        a(f2 f2Var) {
+            this.m = f2Var;
         }
 
         @Override // android.view.View.OnClickListener
@@ -53,11 +53,11 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
 
     private void i() {
         if (this.z == null) {
-            LayoutInflater.from(getContext()).inflate(q12.a, this);
+            LayoutInflater.from(getContext()).inflate(ab2.a, this);
             LinearLayout linearLayout = (LinearLayout) getChildAt(getChildCount() - 1);
             this.z = linearLayout;
-            this.A = (TextView) linearLayout.findViewById(d12.e);
-            this.B = (TextView) this.z.findViewById(d12.d);
+            this.A = (TextView) linearLayout.findViewById(na2.e);
+            this.B = (TextView) this.z.findViewById(na2.d);
             if (this.C != 0) {
                 this.A.setTextAppearance(getContext(), this.C);
             }
@@ -77,7 +77,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     }
 
     @Override // androidx.appcompat.widget.a
-    public /* bridge */ /* synthetic */ my2 f(int i, long j) {
+    public /* bridge */ /* synthetic */ dc3 f(int i, long j) {
         return super.f(i, j);
     }
 
@@ -115,7 +115,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
         return this.u;
     }
 
-    public void h(m2 m2Var) {
+    public void h(f2 f2Var) {
         View view = this.w;
         if (view == null) {
             View inflate = LayoutInflater.from(getContext()).inflate(this.F, (ViewGroup) this, false);
@@ -124,10 +124,10 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
         } else if (view.getParent() == null) {
             addView(this.w);
         }
-        View findViewById = this.w.findViewById(d12.i);
+        View findViewById = this.w.findViewById(na2.i);
         this.x = findViewById;
-        findViewById.setOnClickListener(new a(m2Var));
-        androidx.appcompat.view.menu.e eVar = (androidx.appcompat.view.menu.e) m2Var.e();
+        findViewById.setOnClickListener(new a(f2Var));
+        androidx.appcompat.view.menu.e eVar = (androidx.appcompat.view.menu.e) f2Var.e();
         ActionMenuPresenter actionMenuPresenter = this.p;
         if (actionMenuPresenter != null) {
             actionMenuPresenter.B();
@@ -317,7 +317,7 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     public void setTitle(CharSequence charSequence) {
         this.u = charSequence;
         i();
-        ix2.t0(this, charSequence);
+        ab3.l0(this, charSequence);
     }
 
     public void setTitleOptional(boolean z) {
@@ -338,17 +338,17 @@ public class ActionBarContextView extends androidx.appcompat.widget.a {
     }
 
     public ActionBarContextView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.g);
+        this(context, attributeSet, n92.g);
     }
 
     public ActionBarContextView(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        e0 v = e0.v(context, attributeSet, v22.y, i, 0);
-        setBackground(v.g(v22.z));
-        this.C = v.n(v22.D, 0);
-        this.D = v.n(v22.C, 0);
-        this.q = v.m(v22.B, 0);
-        this.F = v.n(v22.A, q12.d);
+        e0 v = e0.v(context, attributeSet, fc2.y, i, 0);
+        setBackground(v.g(fc2.z));
+        this.C = v.n(fc2.D, 0);
+        this.D = v.n(fc2.C, 0);
+        this.q = v.m(fc2.B, 0);
+        this.F = v.n(fc2.A, ab2.d);
         v.x();
     }
 }

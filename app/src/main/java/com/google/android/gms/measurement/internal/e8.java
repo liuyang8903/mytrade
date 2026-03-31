@@ -4,16 +4,16 @@ import android.app.job.JobParameters;
 import android.content.Context;
 import android.content.Intent;
 import android.os.IBinder;
-import defpackage.kw1;
-import defpackage.tq3;
+import defpackage.w64;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class e8 {
     private final Context a;
 
     public e8(Context context) {
-        kw1.l(context);
+        x42.l(context);
         this.a = context;
     }
 
@@ -56,16 +56,16 @@ public final class e8 {
     }
 
     final /* synthetic */ void c(int i, j3 j3Var, Intent intent) {
-        if (((tq3) this.a).a(i)) {
+        if (((w64) this.a).a(i)) {
             j3Var.v().b("Local AppMeasurementService processed last upload request. StartId", Integer.valueOf(i));
             k().v().a("Completed wakeful intent.");
-            ((tq3) this.a).b(intent);
+            ((w64) this.a).b(intent);
         }
     }
 
     final /* synthetic */ void d(j3 j3Var, JobParameters jobParameters) {
         j3Var.v().a("AppMeasurementJobService processed last upload request.");
-        ((tq3) this.a).c(jobParameters, false);
+        ((w64) this.a).c(jobParameters, false);
     }
 
     public final void e() {

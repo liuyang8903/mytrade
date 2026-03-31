@@ -1,29 +1,44 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Bundle;
+import androidx.core.graphics.drawable.IconCompat;
+import defpackage.jw1;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class lw1 {
-    public static void a(boolean z, String str) {
-        if (!z) {
-            throw new IllegalArgumentException(str);
-        }
+abstract class lw1 {
+    private static final Object a = new Object();
+    private static final Object b = new Object();
+
+    static Bundle a(jw1.a aVar) {
+        Bundle bundle = new Bundle();
+        IconCompat d = aVar.d();
+        bundle.putInt("icon", d != null ? d.e() : 0);
+        bundle.putCharSequence("title", aVar.h());
+        bundle.putParcelable("actionIntent", aVar.a());
+        Bundle bundle2 = aVar.c() != null ? new Bundle(aVar.c()) : new Bundle();
+        bundle2.putBoolean("android.support.allowGeneratedReplies", aVar.b());
+        bundle.putBundle("extras", bundle2);
+        bundle.putParcelableArray("remoteInputs", c(aVar.e()));
+        bundle.putBoolean("showsUserInterface", aVar.g());
+        bundle.putInt("semanticAction", aVar.f());
+        return bundle;
     }
 
-    public static Object b(Object obj) {
-        obj.getClass();
-        return obj;
+    private static Bundle b(vd2 vd2Var) {
+        new Bundle();
+        throw null;
     }
 
-    public static Object c(Object obj, String str) {
-        if (obj != null) {
-            return obj;
+    private static Bundle[] c(vd2[] vd2VarArr) {
+        if (vd2VarArr == null) {
+            return null;
         }
-        throw new NullPointerException(str);
-    }
-
-    public static void d(boolean z, String str) {
-        if (!z) {
-            throw new IllegalStateException(str);
+        Bundle[] bundleArr = new Bundle[vd2VarArr.length];
+        for (int i = 0; i < vd2VarArr.length; i++) {
+            vd2 vd2Var = vd2VarArr[i];
+            bundleArr[i] = b(null);
         }
+        return bundleArr;
     }
 }

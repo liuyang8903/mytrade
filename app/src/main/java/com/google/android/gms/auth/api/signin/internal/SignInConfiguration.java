@@ -5,25 +5,21 @@ import android.os.Parcelable;
 import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.qa3;
-import defpackage.wu0;
-import defpackage.z72;
+import defpackage.dz0;
+import defpackage.pi2;
+import defpackage.uq3;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class SignInConfiguration extends AbstractSafeParcelable implements ReflectedParcelable {
-    public static final Parcelable.Creator<SignInConfiguration> CREATOR = new qa3();
+    public static final Parcelable.Creator<SignInConfiguration> CREATOR = new uq3();
     private final String m;
     private final GoogleSignInOptions n;
 
     public SignInConfiguration(String str, GoogleSignInOptions googleSignInOptions) {
-        this.m = kw1.f(str);
+        this.m = x42.f(str);
         this.n = googleSignInOptions;
-    }
-
-    public final GoogleSignInOptions c0() {
-        return this.n;
     }
 
     public final boolean equals(Object obj) {
@@ -46,15 +42,19 @@ public final class SignInConfiguration extends AbstractSafeParcelable implements
     }
 
     public final int hashCode() {
-        return new wu0().a(this.m).a(this.n).b();
+        return new dz0().a(this.m).a(this.n).b();
+    }
+
+    public final GoogleSignInOptions m0() {
+        return this.n;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         String str = this.m;
-        int a = z72.a(parcel);
-        z72.t(parcel, 2, str, false);
-        z72.r(parcel, 5, this.n, i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 2, str, false);
+        pi2.r(parcel, 5, this.n, i, false);
+        pi2.b(parcel, a);
     }
 }

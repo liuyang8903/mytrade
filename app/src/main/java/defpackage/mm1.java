@@ -1,9 +1,7 @@
 package defpackage;
 
-import android.view.View;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface mm1 extends lm1 {
-    void e(View view, int i, int i2, int i3, int i4, int i5, int[] iArr);
+public abstract class mm1 {
+    private static final String a = "Morph";
 }

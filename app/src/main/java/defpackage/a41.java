@@ -1,25 +1,27 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class a41 {
-    public static final a41 a = new a41();
+import android.content.Context;
+import net.metaquotes.metatrader4.R;
 
-    private a41() {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class a41 extends g31 {
+    public a41(Context context) {
+        super(context);
     }
 
-    public final tx2 a(Class cls) {
-        v11.e(cls, "modelClass");
-        try {
-            Object newInstance = cls.getDeclaredConstructor(null).newInstance(null);
-            v11.b(newInstance);
-            return (tx2) newInstance;
-        } catch (IllegalAccessException e) {
-            throw new RuntimeException("Cannot create an instance of " + cls, e);
-        } catch (InstantiationException e2) {
-            throw new RuntimeException("Cannot create an instance of " + cls, e2);
-        } catch (NoSuchMethodException e3) {
-            throw new RuntimeException("Cannot create an instance of " + cls, e3);
-        }
+    @Override // m41.c
+    public int a(int i) {
+        return R.string.apply_to;
+    }
+
+    @Override // m41.c
+    public int getCount() {
+        return 1;
+    }
+
+    @Override // m41.c
+    public int getType(int i) {
+        return 4;
     }
 }

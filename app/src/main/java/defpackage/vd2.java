@@ -1,33 +1,31 @@
 package defpackage;
 
-import java.util.LinkedHashSet;
-import java.util.Set;
+import android.app.RemoteInput;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class vd2 extends ud2 {
-    public static Set h(Set set, Object obj) {
-        v11.e(set, "<this>");
-        LinkedHashSet linkedHashSet = new LinkedHashSet(fc1.e(set.size()));
-        boolean z = false;
-        for (Object obj2 : set) {
-            boolean z2 = true;
-            if (!z && v11.a(obj2, obj)) {
-                z = true;
-                z2 = false;
-            }
-            if (z2) {
-                linkedHashSet.add(obj2);
-            }
+public abstract class vd2 {
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a {
+        public static RemoteInput a(vd2 vd2Var) {
+            throw null;
         }
-        return linkedHashSet;
     }
 
-    public static Set i(Set set, Object obj) {
-        v11.e(set, "<this>");
-        LinkedHashSet linkedHashSet = new LinkedHashSet(fc1.e(set.size() + 1));
-        linkedHashSet.addAll(set);
-        linkedHashSet.add(obj);
-        return linkedHashSet;
+    static RemoteInput a(vd2 vd2Var) {
+        return a.a(vd2Var);
+    }
+
+    static RemoteInput[] b(vd2[] vd2VarArr) {
+        if (vd2VarArr == null) {
+            return null;
+        }
+        RemoteInput[] remoteInputArr = new RemoteInput[vd2VarArr.length];
+        for (int i = 0; i < vd2VarArr.length; i++) {
+            vd2 vd2Var = vd2VarArr[i];
+            remoteInputArr[i] = a(null);
+        }
+        return remoteInputArr;
     }
 }

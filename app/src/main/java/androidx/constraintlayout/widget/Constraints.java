@@ -6,9 +6,9 @@ import android.util.AttributeSet;
 import android.util.Log;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import defpackage.o22;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Constraints extends ViewGroup {
     c m;
@@ -40,7 +40,7 @@ public class Constraints extends ViewGroup {
         if (this.m == null) {
             this.m = new c();
         }
-        this.m.j(this);
+        this.m.q(this);
         return this.m;
     }
 
@@ -55,85 +55,86 @@ public class Constraints extends ViewGroup {
         super.setVisibility(8);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ConstraintLayout.LayoutParams {
         public float A0;
         public float B0;
-        public float p0;
-        public boolean q0;
-        public float r0;
-        public float s0;
-        public float t0;
-        public float u0;
-        public float v0;
+        public float C0;
+        public float D0;
+        public float E0;
+        public float F0;
+        public float G0;
+        public float H0;
+        public float I0;
         public float w0;
-        public float x0;
+        public boolean x0;
         public float y0;
         public float z0;
 
         public LayoutParams(int i, int i2) {
             super(i, i2);
-            this.p0 = 1.0f;
-            this.q0 = false;
-            this.r0 = 0.0f;
-            this.s0 = 0.0f;
-            this.t0 = 0.0f;
-            this.u0 = 0.0f;
-            this.v0 = 1.0f;
             this.w0 = 1.0f;
-            this.x0 = 0.0f;
+            this.x0 = false;
             this.y0 = 0.0f;
             this.z0 = 0.0f;
             this.A0 = 0.0f;
             this.B0 = 0.0f;
+            this.C0 = 1.0f;
+            this.D0 = 1.0f;
+            this.E0 = 0.0f;
+            this.F0 = 0.0f;
+            this.G0 = 0.0f;
+            this.H0 = 0.0f;
+            this.I0 = 0.0f;
         }
 
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
-            this.p0 = 1.0f;
-            this.q0 = false;
-            this.r0 = 0.0f;
-            this.s0 = 0.0f;
-            this.t0 = 0.0f;
-            this.u0 = 0.0f;
-            this.v0 = 1.0f;
             this.w0 = 1.0f;
-            this.x0 = 0.0f;
+            this.x0 = false;
             this.y0 = 0.0f;
             this.z0 = 0.0f;
             this.A0 = 0.0f;
             this.B0 = 0.0f;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o22.P2);
+            this.C0 = 1.0f;
+            this.D0 = 1.0f;
+            this.E0 = 0.0f;
+            this.F0 = 0.0f;
+            this.G0 = 0.0f;
+            this.H0 = 0.0f;
+            this.I0 = 0.0f;
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, yb2.d5);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.Q2) {
-                    this.p0 = obtainStyledAttributes.getFloat(index, this.p0);
-                } else if (index == o22.b3) {
-                    this.r0 = obtainStyledAttributes.getFloat(index, this.r0);
-                    this.q0 = true;
-                } else if (index == o22.Y2) {
-                    this.t0 = obtainStyledAttributes.getFloat(index, this.t0);
-                } else if (index == o22.Z2) {
-                    this.u0 = obtainStyledAttributes.getFloat(index, this.u0);
-                } else if (index == o22.X2) {
-                    this.s0 = obtainStyledAttributes.getFloat(index, this.s0);
-                } else if (index == o22.V2) {
-                    this.v0 = obtainStyledAttributes.getFloat(index, this.v0);
-                } else if (index == o22.W2) {
+                if (index == yb2.e5) {
                     this.w0 = obtainStyledAttributes.getFloat(index, this.w0);
-                } else if (index == o22.R2) {
-                    this.x0 = obtainStyledAttributes.getFloat(index, this.x0);
-                } else if (index == o22.S2) {
+                } else if (index == yb2.p5) {
                     this.y0 = obtainStyledAttributes.getFloat(index, this.y0);
-                } else if (index == o22.T2) {
-                    this.z0 = obtainStyledAttributes.getFloat(index, this.z0);
-                } else if (index == o22.U2) {
+                    this.x0 = true;
+                } else if (index == yb2.m5) {
                     this.A0 = obtainStyledAttributes.getFloat(index, this.A0);
-                } else if (index == o22.a3) {
+                } else if (index == yb2.n5) {
                     this.B0 = obtainStyledAttributes.getFloat(index, this.B0);
+                } else if (index == yb2.l5) {
+                    this.z0 = obtainStyledAttributes.getFloat(index, this.z0);
+                } else if (index == yb2.j5) {
+                    this.C0 = obtainStyledAttributes.getFloat(index, this.C0);
+                } else if (index == yb2.k5) {
+                    this.D0 = obtainStyledAttributes.getFloat(index, this.D0);
+                } else if (index == yb2.f5) {
+                    this.E0 = obtainStyledAttributes.getFloat(index, this.E0);
+                } else if (index == yb2.g5) {
+                    this.F0 = obtainStyledAttributes.getFloat(index, this.F0);
+                } else if (index == yb2.h5) {
+                    this.G0 = obtainStyledAttributes.getFloat(index, this.G0);
+                } else if (index == yb2.i5) {
+                    this.H0 = obtainStyledAttributes.getFloat(index, this.H0);
+                } else if (index == yb2.o5) {
+                    this.I0 = obtainStyledAttributes.getFloat(index, this.I0);
                 }
             }
+            obtainStyledAttributes.recycle();
         }
     }
 

@@ -8,7 +8,7 @@ import android.database.sqlite.SQLiteFullException;
 import android.os.Parcel;
 import android.os.SystemClock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class d3 extends u3 {
     private final c3 c;
@@ -22,19 +22,19 @@ public final class d3 extends u3 {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:15:0x0166  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x016b  */
-    /* JADX WARN: Removed duplicated region for block: B:24:0x0135  */
-    /* JADX WARN: Removed duplicated region for block: B:26:0x013a  */
-    /* JADX WARN: Removed duplicated region for block: B:29:0x015e A[SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:36:0x0158  */
-    /* JADX WARN: Removed duplicated region for block: B:40:0x015e A[SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:48:0x011f  */
-    /* JADX WARN: Removed duplicated region for block: B:50:0x015e A[SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:51:0x00ff A[EXC_TOP_SPLITTER, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:81:0x00df  */
+    /* JADX WARN: Removed duplicated region for block: B:15:0x0165  */
+    /* JADX WARN: Removed duplicated region for block: B:17:0x016a  */
+    /* JADX WARN: Removed duplicated region for block: B:24:0x0133  */
+    /* JADX WARN: Removed duplicated region for block: B:26:0x0138  */
+    /* JADX WARN: Removed duplicated region for block: B:29:0x015c A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:36:0x0156  */
+    /* JADX WARN: Removed duplicated region for block: B:40:0x015c A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:48:0x011d  */
+    /* JADX WARN: Removed duplicated region for block: B:50:0x015c A[SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:51:0x00fc A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:81:0x00db  */
     /* JADX WARN: Type inference failed for: r10v0 */
-    /* JADX WARN: Type inference failed for: r10v18 */
+    /* JADX WARN: Type inference failed for: r10v16 */
     /* JADX WARN: Type inference failed for: r10v2 */
     /* JADX WARN: Type inference failed for: r10v3, types: [android.database.Cursor] */
     /* JADX WARN: Type inference failed for: r10v6, types: [android.database.Cursor] */
@@ -47,7 +47,7 @@ public final class d3 extends u3 {
     */
     private final boolean x(int r18, byte[] r19) {
         /*
-            Method dump skipped, instructions count: 385
+            Method dump skipped, instructions count: 384
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.d3.x(int, byte[]):boolean");
@@ -113,7 +113,7 @@ public final class d3 extends u3 {
         h();
         if (!this.d && s()) {
             int i2 = 5;
-            while (i < 5) {
+            for (0; i < 5; i + 1) {
                 SQLiteDatabase sQLiteDatabase = null;
                 try {
                     try {

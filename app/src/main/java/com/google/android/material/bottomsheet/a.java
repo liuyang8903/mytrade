@@ -5,7 +5,6 @@ import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
 import android.graphics.Color;
-import android.os.Build;
 import android.os.Bundle;
 import android.util.TypedValue;
 import android.view.MotionEvent;
@@ -15,28 +14,28 @@ import android.view.Window;
 import android.widget.FrameLayout;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
-import defpackage.aq1;
-import defpackage.az2;
-import defpackage.b0;
-import defpackage.b12;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.f03;
-import defpackage.gd1;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.nd1;
-import defpackage.o12;
-import defpackage.wc1;
-import defpackage.xg0;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.c1;
+import defpackage.di1;
+import defpackage.e0;
+import defpackage.ge3;
+import defpackage.kj0;
+import defpackage.la2;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.pi1;
+import defpackage.vc3;
 import defpackage.y6;
-import defpackage.z03;
+import defpackage.ya2;
+import defpackage.yi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class a extends y6 {
     private boolean A;
-    private wc1 B;
+    private di1 B;
     private BottomSheetBehavior.g C;
     private BottomSheetBehavior r;
     private FrameLayout s;
@@ -48,28 +47,28 @@ public class a extends y6 {
     private boolean y;
     private f z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.bottomsheet.a$a, reason: collision with other inner class name */
-    class C0073a implements aq1 {
-        C0073a() {
+    class C0066a implements by1 {
+        C0066a() {
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
             if (a.this.z != null) {
-                a.this.r.F0(a.this.z);
+                a.this.r.H0(a.this.z);
             }
-            if (z03Var != null) {
+            if (bf3Var != null) {
                 a aVar = a.this;
-                aVar.z = new f(aVar.u, z03Var, null);
+                aVar.z = new f(aVar.u, bf3Var, null);
                 a.this.z.e(a.this.getWindow());
                 a.this.r.c0(a.this.z);
             }
-            return z03Var;
+            return bf3Var;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnClickListener {
         b() {
         }
@@ -77,29 +76,29 @@ public class a extends y6 {
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
             a aVar = a.this;
-            if (aVar.w && aVar.isShowing() && a.this.v()) {
+            if (aVar.w && aVar.isShowing() && a.this.w()) {
                 a.this.cancel();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c extends e0 {
         c() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
             if (!a.this.w) {
-                j1Var.t0(false);
+                c1Var.z0(false);
             } else {
-                j1Var.a(1048576);
-                j1Var.t0(true);
+                c1Var.a(1048576);
+                c1Var.z0(true);
             }
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public boolean j(View view, int i, Bundle bundle) {
             if (i == 1048576) {
                 a aVar = a.this;
@@ -112,7 +111,7 @@ public class a extends y6 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements View.OnTouchListener {
         d() {
         }
@@ -123,31 +122,31 @@ public class a extends y6 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class f extends BottomSheetBehavior.g {
         private final Boolean a;
-        private final z03 b;
+        private final bf3 b;
         private Window c;
         private boolean d;
 
-        /* synthetic */ f(View view, z03 z03Var, C0073a c0073a) {
-            this(view, z03Var);
+        /* synthetic */ f(View view, bf3 bf3Var, C0066a c0066a) {
+            this(view, bf3Var);
         }
 
         private void d(View view) {
-            if (view.getTop() < this.b.l()) {
+            if (view.getTop() < this.b.m()) {
                 Window window = this.c;
                 if (window != null) {
                     Boolean bool = this.a;
-                    xg0.f(window, bool == null ? this.d : bool.booleanValue());
+                    kj0.f(window, bool == null ? this.d : bool.booleanValue());
                 }
-                view.setPadding(view.getPaddingLeft(), this.b.l() - view.getTop(), view.getPaddingRight(), view.getPaddingBottom());
+                view.setPadding(view.getPaddingLeft(), this.b.m() - view.getTop(), view.getPaddingRight(), view.getPaddingBottom());
                 return;
             }
             if (view.getTop() != 0) {
                 Window window2 = this.c;
                 if (window2 != null) {
-                    xg0.f(window2, this.d);
+                    kj0.f(window2, this.d);
                 }
                 view.setPadding(view.getPaddingLeft(), 0, view.getPaddingRight(), view.getPaddingBottom());
             }
@@ -174,21 +173,21 @@ public class a extends y6 {
             }
             this.c = window;
             if (window != null) {
-                this.d = f03.a(window, window.getDecorView()).b();
+                this.d = ge3.b(window, window.getDecorView()).b();
             }
         }
 
-        private f(View view, z03 z03Var) {
-            this.b = z03Var;
-            nd1 t0 = BottomSheetBehavior.q0(view).t0();
-            ColorStateList x = t0 != null ? t0.x() : ix2.t(view);
-            if (x != null) {
-                this.a = Boolean.valueOf(gd1.i(x.getDefaultColor()));
+        private f(View view, bf3 bf3Var) {
+            this.b = bf3Var;
+            yi1 t0 = BottomSheetBehavior.q0(view).t0();
+            ColorStateList D = t0 != null ? t0.D() : view.getBackgroundTintList();
+            if (D != null) {
+                this.a = Boolean.valueOf(pi1.h(D.getDefaultColor()));
                 return;
             }
-            Integer h = az2.h(view);
+            Integer h = vc3.h(view);
             if (h != null) {
-                this.a = Boolean.valueOf(gd1.i(h.intValue()));
+                this.a = Boolean.valueOf(pi1.h(h.intValue()));
             } else {
                 this.a = null;
             }
@@ -201,7 +200,7 @@ public class a extends y6 {
         this.x = true;
         this.C = new e();
         l(1);
-        this.A = getContext().getTheme().obtainStyledAttributes(new int[]{c02.C}).getBoolean(0, false);
+        t();
     }
 
     private static int j(Context context, int i) {
@@ -209,45 +208,51 @@ public class a extends y6 {
             return i;
         }
         TypedValue typedValue = new TypedValue();
-        return context.getTheme().resolveAttribute(c02.g, typedValue, true) ? typedValue.resourceId : b22.h;
+        return context.getTheme().resolveAttribute(m92.e, typedValue, true) ? typedValue.resourceId : lb2.g;
     }
 
     private FrameLayout q() {
         if (this.s == null) {
-            FrameLayout frameLayout = (FrameLayout) View.inflate(getContext(), o12.b, null);
+            FrameLayout frameLayout = (FrameLayout) View.inflate(getContext(), ya2.b, null);
             this.s = frameLayout;
-            this.t = (CoordinatorLayout) frameLayout.findViewById(b12.e);
-            FrameLayout frameLayout2 = (FrameLayout) this.s.findViewById(b12.f);
+            this.t = (CoordinatorLayout) frameLayout.findViewById(la2.e);
+            FrameLayout frameLayout2 = (FrameLayout) this.s.findViewById(la2.f);
             this.u = frameLayout2;
             BottomSheetBehavior q0 = BottomSheetBehavior.q0(frameLayout2);
             this.r = q0;
             q0.c0(this.C);
-            this.r.Q0(this.w);
-            this.B = new wc1(this.r, this.u);
+            this.r.U0(this.w);
+            this.B = new di1(this.r, this.u);
         }
         return this.s;
     }
 
-    private void w() {
-        wc1 wc1Var = this.B;
-        if (wc1Var == null) {
+    private void t() {
+        TypedArray obtainStyledAttributes = getContext().getTheme().obtainStyledAttributes(new int[]{m92.w});
+        this.A = obtainStyledAttributes.getBoolean(0, false);
+        obtainStyledAttributes.recycle();
+    }
+
+    private void x() {
+        di1 di1Var = this.B;
+        if (di1Var == null) {
             return;
         }
         if (this.w) {
-            wc1Var.c();
+            di1Var.c();
         } else {
-            wc1Var.f();
+            di1Var.f();
         }
     }
 
-    private View x(int i, View view, ViewGroup.LayoutParams layoutParams) {
+    private View y(int i, View view, ViewGroup.LayoutParams layoutParams) {
         q();
-        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.s.findViewById(b12.e);
+        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.s.findViewById(la2.e);
         if (i != 0 && view == null) {
             view = getLayoutInflater().inflate(i, (ViewGroup) coordinatorLayout, false);
         }
         if (this.A) {
-            ix2.E0(this.u, new C0073a());
+            ab3.t0(this.s, new C0066a());
         }
         this.u.removeAllViews();
         if (layoutParams == null) {
@@ -255,8 +260,8 @@ public class a extends y6 {
         } else {
             this.u.addView(view, layoutParams);
         }
-        coordinatorLayout.findViewById(b12.t0).setOnClickListener(new b());
-        ix2.q0(this.u, new c());
+        coordinatorLayout.findViewById(la2.y0).setOnClickListener(new b());
+        ab3.j0(this.u, new c());
         this.u.setOnTouchListener(new d());
         return this.s;
     }
@@ -267,7 +272,7 @@ public class a extends y6 {
         if (!this.v || r.u0() == 5) {
             super.cancel();
         } else {
-            r.Y0(5);
+            r.c1(5);
         }
     }
 
@@ -285,26 +290,22 @@ public class a extends y6 {
             if (coordinatorLayout != null) {
                 coordinatorLayout.setFitsSystemWindows(!z);
             }
-            f03.b(window, !z);
+            ge3.c(window, !z);
             f fVar = this.z;
             if (fVar != null) {
                 fVar.e(window);
             }
         }
-        w();
+        x();
     }
 
-    @Override // defpackage.y6, defpackage.w30, android.app.Dialog
+    @Override // defpackage.y6, defpackage.u40, android.app.Dialog
     protected void onCreate(Bundle bundle) {
         super.onCreate(bundle);
         Window window = getWindow();
         if (window != null) {
-            int i = Build.VERSION.SDK_INT;
             window.setStatusBarColor(0);
             window.addFlags(Integer.MIN_VALUE);
-            if (i < 23) {
-                window.addFlags(67108864);
-            }
             window.setLayout(-1, -1);
         }
     }
@@ -315,20 +316,20 @@ public class a extends y6 {
         if (fVar != null) {
             fVar.e(null);
         }
-        wc1 wc1Var = this.B;
-        if (wc1Var != null) {
-            wc1Var.f();
+        di1 di1Var = this.B;
+        if (di1Var != null) {
+            di1Var.f();
         }
     }
 
-    @Override // defpackage.w30, android.app.Dialog
+    @Override // defpackage.u40, android.app.Dialog
     protected void onStart() {
         super.onStart();
         BottomSheetBehavior bottomSheetBehavior = this.r;
         if (bottomSheetBehavior == null || bottomSheetBehavior.u0() != 5) {
             return;
         }
-        this.r.Y0(4);
+        this.r.c1(4);
     }
 
     public BottomSheetBehavior r() {
@@ -349,10 +350,10 @@ public class a extends y6 {
             this.w = z;
             BottomSheetBehavior bottomSheetBehavior = this.r;
             if (bottomSheetBehavior != null) {
-                bottomSheetBehavior.Q0(z);
+                bottomSheetBehavior.U0(z);
             }
             if (getWindow() != null) {
-                w();
+                x();
             }
         }
     }
@@ -367,16 +368,16 @@ public class a extends y6 {
         this.y = true;
     }
 
-    @Override // defpackage.y6, defpackage.w30, android.app.Dialog
+    @Override // defpackage.y6, defpackage.u40, android.app.Dialog
     public void setContentView(int i) {
-        super.setContentView(x(i, null, null));
+        super.setContentView(y(i, null, null));
     }
 
-    void t() {
-        this.r.F0(this.C);
+    void v() {
+        this.r.H0(this.C);
     }
 
-    boolean v() {
+    boolean w() {
         if (!this.y) {
             TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(new int[]{R.attr.windowCloseOnTouchOutside});
             this.x = obtainStyledAttributes.getBoolean(0, true);
@@ -386,17 +387,17 @@ public class a extends y6 {
         return this.x;
     }
 
-    @Override // defpackage.y6, defpackage.w30, android.app.Dialog
+    @Override // defpackage.y6, defpackage.u40, android.app.Dialog
     public void setContentView(View view) {
-        super.setContentView(x(0, view, null));
+        super.setContentView(y(0, view, null));
     }
 
-    @Override // defpackage.y6, defpackage.w30, android.app.Dialog
+    @Override // defpackage.y6, defpackage.u40, android.app.Dialog
     public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        super.setContentView(x(0, view, layoutParams));
+        super.setContentView(y(0, view, layoutParams));
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends BottomSheetBehavior.g {
         e() {
         }

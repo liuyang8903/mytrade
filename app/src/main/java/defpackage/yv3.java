@@ -1,27 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yv3 implements zo3 {
-    private static final yv3 n = new yv3();
-    private final zo3 m = fp3.a(fp3.b(new dw3()));
-
-    public static boolean c() {
-        n.a().a();
-        return true;
-    }
-
-    public static boolean d() {
-        return n.a().b();
-    }
-
-    public static boolean e() {
-        return n.a().c();
-    }
-
-    @Override // defpackage.zo3
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public final cw3 a() {
-        return (cw3) this.m.a();
+public final class yv3 extends hu3 {
+    @Override // defpackage.hu3
+    public final rt3 a(String str, v14 v14Var, List list) {
+        if (str == null || str.isEmpty() || !v14Var.h(str)) {
+            throw new IllegalArgumentException(String.format("Command not found: %s", str));
+        }
+        rt3 d = v14Var.d(str);
+        if (d instanceof ws3) {
+            return ((ws3) d).b(v14Var, list);
+        }
+        throw new IllegalArgumentException(String.format("Function %s is not defined", str));
     }
 }

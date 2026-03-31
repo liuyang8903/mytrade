@@ -14,18 +14,18 @@ import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatSpinner;
-import defpackage.c70;
-import defpackage.of1;
-import defpackage.u42;
+import defpackage.i80;
+import defpackage.ml1;
+import defpackage.oe2;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MetaTraderSpinner extends AppCompatSpinner {
     private Drawable v;
     private Paint w;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends ArrayAdapter {
         private String m;
 
@@ -69,8 +69,8 @@ public class MetaTraderSpinner extends AppCompatSpinner {
             return;
         }
         this.w = new Paint();
-        this.v = u42.e(resources, R.drawable.param_spinner, null);
-        PorterDuffColorFilter porterDuffColorFilter = new PorterDuffColorFilter(c70.c(getContext(), R.color.underline_gray), PorterDuff.Mode.SRC_ATOP);
+        this.v = oe2.e(resources, R.drawable.param_spinner, null);
+        PorterDuffColorFilter porterDuffColorFilter = new PorterDuffColorFilter(i80.c(getContext(), R.color.underline_gray), PorterDuff.Mode.SRC_ATOP);
         Drawable drawable = this.v;
         if (drawable != null) {
             drawable.mutate();
@@ -84,9 +84,9 @@ public class MetaTraderSpinner extends AppCompatSpinner {
         super.onDraw(canvas);
         int width = getWidth() - this.v.getMinimumWidth();
         int height = getHeight() - this.v.getMinimumHeight();
-        float c = of1.c(1.0f, getResources());
-        float c2 = of1.c(6.0f, getResources());
-        this.w.setStrokeWidth(of1.c(1.0f, getResources()));
+        float c = ml1.c(1.0f, getResources());
+        float c2 = ml1.c(6.0f, getResources());
+        this.w.setStrokeWidth(ml1.c(1.0f, getResources()));
         float f = c / 2.0f;
         canvas.drawLine(0.0f, getHeight() - f, getWidth(), getHeight() - f, this.w);
         canvas.drawLine(f, getHeight() - c2, f, getHeight(), this.w);

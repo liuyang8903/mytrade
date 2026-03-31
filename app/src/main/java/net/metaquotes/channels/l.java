@@ -9,26 +9,26 @@ import android.widget.ImageButton;
 import android.widget.TextView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.gn1;
-import defpackage.h3;
-import defpackage.iu;
-import defpackage.ke1;
-import defpackage.nz;
-import defpackage.o5;
-import defpackage.p12;
-import defpackage.p3;
-import defpackage.t3;
-import defpackage.tt1;
-import defpackage.ty1;
-import defpackage.w90;
+import defpackage.a3;
+import defpackage.av;
+import defpackage.b22;
+import defpackage.e82;
+import defpackage.f00;
+import defpackage.gk1;
+import defpackage.i3;
+import defpackage.m3;
+import defpackage.ma2;
+import defpackage.nb0;
+import defpackage.p5;
+import defpackage.st1;
+import defpackage.za2;
 import java.util.ArrayList;
 import java.util.Map;
 import net.metaquotes.channels.l;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class l extends g1 {
+public abstract class l extends h1 {
     private boolean P0;
     protected RecyclerView Q0;
     private ChatTimeSpacer R0;
@@ -37,17 +37,17 @@ public abstract class l extends g1 {
     private TextView U0;
     private View V0;
     protected int W0;
-    protected nz X0;
-    protected ke1 Y0;
-    private final t3 Z0;
-    d2 a1;
-    tt1 b1;
-    gn1 c1;
+    protected f00 X0;
+    protected gk1 Y0;
+    private final m3 Z0;
+    e2 a1;
+    b22 b1;
+    st1 c1;
     private final RecyclerView.t d1;
-    private final ty1 e1;
-    private final ty1 f1;
+    private final e82 e1;
+    private final e82 f1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends RecyclerView.t {
         a() {
         }
@@ -66,49 +66,49 @@ public abstract class l extends g1 {
 
         @Override // androidx.recyclerview.widget.RecyclerView.t
         public void b(RecyclerView recyclerView, int i, int i2) {
-            iu j3 = l.this.j3();
-            if (l.this.S0 == null || j3 == null) {
+            av l3 = l.this.l3();
+            if (l.this.S0 == null || l3 == null) {
                 return;
             }
-            l.this.w3();
+            l.this.y3();
+            int k3 = l.this.k3(recyclerView);
             int i3 = l.this.i3(recyclerView);
-            int g3 = l.this.g3(recyclerView);
-            int i4 = i3 - g3;
-            boolean z = i3 == j3.a() - 1;
-            l.this.p3(g3, i3);
-            l.this.t3(!z);
+            int i4 = k3 - i3;
+            boolean z = k3 == l3.a() - 1;
+            l.this.r3(i3, k3);
+            l.this.v3(!z);
             if (z) {
-                l.this.f3();
+                l.this.h3();
             }
-            if (i4 + g3 >= j3.a()) {
-                l.this.n3();
+            if (i4 + i3 >= l3.a()) {
+                l.this.p3();
             }
-            if (g3 <= 1) {
-                l.this.m3();
+            if (i3 <= 1) {
+                l.this.o3();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements e82 {
         b() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
-            l.this.s3();
+            l.this.u3();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements ty1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements e82 {
         c() {
         }
 
-        @Override // defpackage.ty1
+        @Override // defpackage.e82
         public void a(int i, int i2, Object obj) {
             if (i == 25) {
-                l.this.s3();
+                l.this.u3();
             }
         }
     }
@@ -117,10 +117,10 @@ public abstract class l extends g1 {
         super(2);
         this.P0 = false;
         this.W0 = 0;
-        this.Z0 = D(new p3(), new h3() { // from class: zb
-            @Override // defpackage.h3
+        this.Z0 = F(new i3(), new a3() { // from class: dc
+            @Override // defpackage.a3
             public final void a(Object obj) {
-                l.Y2((Map) obj);
+                l.a3((Map) obj);
             }
         });
         this.d1 = new a();
@@ -128,7 +128,7 @@ public abstract class l extends g1 {
         this.f1 = new c();
     }
 
-    private void e3() {
+    private void g3() {
         ArrayList arrayList = new ArrayList();
         int i = Build.VERSION.SDK_INT;
         if (i < 33 && !this.b1.d() && !e2("android.permission.WRITE_EXTERNAL_STORAGE")) {
@@ -144,7 +144,7 @@ public abstract class l extends g1 {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public int g3(RecyclerView recyclerView) {
+    public int i3(RecyclerView recyclerView) {
         if (recyclerView == null) {
             return -1;
         }
@@ -155,7 +155,7 @@ public abstract class l extends g1 {
         return -1;
     }
 
-    private int h3(RecyclerView recyclerView) {
+    private int j3(RecyclerView recyclerView) {
         if (recyclerView == null) {
             return -1;
         }
@@ -166,30 +166,30 @@ public abstract class l extends g1 {
         return -1;
     }
 
-    private void r3() {
-        iu j3;
-        if (this.Q0 == null || (j3 = j3()) == null) {
+    private void t3() {
+        av l3;
+        if (this.Q0 == null || (l3 = l3()) == null) {
             return;
         }
-        this.Q0.m1(j3.a() - 1);
+        this.Q0.m1(l3.a() - 1);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void t3(boolean z) {
+    public void v3(boolean z) {
         boolean z2 = false;
         boolean z3 = z && this.S0.getScaleX() == 0.0f;
         if (!z && this.S0.getScaleX() > 0.8f) {
             z2 = true;
         }
         if (z3) {
-            o5.A(this.S0);
+            p5.A(this.S0);
         } else if (z2) {
-            o5.C(this.S0);
+            p5.C(this.S0);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void w3() {
+    public void y3() {
         if (this.R0 == null) {
             return;
         }
@@ -215,28 +215,28 @@ public abstract class l extends g1 {
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void O0(Bundle bundle) {
         super.O0(bundle);
-        this.X0 = (nz) new androidx.lifecycle.f0(this).b(nz.class);
-        this.Y0 = (ke1) new androidx.lifecycle.f0(this).b(ke1.class);
+        this.X0 = (f00) new androidx.lifecycle.f0(this).b(f00.class);
+        this.Y0 = (gk1) new androidx.lifecycle.f0(this).b(gk1.class);
     }
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        androidx.databinding.k d = w90.d(layoutInflater, p12.l, viewGroup, false);
+        androidx.databinding.k d = nb0.d(layoutInflater, za2.l, viewGroup, false);
         d.E(this);
         d.G(BR.vm, this.X0);
-        return d.q();
+        return d.p();
     }
 
     @Override // net.metaquotes.channels.p
-    protected boolean T2() {
+    protected boolean V2() {
         return false;
     }
 
-    protected void f3() {
-        q3(this.W0);
+    protected void h3() {
+        s3(this.W0);
     }
 
-    protected int i3(RecyclerView recyclerView) {
+    protected int k3(RecyclerView recyclerView) {
         if (recyclerView == null) {
             return -1;
         }
@@ -247,31 +247,15 @@ public abstract class l extends g1 {
         return -1;
     }
 
-    protected abstract iu j3();
-
-    protected final boolean k3() {
-        return this.P0;
-    }
-
     @Override // net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         Publisher.subscribe(1030, this.e1);
         Publisher.subscribe(1020, this.f1);
-        s3();
+        u3();
     }
 
-    protected void l3(int i) {
-        iu j3;
-        if (i < 0) {
-            i = 0;
-        }
-        this.W0 += i;
-        if (this.Q0 != null && (j3 = j3()) != null && h3(this.Q0) + i >= j3.a()) {
-            q3(0);
-        }
-        q3(this.W0);
-    }
+    protected abstract av l3();
 
     @Override // net.metaquotes.channels.p, androidx.fragment.app.Fragment
     public void m1() {
@@ -280,39 +264,55 @@ public abstract class l extends g1 {
         Publisher.unsubscribe(1030, this.e1);
     }
 
+    protected final boolean m3() {
+        return this.P0;
+    }
+
     @Override // net.metaquotes.channels.p, net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        RecyclerView recyclerView = (RecyclerView) view.findViewById(c12.x0);
+        RecyclerView recyclerView = (RecyclerView) view.findViewById(ma2.u0);
         this.Q0 = recyclerView;
         if (recyclerView != null) {
             recyclerView.l(this.d1);
         }
-        this.R0 = (ChatTimeSpacer) view.findViewById(c12.r4);
-        this.S0 = view.findViewById(c12.l1);
-        this.T0 = (ImageButton) view.findViewById(c12.m1);
-        this.U0 = (TextView) view.findViewById(c12.w4);
-        this.V0 = view.findViewById(c12.c1);
+        this.R0 = (ChatTimeSpacer) view.findViewById(ma2.l4);
+        this.S0 = view.findViewById(ma2.g1);
+        this.T0 = (ImageButton) view.findViewById(ma2.h1);
+        this.U0 = (TextView) view.findViewById(ma2.q4);
+        this.V0 = view.findViewById(ma2.X0);
         ImageButton imageButton = this.T0;
         if (imageButton != null) {
             imageButton.setOnClickListener(new View.OnClickListener() { // from class: net.metaquotes.channels.k
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) {
-                    l.this.o3(view2);
+                    l.this.q3(view2);
                 }
             });
         }
-        q3(this.W0);
-        e3();
+        s3(this.W0);
+        g3();
     }
 
-    protected void o3(View view) {
+    protected void n3(int i) {
+        av l3;
+        if (i < 0) {
+            i = 0;
+        }
+        this.W0 += i;
+        if (this.Q0 != null && (l3 = l3()) != null && j3(this.Q0) + i >= l3.a()) {
+            s3(0);
+        }
+        s3(this.W0);
+    }
+
+    protected void q3(View view) {
         if (view.getScaleX() == 1.0f) {
-            r3();
+            t3();
         }
     }
 
-    protected void q3(int i) {
+    protected void s3(int i) {
         TextView textView = this.U0;
         if (textView == null || this.S0 == null) {
             return;
@@ -321,54 +321,54 @@ public abstract class l extends g1 {
         this.U0.setVisibility(i > 0 ? 0 : 8);
     }
 
-    protected void s3() {
+    protected void u3() {
         this.P0 = this.a1.K0() == 1 && this.c1.a();
     }
 
-    protected void u3(int i, boolean z, long j) {
-        iu j3;
-        if (this.Q0 == null || (j3 = j3()) == null) {
+    protected void w3(int i, boolean z, long j) {
+        av l3;
+        if (this.Q0 == null || (l3 = l3()) == null) {
             return;
         }
-        int h3 = h3(this.Q0);
+        int j3 = j3(this.Q0);
         if (i == 6) {
-            int a2 = j3.a();
-            j3.d();
-            int a3 = j3.a() - a2;
+            int a2 = l3.a();
+            l3.d();
+            int a3 = l3.a() - a2;
             if (z) {
-                this.Q0.m1(j3.a() - 1);
-            } else if (h3 + a3 >= a2) {
-                r3();
+                this.Q0.m1(l3.a() - 1);
+            } else if (j3 + a3 >= a2) {
+                t3();
             }
         } else if (i == 4) {
-            j3.d();
+            l3.d();
         } else if (i == 5) {
-            j3.d();
+            l3.d();
         }
         View view = this.V0;
         if (view != null) {
-            view.setVisibility(j3.a() > 0 ? 8 : 0);
+            view.setVisibility(l3.a() > 0 ? 8 : 0);
         }
     }
 
-    protected void v3() {
+    protected void x3() {
         View view;
-        iu j3 = j3();
-        if (j3 == null || (view = this.V0) == null) {
+        av l3 = l3();
+        if (l3 == null || (view = this.V0) == null) {
             return;
         }
-        view.setVisibility(j3.a() > 0 ? 8 : 0);
+        view.setVisibility(l3.a() > 0 ? 8 : 0);
     }
 
-    protected void m3() {
+    protected void o3() {
     }
 
-    protected void n3() {
+    protected void p3() {
     }
 
-    public static /* synthetic */ void Y2(Map map) {
+    public static /* synthetic */ void a3(Map map) {
     }
 
-    protected void p3(int i, int i2) {
+    protected void r3(int i, int i2) {
     }
 }

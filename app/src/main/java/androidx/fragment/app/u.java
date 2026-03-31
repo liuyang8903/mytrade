@@ -7,33 +7,33 @@ import android.os.Bundle;
 import androidx.lifecycle.b0;
 import androidx.lifecycle.f0;
 import androidx.lifecycle.i;
-import defpackage.fi1;
-import defpackage.fy2;
-import defpackage.gy2;
-import defpackage.p82;
-import defpackage.r82;
-import defpackage.u82;
-import defpackage.z80;
+import defpackage.do1;
+import defpackage.fj2;
+import defpackage.hj2;
+import defpackage.kj2;
+import defpackage.la0;
+import defpackage.xb3;
+import defpackage.yb3;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class u implements androidx.lifecycle.g, u82, gy2 {
+public class u implements androidx.lifecycle.g, kj2, yb3 {
     private final Fragment m;
-    private final fy2 n;
+    private final xb3 n;
     private final Runnable o;
     private f0.c p;
     private androidx.lifecycle.n q = null;
-    private r82 r = null;
+    private hj2 r = null;
 
-    u(Fragment fragment, fy2 fy2Var, Runnable runnable) {
+    u(Fragment fragment, xb3 xb3Var, Runnable runnable) {
         this.m = fragment;
-        this.n = fy2Var;
+        this.n = xb3Var;
         this.o = runnable;
     }
 
-    @Override // defpackage.p61
-    public androidx.lifecycle.i E() {
+    @Override // defpackage.ob1
+    public androidx.lifecycle.i G() {
         c();
         return this.q;
     }
@@ -45,7 +45,7 @@ public class u implements androidx.lifecycle.g, u82, gy2 {
     void c() {
         if (this.q == null) {
             this.q = new androidx.lifecycle.n(this);
-            r82 a = r82.a(this);
+            hj2 a = hj2.a(this);
             this.r = a;
             a.c();
             this.o.run();
@@ -96,7 +96,7 @@ public class u implements androidx.lifecycle.g, u82, gy2 {
     }
 
     @Override // androidx.lifecycle.g
-    public z80 j() {
+    public la0 j() {
         Application application;
         Context applicationContext = this.m.R1().getApplicationContext();
         while (true) {
@@ -110,26 +110,26 @@ public class u implements androidx.lifecycle.g, u82, gy2 {
             }
             applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
         }
-        fi1 fi1Var = new fi1();
+        do1 do1Var = new do1();
         if (application != null) {
-            fi1Var.c(f0.a.g, application);
+            do1Var.c(f0.a.g, application);
         }
-        fi1Var.c(androidx.lifecycle.a0.a, this.m);
-        fi1Var.c(androidx.lifecycle.a0.b, this);
+        do1Var.c(androidx.lifecycle.a0.a, this.m);
+        do1Var.c(androidx.lifecycle.a0.b, this);
         if (this.m.L() != null) {
-            fi1Var.c(androidx.lifecycle.a0.c, this.m.L());
+            do1Var.c(androidx.lifecycle.a0.c, this.m.L());
         }
-        return fi1Var;
+        return do1Var;
     }
 
-    @Override // defpackage.gy2
-    public fy2 r() {
+    @Override // defpackage.yb3
+    public xb3 r() {
         c();
         return this.n;
     }
 
-    @Override // defpackage.u82
-    public p82 u() {
+    @Override // defpackage.kj2
+    public fj2 u() {
         c();
         return this.r.b();
     }

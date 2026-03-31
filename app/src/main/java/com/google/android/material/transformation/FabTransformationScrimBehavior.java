@@ -11,19 +11,19 @@ import android.view.MotionEvent;
 import android.view.View;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import defpackage.pg1;
-import defpackage.t5;
+import defpackage.qm1;
+import defpackage.u5;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class FabTransformationScrimBehavior extends ExpandableTransformationBehavior {
-    private final pg1 o;
-    private final pg1 p;
+    private final qm1 o;
+    private final qm1 p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         final /* synthetic */ boolean a;
         final /* synthetic */ View b;
@@ -50,13 +50,13 @@ public class FabTransformationScrimBehavior extends ExpandableTransformationBeha
     }
 
     public FabTransformationScrimBehavior() {
-        this.o = new pg1(75L, 150L);
-        this.p = new pg1(0L, 150L);
+        this.o = new qm1(75L, 150L);
+        this.p = new qm1(0L, 150L);
     }
 
     private void O(View view, boolean z, boolean z2, List list, List list2) {
         ObjectAnimator ofFloat;
-        pg1 pg1Var = z ? this.o : this.p;
+        qm1 qm1Var = z ? this.o : this.p;
         if (z) {
             if (!z2) {
                 view.setAlpha(0.0f);
@@ -65,7 +65,7 @@ public class FabTransformationScrimBehavior extends ExpandableTransformationBeha
         } else {
             ofFloat = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.ALPHA, 0.0f);
         }
-        pg1Var.a(ofFloat);
+        qm1Var.a(ofFloat);
         list.add(ofFloat);
     }
 
@@ -79,7 +79,7 @@ public class FabTransformationScrimBehavior extends ExpandableTransformationBeha
         ArrayList arrayList = new ArrayList();
         O(view2, z, z2, arrayList, new ArrayList());
         AnimatorSet animatorSet = new AnimatorSet();
-        t5.a(animatorSet, arrayList);
+        u5.a(animatorSet, arrayList);
         animatorSet.addListener(new a(z, view2));
         return animatorSet;
     }
@@ -91,7 +91,7 @@ public class FabTransformationScrimBehavior extends ExpandableTransformationBeha
 
     public FabTransformationScrimBehavior(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.o = new pg1(75L, 150L);
-        this.p = new pg1(0L, 150L);
+        this.o = new qm1(75L, 150L);
+        this.p = new qm1(0L, 150L);
     }
 }

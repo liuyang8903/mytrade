@@ -12,12 +12,12 @@ import android.util.AttributeSet;
 import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.a12;
-import defpackage.ix2;
-import defpackage.rs2;
+import defpackage.ab3;
+import defpackage.k53;
+import defpackage.ka2;
 import org.xmlpull.v1.XmlPullParser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangeTransform extends Transition {
     private static final String[] c0 = {"android:changeTransform:matrix", "android:changeTransform:transforms", "android:changeTransform:parentMatrix"};
@@ -28,7 +28,7 @@ public class ChangeTransform extends Transition {
     private boolean a0;
     private Matrix b0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends Property {
         a(Class cls, String str) {
             super(cls, str);
@@ -47,7 +47,7 @@ public class ChangeTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends Property {
         b(Class cls, String str) {
             super(cls, str);
@@ -66,7 +66,7 @@ public class ChangeTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends v {
         private View a;
         private androidx.transition.d b;
@@ -76,26 +76,26 @@ public class ChangeTransform extends Transition {
             this.b = dVar;
         }
 
-        @Override // androidx.transition.v, androidx.transition.Transition.f
+        @Override // androidx.transition.v, androidx.transition.Transition.g
         public void b(Transition transition) {
             this.b.setVisibility(4);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
-            transition.a0(this);
+            transition.f0(this);
             h.b(this.a);
-            this.a.setTag(a12.j, null);
-            this.a.setTag(a12.c, null);
+            this.a.setTag(ka2.j, null);
+            this.a.setTag(ka2.c, null);
         }
 
-        @Override // androidx.transition.v, androidx.transition.Transition.f
+        @Override // androidx.transition.v, androidx.transition.Transition.g
         public void g(Transition transition) {
             this.b.setVisibility(0);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d extends AnimatorListenerAdapter {
         private boolean a;
         private final Matrix b = new Matrix();
@@ -117,7 +117,7 @@ public class ChangeTransform extends Transition {
 
         private void a(Matrix matrix) {
             this.b.set(matrix);
-            this.e.setTag(a12.j, this.b);
+            this.e.setTag(ka2.j, this.b);
             this.f.a(this.e);
         }
 
@@ -132,8 +132,8 @@ public class ChangeTransform extends Transition {
                 if (this.c && this.d) {
                     a(this.h);
                 } else {
-                    this.e.setTag(a12.j, null);
-                    this.e.setTag(a12.c, null);
+                    this.e.setTag(ka2.j, null);
+                    this.e.setTag(ka2.c, null);
                 }
             }
             c0.d(this.e, null);
@@ -147,11 +147,11 @@ public class ChangeTransform extends Transition {
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorPauseListener
         public void onAnimationResume(Animator animator) {
-            ChangeTransform.s0(this.e);
+            ChangeTransform.x0(this.e);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class e {
         private final Matrix a = new Matrix();
         private final View b;
@@ -192,7 +192,7 @@ public class ChangeTransform extends Transition {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class f {
         final float a;
         final float b;
@@ -206,7 +206,7 @@ public class ChangeTransform extends Transition {
         f(View view) {
             this.a = view.getTranslationX();
             this.b = view.getTranslationY();
-            this.c = ix2.M(view);
+            this.c = ab3.H(view);
             this.d = view.getScaleX();
             this.e = view.getScaleY();
             this.f = view.getRotationX();
@@ -215,7 +215,7 @@ public class ChangeTransform extends Transition {
         }
 
         public void a(View view) {
-            ChangeTransform.u0(view, this.a, this.b, this.c, this.d, this.e, this.f, this.g, this.h);
+            ChangeTransform.z0(view, this.a, this.b, this.c, this.d, this.e, this.f, this.g, this.h);
         }
 
         public boolean equals(Object obj) {
@@ -253,12 +253,12 @@ public class ChangeTransform extends Transition {
         this.b0 = new Matrix();
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.g);
         XmlPullParser xmlPullParser = (XmlPullParser) attributeSet;
-        this.Z = rs2.a(obtainStyledAttributes, xmlPullParser, "reparentWithOverlay", 1, true);
-        this.a0 = rs2.a(obtainStyledAttributes, xmlPullParser, "reparent", 0, true);
+        this.Z = k53.a(obtainStyledAttributes, xmlPullParser, "reparentWithOverlay", 1, true);
+        this.a0 = k53.a(obtainStyledAttributes, xmlPullParser, "reparent", 0, true);
         obtainStyledAttributes.recycle();
     }
 
-    private void o0(y yVar) {
+    private void t0(y yVar) {
         View view = yVar.b;
         if (view.getVisibility() == 8) {
             return;
@@ -272,12 +272,12 @@ public class ChangeTransform extends Transition {
             c0.h((ViewGroup) view.getParent(), matrix2);
             matrix2.preTranslate(-r2.getScrollX(), -r2.getScrollY());
             yVar.a.put("android:changeTransform:parentMatrix", matrix2);
-            yVar.a.put("android:changeTransform:intermediateMatrix", view.getTag(a12.j));
-            yVar.a.put("android:changeTransform:intermediateParentMatrix", view.getTag(a12.c));
+            yVar.a.put("android:changeTransform:intermediateMatrix", view.getTag(ka2.j));
+            yVar.a.put("android:changeTransform:intermediateParentMatrix", view.getTag(ka2.c));
         }
     }
 
-    private void p0(ViewGroup viewGroup, y yVar, y yVar2) {
+    private void u0(ViewGroup viewGroup, y yVar, y yVar2) {
         View view = yVar2.b;
         Matrix matrix = new Matrix((Matrix) yVar2.a.get("android:changeTransform:parentMatrix"));
         c0.i(viewGroup, matrix);
@@ -295,7 +295,7 @@ public class ChangeTransform extends Transition {
                 transition = transition2;
             }
         }
-        transition.b(new c(view, a2));
+        transition.a(new c(view, a2));
         if (f0) {
             View view2 = yVar.b;
             if (view2 != yVar2.b) {
@@ -305,7 +305,7 @@ public class ChangeTransform extends Transition {
         }
     }
 
-    private ObjectAnimator q0(y yVar, y yVar2, boolean z) {
+    private ObjectAnimator v0(y yVar, y yVar2, boolean z) {
         Matrix matrix = (Matrix) yVar.a.get("android:changeTransform:matrix");
         Matrix matrix2 = (Matrix) yVar2.a.get("android:changeTransform:matrix");
         if (matrix == null) {
@@ -320,34 +320,34 @@ public class ChangeTransform extends Transition {
         }
         f fVar = (f) yVar2.a.get("android:changeTransform:transforms");
         View view = yVar2.b;
-        s0(view);
+        x0(view);
         float[] fArr = new float[9];
         matrix.getValues(fArr);
         float[] fArr2 = new float[9];
         matrix3.getValues(fArr2);
         e eVar = new e(view, fArr);
-        ObjectAnimator ofPropertyValuesHolder = ObjectAnimator.ofPropertyValuesHolder(eVar, PropertyValuesHolder.ofObject(d0, new androidx.transition.b(new float[9]), fArr, fArr2), l.a(e0, B().a(fArr[2], fArr[5], fArr2[2], fArr2[5])));
+        ObjectAnimator ofPropertyValuesHolder = ObjectAnimator.ofPropertyValuesHolder(eVar, PropertyValuesHolder.ofObject(d0, new androidx.transition.b(new float[9]), fArr, fArr2), l.a(e0, G().a(fArr[2], fArr[5], fArr2[2], fArr2[5])));
         d dVar = new d(view, fVar, eVar, matrix3, z, this.Z);
         ofPropertyValuesHolder.addListener(dVar);
         ofPropertyValuesHolder.addPauseListener(dVar);
         return ofPropertyValuesHolder;
     }
 
-    private boolean r0(ViewGroup viewGroup, ViewGroup viewGroup2) {
-        if (!O(viewGroup) || !O(viewGroup2)) {
+    private boolean w0(ViewGroup viewGroup, ViewGroup viewGroup2) {
+        if (!T(viewGroup) || !T(viewGroup2)) {
             return viewGroup == viewGroup2;
         }
-        y z = z(viewGroup, true);
-        return z != null && viewGroup2 == z.b;
+        y E = E(viewGroup, true);
+        return E != null && viewGroup2 == E.b;
     }
 
-    static void s0(View view) {
-        u0(view, 0.0f, 0.0f, 0.0f, 1.0f, 1.0f, 0.0f, 0.0f, 0.0f);
+    static void x0(View view) {
+        z0(view, 0.0f, 0.0f, 0.0f, 1.0f, 1.0f, 0.0f, 0.0f, 0.0f);
     }
 
-    private void t0(y yVar, y yVar2) {
+    private void y0(y yVar, y yVar2) {
         Matrix matrix = (Matrix) yVar2.a.get("android:changeTransform:parentMatrix");
-        yVar2.b.setTag(a12.c, matrix);
+        yVar2.b.setTag(ka2.c, matrix);
         Matrix matrix2 = this.b0;
         matrix2.reset();
         matrix.invert(matrix2);
@@ -360,10 +360,10 @@ public class ChangeTransform extends Transition {
         matrix3.postConcat(matrix2);
     }
 
-    static void u0(View view, float f2, float f3, float f4, float f5, float f6, float f7, float f8, float f9) {
+    static void z0(View view, float f2, float f3, float f4, float f5, float f6, float f7, float f8, float f9) {
         view.setTranslationX(f2);
         view.setTranslationY(f3);
-        ix2.L0(view, f4);
+        ab3.z0(view, f4);
         view.setScaleX(f5);
         view.setScaleY(f6);
         view.setRotationX(f7);
@@ -372,18 +372,18 @@ public class ChangeTransform extends Transition {
     }
 
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return c0;
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar);
+    public void m(y yVar) {
+        t0(yVar);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
-        o0(yVar);
+    public void p(y yVar) {
+        t0(yVar);
         if (f0) {
             return;
         }
@@ -391,12 +391,12 @@ public class ChangeTransform extends Transition {
     }
 
     @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
         if (yVar == null || yVar2 == null || !yVar.a.containsKey("android:changeTransform:parent") || !yVar2.a.containsKey("android:changeTransform:parent")) {
             return null;
         }
         ViewGroup viewGroup2 = (ViewGroup) yVar.a.get("android:changeTransform:parent");
-        boolean z = this.a0 && !r0(viewGroup2, (ViewGroup) yVar2.a.get("android:changeTransform:parent"));
+        boolean z = this.a0 && !w0(viewGroup2, (ViewGroup) yVar2.a.get("android:changeTransform:parent"));
         Matrix matrix = (Matrix) yVar.a.get("android:changeTransform:intermediateMatrix");
         if (matrix != null) {
             yVar.a.put("android:changeTransform:matrix", matrix);
@@ -406,16 +406,16 @@ public class ChangeTransform extends Transition {
             yVar.a.put("android:changeTransform:parentMatrix", matrix2);
         }
         if (z) {
-            t0(yVar, yVar2);
+            y0(yVar, yVar2);
         }
-        ObjectAnimator q0 = q0(yVar, yVar2, z);
-        if (z && q0 != null && this.Z) {
-            p0(viewGroup, yVar, yVar2);
-            return q0;
+        ObjectAnimator v0 = v0(yVar, yVar2, z);
+        if (z && v0 != null && this.Z) {
+            u0(viewGroup, yVar, yVar2);
+            return v0;
         }
         if (!f0) {
             viewGroup2.endViewTransition(yVar.b);
         }
-        return q0;
+        return v0;
     }
 }

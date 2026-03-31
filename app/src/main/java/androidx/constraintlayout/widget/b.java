@@ -6,14 +6,14 @@ import android.content.res.XmlResourceParser;
 import android.util.Log;
 import android.util.SparseArray;
 import android.util.Xml;
-import defpackage.o22;
-import defpackage.r50;
+import defpackage.y60;
+import defpackage.yb2;
 import java.io.IOException;
 import java.util.ArrayList;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class b {
     private final ConstraintLayout a;
@@ -23,7 +23,7 @@ public class b {
     private SparseArray e = new SparseArray();
     private SparseArray f = new SparseArray();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         int a;
         ArrayList b = new ArrayList();
@@ -32,33 +32,33 @@ public class b {
 
         public a(Context context, XmlPullParser xmlPullParser) {
             this.c = -1;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), o22.U5);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.T9);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.V5) {
+                if (index == yb2.U9) {
                     this.a = obtainStyledAttributes.getResourceId(index, this.a);
-                } else if (index == o22.W5) {
+                } else if (index == yb2.V9) {
                     this.c = obtainStyledAttributes.getResourceId(index, this.c);
                     String resourceTypeName = context.getResources().getResourceTypeName(this.c);
                     context.getResources().getResourceName(this.c);
                     if ("layout".equals(resourceTypeName)) {
                         c cVar = new c();
                         this.d = cVar;
-                        cVar.h(context, this.c);
+                        cVar.n(context, this.c);
                     }
                 }
             }
             obtainStyledAttributes.recycle();
         }
 
-        void a(C0014b c0014b) {
-            this.b.add(c0014b);
+        void a(C0012b c0012b) {
+            this.b.add(c0012b);
         }
 
         public int b(float f, float f2) {
             for (int i = 0; i < this.b.size(); i++) {
-                if (((C0014b) this.b.get(i)).a(f, f2)) {
+                if (((C0012b) this.b.get(i)).a(f, f2)) {
                     return i;
                 }
             }
@@ -66,9 +66,9 @@ public class b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.constraintlayout.widget.b$b, reason: collision with other inner class name */
-    static class C0014b {
+    static class C0012b {
         float a;
         float b;
         float c;
@@ -76,32 +76,32 @@ public class b {
         int e;
         c f;
 
-        public C0014b(Context context, XmlPullParser xmlPullParser) {
+        public C0012b(Context context, XmlPullParser xmlPullParser) {
             this.a = Float.NaN;
             this.b = Float.NaN;
             this.c = Float.NaN;
             this.d = Float.NaN;
             this.e = -1;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), o22.C6);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlPullParser), yb2.Da);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.D6) {
+                if (index == yb2.Ea) {
                     this.e = obtainStyledAttributes.getResourceId(index, this.e);
                     String resourceTypeName = context.getResources().getResourceTypeName(this.e);
                     context.getResources().getResourceName(this.e);
                     if ("layout".equals(resourceTypeName)) {
                         c cVar = new c();
                         this.f = cVar;
-                        cVar.h(context, this.e);
+                        cVar.n(context, this.e);
                     }
-                } else if (index == o22.E6) {
+                } else if (index == yb2.Fa) {
                     this.d = obtainStyledAttributes.getDimension(index, this.d);
-                } else if (index == o22.F6) {
+                } else if (index == yb2.Ga) {
                     this.b = obtainStyledAttributes.getDimension(index, this.b);
-                } else if (index == o22.G6) {
+                } else if (index == yb2.Ha) {
                     this.c = obtainStyledAttributes.getDimension(index, this.c);
-                } else if (index == o22.H6) {
+                } else if (index == yb2.Ia) {
                     this.a = obtainStyledAttributes.getDimension(index, this.a);
                 } else {
                     Log.v("ConstraintLayoutStates", "Unknown tag");
@@ -130,6 +130,7 @@ public class b {
     }
 
     private void a(Context context, int i) {
+        String str;
         XmlResourceParser xml = context.getResources().getXml(i);
         try {
             a aVar = null;
@@ -143,44 +144,37 @@ public class b {
                             if (name.equals("ConstraintSet")) {
                                 b(context, xml);
                                 break;
+                            } else {
+                                break;
                             }
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
-                            break;
                         case 80204913:
                             if (name.equals("State")) {
                                 aVar = new a(context, xml);
                                 this.e.put(aVar.a, aVar);
                                 break;
-                            }
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
-                            break;
-                        case 1382829617:
-                            if (name.equals("StateSet")) {
+                            } else {
                                 break;
                             }
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
+                        case 1382829617:
+                            str = "StateSet";
+                            name.equals(str);
                             break;
                         case 1657696882:
-                            if (name.equals("layoutDescription")) {
-                                break;
-                            }
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
+                            str = "layoutDescription";
+                            name.equals(str);
                             break;
                         case 1901439077:
                             if (name.equals("Variant")) {
-                                C0014b c0014b = new C0014b(context, xml);
+                                C0012b c0012b = new C0012b(context, xml);
                                 if (aVar != null) {
-                                    aVar.a(c0014b);
+                                    aVar.a(c0012b);
                                     break;
                                 } else {
                                     break;
                                 }
+                            } else {
+                                break;
                             }
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
-                            break;
-                        default:
-                            Log.v("ConstraintLayoutStates", "unknown tag " + name);
-                            break;
                     }
                 }
             }
@@ -195,8 +189,9 @@ public class b {
         c cVar = new c();
         int attributeCount = xmlPullParser.getAttributeCount();
         for (int i = 0; i < attributeCount; i++) {
-            if ("id".equals(xmlPullParser.getAttributeName(i))) {
-                String attributeValue = xmlPullParser.getAttributeValue(i);
+            String attributeName = xmlPullParser.getAttributeName(i);
+            String attributeValue = xmlPullParser.getAttributeValue(i);
+            if (attributeName != null && attributeValue != null && "id".equals(attributeName)) {
                 int identifier = attributeValue.contains("/") ? context.getResources().getIdentifier(attributeValue.substring(attributeValue.indexOf(47) + 1), "id", context.getPackageName()) : -1;
                 if (identifier == -1) {
                     if (attributeValue.length() > 1) {
@@ -205,7 +200,7 @@ public class b {
                         Log.e("ConstraintLayoutStates", "error in parsing id");
                     }
                 }
-                cVar.w(context, xmlPullParser);
+                cVar.D(context, xmlPullParser);
                 this.f.put(identifier, cVar);
                 return;
             }
@@ -218,16 +213,16 @@ public class b {
         if (i2 == i) {
             a aVar = i == -1 ? (a) this.e.valueAt(0) : (a) this.e.get(i2);
             int i3 = this.d;
-            if ((i3 == -1 || !((C0014b) aVar.b.get(i3)).a(f, f2)) && this.d != (b = aVar.b(f, f2))) {
-                c cVar = b == -1 ? this.b : ((C0014b) aVar.b.get(b)).f;
+            if ((i3 == -1 || !((C0012b) aVar.b.get(i3)).a(f, f2)) && this.d != (b = aVar.b(f, f2))) {
+                c cVar = b == -1 ? this.b : ((C0012b) aVar.b.get(b)).f;
                 if (b != -1) {
-                    int i4 = ((C0014b) aVar.b.get(b)).e;
+                    int i4 = ((C0012b) aVar.b.get(b)).e;
                 }
                 if (cVar == null) {
                     return;
                 }
                 this.d = b;
-                cVar.d(this.a);
+                cVar.i(this.a);
                 return;
             }
             return;
@@ -235,18 +230,18 @@ public class b {
         this.c = i;
         a aVar2 = (a) this.e.get(i);
         int b2 = aVar2.b(f, f2);
-        c cVar2 = b2 == -1 ? aVar2.d : ((C0014b) aVar2.b.get(b2)).f;
+        c cVar2 = b2 == -1 ? aVar2.d : ((C0012b) aVar2.b.get(b2)).f;
         if (b2 != -1) {
-            int i5 = ((C0014b) aVar2.b.get(b2)).e;
+            int i5 = ((C0012b) aVar2.b.get(b2)).e;
         }
         if (cVar2 != null) {
             this.d = b2;
-            cVar2.d(this.a);
+            cVar2.i(this.a);
             return;
         }
         Log.v("ConstraintLayoutStates", "NO Constraint set found ! id=" + i + ", dim =" + f + ", " + f2);
     }
 
-    public void c(r50 r50Var) {
+    public void c(y60 y60Var) {
     }
 }

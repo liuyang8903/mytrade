@@ -1,45 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class rv3 implements qv3 {
-    public static final qo3 a;
-    public static final qo3 b;
-    public static final qo3 c;
-    public static final qo3 d;
-    public static final qo3 e;
+final class rv3 implements pv3 {
+    private final v14 a;
+    private final String b;
 
-    static {
-        go3 a2 = new go3(yn3.a("com.google.android.gms.measurement")).a();
-        a = a2.f("measurement.test.boolean_flag", false);
-        b = a2.c("measurement.test.double_flag", -3.0d);
-        c = a2.d("measurement.test.int_flag", -2L);
-        d = a2.d("measurement.test.long_flag", -1L);
-        e = a2.e("measurement.test.string_flag", "---");
+    public rv3(v14 v14Var, String str) {
+        this.a = v14Var;
+        this.b = str;
     }
 
-    @Override // defpackage.qv3
-    public final double a() {
-        return ((Double) b.b()).doubleValue();
-    }
-
-    @Override // defpackage.qv3
-    public final long b() {
-        return ((Long) c.b()).longValue();
-    }
-
-    @Override // defpackage.qv3
-    public final long c() {
-        return ((Long) d.b()).longValue();
-    }
-
-    @Override // defpackage.qv3
-    public final String d() {
-        return (String) e.b();
-    }
-
-    @Override // defpackage.qv3
-    public final boolean g() {
-        return ((Boolean) a.b()).booleanValue();
+    @Override // defpackage.pv3
+    public final v14 a(rt3 rt3Var) {
+        this.a.e(this.b, rt3Var);
+        return this.a;
     }
 }

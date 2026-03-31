@@ -1,34 +1,65 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class kb {
+public final class kb {
+    public static final a e = new a(null);
+    private final float a;
+    private final float b;
+    private final float c;
+    private final int d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum a {
-        OK,
-        TRANSIENT_ERROR,
-        FATAL_ERROR,
-        INVALID_PAYLOAD
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
     }
 
-    public static kb a() {
-        return new ha(a.FATAL_ERROR, -1L);
+    public kb(float f, float f2, float f3, int i) {
+        this.a = f;
+        this.b = f2;
+        this.c = f3;
+        this.d = i;
     }
 
-    public static kb d() {
-        return new ha(a.INVALID_PAYLOAD, -1L);
+    public final float a() {
+        return this.c;
     }
 
-    public static kb e(long j) {
-        return new ha(a.OK, j);
+    public final int b() {
+        return this.d;
     }
 
-    public static kb f() {
-        return new ha(a.TRANSIENT_ERROR, -1L);
+    public final float c() {
+        return this.b;
     }
 
-    public abstract long b();
+    public String toString() {
+        return "BackEventCompat{touchX=" + this.a + ", touchY=" + this.b + ", progress=" + this.c + ", swipeEdge=" + this.d + '}';
+    }
 
-    public abstract a c();
+    /* JADX WARN: Illegal instructions before constructor call */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public kb(android.window.BackEvent r5) {
+        /*
+            r4 = this;
+            java.lang.String r0 = "backEvent"
+            defpackage.k61.e(r5, r0)
+            y5 r0 = defpackage.y5.a
+            float r1 = r0.d(r5)
+            float r2 = r0.e(r5)
+            float r3 = r0.b(r5)
+            int r5 = r0.c(r5)
+            r4.<init>(r1, r2, r3, r5)
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.kb.<init>(android.window.BackEvent):void");
+    }
 }

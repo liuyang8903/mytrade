@@ -1,43 +1,74 @@
 package defpackage;
 
-import android.net.NetworkRequest;
-import android.os.Build;
-import java.util.ArrayList;
+import android.net.Uri;
+import android.text.TextUtils;
+import net.metaquotes.finteza.FintezaConnect;
+import net.metaquotes.metatrader4.terminal.a;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class en1 {
-    private static final int[] a = {13, 15, 14};
+public class en1 {
+    private final String b;
+    private String d;
+    private String e;
+    private String f;
+    private String g;
+    private String h;
+    private final Uri.Builder a = new Uri.Builder();
+    private boolean c = true;
 
-    public static final int[] b(NetworkRequest networkRequest) {
-        v11.e(networkRequest, "<this>");
-        if (Build.VERSION.SDK_INT >= 31) {
-            return cn1.a.a(networkRequest);
-        }
-        int[] iArr = {17, 5, 2, 10, 29, 19, 3, 32, 7, 4, 12, 36, 23, 0, 33, 20, 11, 13, 18, 21, 15, 35, 34, 8, 1, 25, 14, 16, 6, 9};
-        ArrayList arrayList = new ArrayList();
-        for (int i = 0; i < 30; i++) {
-            int i2 = iArr[i];
-            if (zm1.a.c(networkRequest, i2)) {
-                arrayList.add(Integer.valueOf(i2));
-            }
-        }
-        return j10.n0(arrayList);
+    private en1(String str) {
+        this.b = str;
     }
 
-    public static final int[] c(NetworkRequest networkRequest) {
-        v11.e(networkRequest, "<this>");
-        if (Build.VERSION.SDK_INT >= 31) {
-            return cn1.a.b(networkRequest);
-        }
-        int[] iArr = {2, 0, 3, 6, 10, 9, 8, 4, 1, 5};
-        ArrayList arrayList = new ArrayList();
-        for (int i = 0; i < 10; i++) {
-            int i2 = iArr[i];
-            if (zm1.a.d(networkRequest, i2)) {
-                arrayList.add(Integer.valueOf(i2));
+    public static en1 c(String str) {
+        return new en1(str);
+    }
+
+    public String a() {
+        if (this.c) {
+            this.a.clearQuery();
+            if (!TextUtils.isEmpty(this.h)) {
+                this.a.appendQueryParameter("iAuth", this.h);
             }
+            if (TextUtils.isEmpty(this.d)) {
+                this.a.appendQueryParameter("utm_campaign", "mt4android");
+            } else {
+                this.a.appendQueryParameter("utm_campaign", this.d);
+            }
+            this.a.appendQueryParameter("utm_medium", "app");
+            if (TextUtils.isEmpty(this.g)) {
+                this.a.appendQueryParameter("utm_source", "metaquotes.mt4.android");
+            } else {
+                this.a.appendQueryParameter("utm_source", this.g);
+            }
+            if (!TextUtils.isEmpty(this.e)) {
+                this.a.appendQueryParameter("utm_term", this.e);
+            }
+            if (!TextUtils.isEmpty(this.f)) {
+                this.a.appendQueryParameter("utm_content", this.f);
+            }
+            a r0 = a.r0();
+            String networkLinkId = r0 != null ? r0.networkLinkId() : null;
+            if (!TextUtils.isEmpty(networkLinkId)) {
+                this.a.appendQueryParameter("utm_link", networkLinkId);
+            }
+            String uniq = FintezaConnect.getUniq();
+            if (!TextUtils.isEmpty(uniq)) {
+                this.a.appendQueryParameter("utm_uniq", uniq);
+            }
+            this.a.appendQueryParameter("utm_codepage", fd1.k());
         }
-        return j10.n0(arrayList);
+        return this.b + this.a;
+    }
+
+    public en1 b(String str) {
+        this.d = str;
+        return this;
+    }
+
+    public en1 d(String str) {
+        this.g = str;
+        return this;
     }
 }

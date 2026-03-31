@@ -1,32 +1,75 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.CancellationSignal;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class sj {
-    public static final Object b(z70 z70Var, Object obj, Object obj2, zr0 zr0Var, n70 n70Var) {
-        Object c = ap2.c(z70Var, obj2);
-        try {
-            Object r = ((zr0) qs2.d(zr0Var, 2)).r(obj, new ch2(n70Var, z70Var));
-            ap2.a(z70Var, c);
-            if (r == w11.c()) {
-                la0.c(n70Var);
+public final class sj {
+    private boolean a;
+    private a b;
+    private Object c;
+    private boolean d;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface a {
+        void onCancel();
+    }
+
+    private void c() {
+        while (this.d) {
+            try {
+                wait();
+            } catch (InterruptedException unused) {
             }
-            return r;
-        } catch (Throwable th) {
-            ap2.a(z70Var, c);
-            throw th;
         }
     }
 
-    public static /* synthetic */ Object c(z70 z70Var, Object obj, Object obj2, zr0 zr0Var, n70 n70Var, int i, Object obj3) {
-        if ((i & 4) != 0) {
-            obj2 = ap2.b(z70Var);
+    public void a() {
+        synchronized (this) {
+            try {
+                if (this.a) {
+                    return;
+                }
+                this.a = true;
+                this.d = true;
+                a aVar = this.b;
+                Object obj = this.c;
+                if (aVar != null) {
+                    try {
+                        aVar.onCancel();
+                    } catch (Throwable th) {
+                        synchronized (this) {
+                            this.d = false;
+                            notifyAll();
+                            throw th;
+                        }
+                    }
+                }
+                if (obj != null) {
+                    ((CancellationSignal) obj).cancel();
+                }
+                synchronized (this) {
+                    this.d = false;
+                    notifyAll();
+                }
+            } finally {
+            }
         }
-        return b(z70Var, obj, obj2, zr0Var, n70Var);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final wn0 d(wn0 wn0Var, z70 z70Var) {
-        return wn0Var instanceof tb2 ? true : wn0Var instanceof go1 ? wn0Var : new gu2(wn0Var, z70Var);
+    public void b(a aVar) {
+        synchronized (this) {
+            try {
+                c();
+                if (this.b == aVar) {
+                    return;
+                }
+                this.b = aVar;
+                if (this.a && aVar != null) {
+                    aVar.onCancel();
+                }
+            } finally {
+            }
+        }
     }
 }

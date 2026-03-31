@@ -19,32 +19,30 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.behavior.SwipeDismissBehavior;
-import defpackage.az2;
-import defpackage.c02;
-import defpackage.g03;
-import defpackage.gd1;
-import defpackage.he2;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.lf0;
-import defpackage.md1;
-import defpackage.nd1;
-import defpackage.o02;
-import defpackage.p5;
-import defpackage.qd1;
+import defpackage.ej1;
+import defpackage.he3;
+import defpackage.jp2;
+import defpackage.m92;
+import defpackage.pi1;
+import defpackage.q5;
+import defpackage.rh0;
+import defpackage.tb2;
+import defpackage.vc3;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.yi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class BaseTransientBottomBar {
-    private static final TimeInterpolator a = p5.b;
-    private static final TimeInterpolator b = p5.a;
-    private static final TimeInterpolator c = p5.d;
-    private static final boolean e = false;
-    private static final int[] f = {c02.p0};
-    private static final String g = BaseTransientBottomBar.class.getSimpleName();
+    private static final TimeInterpolator a = q5.b;
+    private static final TimeInterpolator b = q5.a;
+    private static final TimeInterpolator c = q5.d;
+    private static final int[] e = {m92.q0};
+    private static final String f = BaseTransientBottomBar.class.getSimpleName();
     static final Handler d = new Handler(Looper.getMainLooper(), new a());
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class Behavior extends SwipeDismissBehavior<View> {
         private final b w = new b(this);
 
@@ -60,7 +58,7 @@ public abstract class BaseTransientBottomBar {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Handler.Callback {
         a() {
         }
@@ -69,18 +67,18 @@ public abstract class BaseTransientBottomBar {
         public boolean handleMessage(Message message) {
             int i = message.what;
             if (i == 0) {
-                g03.a(message.obj);
+                he3.a(message.obj);
                 throw null;
             }
             if (i != 1) {
                 return false;
             }
-            g03.a(message.obj);
+            he3.a(message.obj);
             throw null;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b {
         public b(SwipeDismissBehavior swipeDismissBehavior) {
             swipeDismissBehavior.P(0.1f);
@@ -106,7 +104,7 @@ public abstract class BaseTransientBottomBar {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static GradientDrawable c(int i, Resources resources) {
-        float dimension = resources.getDimension(o02.U0);
+        float dimension = resources.getDimension(y92.c1);
         GradientDrawable gradientDrawable = new GradientDrawable();
         gradientDrawable.setShape(0);
         gradientDrawable.setCornerRadius(dimension);
@@ -115,16 +113,16 @@ public abstract class BaseTransientBottomBar {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static nd1 d(int i, he2 he2Var) {
-        nd1 nd1Var = new nd1(he2Var);
-        nd1Var.b0(ColorStateList.valueOf(i));
-        return nd1Var;
+    public static yi1 d(int i, jp2 jp2Var) {
+        yi1 yi1Var = new yi1(jp2Var);
+        yi1Var.i0(ColorStateList.valueOf(i));
+        return yi1Var;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class c extends FrameLayout {
         private static final View.OnTouchListener w = new a();
-        he2 m;
+        jp2 m;
         private int n;
         private final float o;
         private final float p;
@@ -135,7 +133,7 @@ public abstract class BaseTransientBottomBar {
         private Rect u;
         private boolean v;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements View.OnTouchListener {
             a() {
             }
@@ -147,39 +145,39 @@ public abstract class BaseTransientBottomBar {
         }
 
         protected c(Context context, AttributeSet attributeSet) {
-            super(qd1.c(context, attributeSet, 0, 0), attributeSet);
+            super(ej1.d(context, attributeSet, 0, 0), attributeSet);
             Context context2 = getContext();
-            TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, j22.ea);
-            if (obtainStyledAttributes.hasValue(j22.la)) {
-                ix2.y0(this, obtainStyledAttributes.getDimensionPixelSize(r2, 0));
+            TypedArray obtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, tb2.Fa);
+            if (obtainStyledAttributes.hasValue(tb2.Ma)) {
+                setElevation(obtainStyledAttributes.getDimensionPixelSize(r2, 0));
             }
-            this.n = obtainStyledAttributes.getInt(j22.ha, 0);
-            if (obtainStyledAttributes.hasValue(j22.na) || obtainStyledAttributes.hasValue(j22.oa)) {
-                this.m = he2.e(context2, attributeSet, 0, 0).m();
+            this.n = obtainStyledAttributes.getInt(tb2.Ia, 0);
+            if (obtainStyledAttributes.hasValue(tb2.Oa) || obtainStyledAttributes.hasValue(tb2.Pa)) {
+                this.m = jp2.e(context2, attributeSet, 0, 0).m();
             }
-            this.o = obtainStyledAttributes.getFloat(j22.ia, 1.0f);
-            setBackgroundTintList(md1.a(context2, obtainStyledAttributes, j22.ja));
-            setBackgroundTintMode(az2.p(obtainStyledAttributes.getInt(j22.ka, -1), PorterDuff.Mode.SRC_IN));
-            this.p = obtainStyledAttributes.getFloat(j22.ga, 1.0f);
-            this.q = obtainStyledAttributes.getDimensionPixelSize(j22.fa, -1);
-            this.r = obtainStyledAttributes.getDimensionPixelSize(j22.ma, -1);
+            this.o = obtainStyledAttributes.getFloat(tb2.Ja, 1.0f);
+            setBackgroundTintList(xi1.a(context2, obtainStyledAttributes, tb2.Ka));
+            setBackgroundTintMode(vc3.n(obtainStyledAttributes.getInt(tb2.La, -1), PorterDuff.Mode.SRC_IN));
+            this.p = obtainStyledAttributes.getFloat(tb2.Ha, 1.0f);
+            this.q = obtainStyledAttributes.getDimensionPixelSize(tb2.Ga, -1);
+            this.r = obtainStyledAttributes.getDimensionPixelSize(tb2.Na, -1);
             obtainStyledAttributes.recycle();
             setOnTouchListener(w);
             setFocusable(true);
             if (getBackground() == null) {
-                ix2.u0(this, a());
+                setBackground(a());
             }
         }
 
         private Drawable a() {
-            int l = gd1.l(this, c02.w, c02.s, getBackgroundOverlayColorAlpha());
-            he2 he2Var = this.m;
-            Drawable d = he2Var != null ? BaseTransientBottomBar.d(l, he2Var) : BaseTransientBottomBar.c(l, getResources());
+            int k = pi1.k(this, m92.p, m92.m, getBackgroundOverlayColorAlpha());
+            jp2 jp2Var = this.m;
+            Drawable d = jp2Var != null ? BaseTransientBottomBar.d(k, jp2Var) : BaseTransientBottomBar.c(k, getResources());
             if (this.s == null) {
-                return lf0.r(d);
+                return rh0.r(d);
             }
-            Drawable r = lf0.r(d);
-            lf0.o(r, this.s);
+            Drawable r = rh0.r(d);
+            r.setTintList(this.s);
             return r;
         }
 
@@ -210,7 +208,7 @@ public abstract class BaseTransientBottomBar {
         @Override // android.view.ViewGroup, android.view.View
         protected void onAttachedToWindow() {
             super.onAttachedToWindow();
-            ix2.n0(this);
+            requestApplyInsets();
         }
 
         @Override // android.view.ViewGroup, android.view.View
@@ -247,9 +245,9 @@ public abstract class BaseTransientBottomBar {
         @Override // android.view.View
         public void setBackgroundDrawable(Drawable drawable) {
             if (drawable != null && this.s != null) {
-                drawable = lf0.r(drawable.mutate());
-                lf0.o(drawable, this.s);
-                lf0.p(drawable, this.t);
+                drawable = rh0.r(drawable.mutate());
+                drawable.setTintList(this.s);
+                drawable.setTintMode(this.t);
             }
             super.setBackgroundDrawable(drawable);
         }
@@ -258,9 +256,9 @@ public abstract class BaseTransientBottomBar {
         public void setBackgroundTintList(ColorStateList colorStateList) {
             this.s = colorStateList;
             if (getBackground() != null) {
-                Drawable r = lf0.r(getBackground().mutate());
-                lf0.o(r, colorStateList);
-                lf0.p(r, this.t);
+                Drawable r = rh0.r(getBackground().mutate());
+                r.setTintList(colorStateList);
+                r.setTintMode(this.t);
                 if (r != getBackground()) {
                     super.setBackgroundDrawable(r);
                 }
@@ -271,8 +269,8 @@ public abstract class BaseTransientBottomBar {
         public void setBackgroundTintMode(PorterDuff.Mode mode) {
             this.t = mode;
             if (getBackground() != null) {
-                Drawable r = lf0.r(getBackground().mutate());
-                lf0.p(r, mode);
+                Drawable r = rh0.r(getBackground().mutate());
+                r.setTintMode(mode);
                 if (r != getBackground()) {
                     super.setBackgroundDrawable(r);
                 }

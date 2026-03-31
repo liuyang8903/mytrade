@@ -1,37 +1,34 @@
 package defpackage;
 
-import defpackage.ja;
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.widget.CheckedTextView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class k00 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a {
-        public abstract k00 a();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        static void a(CheckedTextView checkedTextView, ColorStateList colorStateList) {
+            checkedTextView.setCheckMarkTintList(colorStateList);
+        }
 
-        public abstract a b(v4 v4Var);
-
-        public abstract a c(b bVar);
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum b {
-        UNKNOWN(0),
-        ANDROID_FIREBASE(23);
-
-        private final int m;
-
-        b(int i) {
-            this.m = i;
+        static void b(CheckedTextView checkedTextView, PorterDuff.Mode mode) {
+            checkedTextView.setCheckMarkTintMode(mode);
         }
     }
 
-    public static a a() {
-        return new ja.b();
+    public static Drawable a(CheckedTextView checkedTextView) {
+        return checkedTextView.getCheckMarkDrawable();
     }
 
-    public abstract v4 b();
+    public static void b(CheckedTextView checkedTextView, ColorStateList colorStateList) {
+        a.a(checkedTextView, colorStateList);
+    }
 
-    public abstract b c();
+    public static void c(CheckedTextView checkedTextView, PorterDuff.Mode mode) {
+        a.b(checkedTextView, mode);
+    }
 }

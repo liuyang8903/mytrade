@@ -1,23 +1,34 @@
 package defpackage;
 
-import android.content.Context;
+import android.text.TextUtils;
+import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class tj0 {
-    static String a() {
-        return "com.google.android.datatransport.events";
+public class tj0 {
+    private static final Pattern b = Pattern.compile("[a-zA-Z0-9\\+\\._%\\-\\+]{1,256}@[a-zA-Z0-9][a-zA-Z0-9\\-]{0,64}(\\.[a-zA-Z0-9][a-zA-Z0-9\\-]{0,25})+");
+    private final qj0 a;
+
+    public tj0(qj0 qj0Var) {
+        this.a = qj0Var;
     }
 
-    static String b(Context context) {
-        return context.getPackageName();
+    private boolean a(String str) {
+        return str.length() > 8;
     }
 
-    static int c() {
-        return q92.p;
+    private boolean b(String str) {
+        return b.matcher(str).matches();
     }
 
-    static sj0 d() {
-        return sj0.a;
+    public sj0 c(String str) {
+        if (TextUtils.isEmpty(str)) {
+            return sj0.ERR_EMPTY;
+        }
+        if (!a(str)) {
+            return sj0.ERR_LENGTH_MIN;
+        }
+        qj0 qj0Var = this.a;
+        return (qj0Var == null || !qj0Var.a(str)) ? !b(str) ? sj0.ERR_NOT_MATCH_PATTERN : sj0.VALID : sj0.ERR_FAKE_EMAIL;
     }
 }

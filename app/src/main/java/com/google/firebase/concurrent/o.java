@@ -1,7 +1,7 @@
 package com.google.firebase.concurrent;
 
 import com.google.firebase.concurrent.p;
-import defpackage.wo0;
+import defpackage.vs0;
 import java.util.Collection;
 import java.util.List;
 import java.util.concurrent.Callable;
@@ -11,7 +11,7 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class o implements ScheduledExecutorService, AutoCloseable {
     private final ExecutorService m;
@@ -22,7 +22,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
         this.n = scheduledExecutorService;
     }
 
-    public static /* synthetic */ void g(Callable callable, p.b bVar) {
+    public static /* synthetic */ void j(Callable callable, p.b bVar) {
         try {
             bVar.set(callable.call());
         } catch (Exception e) {
@@ -30,7 +30,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
         }
     }
 
-    public static /* synthetic */ void j(Runnable runnable, p.b bVar) {
+    public static /* synthetic */ void l(Runnable runnable, p.b bVar) {
         try {
             runnable.run();
         } catch (Exception e) {
@@ -39,7 +39,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
         }
     }
 
-    public static /* synthetic */ void r(Runnable runnable, p.b bVar) {
+    public static /* synthetic */ void u(Runnable runnable, p.b bVar) {
         try {
             runnable.run();
         } catch (Exception e) {
@@ -47,7 +47,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
         }
     }
 
-    public static /* synthetic */ void v(Runnable runnable, p.b bVar) {
+    public static /* synthetic */ void w(Runnable runnable, p.b bVar) {
         try {
             runnable.run();
             bVar.set(null);
@@ -63,7 +63,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
 
     @Override // java.lang.AutoCloseable
     public /* synthetic */ void close() {
-        wo0.a(this);
+        vs0.a(this);
     }
 
     @Override // java.util.concurrent.Executor
@@ -103,7 +103,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
                         o.this.m.execute(new Runnable() { // from class: com.google.firebase.concurrent.m
                             @Override // java.lang.Runnable
                             public final void run() {
-                                o.v(r1, r2);
+                                o.w(r1, r2);
                             }
                         });
                     }
@@ -125,7 +125,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
                         o.this.m.execute(new Runnable() { // from class: com.google.firebase.concurrent.d
                             @Override // java.lang.Runnable
                             public final void run() {
-                                o.j(r1, r2);
+                                o.l(r1, r2);
                             }
                         });
                     }
@@ -147,7 +147,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
                         o.this.m.execute(new Runnable() { // from class: com.google.firebase.concurrent.e
                             @Override // java.lang.Runnable
                             public final void run() {
-                                o.r(r1, r2);
+                                o.u(r1, r2);
                             }
                         });
                     }
@@ -195,7 +195,7 @@ class o implements ScheduledExecutorService, AutoCloseable {
                         submit = o.this.m.submit(new Runnable() { // from class: com.google.firebase.concurrent.n
                             @Override // java.lang.Runnable
                             public final void run() {
-                                o.g(r1, r2);
+                                o.j(r1, r2);
                             }
                         });
                         return submit;

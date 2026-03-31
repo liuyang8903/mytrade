@@ -1,9 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.RemoteException;
-import defpackage.fj3;
+import defpackage.jz3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class g7 implements Runnable {
     final /* synthetic */ r6 m;
@@ -16,19 +16,19 @@ final class g7 implements Runnable {
 
     @Override // java.lang.Runnable
     public final void run() {
-        fj3 fj3Var;
+        jz3 jz3Var;
         y7 y7Var = this.n;
-        fj3Var = y7Var.d;
-        if (fj3Var == null) {
+        jz3Var = y7Var.d;
+        if (jz3Var == null) {
             y7Var.a.b().r().a("Failed to send current screen to service");
             return;
         }
         try {
             r6 r6Var = this.m;
             if (r6Var == null) {
-                fj3Var.I(0L, null, null, y7Var.a.f().getPackageName());
+                jz3Var.I(0L, null, null, y7Var.a.f().getPackageName());
             } else {
-                fj3Var.I(r6Var.c, r6Var.a, r6Var.b, y7Var.a.f().getPackageName());
+                jz3Var.I(r6Var.c, r6Var.a, r6Var.b, y7Var.a.f().getPackageName());
             }
             this.n.E();
         } catch (RemoteException e) {

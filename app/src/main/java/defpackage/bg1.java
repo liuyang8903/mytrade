@@ -1,17 +1,37 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class bg1 extends rf1 {
-    public static final bg1 c = new bg1();
+import android.content.ActivityNotFoundException;
+import android.content.Context;
+import net.metaquotes.metatrader4.tools.Journal;
 
-    private bg1() {
-        super(8, 9);
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class bg1 implements td3 {
+    private final y72 a;
+
+    public bg1(y72 y72Var) {
+        this.a = y72Var;
     }
 
-    @Override // defpackage.rf1
-    public void a(hk2 hk2Var) {
-        v11.e(hk2Var, "db");
-        hk2Var.o("ALTER TABLE workspec ADD COLUMN `run_in_foreground` INTEGER NOT NULL DEFAULT 0");
+    private boolean c(Context context, String str, boolean z) {
+        try {
+            ((cn1) this.a.get()).h(str).a(z).f(context);
+            return true;
+        } catch (ActivityNotFoundException unused) {
+            Journal.add("WebBrowser", "No browser to show site");
+            return false;
+        } catch (SecurityException e) {
+            Journal.add("WebBrowser", "Unable to start activity: " + e.getMessage());
+            return false;
+        }
+    }
+
+    @Override // defpackage.td3
+    public boolean a(Context context, String str) {
+        return c(context, str, false);
+    }
+
+    public boolean b(Context context, String str) {
+        return c(context, str, true);
     }
 }

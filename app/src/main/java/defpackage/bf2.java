@@ -1,17 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class bf2 {
-    public final vn0 a;
-    public final int b;
-    public final jh c;
-    public final z70 d;
+import defpackage.we2;
 
-    public bf2(vn0 vn0Var, int i, jh jhVar, z70 z70Var) {
-        this.a = vn0Var;
-        this.b = i;
-        this.c = jhVar;
-        this.d = z70Var;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class bf2 {
+    public static final Object a(Throwable th) {
+        k61.e(th, "exception");
+        return new we2.b(th);
+    }
+
+    public static final void b(Object obj) {
+        if (obj instanceof we2.b) {
+            throw ((we2.b) obj).m;
+        }
     }
 }

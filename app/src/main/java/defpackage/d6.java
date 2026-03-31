@@ -1,48 +1,45 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.Locale;
+import defpackage.v5;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class d6 implements Serializable {
-    private int m;
-    private int n;
+public final class d6 {
+    private final int a;
+    private final v5 b;
+    private final v5.d c;
+    private final String d;
 
-    public d6(int i) {
-        if (i >= 0) {
-            this.m = i;
-            this.n = -1;
-        } else {
-            throw new IllegalArgumentException("id not allowed [" + i + "]");
+    private d6(v5 v5Var, v5.d dVar, String str) {
+        this.b = v5Var;
+        this.c = dVar;
+        this.d = str;
+        this.a = rx1.b(v5Var, dVar, str);
+    }
+
+    public static d6 a(v5 v5Var, v5.d dVar, String str) {
+        return new d6(v5Var, dVar, str);
+    }
+
+    public final String b() {
+        return this.b.c();
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == null) {
+            return false;
         }
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof d6)) {
+            return false;
+        }
+        d6 d6Var = (d6) obj;
+        return rx1.a(this.b, d6Var.b) && rx1.a(this.c, d6Var.c) && rx1.a(this.d, d6Var.d);
     }
 
-    public static String b() {
-        return "https://download.mql5.com/";
-    }
-
-    public String a() {
-        return String.format(Locale.US, "api%1$d.mql5.net", Integer.valueOf(c()));
-    }
-
-    public int c() {
-        return this.m;
-    }
-
-    public int d() {
-        return this.n;
-    }
-
-    public String e() {
-        return String.format(Locale.US, "https://api%1$d.mql5.net/", Integer.valueOf(c()));
-    }
-
-    public void f(int i) {
-        this.n = i < 0 ? -1 : Math.max(Math.min(i, 10000), 1);
-    }
-
-    public String toString() {
-        return "api" + this.m + " ping " + this.n;
+    public final int hashCode() {
+        return this.a;
     }
 }

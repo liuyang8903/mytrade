@@ -21,10 +21,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
-import defpackage.c70;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.s42;
+import defpackage.i80;
+import defpackage.me2;
+import defpackage.n92;
+import defpackage.na2;
 import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
@@ -32,9 +32,9 @@ import java.util.List;
 import java.util.WeakHashMap;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class z extends s42 implements View.OnClickListener {
+class z extends me2 implements View.OnClickListener {
     private final WeakHashMap A;
     private final int B;
     private boolean C;
@@ -50,7 +50,7 @@ class z extends s42 implements View.OnClickListener {
     private final SearchableInfo y;
     private final Context z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         public final TextView a;
         public final TextView b;
@@ -63,7 +63,7 @@ class z extends s42 implements View.OnClickListener {
             this.b = (TextView) view.findViewById(R.id.text2);
             this.c = (ImageView) view.findViewById(R.id.icon1);
             this.d = (ImageView) view.findViewById(R.id.icon2);
-            this.e = (ImageView) view.findViewById(d12.s);
+            this.e = (ImageView) view.findViewById(na2.s);
         }
     }
 
@@ -117,7 +117,7 @@ class z extends s42 implements View.OnClickListener {
     private CharSequence m(CharSequence charSequence) {
         if (this.E == null) {
             TypedValue typedValue = new TypedValue();
-            this.z.getTheme().resolveAttribute(d02.L, typedValue, true);
+            this.z.getTheme().resolveAttribute(n92.M, typedValue, true);
             this.E = this.z.getResources().getColorStateList(typedValue.resourceId);
         }
         SpannableString spannableString = new SpannableString(charSequence);
@@ -214,7 +214,7 @@ class z extends s42 implements View.OnClickListener {
             if (l != null) {
                 return l;
             }
-            Drawable e = c70.e(this.z, parseInt);
+            Drawable e = i80.e(this.z, parseInt);
             B(str2, e);
             return e;
         } catch (Resources.NotFoundException unused) {
@@ -271,7 +271,7 @@ class z extends s42 implements View.OnClickListener {
         drawable.setVisible(true, false);
     }
 
-    @Override // defpackage.b90, c90.a
+    @Override // defpackage.pa0, qa0.a
     public void a(Cursor cursor) {
         if (this.C) {
             Log.w("SuggestionsAdapter", "Tried to change cursor after adapter was closed.");
@@ -296,7 +296,7 @@ class z extends s42 implements View.OnClickListener {
         }
     }
 
-    @Override // defpackage.b90, c90.a
+    @Override // defpackage.pa0, qa0.a
     public CharSequence convertToString(Cursor cursor) {
         String p;
         String p2;
@@ -316,7 +316,7 @@ class z extends s42 implements View.OnClickListener {
         return p;
     }
 
-    @Override // c90.a
+    @Override // qa0.a
     public Cursor d(CharSequence charSequence) {
         String charSequence2 = charSequence == null ? "" : charSequence.toString();
         if (this.x.getVisibility() == 0 && this.x.getWindowVisibility() == 0) {
@@ -333,7 +333,7 @@ class z extends s42 implements View.OnClickListener {
         return null;
     }
 
-    @Override // defpackage.b90
+    @Override // defpackage.pa0
     public void f(View view, Context context, Cursor cursor) {
         a aVar = (a) view.getTag();
         int i = this.K;
@@ -377,7 +377,7 @@ class z extends s42 implements View.OnClickListener {
         aVar.e.setOnClickListener(this);
     }
 
-    @Override // defpackage.b90, android.widget.BaseAdapter, android.widget.SpinnerAdapter
+    @Override // defpackage.pa0, android.widget.BaseAdapter, android.widget.SpinnerAdapter
     public View getDropDownView(int i, View view, ViewGroup viewGroup) {
         try {
             return super.getDropDownView(i, view, viewGroup);
@@ -391,7 +391,7 @@ class z extends s42 implements View.OnClickListener {
         }
     }
 
-    @Override // defpackage.b90, android.widget.Adapter
+    @Override // defpackage.pa0, android.widget.Adapter
     public View getView(int i, View view, ViewGroup viewGroup) {
         try {
             return super.getView(i, view, viewGroup);
@@ -410,11 +410,11 @@ class z extends s42 implements View.OnClickListener {
         return false;
     }
 
-    @Override // defpackage.s42, defpackage.b90
+    @Override // defpackage.me2, defpackage.pa0
     public View i(Context context, Cursor cursor, ViewGroup viewGroup) {
         View i = super.i(context, cursor, viewGroup);
         i.setTag(new a(i));
-        ((ImageView) i.findViewById(d12.s)).setImageResource(this.B);
+        ((ImageView) i.findViewById(na2.s)).setImageResource(this.B);
         return i;
     }
 

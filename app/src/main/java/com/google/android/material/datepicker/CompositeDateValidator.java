@@ -3,12 +3,12 @@ package com.google.android.material.datepicker;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.material.datepicker.CalendarConstraints;
-import defpackage.ow1;
+import defpackage.b52;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class CompositeDateValidator implements CalendarConstraints.DateValidator {
     private final d m;
@@ -17,7 +17,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
     private static final d p = new b();
     public static final Parcelable.Creator<CompositeDateValidator> CREATOR = new c();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements d {
         a() {
         }
@@ -27,7 +27,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
             Iterator it = list.iterator();
             while (it.hasNext()) {
                 CalendarConstraints.DateValidator dateValidator = (CalendarConstraints.DateValidator) it.next();
-                if (dateValidator != null && dateValidator.M(j)) {
+                if (dateValidator != null && dateValidator.T(j)) {
                     return true;
                 }
             }
@@ -40,7 +40,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements d {
         b() {
         }
@@ -50,7 +50,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
             Iterator it = list.iterator();
             while (it.hasNext()) {
                 CalendarConstraints.DateValidator dateValidator = (CalendarConstraints.DateValidator) it.next();
-                if (dateValidator != null && !dateValidator.M(j)) {
+                if (dateValidator != null && !dateValidator.T(j)) {
                     return false;
                 }
             }
@@ -63,7 +63,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Parcelable.Creator {
         c() {
         }
@@ -73,7 +73,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
         public CompositeDateValidator createFromParcel(Parcel parcel) {
             ArrayList readArrayList = parcel.readArrayList(CalendarConstraints.DateValidator.class.getClassLoader());
             int readInt = parcel.readInt();
-            return new CompositeDateValidator((List) ow1.g(readArrayList), readInt == 2 ? CompositeDateValidator.p : readInt == 1 ? CompositeDateValidator.o : CompositeDateValidator.p, null);
+            return new CompositeDateValidator((List) b52.g(readArrayList), readInt == 2 ? CompositeDateValidator.p : readInt == 1 ? CompositeDateValidator.o : CompositeDateValidator.p, null);
         }
 
         @Override // android.os.Parcelable.Creator
@@ -83,7 +83,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface d {
         boolean a(List list, long j);
 
@@ -95,7 +95,7 @@ public final class CompositeDateValidator implements CalendarConstraints.DateVal
     }
 
     @Override // com.google.android.material.datepicker.CalendarConstraints.DateValidator
-    public boolean M(long j) {
+    public boolean T(long j) {
         return this.m.a(this.n, j);
     }
 

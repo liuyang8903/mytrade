@@ -1,44 +1,22 @@
 package defpackage;
 
-import defpackage.ys0;
+import defpackage.gd3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class s01 {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a implements ys0 {
-        final /* synthetic */ m41 a;
-
-        a(m41 m41Var) {
-            this.a = m41Var;
+    public static final boolean a(gd3 gd3Var, gd3 gd3Var2, bd1 bd1Var) {
+        k61.e(gd3Var, "<this>");
+        k61.e(bd1Var, "loadType");
+        if (gd3Var2 == null) {
+            return true;
         }
-
-        @Override // defpackage.m41, defpackage.sc2
-        public fc2 a() {
-            throw new IllegalStateException("unsupported");
+        if ((gd3Var2 instanceof gd3.b) && (gd3Var instanceof gd3.a)) {
+            return true;
         }
-
-        @Override // defpackage.ys0
-        public m41[] b() {
-            return ys0.a.a(this);
+        if ((gd3Var instanceof gd3.b) && (gd3Var2 instanceof gd3.a)) {
+            return false;
         }
-
-        @Override // defpackage.sc2
-        public void c(ei0 ei0Var, Object obj) {
-            v11.e(ei0Var, "encoder");
-            throw new IllegalStateException("unsupported");
-        }
-
-        @Override // defpackage.ys0
-        public m41[] d() {
-            return new m41[]{this.a};
-        }
-    }
-
-    public static final fc2 a(String str, m41 m41Var) {
-        v11.e(str, "name");
-        v11.e(m41Var, "primitiveSerializer");
-        return new r01(str, new a(m41Var));
+        return (gd3Var.a() == gd3Var2.a() && gd3Var.b() == gd3Var2.b() && gd3Var2.e(bd1Var) <= gd3Var.e(bd1Var)) ? false : true;
     }
 }

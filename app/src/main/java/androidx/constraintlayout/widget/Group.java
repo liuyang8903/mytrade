@@ -4,7 +4,7 @@ import android.content.Context;
 import android.util.AttributeSet;
 import androidx.constraintlayout.widget.ConstraintLayout;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Group extends ConstraintHelper {
     public Group(Context context, AttributeSet attributeSet) {
@@ -12,34 +12,39 @@ public class Group extends ConstraintHelper {
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper
-    protected void l(AttributeSet attributeSet) {
-        super.l(attributeSet);
-        this.q = false;
+    protected void i(ConstraintLayout constraintLayout) {
+        h(constraintLayout);
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper
-    public void o(ConstraintLayout constraintLayout) {
-        ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) getLayoutParams();
-        layoutParams.n0.F0(0);
-        layoutParams.n0.i0(0);
+    protected void n(AttributeSet attributeSet) {
+        super.n(attributeSet);
+        this.q = false;
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper, android.view.View
     public void onAttachedToWindow() {
         super.onAttachedToWindow();
-        f();
+        g();
+    }
+
+    @Override // androidx.constraintlayout.widget.ConstraintHelper
+    public void q(ConstraintLayout constraintLayout) {
+        ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) getLayoutParams();
+        layoutParams.u0.f1(0);
+        layoutParams.u0.G0(0);
     }
 
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        f();
+        g();
     }
 
     @Override // android.view.View
     public void setVisibility(int i) {
         super.setVisibility(i);
-        f();
+        g();
     }
 
     public Group(Context context, AttributeSet attributeSet, int i) {

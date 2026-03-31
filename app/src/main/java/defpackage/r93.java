@@ -1,56 +1,106 @@
 package defpackage;
 
-import android.app.PendingIntent;
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.auth.api.identity.AuthorizationResult;
-import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
-import java.util.ArrayList;
+import android.graphics.Bitmap;
+import android.widget.ImageView;
+import java.util.concurrent.ExecutorService;
+import net.metaquotes.channels.ChatUser;
+import net.metaquotes.channels.Publisher;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class r93 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        String str = null;
-        String str2 = null;
-        String str3 = null;
-        ArrayList arrayList = null;
-        GoogleSignInAccount googleSignInAccount = null;
-        PendingIntent pendingIntent = null;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            switch (y72.v(C)) {
-                case 1:
-                    str = y72.p(parcel, C);
-                    break;
-                case 2:
-                    str2 = y72.p(parcel, C);
-                    break;
-                case 3:
-                    str3 = y72.p(parcel, C);
-                    break;
-                case 4:
-                    arrayList = y72.r(parcel, C);
-                    break;
-                case 5:
-                    googleSignInAccount = (GoogleSignInAccount) y72.o(parcel, C, GoogleSignInAccount.CREATOR);
-                    break;
-                case 6:
-                    pendingIntent = (PendingIntent) y72.o(parcel, C, PendingIntent.CREATOR);
-                    break;
-                default:
-                    y72.K(parcel, C);
-                    break;
-            }
+public class r93 extends ac {
+    private e2 d;
+    private final ExecutorService e;
+    final e82 f = new e82() { // from class: o93
+        @Override // defpackage.e82
+        public final void a(int i, int i2, Object obj) {
+            r93.this.l(i, i2, obj);
         }
-        y72.u(parcel, L);
-        return new AuthorizationResult(str, str2, str3, arrayList, googleSignInAccount, pendingIntent);
+    };
+
+    public r93(ExecutorService executorService) {
+        this.e = executorService;
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new AuthorizationResult[i];
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void l(int i, int i2, Object obj) {
+        if (i != 2 || this.a == null) {
+            return;
+        }
+        p(true);
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void m(String str, String str2, Bitmap bitmap) {
+        if (d()) {
+            ImageView imageView = (ImageView) this.b.get();
+            imageView.setImageDrawable(new jb(imageView.getContext(), str, str2, bitmap));
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void n(boolean z) {
+        Object obj = this.a;
+        if (obj == null) {
+            return;
+        }
+        h("ual-", ((ChatUser) obj).id);
+        if (d()) {
+            o();
+            final Bitmap b0 = this.d.b0((ChatUser) this.a);
+            if (b0 == null && !z) {
+                this.d.E0((ChatUser) this.a);
+            }
+            final String b = lz.b((ChatUser) this.a);
+            final String e = lz.e((ChatUser) this.a);
+            qg1.a().c(new Runnable() { // from class: q93
+                @Override // java.lang.Runnable
+                public final void run() {
+                    r93.this.m(e, b, b0);
+                }
+            });
+        }
+    }
+
+    private void o() {
+        ChatUser l1 = this.d.l1(((ChatUser) this.a).id);
+        if (l1 != null) {
+            this.a = l1;
+        }
+    }
+
+    private void p(final boolean z) {
+        this.e.execute(new Runnable() { // from class: p93
+            @Override // java.lang.Runnable
+            public final void run() {
+                r93.this.n(z);
+            }
+        });
+    }
+
+    @Override // defpackage.ac
+    public void a() {
+        p(false);
+    }
+
+    @Override // defpackage.ac
+    public boolean d() {
+        return super.d() && this.a != null;
+    }
+
+    @Override // defpackage.ac
+    protected void f() {
+        Publisher.subscribe(1020, this.f);
+    }
+
+    @Override // defpackage.ac
+    protected void g() {
+        Publisher.unsubscribe(1020, this.f);
+    }
+
+    protected r93 q(e2 e2Var) {
+        this.d = e2Var;
+        return this;
     }
 }

@@ -3,16 +3,16 @@ package androidx.transition;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import defpackage.a12;
+import defpackage.ka2;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class e extends FrameLayout {
     private ViewGroup m;
     private boolean n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static float a(View view) {
             return view.getZ();
@@ -23,13 +23,13 @@ class e extends FrameLayout {
         super(viewGroup.getContext());
         setClipChildren(false);
         this.m = viewGroup;
-        viewGroup.setTag(a12.b, this);
+        viewGroup.setTag(ka2.b, this);
         this.m.getOverlay().add(this);
         this.n = true;
     }
 
     static e b(ViewGroup viewGroup) {
-        return (e) viewGroup.getTag(a12.b);
+        return (e) viewGroup.getTag(ka2.b);
     }
 
     private int c(ArrayList arrayList) {
@@ -121,7 +121,7 @@ class e extends FrameLayout {
     public void onViewRemoved(View view) {
         super.onViewRemoved(view);
         if ((getChildCount() == 1 && getChildAt(0) == view) || getChildCount() == 0) {
-            this.m.setTag(a12.b, null);
+            this.m.setTag(ka2.b, null);
             this.m.getOverlay().remove(this);
             this.n = false;
         }

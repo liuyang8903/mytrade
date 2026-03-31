@@ -1,9 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.ri3;
+import defpackage.vy3;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class y2 {
     private static final Object h = new Object();
@@ -15,7 +15,7 @@ public final class y2 {
     private volatile Object f = null;
     private volatile Object g = null;
 
-    /* synthetic */ y2(String str, Object obj, Object obj2, v2 v2Var, ri3 ri3Var) {
+    /* synthetic */ y2(String str, Object obj, Object obj2, v2 v2Var, vy3 vy3Var) {
         this.a = str;
         this.c = obj;
         this.d = obj2;

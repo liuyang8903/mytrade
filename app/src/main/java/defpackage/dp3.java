@@ -1,36 +1,39 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.Arrays;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class dp3 implements Serializable, zo3 {
-    final Object m;
+public abstract class dp3 implements IInterface {
+    private final IBinder e;
+    private final String f;
 
-    dp3(Object obj) {
-        this.m = obj;
+    protected dp3(IBinder iBinder, String str) {
+        this.e = iBinder;
+        this.f = str;
     }
 
-    @Override // defpackage.zo3
-    public final Object a() {
-        return this.m;
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.e;
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof dp3)) {
-            return false;
+    protected final Parcel e() {
+        Parcel obtain = Parcel.obtain();
+        obtain.writeInterfaceToken(this.f);
+        return obtain;
+    }
+
+    protected final void g(int i, Parcel parcel) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            this.e.transact(i, parcel, obtain, 0);
+            obtain.readException();
+        } finally {
+            parcel.recycle();
+            obtain.recycle();
         }
-        Object obj2 = this.m;
-        Object obj3 = ((dp3) obj).m;
-        return obj2 == obj3 || obj2.equals(obj3);
-    }
-
-    public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.m});
-    }
-
-    public final String toString() {
-        return "Suppliers.ofInstance(" + this.m + ")";
     }
 }

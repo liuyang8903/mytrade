@@ -1,34 +1,49 @@
 package defpackage;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Bundle;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class b61 {
-    public static final b61 m = new b61("SYNCHRONIZED", 0);
-    public static final b61 n = new b61("PUBLICATION", 1);
-    public static final b61 o = new b61("NONE", 2);
-    private static final /* synthetic */ b61[] p;
-    private static final /* synthetic */ yi0 q;
-
-    static {
-        b61[] a = a();
-        p = a;
-        q = zi0.a(a);
+public final class b61 extends ur1 {
+    public b61() {
+        super(false);
     }
 
-    private b61(String str, int i) {
+    @Override // defpackage.ur1
+    public String b() {
+        return "integer";
     }
 
-    private static final /* synthetic */ b61[] a() {
-        return new b61[]{m, n, o};
+    @Override // defpackage.ur1
+    public /* bridge */ /* synthetic */ void h(Bundle bundle, String str, Object obj) {
+        m(bundle, str, ((Number) obj).intValue());
     }
 
-    public static b61 valueOf(String str) {
-        return (b61) Enum.valueOf(b61.class, str);
+    @Override // defpackage.ur1
+    /* renamed from: k, reason: merged with bridge method [inline-methods] */
+    public Integer a(Bundle bundle, String str) {
+        k61.e(bundle, "bundle");
+        k61.e(str, "key");
+        return Integer.valueOf(bj2.j(bj2.a(bundle), str));
     }
 
-    public static b61[] values() {
-        return (b61[]) p.clone();
+    @Override // defpackage.ur1
+    public Integer l(String str) {
+        int parseInt;
+        k61.e(str, "value");
+        if (vu2.H(str, "0x", false, 2, null)) {
+            String substring = str.substring(2);
+            k61.d(substring, "substring(...)");
+            parseInt = Integer.parseInt(substring, pl.a(16));
+        } else {
+            parseInt = Integer.parseInt(str);
+        }
+        return Integer.valueOf(parseInt);
+    }
+
+    public void m(Bundle bundle, String str, int i) {
+        k61.e(bundle, "bundle");
+        k61.e(str, "key");
+        mj2.g(mj2.a(bundle), str, i);
     }
 }

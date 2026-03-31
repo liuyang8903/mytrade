@@ -1,16 +1,16 @@
 package androidx.transition;
 
 import android.util.SparseArray;
-import defpackage.c8;
-import defpackage.w91;
+import defpackage.ye1;
+import defpackage.z7;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class z {
-    final c8 a = new c8();
+    final z7 a = new z7();
     final SparseArray b = new SparseArray();
-    final w91 c = new w91();
-    final c8 d = new c8();
+    final ye1 c = new ye1();
+    final z7 d = new z7();
 
     z() {
     }

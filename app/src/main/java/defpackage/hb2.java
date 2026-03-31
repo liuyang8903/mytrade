@@ -1,39 +1,155 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceArray;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-final class hb2 extends ua2 {
-    private final AtomicReferenceArray q;
-
-    public hb2(long j, hb2 hb2Var, int i) {
-        super(j, hb2Var, i);
-        int i2;
-        i2 = gb2.f;
-        this.q = new AtomicReferenceArray(i2);
-    }
-
-    @Override // defpackage.ua2
-    public int n() {
-        int i;
-        i = gb2.f;
-        return i;
-    }
-
-    @Override // defpackage.ua2
-    public void o(int i, Throwable th, z70 z70Var) {
-        qk2 qk2Var;
-        qk2Var = gb2.e;
-        r().set(i, qk2Var);
-        p();
-    }
-
-    public final AtomicReferenceArray r() {
-        return this.q;
-    }
-
-    public String toString() {
-        return "SemaphoreSegment[id=" + this.o + ", hashCode=" + hashCode() + ']';
-    }
+public abstract class hb2 {
+    public static final int A = 2131951810;
+    public static final int A0 = 2131951877;
+    public static final int A1 = 2131952387;
+    public static final int B = 2131951811;
+    public static final int B0 = 2131951878;
+    public static final int B1 = 2131952460;
+    public static final int C = 2131951812;
+    public static final int C0 = 2131951879;
+    public static final int C1 = 2131952480;
+    public static final int D = 2131951813;
+    public static final int D0 = 2131951916;
+    public static final int D1 = 2131952496;
+    public static final int E = 2131951815;
+    public static final int E0 = 2131951917;
+    public static final int E1 = 2131952500;
+    public static final int F = 2131951816;
+    public static final int F0 = 2131951948;
+    public static final int F1 = 2131952501;
+    public static final int G = 2131951817;
+    public static final int G0 = 2131951949;
+    public static final int G1 = 2131952502;
+    public static final int H = 2131951818;
+    public static final int H0 = 2131951950;
+    public static final int H1 = 2131952522;
+    public static final int I = 2131951820;
+    public static final int I0 = 2131951951;
+    public static final int I1 = 2131952568;
+    public static final int J = 2131951821;
+    public static final int J0 = 2131951957;
+    public static final int J1 = 2131952572;
+    public static final int K = 2131951822;
+    public static final int K0 = 2131951958;
+    public static final int K1 = 2131952573;
+    public static final int L = 2131951829;
+    public static final int L0 = 2131951959;
+    public static final int L1 = 2131952574;
+    public static final int M = 2131951830;
+    public static final int M0 = 2131951975;
+    public static final int M1 = 2131952575;
+    public static final int N = 2131951831;
+    public static final int N0 = 2131951990;
+    public static final int N1 = 2131952583;
+    public static final int O = 2131951832;
+    public static final int O0 = 2131951991;
+    public static final int O1 = 2131952589;
+    public static final int P = 2131951833;
+    public static final int P0 = 2131951992;
+    public static final int P1 = 2131952615;
+    public static final int Q = 2131951834;
+    public static final int Q0 = 2131951999;
+    public static final int Q1 = 2131952621;
+    public static final int R = 2131951835;
+    public static final int R0 = 2131952004;
+    public static final int R1 = 2131952666;
+    public static final int S = 2131951837;
+    public static final int S0 = 2131952005;
+    public static final int S1 = 2131952692;
+    public static final int T = 2131951838;
+    public static final int T0 = 2131952013;
+    public static final int T1 = 2131952711;
+    public static final int U = 2131951839;
+    public static final int U0 = 2131952014;
+    public static final int V = 2131951840;
+    public static final int V0 = 2131952015;
+    public static final int W = 2131951842;
+    public static final int W0 = 2131952041;
+    public static final int X = 2131951843;
+    public static final int X0 = 2131952047;
+    public static final int Y = 2131951844;
+    public static final int Y0 = 2131952052;
+    public static final int Z = 2131951845;
+    public static final int Z0 = 2131952055;
+    public static final int a = 2131951686;
+    public static final int a0 = 2131951849;
+    public static final int a1 = 2131952089;
+    public static final int b = 2131951687;
+    public static final int b0 = 2131951850;
+    public static final int b1 = 2131952106;
+    public static final int c = 2131951688;
+    public static final int c0 = 2131951851;
+    public static final int c1 = 2131952110;
+    public static final int d = 2131951723;
+    public static final int d0 = 2131951852;
+    public static final int d1 = 2131952111;
+    public static final int e = 2131951729;
+    public static final int e0 = 2131951853;
+    public static final int e1 = 2131952116;
+    public static final int f = 2131951740;
+    public static final int f0 = 2131951854;
+    public static final int f1 = 2131952141;
+    public static final int g = 2131951788;
+    public static final int g0 = 2131951855;
+    public static final int g1 = 2131952149;
+    public static final int h = 2131951789;
+    public static final int h0 = 2131951856;
+    public static final int h1 = 2131952183;
+    public static final int i = 2131951790;
+    public static final int i0 = 2131951857;
+    public static final int i1 = 2131952188;
+    public static final int j = 2131951791;
+    public static final int j0 = 2131951858;
+    public static final int j1 = 2131952211;
+    public static final int k = 2131951792;
+    public static final int k0 = 2131951859;
+    public static final int k1 = 2131952212;
+    public static final int l = 2131951793;
+    public static final int l0 = 2131951860;
+    public static final int l1 = 2131952213;
+    public static final int m = 2131951794;
+    public static final int m0 = 2131951861;
+    public static final int m1 = 2131952214;
+    public static final int n = 2131951795;
+    public static final int n0 = 2131951862;
+    public static final int n1 = 2131952215;
+    public static final int o = 2131951796;
+    public static final int o0 = 2131951863;
+    public static final int o1 = 2131952216;
+    public static final int p = 2131951797;
+    public static final int p0 = 2131951864;
+    public static final int p1 = 2131952217;
+    public static final int q = 2131951799;
+    public static final int q0 = 2131951865;
+    public static final int q1 = 2131952218;
+    public static final int r = 2131951800;
+    public static final int r0 = 2131951866;
+    public static final int r1 = 2131952219;
+    public static final int s = 2131951801;
+    public static final int s0 = 2131951867;
+    public static final int s1 = 2131952220;
+    public static final int t = 2131951802;
+    public static final int t0 = 2131951868;
+    public static final int t1 = 2131952221;
+    public static final int u = 2131951803;
+    public static final int u0 = 2131951869;
+    public static final int u1 = 2131952225;
+    public static final int v = 2131951804;
+    public static final int v0 = 2131951870;
+    public static final int v1 = 2131952227;
+    public static final int w = 2131951805;
+    public static final int w0 = 2131951873;
+    public static final int w1 = 2131952228;
+    public static final int x = 2131951806;
+    public static final int x0 = 2131951874;
+    public static final int x1 = 2131952229;
+    public static final int y = 2131951807;
+    public static final int y0 = 2131951875;
+    public static final int y1 = 2131952297;
+    public static final int z = 2131951809;
+    public static final int z0 = 2131951876;
+    public static final int z1 = 2131952298;
 }

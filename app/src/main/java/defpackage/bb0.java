@@ -1,29 +1,15 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class bb0 {
-    public static void a(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
-    }
+public class bb0 extends d90 {
+    float a = -1.0f;
 
-    public static void b(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
-    }
-
-    public static void c(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
-    }
-
-    public static void d(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
-    }
-
-    public static void e(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
-    }
-
-    public static void f(cb0 cb0Var, p61 p61Var) {
-        v11.e(p61Var, "owner");
+    @Override // defpackage.d90
+    public void a(lp2 lp2Var, float f, float f2, float f3) {
+        float f4 = f3 * f2;
+        lp2Var.o(0.0f, f4, 180.0f, 180.0f - f);
+        double d = f4;
+        lp2Var.m((float) (Math.sin(Math.toRadians(f)) * d), (float) (Math.sin(Math.toRadians(90.0f - f)) * d));
     }
 }

@@ -8,62 +8,61 @@ import android.widget.FrameLayout;
 import com.google.android.material.badge.BadgeState;
 import com.google.android.material.internal.ParcelableSparseArray;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class b {
-    public static final boolean a = false;
+    public static void a(a aVar, View view) {
+        b(aVar, view, null);
+    }
 
-    public static void a(a aVar, View view, FrameLayout frameLayout) {
-        e(aVar, view, frameLayout);
-        if (aVar.j() != null) {
-            aVar.j().setForeground(aVar);
+    public static void b(a aVar, View view, FrameLayout frameLayout) {
+        f(aVar, view, frameLayout);
+        if (aVar.k() != null) {
+            aVar.k().setForeground(aVar);
         } else {
-            if (a) {
-                throw new IllegalArgumentException("Trying to reference null customBadgeParent");
-            }
             view.getOverlay().add(aVar);
         }
     }
 
-    public static SparseArray b(Context context, ParcelableSparseArray parcelableSparseArray) {
+    public static SparseArray c(Context context, ParcelableSparseArray parcelableSparseArray) {
         SparseArray sparseArray = new SparseArray(parcelableSparseArray.size());
         for (int i = 0; i < parcelableSparseArray.size(); i++) {
             int keyAt = parcelableSparseArray.keyAt(i);
             BadgeState.State state = (BadgeState.State) parcelableSparseArray.valueAt(i);
-            sparseArray.put(keyAt, state != null ? a.e(context, state) : null);
+            sparseArray.put(keyAt, state != null ? a.f(context, state) : null);
         }
         return sparseArray;
     }
 
-    public static ParcelableSparseArray c(SparseArray sparseArray) {
+    public static ParcelableSparseArray d(SparseArray sparseArray) {
         ParcelableSparseArray parcelableSparseArray = new ParcelableSparseArray();
         for (int i = 0; i < sparseArray.size(); i++) {
             int keyAt = sparseArray.keyAt(i);
             a aVar = (a) sparseArray.valueAt(i);
-            parcelableSparseArray.put(keyAt, aVar != null ? aVar.t() : null);
+            parcelableSparseArray.put(keyAt, aVar != null ? aVar.u() : null);
         }
         return parcelableSparseArray;
     }
 
-    public static void d(a aVar, View view) {
+    public static void e(a aVar, View view) {
         if (aVar == null) {
             return;
         }
-        if (a || aVar.j() != null) {
-            aVar.j().setForeground(null);
+        if (aVar.k() != null) {
+            aVar.k().setForeground(null);
         } else {
             view.getOverlay().remove(aVar);
         }
     }
 
-    public static void e(a aVar, View view, FrameLayout frameLayout) {
+    public static void f(a aVar, View view, FrameLayout frameLayout) {
         Rect rect = new Rect();
         view.getDrawingRect(rect);
         aVar.setBounds(rect);
         aVar.Q(view, frameLayout);
     }
 
-    public static void f(Rect rect, float f, float f2, float f3, float f4) {
+    public static void g(Rect rect, float f, float f2, float f3, float f4) {
         rect.set((int) (f - f3), (int) (f2 - f4), (int) (f + f3), (int) (f2 + f4));
     }
 }

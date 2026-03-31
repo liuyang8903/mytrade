@@ -1,131 +1,123 @@
 package defpackage;
 
-import android.content.Context;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.nio.IntBuffer;
-import java.util.List;
-import net.metaquotes.common.ui.MetaTraderSpinner;
-import net.metaquotes.metatrader4.R;
-import net.metaquotes.metatrader4.types.IndicatorInfo;
+import android.graphics.Rect;
+import defpackage.ks0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class cz0 extends xy0 {
-    public cz0(Context context) {
-        super(context);
-    }
+public final class cz0 implements ks0 {
+    public static final a d = new a(null);
+    private final pg a;
+    private final b b;
+    private final ks0.b c;
 
-    @Override // d01.c
-    public int a(int i) {
-        if (i == 0) {
-            return R.string.period;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
         }
-        if (i == 1) {
-            return R.string.shift;
-        }
-        if (i == 2) {
-            return R.string.indicator_deviation;
-        }
-        if (i == 3) {
-            return R.string.method;
-        }
-        if (i != 4) {
-            return 0;
-        }
-        return R.string.apply_to;
-    }
 
-    @Override // defpackage.xy0, d01.c
-    public String d(int i, IndicatorInfo indicatorInfo) {
-        if (i == 1) {
-            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-            if (list != null) {
-                return String.valueOf(list.get(0).shift);
+        public final void a(pg pgVar) {
+            k61.e(pgVar, "bounds");
+            if (pgVar.d() == 0 && pgVar.a() == 0) {
+                throw new IllegalArgumentException("Bounds must be non zero");
             }
-            return null;
-        }
-        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
-        wrap.order(ByteOrder.nativeOrder());
-        if (i == 2) {
-            wrap.position(8);
-            return yn2.f(wrap.asDoubleBuffer().get(), 3);
-        }
-        IntBuffer asIntBuffer = wrap.asIntBuffer();
-        if (i == 0) {
-            return String.valueOf(asIntBuffer.get());
-        }
-        asIntBuffer.position(1);
-        return s(asIntBuffer.get());
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public int f(int i, IndicatorInfo indicatorInfo) {
-        if (i != 3) {
-            return 0;
-        }
-        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
-        wrap.order(ByteOrder.nativeOrder());
-        IntBuffer asIntBuffer = wrap.asIntBuffer();
-        asIntBuffer.position(1);
-        return asIntBuffer.get();
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public MetaTraderSpinner.a g(int i) {
-        return m();
-    }
-
-    @Override // d01.c
-    public int getCount() {
-        return 5;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        if (i == 0) {
-            return 1;
-        }
-        if (i == 1) {
-            return 2;
-        }
-        if (i == 2) {
-            return 6;
-        }
-        if (i != 3) {
-            return i != 4 ? 0 : 4;
-        }
-        return 5;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public void i(int i, Object obj, IndicatorInfo indicatorInfo) {
-        if (i == 1) {
-            List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-            if (list != null) {
-                list.get(0).shift = ((Integer) obj).intValue();
-                return;
+            if (pgVar.b() != 0 && pgVar.c() != 0) {
+                throw new IllegalArgumentException("Bounding rectangle must start at the top or left window edge for folding features");
             }
-            return;
         }
-        ByteBuffer wrap = ByteBuffer.wrap(indicatorInfo.data);
-        wrap.order(ByteOrder.nativeOrder());
-        if (i == 2) {
-            wrap.position(8);
-            wrap.asDoubleBuffer().put(((Double) obj).doubleValue());
-            return;
-        }
-        IntBuffer asIntBuffer = wrap.asIntBuffer();
-        if (i == 0) {
-            asIntBuffer.put(((Integer) obj).intValue());
-        } else {
-            asIntBuffer.position(1);
-            asIntBuffer.put(((Integer) obj).intValue());
+
+        private a() {
         }
     }
 
-    @Override // defpackage.xy0, d01.c
-    public String j(Context context, int i) {
-        return i == 0 ? context.getString(R.string.upper_band) : context.getString(R.string.lower_band);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b {
+        public static final a b = new a(null);
+        private static final b c = new b("FOLD");
+        private static final b d = new b("HINGE");
+        private final String a;
+
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static final class a {
+            public /* synthetic */ a(qc0 qc0Var) {
+                this();
+            }
+
+            public final b a() {
+                return b.c;
+            }
+
+            public final b b() {
+                return b.d;
+            }
+
+            private a() {
+            }
+        }
+
+        private b(String str) {
+            this.a = str;
+        }
+
+        public String toString() {
+            return this.a;
+        }
+    }
+
+    public cz0(pg pgVar, b bVar, ks0.b bVar2) {
+        k61.e(pgVar, "featureBounds");
+        k61.e(bVar, "type");
+        k61.e(bVar2, "state");
+        this.a = pgVar;
+        this.b = bVar;
+        this.c = bVar2;
+        d.a(pgVar);
+    }
+
+    @Override // defpackage.ks0
+    public boolean a() {
+        b bVar = this.b;
+        b.a aVar = b.b;
+        if (k61.a(bVar, aVar.b())) {
+            return true;
+        }
+        return k61.a(this.b, aVar.a()) && k61.a(c(), ks0.b.d);
+    }
+
+    @Override // defpackage.ks0
+    public ks0.a b() {
+        return this.a.d() > this.a.a() ? ks0.a.d : ks0.a.c;
+    }
+
+    public ks0.b c() {
+        return this.c;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!k61.a(cz0.class, obj == null ? null : obj.getClass())) {
+            return false;
+        }
+        if (obj == null) {
+            throw new NullPointerException("null cannot be cast to non-null type androidx.window.layout.HardwareFoldingFeature");
+        }
+        cz0 cz0Var = (cz0) obj;
+        return k61.a(this.a, cz0Var.a) && k61.a(this.b, cz0Var.b) && k61.a(c(), cz0Var.c());
+    }
+
+    @Override // defpackage.mg0
+    public Rect getBounds() {
+        return this.a.f();
+    }
+
+    public int hashCode() {
+        return (((this.a.hashCode() * 31) + this.b.hashCode()) * 31) + c().hashCode();
+    }
+
+    public String toString() {
+        return ((Object) cz0.class.getSimpleName()) + " { " + this.a + ", type=" + this.b + ", state=" + c() + " }";
     }
 }

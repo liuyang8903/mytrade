@@ -12,18 +12,18 @@ import android.view.inputmethod.InputMethodManager;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import defpackage.l22;
+import defpackage.vb2;
 import net.metaquotes.common.ui.TextInput;
 import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TextInput extends FrameLayout {
     private EditText m;
     private TextView n;
     private int o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnTouchListener {
         a() {
         }
@@ -51,7 +51,7 @@ public class TextInput extends FrameLayout {
     }
 
     private void e(Context context, AttributeSet attributeSet) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, l22.a2, 0, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, vb2.m2, 0, 0);
         try {
             String string = obtainStyledAttributes.getString(0);
             String string2 = obtainStyledAttributes.getString(1);
@@ -139,7 +139,7 @@ public class TextInput extends FrameLayout {
         EditText editText;
         Editable text = this.m.getText();
         if ((text == null || charSequence == null || !text.toString().contentEquals(charSequence)) && (editText = this.m) != null) {
-            editText.post(new Runnable() { // from class: zn2
+            editText.post(new Runnable() { // from class: e03
                 @Override // java.lang.Runnable
                 public final void run() {
                     TextInput.this.f(charSequence);

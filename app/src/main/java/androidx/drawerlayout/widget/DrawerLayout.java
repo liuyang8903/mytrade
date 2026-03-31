@@ -21,24 +21,26 @@ import android.view.ViewGroup;
 import android.view.WindowInsets;
 import android.view.accessibility.AccessibilityEvent;
 import androidx.customview.view.AbsSavedState;
-import defpackage.a02;
-import defpackage.b0;
-import defpackage.c70;
-import defpackage.iu0;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.lf0;
-import defpackage.m02;
-import defpackage.m1;
-import defpackage.qr1;
-import defpackage.qx2;
-import defpackage.r22;
+import defpackage.ab3;
+import defpackage.bc2;
+import defpackage.bf3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.f1;
+import defpackage.hb3;
+import defpackage.i80;
+import defpackage.k92;
+import defpackage.my0;
+import defpackage.n51;
+import defpackage.qz1;
+import defpackage.rh0;
+import defpackage.w92;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class DrawerLayout extends ViewGroup implements qr1 {
+public class DrawerLayout extends ViewGroup implements qz1 {
     private static final int[] a0 = {R.attr.colorPrimaryDark};
     static final int[] b0 = {R.attr.layout_gravity};
     static final boolean c0;
@@ -66,15 +68,15 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     private final ArrayList T;
     private Rect U;
     private Matrix V;
-    private final m1 W;
+    private final f1 W;
     private final d m;
     private float n;
     private int o;
     private int p;
     private float q;
     private Paint r;
-    private final qx2 s;
-    private final qx2 t;
+    private final hb3 s;
+    private final hb3 t;
     private final g u;
     private final g v;
     private int w;
@@ -82,13 +84,13 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     private boolean y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements m1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements f1 {
         a() {
         }
 
-        @Override // defpackage.m1
-        public boolean a(View view, m1.a aVar) {
+        @Override // defpackage.f1
+        public boolean a(View view, f1.a aVar) {
             if (!DrawerLayout.this.E(view) || DrawerLayout.this.s(view) == 2) {
                 return false;
             }
@@ -97,7 +99,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnApplyWindowInsetsListener {
         b() {
         }
@@ -109,39 +111,39 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c extends e0 {
         private final Rect d = new Rect();
 
         c() {
         }
 
-        private void n(j1 j1Var, ViewGroup viewGroup) {
+        private void n(c1 c1Var, ViewGroup viewGroup) {
             int childCount = viewGroup.getChildCount();
             for (int i = 0; i < childCount; i++) {
                 View childAt = viewGroup.getChildAt(i);
                 if (DrawerLayout.B(childAt)) {
-                    j1Var.c(childAt);
+                    c1Var.c(childAt);
                 }
             }
         }
 
-        private void o(j1 j1Var, j1 j1Var2) {
+        private void o(c1 c1Var, c1 c1Var2) {
             Rect rect = this.d;
-            j1Var2.n(rect);
-            j1Var.k0(rect);
-            j1Var.T0(j1Var2.Z());
-            j1Var.E0(j1Var2.z());
-            j1Var.o0(j1Var2.q());
-            j1Var.s0(j1Var2.t());
-            j1Var.u0(j1Var2.O());
-            j1Var.x0(j1Var2.Q());
-            j1Var.h0(j1Var2.J());
-            j1Var.M0(j1Var2.W());
-            j1Var.a(j1Var2.k());
+            c1Var2.n(rect);
+            c1Var.q0(rect);
+            c1Var.Z0(c1Var2.f0());
+            c1Var.K0(c1Var2.D());
+            c1Var.u0(c1Var2.s());
+            c1Var.y0(c1Var2.v());
+            c1Var.A0(c1Var2.T());
+            c1Var.D0(c1Var2.W());
+            c1Var.n0(c1Var2.O());
+            c1Var.S0(c1Var2.c0());
+            c1Var.a(c1Var2.k());
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public boolean a(View view, AccessibilityEvent accessibilityEvent) {
             if (accessibilityEvent.getEventType() != 32) {
                 return super.a(view, accessibilityEvent);
@@ -159,36 +161,36 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             return true;
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public void f(View view, AccessibilityEvent accessibilityEvent) {
             super.f(view, accessibilityEvent);
             accessibilityEvent.setClassName("androidx.drawerlayout.widget.DrawerLayout");
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
             if (DrawerLayout.c0) {
-                super.g(view, j1Var);
+                super.g(view, c1Var);
             } else {
-                j1 b0 = j1.b0(j1Var);
-                super.g(view, b0);
-                j1Var.O0(view);
-                Object I = ix2.I(view);
-                if (I instanceof View) {
-                    j1Var.G0((View) I);
+                c1 h0 = c1.h0(c1Var);
+                super.g(view, h0);
+                c1Var.U0(view);
+                Object D = ab3.D(view);
+                if (D instanceof View) {
+                    c1Var.M0((View) D);
                 }
-                o(j1Var, b0);
-                b0.e0();
-                n(j1Var, (ViewGroup) view);
+                o(c1Var, h0);
+                h0.k0();
+                n(c1Var, (ViewGroup) view);
             }
-            j1Var.o0("androidx.drawerlayout.widget.DrawerLayout");
-            j1Var.w0(false);
-            j1Var.x0(false);
-            j1Var.f0(j1.a.e);
-            j1Var.f0(j1.a.f);
+            c1Var.u0("androidx.drawerlayout.widget.DrawerLayout");
+            c1Var.C0(false);
+            c1Var.D0(false);
+            c1Var.l0(c1.a.e);
+            c1Var.l0(c1.a.f);
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public boolean i(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
             if (DrawerLayout.c0 || DrawerLayout.B(view)) {
                 return super.i(viewGroup, view, accessibilityEvent);
@@ -197,22 +199,22 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class d extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class d extends e0 {
         d() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
             if (DrawerLayout.B(view)) {
                 return;
             }
-            j1Var.G0(null);
+            c1Var.M0(null);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface e {
         void a(View view);
 
@@ -223,13 +225,13 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         void d(View view, float f);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class g extends qx2.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class g extends hb3.c {
         private final int a;
-        private qx2 b;
+        private hb3 b;
         private final Runnable c = new a();
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Runnable {
             a() {
             }
@@ -251,7 +253,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int a(View view, int i, int i2) {
             if (DrawerLayout.this.d(view, 3)) {
                 return Math.max(-view.getWidth(), Math.min(i, 0));
@@ -260,12 +262,12 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             return Math.max(width - view.getWidth(), Math.min(i, width));
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int b(View view, int i, int i2) {
             return view.getTop();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int d(View view) {
             if (DrawerLayout.this.F(view)) {
                 return view.getWidth();
@@ -273,7 +275,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             return 0;
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void f(int i, int i2) {
             View o = (i & 1) == 1 ? DrawerLayout.this.o(3) : DrawerLayout.this.o(5);
             if (o == null || DrawerLayout.this.s(o) != 0) {
@@ -282,28 +284,28 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             this.b.c(o, i2);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean g(int i) {
             return false;
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void h(int i, int i2) {
             DrawerLayout.this.postDelayed(this.c, 160L);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void i(View view, int i) {
             ((LayoutParams) view.getLayoutParams()).c = false;
             n();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void j(int i) {
             DrawerLayout.this.X(i, this.b.w());
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void k(View view, int i, int i2, int i3, int i4) {
             float width = (DrawerLayout.this.d(view, 3) ? i + r3 : DrawerLayout.this.getWidth() - i) / view.getWidth();
             DrawerLayout.this.U(view, width);
@@ -311,7 +313,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             DrawerLayout.this.invalidate();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void l(View view, float f, float f2) {
             int i;
             float v = DrawerLayout.this.v(view);
@@ -329,7 +331,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             DrawerLayout.this.invalidate();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean m(View view, int i) {
             return DrawerLayout.this.F(view) && DrawerLayout.this.d(view, this.a) && DrawerLayout.this.s(view) == 0;
         }
@@ -363,8 +365,8 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             DrawerLayout.this.removeCallbacks(this.c);
         }
 
-        public void q(qx2 qx2Var) {
-            this.b = qx2Var;
+        public void q(hb3 hb3Var) {
+            this.b = hb3Var;
         }
     }
 
@@ -376,7 +378,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     public DrawerLayout(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, a02.a);
+        this(context, attributeSet, k92.a);
     }
 
     private boolean A() {
@@ -384,7 +386,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     static boolean B(View view) {
-        return (ix2.A(view) == 4 || ix2.A(view) == 2) ? false : true;
+        return (ab3.x(view) == 4 || ab3.x(view) == 2) ? false : true;
     }
 
     private boolean H(float f2, float f3, View view) {
@@ -396,24 +398,24 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     private void I(Drawable drawable, int i) {
-        if (drawable == null || !lf0.h(drawable)) {
+        if (drawable == null || !rh0.h(drawable)) {
             return;
         }
-        lf0.m(drawable, i);
+        rh0.m(drawable, i);
     }
 
     private Drawable P() {
-        int C = ix2.C(this);
-        if (C == 0) {
+        int z = ab3.z(this);
+        if (z == 0) {
             Drawable drawable = this.P;
             if (drawable != null) {
-                I(drawable, C);
+                I(drawable, z);
                 return this.P;
             }
         } else {
             Drawable drawable2 = this.Q;
             if (drawable2 != null) {
-                I(drawable2, C);
+                I(drawable2, z);
                 return this.Q;
             }
         }
@@ -421,17 +423,17 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     private Drawable Q() {
-        int C = ix2.C(this);
-        if (C == 0) {
+        int z = ab3.z(this);
+        if (z == 0) {
             Drawable drawable = this.Q;
             if (drawable != null) {
-                I(drawable, C);
+                I(drawable, z);
                 return this.Q;
             }
         } else {
             Drawable drawable2 = this.P;
             if (drawable2 != null) {
-                I(drawable2, C);
+                I(drawable2, z);
                 return this.P;
             }
         }
@@ -447,12 +449,12 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     private void V(View view) {
-        j1.a aVar = j1.a.y;
-        ix2.k0(view, aVar.b());
+        c1.a aVar = c1.a.y;
+        ab3.d0(view, aVar.b());
         if (!E(view) || s(view) == 2) {
             return;
         }
-        ix2.m0(view, aVar, null, this.W);
+        ab3.f0(view, aVar, null, this.W);
     }
 
     private void W(View view, boolean z) {
@@ -460,9 +462,9 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             if ((z || F(childAt)) && !(z && childAt == view)) {
-                ix2.A0(childAt, 4);
+                ab3.q0(childAt, 4);
             } else {
-                ix2.A0(childAt, 1);
+                ab3.q0(childAt, 1);
             }
         }
     }
@@ -537,7 +539,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     boolean F(View view) {
-        int b2 = iu0.b(((LayoutParams) view.getLayoutParams()).a, ix2.C(view));
+        int b2 = my0.b(((LayoutParams) view.getLayoutParams()).a, ab3.z(view));
         return ((b2 & 3) == 0 && (b2 & 5) == 0) ? false : true;
     }
 
@@ -618,7 +620,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
 
     public void T(int i, int i2) {
         View o;
-        int b2 = iu0.b(i2, ix2.C(this));
+        int b2 = my0.b(i2, ab3.z(this));
         if (i2 == 3) {
             this.z = i;
         } else if (i2 == 5) {
@@ -684,7 +686,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         }
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public void a() {
         K(8388611);
     }
@@ -721,14 +723,14 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
         super.addView(view, i, layoutParams);
         if (p() != null || F(view)) {
-            ix2.A0(view, 4);
+            ab3.q0(view, 4);
         } else {
-            ix2.A0(view, 1);
+            ab3.q0(view, 1);
         }
         if (c0) {
             return;
         }
-        ix2.q0(view, this.m);
+        ab3.j0(view, this.m);
     }
 
     public void b(e eVar) {
@@ -760,7 +762,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         return (layoutParams instanceof LayoutParams) && super.checkLayoutParams(layoutParams);
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public void close() {
         e(8388611);
     }
@@ -776,7 +778,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         boolean n = this.s.n(true);
         boolean n2 = this.t.n(true);
         if (n || n2) {
-            ix2.h0(this);
+            ab3.a0(this);
         }
     }
 
@@ -926,7 +928,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         j(false);
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public boolean isOpen() {
         return D(8388611);
     }
@@ -997,7 +999,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     View o(int i) {
-        int b2 = iu0.b(i, ix2.C(this)) & 7;
+        int b2 = my0.b(i, ab3.z(this)) & 7;
         int childCount = getChildCount();
         for (int i2 = 0; i2 < childCount; i2++) {
             View childAt = getChildAt(i2);
@@ -1047,9 +1049,9 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         /*
             r6 = this;
             int r0 = r7.getActionMasked()
-            qx2 r1 = r6.s
+            hb3 r1 = r6.s
             boolean r1 = r1.Q(r7)
-            qx2 r2 = r6.t
+            hb3 r2 = r6.t
             boolean r2 = r2.Q(r7)
             r1 = r1 | r2
             r2 = 1
@@ -1062,7 +1064,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             if (r0 == r4) goto L31
             goto L36
         L1e:
-            qx2 r7 = r6.s
+            hb3 r7 = r6.s
             boolean r7 = r7.e(r4)
             if (r7 == 0) goto L36
             androidx.drawerlayout.widget.DrawerLayout$g r7 = r6.u
@@ -1074,7 +1076,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             r6.j(r2)
             r6.D = r3
         L36:
-            r7 = 0
+            r7 = r3
             goto L60
         L38:
             float r0 = r7.getX()
@@ -1085,17 +1087,17 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             r5 = 0
             int r4 = (r4 > r5 ? 1 : (r4 == r5 ? 0 : -1))
             if (r4 <= 0) goto L5d
-            qx2 r4 = r6.s
+            hb3 r4 = r6.s
             int r0 = (int) r0
             int r7 = (int) r7
             android.view.View r7 = r4.u(r0, r7)
             if (r7 == 0) goto L5d
             boolean r7 = r6.C(r7)
             if (r7 == 0) goto L5d
-            r7 = 1
+            r7 = r2
             goto L5e
         L5d:
-            r7 = 0
+            r7 = r3
         L5e:
             r6.D = r3
         L60:
@@ -1135,21 +1137,79 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         return q != null;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:46:0x00d3, code lost:
-    
-        r1 = getRootWindowInsets();
-     */
     @Override // android.view.ViewGroup, android.view.View
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    protected void onLayout(boolean r17, int r18, int r19, int r20, int r21) {
-        /*
-            Method dump skipped, instructions count: 261
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.drawerlayout.widget.DrawerLayout.onLayout(boolean, int, int, int, int):void");
+    protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        WindowInsets rootWindowInsets;
+        float f2;
+        int i5;
+        boolean z2 = true;
+        this.x = true;
+        int i6 = i3 - i;
+        int childCount = getChildCount();
+        int i7 = 0;
+        while (i7 < childCount) {
+            View childAt = getChildAt(i7);
+            if (childAt.getVisibility() != 8) {
+                LayoutParams layoutParams = (LayoutParams) childAt.getLayoutParams();
+                if (C(childAt)) {
+                    int i8 = ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin;
+                    childAt.layout(i8, ((ViewGroup.MarginLayoutParams) layoutParams).topMargin, childAt.getMeasuredWidth() + i8, ((ViewGroup.MarginLayoutParams) layoutParams).topMargin + childAt.getMeasuredHeight());
+                } else {
+                    int measuredWidth = childAt.getMeasuredWidth();
+                    int measuredHeight = childAt.getMeasuredHeight();
+                    if (d(childAt, 3)) {
+                        float f3 = measuredWidth;
+                        i5 = (-measuredWidth) + ((int) (layoutParams.b * f3));
+                        f2 = (measuredWidth + i5) / f3;
+                    } else {
+                        float f4 = measuredWidth;
+                        f2 = (i6 - r11) / f4;
+                        i5 = i6 - ((int) (layoutParams.b * f4));
+                    }
+                    boolean z3 = f2 != layoutParams.b ? z2 : false;
+                    int i9 = layoutParams.a & 112;
+                    if (i9 == 16) {
+                        int i10 = i4 - i2;
+                        int i11 = (i10 - measuredHeight) / 2;
+                        int i12 = ((ViewGroup.MarginLayoutParams) layoutParams).topMargin;
+                        if (i11 < i12) {
+                            i11 = i12;
+                        } else {
+                            int i13 = i11 + measuredHeight;
+                            int i14 = ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin;
+                            if (i13 > i10 - i14) {
+                                i11 = (i10 - i14) - measuredHeight;
+                            }
+                        }
+                        childAt.layout(i5, i11, measuredWidth + i5, measuredHeight + i11);
+                    } else if (i9 != 80) {
+                        int i15 = ((ViewGroup.MarginLayoutParams) layoutParams).topMargin;
+                        childAt.layout(i5, i15, measuredWidth + i5, measuredHeight + i15);
+                    } else {
+                        int i16 = i4 - i2;
+                        childAt.layout(i5, (i16 - ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin) - childAt.getMeasuredHeight(), measuredWidth + i5, i16 - ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin);
+                    }
+                    if (z3) {
+                        U(childAt, f2);
+                    }
+                    int i17 = layoutParams.b > 0.0f ? 0 : 4;
+                    if (childAt.getVisibility() != i17) {
+                        childAt.setVisibility(i17);
+                    }
+                }
+            }
+            i7++;
+            z2 = true;
+        }
+        if (e0 && (rootWindowInsets = getRootWindowInsets()) != null) {
+            n51 i18 = bf3.z(rootWindowInsets).i();
+            hb3 hb3Var = this.s;
+            hb3Var.M(Math.max(hb3Var.x(), i18.a));
+            hb3 hb3Var2 = this.t;
+            hb3Var2.M(Math.max(hb3Var2.x(), i18.c));
+        }
+        this.x = false;
+        this.y = false;
     }
 
     @Override // android.view.View
@@ -1170,18 +1230,18 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             }
         }
         setMeasuredDimension(size, size2);
-        boolean z = this.N != null && ix2.z(this);
-        int C = ix2.C(this);
+        boolean z = this.N != null && ab3.w(this);
+        int z2 = ab3.z(this);
         int childCount = getChildCount();
-        boolean z2 = false;
         boolean z3 = false;
+        boolean z4 = false;
         for (int i3 = 0; i3 < childCount; i3++) {
             View childAt = getChildAt(i3);
             if (childAt.getVisibility() != 8) {
                 LayoutParams layoutParams = (LayoutParams) childAt.getLayoutParams();
                 if (z) {
-                    int b2 = iu0.b(layoutParams.a, C);
-                    if (ix2.z(childAt)) {
+                    int b2 = my0.b(layoutParams.a, z2);
+                    if (ab3.w(childAt)) {
                         WindowInsets windowInsets = (WindowInsets) this.N;
                         if (b2 == 3) {
                             windowInsets = windowInsets.replaceSystemWindowInsets(windowInsets.getSystemWindowInsetLeft(), windowInsets.getSystemWindowInsetTop(), 0, windowInsets.getSystemWindowInsetBottom());
@@ -1209,21 +1269,21 @@ public class DrawerLayout extends ViewGroup implements qr1 {
                         throw new IllegalStateException("Child " + childAt + " at index " + i3 + " does not have a valid layout_gravity - must be Gravity.LEFT, Gravity.RIGHT or Gravity.NO_GRAVITY");
                     }
                     if (d0) {
-                        float w = ix2.w(childAt);
+                        float u = ab3.u(childAt);
                         float f2 = this.n;
-                        if (w != f2) {
-                            ix2.y0(childAt, f2);
+                        if (u != f2) {
+                            ab3.p0(childAt, f2);
                         }
                     }
-                    int u = u(childAt) & 7;
-                    boolean z4 = u == 3;
-                    if ((z4 && z2) || (!z4 && z3)) {
-                        throw new IllegalStateException("Child drawer has absolute gravity " + x(u) + " but this DrawerLayout already has a drawer view along that edge");
+                    int u2 = u(childAt) & 7;
+                    boolean z5 = u2 == 3;
+                    if ((z5 && z3) || (!z5 && z4)) {
+                        throw new IllegalStateException("Child drawer has absolute gravity " + x(u2) + " but this DrawerLayout already has a drawer view along that edge");
                     }
-                    if (z4) {
-                        z2 = true;
-                    } else {
+                    if (z5) {
                         z3 = true;
+                    } else {
+                        z4 = true;
                     }
                     childAt.measure(ViewGroup.getChildMeasureSpec(i, this.o + ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin + ((ViewGroup.MarginLayoutParams) layoutParams).rightMargin, ((ViewGroup.MarginLayoutParams) layoutParams).width), ViewGroup.getChildMeasureSpec(i2, ((ViewGroup.MarginLayoutParams) layoutParams).topMargin + ((ViewGroup.MarginLayoutParams) layoutParams).bottomMargin, ((ViewGroup.MarginLayoutParams) layoutParams).height));
                 }
@@ -1288,7 +1348,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         return savedState;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:18:0x005b, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:18:0x0058, code lost:
     
         if (s(r7) != 2) goto L20;
      */
@@ -1300,38 +1360,38 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     public boolean onTouchEvent(android.view.MotionEvent r7) {
         /*
             r6 = this;
-            qx2 r0 = r6.s
+            hb3 r0 = r6.s
             r0.G(r7)
-            qx2 r0 = r6.t
+            hb3 r0 = r6.t
             r0.G(r7)
             int r0 = r7.getAction()
             r0 = r0 & 255(0xff, float:3.57E-43)
             r1 = 0
             r2 = 1
-            if (r0 == 0) goto L62
+            if (r0 == 0) goto L5f
             if (r0 == r2) goto L20
             r7 = 3
             if (r0 == r7) goto L1a
-            goto L70
+            goto L6d
         L1a:
             r6.j(r2)
             r6.D = r1
-            goto L70
+            goto L6d
         L20:
             float r0 = r7.getX()
             float r7 = r7.getY()
-            qx2 r3 = r6.s
+            hb3 r3 = r6.s
             int r4 = (int) r0
             int r5 = (int) r7
             android.view.View r3 = r3.u(r4, r5)
-            if (r3 == 0) goto L5d
+            if (r3 == 0) goto L5a
             boolean r3 = r6.C(r3)
-            if (r3 == 0) goto L5d
+            if (r3 == 0) goto L5a
             float r3 = r6.G
             float r0 = r0 - r3
             float r3 = r6.H
             float r7 = r7 - r3
-            qx2 r3 = r6.s
+            hb3 r3 = r6.s
             int r3 = r3.A()
             float r0 = r0 * r0
             float r7 = r7 * r7
@@ -1339,24 +1399,24 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             int r3 = r3 * r3
             float r7 = (float) r3
             int r7 = (r0 > r7 ? 1 : (r0 == r7 ? 0 : -1))
-            if (r7 >= 0) goto L5d
+            if (r7 >= 0) goto L5a
             android.view.View r7 = r6.p()
-            if (r7 == 0) goto L5d
+            if (r7 == 0) goto L5a
             int r7 = r6.s(r7)
             r0 = 2
-            if (r7 != r0) goto L5e
-        L5d:
-            r1 = 1
-        L5e:
+            if (r7 != r0) goto L5b
+        L5a:
+            r1 = r2
+        L5b:
             r6.j(r1)
-            goto L70
-        L62:
+            goto L6d
+        L5f:
             float r0 = r7.getX()
             float r7 = r7.getY()
             r6.G = r0
             r6.H = r7
             r6.D = r1
-        L70:
+        L6d:
             return r2
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.drawerlayout.widget.DrawerLayout.onTouchEvent(android.view.MotionEvent):boolean");
@@ -1385,13 +1445,13 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     public int r(int i) {
-        int C = ix2.C(this);
+        int z = ab3.z(this);
         if (i == 3) {
             int i2 = this.z;
             if (i2 != 3) {
                 return i2;
             }
-            int i3 = C == 0 ? this.B : this.C;
+            int i3 = z == 0 ? this.B : this.C;
             if (i3 != 3) {
                 return i3;
             }
@@ -1402,7 +1462,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             if (i4 != 3) {
                 return i4;
             }
-            int i5 = C == 0 ? this.C : this.B;
+            int i5 = z == 0 ? this.C : this.B;
             if (i5 != 3) {
                 return i5;
             }
@@ -1413,7 +1473,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
             if (i6 != 3) {
                 return i6;
             }
-            int i7 = C == 0 ? this.z : this.A;
+            int i7 = z == 0 ? this.z : this.A;
             if (i7 != 3) {
                 return i7;
             }
@@ -1426,7 +1486,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         if (i8 != 3) {
             return i8;
         }
-        int i9 = C == 0 ? this.A : this.z;
+        int i9 = z == 0 ? this.A : this.z;
         if (i9 != 3) {
             return i9;
         }
@@ -1461,7 +1521,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         for (int i = 0; i < getChildCount(); i++) {
             View childAt = getChildAt(i);
             if (F(childAt)) {
-                ix2.y0(childAt, this.n);
+                ab3.p0(childAt, this.n);
             }
         }
     }
@@ -1499,7 +1559,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     public CharSequence t(int i) {
-        int b2 = iu0.b(i, ix2.C(this));
+        int b2 = my0.b(i, ab3.z(this));
         if (b2 == 3) {
             return this.L;
         }
@@ -1510,7 +1570,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     int u(View view) {
-        return iu0.b(((LayoutParams) view.getLayoutParams()).a, ix2.C(this));
+        return my0.b(((LayoutParams) view.getLayoutParams()).a, ab3.z(this));
     }
 
     float v(View view) {
@@ -1540,21 +1600,21 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         this.u = gVar;
         g gVar2 = new g(5);
         this.v = gVar2;
-        qx2 o = qx2.o(this, 1.0f, gVar);
+        hb3 o = hb3.o(this, 1.0f, gVar);
         this.s = o;
         o.N(1);
         o.O(f3);
         gVar.q(o);
-        qx2 o2 = qx2.o(this, 1.0f, gVar2);
+        hb3 o2 = hb3.o(this, 1.0f, gVar2);
         this.t = o2;
         o2.N(2);
         o2.O(f3);
         gVar2.q(o2);
         setFocusableInTouchMode(true);
-        ix2.A0(this, 1);
-        ix2.q0(this, new c());
+        ab3.q0(this, 1);
+        ab3.j0(this, new c());
         setMotionEventSplittingEnabled(false);
-        if (ix2.z(this)) {
+        if (ab3.w(this)) {
             setOnApplyWindowInsetsListener(new b());
             setSystemUiVisibility(1280);
             TypedArray obtainStyledAttributes = context.obtainStyledAttributes(a0);
@@ -1564,13 +1624,13 @@ public class DrawerLayout extends ViewGroup implements qr1 {
                 obtainStyledAttributes.recycle();
             }
         }
-        TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, r22.b, i, 0);
+        TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, bc2.b, i, 0);
         try {
-            int i2 = r22.c;
+            int i2 = bc2.c;
             if (obtainStyledAttributes2.hasValue(i2)) {
                 this.n = obtainStyledAttributes2.getDimension(i2, 0.0f);
             } else {
-                this.n = getResources().getDimension(m02.a);
+                this.n = getResources().getDimension(w92.a);
             }
             obtainStyledAttributes2.recycle();
             this.T = new ArrayList();
@@ -1581,11 +1641,11 @@ public class DrawerLayout extends ViewGroup implements qr1 {
     }
 
     public void setStatusBarBackground(int i) {
-        this.I = i != 0 ? c70.e(getContext(), i) : null;
+        this.I = i != 0 ? i80.e(getContext(), i) : null;
         invalidate();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
         public int a;
         float b;
@@ -1627,7 +1687,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         return new LayoutParams(getContext(), attributeSet);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         int o;
@@ -1636,7 +1696,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         int r;
         int s;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -1686,7 +1746,7 @@ public class DrawerLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class f implements e {
         @Override // androidx.drawerlayout.widget.DrawerLayout.e
         public void c(int i) {

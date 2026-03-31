@@ -151,7 +151,7 @@
                             android:id="@+id/regulation_title"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:text="@string/regulator_info"
+                            android:text="@string/regulation_status"
                             android:singleLine="true"/>
                         <View
                             android:background="@color/color_list_divider"

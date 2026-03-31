@@ -4,7 +4,7 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.fido.u2f.api.common.ProtocolVersion;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public enum ProtocolVersion implements Parcelable {
@@ -16,7 +16,7 @@ public enum ProtocolVersion implements Parcelable {
         @Override // android.os.Parcelable.Creator
         public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
             try {
-                return ProtocolVersion.a(parcel.readString());
+                return ProtocolVersion.d(parcel.readString());
             } catch (ProtocolVersion.a e) {
                 throw new RuntimeException(e);
             }
@@ -29,7 +29,7 @@ public enum ProtocolVersion implements Parcelable {
     };
     private final String m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(String str) {
             super(String.format("Protocol version %s not supported", str));
@@ -40,7 +40,7 @@ public enum ProtocolVersion implements Parcelable {
         this.m = str;
     }
 
-    public static ProtocolVersion a(String str) {
+    public static ProtocolVersion d(String str) {
         if (str == null) {
             return UNKNOWN;
         }

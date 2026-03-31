@@ -17,17 +17,17 @@ import android.widget.Button;
 import android.widget.SpinnerAdapter;
 import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.e62;
-import defpackage.f53;
-import defpackage.ga0;
-import defpackage.ir2;
-import defpackage.kr2;
-import defpackage.of1;
-import defpackage.ro0;
-import defpackage.sy1;
-import defpackage.u10;
-import defpackage.yk0;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.d82;
+import defpackage.ec0;
+import defpackage.hl3;
+import defpackage.jg2;
+import defpackage.ml1;
+import defpackage.mn0;
+import defpackage.ms0;
+import defpackage.u20;
+import defpackage.u33;
+import defpackage.w33;
 import java.util.Timer;
 import java.util.TimerTask;
 import net.metaquotes.common.ui.MetaTraderSpinner;
@@ -44,19 +44,19 @@ import net.metaquotes.metatrader4.ui.trade.widgets.AmountEdit;
 import net.metaquotes.metatrader4.ui.trade.widgets.AmountSpinner;
 import net.metaquotes.metatrader4.ui.trade.widgets.PriceSpinner;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d implements AdapterView.OnItemSelectedListener, sy1, AmountEdit.d, PriceSpinner.c, View.OnClickListener, ga0.a {
-    private kr2 S0;
+public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d implements AdapterView.OnItemSelectedListener, d82, AmountEdit.d, PriceSpinner.c, View.OnClickListener, ec0.a {
+    private w33 S0;
     private i T0;
-    private yk0 U0;
+    private mn0 U0;
     private double k1;
     private double l1;
     private d m1;
-    e62 o1;
+    jg2 o1;
     private final Timer R0 = new Timer();
     private int V0 = 0;
-    private ga0 W0 = null;
+    private ec0 W0 = null;
     private long X0 = 0;
     private MetaTraderSpinner Y0 = null;
     private AmountSpinner Z0 = null;
@@ -72,64 +72,64 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
     private View j1 = null;
     private boolean n1 = false;
     private final Runnable p1 = new a();
-    private final sy1 q1 = new b();
+    private final d82 q1 = new b();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            OrderFragment.this.x3(0.0d, 0.0d, false);
+            OrderFragment.this.y3(0.0d, 0.0d, false);
             if (OrderFragment.this.s0() != null) {
                 OrderFragment.this.i1.setEnabled(true);
                 OrderFragment.this.Z0.setEnabled(true);
                 OrderFragment.this.Y0.setEnabled(true);
-                OrderFragment.this.j3(135);
+                OrderFragment.this.k3(135);
             }
             OrderFragment.this.n1 = false;
             FragmentActivity H = OrderFragment.this.H();
             if (H != null) {
                 H.invalidateOptionsMenu();
             }
-            OrderFragment.this.C3(true);
+            OrderFragment.this.D3(true);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements d82 {
         b() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (i == 0) {
                 if (obj instanceof TradeTransaction) {
-                    OrderFragment.this.l3((TradeTransaction) obj);
+                    OrderFragment.this.m3((TradeTransaction) obj);
                 }
             } else if (i == 142) {
-                OrderFragment.this.i3();
+                OrderFragment.this.j3();
             } else if (i != 143) {
-                OrderFragment.this.j3(i);
+                OrderFragment.this.k3(i);
             } else {
-                OrderFragment.this.m3();
+                OrderFragment.this.n3();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements f53.a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements hl3.a {
         c() {
         }
 
-        @Override // f53.a
+        @Override // hl3.a
         public void a(int i) {
-            OrderFragment.this.y3(i);
+            OrderFragment.this.z3(i);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class d extends TimerTask {
         @Override // java.util.TimerTask, java.lang.Runnable
         public void run() {
@@ -144,31 +144,47 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         }
     }
 
-    private boolean A3(SelectedRecord selectedRecord) {
+    /* JADX WARN: Code restructure failed: missing block: B:16:0x0032, code lost:
+    
+        if (r1 != 4) goto L26;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    private void A3(net.metaquotes.metatrader4.types.TradeSymbol r5) {
+        /*
+            Method dump skipped, instructions count: 259
+            To view this dump change 'Code comments level' option to 'DEBUG'
+        */
+        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.ui.trade.OrderFragment.A3(net.metaquotes.metatrader4.types.TradeSymbol):void");
+    }
+
+    private boolean B3(SelectedRecord selectedRecord) {
         if (selectedRecord == null) {
             return false;
         }
         for (int i = 0; i < this.S0.getCount(); i++) {
             TradeSymbol tradeSymbol = (TradeSymbol) this.S0.getItem(i);
             if (tradeSymbol != null && tradeSymbol.b.equals(selectedRecord.b)) {
-                y3(i);
+                z3(i);
                 return true;
             }
         }
         return false;
     }
 
-    private void B3() {
+    private void C3() {
         FragmentActivity H = H();
         if (H == null) {
             return;
         }
         Resources resources = H.getResources();
-        Typeface a2 = ro0.a(3, H);
-        Typeface a3 = ro0.a(2, H);
+        Typeface a2 = ms0.a(3, H);
+        Typeface a3 = ms0.a(2, H);
         TradeTransaction tradeTransaction = this.J0;
         boolean z = tradeTransaction.r == 66 || tradeTransaction.s == 70;
-        int c2 = (int) of1.c(12.0f, resources);
+        int c2 = (int) ml1.c(12.0f, resources);
         SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(o0(R.string.sell));
         if (z) {
             spannableStringBuilder.append('\n');
@@ -200,27 +216,27 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void C3(boolean z) {
+    public void D3(boolean z) {
         int i = this.J0.r;
         if (i == 65 || i == 69) {
-            E3(R.id.request_bar, z);
-            E3(R.id.nav_bar, !z);
+            F3(R.id.request_bar, z);
+            F3(R.id.nav_bar, !z);
         }
     }
 
-    private void D3() {
+    private void E3() {
         FragmentActivity H = H();
         if (this.S0 == null || H == null) {
             return;
         }
         View findViewById = H.findViewById(R.id.order_symbol);
-        f53 f53Var = new f53(H);
-        f53Var.a(this.S0);
-        f53Var.b(new c());
-        E2(f53Var, findViewById);
+        hl3 hl3Var = new hl3(H);
+        hl3Var.a(this.S0);
+        hl3Var.b(new c());
+        F2(hl3Var, findViewById);
     }
 
-    private void E3(int i, boolean z) {
+    private void F3(int i, boolean z) {
         View findViewById;
         View s0 = s0();
         if (s0 == null || (findViewById = s0.findViewById(i)) == null) {
@@ -229,7 +245,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         findViewById.setVisibility(z ? 0 : 8);
     }
 
-    private void F3() {
+    private void G3() {
         TradeRecord tradeGet;
         String string;
         int color;
@@ -254,7 +270,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
                 this.g1.setText(R.string.close);
                 return;
             }
-            String h = yn2.h(value);
+            String h = c03.h(value);
             spannableStringBuilder.append((CharSequence) string.substring(0, indexOf));
             spannableStringBuilder.append((CharSequence) h);
             spannableStringBuilder.append((CharSequence) string.substring(indexOf + 3));
@@ -265,7 +281,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         }
     }
 
-    private void G3() {
+    private void H3() {
         if (this.J0 == null || this.K0 == null) {
             return;
         }
@@ -274,55 +290,55 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         StringBuilder sb = new StringBuilder();
         int i = this.V0;
         if (i == 0) {
-            A2(this.K0.b);
+            B2(this.K0.b);
         } else if (i == 4) {
             if (resources != null) {
                 sb.append(resources.getString(R.string.order_modify));
             }
             sb.append(" #");
             sb.append(this.J0.m);
-            A2(sb.toString());
+            B2(sb.toString());
         } else if (i == 1) {
             if (resources != null) {
                 sb.append(resources.getString(R.string.order_close));
             }
             sb.append(" #");
             sb.append(this.J0.m);
-            A2(sb.toString());
+            B2(sb.toString());
         }
         int i2 = this.V0;
         if (i2 != 1 && i2 != 4) {
-            y2(this.K0.c);
+            z2(this.K0.c);
             return;
         }
         sb.setLength(0);
         sb.append(TradeRecord.c(this.J0.s));
         sb.append(" ");
-        yn2.u(sb, this.J0.q, true);
+        c03.u(sb, this.J0.q, true);
         sb.append(' ');
         sb.append(this.J0.o);
         sb.append(" at ");
         TradeTransaction tradeTransaction = this.J0;
-        yn2.o(sb, tradeTransaction.v, tradeTransaction.p, 0);
-        y2(sb.toString());
+        c03.o(sb, tradeTransaction.v, tradeTransaction.p, 0);
+        z2(sb.toString());
     }
 
-    private void b3() {
+    private void c3() {
         this.a1.b();
         this.b1.b();
         this.c1.b();
     }
 
-    private void c3() {
-        ga0 ga0Var = this.W0;
-        if (ga0Var != null) {
+    private void d3() {
+        ec0 ec0Var = this.W0;
+        if (ec0Var != null) {
             TradeTransaction tradeTransaction = this.J0;
-            ga0Var.d(tradeTransaction == null ? 0L : tradeTransaction.x);
+            ec0Var.d(tradeTransaction == null ? 0L : tradeTransaction.x);
             this.W0.e();
         }
     }
 
-    private TradeTransaction d3(TradeTransaction tradeTransaction) {
+    private TradeTransaction e3(TradeTransaction tradeTransaction) {
         if (tradeTransaction == null) {
             return null;
         }
@@ -344,28 +360,28 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         return tradeTransaction2;
     }
 
-    private boolean e3(SelectedRecord selectedRecord) {
+    private boolean f3(SelectedRecord selectedRecord) {
         return selectedRecord != null && selectedRecord.b() > 0.0d && selectedRecord.a() > 0.0d && selectedRecord.b() <= selectedRecord.a();
     }
 
-    private boolean f3(TradeTransaction tradeTransaction) {
+    private boolean g3(TradeTransaction tradeTransaction) {
         if (tradeTransaction == null) {
             return false;
         }
         return tradeTransaction.r != 71 || tradeTransaction.v > 0.0d;
     }
 
-    private boolean g3(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
-        return tradeTransaction != null && tradeTransaction.v > 0.0d && h3(tradeTransaction, selectedRecord);
+    private boolean h3(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
+        return tradeTransaction != null && tradeTransaction.v > 0.0d && i3(tradeTransaction, selectedRecord);
     }
 
-    private boolean h3(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
+    private boolean i3(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        return r0 != null && f3(tradeTransaction) && e3(selectedRecord) && r0.tradeCheckTransaction(tradeTransaction);
+        return r0 != null && g3(tradeTransaction) && f3(selectedRecord) && r0.tradeCheckTransaction(tradeTransaction);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void i3() {
+    public void j3() {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -374,11 +390,11 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (textView != null) {
             textView.setText(R.string.request_in_way);
         }
-        E3(R.id.request_status_row, true);
+        F3(R.id.request_status_row, true);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void j3(int i) {
+    public void k3(int i) {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -392,8 +408,8 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             textView.setText(TradeTransaction.c(i));
             textView.setGravity(17);
             textView.setVisibility(0);
-            E3(R.id.request_row, false);
-            E3(R.id.request_status_row, z);
+            F3(R.id.request_row, false);
+            F3(R.id.request_status_row, z);
         }
         View findViewById = s0.findViewById(R.id.spinner_progress);
         if (findViewById != null) {
@@ -402,7 +418,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         this.n1 = false;
         this.i1.setEnabled(true);
         if (z) {
-            E3(R.id.nav_bar, false);
+            F3(R.id.nav_bar, false);
         }
         FragmentActivity H = H();
         if (H != null) {
@@ -410,7 +426,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         }
     }
 
-    private void k3() {
+    private void l3() {
         TextView textView;
         View s0 = s0();
         if (s0 == null || (textView = (TextView) s0.findViewById(R.id.request_state)) == null) {
@@ -420,28 +436,28 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void l3(TradeTransaction tradeTransaction) {
+    public void m3(TradeTransaction tradeTransaction) {
         View s0 = s0();
         if (s0 == null) {
             return;
         }
-        x3(tradeTransaction.y, tradeTransaction.z, true);
+        y3(tradeTransaction.y, tradeTransaction.z, true);
         View findViewById = s0.findViewById(R.id.spinner_progress);
         if (findViewById != null) {
             findViewById.setVisibility(8);
         }
-        E3(R.id.request_status_row, false);
+        F3(R.id.request_status_row, false);
         this.Z0.setEnabled(true);
         this.Y0.setEnabled(true);
-        C3(false);
-        C3(false);
+        D3(false);
+        D3(false);
         d dVar = new d();
         this.m1 = dVar;
         this.R0.schedule(dVar, 5000L);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void m3() {
+    public void n3() {
         TextView textView;
         View s0 = s0();
         if (s0 == null || (textView = (TextView) s0.findViewById(R.id.request_state)) == null) {
@@ -450,7 +466,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         textView.setText(R.string.request_in_process);
     }
 
-    private void n3() {
+    private void o3() {
         View s0 = s0();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || s0 == null) {
@@ -463,8 +479,8 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         tradeTransaction.r = 0;
         if (r0.tradeTransaction(tradeTransaction)) {
             this.n1 = true;
-            E3(R.id.request_status_row, true);
-            E3(R.id.request_row, false);
+            F3(R.id.request_status_row, true);
+            F3(R.id.request_row, false);
             this.Z0.setEnabled(false);
             this.Y0.setEnabled(false);
             this.i1.setEnabled(false);
@@ -480,28 +496,13 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             if (findViewById3 != null) {
                 findViewById3.setVisibility(8);
             }
-            k3();
+            l3();
             FragmentActivity H = H();
             if (H != null) {
                 H.invalidateOptionsMenu();
             }
         }
         this.J0.r = i;
-    }
-
-    private void o3() {
-        TradeTransaction tradeTransaction = this.J0;
-        if (tradeTransaction == null) {
-            return;
-        }
-        int i = tradeTransaction.r;
-        if (i == 64) {
-            s3(true);
-        } else if (i == 66) {
-            t3(true);
-        } else if (i == 65) {
-            u3(true);
-        }
     }
 
     private void p3() {
@@ -511,14 +512,11 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         }
         int i = tradeTransaction.r;
         if (i == 64) {
-            tradeTransaction.r = 68;
-            s3(false);
+            t3(true);
         } else if (i == 66) {
-            tradeTransaction.r = 70;
-            t3(false);
+            u3(true);
         } else if (i == 65) {
-            tradeTransaction.r = 69;
-            u3(tradeTransaction.s == 0);
+            v3(true);
         }
     }
 
@@ -527,8 +525,17 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (tradeTransaction == null) {
             return;
         }
-        tradeTransaction.r = 71;
-        J2();
+        int i = tradeTransaction.r;
+        if (i == 64) {
+            tradeTransaction.r = 68;
+            t3(false);
+        } else if (i == 66) {
+            tradeTransaction.r = 70;
+            u3(false);
+        } else if (i == 65) {
+            tradeTransaction.r = 69;
+            v3(tradeTransaction.s == 0);
+        }
     }
 
     private void r3() {
@@ -536,11 +543,20 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (tradeTransaction == null) {
             return;
         }
-        tradeTransaction.r = 67;
-        J2();
+        tradeTransaction.r = 71;
+        K2();
     }
 
-    private void s3(boolean z) {
+    private void s3() {
+        TradeTransaction tradeTransaction = this.J0;
+        if (tradeTransaction == null) {
+            return;
+        }
+        tradeTransaction.r = 67;
+        K2();
+    }
+
+    private void t3(boolean z) {
         SelectedRecord selectedRecord;
         TradeTransaction tradeTransaction = this.J0;
         if (tradeTransaction == null || (selectedRecord = this.K0) == null) {
@@ -557,10 +573,10 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             tradeTransaction.s = 1;
             tradeTransaction.v = selectedRecord.b();
         }
-        J2();
+        K2();
     }
 
-    private void t3(boolean z) {
+    private void u3(boolean z) {
         TradeTransaction tradeTransaction = this.J0;
         if (tradeTransaction == null) {
             return;
@@ -574,10 +590,10 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         } else {
             tradeTransaction.s = 1;
         }
-        J2();
+        K2();
     }
 
-    private void u3(boolean z) {
+    private void v3(boolean z) {
         d dVar = this.m1;
         if (dVar != null) {
             dVar.cancel();
@@ -601,25 +617,25 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
                 tradeTransaction2.v = this.k1;
             }
         }
-        J2();
+        K2();
     }
 
-    private void v3() {
+    private void w3() {
         TradeTransaction tradeTransaction = this.J0;
         if (tradeTransaction == null) {
             return;
         }
         int i = tradeTransaction.r;
         if (i == 64) {
-            s3(false);
-        } else if (i == 66) {
             t3(false);
-        } else if (i == 65) {
+        } else if (i == 66) {
             u3(false);
+        } else if (i == 65) {
+            v3(false);
         }
     }
 
-    private void w3(int i) {
+    private void x3(int i) {
         i.a aVar;
         int i2;
         if (i < 0 || i >= this.T0.getCount() || (aVar = (i.a) this.T0.getItem(i)) == null) {
@@ -648,30 +664,30 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         boolean z5 = i6 == 71;
         int i7 = tradeTransaction.s;
         boolean z6 = i7 == 2 || i7 == 3 || i7 == 4 || i7 == 5;
-        E3(R.id.price_row, (z && !z3) || (z6 && z5));
-        E3(R.id.expiration_row, (z && !z3) || (z6 && z5));
-        E3(R.id.place_bar, z && !z3);
-        E3(R.id.deviation_row, z2);
-        E3(R.id.nav_bar, (z || z5) ? false : true);
-        E3(R.id.market_hint, z3);
-        E3(R.id.request_bar, z4);
-        E3(R.id.request_row, z4);
-        E3(R.id.quotes, !z4);
-        E3(R.id.modify_bar, z5);
-        E3(R.id.modify_row, z5);
+        F3(R.id.price_row, (z && !z3) || (z6 && z5));
+        F3(R.id.expiration_row, (z && !z3) || (z6 && z5));
+        F3(R.id.place_bar, z && !z3);
+        F3(R.id.deviation_row, z2);
+        F3(R.id.nav_bar, (z || z5) ? false : true);
+        F3(R.id.market_hint, z3);
+        F3(R.id.request_bar, z4);
+        F3(R.id.request_row, z4);
+        F3(R.id.quotes, !z4);
+        F3(R.id.modify_bar, z5);
+        F3(R.id.modify_row, z5);
         if (z4) {
-            E3(R.id.request_row, true);
-            C3(true);
+            F3(R.id.request_row, true);
+            D3(true);
             Runnable runnable = this.p1;
             if (runnable != null && this.k1 != 0.0d && this.l1 != 0.0d) {
                 runnable.run();
             }
             this.i1.setEnabled(true);
         } else {
-            M2(this.K0);
+            N2(this.K0);
             this.n1 = false;
         }
-        E3(R.id.request_status_row, false);
+        F3(R.id.request_status_row, false);
         if (z5) {
             View s0 = s0();
             TextView textView = s0 == null ? null : (TextView) s0.findViewById(R.id.modify_hint);
@@ -679,22 +695,22 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
                 net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
                 TradeSymbol selectedGetTradable = r0 != null ? r0.selectedGetTradable(this.K0.a) : null;
                 if (selectedGetTradable == null || (i2 = selectedGetTradable.j) == 0) {
-                    E3(R.id.modify_row, false);
+                    F3(R.id.modify_row, false);
                 } else {
                     textView.setText(p0(R.string.sltp_mode_hint, Integer.valueOf(i2)));
                 }
             }
         }
-        N2(this.J0, this.K0);
+        O2(this.J0, this.K0);
         FragmentActivity H = H();
         if (H != null) {
             H.invalidateOptionsMenu();
         }
-        B3();
+        C3();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void x3(double d2, double d3, boolean z) {
+    public void y3(double d2, double d3, boolean z) {
         int i = this.J0.r;
         if ((i == 65 || i == 69) && s0() != null) {
             this.k1 = d2;
@@ -702,41 +718,25 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             if (z) {
                 MQString mQString = new MQString();
                 SelectedRecord selectedRecord = this.K0;
-                M2(new SelectedRecord(0, mQString, mQString, selectedRecord.d, selectedRecord.f, this.k1, this.l1, 0.0d, 0.0d, 0, (byte) 1, 0L, 0.0d));
+                N2(new SelectedRecord(0, mQString, mQString, selectedRecord.d, selectedRecord.f, this.k1, this.l1, 0.0d, 0.0d, 0, (byte) 1, 0L, 0.0d));
             } else {
-                M2(this.K0);
+                N2(this.K0);
             }
-            E3(R.id.quotes, z);
+            F3(R.id.quotes, z);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void y3(int i) {
-        kr2 kr2Var = this.S0;
-        if (kr2Var == null || i < 0 || i >= kr2Var.getCount()) {
+    public void z3(int i) {
+        w33 w33Var = this.S0;
+        if (w33Var == null || i < 0 || i >= w33Var.getCount()) {
             return;
         }
-        z3((TradeSymbol) this.S0.getItem(i));
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:16:0x0032, code lost:
-    
-        if (r1 != 4) goto L26;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    private void z3(net.metaquotes.metatrader4.types.TradeSymbol r5) {
-        /*
-            Method dump skipped, instructions count: 259
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.ui.trade.OrderFragment.z3(net.metaquotes.metatrader4.types.TradeSymbol):void");
+        A3((TradeSymbol) this.S0.getItem(i));
     }
 
     @Override // net.metaquotes.metatrader4.ui.trade.a
-    protected void N2(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
+    protected void O2(TradeTransaction tradeTransaction, SelectedRecord selectedRecord) {
         if (net.metaquotes.metatrader4.terminal.a.r0() == null || tradeTransaction == null || selectedRecord == null) {
             this.h1.setEnabled(false);
             this.f1.setEnabled(false);
@@ -745,49 +745,49 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             this.j1.setEnabled(false);
             return;
         }
-        TradeTransaction d3 = d3(tradeTransaction);
-        if (d3.r == 67) {
-            this.h1.setEnabled(h3(d3, selectedRecord));
+        TradeTransaction e3 = e3(tradeTransaction);
+        if (e3.r == 67) {
+            this.h1.setEnabled(i3(e3, selectedRecord));
         }
-        if (d3.r == 64) {
-            d3.s = 1;
-            d3.v = selectedRecord.b();
-            this.f1.setEnabled(h3(d3, selectedRecord));
-            d3.s = 0;
-            d3.v = selectedRecord.a();
-            this.e1.setEnabled(h3(d3, selectedRecord));
+        if (e3.r == 64) {
+            e3.s = 1;
+            e3.v = selectedRecord.b();
+            this.f1.setEnabled(i3(e3, selectedRecord));
+            e3.s = 0;
+            e3.v = selectedRecord.a();
+            this.e1.setEnabled(i3(e3, selectedRecord));
         }
-        if (d3.r == 66) {
-            d3.v = 0.0d;
-            d3.s = 1;
-            this.f1.setEnabled(h3(d3, selectedRecord));
-            d3.s = 0;
-            this.e1.setEnabled(h3(d3, selectedRecord));
+        if (e3.r == 66) {
+            e3.v = 0.0d;
+            e3.s = 1;
+            this.f1.setEnabled(i3(e3, selectedRecord));
+            e3.s = 0;
+            this.e1.setEnabled(i3(e3, selectedRecord));
         }
-        int i = d3.r;
+        int i = e3.r;
         if (i == 65 || i == 69) {
-            this.h1.setEnabled(h3(d3, selectedRecord));
+            this.h1.setEnabled(i3(e3, selectedRecord));
         }
-        if (d3.r == 71) {
-            this.j1.setEnabled(g3(d3, selectedRecord));
+        if (e3.r == 71) {
+            this.j1.setEnabled(h3(e3, selectedRecord));
         }
-        int i2 = d3.r;
+        int i2 = e3.r;
         if (i2 == 64 || i2 == 66) {
-            F3();
+            G3();
         }
     }
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        kr2 kr2Var = new kr2(R1());
-        this.S0 = kr2Var;
-        kr2Var.a();
+        w33 w33Var = new w33(R1());
+        this.S0 = w33Var;
+        w33Var.a();
         if (this.S0.getCount() == 0) {
             this.o1.c(this);
         }
         this.T0 = new i(H());
-        this.U0 = new yk0(H());
-        ga0 a2 = ga0.a(R1(), R.string.expiration);
+        this.U0 = new mn0(H());
+        ec0 a2 = ec0.a(R1(), R.string.expiration);
         this.W0 = a2;
         if (a2 != null) {
             a2.c(this);
@@ -812,7 +812,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (menuItem.getItemId() != R.id.order_symbol) {
             return super.c1(menuItem);
         }
-        D3();
+        E3();
         return true;
     }
 
@@ -831,7 +831,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         }
     }
 
-    @Override // ga0.a
+    @Override // ec0.a
     public void h(long j) {
         if (this.X0 <= 0 || j != 0) {
             this.J0.x = j;
@@ -840,7 +840,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             if (j == 0) {
                 this.d1.setSelection(0);
             }
-            N2(this.J0, this.K0);
+            O2(this.J0, this.K0);
         }
     }
 
@@ -852,7 +852,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             return;
         }
         r0.e((short) 2000, this.q1);
-        G3();
+        H3();
         Runnable runnable = this.p1;
         if (runnable == null || this.k1 == 0.0d || this.l1 == 0.0d) {
             return;
@@ -860,17 +860,17 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         runnable.run();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         if (this.S0.getCount() == 0) {
             return;
         }
-        C2();
-        G3();
+        D2();
+        H3();
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.a, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // net.metaquotes.metatrader4.ui.trade.a, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         if (this.K0 == null || this.J0 == null) {
@@ -893,7 +893,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (this.Z0 == null || this.a1 == null || this.b1 == null || priceSpinner == null || this.c1 == null || this.e1 == null || this.f1 == null || this.g1 == null || metaTraderSpinner == null || this.h1 == null || this.Y0 == null || this.i1 == null || this.j1 == null || this.S0.getCount() == 0) {
             return;
         }
-        if (!A3(this.K0)) {
+        if (!B3(this.K0)) {
             this.o1.c(this);
             return;
         }
@@ -903,8 +903,8 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (metaTraderSpinner2 != null) {
             metaTraderSpinner2.setAdapter((SpinnerAdapter) this.T0);
             this.Y0.setOnItemSelectedListener(this);
-            E3(R.id.order_type, this.V0 == 0);
-            w3(0);
+            F3(R.id.order_type, this.V0 == 0);
+            x3(0);
         }
         int i = this.V0;
         if (i == 1) {
@@ -915,11 +915,11 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             this.b1.d(this.J0.u, this.K0.d);
             TradeTransaction tradeTransaction = this.J0;
             if (tradeTransaction.t == 0.0d) {
-                this.a1.setAsStatic(yn2.n(0.0d, tradeTransaction.p, 0));
+                this.a1.setAsStatic(c03.n(0.0d, tradeTransaction.p, 0));
             }
             TradeTransaction tradeTransaction2 = this.J0;
             if (tradeTransaction2.u == 0.0d) {
-                this.b1.setAsStatic(yn2.n(0.0d, tradeTransaction2.p, 0));
+                this.b1.setAsStatic(c03.n(0.0d, tradeTransaction2.p, 0));
             }
         } else if (i == 4) {
             PriceSpinner priceSpinner2 = this.c1;
@@ -969,7 +969,7 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         if (this.V0 == 4) {
             this.Z0.setEnabled(false);
         }
-        B3();
+        C3();
     }
 
     @Override // net.metaquotes.metatrader4.ui.trade.widgets.PriceSpinner.c
@@ -984,43 +984,43 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
     @Override // android.view.View.OnClickListener
     public void onClick(View view) {
         switch (view.getId()) {
-            case R.id.button_buy /* 2131362025 */:
-                b3();
-                o3();
-                break;
-            case R.id.button_close /* 2131362027 */:
+            case R.id.button_buy /* 2131362040 */:
+                c3();
                 p3();
                 break;
-            case R.id.button_modify /* 2131362044 */:
-                b3();
+            case R.id.button_close /* 2131362042 */:
                 q3();
                 break;
-            case R.id.button_place /* 2131362046 */:
-                b3();
+            case R.id.button_modify /* 2131362059 */:
+                c3();
                 r3();
                 break;
-            case R.id.button_request /* 2131362048 */:
-                n3();
-                break;
-            case R.id.button_sell /* 2131362050 */:
-                b3();
-                v3();
-                break;
-            case R.id.expiration_time_change /* 2131362295 */:
+            case R.id.button_place /* 2131362061 */:
                 c3();
+                s3();
+                break;
+            case R.id.button_request /* 2131362063 */:
+                o3();
+                break;
+            case R.id.button_sell /* 2131362065 */:
+                c3();
+                w3();
+                break;
+            case R.id.expiration_time_change /* 2131362320 */:
+                d3();
                 break;
         }
     }
 
     @Override // android.widget.AdapterView.OnItemSelectedListener
     public void onItemSelected(AdapterView adapterView, View view, int i, long j) {
-        ga0 ga0Var;
+        ec0 ec0Var;
         int id = adapterView.getId();
         if (id != R.id.expiration) {
             if (id != R.id.order_type) {
                 return;
             }
-            w3(i);
+            x3(i);
             return;
         }
         int intValue = ((Integer) this.U0.getItem(i)).intValue();
@@ -1031,10 +1031,10 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
         } else {
             this.J0.x = 0L;
         }
-        if (intValue == 1 && this.X0 == 0 && (ga0Var = this.W0) != null) {
-            ga0Var.e();
+        if (intValue == 1 && this.X0 == 0 && (ec0Var = this.W0) != null) {
+            ec0Var.e();
         }
-        N2(this.J0, this.K0);
+        O2(this.J0, this.K0);
     }
 
     @Override // net.metaquotes.metatrader4.ui.trade.widgets.AmountEdit.d
@@ -1043,37 +1043,37 @@ public class OrderFragment extends net.metaquotes.metatrader4.ui.trade.d impleme
             Journal.add("Orders", "selected symbol not found");
             return;
         }
-        double d2 = ir2.d(i / ((int) Math.pow(10.0d, r0.d)), this.K0.d);
+        double d2 = u33.d(i / ((int) Math.pow(10.0d, r0.d)), this.K0.d);
         switch (view.getId()) {
-            case R.id.deviation /* 2131362212 */:
+            case R.id.deviation /* 2131362234 */:
                 this.J0.w = i;
                 break;
-            case R.id.price /* 2131362822 */:
+            case R.id.price /* 2131362863 */:
                 this.J0.v = d2;
                 break;
-            case R.id.sl /* 2131362990 */:
+            case R.id.sl /* 2131363035 */:
                 this.J0.t = d2;
                 break;
-            case R.id.tp /* 2131363150 */:
+            case R.id.tp /* 2131363202 */:
                 this.J0.u = d2;
                 break;
-            case R.id.volume /* 2131363200 */:
+            case R.id.volume /* 2131363254 */:
                 this.J0.q = i;
                 this.T0.d(i);
-                w3(this.Y0.getSelectedItemPosition());
-                F3();
+                x3(this.Y0.getSelectedItemPosition());
+                G3();
                 break;
         }
-        H2();
-        N2(this.J0, this.K0);
+        I2();
+        O2(this.J0, this.K0);
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        super.w2(menu, menuInflater);
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        super.x2(menu, menuInflater);
         if (this.V0 == 0) {
             MenuItem add = menu.add(0, R.id.order_symbol, 0, R.string.symbol);
-            add.setIcon(new u10(R1()).d(R.drawable.ic_change_symbol));
+            add.setIcon(new u20(R1()).d(R.drawable.ic_change_symbol));
             add.setEnabled(!this.n1);
             add.setShowAsAction(2);
         }

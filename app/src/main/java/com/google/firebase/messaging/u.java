@@ -3,32 +3,32 @@ package com.google.firebase.messaging;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.y72;
-import defpackage.z72;
+import defpackage.oi2;
+import defpackage.pi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class u implements Parcelable.Creator {
     static void c(RemoteMessage remoteMessage, Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.e(parcel, 2, remoteMessage.m, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.e(parcel, 2, remoteMessage.m, false);
+        pi2.b(parcel, a);
     }
 
     @Override // android.os.Parcelable.Creator
     /* renamed from: a, reason: merged with bridge method [inline-methods] */
     public RemoteMessage createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         Bundle bundle = null;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            if (y72.v(C) != 2) {
-                y72.K(parcel, C);
+            int C = oi2.C(parcel);
+            if (oi2.v(C) != 2) {
+                oi2.K(parcel, C);
             } else {
-                bundle = y72.f(parcel, C);
+                bundle = oi2.f(parcel, C);
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new RemoteMessage(bundle);
     }
 

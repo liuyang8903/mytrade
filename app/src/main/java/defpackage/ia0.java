@@ -1,37 +1,19 @@
 package defpackage;
 
 import android.content.Context;
-import android.view.View;
-import androidx.constraintlayout.motion.widget.MotionLayout;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ia0 {
-    public static String a() {
-        StackTraceElement stackTraceElement = new Throwable().getStackTrace()[1];
-        return ".(" + stackTraceElement.getFileName() + ":" + stackTraceElement.getLineNumber() + ")";
+    public static ia0 a(Context context, i10 i10Var, i10 i10Var2, String str) {
+        return new pa(context, i10Var, i10Var2, str);
     }
 
-    public static String b(Context context, int i) {
-        if (i == -1) {
-            return "UNKNOWN";
-        }
-        try {
-            return context.getResources().getResourceEntryName(i);
-        } catch (Exception unused) {
-            return "?" + i;
-        }
-    }
+    public abstract Context b();
 
-    public static String c(View view) {
-        try {
-            return view.getContext().getResources().getResourceEntryName(view.getId());
-        } catch (Exception unused) {
-            return "UNKNOWN";
-        }
-    }
+    public abstract String c();
 
-    public static String d(MotionLayout motionLayout, int i) {
-        return i == -1 ? "UNDEFINED" : motionLayout.getContext().getResources().getResourceEntryName(i);
-    }
+    public abstract i10 d();
+
+    public abstract i10 e();
 }

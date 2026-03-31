@@ -1,25 +1,25 @@
 package com.google.firebase.installations;
 
-import defpackage.dn2;
-import defpackage.zt1;
+import defpackage.f22;
+import defpackage.iz2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class e implements h {
     private final i a;
-    private final dn2 b;
+    private final iz2 b;
 
-    public e(i iVar, dn2 dn2Var) {
+    public e(i iVar, iz2 iz2Var) {
         this.a = iVar;
-        this.b = dn2Var;
+        this.b = iz2Var;
     }
 
     @Override // com.google.firebase.installations.h
-    public boolean a(zt1 zt1Var) {
-        if (!zt1Var.k() || this.a.f(zt1Var)) {
+    public boolean a(f22 f22Var) {
+        if (!f22Var.k() || this.a.f(f22Var)) {
             return false;
         }
-        this.b.c(g.a().b(zt1Var.b()).d(zt1Var.c()).c(zt1Var.h()).a());
+        this.b.c(g.a().b(f22Var.b()).d(f22Var.c()).c(f22Var.h()).a());
         return true;
     }
 

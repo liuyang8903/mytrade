@@ -13,23 +13,23 @@ import android.view.inputmethod.InputMethodManager;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import defpackage.c12;
-import defpackage.k22;
-import defpackage.p12;
+import defpackage.ma2;
+import defpackage.ub2;
+import defpackage.za2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TextInput extends FrameLayout {
     private EditText m;
     private TextView n;
     private int o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         String m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -63,7 +63,7 @@ public class TextInput extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnTouchListener {
         a() {
         }
@@ -94,11 +94,11 @@ public class TextInput extends FrameLayout {
     }
 
     private void d(Context context, AttributeSet attributeSet) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, k22.b2, 0, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, ub2.j2, 0, 0);
         try {
-            String string = obtainStyledAttributes.getString(k22.c2);
-            String string2 = obtainStyledAttributes.getString(k22.d2);
-            int integer = obtainStyledAttributes.getInteger(k22.e2, 1);
+            String string = obtainStyledAttributes.getString(ub2.k2);
+            String string2 = obtainStyledAttributes.getString(ub2.l2);
+            int integer = obtainStyledAttributes.getInteger(ub2.m2, 1);
             this.n.setText(string);
             this.m.setHint(string2);
             setInputType(integer);
@@ -108,9 +108,9 @@ public class TextInput extends FrameLayout {
     }
 
     private void setupUi(Context context) {
-        View.inflate(context, p12.Z, this);
-        this.m = (EditText) findViewById(c12.E4);
-        TextView textView = (TextView) findViewById(c12.z1);
+        View.inflate(context, za2.Y, this);
+        this.m = (EditText) findViewById(ma2.y4);
+        TextView textView = (TextView) findViewById(ma2.u1);
         this.n = textView;
         if (textView != null) {
             textView.setOnTouchListener(new a());
@@ -128,8 +128,12 @@ public class TextInput extends FrameLayout {
 
     @Override // android.view.View
     protected void onRestoreInstanceState(Parcelable parcelable) {
+        if (!(parcelable instanceof SavedState)) {
+            super.onRestoreInstanceState(parcelable);
+            return;
+        }
         SavedState savedState = (SavedState) parcelable;
-        super.onRestoreInstanceState(savedState);
+        super.onRestoreInstanceState(savedState.getSuperState());
         setText(savedState.m);
     }
 

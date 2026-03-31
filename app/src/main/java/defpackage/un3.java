@@ -1,17 +1,43 @@
 package defpackage;
 
-import android.database.ContentObserver;
-import android.os.Handler;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.moduleinstall.ModuleInstallStatusUpdate;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class un3 extends ContentObserver {
-    un3(vn3 vn3Var, Handler handler) {
-        super(null);
+public final class un3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        int i = 0;
+        int i2 = 0;
+        int i3 = 0;
+        Long l = null;
+        Long l2 = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                i = oi2.E(parcel, C);
+            } else if (v == 2) {
+                i2 = oi2.E(parcel, C);
+            } else if (v == 3) {
+                l = oi2.H(parcel, C);
+            } else if (v == 4) {
+                l2 = oi2.H(parcel, C);
+            } else if (v != 5) {
+                oi2.K(parcel, C);
+            } else {
+                i3 = oi2.E(parcel, C);
+            }
+        }
+        oi2.u(parcel, L);
+        return new ModuleInstallStatusUpdate(i, i2, l, l2, i3);
     }
 
-    @Override // android.database.ContentObserver
-    public final void onChange(boolean z) {
-        qo3.d();
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new ModuleInstallStatusUpdate[i];
     }
 }

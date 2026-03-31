@@ -10,26 +10,27 @@ import android.util.AttributeSet;
 import android.view.AbsSavedState;
 import android.view.KeyEvent;
 import android.view.MotionEvent;
-import defpackage.c02;
-import defpackage.j22;
-import defpackage.xo2;
-import defpackage.y41;
+import android.view.accessibility.AccessibilityNodeInfo;
+import defpackage.m92;
+import defpackage.tb2;
+import defpackage.w91;
+import defpackage.z03;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
-    private float N0;
-    private int O0;
+    private float n1;
+    private int o1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class RangeSliderState extends AbsSavedState {
         public static final Parcelable.Creator<RangeSliderState> CREATOR = new a();
         private float m;
         private int n;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -66,10 +67,10 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     public RangeSlider(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.o0);
+        this(context, attributeSet, m92.p0);
     }
 
-    private static List G0(TypedArray typedArray) {
+    private static List o1(TypedArray typedArray) {
         ArrayList arrayList = new ArrayList();
         for (int i = 0; i < typedArray.length(); i++) {
             arrayList.add(Float.valueOf(typedArray.getFloat(i, -1.0f)));
@@ -78,8 +79,13 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
-    public /* bridge */ /* synthetic */ boolean J() {
-        return super.J();
+    public /* bridge */ /* synthetic */ void J0() {
+        super.J0();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ boolean c0() {
+        return super.c0();
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
@@ -90,6 +96,11 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
     public /* bridge */ /* synthetic */ boolean dispatchKeyEvent(KeyEvent keyEvent) {
         return super.dispatchKeyEvent(keyEvent);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ boolean g0() {
+        return super.g0();
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
@@ -124,7 +135,7 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
 
     @Override // com.google.android.material.slider.BaseSlider
     public float getMinSeparation() {
-        return this.N0;
+        return this.n1;
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -198,13 +209,58 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTickVisibilityMode() {
+        return super.getTickVisibilityMode();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ ColorStateList getTrackActiveTintList() {
         return super.getTrackActiveTintList();
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTrackCornerSize() {
+        return super.getTrackCornerSize();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ int getTrackHeight() {
         return super.getTrackHeight();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ ColorStateList getTrackIconActiveColor() {
+        return super.getTrackIconActiveColor();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconActiveEnd() {
+        return super.getTrackIconActiveEnd();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconActiveStart() {
+        return super.getTrackIconActiveStart();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ ColorStateList getTrackIconInactiveColor() {
+        return super.getTrackIconInactiveColor();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconInactiveEnd() {
+        return super.getTrackIconInactiveEnd();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ Drawable getTrackIconInactiveStart() {
+        return super.getTrackIconInactiveStart();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ int getTrackIconSize() {
+        return super.getTrackIconSize();
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -252,6 +308,11 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
         return super.getValues();
     }
 
+    @Override // com.google.android.material.slider.BaseSlider, android.view.View
+    public /* bridge */ /* synthetic */ void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
+    }
+
     @Override // com.google.android.material.slider.BaseSlider, android.view.View, android.view.KeyEvent.Callback
     public /* bridge */ /* synthetic */ boolean onKeyDown(int i, KeyEvent keyEvent) {
         return super.onKeyDown(i, keyEvent);
@@ -266,23 +327,38 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     protected void onRestoreInstanceState(Parcelable parcelable) {
         RangeSliderState rangeSliderState = (RangeSliderState) parcelable;
         super.onRestoreInstanceState(rangeSliderState.getSuperState());
-        this.N0 = rangeSliderState.m;
+        this.n1 = rangeSliderState.m;
         int i = rangeSliderState.n;
-        this.O0 = i;
+        this.o1 = i;
         setSeparationUnit(i);
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
     public Parcelable onSaveInstanceState() {
         RangeSliderState rangeSliderState = new RangeSliderState(super.onSaveInstanceState());
-        rangeSliderState.m = this.N0;
-        rangeSliderState.n = this.O0;
+        rangeSliderState.m = this.n1;
+        rangeSliderState.n = this.o1;
         return rangeSliderState;
     }
 
     @Override // com.google.android.material.slider.BaseSlider, android.view.View
     public /* bridge */ /* synthetic */ boolean onTouchEvent(MotionEvent motionEvent) {
         return super.onTouchEvent(motionEvent);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider, android.view.View
+    public /* bridge */ /* synthetic */ void onVisibilityAggregated(boolean z) {
+        super.onVisibilityAggregated(z);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ boolean s0() {
+        return super.s0();
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setCentered(boolean z) {
+        super.setCentered(z);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -326,20 +402,25 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
-    public /* bridge */ /* synthetic */ void setLabelFormatter(y41 y41Var) {
-        super.setLabelFormatter(y41Var);
+    public /* bridge */ /* synthetic */ void setLabelFormatter(w91 w91Var) {
+        super.setLabelFormatter(w91Var);
     }
 
     public void setMinSeparation(float f) {
-        this.N0 = f;
-        this.O0 = 0;
+        this.n1 = f;
+        this.o1 = 0;
         setSeparationUnit(0);
     }
 
     public void setMinSeparationValue(float f) {
-        this.N0 = f;
-        this.O0 = 1;
+        this.n1 = f;
+        this.o1 = 1;
         setSeparationUnit(1);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setOrientation(int i) {
+        super.setOrientation(i);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -443,6 +524,12 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTickVisibilityMode(int i) {
+        super.setTickVisibilityMode(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    @Deprecated
     public /* bridge */ /* synthetic */ void setTickVisible(boolean z) {
         super.setTickVisible(z);
     }
@@ -453,8 +540,48 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     }
 
     @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackCornerSize(int i) {
+        super.setTrackCornerSize(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
     public /* bridge */ /* synthetic */ void setTrackHeight(int i) {
         super.setTrackHeight(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveColor(ColorStateList colorStateList) {
+        super.setTrackIconActiveColor(colorStateList);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveEnd(int i) {
+        super.setTrackIconActiveEnd(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveStart(int i) {
+        super.setTrackIconActiveStart(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveColor(ColorStateList colorStateList) {
+        super.setTrackIconInactiveColor(colorStateList);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveEnd(int i) {
+        super.setTrackIconInactiveEnd(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveStart(int i) {
+        super.setTrackIconInactiveStart(i);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconSize(int i) {
+        super.setTrackIconSize(i);
     }
 
     @Override // com.google.android.material.slider.BaseSlider
@@ -494,12 +621,12 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
 
     public RangeSlider(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
-        TypedArray i2 = xo2.i(context, attributeSet, j22.n8, i, BaseSlider.I0, new int[0]);
-        int i3 = j22.p8;
+        TypedArray i2 = z03.i(context, attributeSet, tb2.C8, i, BaseSlider.i1, new int[0]);
+        int i3 = tb2.E8;
         if (i2.hasValue(i3)) {
-            setValues(G0(i2.getResources().obtainTypedArray(i2.getResourceId(i3, 0))));
+            setValues(o1(i2.getResources().obtainTypedArray(i2.getResourceId(i3, 0))));
         }
-        this.N0 = i2.getDimension(j22.o8, 0.0f);
+        this.n1 = i2.getDimension(tb2.D8, 0.0f);
         i2.recycle();
     }
 
@@ -511,6 +638,26 @@ public class RangeSlider extends BaseSlider<RangeSlider, Object, Object> {
     @Override // com.google.android.material.slider.BaseSlider
     public void setCustomThumbDrawablesForValues(Drawable... drawableArr) {
         super.setCustomThumbDrawablesForValues(drawableArr);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveEnd(Drawable drawable) {
+        super.setTrackIconActiveEnd(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconActiveStart(Drawable drawable) {
+        super.setTrackIconActiveStart(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveEnd(Drawable drawable) {
+        super.setTrackIconInactiveEnd(drawable);
+    }
+
+    @Override // com.google.android.material.slider.BaseSlider
+    public /* bridge */ /* synthetic */ void setTrackIconInactiveStart(Drawable drawable) {
+        super.setTrackIconInactiveStart(drawable);
     }
 
     @Override // com.google.android.material.slider.BaseSlider

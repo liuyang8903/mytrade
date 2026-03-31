@@ -7,7 +7,7 @@
     android:layout_width="match_parent"
     android:layout_height="48dp">
     <TextView
-        android:textColor="@color/property_title"
+        android:textColor="?attr/channelsColorSecondary"
         android:id="@+id/hint"
         android:text="Key"
         style="@style/DemoAccountFieldTitle"/>

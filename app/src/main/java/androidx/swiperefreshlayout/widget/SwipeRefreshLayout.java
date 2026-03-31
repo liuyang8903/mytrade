@@ -8,28 +8,28 @@ import android.os.Parcelable;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.util.Log;
+import android.view.KeyEvent;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.ViewGroup;
-import android.view.ViewParent;
 import android.view.animation.Animation;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.Transformation;
 import android.widget.ListView;
-import defpackage.c00;
-import defpackage.c70;
-import defpackage.h71;
-import defpackage.ix2;
-import defpackage.jm1;
-import defpackage.km1;
-import defpackage.lm1;
-import defpackage.mm1;
-import defpackage.nm1;
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
+import defpackage.ab3;
+import defpackage.i80;
+import defpackage.v00;
+import defpackage.vs1;
+import defpackage.ws1;
+import defpackage.xs1;
+import defpackage.ys1;
+import defpackage.zs1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
+public class SwipeRefreshLayout extends ViewGroup implements ys1, xs1, vs1 {
     private static final String e0 = "SwipeRefreshLayout";
     private static final int[] f0 = {R.attr.enabled};
     private float A;
@@ -46,7 +46,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     protected int L;
     int M;
     int N;
-    c00 O;
+    v00 O;
     private Animation P;
     private Animation Q;
     private Animation R;
@@ -65,8 +65,8 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     private int p;
     private float q;
     private float r;
-    private final nm1 s;
-    private final km1 t;
+    private final zs1 s;
+    private final ws1 t;
     private final int[] u;
     private final int[] v;
     private final int[] w;
@@ -74,7 +74,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     private int y;
     int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends Animation {
         b() {
         }
@@ -85,7 +85,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends Animation {
         c() {
         }
@@ -96,7 +96,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends Animation {
         final /* synthetic */ int m;
         final /* synthetic */ int n;
@@ -112,7 +112,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends Animation {
         f() {
         }
@@ -127,18 +127,18 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g extends Animation {
         g() {
         }
 
         @Override // android.view.animation.Animation
         public void applyTransformation(float f, Transformation transformation) {
-            SwipeRefreshLayout.this.p(f);
+            SwipeRefreshLayout.this.q(f);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class h extends Animation {
         h() {
         }
@@ -148,15 +148,15 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
             SwipeRefreshLayout swipeRefreshLayout = SwipeRefreshLayout.this;
             float f2 = swipeRefreshLayout.K;
             swipeRefreshLayout.setAnimationProgress(f2 + ((-f2) * f));
-            SwipeRefreshLayout.this.p(f);
+            SwipeRefreshLayout.this.q(f);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface i {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface j {
         void a();
     }
@@ -179,24 +179,50 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.G = new DecelerateInterpolator(2.0f);
         DisplayMetrics displayMetrics = getResources().getDisplayMetrics();
         this.V = (int) (displayMetrics.density * 40.0f);
-        d();
+        e();
         setChildrenDrawingOrderEnabled(true);
         int i2 = (int) (displayMetrics.density * 64.0f);
         this.M = i2;
         this.q = i2;
-        this.s = new nm1(this);
-        this.t = new km1(this);
+        this.s = new zs1(this);
+        this.t = new ws1(this);
         setNestedScrollingEnabled(true);
         int i3 = -this.V;
         this.z = i3;
         this.L = i3;
-        p(1.0f);
+        q(1.0f);
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f0);
         setEnabled(obtainStyledAttributes.getBoolean(0, true));
         obtainStyledAttributes.recycle();
     }
 
-    private void a(int i2, Animation.AnimationListener animationListener) {
+    private void A(int i2, Animation.AnimationListener animationListener) {
+        this.J = i2;
+        this.K = this.H.getScaleX();
+        h hVar = new h();
+        this.T = hVar;
+        hVar.setDuration(150L);
+        if (animationListener != null) {
+            this.H.b(animationListener);
+        }
+        this.H.clearAnimation();
+        this.H.startAnimation(this.T);
+    }
+
+    private void B(Animation.AnimationListener animationListener) {
+        this.H.setVisibility(0);
+        this.O.setAlpha(255);
+        b bVar = new b();
+        this.P = bVar;
+        bVar.setDuration(this.y);
+        if (animationListener != null) {
+            this.H.b(animationListener);
+        }
+        this.H.clearAnimation();
+        this.H.startAnimation(this.P);
+    }
+
+    private void b(int i2, Animation.AnimationListener animationListener) {
         this.J = i2;
         this.c0.reset();
         this.c0.setDuration(200L);
@@ -208,9 +234,9 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.H.startAnimation(this.c0);
     }
 
-    private void b(int i2, Animation.AnimationListener animationListener) {
+    private void c(int i2, Animation.AnimationListener animationListener) {
         if (this.E) {
-            y(i2, animationListener);
+            A(i2, animationListener);
             return;
         }
         this.J = i2;
@@ -224,11 +250,11 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.H.startAnimation(this.d0);
     }
 
-    private void d() {
+    private void e() {
         this.H = new androidx.swiperefreshlayout.widget.a(getContext());
-        c00 c00Var = new c00(getContext());
-        this.O = c00Var;
-        c00Var.l(1);
+        v00 v00Var = new v00(getContext());
+        this.O = v00Var;
+        v00Var.l(1);
         this.H.setImageDrawable(this.O);
         this.H.setVisibility(8);
         addView(this.H);
@@ -248,12 +274,12 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
 
     private void h(float f2) {
         if (f2 > this.q) {
-            s(true, true);
+            t(true, true);
             return;
         }
         this.o = false;
         this.O.j(0.0f, 0.0f);
-        b(this.z, !this.E ? new e() : null);
+        c(this.z, !this.E ? new e() : null);
         this.O.d(false);
     }
 
@@ -261,7 +287,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         return (animation == null || !animation.hasStarted() || animation.hasEnded()) ? false : true;
     }
 
-    private void j(float f2) {
+    private void p(float f2) {
         this.O.d(true);
         float min = Math.min(1.0f, Math.abs(f2 / this.q));
         float max = (((float) Math.max(min - 0.4d, 0.0d)) * 5.0f) / 3.0f;
@@ -286,10 +312,10 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
         if (f2 < this.q) {
             if (this.O.getAlpha() > 76 && !i(this.R)) {
-                w();
+                y();
             }
         } else if (this.O.getAlpha() < 255 && !i(this.S)) {
-            v();
+            x();
         }
         this.O.j(0.0f, Math.min(0.8f, max * 0.8f));
         this.O.e(Math.min(1.0f, max));
@@ -297,23 +323,10 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         setTargetOffsetTopAndBottom(i3 - this.z);
     }
 
-    private void q(MotionEvent motionEvent) {
+    private void r(MotionEvent motionEvent) {
         int actionIndex = motionEvent.getActionIndex();
         if (motionEvent.getPointerId(actionIndex) == this.D) {
             this.D = motionEvent.getPointerId(actionIndex == 0 ? 1 : 0);
-        }
-    }
-
-    private void s(boolean z, boolean z2) {
-        if (this.o != z) {
-            this.U = z2;
-            g();
-            this.o = z;
-            if (z) {
-                a(this.z, this.b0);
-            } else {
-                x(this.b0);
-            }
         }
     }
 
@@ -322,7 +335,31 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.O.setAlpha(i2);
     }
 
-    private Animation t(int i2, int i3) {
+    private void t(boolean z, boolean z2) {
+        if (this.o != z) {
+            this.U = z2;
+            g();
+            this.o = z;
+            if (z) {
+                b(this.z, this.b0);
+            } else {
+                z(this.b0);
+            }
+        }
+    }
+
+    private void u(boolean z, boolean z2) {
+        if (!z || this.o == z) {
+            t(z, false);
+            return;
+        }
+        this.o = z;
+        setTargetOffsetTopAndBottom((!this.W ? this.M + this.L : this.M) - this.z);
+        this.U = z2;
+        B(this.b0);
+    }
+
+    private Animation v(int i2, int i3) {
         d dVar = new d(i2, i3);
         dVar.setDuration(300L);
         this.H.b(null);
@@ -331,7 +368,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         return dVar;
     }
 
-    private void u(float f2) {
+    private void w(float f2) {
         float f3 = this.B;
         float f4 = f2 - f3;
         int i2 = this.p;
@@ -343,43 +380,26 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.O.setAlpha(76);
     }
 
-    private void v() {
-        this.S = t(this.O.getAlpha(), 255);
+    private void x() {
+        this.S = v(this.O.getAlpha(), 255);
     }
 
-    private void w() {
-        this.R = t(this.O.getAlpha(), 76);
+    private void y() {
+        this.R = v(this.O.getAlpha(), 76);
     }
 
-    private void y(int i2, Animation.AnimationListener animationListener) {
-        this.J = i2;
-        this.K = this.H.getScaleX();
-        h hVar = new h();
-        this.T = hVar;
-        hVar.setDuration(150L);
-        if (animationListener != null) {
-            this.H.b(animationListener);
-        }
-        this.H.clearAnimation();
-        this.H.startAnimation(this.T);
-    }
-
-    private void z(Animation.AnimationListener animationListener) {
-        this.H.setVisibility(0);
-        this.O.setAlpha(255);
-        b bVar = new b();
-        this.P = bVar;
-        bVar.setDuration(this.y);
-        if (animationListener != null) {
-            this.H.b(animationListener);
-        }
-        this.H.clearAnimation();
-        this.H.startAnimation(this.P);
-    }
-
-    public boolean c() {
+    public boolean d() {
         View view = this.m;
-        return view instanceof ListView ? h71.a((ListView) view, -1) : view.canScrollVertically(-1);
+        return view instanceof ListView ? ((ListView) view).canScrollList(-1) : view.canScrollVertically(-1);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    public boolean dispatchKeyEvent(KeyEvent keyEvent) {
+        if (keyEvent == null || keyEvent.getAction() != 1 || keyEvent.getKeyCode() != 285) {
+            return super.dispatchKeyEvent(keyEvent);
+        }
+        u(true, true);
+        return true;
     }
 
     @Override // android.view.View
@@ -400,23 +420,6 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     @Override // android.view.View
     public boolean dispatchNestedScroll(int i2, int i3, int i4, int i5, int[] iArr) {
         return this.t.f(i2, i3, i4, i5, iArr);
-    }
-
-    @Override // defpackage.mm1
-    public void e(View view, int i2, int i3, int i4, int i5, int i6, int[] iArr) {
-        if (i6 != 0) {
-            return;
-        }
-        int i7 = iArr[1];
-        f(i2, i3, i4, i5, this.v, i6, iArr);
-        int i8 = i5 - (iArr[1] - i7);
-        if ((i8 == 0 ? i5 + this.v[1] : i8) >= 0 || c()) {
-            return;
-        }
-        float abs = this.r + Math.abs(r14);
-        this.r = abs;
-        j(abs);
-        iArr[1] = iArr[1] + i8;
     }
 
     public void f(int i2, int i3, int i4, int i5, int[] iArr, int i6, int[] iArr2) {
@@ -458,12 +461,29 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         return this.t.l();
     }
 
-    @Override // defpackage.lm1
-    public void k(View view, int i2, int i3, int i4, int i5, int i6) {
-        e(view, i2, i3, i4, i5, i6, this.w);
+    @Override // defpackage.ys1
+    public void j(View view, int i2, int i3, int i4, int i5, int i6, int[] iArr) {
+        if (i6 != 0) {
+            return;
+        }
+        int i7 = iArr[1];
+        f(i2, i3, i4, i5, this.v, i6, iArr);
+        int i8 = i5 - (iArr[1] - i7);
+        if ((i8 == 0 ? i5 + this.v[1] : i8) >= 0 || d()) {
+            return;
+        }
+        float abs = this.r + Math.abs(r14);
+        this.r = abs;
+        p(abs);
+        iArr[1] = iArr[1] + i8;
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
+    public void k(View view, int i2, int i3, int i4, int i5, int i6) {
+        j(view, i2, i3, i4, i5, i6, this.w);
+    }
+
+    @Override // defpackage.xs1
     public boolean l(View view, View view2, int i2, int i3) {
         if (i3 == 0) {
             return onStartNestedScroll(view, view2, i2);
@@ -471,21 +491,21 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         return false;
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void m(View view, View view2, int i2, int i3) {
         if (i3 == 0) {
             onNestedScrollAccepted(view, view2, i2);
         }
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void n(View view, int i2) {
         if (i2 == 0) {
             onStopNestedScroll(view);
         }
     }
 
-    @Override // defpackage.lm1
+    @Override // defpackage.xs1
     public void o(View view, int i2, int i3, int[] iArr, int i4) {
         if (i4 == 0) {
             onNestedPreScroll(view, i2, i3, iArr);
@@ -495,7 +515,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     @Override // android.view.ViewGroup, android.view.View
     protected void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        r();
+        s();
     }
 
     @Override // android.view.ViewGroup
@@ -505,7 +525,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         if (this.F && actionMasked == 0) {
             this.F = false;
         }
-        if (!isEnabled() || this.F || c() || this.o || this.x) {
+        if (!isEnabled() || this.F || d() || this.o || this.x) {
             return false;
         }
         if (actionMasked != 0) {
@@ -520,10 +540,10 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
                     if (findPointerIndex < 0) {
                         return false;
                     }
-                    u(motionEvent.getY(findPointerIndex));
+                    w(motionEvent.getY(findPointerIndex));
                 } else if (actionMasked != 3) {
                     if (actionMasked == 6) {
-                        q(motionEvent);
+                        r(motionEvent);
                     }
                 }
             }
@@ -612,7 +632,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
                     this.r = f2 - f3;
                     iArr[1] = i3;
                 }
-                j(this.r);
+                p(this.r);
             }
         }
         if (this.W && i3 > 0 && this.r == 0.0f && Math.abs(i3 - iArr[1]) > 0) {
@@ -627,7 +647,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public void onNestedScroll(View view, int i2, int i3, int i4, int i5) {
-        e(view, i2, i3, i4, i5, 0, this.w);
+        j(view, i2, i3, i4, i5, 0, this.w);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
@@ -663,6 +683,13 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         if (f2 > 0.0f) {
             h(f2);
             this.r = 0.0f;
+        } else {
+            post(new Runnable() { // from class: rw2
+                @Override // java.lang.Runnable
+                public final void run() {
+                    SwipeRefreshLayout.this.s();
+                }
+            });
         }
         stopNestedScroll();
     }
@@ -673,7 +700,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         if (this.F && actionMasked == 0) {
             this.F = false;
         }
-        if (!isEnabled() || this.F || c() || this.o || this.x) {
+        if (!isEnabled() || this.F || d() || this.o || this.x) {
             return false;
         }
         if (actionMasked == 0) {
@@ -701,14 +728,14 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
                     return false;
                 }
                 float y2 = motionEvent.getY(findPointerIndex2);
-                u(y2);
+                w(y2);
                 if (this.C) {
                     float f2 = (y2 - this.A) * 0.5f;
                     if (f2 <= 0.0f) {
                         return false;
                     }
                     getParent().requestDisallowInterceptTouchEvent(true);
-                    j(f2);
+                    p(f2);
                 }
             } else {
                 if (actionMasked == 3) {
@@ -722,18 +749,27 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
                     }
                     this.D = motionEvent.getPointerId(actionIndex);
                 } else if (actionMasked == 6) {
-                    q(motionEvent);
+                    r(motionEvent);
                 }
             }
         }
         return true;
     }
 
-    void p(float f2) {
+    void q(float f2) {
         setTargetOffsetTopAndBottom((this.J + ((int) ((this.L - r0) * f2))) - this.H.getTop());
     }
 
-    void r() {
+    @Override // android.view.ViewGroup, android.view.ViewParent
+    public void requestDisallowInterceptTouchEvent(boolean z) {
+        View view;
+        if (!this.a0 || (view = this.m) == null || ab3.Q(view)) {
+            super.requestDisallowInterceptTouchEvent(z);
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: package-private */
+    public void s() {
         this.H.clearAnimation();
         this.O.stop();
         this.H.setVisibility(8);
@@ -744,20 +780,6 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
             setTargetOffsetTopAndBottom(this.L - this.z);
         }
         this.z = this.H.getTop();
-    }
-
-    @Override // android.view.ViewGroup, android.view.ViewParent
-    public void requestDisallowInterceptTouchEvent(boolean z) {
-        ViewParent parent;
-        View view = this.m;
-        if (view == null || ix2.W(view)) {
-            super.requestDisallowInterceptTouchEvent(z);
-        } else {
-            if (this.a0 || (parent = getParent()) == null) {
-                return;
-            }
-            parent.requestDisallowInterceptTouchEvent(z);
-        }
     }
 
     void setAnimationProgress(float f2) {
@@ -779,7 +801,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         Context context = getContext();
         int[] iArr2 = new int[iArr.length];
         for (int i2 = 0; i2 < iArr.length; i2++) {
-            iArr2[i2] = c70.c(context, iArr[i2]);
+            iArr2[i2] = i80.c(context, iArr[i2]);
         }
         setColorSchemeColors(iArr2);
     }
@@ -794,7 +816,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         if (z) {
             return;
         }
-        r();
+        s();
     }
 
     @Deprecated
@@ -821,18 +843,11 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
     }
 
     public void setProgressBackgroundColorSchemeResource(int i2) {
-        setProgressBackgroundColorSchemeColor(c70.c(getContext(), i2));
+        setProgressBackgroundColorSchemeColor(i80.c(getContext(), i2));
     }
 
     public void setRefreshing(boolean z) {
-        if (!z || this.o == z) {
-            s(z, false);
-            return;
-        }
-        this.o = z;
-        setTargetOffsetTopAndBottom((!this.W ? this.M + this.L : this.M) - this.z);
-        this.U = false;
-        z(this.b0);
+        u(z, false);
     }
 
     public void setSize(int i2) {
@@ -855,7 +870,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
 
     void setTargetOffsetTopAndBottom(int i2) {
         this.H.bringToFront();
-        ix2.b0(this.H, i2);
+        ab3.U(this.H, i2);
         this.z = this.H.getTop();
     }
 
@@ -869,7 +884,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.t.q();
     }
 
-    void x(Animation.AnimationListener animationListener) {
+    void z(Animation.AnimationListener animationListener) {
         c cVar = new c();
         this.Q = cVar;
         cVar.setDuration(150L);
@@ -878,12 +893,12 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         this.H.startAnimation(this.Q);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         final boolean m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -918,7 +933,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Animation.AnimationListener {
         a() {
         }
@@ -928,7 +943,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
             j jVar;
             SwipeRefreshLayout swipeRefreshLayout = SwipeRefreshLayout.this;
             if (!swipeRefreshLayout.o) {
-                swipeRefreshLayout.r();
+                swipeRefreshLayout.s();
                 return;
             }
             swipeRefreshLayout.O.setAlpha(255);
@@ -950,7 +965,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements Animation.AnimationListener {
         e() {
         }
@@ -961,7 +976,7 @@ public class SwipeRefreshLayout extends ViewGroup implements mm1, lm1, jm1 {
             if (swipeRefreshLayout.E) {
                 return;
             }
-            swipeRefreshLayout.x(null);
+            swipeRefreshLayout.z(null);
         }
 
         @Override // android.view.animation.Animation.AnimationListener

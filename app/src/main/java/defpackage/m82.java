@@ -1,8 +1,12 @@
 package defpackage;
 
+import net.metaquotes.channels.PushEventReceiver;
+import net.metaquotes.channels.c2;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class m82 {
-    public static final Void a(String str) {
-        return n82.a(str);
+    public static void a(PushEventReceiver pushEventReceiver, c2 c2Var) {
+        pushEventReceiver.e = c2Var;
     }
 }

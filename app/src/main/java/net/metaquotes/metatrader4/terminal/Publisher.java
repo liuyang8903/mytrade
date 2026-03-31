@@ -2,7 +2,7 @@ package net.metaquotes.metatrader4.terminal;
 
 import android.os.Handler;
 import android.os.Message;
-import defpackage.sy1;
+import defpackage.d82;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -11,17 +11,17 @@ import java.util.Map;
 import net.metaquotes.common.tools.Keep;
 import net.metaquotes.metatrader4.tools.ExceptionHandler;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public class Publisher {
     static final /* synthetic */ boolean $assertionsDisabled = false;
     private static volatile Handler _sHandler;
     private static Message _sLast;
-    private static final Map<Integer, List<WeakReference<sy1>>> _sHandlers = new HashMap();
+    private static final Map<Integer, List<WeakReference<d82>>> _sHandlers = new HashMap();
     private static final Object _sLock = new Object();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a {
         private long a;
         private Object b;
@@ -48,14 +48,14 @@ public class Publisher {
         }
     }
 
-    public static boolean hasHandler(int i, sy1 sy1Var) {
+    public static boolean hasHandler(int i, d82 d82Var) {
         synchronized (_sLock) {
             try {
-                List<WeakReference<sy1>> list = _sHandlers.get(Integer.valueOf(i));
+                List<WeakReference<d82>> list = _sHandlers.get(Integer.valueOf(i));
                 if (list != null && !list.isEmpty()) {
                     for (int size = list.size() - 1; size >= 0; size--) {
-                        WeakReference<sy1> weakReference = list.get(size);
-                        if (weakReference != null && weakReference.get() == sy1Var) {
+                        WeakReference<d82> weakReference = list.get(size);
+                        if (weakReference != null && weakReference.get() == d82Var) {
                             return true;
                         }
                     }
@@ -68,8 +68,8 @@ public class Publisher {
     }
 
     public static void notifyHandlers(int i, int i2, int i3, Object obj) {
-        List<WeakReference<sy1>> list;
-        sy1 sy1Var;
+        List<WeakReference<d82>> list;
+        d82 d82Var;
         synchronized (_sLock) {
             list = _sHandlers.get(Integer.valueOf(i));
         }
@@ -77,10 +77,10 @@ public class Publisher {
             return;
         }
         for (int i4 = 0; i4 < list.size(); i4++) {
-            WeakReference<sy1> weakReference = list.get(i4);
-            if (weakReference != null && (sy1Var = weakReference.get()) != null) {
+            WeakReference<d82> weakReference = list.get(i4);
+            if (weakReference != null && (d82Var = weakReference.get()) != null) {
                 try {
-                    sy1Var.a(i2, i3, obj);
+                    d82Var.a(i2, i3, obj);
                 } catch (Exception e) {
                     ExceptionHandler.c(Thread.currentThread(), e);
                 }
@@ -119,14 +119,14 @@ public class Publisher {
         _sHandler = handler;
     }
 
-    public static void subscribe(int i, sy1 sy1Var) {
-        List<WeakReference<sy1>> list;
-        if (sy1Var == null) {
+    public static void subscribe(int i, d82 d82Var) {
+        List<WeakReference<d82>> list;
+        if (d82Var == null) {
             return;
         }
         synchronized (_sLock) {
             try {
-                Map<Integer, List<WeakReference<sy1>>> map = _sHandlers;
+                Map<Integer, List<WeakReference<d82>>> map = _sHandlers;
                 if (map.containsKey(Integer.valueOf(i))) {
                     list = map.get(Integer.valueOf(i));
                 } else {
@@ -135,7 +135,7 @@ public class Publisher {
                     list = arrayList;
                 }
                 if (list != null) {
-                    list.add(new WeakReference<>(sy1Var));
+                    list.add(new WeakReference<>(d82Var));
                 }
             } catch (Throwable th) {
                 throw th;
@@ -143,10 +143,10 @@ public class Publisher {
         }
     }
 
-    public static void unsubscribe(int i, sy1 sy1Var) {
+    public static void unsubscribe(int i, d82 d82Var) {
         synchronized (_sLock) {
             try {
-                List<WeakReference<sy1>> list = _sHandlers.get(Integer.valueOf(i));
+                List<WeakReference<d82>> list = _sHandlers.get(Integer.valueOf(i));
                 if (list == null) {
                     return;
                 }
@@ -155,12 +155,12 @@ public class Publisher {
                     if (size < 0) {
                         break;
                     }
-                    WeakReference<sy1> weakReference = list.get(size);
+                    WeakReference<d82> weakReference = list.get(size);
                     if (weakReference != null) {
-                        sy1 sy1Var2 = weakReference.get();
-                        if (sy1Var2 == null) {
+                        d82 d82Var2 = weakReference.get();
+                        if (d82Var2 == null) {
                             list.remove(size);
-                        } else if (sy1Var2 == sy1Var) {
+                        } else if (d82Var2 == d82Var) {
                             list.remove(size);
                             break;
                         }

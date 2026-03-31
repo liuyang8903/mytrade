@@ -1,86 +1,78 @@
 package defpackage;
 
-import android.graphics.Bitmap;
-import android.graphics.drawable.BitmapDrawable;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.ListIterator;
-import net.metaquotes.channels.DownloadDispatcher;
-import net.metaquotes.channels.MessageAttachment;
-import net.metaquotes.channels.Publisher;
+import java.util.concurrent.Callable;
+import java.util.concurrent.CancellationException;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.Executor;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.TimeoutException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class pz2 {
-    private final List a = new ArrayList();
-    private final gg1 b;
-    private final s51 c;
-
-    public pz2(gg1 gg1Var, s51 s51Var) {
-        this.b = gg1Var;
-        this.c = s51Var;
+public abstract class pz2 {
+    public static Object a(gz2 gz2Var) {
+        x42.j();
+        x42.h();
+        x42.m(gz2Var, "Task must not be null");
+        if (gz2Var.l()) {
+            return f(gz2Var);
+        }
+        bs3 bs3Var = new bs3(null);
+        g(gz2Var, bs3Var);
+        bs3Var.b();
+        return f(gz2Var);
     }
 
-    private void e(long j) {
-        ((DownloadDispatcher) this.c.get()).d();
-        Publisher.publish(1020, 17, 0, Long.valueOf(j));
+    public static Object b(gz2 gz2Var, long j, TimeUnit timeUnit) {
+        x42.j();
+        x42.h();
+        x42.m(gz2Var, "Task must not be null");
+        x42.m(timeUnit, "TimeUnit must not be null");
+        if (gz2Var.l()) {
+            return f(gz2Var);
+        }
+        bs3 bs3Var = new bs3(null);
+        g(gz2Var, bs3Var);
+        if (bs3Var.e(j, timeUnit)) {
+            return f(gz2Var);
+        }
+        throw new TimeoutException("Timed out waiting for Task");
     }
 
-    public void a(Object obj, Bitmap bitmap) {
-        if (obj == null || bitmap == null) {
-            return;
-        }
-        this.b.b(String.valueOf(obj), bitmap);
+    public static gz2 c(Executor executor, Callable callable) {
+        x42.m(executor, "Executor must not be null");
+        x42.m(callable, "Callback must not be null");
+        sd4 sd4Var = new sd4();
+        executor.execute(new ae4(sd4Var, callable));
+        return sd4Var;
     }
 
-    public void b() {
-        this.b.c();
+    public static gz2 d(Exception exc) {
+        sd4 sd4Var = new sd4();
+        sd4Var.o(exc);
+        return sd4Var;
     }
 
-    public BitmapDrawable c(Object obj) {
-        if (obj == null) {
-            return null;
-        }
-        return this.b.f(String.valueOf(obj));
+    public static gz2 e(Object obj) {
+        sd4 sd4Var = new sd4();
+        sd4Var.p(obj);
+        return sd4Var;
     }
 
-    public ListIterator d() {
-        ListIterator listIterator;
-        synchronized (this.a) {
-            listIterator = this.a.listIterator();
+    private static Object f(gz2 gz2Var) {
+        if (gz2Var.m()) {
+            return gz2Var.i();
         }
-        return listIterator;
+        if (gz2Var.k()) {
+            throw new CancellationException("Task is already canceled");
+        }
+        throw new ExecutionException(gz2Var.h());
     }
 
-    public void f(MessageAttachment messageAttachment) {
-        if (messageAttachment == null) {
-            return;
-        }
-        synchronized (this.a) {
-            try {
-                if (messageAttachment.isImage()) {
-                    this.a.remove(messageAttachment);
-                    this.b.d(messageAttachment.getId());
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-    }
-
-    public void g(MessageAttachment messageAttachment) {
-        if (messageAttachment == null) {
-            return;
-        }
-        synchronized (this.a) {
-            try {
-                if (messageAttachment.isImage()) {
-                    this.a.add(messageAttachment);
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
-        }
-        e(messageAttachment.getId());
+    private static void g(gz2 gz2Var, gs3 gs3Var) {
+        Executor executor = mz2.b;
+        gz2Var.e(executor, gs3Var);
+        gz2Var.d(executor, gs3Var);
+        gz2Var.a(executor, gs3Var);
     }
 }

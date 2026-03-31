@@ -1,23 +1,9 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wt2 extends ww1 implements m41 {
-    public static final wt2 c = new wt2();
-
-    private wt2() {
-        super(ph.A(ut2.m));
-    }
-
-    @Override // defpackage.f
-    public /* bridge */ /* synthetic */ int e(Object obj) {
-        g03.a(obj);
-        throw null;
-    }
-
-    @Override // defpackage.ww1
-    public /* bridge */ /* synthetic */ void f(m40 m40Var, Object obj, int i) {
-        g03.a(obj);
-        throw null;
-    }
+public interface wt2 {
+    Exception a(Status status);
 }

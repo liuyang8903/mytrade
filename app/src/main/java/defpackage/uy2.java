@@ -1,13 +1,29 @@
 package defpackage;
 
-import android.view.View;
+import net.metaquotes.channels.NotificationsBase;
+import net.metaquotes.channels.e2;
+import net.metaquotes.metatrader4.ui.charts.TabletChartsFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class uy2 {
-    public static final void a(View view, fq1 fq1Var) {
-        v11.e(view, "<this>");
-        v11.e(fq1Var, "onBackPressedDispatcherOwner");
-        view.setTag(m12.b, fq1Var);
+    public static void a(TabletChartsFragment tabletChartsFragment, e2 e2Var) {
+        tabletChartsFragment.x0 = e2Var;
+    }
+
+    public static void b(TabletChartsFragment tabletChartsFragment, tn1 tn1Var) {
+        tabletChartsFragment.v0 = tn1Var;
+    }
+
+    public static void c(TabletChartsFragment tabletChartsFragment, NotificationsBase notificationsBase) {
+        tabletChartsFragment.w0 = notificationsBase;
+    }
+
+    public static void d(TabletChartsFragment tabletChartsFragment, jg2 jg2Var) {
+        tabletChartsFragment.u0 = jg2Var;
+    }
+
+    public static void e(TabletChartsFragment tabletChartsFragment, h93 h93Var) {
+        tabletChartsFragment.y0 = h93Var;
     }
 }

@@ -1,15 +1,33 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class tm3 implements er3 {
-    static final er3 a = new tm3();
+import com.google.android.gms.common.Feature;
 
-    private tm3() {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+final class tm3 {
+    private final d6 a;
+    private final Feature b;
+
+    /* synthetic */ tm3(d6 d6Var, Feature feature, sm3 sm3Var) {
+        this.a = d6Var;
+        this.b = feature;
     }
 
-    @Override // defpackage.er3
-    public final boolean a(int i) {
-        return vm3.a(i) != 0;
+    public final boolean equals(Object obj) {
+        if (obj != null && (obj instanceof tm3)) {
+            tm3 tm3Var = (tm3) obj;
+            if (rx1.a(this.a, tm3Var.a) && rx1.a(this.b, tm3Var.b)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return rx1.b(this.a, this.b);
+    }
+
+    public final String toString() {
+        return rx1.c(this).a("key", this.a).a("feature", this.b).toString();
     }
 }

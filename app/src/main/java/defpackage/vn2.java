@@ -1,7 +1,12 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-public interface vn2 {
-    boolean isRtl(CharSequence charSequence, int i, int i2);
+public abstract class vn2 {
+    public static final j91 a(w81 w81Var) {
+        return wn2.a(w81Var);
+    }
+
+    public static final j91 b(w81 w81Var) {
+        return wn2.b(w81Var);
+    }
 }

@@ -17,16 +17,16 @@ import androidx.appcompat.view.menu.j;
 import androidx.appcompat.view.menu.m;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.p;
-import defpackage.b0;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.so2;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.v03;
+import defpackage.y92;
+import defpackage.ya2;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class a implements androidx.appcompat.view.menu.j {
     RippleDrawable A;
@@ -58,12 +58,12 @@ public class a implements androidx.appcompat.view.menu.j {
     boolean w = true;
     boolean K = true;
     private int O = -1;
-    final View.OnClickListener P = new ViewOnClickListenerC0080a();
+    final View.OnClickListener P = new ViewOnClickListenerC0074a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.internal.a$a, reason: collision with other inner class name */
-    class ViewOnClickListenerC0080a implements View.OnClickListener {
-        ViewOnClickListenerC0080a() {
+    class ViewOnClickListenerC0074a implements View.OnClickListener {
+        ViewOnClickListenerC0074a() {
         }
 
         @Override // android.view.View.OnClickListener
@@ -74,7 +74,7 @@ public class a implements androidx.appcompat.view.menu.j {
             a aVar = a.this;
             boolean P = aVar.p.P(itemData, aVar, 0);
             if (itemData != null && itemData.isCheckable() && P) {
-                a.this.r.U(itemData);
+                a.this.r.X(itemData);
             } else {
                 z = false;
             }
@@ -85,43 +85,43 @@ public class a implements androidx.appcompat.view.menu.j {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b extends l {
         public b(View view) {
             super(view);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c extends RecyclerView.h {
         private final ArrayList d = new ArrayList();
         private androidx.appcompat.view.menu.g e;
         private boolean f;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: com.google.android.material.internal.a$c$a, reason: collision with other inner class name */
-        class C0081a extends b0 {
+        class C0075a extends e0 {
             final /* synthetic */ int d;
             final /* synthetic */ boolean e;
 
-            C0081a(int i, boolean z) {
+            C0075a(int i, boolean z) {
                 this.d = i;
                 this.e = z;
             }
 
-            @Override // defpackage.b0
-            public void g(View view, j1 j1Var) {
-                super.g(view, j1Var);
-                j1Var.r0(j1.f.a(c.this.J(this.d), 1, 1, 1, this.e, view.isSelected()));
+            @Override // defpackage.e0
+            public void g(View view, c1 c1Var) {
+                super.g(view, c1Var);
+                c1Var.x0(c1.g.a(c.this.M(this.d), 1, 1, 1, this.e, view.isSelected()));
             }
         }
 
         c() {
-            R();
+            U();
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public int J(int i) {
+        public int M(int i) {
             int i2 = i;
             for (int i3 = 0; i3 < i; i3++) {
                 if (a.this.r.j(i3) == 2 || a.this.r.j(i3) == 3) {
@@ -131,14 +131,14 @@ public class a implements androidx.appcompat.view.menu.j {
             return i2;
         }
 
-        private void K(int i, int i2) {
+        private void N(int i, int i2) {
             while (i < i2) {
                 ((g) this.d.get(i)).b = true;
                 i++;
             }
         }
 
-        private void R() {
+        private void U() {
             if (this.f) {
                 return;
             }
@@ -152,7 +152,7 @@ public class a implements androidx.appcompat.view.menu.j {
             for (int i3 = 0; i3 < size; i3++) {
                 androidx.appcompat.view.menu.g gVar = (androidx.appcompat.view.menu.g) a.this.p.G().get(i3);
                 if (gVar.isChecked()) {
-                    U(gVar);
+                    X(gVar);
                 }
                 if (gVar.isCheckable()) {
                     gVar.t(false);
@@ -176,14 +176,14 @@ public class a implements androidx.appcompat.view.menu.j {
                                 if (gVar2.isCheckable()) {
                                     gVar2.t(false);
                                 }
-                                if (gVar.isChecked()) {
-                                    U(gVar);
+                                if (gVar2.isChecked()) {
+                                    X(gVar2);
                                 }
                                 this.d.add(new g(gVar2));
                             }
                         }
                         if (z2) {
-                            K(size2, this.d.size());
+                            N(size2, this.d.size());
                         }
                     }
                 } else {
@@ -198,7 +198,7 @@ public class a implements androidx.appcompat.view.menu.j {
                             arrayList.add(new f(i5, i5));
                         }
                     } else if (!z && gVar.getIcon() != null) {
-                        K(i2, this.d.size());
+                        N(i2, this.d.size());
                         z = true;
                     }
                     g gVar3 = new g(gVar);
@@ -210,11 +210,38 @@ public class a implements androidx.appcompat.view.menu.j {
             this.f = false;
         }
 
-        private void T(View view, int i, boolean z) {
-            ix2.q0(view, new C0081a(i, z));
+        private void W(View view, int i, boolean z) {
+            ab3.j0(view, new C0075a(i, z));
         }
 
-        public Bundle L() {
+        /* JADX INFO: Access modifiers changed from: private */
+        public void a0() {
+            for (int i = 0; i < this.d.size(); i++) {
+                if (this.d.get(i) instanceof f) {
+                    o(i);
+                }
+            }
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void b0() {
+            for (int i = 0; i < this.d.size(); i++) {
+                if ((this.d.get(i) instanceof g) && j(i) == 1) {
+                    o(i);
+                }
+            }
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void c0() {
+            for (int i = 0; i < this.d.size(); i++) {
+                if ((this.d.get(i) instanceof g) && j(i) == 0) {
+                    o(i);
+                }
+            }
+        }
+
+        public Bundle O() {
             Bundle bundle = new Bundle();
             androidx.appcompat.view.menu.g gVar = this.e;
             if (gVar != null) {
@@ -238,11 +265,11 @@ public class a implements androidx.appcompat.view.menu.j {
             return bundle;
         }
 
-        public androidx.appcompat.view.menu.g M() {
+        public androidx.appcompat.view.menu.g P() {
             return this.e;
         }
 
-        int N() {
+        int Q() {
             int i = 0;
             for (int i2 = 0; i2 < a.this.r.a(); i2++) {
                 int j = a.this.r.j(i2);
@@ -254,7 +281,7 @@ public class a implements androidx.appcompat.view.menu.j {
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.h
-        /* renamed from: O, reason: merged with bridge method [inline-methods] */
+        /* renamed from: R, reason: merged with bridge method [inline-methods] */
         public void w(l lVar, int i) {
             int j = j(i);
             if (j != 0) {
@@ -263,18 +290,18 @@ public class a implements androidx.appcompat.view.menu.j {
                         return;
                     }
                     f fVar = (f) this.d.get(i);
-                    lVar.a.setPadding(a.this.F, fVar.b(), a.this.G, fVar.a());
+                    lVar.a.setPaddingRelative(a.this.F, fVar.b(), a.this.G, fVar.a());
                     return;
                 }
                 TextView textView = (TextView) lVar.a;
                 textView.setText(((g) this.d.get(i)).a().getTitle());
-                so2.r(textView, a.this.t);
-                textView.setPadding(a.this.H, textView.getPaddingTop(), a.this.I, textView.getPaddingBottom());
+                v03.o(textView, a.this.t);
+                textView.setPaddingRelative(a.this.H, textView.getPaddingTop(), a.this.I, textView.getPaddingBottom());
                 ColorStateList colorStateList = a.this.u;
                 if (colorStateList != null) {
                     textView.setTextColor(colorStateList);
                 }
-                T(textView, i, true);
+                W(textView, i, true);
                 return;
             }
             NavigationMenuItemView navigationMenuItemView = (NavigationMenuItemView) lVar.a;
@@ -285,7 +312,7 @@ public class a implements androidx.appcompat.view.menu.j {
                 navigationMenuItemView.setTextColor(colorStateList2);
             }
             Drawable drawable = a.this.z;
-            ix2.u0(navigationMenuItemView, drawable != null ? drawable.getConstantState().newDrawable() : null);
+            navigationMenuItemView.setBackground(drawable != null ? drawable.getConstantState().newDrawable() : null);
             RippleDrawable rippleDrawable = a.this.A;
             if (rippleDrawable != null) {
                 navigationMenuItemView.setForeground(rippleDrawable.getConstantState().newDrawable());
@@ -303,11 +330,11 @@ public class a implements androidx.appcompat.view.menu.j {
             }
             navigationMenuItemView.setMaxLines(a.this.L);
             navigationMenuItemView.B(gVar.a(), a.this.w);
-            T(navigationMenuItemView, i, false);
+            W(navigationMenuItemView, i, false);
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.h
-        /* renamed from: P, reason: merged with bridge method [inline-methods] */
+        /* renamed from: S, reason: merged with bridge method [inline-methods] */
         public l y(ViewGroup viewGroup, int i) {
             if (i == 0) {
                 a aVar = a.this;
@@ -326,14 +353,14 @@ public class a implements androidx.appcompat.view.menu.j {
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.h
-        /* renamed from: Q, reason: merged with bridge method [inline-methods] */
+        /* renamed from: T, reason: merged with bridge method [inline-methods] */
         public void D(l lVar) {
             if (lVar instanceof i) {
                 ((NavigationMenuItemView) lVar.a).C();
             }
         }
 
-        public void S(Bundle bundle) {
+        public void V(Bundle bundle) {
             androidx.appcompat.view.menu.g a;
             View actionView;
             ParcelableSparseArray parcelableSparseArray;
@@ -349,13 +376,13 @@ public class a implements androidx.appcompat.view.menu.j {
                     }
                     e eVar = (e) this.d.get(i2);
                     if ((eVar instanceof g) && (a2 = ((g) eVar).a()) != null && a2.getItemId() == i) {
-                        U(a2);
+                        X(a2);
                         break;
                     }
                     i2++;
                 }
                 this.f = false;
-                R();
+                U();
             }
             SparseArray sparseParcelableArray = bundle.getSparseParcelableArray("android:menu:action_views");
             if (sparseParcelableArray != null) {
@@ -369,7 +396,7 @@ public class a implements androidx.appcompat.view.menu.j {
             }
         }
 
-        public void U(androidx.appcompat.view.menu.g gVar) {
+        public void X(androidx.appcompat.view.menu.g gVar) {
             if (this.e == gVar || !gVar.isCheckable()) {
                 return;
             }
@@ -381,13 +408,17 @@ public class a implements androidx.appcompat.view.menu.j {
             gVar.setChecked(true);
         }
 
-        public void V(boolean z) {
+        public void Y(boolean z) {
             this.f = z;
         }
 
-        public void W() {
-            R();
+        public void Z() {
+            int size = this.d.size();
+            U();
             n();
+            if (size == this.d.size()) {
+                r(0, this.d.size());
+            }
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.h
@@ -416,17 +447,17 @@ public class a implements androidx.appcompat.view.menu.j {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d implements e {
         d() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface e {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class f implements e {
         private final int a;
         private final int b;
@@ -445,7 +476,7 @@ public class a implements androidx.appcompat.view.menu.j {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class g implements e {
         private final androidx.appcompat.view.menu.g a;
         boolean b;
@@ -459,42 +490,42 @@ public class a implements androidx.appcompat.view.menu.j {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class h extends p {
         h(RecyclerView recyclerView) {
             super(recyclerView);
         }
 
-        @Override // androidx.recyclerview.widget.p, defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.q0(j1.e.a(a.this.r.N(), 1, false));
+        @Override // androidx.recyclerview.widget.p, defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.w0(c1.f.a(a.this.r.Q(), 1, false));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class i extends l {
         public i(LayoutInflater layoutInflater, ViewGroup viewGroup, View.OnClickListener onClickListener) {
-            super(layoutInflater.inflate(o12.e, viewGroup, false));
+            super(layoutInflater.inflate(ya2.e, viewGroup, false));
             this.a.setOnClickListener(onClickListener);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class j extends l {
         public j(LayoutInflater layoutInflater, ViewGroup viewGroup) {
-            super(layoutInflater.inflate(o12.g, viewGroup, false));
+            super(layoutInflater.inflate(ya2.g, viewGroup, false));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class k extends l {
         public k(LayoutInflater layoutInflater, ViewGroup viewGroup) {
-            super(layoutInflater.inflate(o12.h, viewGroup, false));
+            super(layoutInflater.inflate(ya2.h, viewGroup, false));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class l extends RecyclerView.d0 {
         public l(View view) {
             super(view);
@@ -506,6 +537,27 @@ public class a implements androidx.appcompat.view.menu.j {
     }
 
     private void Z() {
+        c cVar = this.r;
+        if (cVar != null) {
+            cVar.a0();
+        }
+    }
+
+    private void a0() {
+        c cVar = this.r;
+        if (cVar != null) {
+            cVar.b0();
+        }
+    }
+
+    private void b0() {
+        c cVar = this.r;
+        if (cVar != null) {
+            cVar.c0();
+        }
+    }
+
+    private void c0() {
         int i2 = (B() || !this.K) ? 0 : this.M;
         NavigationMenuView navigationMenuView = this.m;
         navigationMenuView.setPadding(0, i2, 0, navigationMenuView.getPaddingBottom());
@@ -524,22 +576,22 @@ public class a implements androidx.appcompat.view.menu.j {
     public void D(boolean z) {
         if (this.K != z) {
             this.K = z;
-            Z();
+            c0();
         }
     }
 
     public void E(androidx.appcompat.view.menu.g gVar) {
-        this.r.U(gVar);
+        this.r.X(gVar);
     }
 
     public void F(int i2) {
         this.G = i2;
-        c(false);
+        Z();
     }
 
     public void G(int i2) {
         this.F = i2;
-        c(false);
+        Z();
     }
 
     public void H(int i2) {
@@ -548,60 +600,60 @@ public class a implements androidx.appcompat.view.menu.j {
 
     public void I(Drawable drawable) {
         this.z = drawable;
-        c(false);
+        b0();
     }
 
     public void J(RippleDrawable rippleDrawable) {
         this.A = rippleDrawable;
-        c(false);
+        b0();
     }
 
     public void K(int i2) {
         this.B = i2;
-        c(false);
+        b0();
     }
 
     public void L(int i2) {
         this.D = i2;
-        c(false);
+        b0();
     }
 
     public void M(int i2) {
         if (this.E != i2) {
             this.E = i2;
             this.J = true;
-            c(false);
+            b0();
         }
     }
 
     public void N(ColorStateList colorStateList) {
         this.y = colorStateList;
-        c(false);
+        b0();
     }
 
     public void O(int i2) {
         this.L = i2;
-        c(false);
+        b0();
     }
 
     public void P(int i2) {
         this.v = i2;
-        c(false);
+        b0();
     }
 
     public void Q(boolean z) {
         this.w = z;
-        c(false);
+        b0();
     }
 
     public void R(ColorStateList colorStateList) {
         this.x = colorStateList;
-        c(false);
+        b0();
     }
 
     public void S(int i2) {
         this.C = i2;
-        c(false);
+        b0();
     }
 
     public void T(int i2) {
@@ -614,28 +666,28 @@ public class a implements androidx.appcompat.view.menu.j {
 
     public void U(ColorStateList colorStateList) {
         this.u = colorStateList;
-        c(false);
+        a0();
     }
 
     public void V(int i2) {
         this.I = i2;
-        c(false);
+        a0();
     }
 
     public void W(int i2) {
         this.H = i2;
-        c(false);
+        a0();
     }
 
     public void X(int i2) {
         this.t = i2;
-        c(false);
+        a0();
     }
 
     public void Y(boolean z) {
         c cVar = this.r;
         if (cVar != null) {
-            cVar.V(z);
+            cVar.Y(z);
         }
     }
 
@@ -651,7 +703,7 @@ public class a implements androidx.appcompat.view.menu.j {
     public void c(boolean z) {
         c cVar = this.r;
         if (cVar != null) {
-            cVar.W();
+            cVar.Z();
         }
     }
 
@@ -685,7 +737,7 @@ public class a implements androidx.appcompat.view.menu.j {
     public void i(Context context, androidx.appcompat.view.menu.e eVar) {
         this.s = LayoutInflater.from(context);
         this.p = eVar;
-        this.N = context.getResources().getDimensionPixelOffset(o02.l);
+        this.N = context.getResources().getDimensionPixelOffset(y92.m);
     }
 
     @Override // androidx.appcompat.view.menu.j
@@ -698,7 +750,7 @@ public class a implements androidx.appcompat.view.menu.j {
             }
             Bundle bundle2 = bundle.getBundle("android:menu:adapter");
             if (bundle2 != null) {
-                this.r.S(bundle2);
+                this.r.V(bundle2);
             }
             SparseArray<Parcelable> sparseParcelableArray2 = bundle.getSparseParcelableArray("android:menu:header");
             if (sparseParcelableArray2 != null) {
@@ -707,15 +759,15 @@ public class a implements androidx.appcompat.view.menu.j {
         }
     }
 
-    public void k(z03 z03Var) {
-        int l2 = z03Var.l();
-        if (this.M != l2) {
-            this.M = l2;
-            Z();
+    public void k(bf3 bf3Var) {
+        int m = bf3Var.m();
+        if (this.M != m) {
+            this.M = m;
+            c0();
         }
         NavigationMenuView navigationMenuView = this.m;
-        navigationMenuView.setPadding(0, navigationMenuView.getPaddingTop(), 0, z03Var.i());
-        ix2.i(this.n, z03Var);
+        navigationMenuView.setPadding(0, navigationMenuView.getPaddingTop(), 0, bf3Var.j());
+        ab3.g(this.n, bf3Var);
     }
 
     @Override // androidx.appcompat.view.menu.j
@@ -733,7 +785,7 @@ public class a implements androidx.appcompat.view.menu.j {
         }
         c cVar = this.r;
         if (cVar != null) {
-            bundle.putBundle("android:menu:adapter", cVar.L());
+            bundle.putBundle("android:menu:adapter", cVar.O());
         }
         if (this.n != null) {
             SparseArray<Parcelable> sparseArray2 = new SparseArray<>();
@@ -744,7 +796,7 @@ public class a implements androidx.appcompat.view.menu.j {
     }
 
     public androidx.appcompat.view.menu.g n() {
-        return this.r.M();
+        return this.r.P();
     }
 
     public int o() {
@@ -789,7 +841,7 @@ public class a implements androidx.appcompat.view.menu.j {
 
     public androidx.appcompat.view.menu.k y(ViewGroup viewGroup) {
         if (this.m == null) {
-            NavigationMenuView navigationMenuView = (NavigationMenuView) this.s.inflate(o12.i, viewGroup, false);
+            NavigationMenuView navigationMenuView = (NavigationMenuView) this.s.inflate(ya2.i, viewGroup, false);
             this.m = navigationMenuView;
             navigationMenuView.setAccessibilityDelegateCompat(new h(this.m));
             if (this.r == null) {
@@ -801,9 +853,9 @@ public class a implements androidx.appcompat.view.menu.j {
             if (i2 != -1) {
                 this.m.setOverScrollMode(i2);
             }
-            LinearLayout linearLayout = (LinearLayout) this.s.inflate(o12.f, (ViewGroup) this.m, false);
+            LinearLayout linearLayout = (LinearLayout) this.s.inflate(ya2.f, (ViewGroup) this.m, false);
             this.n = linearLayout;
-            ix2.A0(linearLayout, 2);
+            linearLayout.setImportantForAccessibility(2);
             this.m.setAdapter(this.r);
         }
         return this.m;

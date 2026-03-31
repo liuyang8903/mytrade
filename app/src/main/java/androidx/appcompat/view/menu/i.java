@@ -8,10 +8,10 @@ import android.view.View;
 import android.view.WindowManager;
 import android.widget.PopupWindow;
 import androidx.appcompat.view.menu.j;
-import defpackage.iu0;
-import defpackage.q02;
+import defpackage.aa2;
+import defpackage.my0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class i {
     private final Context a;
@@ -27,7 +27,7 @@ public class i {
     private PopupWindow.OnDismissListener k;
     private final PopupWindow.OnDismissListener l;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements PopupWindow.OnDismissListener {
         a() {
         }
@@ -46,7 +46,7 @@ public class i {
         Display defaultDisplay = ((WindowManager) this.a.getSystemService("window")).getDefaultDisplay();
         Point point = new Point();
         defaultDisplay.getRealSize(point);
-        h bVar = Math.min(point.x, point.y) >= this.a.getResources().getDimensionPixelSize(q02.a) ? new b(this.a, this.f, this.d, this.e, this.c) : new l(this.a, this.b, this.f, this.d, this.e, this.c);
+        h bVar = Math.min(point.x, point.y) >= this.a.getResources().getDimensionPixelSize(aa2.a) ? new b(this.a, this.f, this.d, this.e, this.c) : new l(this.a, this.b, this.f, this.d, this.e, this.c);
         bVar.n(this.b);
         bVar.w(this.l);
         bVar.r(this.f);
@@ -60,7 +60,7 @@ public class i {
         h c = c();
         c.x(z2);
         if (z) {
-            if ((iu0.b(this.g, this.f.getLayoutDirection()) & 7) == 5) {
+            if ((my0.b(this.g, this.f.getLayoutDirection()) & 7) == 5) {
                 i -= this.f.getWidth();
             }
             c.v(i);

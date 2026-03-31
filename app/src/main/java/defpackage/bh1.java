@@ -1,102 +1,81 @@
 package defpackage;
 
-import android.content.Context;
-import android.net.Uri;
-import android.text.TextUtils;
+import java.util.Collection;
 import java.util.Iterator;
-import java.util.Set;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class bh1 {
-    private String b;
-    private String d;
-    private String e;
-    private String f;
-    private String g;
-    private String h;
-    private String i;
-    private final Set j;
-    private final nu2 k;
-    private final kt2 l;
-    private final Uri.Builder a = new Uri.Builder();
-    private boolean c = true;
+public final class bh1 extends m {
+    private final zg1 m;
 
-    public bh1(Set set, nu2 nu2Var, kt2 kt2Var) {
-        this.j = set;
-        this.k = nu2Var;
-        this.l = kt2Var;
+    public bh1(zg1 zg1Var) {
+        k61.e(zg1Var, "backing");
+        this.m = zg1Var;
     }
 
-    public bh1 a(boolean z) {
-        this.c = z;
-        return this;
+    @Override // defpackage.q
+    public int a() {
+        return this.m.size();
     }
 
-    public void b(String str, String str2) {
-        this.a.appendQueryParameter(str, str2);
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean addAll(Collection collection) {
+        k61.e(collection, "elements");
+        throw new UnsupportedOperationException();
     }
 
-    public String c() {
-        if (this.c) {
-            this.a.clearQuery();
-            if (!TextUtils.isEmpty(this.i)) {
-                this.a.appendQueryParameter("iAuth", this.i);
-            }
-            if (!TextUtils.isEmpty(this.d)) {
-                this.a.appendQueryParameter("utm_campaign", this.d);
-            }
-            this.a.appendQueryParameter("utm_medium", "app");
-            if (!TextUtils.isEmpty(this.h)) {
-                this.a.appendQueryParameter("utm_source", this.h);
-            }
-            if (!TextUtils.isEmpty(this.e)) {
-                this.a.appendQueryParameter("utm_term", this.e);
-            }
-            if (!TextUtils.isEmpty(this.f)) {
-                this.a.appendQueryParameter("utm_content", this.f);
-            }
-            String a = this.k.a();
-            if (!TextUtils.isEmpty(a)) {
-                this.a.appendQueryParameter("utm_uniq", a);
-            }
-            this.a.appendQueryParameter("utm_codepage", this.l.a());
-            Iterator it = this.j.iterator();
-            while (it.hasNext()) {
-                ((ch1) it.next()).a(this);
-            }
-        }
-        String str = this.b + this.a.toString();
-        if (TextUtils.isEmpty(this.g)) {
-            return str;
-        }
-        return str + "&source=" + this.g;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public void clear() {
+        this.m.clear();
     }
 
-    public String d() {
-        return this.d;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean containsAll(Collection collection) {
+        k61.e(collection, "elements");
+        return this.m.q(collection);
     }
 
-    public bh1 e(String str) {
-        this.f = str;
-        return this;
+    @Override // defpackage.m
+    public boolean h(Map.Entry entry) {
+        k61.e(entry, "element");
+        return this.m.r(entry);
     }
 
-    public void f(Context context) {
-        xy2.f(context, c());
+    @Override // defpackage.m
+    public boolean i(Map.Entry entry) {
+        k61.e(entry, "element");
+        return this.m.L(entry);
     }
 
-    public bh1 g(String str) {
-        this.e = str;
-        return this;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean isEmpty() {
+        return this.m.isEmpty();
     }
 
-    public bh1 h(String str) {
-        this.b = str;
-        return this;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    public Iterator iterator() {
+        return this.m.v();
     }
 
-    public String i() {
-        return this.h;
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    /* renamed from: k, reason: merged with bridge method [inline-methods] */
+    public boolean add(Map.Entry entry) {
+        k61.e(entry, "element");
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean removeAll(Collection collection) {
+        k61.e(collection, "elements");
+        this.m.o();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public boolean retainAll(Collection collection) {
+        k61.e(collection, "elements");
+        this.m.o();
+        return super.retainAll(collection);
     }
 }

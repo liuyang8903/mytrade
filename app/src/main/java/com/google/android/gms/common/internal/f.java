@@ -2,15 +2,15 @@ package com.google.android.gms.common.internal;
 
 import android.os.Bundle;
 import com.google.android.gms.common.internal.b;
-import defpackage.b50;
+import defpackage.z50;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class f implements b.a {
-    final /* synthetic */ b50 a;
+    final /* synthetic */ z50 a;
 
-    f(b50 b50Var) {
-        this.a = b50Var;
+    f(z50 z50Var) {
+        this.a = z50Var;
     }
 
     @Override // com.google.android.gms.common.internal.b.a

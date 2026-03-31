@@ -1,32 +1,37 @@
 package defpackage;
 
-import android.util.Base64;
-import java.nio.ByteBuffer;
-import java.nio.charset.Charset;
-import java.util.UUID;
+import java.util.Arrays;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class y22 {
-    private static final byte a = Byte.parseByte("01110000", 2);
-    private static final byte b = Byte.parseByte("00001111", 2);
-
-    private static String b(byte[] bArr) {
-        return new String(Base64.encode(bArr, 11), Charset.defaultCharset()).substring(0, 22);
-    }
-
-    private static byte[] c(UUID uuid, byte[] bArr) {
-        ByteBuffer wrap = ByteBuffer.wrap(bArr);
-        wrap.putLong(uuid.getMostSignificantBits());
-        wrap.putLong(uuid.getLeastSignificantBits());
-        return wrap.array();
-    }
-
-    public String a() {
-        byte[] c = c(UUID.randomUUID(), new byte[17]);
-        byte b2 = c[0];
-        c[16] = b2;
-        c[0] = (byte) ((b2 & b) | a);
-        return b(c);
+public abstract class y22 {
+    public static final int a(gn2 gn2Var, gn2[] gn2VarArr) {
+        k61.e(gn2Var, "<this>");
+        k61.e(gn2VarArr, "typeParams");
+        int hashCode = (gn2Var.a().hashCode() * 31) + Arrays.hashCode(gn2VarArr);
+        Iterable a = kn2.a(gn2Var);
+        Iterator it = a.iterator();
+        int i = 1;
+        int i2 = 1;
+        while (true) {
+            int i3 = 0;
+            if (!it.hasNext()) {
+                break;
+            }
+            int i4 = i2 * 31;
+            String a2 = ((gn2) it.next()).a();
+            if (a2 != null) {
+                i3 = a2.hashCode();
+            }
+            i2 = i4 + i3;
+        }
+        Iterator it2 = a.iterator();
+        while (it2.hasNext()) {
+            int i5 = i * 31;
+            pn2 c = ((gn2) it2.next()).c();
+            i = i5 + (c != null ? c.hashCode() : 0);
+        }
+        return (((hashCode * 31) + i2) * 31) + i;
     }
 }

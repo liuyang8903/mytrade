@@ -1,77 +1,86 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.ComponentName;
-import android.content.Context;
-import android.content.Intent;
-import android.content.pm.ActivityInfo;
-import android.content.pm.PackageManager;
-import android.os.Build;
-import android.os.Bundle;
-import android.util.Log;
+import defpackage.sf2;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ql1 {
-    public static Intent a(Activity activity) {
-        Intent parentActivityIntent = activity.getParentActivityIntent();
-        if (parentActivityIntent != null) {
-            return parentActivityIntent;
+    public static final boolean a(sf2.e eVar, int i, int i2) {
+        k61.e(eVar, "<this>");
+        Map d = eVar.d();
+        if (!d.containsKey(Integer.valueOf(i))) {
+            return false;
         }
-        String c = c(activity);
-        if (c == null) {
-            return null;
+        Map map = (Map) d.get(Integer.valueOf(i));
+        if (map == null) {
+            map = lh1.h();
         }
-        ComponentName componentName = new ComponentName(activity, c);
-        try {
-            return d(activity, componentName) == null ? Intent.makeMainActivity(componentName) : new Intent().setComponent(componentName);
-        } catch (PackageManager.NameNotFoundException unused) {
-            Log.e("NavUtils", "getParentActivityIntent: bad parentActivityName '" + c + "' in manifest");
-            return null;
+        return map.containsKey(Integer.valueOf(i2));
+    }
+
+    public static final List b(sf2.e eVar, int i, int i2) {
+        k61.e(eVar, "<this>");
+        if (i == i2) {
+            return j20.j();
+        }
+        return c(eVar, new ArrayList(), i2 > i, i, i2);
+    }
+
+    private static final List c(sf2.e eVar, List list, boolean z, int i, int i2) {
+        int i3;
+        boolean z2;
+        while (true) {
+            if (z) {
+                if (i >= i2) {
+                    return list;
+                }
+            } else if (i <= i2) {
+                return list;
+            }
+            i12 e = z ? eVar.e(i) : eVar.f(i);
+            if (e == null) {
+                return null;
+            }
+            Map map = (Map) e.a();
+            Iterator it = ((Iterable) e.b()).iterator();
+            while (it.hasNext()) {
+                i3 = ((Number) it.next()).intValue();
+                if (!z) {
+                    if (i2 <= i3 && i3 < i) {
+                        Object obj = map.get(Integer.valueOf(i3));
+                        k61.b(obj);
+                        list.add(obj);
+                        z2 = true;
+                        break;
+                    }
+                } else if (i + 1 <= i3 && i3 <= i2) {
+                    Object obj2 = map.get(Integer.valueOf(i3));
+                    k61.b(obj2);
+                    list.add(obj2);
+                    z2 = true;
+                    break;
+                }
+            }
+            i3 = i;
+            z2 = false;
+            if (!z2) {
+                return null;
+            }
+            i = i3;
         }
     }
 
-    public static Intent b(Context context, ComponentName componentName) {
-        String d = d(context, componentName);
-        if (d == null) {
-            return null;
+    public static final boolean d(zb0 zb0Var, int i, int i2) {
+        k61.e(zb0Var, "<this>");
+        if (i > i2 && zb0Var.l) {
+            return false;
         }
-        ComponentName componentName2 = new ComponentName(componentName.getPackageName(), d);
-        return d(context, componentName2) == null ? Intent.makeMainActivity(componentName2) : new Intent().setComponent(componentName2);
-    }
-
-    public static String c(Activity activity) {
-        try {
-            return d(activity, activity.getComponentName());
-        } catch (PackageManager.NameNotFoundException e) {
-            throw new IllegalArgumentException(e);
-        }
-    }
-
-    public static String d(Context context, ComponentName componentName) {
-        String string;
-        PackageManager packageManager = context.getPackageManager();
-        int i = Build.VERSION.SDK_INT;
-        ActivityInfo activityInfo = packageManager.getActivityInfo(componentName, i >= 29 ? 269222528 : i >= 24 ? 787072 : 640);
-        String str = activityInfo.parentActivityName;
-        if (str != null) {
-            return str;
-        }
-        Bundle bundle = activityInfo.metaData;
-        if (bundle == null || (string = bundle.getString("android.support.PARENT_ACTIVITY")) == null) {
-            return null;
-        }
-        if (string.charAt(0) != '.') {
-            return string;
-        }
-        return context.getPackageName() + string;
-    }
-
-    public static void e(Activity activity, Intent intent) {
-        activity.navigateUpTo(intent);
-    }
-
-    public static boolean f(Activity activity, Intent intent) {
-        return activity.shouldUpRecreateTask(intent);
+        Set c = zb0Var.c();
+        return zb0Var.k && (c == null || !c.contains(Integer.valueOf(i)));
     }
 }

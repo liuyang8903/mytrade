@@ -8,12 +8,12 @@ import android.graphics.RectF;
 import android.text.TextPaint;
 import android.text.TextUtils;
 import android.util.AttributeSet;
-import defpackage.ro0;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.ms0;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.SelectedRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SelectedExtView extends BaseSelectedView {
     private static final RectF H = new RectF();
@@ -53,11 +53,11 @@ public class SelectedExtView extends BaseSelectedView {
         if (d == 0.0d || selectedRecord == null) {
             return 0.0f;
         }
-        String n = yn2.n(d, selectedRecord.d, 0);
+        String n = c03.n(d, selectedRecord.d, 0);
         Paint paint = BaseSelectedView.v;
         paint.setColor(BaseSelectedView.s);
         paint.setTextSize(BaseSelectedView.D);
-        paint.setTypeface(ro0.a(0, getContext()));
+        paint.setTypeface(ms0.a(0, getContext()));
         TextPaint textPaint = BaseSelectedView.w;
         textPaint.set(paint);
         StringBuilder sb = L;
@@ -94,7 +94,7 @@ public class SelectedExtView extends BaseSelectedView {
             return 0.0f;
         }
         Paint paint = BaseSelectedView.v;
-        paint.setTypeface(ro0.a(3, getContext()));
+        paint.setTypeface(ms0.a(3, getContext()));
         float f2 = rectF.right;
         paint.setTextSize(BaseSelectedView.B);
         float ascent = rectF.top - paint.ascent();
@@ -139,7 +139,7 @@ public class SelectedExtView extends BaseSelectedView {
             double a = selectedRecord.a();
             byte b = selectedRecord.d;
             String[] strArr = J;
-            int v = yn2.v(a, b, strArr);
+            int v = c03.v(a, b, strArr);
             if (v > 0) {
                 rectF.left = getMeasuredWidth() - BaseSelectedView.A;
                 setTextColor(selectedRecord.c());
@@ -153,7 +153,7 @@ public class SelectedExtView extends BaseSelectedView {
             double b2 = selectedRecord.b();
             byte b3 = selectedRecord.d;
             String[] strArr2 = J;
-            int v2 = yn2.v(b2, b3, strArr2);
+            int v2 = c03.v(b2, b3, strArr2);
             if (v2 > 0) {
                 rectF.left = getMeasuredWidth() - (BaseSelectedView.A * 2.0f);
                 rectF.right = (getMeasuredWidth() - BaseSelectedView.A) - (BaseSelectedView.z / 2.0f);
@@ -169,13 +169,13 @@ public class SelectedExtView extends BaseSelectedView {
         Paint paint = BaseSelectedView.v;
         paint.setColor(this.m ? BaseSelectedView.t : BaseSelectedView.p);
         paint.setTextSize(BaseSelectedView.C);
-        paint.setTypeface(ro0.a(2, getContext()));
+        paint.setTypeface(ms0.a(2, getContext()));
         TextPaint textPaint = BaseSelectedView.w;
         textPaint.set(paint);
         float ascent = rectF.top - paint.ascent();
         canvas.drawText(TextUtils.ellipsize(selectedRecord.b, textPaint, rectF.right - rectF.left, TextUtils.TruncateAt.END).toString(), rectF.left, ascent, textPaint);
         paint.setTextSize(BaseSelectedView.D);
-        paint.setTypeface(ro0.a(0, getContext()));
+        paint.setTypeface(ms0.a(0, getContext()));
         textPaint.set(paint);
         paint.setColor(BaseSelectedView.s);
         float descent = rectF.bottom - paint.descent();
@@ -195,7 +195,7 @@ public class SelectedExtView extends BaseSelectedView {
             if (ascent2 > f2) {
                 descent -= (ascent2 - f2) / 2.0f;
             }
-            canvas.drawText(yn2.p(selectedRecord.g()), rectF.left, descent + paint.ascent(), paint);
+            canvas.drawText(c03.p(selectedRecord.g()), rectF.left, descent + paint.ascent(), paint);
         }
     }
 

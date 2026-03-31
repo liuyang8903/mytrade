@@ -1,48 +1,71 @@
 package defpackage;
 
-import android.os.BadParcelableException;
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.content.Context;
+import java.io.File;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class yg3 {
-    private static final ClassLoader a = yg3.class.getClassLoader();
+public final class yg3 {
+    public static final yg3 a = new yg3();
 
-    public static Parcelable a(Parcel parcel, Parcelable.Creator creator) {
-        if (parcel.readInt() == 0) {
-            return null;
-        }
-        return (Parcelable) creator.createFromParcel(parcel);
+    private yg3() {
     }
 
-    public static void b(Parcel parcel) {
-        int dataAvail = parcel.dataAvail();
-        if (dataAvail <= 0) {
-            return;
+    public static final void c(Context context) {
+        String str;
+        String str2;
+        String str3;
+        k61.e(context, "context");
+        yg3 yg3Var = a;
+        if (yg3Var.b(context).exists()) {
+            ge1 e = ge1.e();
+            str = zg3.a;
+            e.a(str, "Migrating WorkDatabase to the no-backup directory");
+            for (Map.Entry entry : yg3Var.d(context).entrySet()) {
+                File file = (File) entry.getKey();
+                File file2 = (File) entry.getValue();
+                if (file.exists()) {
+                    if (file2.exists()) {
+                        ge1 e2 = ge1.e();
+                        str3 = zg3.a;
+                        e2.k(str3, "Over-writing contents of " + file2);
+                    }
+                    String str4 = file.renameTo(file2) ? "Migrated " + file + "to " + file2 : "Renaming " + file + " to " + file2 + " failed";
+                    ge1 e3 = ge1.e();
+                    str2 = zg3.a;
+                    e3.a(str2, str4);
+                }
+            }
         }
-        throw new BadParcelableException("Parcel data not fully consumed, unread size: " + dataAvail);
     }
 
-    public static void c(Parcel parcel, Parcelable parcelable) {
-        if (parcelable == null) {
-            parcel.writeInt(0);
-        } else {
-            parcel.writeInt(1);
-            parcelable.writeToParcel(parcel, 0);
-        }
+    public final File a(Context context) {
+        k61.e(context, "context");
+        File noBackupFilesDir = context.getNoBackupFilesDir();
+        k61.d(noBackupFilesDir, "getNoBackupFilesDir(...)");
+        return noBackupFilesDir;
     }
 
-    public static void d(Parcel parcel, IInterface iInterface) {
-        if (iInterface == null) {
-            parcel.writeStrongBinder(null);
-        } else {
-            parcel.writeStrongBinder(iInterface.asBinder());
-        }
+    public final File b(Context context) {
+        k61.e(context, "context");
+        File databasePath = context.getDatabasePath("androidx.work.workdb");
+        k61.d(databasePath, "getDatabasePath(...)");
+        return databasePath;
     }
 
-    public static boolean e(Parcel parcel) {
-        return parcel.readInt() != 0;
+    public final Map d(Context context) {
+        String[] strArr;
+        k61.e(context, "context");
+        File b = b(context);
+        File a2 = a(context);
+        strArr = zg3.b;
+        LinkedHashMap linkedHashMap = new LinkedHashMap(jc2.a(lh1.e(strArr.length), 16));
+        for (String str : strArr) {
+            i12 a3 = f53.a(new File(b.getPath() + str), new File(a2.getPath() + str));
+            linkedHashMap.put(a3.c(), a3.d());
+        }
+        return lh1.l(linkedHashMap, f53.a(b, a2));
     }
 }

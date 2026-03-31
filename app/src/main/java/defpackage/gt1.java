@@ -1,47 +1,57 @@
 package defpackage;
 
-import java.util.List;
+import android.os.Build;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class gt1 {
-    private final List a;
-    private final Integer b;
-    private final ws1 c;
-    private final int d;
+public final class gt1 extends gc {
+    private static final a c = new a(null);
+    private static final String d;
+    private final int b;
 
-    public gt1(List list, Integer num, ws1 ws1Var, int i) {
-        v11.e(list, "pages");
-        v11.e(ws1Var, "config");
-        this.a = list;
-        this.b = num;
-        this.c = ws1Var;
-        this.d = i;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
     }
 
-    public final Integer a() {
+    static {
+        String i = ge1.i("NetworkNotRoamingCtrlr");
+        k61.d(i, "tagWithPrefix(...)");
+        d = i;
+    }
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public gt1(s60 s60Var) {
+        super(s60Var);
+        k61.e(s60Var, "tracker");
+        this.b = 7;
+    }
+
+    @Override // defpackage.p60
+    public boolean c(aj3 aj3Var) {
+        k61.e(aj3Var, "workSpec");
+        return aj3Var.j.f() == yt1.p;
+    }
+
+    @Override // defpackage.gc
+    protected int e() {
         return this.b;
     }
 
-    public final List b() {
-        return this.a;
-    }
-
-    public boolean equals(Object obj) {
-        if (!(obj instanceof gt1)) {
-            return false;
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.gc
+    /* renamed from: g, reason: merged with bridge method [inline-methods] */
+    public boolean f(ut1 ut1Var) {
+        k61.e(ut1Var, "value");
+        if (Build.VERSION.SDK_INT >= 24) {
+            return (ut1Var.a() && ut1Var.c()) ? false : true;
         }
-        gt1 gt1Var = (gt1) obj;
-        return v11.a(this.a, gt1Var.a) && v11.a(this.b, gt1Var.b) && v11.a(this.c, gt1Var.c) && this.d == gt1Var.d;
-    }
-
-    public int hashCode() {
-        int hashCode = this.a.hashCode();
-        Integer num = this.b;
-        return hashCode + (num != null ? num.hashCode() : 0) + this.c.hashCode() + this.d;
-    }
-
-    public String toString() {
-        return "PagingState(pages=" + this.a + ", anchorPosition=" + this.b + ", config=" + this.c + ", leadingPlaceholderCount=" + this.d + ')';
+        ge1.e().a(d, "Not-roaming network constraint is not supported before API 24, only checking for connected state.");
+        return !ut1Var.a();
     }
 }

@@ -1,58 +1,23 @@
 package defpackage;
 
-import java.util.NoSuchElementException;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class i93 extends q93 {
-    private final int m;
-    private int n;
+public class i93 {
+    public long a;
+    public String b;
+    public String c;
+    public String d;
+    public String e;
+    public String f;
+    public String g;
 
-    protected i93(int i, int i2) {
-        g93.b(i2, i, "index");
-        this.m = i;
-        this.n = i2;
-    }
-
-    protected abstract Object b(int i);
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final boolean hasNext() {
-        return this.n < this.m;
-    }
-
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.n > 0;
-    }
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final Object next() {
-        if (!hasNext()) {
-            throw new NoSuchElementException();
-        }
-        int i = this.n;
-        this.n = i + 1;
-        return b(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.n;
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        if (!hasPrevious()) {
-            throw new NoSuchElementException();
-        }
-        int i = this.n - 1;
-        this.n = i;
-        return b(i);
-    }
-
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.n - 1;
+    public i93(long j, String str, String str2, String str3, String str4, String str5, String str6) {
+        this.a = j;
+        this.b = str;
+        this.c = str2;
+        this.d = str3;
+        this.e = str4;
+        this.f = str5;
+        this.g = str6;
     }
 }

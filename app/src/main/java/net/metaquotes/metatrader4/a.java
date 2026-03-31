@@ -5,219 +5,225 @@ import android.app.Service;
 import android.view.View;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.x;
-import defpackage.a4;
-import defpackage.ad2;
-import defpackage.ah;
-import defpackage.an;
-import defpackage.aq2;
-import defpackage.at;
-import defpackage.ax;
-import defpackage.b3;
-import defpackage.bd2;
-import defpackage.bh;
-import defpackage.bh1;
-import defpackage.bn;
-import defpackage.bx;
-import defpackage.bz1;
-import defpackage.c3;
-import defpackage.ca1;
-import defpackage.cd2;
-import defpackage.cf0;
-import defpackage.ch;
-import defpackage.ck;
-import defpackage.cn;
-import defpackage.cx;
-import defpackage.cz;
-import defpackage.d82;
-import defpackage.da2;
-import defpackage.dc;
-import defpackage.dd2;
-import defpackage.df0;
-import defpackage.dh;
-import defpackage.dh0;
-import defpackage.dm;
-import defpackage.dn;
-import defpackage.dp2;
-import defpackage.dw2;
-import defpackage.dz;
-import defpackage.e62;
-import defpackage.ee2;
-import defpackage.eh1;
-import defpackage.ep2;
+import defpackage.a52;
+import defpackage.a90;
+import defpackage.ag1;
+import defpackage.ah1;
+import defpackage.ar;
+import defpackage.az;
+import defpackage.az2;
+import defpackage.b22;
+import defpackage.bg1;
+import defpackage.c00;
+import defpackage.cb3;
+import defpackage.ch0;
+import defpackage.cl;
+import defpackage.cn1;
+import defpackage.co;
+import defpackage.co0;
+import defpackage.co2;
+import defpackage.cz2;
+import defpackage.d00;
+import defpackage.d42;
+import defpackage.de0;
+import defpackage.do2;
+import defpackage.dr;
+import defpackage.dt1;
+import defpackage.dx;
+import defpackage.dy;
+import defpackage.dy0;
+import defpackage.e00;
+import defpackage.e42;
+import defpackage.ea1;
+import defpackage.ed3;
+import defpackage.ef1;
+import defpackage.eo2;
+import defpackage.eq;
 import defpackage.er;
-import defpackage.eu0;
-import defpackage.ez1;
-import defpackage.f60;
-import defpackage.f62;
-import defpackage.fa1;
-import defpackage.fc;
-import defpackage.fr0;
-import defpackage.ft0;
+import defpackage.et2;
+import defpackage.f00;
+import defpackage.f11;
+import defpackage.f4;
+import defpackage.f7;
+import defpackage.fe0;
+import defpackage.fl;
+import defpackage.fm1;
+import defpackage.fn1;
+import defpackage.fo;
+import defpackage.fo2;
+import defpackage.fp;
+import defpackage.fr;
+import defpackage.fs;
+import defpackage.ft2;
 import defpackage.fy;
-import defpackage.fy0;
-import defpackage.g51;
-import defpackage.g62;
-import defpackage.ga1;
-import defpackage.gg1;
+import defpackage.g00;
+import defpackage.gk1;
+import defpackage.gl;
+import defpackage.gl1;
+import defpackage.gp;
+import defpackage.gp2;
 import defpackage.gq;
-import defpackage.gy;
-import defpackage.gy0;
-import defpackage.h62;
-import defpackage.hc0;
-import defpackage.hk;
-import defpackage.hm;
-import defpackage.hn0;
-import defpackage.hr1;
-import defpackage.hs1;
-import defpackage.hu;
-import defpackage.hy;
-import defpackage.hz;
-import defpackage.i60;
-import defpackage.i7;
-import defpackage.ib1;
-import defpackage.if0;
+import defpackage.gr;
+import defpackage.gs;
+import defpackage.gt2;
+import defpackage.gz;
+import defpackage.h00;
+import defpackage.h02;
+import defpackage.h11;
+import defpackage.h4;
+import defpackage.h93;
+import defpackage.hf1;
+import defpackage.hk1;
+import defpackage.hp;
+import defpackage.hs;
+import defpackage.ht2;
+import defpackage.hv0;
+import defpackage.hz1;
+import defpackage.i00;
+import defpackage.ic;
 import defpackage.if1;
-import defpackage.if2;
-import defpackage.il0;
-import defpackage.iq;
-import defpackage.ir1;
-import defpackage.iy;
-import defpackage.j60;
+import defpackage.ih;
+import defpackage.ih0;
+import defpackage.ik0;
+import defpackage.ik1;
+import defpackage.il;
+import defpackage.im2;
+import defpackage.ip;
+import defpackage.iy0;
+import defpackage.iz1;
+import defpackage.j7;
+import defpackage.j93;
 import defpackage.ja1;
-import defpackage.jb2;
-import defpackage.jc;
-import defpackage.jc0;
-import defpackage.jr1;
-import defpackage.jz2;
-import defpackage.k60;
-import defpackage.k62;
-import defpackage.ke1;
-import defpackage.kk;
-import defpackage.kn;
-import defpackage.kr1;
+import defpackage.jg2;
+import defpackage.jh0;
+import defpackage.jk1;
+import defpackage.jl;
+import defpackage.jx0;
+import defpackage.jz1;
+import defpackage.ka1;
+import defpackage.kc;
+import defpackage.kd3;
+import defpackage.kg1;
+import defpackage.kg2;
+import defpackage.kl;
 import defpackage.kx;
-import defpackage.kz;
-import defpackage.l4;
-import defpackage.l51;
-import defpackage.l60;
-import defpackage.le1;
-import defpackage.lq;
-import defpackage.lr1;
-import defpackage.lw;
-import defpackage.lx2;
-import defpackage.lz;
-import defpackage.m51;
+import defpackage.kz1;
+import defpackage.l11;
+import defpackage.l93;
+import defpackage.la1;
+import defpackage.lf1;
+import defpackage.lg2;
+import defpackage.lh;
+import defpackage.lr;
+import defpackage.lt0;
+import defpackage.lu;
+import defpackage.lz1;
+import defpackage.m13;
+import defpackage.m23;
 import defpackage.m7;
+import defpackage.m70;
+import defpackage.m82;
 import defpackage.ma1;
-import defpackage.mc;
-import defpackage.md2;
-import defpackage.me1;
-import defpackage.mn;
-import defpackage.mp;
-import defpackage.mq;
-import defpackage.mr1;
-import defpackage.mx;
-import defpackage.my1;
-import defpackage.mz;
-import defpackage.n4;
-import defpackage.n51;
-import defpackage.na1;
-import defpackage.nb1;
-import defpackage.ne1;
-import defpackage.nk;
-import defpackage.no;
-import defpackage.np0;
-import defpackage.nq;
-import defpackage.nr;
-import defpackage.nw1;
-import defpackage.nz;
-import defpackage.nz1;
-import defpackage.o51;
-import defpackage.o91;
-import defpackage.oa1;
-import defpackage.ok;
-import defpackage.oo;
-import defpackage.op;
-import defpackage.oq;
-import defpackage.or;
-import defpackage.or1;
-import defpackage.oy;
-import defpackage.oz;
-import defpackage.p7;
-import defpackage.pa1;
-import defpackage.pe2;
+import defpackage.mg2;
+import defpackage.mh;
+import defpackage.mm;
+import defpackage.mr;
+import defpackage.mz1;
+import defpackage.n13;
+import defpackage.n7;
+import defpackage.n9;
+import defpackage.n93;
+import defpackage.nb3;
+import defpackage.ne2;
+import defpackage.nf1;
+import defpackage.nh;
+import defpackage.oc;
+import defpackage.of1;
+import defpackage.oh0;
+import defpackage.oo2;
+import defpackage.oq2;
+import defpackage.oz1;
+import defpackage.p21;
+import defpackage.p70;
+import defpackage.p82;
+import defpackage.pd2;
+import defpackage.pf1;
+import defpackage.pg1;
 import defpackage.pm2;
-import defpackage.po;
-import defpackage.pr;
-import defpackage.pr1;
-import defpackage.pz;
-import defpackage.pz2;
-import defpackage.q7;
-import defpackage.q9;
-import defpackage.qa1;
-import defpackage.qb2;
-import defpackage.qd2;
-import defpackage.qk;
-import defpackage.qo;
-import defpackage.qz;
-import defpackage.ra1;
-import defpackage.re0;
-import defpackage.rk;
-import defpackage.rq0;
-import defpackage.rv2;
-import defpackage.sa1;
-import defpackage.sb;
-import defpackage.sb1;
-import defpackage.sh1;
-import defpackage.sk;
-import defpackage.sv1;
-import defpackage.sw;
-import defpackage.sw0;
-import defpackage.t42;
+import defpackage.pu0;
+import defpackage.pz1;
+import defpackage.q21;
+import defpackage.q3;
+import defpackage.q70;
+import defpackage.qe1;
+import defpackage.qf1;
+import defpackage.qj0;
+import defpackage.r4;
+import defpackage.r70;
+import defpackage.rb3;
+import defpackage.rc;
+import defpackage.rd0;
+import defpackage.re2;
+import defpackage.rf1;
+import defpackage.rg2;
+import defpackage.s2;
+import defpackage.s3;
+import defpackage.s70;
+import defpackage.sd0;
+import defpackage.se2;
+import defpackage.sf1;
+import defpackage.sn;
+import defpackage.so2;
+import defpackage.sp2;
+import defpackage.sq0;
+import defpackage.sw1;
+import defpackage.sx;
+import defpackage.t3;
+import defpackage.t93;
 import defpackage.ta1;
-import defpackage.tb0;
-import defpackage.tb1;
-import defpackage.tm1;
-import defpackage.tq;
+import defpackage.td0;
+import defpackage.tf1;
+import defpackage.ti2;
+import defpackage.tn;
+import defpackage.tn1;
 import defpackage.tt;
-import defpackage.tt1;
-import defpackage.tv1;
-import defpackage.tv2;
-import defpackage.ua1;
-import defpackage.ub0;
-import defpackage.ub1;
-import defpackage.ul;
-import defpackage.uq;
-import defpackage.uw0;
-import defpackage.v51;
-import defpackage.v70;
-import defpackage.vb0;
-import defpackage.vh0;
-import defpackage.vm2;
-import defpackage.vv2;
-import defpackage.vx2;
-import defpackage.w4;
-import defpackage.we0;
+import defpackage.tx;
+import defpackage.u2;
+import defpackage.uf1;
+import defpackage.ug1;
+import defpackage.uk;
+import defpackage.un;
+import defpackage.ut0;
+import defpackage.ux;
+import defpackage.uy2;
+import defpackage.uz;
+import defpackage.v2;
+import defpackage.vf1;
+import defpackage.vg1;
+import defpackage.vk2;
+import defpackage.vm;
+import defpackage.vn;
+import defpackage.vz;
+import defpackage.wb;
+import defpackage.wf1;
+import defpackage.wg0;
 import defpackage.wg1;
-import defpackage.wp0;
-import defpackage.x3;
-import defpackage.x32;
-import defpackage.x42;
-import defpackage.xa1;
-import defpackage.xb1;
-import defpackage.xm2;
-import defpackage.xv2;
-import defpackage.y20;
-import defpackage.y42;
-import defpackage.ya1;
-import defpackage.yg1;
-import defpackage.yw0;
-import defpackage.z2;
-import defpackage.z3;
-import defpackage.z92;
-import defpackage.za1;
-import defpackage.zt0;
-import defpackage.zx2;
+import defpackage.wr;
+import defpackage.x72;
+import defpackage.x82;
+import defpackage.xm1;
+import defpackage.xy;
+import defpackage.y30;
+import defpackage.yq;
+import defpackage.yy;
+import defpackage.zf1;
+import defpackage.zk;
+import defpackage.zk2;
+import defpackage.zm;
+import defpackage.zm1;
+import defpackage.zu;
+import defpackage.zy;
+import defpackage.zz;
 import java.util.Collections;
 import java.util.Map;
 import java.util.Set;
@@ -242,16 +248,17 @@ import net.metaquotes.channels.PushJobService;
 import net.metaquotes.channels.PushMessagesFragment;
 import net.metaquotes.channels.SocketChatEngine;
 import net.metaquotes.channels.a1;
+import net.metaquotes.channels.a2;
 import net.metaquotes.channels.b1;
-import net.metaquotes.channels.b2;
+import net.metaquotes.channels.c2;
 import net.metaquotes.channels.d1;
-import net.metaquotes.channels.d2;
 import net.metaquotes.channels.e0;
-import net.metaquotes.channels.e1;
+import net.metaquotes.channels.e2;
+import net.metaquotes.channels.f1;
 import net.metaquotes.channels.g0;
-import net.metaquotes.channels.g2;
 import net.metaquotes.channels.h0;
-import net.metaquotes.channels.i2;
+import net.metaquotes.channels.h2;
+import net.metaquotes.channels.j2;
 import net.metaquotes.channels.l0;
 import net.metaquotes.channels.m0;
 import net.metaquotes.channels.p0;
@@ -264,9 +271,9 @@ import net.metaquotes.channels.x0;
 import net.metaquotes.channels.y;
 import net.metaquotes.channels.y0;
 import net.metaquotes.channels.z0;
-import net.metaquotes.channels.z1;
 import net.metaquotes.metatrader4.notification.FCMService;
 import net.metaquotes.metatrader4.ui.MainActivity;
+import net.metaquotes.metatrader4.ui.StartupErrorActivity;
 import net.metaquotes.metatrader4.ui.about.ContactDevFragment;
 import net.metaquotes.metatrader4.ui.accounts.AccountParamsFragment;
 import net.metaquotes.metatrader4.ui.accounts.AccountTypeFragment;
@@ -312,171 +319,53 @@ import net.metaquotes.metatrader4.ui.trade.OrderFragment;
 import net.metaquotes.metatrader4.ui.trade.OrderSendFragment;
 import net.metaquotes.metatrader4.ui.trade.TradeFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.metatrader4.a$a, reason: collision with other inner class name */
-    private static final class C0131a implements z2 {
+    private static final class C0121a implements s2 {
         private final j a;
         private final d b;
         private Activity c;
 
-        @Override // defpackage.z2
+        @Override // defpackage.s2
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public C0131a a(Activity activity) {
-            this.c = (Activity) nw1.b(activity);
+        public C0121a a(Activity activity) {
+            this.c = (Activity) a52.b(activity);
             return this;
         }
 
-        @Override // defpackage.z2
+        @Override // defpackage.s2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public ma1 build() {
-            nw1.a(this.c, Activity.class);
+        public nf1 build() {
+            a52.a(this.c, Activity.class);
             return new b(this.a, this.b, this.c);
         }
 
-        private C0131a(j jVar, d dVar) {
+        private C0121a(j jVar, d dVar) {
             this.a = jVar;
             this.b = dVar;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class b extends ma1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class c implements q3 {
         private final j a;
-        private final d b;
-        private final b c = this;
-        my1 d;
+        private ti2 b;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        /* renamed from: net.metaquotes.metatrader4.a$b$a, reason: collision with other inner class name */
-        private static final class C0132a implements my1 {
-            private final j a;
-            private final d b;
-            private final b c;
-            private final int d;
-
-            C0132a(j jVar, d dVar, b bVar, int i) {
-                this.a = jVar;
-                this.b = dVar;
-                this.c = bVar;
-                this.d = i;
-            }
-
-            @Override // defpackage.ny1
-            public Object get() {
-                if (this.d == 0) {
-                    return new bh1(this.c.o(), this.a.v(), new m7());
-                }
-                throw new AssertionError(this.d);
-            }
-        }
-
-        b(j jVar, d dVar, Activity activity) {
-            this.a = jVar;
-            this.b = dVar;
-            h(activity);
-        }
-
-        private void h(Activity activity) {
-            this.d = new C0132a(this.a, this.b, this.c, 0);
-        }
-
-        private MainActivity i(MainActivity mainActivity) {
-            if1.c(mainActivity, (rq0) this.a.n.get());
-            if1.a(mainActivity, n());
-            if1.b(mainActivity, m());
-            ib1.b(mainActivity, (NotificationsBase) this.a.d.get());
-            ib1.a(mainActivity, (d2) this.a.k.get());
-            ib1.c(mainActivity, p());
-            return mainActivity;
-        }
-
-        private MetaTraderBaseActivity j(MetaTraderBaseActivity metaTraderBaseActivity) {
-            if1.c(metaTraderBaseActivity, (rq0) this.a.n.get());
-            if1.a(metaTraderBaseActivity, n());
-            if1.b(metaTraderBaseActivity, m());
-            return metaTraderBaseActivity;
-        }
-
-        @Override // ub0.a
-        public ub0.c a() {
-            return vb0.a(b(), new m(this.a, this.b));
-        }
-
-        @Override // qv0.c
-        public Map b() {
-            return v51.a(xb1.b(15).c(dh.a, Boolean.valueOf(bh.a())).c(dn.a, Boolean.valueOf(bn.a())).c(qo.a, Boolean.valueOf(oo.a())).c(oq.a, Boolean.valueOf(mq.a())).c(pr.a, Boolean.valueOf(nr.a())).c(cx.a, Boolean.valueOf(ax.a())).c(iy.a, Boolean.valueOf(gy.a())).c(mz.a, Boolean.valueOf(kz.a())).c(qz.a, Boolean.valueOf(oz.a())).c(l60.a, Boolean.valueOf(j60.a())).c(o51.a, Boolean.valueOf(m51.a())).c(ub1.a, Boolean.valueOf(sb1.a())).c(ne1.a, Boolean.valueOf(le1.a())).c(kr1.a, Boolean.valueOf(ir1.a())).c(dd2.a, Boolean.valueOf(bd2.a())).a());
-        }
-
-        @Override // defpackage.hf1
-        public void c(MetaTraderBaseActivity metaTraderBaseActivity) {
-            j(metaTraderBaseActivity);
-        }
-
-        @Override // defpackage.hb1
-        public void d(MainActivity mainActivity) {
-            i(mainActivity);
-        }
-
-        @Override // mx2.b
-        public lx2 e() {
-            return new k(this.a, this.b, this.c);
-        }
-
-        @Override // qv0.c
-        public vx2 f() {
-            return new m(this.a, this.b);
-        }
-
-        @Override // xp0.a
-        public wp0 g() {
-            return new f(this.a, this.b, this.c);
-        }
-
-        za1 k() {
-            return new za1(this.d);
-        }
-
-        sh1 l() {
-            return new sh1(new rk(), new ck(), this.a.l());
-        }
-
-        hs1 m() {
-            return new hs1((e62) this.a.o.get());
-        }
-
-        Set n() {
-            return qd2.c(3).a(this.a.w()).a((b3) this.a.p.get()).a((b3) this.a.q.get()).b();
-        }
-
-        Set o() {
-            return qd2.c(2).a(new tm1()).a(new tb0()).b();
-        }
-
-        rv2 p() {
-            return new rv2((d2) this.a.k.get(), l(), this.d, k());
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class c implements x3 {
-        private final j a;
-        private d82 b;
-
-        @Override // defpackage.x3
+        @Override // defpackage.q3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public na1 build() {
-            nw1.a(this.b, d82.class);
-            return new d(this.a, new x42(), this.b);
+        public of1 build() {
+            a52.a(this.b, ti2.class);
+            return new d(this.a, new re2(), this.b);
         }
 
-        @Override // defpackage.x3
+        @Override // defpackage.q3
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public c a(d82 d82Var) {
-            this.b = (d82) nw1.b(d82Var);
+        public c a(ti2 ti2Var) {
+            this.b = (ti2) a52.b(ti2Var);
             return this;
         }
 
@@ -485,76 +374,76 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class d extends na1 {
-        private final x42 a;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class d extends of1 {
+        private final re2 a;
         private final j b;
         private final d c = this;
-        my1 d;
-        my1 e;
+        x72 d;
+        x72 e;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.a$d$a, reason: collision with other inner class name */
-        private static final class C0133a implements my1 {
+        private static final class C0123a implements x72 {
             private final j a;
             private final d b;
             private final int c;
 
-            C0133a(j jVar, d dVar, int i) {
+            C0123a(j jVar, d dVar, int i) {
                 this.a = jVar;
                 this.b = dVar;
                 this.c = i;
             }
 
-            @Override // defpackage.ny1
+            @Override // defpackage.y72
             public Object get() {
                 int i = this.c;
                 if (i == 0) {
-                    return z3.a();
+                    return s3.a();
                 }
                 if (i == 1) {
-                    return y42.a(this.b.a, q7.a(this.a.a));
+                    return se2.a(this.b.a, n7.a(this.a.a));
                 }
                 throw new AssertionError(this.c);
             }
         }
 
-        d(j jVar, x42 x42Var, d82 d82Var) {
+        d(j jVar, re2 re2Var, ti2 ti2Var) {
             this.b = jVar;
-            this.a = x42Var;
-            d(x42Var, d82Var);
+            this.a = re2Var;
+            d(re2Var, ti2Var);
         }
 
-        private void d(x42 x42Var, d82 d82Var) {
-            this.d = re0.c(new C0133a(this.b, this.c, 0));
-            this.e = re0.c(new C0133a(this.b, this.c, 1));
+        private void d(re2 re2Var, ti2 ti2Var) {
+            this.d = wg0.c(new C0123a(this.b, this.c, 0));
+            this.e = wg0.c(new C0123a(this.b, this.c, 1));
         }
 
-        @Override // y3.d
-        public a4 a() {
-            return (a4) this.d.get();
+        @Override // r3.d
+        public t3 a() {
+            return (t3) this.d.get();
         }
 
-        @Override // a3.a
-        public z2 b() {
-            return new C0131a(this.b, this.c);
+        @Override // t2.a
+        public s2 b() {
+            return new C0121a(this.b, this.c);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class e {
-        private p7 a;
-        private f62 b;
+        private m7 a;
+        private kg2 b;
 
-        public e a(p7 p7Var) {
-            this.a = (p7) nw1.b(p7Var);
+        public e a(m7 m7Var) {
+            this.a = (m7) a52.b(m7Var);
             return this;
         }
 
-        public qa1 b() {
-            nw1.a(this.a, p7.class);
+        public rf1 b() {
+            a52.a(this.a, m7.class);
             if (this.b == null) {
-                this.b = new f62();
+                this.b = new kg2();
             }
             return new j(this.a, this.b);
         }
@@ -563,24 +452,24 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class f implements wp0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class f implements ut0 {
         private final j a;
         private final d b;
         private final b c;
         private Fragment d;
 
-        @Override // defpackage.wp0
+        @Override // defpackage.ut0
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public oa1 build() {
-            nw1.a(this.d, Fragment.class);
+        public pf1 build() {
+            a52.a(this.d, Fragment.class);
             return new g(this.a, this.b, this.c, this.d);
         }
 
-        @Override // defpackage.wp0
+        @Override // defpackage.ut0
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public f a(Fragment fragment) {
-            this.d = (Fragment) nw1.b(fragment);
+            this.d = (Fragment) a52.b(fragment);
             return this;
         }
 
@@ -591,22 +480,22 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class h implements md2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class h implements oo2 {
         private final j a;
         private Service b;
 
-        @Override // defpackage.md2
+        @Override // defpackage.oo2
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public pa1 build() {
-            nw1.a(this.b, Service.class);
+        public qf1 build() {
+            a52.a(this.b, Service.class);
             return new i(this.a, this.b);
         }
 
-        @Override // defpackage.md2
+        @Override // defpackage.oo2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public h a(Service service) {
-            this.b = (Service) nw1.b(service);
+            this.b = (Service) a52.b(service);
             return this;
         }
 
@@ -615,8 +504,8 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class i extends pa1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class i extends qf1 {
         private final j a;
         private final i b = this;
 
@@ -625,371 +514,394 @@ public abstract class a {
         }
 
         private FCMService c(FCMService fCMService) {
-            il0.b(fCMService, new hn0());
-            il0.a(fCMService, (b2) this.a.m.get());
+            co0.b(fCMService, new sq0());
+            co0.a(fCMService, (c2) this.a.m.get());
             return fCMService;
         }
 
         private PushJobService d(PushJobService pushJobService) {
-            ez1.a(pushJobService, (b2) this.a.m.get());
+            p82.a(pushJobService, (c2) this.a.m.get());
             return pushJobService;
         }
 
-        @Override // defpackage.dz1
+        @Override // defpackage.o82
         public void a(PushJobService pushJobService) {
             d(pushJobService);
         }
 
-        @Override // defpackage.hl0
+        @Override // defpackage.bo0
         public void b(FCMService fCMService) {
             c(fCMService);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class j extends qa1 {
-        my1 A;
-        private final p7 a;
-        private final f62 b;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class j extends rf1 {
+        x72 A;
+        private final m7 a;
+        private final kg2 b;
         private final j c = this;
-        my1 d;
-        my1 e;
-        my1 f;
-        my1 g;
-        my1 h;
-        my1 i;
-        my1 j;
-        my1 k;
-        my1 l;
-        my1 m;
-        my1 n;
-        my1 o;
-        my1 p;
-        my1 q;
-        my1 r;
-        my1 s;
-        my1 t;
-        my1 u;
-        my1 v;
-        my1 w;
-        my1 x;
-        my1 y;
-        my1 z;
+        x72 d;
+        x72 e;
+        x72 f;
+        x72 g;
+        x72 h;
+        x72 i;
+        x72 j;
+        x72 k;
+        x72 l;
+        x72 m;
+        x72 n;
+        x72 o;
+        x72 p;
+        x72 q;
+        x72 r;
+        x72 s;
+        x72 t;
+        x72 u;
+        x72 v;
+        x72 w;
+        x72 x;
+        x72 y;
+        x72 z;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.a$j$a, reason: collision with other inner class name */
-        private static final class C0134a implements my1 {
+        private static final class C0124a implements x72 {
             private final j a;
             private final int b;
 
-            C0134a(j jVar, int i) {
+            C0124a(j jVar, int i) {
                 this.a = jVar;
                 this.b = i;
             }
 
-            @Override // defpackage.ny1
+            @Override // defpackage.y72
             public Object get() {
                 switch (this.b) {
                     case 0:
-                        return new b2(q7.a(this.a.a), (NotificationsBase) this.a.d.get(), (d2) this.a.k.get(), this.a.s(), this.a.L(), (jb2) this.a.l.get(), new ok(), new kk(), this.a.K(), this.a.J());
+                        return new c2(n7.a(this.a.a), (NotificationsBase) this.a.d.get(), (e2) this.a.k.get(), this.a.s(), this.a.L(), (im2) this.a.l.get(), new gl(), new cl(), this.a.K(), this.a.J());
                     case 1:
-                        return new NotificationsBase(this.a.k());
+                        return new NotificationsBase();
                     case 2:
-                        return new d2(q7.a(this.a.a), this.a.T(), new ck(), (DownloadDispatcher) this.a.g.get(), this.a.u(), (z1) this.a.f.get(), (pz2) this.a.h.get(), this.a.r(), this.a.k(), new kk(), (d1) this.a.j.get());
+                        return new e2(n7.a(this.a.a), this.a.V(), new uk(), (DownloadDispatcher) this.a.g.get(), this.a.u(), (a2) this.a.f.get(), (kd3) this.a.h.get(), this.a.r(), this.a.k(), new cl(), (d1) this.a.j.get());
                     case 3:
-                        return new gg1(q7.a(this.a.a));
+                        return new fm1(n7.a(this.a.a));
                     case 4:
-                        return new z1(this.a.k());
+                        return new a2(this.a.k());
                     case 5:
-                        return new DownloadDispatcher((pz2) this.a.h.get(), q7.a(this.a.a), (gg1) this.a.e.get(), this.a.u(), new kk(), this.a.k());
+                        return new DownloadDispatcher((kd3) this.a.h.get(), n7.a(this.a.a), (fm1) this.a.e.get(), this.a.u(), new cl(), this.a.k());
                     case 6:
-                        return new pz2((gg1) this.a.e.get(), re0.b(this.a.g));
+                        return new kd3((fm1) this.a.e.get(), wg0.b(this.a.g));
                     case 7:
-                        return new fy0();
+                        return new p21();
                     case 8:
-                        return new d1(this.a.T(), new ok(), (q9) this.a.i.get(), new kk(), new yg1(), this.a.v(), new at(), new sk());
+                        return new d1(this.a.V(), new gl(), (n9) this.a.i.get(), new cl(), new zm1(), this.a.v(), new tt(), new kl());
                     case 9:
-                        return new jb2(new hn0(), new sk(), new yg1(), this.a.v(), new ee2(), this.a.U());
+                        return new im2(new sq0(), new kl(), new zm1(), this.a.v(), new gp2(), this.a.W());
                     case 10:
-                        return h62.a(this.a.b, (rq0) this.a.n.get());
+                        return mg2.a(this.a.b, (pu0) this.a.n.get());
                     case 11:
-                        return new rq0(q7.a(this.a.a));
+                        return new pu0(n7.a(this.a.a));
                     case 12:
-                        return new qk(q7.a(this.a.a));
+                        return new il(n7.a(this.a.a));
                     case 13:
-                        return new nb1();
+                        return new pg1();
                     case 14:
-                        return new hz((d2) this.a.k.get(), new cz(), (dp2) this.a.r.get());
+                        return new zz((e2) this.a.k.get(), new uz(), (m13) this.a.r.get());
                     case 15:
-                        return new ep2();
+                        return new n13();
                     case 16:
-                        return new i7();
+                        return new f7();
                     case 17:
-                        return new sb((d2) this.a.k.get());
+                        return new wb((e2) this.a.k.get());
                     case 18:
-                        return new bh1(this.a.S(), this.a.v(), new m7());
+                        return new cn1(this.a.T(), this.a.v(), new j7());
                     case 19:
-                        return new er((d2) this.a.k.get(), (NotificationsBase) this.a.d.get(), this.a.m(), (dp2) this.a.r.get());
+                        return new wr((e2) this.a.k.get(), (NotificationsBase) this.a.d.get(), this.a.m(), (m13) this.a.r.get());
                     case 20:
-                        return new e1();
+                        return new f1();
                     case 21:
-                        return new ah(q7.a(this.a.a));
+                        return new ih(n7.a(this.a.a));
                     case 22:
-                        return new gy0();
+                        return new q21();
                     default:
                         throw new AssertionError(this.b);
                 }
             }
         }
 
-        j(p7 p7Var, f62 f62Var) {
-            this.a = p7Var;
-            this.b = f62Var;
-            B(p7Var, f62Var);
+        j(m7 m7Var, kg2 kg2Var) {
+            this.a = m7Var;
+            this.b = kg2Var;
+            B(m7Var, kg2Var);
         }
 
-        private void B(p7 p7Var, f62 f62Var) {
-            this.d = re0.c(new C0134a(this.c, 1));
-            this.e = re0.c(new C0134a(this.c, 3));
-            this.f = re0.c(new C0134a(this.c, 4));
-            this.g = new hc0();
-            this.h = re0.c(new C0134a(this.c, 6));
-            hc0.a(this.g, re0.c(new C0134a(this.c, 5)));
-            this.i = re0.c(new C0134a(this.c, 7));
-            this.j = re0.c(new C0134a(this.c, 8));
-            this.k = re0.c(new C0134a(this.c, 2));
-            this.l = re0.c(new C0134a(this.c, 9));
-            this.m = re0.c(new C0134a(this.c, 0));
-            this.n = re0.c(new C0134a(this.c, 11));
-            this.o = re0.c(new C0134a(this.c, 10));
-            this.p = re0.c(new C0134a(this.c, 12));
-            this.q = re0.c(new C0134a(this.c, 13));
-            this.r = re0.c(new C0134a(this.c, 15));
-            this.s = re0.c(new C0134a(this.c, 14));
-            this.t = re0.c(new C0134a(this.c, 16));
-            this.u = re0.c(new C0134a(this.c, 17));
-            this.v = new C0134a(this.c, 18);
-            this.w = re0.c(new C0134a(this.c, 19));
-            this.x = re0.c(new C0134a(this.c, 20));
-            this.y = re0.c(new C0134a(this.c, 21));
-            C0134a c0134a = new C0134a(this.c, 22);
-            this.z = c0134a;
-            this.A = re0.c(c0134a);
+        private void B(m7 m7Var, kg2 kg2Var) {
+            this.d = wg0.c(new C0124a(this.c, 1));
+            this.e = wg0.c(new C0124a(this.c, 3));
+            this.f = wg0.c(new C0124a(this.c, 4));
+            this.g = new de0();
+            this.h = wg0.c(new C0124a(this.c, 6));
+            de0.a(this.g, wg0.c(new C0124a(this.c, 5)));
+            this.i = wg0.c(new C0124a(this.c, 7));
+            this.j = wg0.c(new C0124a(this.c, 8));
+            this.k = wg0.c(new C0124a(this.c, 2));
+            this.l = wg0.c(new C0124a(this.c, 9));
+            this.m = wg0.c(new C0124a(this.c, 0));
+            this.n = wg0.c(new C0124a(this.c, 11));
+            this.o = wg0.c(new C0124a(this.c, 10));
+            this.p = wg0.c(new C0124a(this.c, 12));
+            this.q = wg0.c(new C0124a(this.c, 13));
+            this.r = wg0.c(new C0124a(this.c, 15));
+            this.s = wg0.c(new C0124a(this.c, 14));
+            this.t = wg0.c(new C0124a(this.c, 16));
+            this.u = wg0.c(new C0124a(this.c, 17));
+            this.v = new C0124a(this.c, 18);
+            this.w = wg0.c(new C0124a(this.c, 19));
+            this.x = wg0.c(new C0124a(this.c, 20));
+            this.y = wg0.c(new C0124a(this.c, 21));
+            C0124a c0124a = new C0124a(this.c, 22);
+            this.z = c0124a;
+            this.A = wg0.c(c0124a);
         }
 
         private EmptyDataStub C(EmptyDataStub emptyDataStub) {
-            vh0.a(emptyDataStub, (e62) this.o.get());
+            ik0.a(emptyDataStub, (jg2) this.o.get());
             return emptyDataStub;
         }
 
         private MT4Application D(MT4Application mT4Application) {
-            net.metaquotes.metatrader4.c.a(mT4Application, (d2) this.k.get());
-            net.metaquotes.metatrader4.c.b(mT4Application, (jb2) this.l.get());
+            vf1.a(mT4Application, (e2) this.k.get());
+            vf1.c(mT4Application, (im2) this.l.get());
+            vf1.b(mT4Application, (NotificationsBase) this.d.get());
             return mT4Application;
         }
 
         private PushEventReceiver E(PushEventReceiver pushEventReceiver) {
-            bz1.a(pushEventReceiver, (b2) this.m.get());
+            m82.a(pushEventReceiver, (c2) this.m.get());
             return pushEventReceiver;
         }
 
-        sw0 A() {
-            return new sw0(new vv2(), new uw0());
+        f11 A() {
+            return new f11(new l93(), new h11());
         }
 
-        ja1 F() {
-            return new ja1(q7.a(this.a));
+        lf1 F() {
+            return new lf1(n7.a(this.a));
         }
 
-        za1 G() {
-            return new za1(this.v);
+        bg1 G() {
+            return new bg1(this.v);
         }
 
-        wg1 H() {
-            return new wg1(q7.a(this.a));
+        xm1 H() {
+            return new xm1(n7.a(this.a));
         }
 
-        eh1 I() {
-            return new eh1(new sk());
+        fn1 I() {
+            return new fn1(new kl());
         }
 
         net.metaquotes.metatrader4.network.d J() {
-            return new net.metaquotes.metatrader4.network.d(q7.a(this.a), (d2) this.k.get(), new vv2());
+            return new net.metaquotes.metatrader4.network.d(n7.a(this.a), (e2) this.k.get(), new l93());
         }
 
-        nz1 K() {
-            return new nz1((d2) this.k.get(), new sk(), new xa1(), new at());
+        x82 K() {
+            return new x82((e2) this.k.get(), new kl(), new zf1(), new tt());
         }
 
-        x32 L() {
-            return new x32(new ee2(), (jb2) this.l.get(), (d2) this.k.get(), new sk(), new ck());
+        pd2 L() {
+            return new pd2(new gp2(), (im2) this.l.get(), (e2) this.k.get(), new kl(), new uk());
         }
 
-        k62 M() {
-            return new k62(T());
+        rg2 M() {
+            return new rg2(V());
         }
 
-        z92 N() {
-            return new z92(T());
+        vk2 N() {
+            return new vk2(V());
         }
 
-        da2 O() {
-            return new da2(T());
+        zk2 O() {
+            return new zk2(V());
         }
 
-        qb2 P() {
-            return new qb2(A(), I(), new yg1(), new kk(), Q());
+        pm2 P() {
+            return new pm2(A(), I(), new zm1(), new cl(), Q());
         }
 
         Set Q() {
-            return Collections.singleton(new ua1());
+            return Collections.singleton(new wf1());
         }
 
         Set R() {
-            return qd2.c(10).a(n()).a(y()).a(z()).a(q()).a(P()).a(t()).a(x()).a(N()).a(O()).a(M()).b();
+            return S();
         }
 
         Set S() {
-            return qd2.c(2).a(new tm1()).a(new tb0()).b();
+            so2 c = so2.c(10);
+            c.a(n());
+            c.a(y());
+            c.a(z());
+            c.a(q());
+            c.a(P());
+            c.a(t());
+            c.a(x());
+            c.a(N());
+            c.a(O());
+            c.a(M());
+            return c.b();
         }
 
-        SocketChatEngine T() {
-            return new SocketChatEngine(q7.a(this.a), new kk(), u(), (gg1) this.e.get(), (z1) this.f.get(), (DownloadDispatcher) this.g.get(), k(), (pz2) this.h.get());
+        Set T() {
+            return U();
         }
 
-        aq2 U() {
-            return new aq2(q7.a(this.a));
+        Set U() {
+            so2 c = so2.c(2);
+            c.a(new dt1());
+            c.a(new rd0());
+            return c.b();
         }
 
-        xv2 V() {
-            return new xv2(A());
+        SocketChatEngine V() {
+            return new SocketChatEngine(n7.a(this.a), new cl(), u(), (fm1) this.e.get(), (a2) this.f.get(), (DownloadDispatcher) this.g.get(), k(), (kd3) this.h.get());
         }
 
-        dw2 W() {
-            return new dw2(new sk());
+        m23 W() {
+            return new m23(n7.a(this.a));
         }
 
-        @Override // nd2.a
-        public md2 a() {
+        n93 X() {
+            return new n93(A());
+        }
+
+        t93 Y() {
+            return new t93(new kl());
+        }
+
+        @Override // po2.a
+        public oo2 a() {
             return new h(this.c);
         }
 
-        @Override // defpackage.la1
+        @Override // defpackage.mf1
         public void b(MT4Application mT4Application) {
             D(mT4Application);
         }
 
-        @Override // defpackage.az1
+        @Override // defpackage.l82
         public void c(PushEventReceiver pushEventReceiver) {
             E(pushEventReceiver);
         }
 
-        @Override // defpackage.l90
+        @Override // defpackage.ya0
         public void d(EmptyDataStub emptyDataStub) {
             C(emptyDataStub);
         }
 
-        @Override // zp0.a
+        @Override // xt0.a
         public Set e() {
             return Collections.EMPTY_SET;
         }
 
-        @Override // y3.b
-        public x3 f() {
+        @Override // r3.b
+        public q3 f() {
             return new c(this.c);
         }
 
-        w4 i() {
-            return new w4(q7.a(this.a));
+        r4 i() {
+            return new r4(n7.a(this.a));
         }
 
         net.metaquotes.channels.f j() {
-            return new net.metaquotes.channels.f(A(), new kk(), V(), new yg1(), W(), new m7(), new ca1(), (q9) this.i.get(), new ee2(), Q());
+            return new net.metaquotes.channels.f(A(), new cl(), X(), new zm1(), Y(), new j7(), new ef1(), (n9) this.i.get(), new gp2(), Q());
         }
 
-        hk k() {
-            return new hk(q7.a(this.a));
+        zk k() {
+            return new zk(n7.a(this.a));
         }
 
-        nk l() {
-            return new nk((e62) this.o.get());
+        fl l() {
+            return new fl((jg2) this.o.get());
         }
 
-        tq m() {
-            return new tq((d2) this.k.get());
+        lr m() {
+            return new lr((e2) this.k.get());
         }
 
-        hu n() {
-            return new hu(new kk(), j(), I());
+        zu n() {
+            return new zu(new cl(), j(), I());
         }
 
-        lw o() {
-            return new lw(q7.a(this.a), (d2) this.k.get(), (pz2) this.h.get(), u(), (DownloadDispatcher) this.g.get());
+        dx o() {
+            return new dx(n7.a(this.a), (e2) this.k.get(), (kd3) this.h.get(), u(), (DownloadDispatcher) this.g.get());
         }
 
-        sw p() {
-            return new sw((d2) this.k.get(), o());
+        kx p() {
+            return new kx((e2) this.k.get(), o());
         }
 
-        oy q() {
-            return new oy(j());
+        gz q() {
+            return new gz(j());
         }
 
         b1 r() {
-            return new b1(R(), T(), new kk(), (z1) this.f.get(), new ok(), (d1) this.j.get());
+            return new b1(R(), V(), new cl(), (a2) this.f.get(), new gl(), (d1) this.j.get());
         }
 
-        jc0 s() {
-            return new jc0(new hn0(), new ee2(), (d2) this.k.get(), new sk(), new yg1());
+        fe0 s() {
+            return new fe0(new sq0(), new gp2(), (e2) this.k.get(), new kl(), new zm1());
         }
 
-        we0 t() {
-            return new we0(A(), (z1) this.f.get(), new kk());
+        ch0 t() {
+            return new ch0(A(), (a2) this.f.get(), new cl());
         }
 
-        cf0 u() {
-            return new cf0(H());
+        ih0 u() {
+            return new ih0(H());
         }
 
-        fr0 v() {
-            return new fr0(q7.a(this.a));
+        hv0 v() {
+            return new hv0(n7.a(this.a));
         }
 
-        b3 w() {
-            return g62.a(this.b, (rq0) this.n.get());
+        u2 w() {
+            return lg2.a(this.b, (pu0) this.n.get());
         }
 
-        ft0 x() {
-            return new ft0(T());
+        jx0 x() {
+            return new jx0(V());
         }
 
-        zt0 y() {
-            return new zt0(j());
+        dy0 y() {
+            return new dy0(j());
         }
 
-        eu0 z() {
-            return new eu0(j());
+        iy0 z() {
+            return new iy0(j());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class k implements lx2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class k implements cb3 {
         private final j a;
         private final d b;
         private final b c;
         private View d;
 
-        @Override // defpackage.lx2
+        @Override // defpackage.cb3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public ra1 build() {
-            nw1.a(this.d, View.class);
+        public sf1 build() {
+            a52.a(this.d, View.class);
             return new l(this.a, this.b, this.c, this.d);
         }
 
-        @Override // defpackage.lx2
+        @Override // defpackage.cb3
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public k a(View view) {
-            this.d = (View) nw1.b(view);
+            this.d = (View) a52.b(view);
             return this;
         }
 
@@ -1000,8 +912,8 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class l extends ra1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class l extends sf1 {
         private final j a;
         private final d b;
         private final b c;
@@ -1014,42 +926,42 @@ public abstract class a {
         }
 
         private EmptyDataStub b(EmptyDataStub emptyDataStub) {
-            vh0.a(emptyDataStub, (e62) this.a.o.get());
+            ik0.a(emptyDataStub, (jg2) this.a.o.get());
             return emptyDataStub;
         }
 
-        @Override // defpackage.uh0
+        @Override // defpackage.hk0
         public void a(EmptyDataStub emptyDataStub) {
             b(emptyDataStub);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class m implements vx2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class m implements nb3 {
         private final j a;
         private final d b;
         private x c;
-        private zx2 d;
+        private rb3 d;
 
-        @Override // defpackage.vx2
+        @Override // defpackage.nb3
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public sa1 build() {
-            nw1.a(this.c, x.class);
-            nw1.a(this.d, zx2.class);
+        public tf1 build() {
+            a52.a(this.c, x.class);
+            a52.a(this.d, rb3.class);
             return new n(this.a, this.b, this.c, this.d);
         }
 
-        @Override // defpackage.vx2
+        @Override // defpackage.nb3
         /* renamed from: d, reason: merged with bridge method [inline-methods] */
         public m a(x xVar) {
-            this.c = (x) nw1.b(xVar);
+            this.c = (x) a52.b(xVar);
             return this;
         }
 
-        @Override // defpackage.vx2
+        @Override // defpackage.nb3
         /* renamed from: e, reason: merged with bridge method [inline-methods] */
-        public m b(zx2 zx2Var) {
-            this.d = (zx2) nw1.b(zx2Var);
+        public m b(rb3 rb3Var) {
+            this.d = (rb3) a52.b(rb3Var);
             return this;
         }
 
@@ -1059,169 +971,194 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class n extends sa1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class n extends tf1 {
         private final x a;
         private final j b;
         private final d c;
         private final n d = this;
-        my1 e;
-        my1 f;
-        my1 g;
-        my1 h;
-        my1 i;
-        my1 j;
-        my1 k;
-        my1 l;
-        my1 m;
-        my1 n;
-        my1 o;
-        my1 p;
-        my1 q;
-        my1 r;
-        my1 s;
+        x72 e;
+        x72 f;
+        x72 g;
+        x72 h;
+        x72 i;
+        x72 j;
+        x72 k;
+        x72 l;
+        x72 m;
+        x72 n;
+        x72 o;
+        x72 p;
+        x72 q;
+        x72 r;
+        x72 s;
+        x72 t;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.a$n$a, reason: collision with other inner class name */
-        private static final class C0135a implements my1 {
+        private static final class C0125a implements x72 {
             private final j a;
             private final d b;
             private final n c;
             private final int d;
 
-            C0135a(j jVar, d dVar, n nVar, int i) {
+            C0125a(j jVar, d dVar, n nVar, int i) {
                 this.a = jVar;
                 this.b = dVar;
                 this.c = nVar;
                 this.d = i;
             }
 
-            @Override // defpackage.ny1
+            @Override // defpackage.y72
             public Object get() {
                 switch (this.d) {
                     case 0:
-                        return new net.metaquotes.metatrader4.ui.accounts.h((ah) this.a.y.get());
+                        return new net.metaquotes.metatrader4.ui.accounts.h((ih) this.a.y.get());
                     case 1:
-                        return new an((sb) this.a.u.get());
+                        return new sn((wb) this.a.u.get());
                     case 2:
-                        return new no();
+                        return new fp();
                     case 3:
-                        return new lq((d2) this.a.k.get(), new m7());
+                        return new dr((e2) this.a.k.get(), new j7());
                     case 4:
-                        return new y((d2) this.a.k.get(), (uq) this.a.w.get(), this.c.h(), new ck(), new yg1(), (sb) this.a.u.get(), q7.a(this.a.a));
+                        return new y((e2) this.a.k.get(), (mr) this.a.w.get(), this.c.i(), new uk(), new zm1(), (wb) this.a.u.get(), n7.a(this.a.a));
                     case 5:
-                        return new v0((d2) this.a.k.get(), this.a.p(), (if0) this.a.A.get(), (dp2) this.a.r.get(), new rk());
+                        return new v0((e2) this.a.k.get(), this.a.p(), (oh0) this.a.A.get(), (m13) this.a.r.get(), new jl());
                     case 6:
-                        return new fy();
+                        return new xy();
                     case 7:
-                        return new a1((d2) this.a.k.get(), (dz) this.a.s.get());
+                        return new a1((e2) this.a.k.get(), (vz) this.a.s.get());
                     case 8:
-                        return new nz((if0) this.a.A.get(), this.c.a, (d2) this.a.k.get());
+                        return new f00((oh0) this.a.A.get(), this.c.a, (e2) this.a.k.get());
                     case 9:
                         return new net.metaquotes.metatrader4.ui.about.a(this.c.d());
                     case 10:
-                        return new l51((t42) this.b.e.get(), new m7());
+                        return new ja1((ne2) this.b.e.get(), new j7());
                     case 11:
-                        return new net.metaquotes.metatrader4.ui.a(this.c.i(), this.c.l(), (e1) this.a.x.get());
+                        return new net.metaquotes.metatrader4.ui.b(this.c.j(), this.c.m(), (f1) this.a.x.get());
                     case 12:
-                        return new ke1(this.c.e(), this.c.k(), this.c.f(), this.a.u(), (d2) this.a.k.get());
+                        return new gk1(this.c.e(), this.c.l(), this.c.f(), this.a.u(), (e2) this.a.k.get());
                     case 13:
                         return new net.metaquotes.metatrader4.ui.eula.d();
                     case 14:
-                        return new ad2((ah) this.a.y.get());
+                        return new co2((ih) this.a.y.get());
+                    case 15:
+                        return new et2();
                     default:
                         throw new AssertionError(this.d);
                 }
             }
         }
 
-        n(j jVar, d dVar, x xVar, zx2 zx2Var) {
+        n(j jVar, d dVar, x xVar, rb3 rb3Var) {
             this.b = jVar;
             this.c = dVar;
             this.a = xVar;
-            g(xVar, zx2Var);
+            h(xVar, rb3Var);
         }
 
-        private void g(x xVar, zx2 zx2Var) {
-            this.e = new C0135a(this.b, this.c, this.d, 0);
-            this.f = new C0135a(this.b, this.c, this.d, 1);
-            this.g = new C0135a(this.b, this.c, this.d, 2);
-            this.h = new C0135a(this.b, this.c, this.d, 3);
-            this.i = new C0135a(this.b, this.c, this.d, 4);
-            this.j = new C0135a(this.b, this.c, this.d, 5);
-            this.k = new C0135a(this.b, this.c, this.d, 6);
-            this.l = new C0135a(this.b, this.c, this.d, 7);
-            this.m = new C0135a(this.b, this.c, this.d, 8);
-            this.n = new C0135a(this.b, this.c, this.d, 9);
-            this.o = new C0135a(this.b, this.c, this.d, 10);
-            this.p = new C0135a(this.b, this.c, this.d, 11);
-            this.q = new C0135a(this.b, this.c, this.d, 12);
-            this.r = new C0135a(this.b, this.c, this.d, 13);
-            this.s = new C0135a(this.b, this.c, this.d, 14);
+        private void h(x xVar, rb3 rb3Var) {
+            this.e = new C0125a(this.b, this.c, this.d, 0);
+            this.f = new C0125a(this.b, this.c, this.d, 1);
+            this.g = new C0125a(this.b, this.c, this.d, 2);
+            this.h = new C0125a(this.b, this.c, this.d, 3);
+            this.i = new C0125a(this.b, this.c, this.d, 4);
+            this.j = new C0125a(this.b, this.c, this.d, 5);
+            this.k = new C0125a(this.b, this.c, this.d, 6);
+            this.l = new C0125a(this.b, this.c, this.d, 7);
+            this.m = new C0125a(this.b, this.c, this.d, 8);
+            this.n = new C0125a(this.b, this.c, this.d, 9);
+            this.o = new C0125a(this.b, this.c, this.d, 10);
+            this.p = new C0125a(this.b, this.c, this.d, 11);
+            this.q = new C0125a(this.b, this.c, this.d, 12);
+            this.r = new C0125a(this.b, this.c, this.d, 13);
+            this.s = new C0125a(this.b, this.c, this.d, 14);
+            this.t = new C0125a(this.b, this.c, this.d, 15);
         }
 
-        @Override // qv0.d
+        @Override // e01.c
         public Map a() {
-            return v51.a(xb1.b(15).c(ch.a, this.e).c(cn.a, this.f).c(po.a, this.g).c(nq.a, this.h).c(or.a, this.i).c(bx.a, this.j).c(hy.a, this.k).c(lz.a, this.l).c(pz.a, this.m).c(k60.a, this.n).c(n51.a, this.o).c(tb1.a, this.p).c(me1.a, this.q).c(jr1.a, this.r).c(cd2.a, this.s).a());
+            return ta1.b(g());
         }
 
-        @Override // qv0.d
+        @Override // e01.c
         public Map b() {
             return Collections.EMPTY_MAP;
         }
 
-        i60 d() {
-            return new i60(q7.a(this.b.a), new vv2());
+        p70 d() {
+            return new p70(n7.a(this.b.a), new l93());
         }
 
-        v70 e() {
-            return new v70(q7.a(this.b.a), this.b.i());
+        a90 e() {
+            return new a90(n7.a(this.b.a), this.b.i());
         }
 
-        np0 f() {
-            return new np0(this.b.l(), new rk());
+        lt0 f() {
+            return new lt0(this.b.l(), new jl());
         }
 
-        fa1 h() {
-            return new fa1((dp2) this.b.r.get(), this.b.A());
+        Map g() {
+            ah1 b = ah1.b(16);
+            b.c(mh.a, this.e);
+            b.c(un.a, this.f);
+            b.c(hp.a, this.g);
+            b.c(fr.a, this.h);
+            b.c(gs.a, this.i);
+            b.c(tx.a, this.j);
+            b.c(zy.a, this.k);
+            b.c(d00.a, this.l);
+            b.c(h00.a, this.m);
+            b.c(r70.a, this.n);
+            b.c(la1.a, this.o);
+            b.c(vg1.a, this.p);
+            b.c(ik1.a, this.q);
+            b.c(jz1.a, this.r);
+            b.c(eo2.a, this.s);
+            b.c(gt2.a, this.t);
+            return b.a();
         }
 
-        or1 i() {
-            return new or1(q7.a(this.b.a), (d2) this.b.k.get());
+        hf1 i() {
+            return new hf1((m13) this.b.r.get(), this.b.A());
         }
 
-        hs1 j() {
-            return new hs1((e62) this.b.o.get());
+        oz1 j() {
+            return new oz1(n7.a(this.b.a), (e2) this.b.k.get());
         }
 
-        pe2 k() {
-            return new pe2((c3) this.b.n.get(), q7.a(this.b.a), this.b.u());
+        h02 k() {
+            return new h02((jg2) this.b.o.get());
         }
 
-        tv2 l() {
-            return new tv2((e62) this.b.o.get(), j());
+        sp2 l() {
+            return new sp2((v2) this.b.n.get(), n7.a(this.b.a), this.b.u());
+        }
+
+        j93 m() {
+            return new j93((jg2) this.b.o.get(), k());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class o implements jz2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class o implements ed3 {
         private final j a;
         private final d b;
         private final b c;
         private final g d;
         private View e;
 
-        @Override // defpackage.jz2
+        @Override // defpackage.ed3
         /* renamed from: b, reason: merged with bridge method [inline-methods] */
-        public ta1 build() {
-            nw1.a(this.e, View.class);
+        public uf1 build() {
+            a52.a(this.e, View.class);
             return new p(this.a, this.b, this.c, this.d, this.e);
         }
 
-        @Override // defpackage.jz2
+        @Override // defpackage.ed3
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public o a(View view) {
-            this.e = (View) nw1.b(view);
+            this.e = (View) a52.b(view);
             return this;
         }
 
@@ -1233,8 +1170,8 @@ public abstract class a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class p extends ta1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class p extends uf1 {
         private final j a;
         private final d b;
         private final b c;
@@ -1253,8 +1190,160 @@ public abstract class a {
         return new e();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class g extends oa1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class b extends nf1 {
+        private final j a;
+        private final d b;
+        private final b c = this;
+        x72 d;
+
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        /* renamed from: net.metaquotes.metatrader4.a$b$a, reason: collision with other inner class name */
+        private static final class C0122a implements x72 {
+            private final j a;
+            private final d b;
+            private final b c;
+            private final int d;
+
+            C0122a(j jVar, d dVar, b bVar, int i) {
+                this.a = jVar;
+                this.b = dVar;
+                this.c = bVar;
+                this.d = i;
+            }
+
+            @Override // defpackage.y72
+            public Object get() {
+                if (this.d == 0) {
+                    return new cn1(this.c.q(), this.a.v(), new j7());
+                }
+                throw new AssertionError(this.d);
+            }
+        }
+
+        b(j jVar, d dVar, Activity activity) {
+            this.a = jVar;
+            this.b = dVar;
+            h(activity);
+        }
+
+        private void h(Activity activity) {
+            this.d = new C0122a(this.a, this.b, this.c, 0);
+        }
+
+        private MainActivity i(MainActivity mainActivity) {
+            gl1.c(mainActivity, (pu0) this.a.n.get());
+            gl1.a(mainActivity, o());
+            gl1.b(mainActivity, n());
+            kg1.b(mainActivity, (NotificationsBase) this.a.d.get());
+            kg1.a(mainActivity, (e2) this.a.k.get());
+            kg1.c(mainActivity, s());
+            return mainActivity;
+        }
+
+        private MetaTraderBaseActivity j(MetaTraderBaseActivity metaTraderBaseActivity) {
+            gl1.c(metaTraderBaseActivity, (pu0) this.a.n.get());
+            gl1.a(metaTraderBaseActivity, o());
+            gl1.b(metaTraderBaseActivity, n());
+            return metaTraderBaseActivity;
+        }
+
+        @Override // sd0.a
+        public sd0.c a() {
+            return td0.a(g(), new m(this.a, this.b));
+        }
+
+        @Override // defpackage.fl1
+        public void c(MetaTraderBaseActivity metaTraderBaseActivity) {
+            j(metaTraderBaseActivity);
+        }
+
+        @Override // defpackage.jg1
+        public void d(MainActivity mainActivity) {
+            i(mainActivity);
+        }
+
+        @Override // db3.b
+        public cb3 e() {
+            return new k(this.a, this.b, this.c);
+        }
+
+        @Override // vt0.a
+        public ut0 f() {
+            return new f(this.a, this.b, this.c);
+        }
+
+        public Map g() {
+            return ta1.b(k());
+        }
+
+        Map k() {
+            ah1 b = ah1.b(16);
+            b.c(nh.a, Boolean.valueOf(lh.a()));
+            b.c(vn.a, Boolean.valueOf(tn.a()));
+            b.c(ip.a, Boolean.valueOf(gp.a()));
+            b.c(gr.a, Boolean.valueOf(er.a()));
+            b.c(hs.a, Boolean.valueOf(fs.a()));
+            b.c(ux.a, Boolean.valueOf(sx.a()));
+            b.c(az.a, Boolean.valueOf(yy.a()));
+            b.c(e00.a, Boolean.valueOf(c00.a()));
+            b.c(i00.a, Boolean.valueOf(g00.a()));
+            b.c(s70.a, Boolean.valueOf(q70.a()));
+            b.c(ma1.a, Boolean.valueOf(ka1.a()));
+            b.c(wg1.a, Boolean.valueOf(ug1.a()));
+            b.c(jk1.a, Boolean.valueOf(hk1.a()));
+            b.c(kz1.a, Boolean.valueOf(iz1.a()));
+            b.c(fo2.a, Boolean.valueOf(do2.a()));
+            b.c(ht2.a, Boolean.valueOf(ft2.a()));
+            return b.a();
+        }
+
+        bg1 l() {
+            return new bg1(this.d);
+        }
+
+        tn1 m() {
+            return new tn1(new jl(), new uk(), this.a.l());
+        }
+
+        h02 n() {
+            return new h02((jg2) this.a.o.get());
+        }
+
+        Set o() {
+            return p();
+        }
+
+        Set p() {
+            so2 c = so2.c(3);
+            c.a(this.a.w());
+            c.a(this.a.p.get());
+            c.a(this.a.q.get());
+            return c.b();
+        }
+
+        Set q() {
+            return r();
+        }
+
+        Set r() {
+            so2 c = so2.c(2);
+            c.a(new dt1());
+            c.a(new rd0());
+            return c.b();
+        }
+
+        h93 s() {
+            return new h93((e2) this.a.k.get(), m(), this.d, l());
+        }
+
+        @Override // defpackage.ys2
+        public void b(StartupErrorActivity startupErrorActivity) {
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class g extends pf1 {
         private final j a;
         private final d b;
         private final b c;
@@ -1267,1079 +1356,1079 @@ public abstract class a {
         }
 
         private AccountParamsFragment A0(AccountParamsFragment accountParamsFragment) {
-            mc.b(accountParamsFragment, (e62) this.a.o.get());
-            mc.a(accountParamsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.accounts.a.a(accountParamsFragment, (e62) this.a.o.get());
+            rc.b(accountParamsFragment, (jg2) this.a.o.get());
+            rc.a(accountParamsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.accounts.a.a(accountParamsFragment, (jg2) this.a.o.get());
             return accountParamsFragment;
         }
 
         private ObjectLevelsFragment A1(ObjectLevelsFragment objectLevelsFragment) {
-            mc.b(objectLevelsFragment, (e62) this.a.o.get());
-            mc.a(objectLevelsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.objects.g.a(objectLevelsFragment, (e62) this.a.o.get());
+            rc.b(objectLevelsFragment, (jg2) this.a.o.get());
+            rc.a(objectLevelsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.objects.g.a(objectLevelsFragment, (jg2) this.a.o.get());
             return objectLevelsFragment;
         }
 
         private AccountTypeFragment B0(AccountTypeFragment accountTypeFragment) {
-            mc.b(accountTypeFragment, (e62) this.a.o.get());
-            mc.a(accountTypeFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.accounts.b.a(accountTypeFragment, (e62) this.a.o.get());
+            rc.b(accountTypeFragment, (jg2) this.a.o.get());
+            rc.a(accountTypeFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.accounts.b.a(accountTypeFragment, (jg2) this.a.o.get());
             return accountTypeFragment;
         }
 
         private ObjectsFragment B1(ObjectsFragment objectsFragment) {
-            mc.b(objectsFragment, (e62) this.a.o.get());
-            mc.a(objectsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.objects.k.a(objectsFragment, (e62) this.a.o.get());
+            rc.b(objectsFragment, (jg2) this.a.o.get());
+            rc.a(objectsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.objects.k.a(objectsFragment, (jg2) this.a.o.get());
             return objectsFragment;
         }
 
         private AccountsFragment C0(AccountsFragment accountsFragment) {
-            mc.b(accountsFragment, (e62) this.a.o.get());
-            mc.a(accountsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.accounts.c.a(accountsFragment, (e62) this.a.o.get());
+            rc.b(accountsFragment, (jg2) this.a.o.get());
+            rc.a(accountsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.accounts.c.a(accountsFragment, (jg2) this.a.o.get());
             return accountsFragment;
         }
 
         private OpenAccountFragment C1(OpenAccountFragment openAccountFragment) {
-            hr1.a(openAccountFragment, (e62) this.a.o.get());
+            hz1.a(openAccountFragment, (jg2) this.a.o.get());
             return openAccountFragment;
         }
 
-        private l4 D0(l4 l4Var) {
-            n4.a(l4Var, (e62) this.a.o.get());
-            return l4Var;
+        private f4 D0(f4 f4Var) {
+            h4.a(f4Var, (jg2) this.a.o.get());
+            return f4Var;
         }
 
         private OrderFragment D1(OrderFragment orderFragment) {
-            mc.b(orderFragment, (e62) this.a.o.get());
-            mc.a(orderFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.trade.b.a(orderFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.trade.g.a(orderFragment, (e62) this.a.o.get());
+            rc.b(orderFragment, (jg2) this.a.o.get());
+            rc.a(orderFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.trade.b.a(orderFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.trade.g.a(orderFragment, (jg2) this.a.o.get());
             return orderFragment;
         }
 
         private AllocDemoAccountFragment E0(AllocDemoAccountFragment allocDemoAccountFragment) {
-            mc.b(allocDemoAccountFragment, (e62) this.a.o.get());
-            mc.a(allocDemoAccountFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.accounts.f.a(allocDemoAccountFragment, (e62) this.a.o.get());
+            rc.b(allocDemoAccountFragment, (jg2) this.a.o.get());
+            rc.a(allocDemoAccountFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.accounts.f.a(allocDemoAccountFragment, (jg2) this.a.o.get());
             return allocDemoAccountFragment;
         }
 
         private OrderSendFragment E1(OrderSendFragment orderSendFragment) {
-            mc.b(orderSendFragment, (e62) this.a.o.get());
-            mc.a(orderSendFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.trade.h.a(orderSendFragment, (e62) this.a.o.get());
+            rc.b(orderSendFragment, (jg2) this.a.o.get());
+            rc.a(orderSendFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.trade.h.a(orderSendFragment, (jg2) this.a.o.get());
             return orderSendFragment;
         }
 
         private net.metaquotes.channels.i F0(net.metaquotes.channels.i iVar) {
-            net.metaquotes.channels.j.c(iVar, new rk());
-            net.metaquotes.channels.j.b(iVar, (tv1) this.a.q.get());
+            net.metaquotes.channels.j.c(iVar, new jl());
+            net.metaquotes.channels.j.b(iVar, (e42) this.a.q.get());
             net.metaquotes.channels.j.a(iVar, this.a.l());
             return iVar;
         }
 
         private PushMessagesFragment F1(PushMessagesFragment pushMessagesFragment) {
-            net.metaquotes.channels.o.d(pushMessagesFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(pushMessagesFragment, new rk());
-            net.metaquotes.channels.o.b(pushMessagesFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(pushMessagesFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(pushMessagesFragment, new jl());
+            net.metaquotes.channels.o.b(pushMessagesFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(pushMessagesFragment, this.a.l());
-            net.metaquotes.channels.o.a(pushMessagesFragment, new at());
-            net.metaquotes.channels.m.a(pushMessagesFragment, (d2) this.a.k.get());
-            net.metaquotes.channels.m.c(pushMessagesFragment, (tt1) this.a.p.get());
-            net.metaquotes.channels.m.b(pushMessagesFragment, new ok());
-            i2.i(pushMessagesFragment, (tt1) this.a.p.get());
-            i2.k(pushMessagesFragment, V1());
-            i2.f(pushMessagesFragment, (NotificationsBase) this.a.d.get());
-            i2.d(pushMessagesFragment, (d2) this.a.k.get());
-            i2.l(pushMessagesFragment, (pz2) this.a.h.get());
-            i2.b(pushMessagesFragment, this.a.u());
-            i2.g(pushMessagesFragment, S1());
-            i2.a(pushMessagesFragment, (DownloadDispatcher) this.a.g.get());
-            i2.j(pushMessagesFragment, this.a.K());
-            i2.e(pushMessagesFragment, this.a.l());
-            i2.h(pushMessagesFragment, U1());
-            i2.m(pushMessagesFragment, this.a.G());
-            i2.c(pushMessagesFragment, (e1) this.a.x.get());
+            net.metaquotes.channels.o.a(pushMessagesFragment, new tt());
+            net.metaquotes.channels.m.a(pushMessagesFragment, (e2) this.a.k.get());
+            net.metaquotes.channels.m.c(pushMessagesFragment, (b22) this.a.p.get());
+            net.metaquotes.channels.m.b(pushMessagesFragment, new gl());
+            j2.i(pushMessagesFragment, (b22) this.a.p.get());
+            j2.k(pushMessagesFragment, V1());
+            j2.f(pushMessagesFragment, (NotificationsBase) this.a.d.get());
+            j2.d(pushMessagesFragment, (e2) this.a.k.get());
+            j2.l(pushMessagesFragment, (kd3) this.a.h.get());
+            j2.b(pushMessagesFragment, this.a.u());
+            j2.g(pushMessagesFragment, S1());
+            j2.a(pushMessagesFragment, (DownloadDispatcher) this.a.g.get());
+            j2.j(pushMessagesFragment, this.a.K());
+            j2.e(pushMessagesFragment, this.a.l());
+            j2.h(pushMessagesFragment, U1());
+            j2.m(pushMessagesFragment, this.a.G());
+            j2.c(pushMessagesFragment, (f1) this.a.x.get());
             return pushMessagesFragment;
         }
 
         private net.metaquotes.channels.l G0(net.metaquotes.channels.l lVar) {
-            net.metaquotes.channels.o.d(lVar, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(lVar, new rk());
-            net.metaquotes.channels.o.b(lVar, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(lVar, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(lVar, new jl());
+            net.metaquotes.channels.o.b(lVar, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(lVar, this.a.l());
-            net.metaquotes.channels.o.a(lVar, new at());
-            net.metaquotes.channels.m.a(lVar, (d2) this.a.k.get());
-            net.metaquotes.channels.m.c(lVar, (tt1) this.a.p.get());
-            net.metaquotes.channels.m.b(lVar, new ok());
+            net.metaquotes.channels.o.a(lVar, new tt());
+            net.metaquotes.channels.m.a(lVar, (e2) this.a.k.get());
+            net.metaquotes.channels.m.c(lVar, (b22) this.a.p.get());
+            net.metaquotes.channels.m.b(lVar, new gl());
             return lVar;
         }
 
         private SelectedEditFragment G1(SelectedEditFragment selectedEditFragment) {
-            mc.b(selectedEditFragment, (e62) this.a.o.get());
-            mc.a(selectedEditFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.selected.c.a(selectedEditFragment, (e62) this.a.o.get());
+            rc.b(selectedEditFragment, (jg2) this.a.o.get());
+            rc.a(selectedEditFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.selected.c.a(selectedEditFragment, (jg2) this.a.o.get());
             return selectedEditFragment;
         }
 
-        private dc H0(dc dcVar) {
-            fc.a(dcVar, (sv1) this.a.q.get());
-            return dcVar;
+        private ic H0(ic icVar) {
+            kc.a(icVar, (d42) this.a.q.get());
+            return icVar;
         }
 
         private SelectedFragment H1(SelectedFragment selectedFragment) {
-            mc.b(selectedFragment, (e62) this.a.o.get());
-            mc.a(selectedFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.selected.d.b(selectedFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.selected.d.a(selectedFragment, this.c.m());
+            rc.b(selectedFragment, (jg2) this.a.o.get());
+            rc.a(selectedFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.selected.d.b(selectedFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.selected.d.a(selectedFragment, this.c.n());
             return selectedFragment;
         }
 
         private net.metaquotes.channels.n I0(net.metaquotes.channels.n nVar) {
-            net.metaquotes.channels.o.d(nVar, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(nVar, new rk());
-            net.metaquotes.channels.o.b(nVar, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(nVar, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(nVar, new jl());
+            net.metaquotes.channels.o.b(nVar, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(nVar, this.a.l());
-            net.metaquotes.channels.o.a(nVar, new at());
+            net.metaquotes.channels.o.a(nVar, new tt());
             return nVar;
         }
 
         private SendDescriptionFragment I1(SendDescriptionFragment sendDescriptionFragment) {
-            mc.b(sendDescriptionFragment, (e62) this.a.o.get());
-            mc.a(sendDescriptionFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.journal.f.a(sendDescriptionFragment, (e62) this.a.o.get());
+            rc.b(sendDescriptionFragment, (jg2) this.a.o.get());
+            rc.a(sendDescriptionFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.journal.f.a(sendDescriptionFragment, (jg2) this.a.o.get());
             return sendDescriptionFragment;
         }
 
-        private jc J0(jc jcVar) {
-            mc.b(jcVar, (e62) this.a.o.get());
-            mc.a(jcVar, (sv1) this.a.q.get());
-            return jcVar;
+        private oc J0(oc ocVar) {
+            rc.b(ocVar, (jg2) this.a.o.get());
+            rc.a(ocVar, (d42) this.a.q.get());
+            return ocVar;
         }
 
         private SendMailFragment J1(SendMailFragment sendMailFragment) {
-            mc.b(sendMailFragment, (e62) this.a.o.get());
-            mc.a(sendMailFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.mail.f.a(sendMailFragment, (e62) this.a.o.get());
+            rc.b(sendMailFragment, (jg2) this.a.o.get());
+            rc.a(sendMailFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.mail.f.a(sendMailFragment, (jg2) this.a.o.get());
             return sendMailFragment;
         }
 
         private net.metaquotes.metatrader4.ui.trade.a K0(net.metaquotes.metatrader4.ui.trade.a aVar) {
-            mc.b(aVar, (e62) this.a.o.get());
-            mc.a(aVar, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.trade.b.a(aVar, (e62) this.a.o.get());
+            rc.b(aVar, (jg2) this.a.o.get());
+            rc.a(aVar, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.trade.b.a(aVar, (jg2) this.a.o.get());
             return aVar;
         }
 
         private ServersListFragment K1(ServersListFragment serversListFragment) {
-            mc.b(serversListFragment, (e62) this.a.o.get());
-            mc.a(serversListFragment, (sv1) this.a.q.get());
+            rc.b(serversListFragment, (jg2) this.a.o.get());
+            rc.a(serversListFragment, (d42) this.a.q.get());
             return serversListFragment;
         }
 
         private BrokerInfoFragment L0(BrokerInfoFragment brokerInfoFragment) {
-            mc.b(brokerInfoFragment, (e62) this.a.o.get());
-            mc.a(brokerInfoFragment, (sv1) this.a.q.get());
+            rc.b(brokerInfoFragment, (jg2) this.a.o.get());
+            rc.a(brokerInfoFragment, (d42) this.a.q.get());
             net.metaquotes.metatrader4.ui.accounts.g.a(brokerInfoFragment, this.a.G());
             return brokerInfoFragment;
         }
 
         private SettingsFragment L1(SettingsFragment settingsFragment) {
-            mc.b(settingsFragment, (e62) this.a.o.get());
-            mc.a(settingsFragment, (sv1) this.a.q.get());
+            rc.b(settingsFragment, (jg2) this.a.o.get());
+            rc.a(settingsFragment, (d42) this.a.q.get());
             net.metaquotes.metatrader4.ui.settings.c.a(settingsFragment, y0());
             net.metaquotes.metatrader4.ui.settings.c.c(settingsFragment, V1());
-            net.metaquotes.metatrader4.ui.settings.c.b(settingsFragment, (e62) this.a.o.get());
+            net.metaquotes.metatrader4.ui.settings.c.b(settingsFragment, (jg2) this.a.o.get());
             return settingsFragment;
         }
 
         private ChangePasswordFragment M0(ChangePasswordFragment changePasswordFragment) {
-            mc.b(changePasswordFragment, (e62) this.a.o.get());
-            mc.a(changePasswordFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.accounts.j.a(changePasswordFragment, (e62) this.a.o.get());
+            rc.b(changePasswordFragment, (jg2) this.a.o.get());
+            rc.a(changePasswordFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.accounts.j.a(changePasswordFragment, (jg2) this.a.o.get());
             return changePasswordFragment;
         }
 
         private SymbolInfoFragment M1(SymbolInfoFragment symbolInfoFragment) {
-            mc.b(symbolInfoFragment, (e62) this.a.o.get());
-            mc.a(symbolInfoFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.symbols.e.a(symbolInfoFragment, (e62) this.a.o.get());
+            rc.b(symbolInfoFragment, (jg2) this.a.o.get());
+            rc.a(symbolInfoFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.symbols.e.a(symbolInfoFragment, (jg2) this.a.o.get());
             return symbolInfoFragment;
         }
 
         private ChartWindowsFragment N0(ChartWindowsFragment chartWindowsFragment) {
-            mc.b(chartWindowsFragment, (e62) this.a.o.get());
-            mc.a(chartWindowsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.charts.a.a(chartWindowsFragment, (e62) this.a.o.get());
+            rc.b(chartWindowsFragment, (jg2) this.a.o.get());
+            rc.a(chartWindowsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.charts.a.a(chartWindowsFragment, (jg2) this.a.o.get());
             return chartWindowsFragment;
         }
 
         private SymbolsFoldersFragment N1(SymbolsFoldersFragment symbolsFoldersFragment) {
-            mc.b(symbolsFoldersFragment, (e62) this.a.o.get());
-            mc.a(symbolsFoldersFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.symbols.g.b(symbolsFoldersFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.symbols.g.a(symbolsFoldersFragment, (e1) this.a.x.get());
+            rc.b(symbolsFoldersFragment, (jg2) this.a.o.get());
+            rc.a(symbolsFoldersFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.symbols.g.b(symbolsFoldersFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.symbols.g.a(symbolsFoldersFragment, (f1) this.a.x.get());
             return symbolsFoldersFragment;
         }
 
         private ChartsFragment O0(ChartsFragment chartsFragment) {
-            mc.b(chartsFragment, (e62) this.a.o.get());
-            mc.a(chartsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.charts.c.b(chartsFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.charts.c.a(chartsFragment, this.c.m());
+            rc.b(chartsFragment, (jg2) this.a.o.get());
+            rc.a(chartsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.charts.c.b(chartsFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.charts.c.a(chartsFragment, this.c.n());
             return chartsFragment;
         }
 
         private SymbolsFragment O1(SymbolsFragment symbolsFragment) {
-            mc.b(symbolsFragment, (e62) this.a.o.get());
-            mc.a(symbolsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.symbols.h.b(symbolsFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.symbols.h.a(symbolsFragment, (e1) this.a.x.get());
+            rc.b(symbolsFragment, (jg2) this.a.o.get());
+            rc.a(symbolsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.symbols.h.b(symbolsFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.symbols.h.a(symbolsFragment, (f1) this.a.x.get());
             return symbolsFragment;
         }
 
-        private dm P0(dm dmVar) {
-            hm.a(dmVar, (d2) this.a.k.get());
-            return dmVar;
+        private vm P0(vm vmVar) {
+            zm.a(vmVar, (e2) this.a.k.get());
+            return vmVar;
         }
 
         private TabletChartsFragment P1(TabletChartsFragment tabletChartsFragment) {
-            pm2.d(tabletChartsFragment, (e62) this.a.o.get());
-            pm2.b(tabletChartsFragment, this.c.l());
-            pm2.c(tabletChartsFragment, (NotificationsBase) this.a.d.get());
-            pm2.a(tabletChartsFragment, (d2) this.a.k.get());
-            pm2.e(tabletChartsFragment, this.c.p());
+            uy2.d(tabletChartsFragment, (jg2) this.a.o.get());
+            uy2.b(tabletChartsFragment, this.c.m());
+            uy2.c(tabletChartsFragment, (NotificationsBase) this.a.d.get());
+            uy2.a(tabletChartsFragment, (e2) this.a.k.get());
+            uy2.e(tabletChartsFragment, this.c.s());
             return tabletChartsFragment;
         }
 
         private ChatBannedUsersFragment Q0(ChatBannedUsersFragment chatBannedUsersFragment) {
-            net.metaquotes.channels.o.d(chatBannedUsersFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatBannedUsersFragment, new rk());
-            net.metaquotes.channels.o.b(chatBannedUsersFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatBannedUsersFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatBannedUsersFragment, new jl());
+            net.metaquotes.channels.o.b(chatBannedUsersFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatBannedUsersFragment, this.a.l());
-            net.metaquotes.channels.o.a(chatBannedUsersFragment, new at());
+            net.metaquotes.channels.o.a(chatBannedUsersFragment, new tt());
             s.b(chatBannedUsersFragment, this.a.l());
-            s.a(chatBannedUsersFragment, new at());
+            s.a(chatBannedUsersFragment, new tt());
             return chatBannedUsersFragment;
         }
 
-        private vm2 Q1(vm2 vm2Var) {
-            xm2.d(vm2Var, (e62) this.a.o.get());
-            xm2.b(vm2Var, this.c.l());
-            xm2.c(vm2Var, (NotificationsBase) this.a.d.get());
-            xm2.a(vm2Var, (d2) this.a.k.get());
-            xm2.e(vm2Var, this.c.p());
-            return vm2Var;
+        private az2 Q1(az2 az2Var) {
+            cz2.d(az2Var, (jg2) this.a.o.get());
+            cz2.b(az2Var, this.c.m());
+            cz2.c(az2Var, (NotificationsBase) this.a.d.get());
+            cz2.a(az2Var, (e2) this.a.k.get());
+            cz2.e(az2Var, this.c.s());
+            return az2Var;
         }
 
-        private kn R0(kn knVar) {
-            mn.a(knVar, x0());
-            mn.b(knVar, new rk());
-            return knVar;
+        private co R0(co coVar) {
+            fo.a(coVar, x0());
+            fo.b(coVar, new jl());
+            return coVar;
         }
 
         private TradeFragment R1(TradeFragment tradeFragment) {
-            mc.b(tradeFragment, (e62) this.a.o.get());
-            mc.a(tradeFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.trade.j.a(tradeFragment, this.c.m());
+            rc.b(tradeFragment, (jg2) this.a.o.get());
+            rc.a(tradeFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.trade.j.a(tradeFragment, this.c.n());
             return tradeFragment;
         }
 
         private ChatCreateFragment S0(ChatCreateFragment chatCreateFragment) {
-            net.metaquotes.channels.o.d(chatCreateFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatCreateFragment, new rk());
-            net.metaquotes.channels.o.b(chatCreateFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatCreateFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatCreateFragment, new jl());
+            net.metaquotes.channels.o.b(chatCreateFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatCreateFragment, this.a.l());
-            net.metaquotes.channels.o.a(chatCreateFragment, new at());
+            net.metaquotes.channels.o.a(chatCreateFragment, new tt());
             u.d(chatCreateFragment, this.a.l());
-            u.a(chatCreateFragment, new at());
-            u.c(chatCreateFragment, (d2) this.a.k.get());
-            u.b(chatCreateFragment, new kk());
-            u.f(chatCreateFragment, new m7());
-            u.e(chatCreateFragment, new g2());
+            u.a(chatCreateFragment, new tt());
+            u.c(chatCreateFragment, (e2) this.a.k.get());
+            u.b(chatCreateFragment, new cl());
+            u.f(chatCreateFragment, new j7());
+            u.e(chatCreateFragment, new h2());
             return chatCreateFragment;
         }
 
         private ChatCreateFragmentNew T0(ChatCreateFragmentNew chatCreateFragmentNew) {
-            net.metaquotes.channels.o.d(chatCreateFragmentNew, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatCreateFragmentNew, new rk());
-            net.metaquotes.channels.o.b(chatCreateFragmentNew, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatCreateFragmentNew, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatCreateFragmentNew, new jl());
+            net.metaquotes.channels.o.b(chatCreateFragmentNew, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatCreateFragmentNew, this.a.l());
-            net.metaquotes.channels.o.a(chatCreateFragmentNew, new at());
+            net.metaquotes.channels.o.a(chatCreateFragmentNew, new tt());
             t.d(chatCreateFragmentNew, this.a.l());
-            t.a(chatCreateFragmentNew, new at());
-            t.f(chatCreateFragmentNew, new rk());
-            t.c(chatCreateFragmentNew, (d2) this.a.k.get());
-            t.b(chatCreateFragmentNew, new kk());
-            t.h(chatCreateFragmentNew, new m7());
-            t.g(chatCreateFragmentNew, new g2());
-            t.e(chatCreateFragmentNew, (dz) this.a.s.get());
+            t.a(chatCreateFragmentNew, new tt());
+            t.f(chatCreateFragmentNew, new jl());
+            t.c(chatCreateFragmentNew, (e2) this.a.k.get());
+            t.b(chatCreateFragmentNew, new cl());
+            t.h(chatCreateFragmentNew, new j7());
+            t.g(chatCreateFragmentNew, new h2());
+            t.e(chatCreateFragmentNew, (vz) this.a.s.get());
             return chatCreateFragmentNew;
         }
 
         private ChatCropDialog U0(ChatCropDialog chatCropDialog) {
-            net.metaquotes.channels.o.d(chatCropDialog, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatCropDialog, new rk());
-            net.metaquotes.channels.o.b(chatCropDialog, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatCropDialog, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatCropDialog, new jl());
+            net.metaquotes.channels.o.b(chatCropDialog, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatCropDialog, this.a.l());
-            net.metaquotes.channels.o.a(chatCropDialog, new at());
+            net.metaquotes.channels.o.a(chatCropDialog, new tt());
             return chatCropDialog;
         }
 
-        private mp V0(mp mpVar) {
-            op.c(mpVar, (d2) this.a.k.get());
-            op.e(mpVar, new rk());
-            op.a(mpVar, new ck());
-            op.b(mpVar, (sb) this.a.u.get());
-            op.d(mpVar, this.a.l());
-            return mpVar;
+        private eq V0(eq eqVar) {
+            gq.c(eqVar, (e2) this.a.k.get());
+            gq.e(eqVar, new jl());
+            gq.a(eqVar, new uk());
+            gq.b(eqVar, (wb) this.a.u.get());
+            gq.d(eqVar, this.a.l());
+            return eqVar;
         }
 
-        private gq W0(gq gqVar) {
-            iq.a(gqVar, (d2) this.a.k.get());
-            iq.b(gqVar, new m7());
-            return gqVar;
+        private yq W0(yq yqVar) {
+            ar.a(yqVar, (e2) this.a.k.get());
+            ar.b(yqVar, new j7());
+            return yqVar;
         }
 
         private ChatDialogsFragmentChannels X0(ChatDialogsFragmentChannels chatDialogsFragmentChannels) {
-            net.metaquotes.channels.o.d(chatDialogsFragmentChannels, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatDialogsFragmentChannels, new rk());
-            net.metaquotes.channels.o.b(chatDialogsFragmentChannels, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatDialogsFragmentChannels, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatDialogsFragmentChannels, new jl());
+            net.metaquotes.channels.o.b(chatDialogsFragmentChannels, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatDialogsFragmentChannels, this.a.l());
-            net.metaquotes.channels.o.a(chatDialogsFragmentChannels, new at());
-            e0.h(chatDialogsFragmentChannels, (d2) this.a.k.get());
+            net.metaquotes.channels.o.a(chatDialogsFragmentChannels, new tt());
+            e0.h(chatDialogsFragmentChannels, (e2) this.a.k.get());
             e0.k(chatDialogsFragmentChannels, (NotificationsBase) this.a.d.get());
             e0.i(chatDialogsFragmentChannels, this.a.l());
-            e0.j(chatDialogsFragmentChannels, new ok());
-            e0.a(chatDialogsFragmentChannels, new ck());
-            e0.f(chatDialogsFragmentChannels, new ga1());
+            e0.j(chatDialogsFragmentChannels, new gl());
+            e0.a(chatDialogsFragmentChannels, new uk());
+            e0.f(chatDialogsFragmentChannels, new if1());
             e0.g(chatDialogsFragmentChannels, this.c.d);
             e0.d(chatDialogsFragmentChannels, w0());
-            e0.e(chatDialogsFragmentChannels, this.c.l());
-            e0.b(chatDialogsFragmentChannels, (yw0) this.a.t.get());
+            e0.e(chatDialogsFragmentChannels, this.c.m());
+            e0.b(chatDialogsFragmentChannels, (l11) this.a.t.get());
             e0.l(chatDialogsFragmentChannels, this.a.K());
-            e0.c(chatDialogsFragmentChannels, (sb) this.a.u.get());
+            e0.c(chatDialogsFragmentChannels, (wb) this.a.u.get());
             e0.m(chatDialogsFragmentChannels, this.a.G());
-            g0.a(chatDialogsFragmentChannels, (uq) this.a.w.get());
+            g0.a(chatDialogsFragmentChannels, (mr) this.a.w.get());
             return chatDialogsFragmentChannels;
         }
 
         private ChatDialogsFragmentMt5 Y0(ChatDialogsFragmentMt5 chatDialogsFragmentMt5) {
-            net.metaquotes.channels.o.d(chatDialogsFragmentMt5, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatDialogsFragmentMt5, new rk());
-            net.metaquotes.channels.o.b(chatDialogsFragmentMt5, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatDialogsFragmentMt5, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatDialogsFragmentMt5, new jl());
+            net.metaquotes.channels.o.b(chatDialogsFragmentMt5, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatDialogsFragmentMt5, this.a.l());
-            net.metaquotes.channels.o.a(chatDialogsFragmentMt5, new at());
-            e0.h(chatDialogsFragmentMt5, (d2) this.a.k.get());
+            net.metaquotes.channels.o.a(chatDialogsFragmentMt5, new tt());
+            e0.h(chatDialogsFragmentMt5, (e2) this.a.k.get());
             e0.k(chatDialogsFragmentMt5, (NotificationsBase) this.a.d.get());
             e0.i(chatDialogsFragmentMt5, this.a.l());
-            e0.j(chatDialogsFragmentMt5, new ok());
-            e0.a(chatDialogsFragmentMt5, new ck());
-            e0.f(chatDialogsFragmentMt5, new ga1());
+            e0.j(chatDialogsFragmentMt5, new gl());
+            e0.a(chatDialogsFragmentMt5, new uk());
+            e0.f(chatDialogsFragmentMt5, new if1());
             e0.g(chatDialogsFragmentMt5, this.c.d);
             e0.d(chatDialogsFragmentMt5, w0());
-            e0.e(chatDialogsFragmentMt5, this.c.l());
-            e0.b(chatDialogsFragmentMt5, (yw0) this.a.t.get());
+            e0.e(chatDialogsFragmentMt5, this.c.m());
+            e0.b(chatDialogsFragmentMt5, (l11) this.a.t.get());
             e0.l(chatDialogsFragmentMt5, this.a.K());
-            e0.c(chatDialogsFragmentMt5, (sb) this.a.u.get());
+            e0.c(chatDialogsFragmentMt5, (wb) this.a.u.get());
             e0.m(chatDialogsFragmentMt5, this.a.G());
-            h0.e(chatDialogsFragmentMt5, (d2) this.a.k.get());
+            h0.e(chatDialogsFragmentMt5, (e2) this.a.k.get());
             h0.h(chatDialogsFragmentMt5, V1());
-            h0.c(chatDialogsFragmentMt5, new ga1());
+            h0.c(chatDialogsFragmentMt5, new if1());
             h0.d(chatDialogsFragmentMt5, this.c.d);
             h0.a(chatDialogsFragmentMt5, w0());
-            h0.b(chatDialogsFragmentMt5, this.c.l());
-            h0.g(chatDialogsFragmentMt5, (uq) this.a.w.get());
-            h0.f(chatDialogsFragmentMt5, (tt1) this.a.p.get());
+            h0.b(chatDialogsFragmentMt5, this.c.m());
+            h0.g(chatDialogsFragmentMt5, (mr) this.a.w.get());
+            h0.f(chatDialogsFragmentMt5, (b22) this.a.p.get());
             return chatDialogsFragmentMt5;
         }
 
         private ChatFragmentOld Z0(ChatFragmentOld chatFragmentOld) {
-            net.metaquotes.channels.o.d(chatFragmentOld, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatFragmentOld, new rk());
-            net.metaquotes.channels.o.b(chatFragmentOld, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatFragmentOld, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatFragmentOld, new jl());
+            net.metaquotes.channels.o.b(chatFragmentOld, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatFragmentOld, this.a.l());
-            net.metaquotes.channels.o.a(chatFragmentOld, new at());
-            net.metaquotes.channels.m.a(chatFragmentOld, (d2) this.a.k.get());
-            net.metaquotes.channels.m.c(chatFragmentOld, (tt1) this.a.p.get());
-            net.metaquotes.channels.m.b(chatFragmentOld, new ok());
-            l0.i(chatFragmentOld, (tt1) this.a.p.get());
+            net.metaquotes.channels.o.a(chatFragmentOld, new tt());
+            net.metaquotes.channels.m.a(chatFragmentOld, (e2) this.a.k.get());
+            net.metaquotes.channels.m.c(chatFragmentOld, (b22) this.a.p.get());
+            net.metaquotes.channels.m.b(chatFragmentOld, new gl());
+            l0.i(chatFragmentOld, (b22) this.a.p.get());
             l0.g(chatFragmentOld, T1());
-            l0.d(chatFragmentOld, (d2) this.a.k.get());
+            l0.d(chatFragmentOld, (e2) this.a.k.get());
             l0.b(chatFragmentOld, this.a.u());
             l0.f(chatFragmentOld, S1());
-            l0.m(chatFragmentOld, (pz2) this.a.h.get());
+            l0.m(chatFragmentOld, (kd3) this.a.h.get());
             l0.a(chatFragmentOld, (DownloadDispatcher) this.a.g.get());
-            l0.c(chatFragmentOld, new kk());
-            l0.l(chatFragmentOld, new rk());
+            l0.c(chatFragmentOld, new cl());
+            l0.l(chatFragmentOld, new jl());
             l0.e(chatFragmentOld, this.a.l());
             l0.k(chatFragmentOld, this.a.K());
             l0.h(chatFragmentOld, U1());
             l0.n(chatFragmentOld, this.a.G());
-            l0.j(chatFragmentOld, (tv1) this.a.q.get());
+            l0.j(chatFragmentOld, (e42) this.a.q.get());
             return chatFragmentOld;
         }
 
         private ChatGroupConstructor a1(ChatGroupConstructor chatGroupConstructor) {
-            net.metaquotes.channels.o.d(chatGroupConstructor, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatGroupConstructor, new rk());
-            net.metaquotes.channels.o.b(chatGroupConstructor, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatGroupConstructor, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatGroupConstructor, new jl());
+            net.metaquotes.channels.o.b(chatGroupConstructor, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatGroupConstructor, this.a.l());
-            net.metaquotes.channels.o.a(chatGroupConstructor, new at());
-            m0.b(chatGroupConstructor, (d2) this.a.k.get());
+            net.metaquotes.channels.o.a(chatGroupConstructor, new tt());
+            m0.b(chatGroupConstructor, (e2) this.a.k.get());
             m0.c(chatGroupConstructor, this.a.l());
-            m0.a(chatGroupConstructor, new at());
+            m0.a(chatGroupConstructor, new tt());
             return chatGroupConstructor;
         }
 
         private ChatLoginDialog b1(ChatLoginDialog chatLoginDialog) {
-            net.metaquotes.channels.o.d(chatLoginDialog, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatLoginDialog, new rk());
-            net.metaquotes.channels.o.b(chatLoginDialog, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatLoginDialog, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatLoginDialog, new jl());
+            net.metaquotes.channels.o.b(chatLoginDialog, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatLoginDialog, this.a.l());
-            net.metaquotes.channels.o.a(chatLoginDialog, new at());
+            net.metaquotes.channels.o.a(chatLoginDialog, new tt());
             p0.i(chatLoginDialog, this.a.l());
-            p0.j(chatLoginDialog, new rk());
-            p0.h(chatLoginDialog, (d2) this.a.k.get());
-            p0.l(chatLoginDialog, new m7());
-            p0.a(chatLoginDialog, new ck());
-            p0.d(chatLoginDialog, new kk());
-            p0.k(chatLoginDialog, new sk());
+            p0.j(chatLoginDialog, new jl());
+            p0.h(chatLoginDialog, (e2) this.a.k.get());
+            p0.l(chatLoginDialog, new j7());
+            p0.a(chatLoginDialog, new uk());
+            p0.d(chatLoginDialog, new cl());
+            p0.k(chatLoginDialog, new kl());
             p0.b(chatLoginDialog, this.a.F());
             p0.g(chatLoginDialog, this.c.d);
-            p0.f(chatLoginDialog, new ga1());
-            p0.e(chatLoginDialog, this.c.l());
+            p0.f(chatLoginDialog, new if1());
+            p0.e(chatLoginDialog, this.c.m());
             p0.c(chatLoginDialog, z0());
             return chatLoginDialog;
         }
 
         private ChatMessagesFragment c1(ChatMessagesFragment chatMessagesFragment) {
-            net.metaquotes.channels.o.d(chatMessagesFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatMessagesFragment, new rk());
-            net.metaquotes.channels.o.b(chatMessagesFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatMessagesFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatMessagesFragment, new jl());
+            net.metaquotes.channels.o.b(chatMessagesFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatMessagesFragment, this.a.l());
-            net.metaquotes.channels.o.a(chatMessagesFragment, new at());
-            u0.b(chatMessagesFragment, new at());
-            u0.h(chatMessagesFragment, (d2) this.a.k.get());
-            u0.n(chatMessagesFragment, (dz) this.a.s.get());
+            net.metaquotes.channels.o.a(chatMessagesFragment, new tt());
+            u0.b(chatMessagesFragment, new tt());
+            u0.h(chatMessagesFragment, (e2) this.a.k.get());
+            u0.n(chatMessagesFragment, (vz) this.a.s.get());
             u0.p(chatMessagesFragment, this.a.G());
             u0.j(chatMessagesFragment, (NotificationsBase) this.a.d.get());
-            u0.o(chatMessagesFragment, (pz2) this.a.h.get());
+            u0.o(chatMessagesFragment, (kd3) this.a.h.get());
             u0.i(chatMessagesFragment, this.a.l());
-            u0.a(chatMessagesFragment, new ck());
-            u0.m(chatMessagesFragment, new rk());
-            u0.l(chatMessagesFragment, (tt1) this.a.p.get());
+            u0.a(chatMessagesFragment, new uk());
+            u0.m(chatMessagesFragment, new jl());
+            u0.l(chatMessagesFragment, (b22) this.a.p.get());
             u0.e(chatMessagesFragment, this.a.u());
             u0.f(chatMessagesFragment, y0());
             u0.d(chatMessagesFragment, (DownloadDispatcher) this.a.g.get());
             u0.k(chatMessagesFragment, T1());
-            u0.g(chatMessagesFragment, new kk());
+            u0.g(chatMessagesFragment, new cl());
             u0.c(chatMessagesFragment, x0());
             return chatMessagesFragment;
         }
 
-        private kx d1(kx kxVar) {
-            mx.b(kxVar, (d2) this.a.k.get());
-            mx.a(kxVar, (sb) this.a.u.get());
-            return kxVar;
+        private dy d1(dy dyVar) {
+            fy.b(dyVar, (e2) this.a.k.get());
+            fy.a(dyVar, (wb) this.a.u.get());
+            return dyVar;
         }
 
         private ChatPropertiesFragment e1(ChatPropertiesFragment chatPropertiesFragment) {
-            net.metaquotes.channels.j.c(chatPropertiesFragment, new rk());
-            net.metaquotes.channels.j.b(chatPropertiesFragment, (tv1) this.a.q.get());
+            net.metaquotes.channels.j.c(chatPropertiesFragment, new jl());
+            net.metaquotes.channels.j.b(chatPropertiesFragment, (e42) this.a.q.get());
             net.metaquotes.channels.j.a(chatPropertiesFragment, this.a.l());
-            x0.d(chatPropertiesFragment, (d2) this.a.k.get());
-            x0.g(chatPropertiesFragment, (tv1) this.a.q.get());
+            x0.d(chatPropertiesFragment, (e2) this.a.k.get());
+            x0.g(chatPropertiesFragment, (e42) this.a.q.get());
             x0.e(chatPropertiesFragment, this.a.l());
-            x0.h(chatPropertiesFragment, new rk());
-            x0.a(chatPropertiesFragment, new ck());
-            x0.j(chatPropertiesFragment, new m7());
-            x0.i(chatPropertiesFragment, new g2());
-            x0.f(chatPropertiesFragment, new ok());
-            x0.c(chatPropertiesFragment, new kk());
-            x0.b(chatPropertiesFragment, (sb) this.a.u.get());
+            x0.h(chatPropertiesFragment, new jl());
+            x0.a(chatPropertiesFragment, new uk());
+            x0.j(chatPropertiesFragment, new j7());
+            x0.i(chatPropertiesFragment, new h2());
+            x0.f(chatPropertiesFragment, new gl());
+            x0.c(chatPropertiesFragment, new cl());
+            x0.b(chatPropertiesFragment, (wb) this.a.u.get());
             return chatPropertiesFragment;
         }
 
         private ChatSearchFragment f1(ChatSearchFragment chatSearchFragment) {
-            net.metaquotes.channels.o.d(chatSearchFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatSearchFragment, new rk());
-            net.metaquotes.channels.o.b(chatSearchFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatSearchFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatSearchFragment, new jl());
+            net.metaquotes.channels.o.b(chatSearchFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatSearchFragment, this.a.l());
-            net.metaquotes.channels.o.a(chatSearchFragment, new at());
-            net.metaquotes.channels.m.a(chatSearchFragment, (d2) this.a.k.get());
-            net.metaquotes.channels.m.c(chatSearchFragment, (tt1) this.a.p.get());
-            net.metaquotes.channels.m.b(chatSearchFragment, new ok());
-            l0.i(chatSearchFragment, (tt1) this.a.p.get());
+            net.metaquotes.channels.o.a(chatSearchFragment, new tt());
+            net.metaquotes.channels.m.a(chatSearchFragment, (e2) this.a.k.get());
+            net.metaquotes.channels.m.c(chatSearchFragment, (b22) this.a.p.get());
+            net.metaquotes.channels.m.b(chatSearchFragment, new gl());
+            l0.i(chatSearchFragment, (b22) this.a.p.get());
             l0.g(chatSearchFragment, T1());
-            l0.d(chatSearchFragment, (d2) this.a.k.get());
+            l0.d(chatSearchFragment, (e2) this.a.k.get());
             l0.b(chatSearchFragment, this.a.u());
             l0.f(chatSearchFragment, S1());
-            l0.m(chatSearchFragment, (pz2) this.a.h.get());
+            l0.m(chatSearchFragment, (kd3) this.a.h.get());
             l0.a(chatSearchFragment, (DownloadDispatcher) this.a.g.get());
-            l0.c(chatSearchFragment, new kk());
-            l0.l(chatSearchFragment, new rk());
+            l0.c(chatSearchFragment, new cl());
+            l0.l(chatSearchFragment, new jl());
             l0.e(chatSearchFragment, this.a.l());
             l0.k(chatSearchFragment, this.a.K());
             l0.h(chatSearchFragment, U1());
             l0.n(chatSearchFragment, this.a.G());
-            l0.j(chatSearchFragment, (tv1) this.a.q.get());
-            y0.e(chatSearchFragment, (tt1) this.a.p.get());
+            l0.j(chatSearchFragment, (e42) this.a.q.get());
+            y0.e(chatSearchFragment, (b22) this.a.p.get());
             y0.d(chatSearchFragment, (NotificationsBase) this.a.d.get());
-            y0.b(chatSearchFragment, (d2) this.a.k.get());
+            y0.b(chatSearchFragment, (e2) this.a.k.get());
             y0.c(chatSearchFragment, this.a.l());
-            y0.f(chatSearchFragment, new rk());
-            y0.a(chatSearchFragment, (e1) this.a.x.get());
+            y0.f(chatSearchFragment, new jl());
+            y0.a(chatSearchFragment, (f1) this.a.x.get());
             return chatSearchFragment;
         }
 
         private ChatShareContentFragment g1(ChatShareContentFragment chatShareContentFragment) {
-            net.metaquotes.channels.o.d(chatShareContentFragment, (tv1) this.a.q.get());
-            net.metaquotes.channels.o.e(chatShareContentFragment, new rk());
-            net.metaquotes.channels.o.b(chatShareContentFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.d(chatShareContentFragment, (e42) this.a.q.get());
+            net.metaquotes.channels.o.e(chatShareContentFragment, new jl());
+            net.metaquotes.channels.o.b(chatShareContentFragment, (e2) this.a.k.get());
             net.metaquotes.channels.o.c(chatShareContentFragment, this.a.l());
-            net.metaquotes.channels.o.a(chatShareContentFragment, new at());
-            z0.d(chatShareContentFragment, (d2) this.a.k.get());
+            net.metaquotes.channels.o.a(chatShareContentFragment, new tt());
+            z0.d(chatShareContentFragment, (e2) this.a.k.get());
             z0.f(chatShareContentFragment, (NotificationsBase) this.a.d.get());
-            z0.a(chatShareContentFragment, (sb) this.a.u.get());
-            z0.c(chatShareContentFragment, new kk());
+            z0.a(chatShareContentFragment, (wb) this.a.u.get());
+            z0.c(chatShareContentFragment, new cl());
             z0.e(chatShareContentFragment, this.a.l());
-            z0.g(chatShareContentFragment, new rk());
-            z0.b(chatShareContentFragment, new at());
+            z0.g(chatShareContentFragment, new jl());
+            z0.b(chatShareContentFragment, new tt());
             return chatShareContentFragment;
         }
 
         private ContactDevFragment h1(ContactDevFragment contactDevFragment) {
-            mc.b(contactDevFragment, (e62) this.a.o.get());
-            mc.a(contactDevFragment, (sv1) this.a.q.get());
-            f60.a(contactDevFragment, new ya1());
+            rc.b(contactDevFragment, (jg2) this.a.o.get());
+            rc.a(contactDevFragment, (d42) this.a.q.get());
+            m70.a(contactDevFragment, new ag1());
             return contactDevFragment;
         }
 
         private EULAFragment i1(EULAFragment eULAFragment) {
-            net.metaquotes.metatrader4.ui.eula.a.a(eULAFragment, (e62) this.a.o.get());
-            net.metaquotes.metatrader4.ui.eula.a.c(eULAFragment, this.c.k());
-            net.metaquotes.metatrader4.ui.eula.a.b(eULAFragment, this.c.p());
+            net.metaquotes.metatrader4.ui.eula.a.a(eULAFragment, (jg2) this.a.o.get());
+            net.metaquotes.metatrader4.ui.eula.a.c(eULAFragment, this.c.l());
+            net.metaquotes.metatrader4.ui.eula.a.b(eULAFragment, this.c.s());
             return eULAFragment;
         }
 
         private HistoryFragment j1(HistoryFragment historyFragment) {
-            mc.b(historyFragment, (e62) this.a.o.get());
-            mc.a(historyFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.history.d.a(historyFragment, this.c.m());
+            rc.b(historyFragment, (jg2) this.a.o.get());
+            rc.a(historyFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.history.d.a(historyFragment, this.c.n());
             return historyFragment;
         }
 
         private IndicatorLevelsFragment k1(IndicatorLevelsFragment indicatorLevelsFragment) {
-            mc.b(indicatorLevelsFragment, (e62) this.a.o.get());
-            mc.a(indicatorLevelsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.indicators.d.a(indicatorLevelsFragment, (e62) this.a.o.get());
+            rc.b(indicatorLevelsFragment, (jg2) this.a.o.get());
+            rc.a(indicatorLevelsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.indicators.d.a(indicatorLevelsFragment, (jg2) this.a.o.get());
             return indicatorLevelsFragment;
         }
 
         private IndicatorParamsFragment l1(IndicatorParamsFragment indicatorParamsFragment) {
-            mc.b(indicatorParamsFragment, (e62) this.a.o.get());
-            mc.a(indicatorParamsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.indicators.e.a(indicatorParamsFragment, (e62) this.a.o.get());
+            rc.b(indicatorParamsFragment, (jg2) this.a.o.get());
+            rc.a(indicatorParamsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.indicators.e.a(indicatorParamsFragment, (jg2) this.a.o.get());
             return indicatorParamsFragment;
         }
 
         private IndicatorsFragment m1(IndicatorsFragment indicatorsFragment) {
-            mc.b(indicatorsFragment, (e62) this.a.o.get());
-            mc.a(indicatorsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.indicators.f.a(indicatorsFragment, (e62) this.a.o.get());
+            rc.b(indicatorsFragment, (jg2) this.a.o.get());
+            rc.a(indicatorsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.indicators.f.a(indicatorsFragment, (jg2) this.a.o.get());
             return indicatorsFragment;
         }
 
         private JetpackDialog n1(JetpackDialog jetpackDialog) {
-            net.metaquotes.metatrader4.ui.dialogs.b.a(jetpackDialog, (e62) this.a.o.get());
+            net.metaquotes.metatrader4.ui.dialogs.b.a(jetpackDialog, (jg2) this.a.o.get());
             return jetpackDialog;
         }
 
         private JournalFragment o1(JournalFragment journalFragment) {
-            mc.b(journalFragment, (e62) this.a.o.get());
-            mc.a(journalFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.journal.e.a(journalFragment, (e62) this.a.o.get());
+            rc.b(journalFragment, (jg2) this.a.o.get());
+            rc.a(journalFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.journal.e.a(journalFragment, (jg2) this.a.o.get());
             return journalFragment;
         }
 
         private LanguageListFragment p1(LanguageListFragment languageListFragment) {
-            net.metaquotes.channels.j.c(languageListFragment, new rk());
-            net.metaquotes.channels.j.b(languageListFragment, (tv1) this.a.q.get());
+            net.metaquotes.channels.j.c(languageListFragment, new jl());
+            net.metaquotes.channels.j.b(languageListFragment, (e42) this.a.q.get());
             net.metaquotes.channels.j.a(languageListFragment, this.a.l());
             return languageListFragment;
         }
 
         private LoginFragment q1(LoginFragment loginFragment) {
-            mc.b(loginFragment, (e62) this.a.o.get());
-            mc.a(loginFragment, (sv1) this.a.q.get());
-            o91.b(loginFragment, (e62) this.a.o.get());
-            o91.a(loginFragment, (ah) this.a.y.get());
+            rc.b(loginFragment, (jg2) this.a.o.get());
+            rc.a(loginFragment, (d42) this.a.q.get());
+            qe1.b(loginFragment, (jg2) this.a.o.get());
+            qe1.a(loginFragment, (ih) this.a.y.get());
             return loginFragment;
         }
 
         private MailFragment r1(MailFragment mailFragment) {
-            mc.b(mailFragment, (e62) this.a.o.get());
-            mc.a(mailFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.mail.d.a(mailFragment, (e62) this.a.o.get());
+            rc.b(mailFragment, (jg2) this.a.o.get());
+            rc.a(mailFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.mail.d.a(mailFragment, (jg2) this.a.o.get());
             return mailFragment;
         }
 
         private MailListFragment s1(MailListFragment mailListFragment) {
-            mc.b(mailListFragment, (e62) this.a.o.get());
-            mc.a(mailListFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.mail.e.a(mailListFragment, (e62) this.a.o.get());
+            rc.b(mailListFragment, (jg2) this.a.o.get());
+            rc.a(mailListFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.mail.e.a(mailListFragment, (jg2) this.a.o.get());
             return mailListFragment;
         }
 
         private NewsCategoriesFragment t1(NewsCategoriesFragment newsCategoriesFragment) {
-            mc.b(newsCategoriesFragment, (e62) this.a.o.get());
-            mc.a(newsCategoriesFragment, (sv1) this.a.q.get());
+            rc.b(newsCategoriesFragment, (jg2) this.a.o.get());
+            rc.a(newsCategoriesFragment, (d42) this.a.q.get());
             return newsCategoriesFragment;
         }
 
         private NewsFragment u1(NewsFragment newsFragment) {
-            mc.b(newsFragment, (e62) this.a.o.get());
-            mc.a(newsFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.news.fragments.d.a(newsFragment, (e62) this.a.o.get());
+            rc.b(newsFragment, (jg2) this.a.o.get());
+            rc.a(newsFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.news.fragments.d.a(newsFragment, (jg2) this.a.o.get());
             return newsFragment;
         }
 
         private NewsListFragment v1(NewsListFragment newsListFragment) {
-            mc.b(newsListFragment, (e62) this.a.o.get());
-            mc.a(newsListFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.news.fragments.e.a(newsListFragment, (e62) this.a.o.get());
+            rc.b(newsListFragment, (jg2) this.a.o.get());
+            rc.a(newsListFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.news.fragments.e.a(newsListFragment, (jg2) this.a.o.get());
             return newsListFragment;
         }
 
         private OTPFragment w1(OTPFragment oTPFragment) {
-            mc.b(oTPFragment, (e62) this.a.o.get());
-            mc.a(oTPFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.otp.d.a(oTPFragment, (e62) this.a.o.get());
+            rc.b(oTPFragment, (jg2) this.a.o.get());
+            rc.a(oTPFragment, (d42) this.a.q.get());
+            sw1.a(oTPFragment, (jg2) this.a.o.get());
             return oTPFragment;
         }
 
         private OTPPassword x1(OTPPassword oTPPassword) {
-            mc.b(oTPPassword, (e62) this.a.o.get());
-            mc.a(oTPPassword, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.otp.e.a(oTPPassword, (e62) this.a.o.get());
+            rc.b(oTPPassword, (jg2) this.a.o.get());
+            rc.a(oTPPassword, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.otp.d.a(oTPPassword, (jg2) this.a.o.get());
             return oTPPassword;
         }
 
         private ObjectAddFragment y1(ObjectAddFragment objectAddFragment) {
-            mc.b(objectAddFragment, (e62) this.a.o.get());
-            mc.a(objectAddFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.objects.e.a(objectAddFragment, (e62) this.a.o.get());
+            rc.b(objectAddFragment, (jg2) this.a.o.get());
+            rc.a(objectAddFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.objects.e.a(objectAddFragment, (jg2) this.a.o.get());
             return objectAddFragment;
         }
 
         private ObjectInfoFragment z1(ObjectInfoFragment objectInfoFragment) {
-            mc.b(objectInfoFragment, (e62) this.a.o.get());
-            mc.a(objectInfoFragment, (sv1) this.a.q.get());
-            net.metaquotes.metatrader4.ui.objects.f.a(objectInfoFragment, (e62) this.a.o.get());
+            rc.b(objectInfoFragment, (jg2) this.a.o.get());
+            rc.a(objectInfoFragment, (d42) this.a.q.get());
+            net.metaquotes.metatrader4.ui.objects.f.a(objectInfoFragment, (jg2) this.a.o.get());
             return objectInfoFragment;
         }
 
-        @Override // defpackage.ps
+        @Override // defpackage.ht
         public void A(ChatDialogsFragmentChannels chatDialogsFragmentChannels) {
             X0(chatDialogsFragmentChannels);
         }
 
-        @Override // defpackage.pc
+        @Override // defpackage.uc
         public void B(net.metaquotes.metatrader4.ui.trade.a aVar) {
             K0(aVar);
         }
 
-        @Override // defpackage.ey
+        @Override // defpackage.wy
         public void C(ChatPropertiesFragment chatPropertiesFragment) {
             e1(chatPropertiesFragment);
         }
 
-        @Override // defpackage.ys
+        @Override // defpackage.rt
         public void D(ChatDialogsFragmentMt5 chatDialogsFragmentMt5) {
             Y0(chatDialogsFragmentMt5);
         }
 
-        @Override // defpackage.qy
+        @Override // defpackage.iz
         public void E(ChatSearchFragment chatSearchFragment) {
             f1(chatSearchFragment);
         }
 
-        @Override // defpackage.ln
-        public void F(kn knVar) {
-            R0(knVar);
+        @Override // defpackage.eo
+        public void F(co coVar) {
+            R0(coVar);
         }
 
-        @Override // defpackage.ob2
+        @Override // defpackage.nm2
         public void G(SendMailFragment sendMailFragment) {
             J1(sendMailFragment);
         }
 
-        @Override // defpackage.t1
+        @Override // defpackage.m1
         public void H(AccountParamsFragment accountParamsFragment) {
             A0(accountParamsFragment);
         }
 
-        @Override // defpackage.fp1
+        @Override // defpackage.ex1
         public void I(ObjectInfoFragment objectInfoFragment) {
             z1(objectInfoFragment);
         }
 
-        @Override // defpackage.gs1
+        @Override // defpackage.g02
         public void J(OrderSendFragment orderSendFragment) {
             E1(orderSendFragment);
         }
 
-        @Override // defpackage.be2
+        @Override // defpackage.dp2
         public void K(SettingsFragment settingsFragment) {
             L1(settingsFragment);
         }
 
-        @Override // defpackage.lj
+        @Override // defpackage.dk
         public void L(ChangePasswordFragment changePasswordFragment) {
             M0(changePasswordFragment);
         }
 
-        @Override // defpackage.eu
+        @Override // defpackage.wu
         public void M(ChatLoginDialog chatLoginDialog) {
             b1(chatLoginDialog);
         }
 
-        @Override // defpackage.wm2
-        public void N(vm2 vm2Var) {
-            Q1(vm2Var);
+        @Override // defpackage.bz2
+        public void N(az2 az2Var) {
+            Q1(az2Var);
         }
 
-        @Override // mx2.c
-        public jz2 O() {
+        @Override // db3.c
+        public ed3 O() {
             return new o(this.a, this.b, this.c, this.d);
         }
 
-        @Override // defpackage.xg
+        @Override // defpackage.fh
         public void P(BrokerInfoFragment brokerInfoFragment) {
             L0(brokerInfoFragment);
         }
 
-        @Override // defpackage.to1
+        @Override // defpackage.rw1
         public void Q(OTPFragment oTPFragment) {
             w1(oTPFragment);
         }
 
-        @Override // defpackage.sl
+        @Override // defpackage.km
         public void R(ChartsFragment chartsFragment) {
             O0(chartsFragment);
         }
 
-        @Override // defpackage.g2
+        @Override // defpackage.z1
         public void S(AccountsFragment accountsFragment) {
             C0(accountsFragment);
         }
 
-        lr1 S1() {
-            return new lr1((tt1) this.a.p.get(), (d2) this.a.k.get(), this.a.u(), (DownloadDispatcher) this.a.g.get());
+        lz1 S1() {
+            return new lz1((b22) this.a.p.get(), (e2) this.a.k.get(), this.a.u(), (DownloadDispatcher) this.a.g.get());
         }
 
-        @Override // defpackage.cs1
+        @Override // defpackage.c02
         public void T(OrderFragment orderFragment) {
             D1(orderFragment);
         }
 
-        mr1 T1() {
-            return new mr1(q7.a(this.a.a), new kk());
+        mz1 T1() {
+            return new mz1(n7.a(this.a.a), new cl());
         }
 
-        @Override // defpackage.kc
-        public void U(jc jcVar) {
-            J0(jcVar);
+        @Override // defpackage.pc
+        public void U(oc ocVar) {
+            J0(ocVar);
         }
 
-        pr1 U1() {
-            return new pr1(q7.a(this.a.a), this.a.G(), new ga1());
+        pz1 U1() {
+            return new pz1(n7.a(this.a.a), this.a.G(), new if1());
         }
 
-        @Override // defpackage.vo1
+        @Override // defpackage.uw1
         public void V(OTPPassword oTPPassword) {
             x1(oTPPassword);
         }
 
-        if2 V1() {
-            return new if2((jb2) this.a.l.get(), new sk(), new yg1(), this.a.i());
+        oq2 V1() {
+            return new oq2((im2) this.a.l.get(), new kl(), new zm1(), this.a.i());
         }
 
-        @Override // defpackage.p31
+        @Override // defpackage.j81
         public void W(JournalFragment journalFragment) {
             o1(journalFragment);
         }
 
-        @Override // defpackage.uo
+        @Override // defpackage.mp
         public void X(ChatCropDialog chatCropDialog) {
             U0(chatCropDialog);
         }
 
-        @Override // defpackage.yk2
+        @Override // defpackage.ax2
         public void Y(SymbolsFoldersFragment symbolsFoldersFragment) {
             N1(symbolsFoldersFragment);
         }
 
-        @Override // defpackage.p4
+        @Override // defpackage.j4
         public void Z(AllocDemoAccountFragment allocDemoAccountFragment) {
             E0(allocDemoAccountFragment);
         }
 
-        @Override // ub0.b
-        public ub0.c a() {
+        @Override // sd0.b
+        public sd0.c a() {
             return this.c.a();
         }
 
-        @Override // defpackage.om2
+        @Override // defpackage.ty2
         public void a0(TabletChartsFragment tabletChartsFragment) {
             P1(tabletChartsFragment);
         }
 
-        @Override // defpackage.k51
+        @Override // defpackage.ia1
         public void b(LanguageListFragment languageListFragment) {
             p1(languageListFragment);
         }
 
-        @Override // defpackage.lw0
+        @Override // defpackage.y01
         public void b0(HistoryFragment historyFragment) {
             j1(historyFragment);
         }
 
-        @Override // defpackage.lb2
+        @Override // defpackage.km2
         public void c(SendDescriptionFragment sendDescriptionFragment) {
             I1(sendDescriptionFragment);
         }
 
-        @Override // defpackage.ec
-        public void c0(dc dcVar) {
-            H0(dcVar);
+        @Override // defpackage.jc
+        public void c0(ic icVar) {
+            H0(icVar);
         }
 
-        @Override // defpackage.db1
+        @Override // defpackage.fg1
         public void d(MailListFragment mailListFragment) {
             s1(mailListFragment);
         }
 
-        @Override // defpackage.vz0
+        @Override // defpackage.e41
         public void d0(IndicatorParamsFragment indicatorParamsFragment) {
             l1(indicatorParamsFragment);
         }
 
-        @Override // defpackage.sy
+        @Override // defpackage.kz
         public void e(ChatShareContentFragment chatShareContentFragment) {
             g1(chatShareContentFragment);
         }
 
-        @Override // defpackage.lc
+        @Override // defpackage.qc
         public void e0(net.metaquotes.channels.n nVar) {
             I0(nVar);
         }
 
-        @Override // defpackage.n91
+        @Override // defpackage.pe1
         public void f(LoginFragment loginFragment) {
             q1(loginFragment);
         }
 
-        @Override // defpackage.wn1
+        @Override // defpackage.lu1
         public void g(NewsFragment newsFragment) {
             u1(newsFragment);
         }
 
-        @Override // defpackage.l01
+        @Override // defpackage.u41
         public void g0(IndicatorsFragment indicatorsFragment) {
             m1(indicatorsFragment);
         }
 
-        @Override // defpackage.lz0
+        @Override // defpackage.u31
         public void h(IndicatorLevelsFragment indicatorLevelsFragment) {
             k1(indicatorLevelsFragment);
         }
 
-        @Override // defpackage.kp1
+        @Override // defpackage.jx1
         public void h0(ObjectLevelsFragment objectLevelsFragment) {
             A1(objectLevelsFragment);
         }
 
-        @Override // defpackage.bl2
+        @Override // defpackage.dx2
         public void i(SymbolsFragment symbolsFragment) {
             O1(symbolsFragment);
         }
 
-        @Override // defpackage.kd2
+        @Override // defpackage.mo2
         public void i0(ServersListFragment serversListFragment) {
             K1(serversListFragment);
         }
 
-        @Override // defpackage.kt
+        @Override // defpackage.cu
         public void j(ChatFragmentOld chatFragmentOld) {
             Z0(chatFragmentOld);
         }
 
-        @Override // defpackage.bw
+        @Override // defpackage.tw
         public void j0(ChatMessagesFragment chatMessagesFragment) {
             c1(chatMessagesFragment);
         }
 
-        @Override // defpackage.bb1
+        @Override // defpackage.dg1
         public void k(MailFragment mailFragment) {
             r1(mailFragment);
         }
 
-        @Override // defpackage.fl
+        @Override // defpackage.xl
         public void k0(ChartWindowsFragment chartWindowsFragment) {
             N0(chartWindowsFragment);
         }
 
-        @Override // defpackage.gm
-        public void l(dm dmVar) {
-            P0(dmVar);
+        @Override // defpackage.ym
+        public void l(vm vmVar) {
+            P0(vmVar);
         }
 
-        @Override // defpackage.gr1
+        @Override // defpackage.gz1
         public void l0(OpenAccountFragment openAccountFragment) {
             C1(openAccountFragment);
         }
 
-        @Override // defpackage.lo
+        @Override // defpackage.dp
         public void m(ChatCreateFragmentNew chatCreateFragmentNew) {
             T0(chatCreateFragmentNew);
         }
 
-        @Override // defpackage.yn1
+        @Override // defpackage.nu1
         public void m0(NewsListFragment newsListFragment) {
             v1(newsListFragment);
         }
 
-        @Override // defpackage.ym
+        @Override // defpackage.qn
         public void n(ChatBannedUsersFragment chatBannedUsersFragment) {
             Q0(chatBannedUsersFragment);
         }
 
-        @Override // defpackage.e60
+        @Override // defpackage.l70
         public void n0(ContactDevFragment contactDevFragment) {
             h1(contactDevFragment);
         }
 
-        @Override // defpackage.cb2
+        @Override // defpackage.yl2
         public void o(SelectedFragment selectedFragment) {
             H1(selectedFragment);
         }
 
-        @Override // defpackage.fr2
+        @Override // defpackage.r33
         public void o0(TradeFragment tradeFragment) {
             R1(tradeFragment);
         }
 
-        @Override // defpackage.yb
+        @Override // defpackage.cc
         public void p(net.metaquotes.channels.i iVar) {
             F0(iVar);
         }
 
-        @Override // defpackage.np
-        public void p0(mp mpVar) {
-            V0(mpVar);
+        @Override // defpackage.fq
+        public void p0(eq eqVar) {
+            V0(eqVar);
         }
 
-        @Override // defpackage.wo1
+        @Override // defpackage.vw1
         public void q(ObjectAddFragment objectAddFragment) {
             y1(objectAddFragment);
         }
 
-        @Override // defpackage.qz1
+        @Override // defpackage.a92
         public void q0(PushMessagesFragment pushMessagesFragment) {
             F1(pushMessagesFragment);
         }
 
-        @Override // defpackage.ac
+        @Override // defpackage.ec
         public void r(net.metaquotes.channels.l lVar) {
             G0(lVar);
         }
 
-        @Override // defpackage.xa2
+        @Override // defpackage.tl2
         public void r0(SelectedEditFragment selectedEditFragment) {
             G1(selectedEditFragment);
         }
 
-        @Override // defpackage.hq
-        public void s(gq gqVar) {
-            W0(gqVar);
+        @Override // defpackage.zq
+        public void s(yq yqVar) {
+            W0(yqVar);
         }
 
-        @Override // defpackage.tg0
+        @Override // defpackage.yi0
         public void s0(EULAFragment eULAFragment) {
             i1(eULAFragment);
         }
 
-        @Override // defpackage.pt
+        @Override // defpackage.hu
         public void t(ChatGroupConstructor chatGroupConstructor) {
             a1(chatGroupConstructor);
         }
 
-        @Override // defpackage.uk2
+        @Override // defpackage.ww2
         public void t0(SymbolInfoFragment symbolInfoFragment) {
             M1(symbolInfoFragment);
         }
 
-        @Override // defpackage.lx
-        public void u(kx kxVar) {
-            d1(kxVar);
+        @Override // defpackage.ey
+        public void u(dy dyVar) {
+            d1(dyVar);
         }
 
-        @Override // defpackage.s21
+        @Override // defpackage.o71
         public void u0(JetpackDialog jetpackDialog) {
             n1(jetpackDialog);
         }
 
-        @Override // defpackage.wp1
+        @Override // defpackage.vx1
         public void v(ObjectsFragment objectsFragment) {
             B1(objectsFragment);
         }
 
-        @Override // defpackage.m4
-        public void v0(l4 l4Var) {
-            D0(l4Var);
+        @Override // defpackage.g4
+        public void v0(f4 f4Var) {
+            D0(f4Var);
         }
 
-        @Override // defpackage.x1
+        @Override // defpackage.q1
         public void w(AccountTypeFragment accountTypeFragment) {
             B0(accountTypeFragment);
         }
 
-        ul w0() {
-            return new ul(new sk());
+        mm w0() {
+            return new mm(new kl());
         }
 
-        @Override // defpackage.mo
+        @Override // defpackage.ep
         public void x(ChatCreateFragment chatCreateFragment) {
             S0(chatCreateFragment);
         }
 
-        y20 x0() {
-            return new y20((d2) this.a.k.get(), new vv2(), (dp2) this.a.r.get());
+        y30 x0() {
+            return new y30((e2) this.a.k.get(), new l93(), (m13) this.a.r.get());
         }
 
-        @Override // defpackage.tn1
+        @Override // defpackage.iu1
         public void y(NewsCategoriesFragment newsCategoriesFragment) {
             t1(newsCategoriesFragment);
         }
 
-        df0 y0() {
-            return new df0(q7.a(this.a.a), new sk());
+        jh0 y0() {
+            return new jh0(n7.a(this.a.a), new kl());
         }
 
-        dh0 z0() {
-            return new dh0(q7.a(this.a.a), new kk());
+        qj0 z0() {
+            return new qj0(n7.a(this.a.a), new cl());
         }
 
-        @Override // defpackage.ut
-        public void f0(tt ttVar) {
+        @Override // defpackage.mu
+        public void f0(lu luVar) {
         }
 
-        @Override // defpackage.h51
-        public void z(g51 g51Var) {
+        @Override // defpackage.fa1
+        public void z(ea1 ea1Var) {
         }
     }
 }

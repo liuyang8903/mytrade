@@ -1,72 +1,62 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import net.metaquotes.metatrader4.R;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yw1 implements fc2 {
-    private final String a;
-    private final xw1 b;
-
-    public yw1(String str, xw1 xw1Var) {
-        v11.e(str, "serialName");
-        v11.e(xw1Var, "kind");
-        this.a = str;
-        this.b = xw1Var;
-    }
-
-    private final Void b() {
-        throw new IllegalStateException("Primitive descriptor does not have elements");
-    }
-
-    @Override // defpackage.fc2
-    public String a() {
-        return this.a;
-    }
-
-    @Override // defpackage.fc2
-    public int d() {
-        return 0;
-    }
-
-    @Override // defpackage.fc2
-    public String e(int i) {
-        b();
-        throw new u41();
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public abstract class yw1 {
+    public static int a(int i) {
+        switch (i) {
+            case 0:
+                return R.drawable.ic_line_vertical;
+            case 1:
+                return R.drawable.ic_line_horisontal;
+            case 2:
+                return R.drawable.ic_line_trend;
+            case 3:
+                return R.drawable.ic_line_angle;
+            case 4:
+                return R.drawable.ic_line_cycle;
+            case 5:
+                return R.drawable.ic_line_arrowed;
+            case 6:
+                return R.drawable.ic_channel_equidistant;
+            case 7:
+                return R.drawable.ic_channel_stddev;
+            case 8:
+                return R.drawable.ic_channel_regression;
+            case 9:
+                return R.drawable.ic_channel_andrews_pitchfork;
+            case 10:
+                return R.drawable.ic_gann_line;
+            case 11:
+                return R.drawable.ic_gann_fan;
+            case 12:
+                return R.drawable.ic_gann_grid;
+            case 13:
+                return R.drawable.ic_fibonacci_retracement;
+            case 14:
+                return R.drawable.ic_fibonacci_time_zones;
+            case 15:
+                return R.drawable.ic_fibonacci_fan;
+            case 16:
+                return R.drawable.ic_fibonacci_arcs;
+            case 17:
+                return R.drawable.ic_fibonacci_channel;
+            case 18:
+                return R.drawable.ic_fibonacci_expansion;
+            case 19:
+                return R.drawable.ic_elliott_motive_wave;
+            case 20:
+                return R.drawable.ic_elliott_corrective_wave;
+            case 21:
+                return R.drawable.ic_shape_rectangle;
+            case 22:
+                return R.drawable.ic_shape_triangle;
+            case 23:
+                return R.drawable.ic_shape_ellipse;
+            default:
+                return -1;
         }
-        if (!(obj instanceof yw1)) {
-            return false;
-        }
-        yw1 yw1Var = (yw1) obj;
-        return v11.a(a(), yw1Var.a()) && v11.a(c(), yw1Var.c());
-    }
-
-    @Override // defpackage.fc2
-    public fc2 f(int i) {
-        b();
-        throw new u41();
-    }
-
-    @Override // defpackage.fc2
-    public boolean g(int i) {
-        b();
-        throw new u41();
-    }
-
-    @Override // defpackage.fc2
-    /* renamed from: h, reason: merged with bridge method [inline-methods] */
-    public xw1 c() {
-        return this.b;
-    }
-
-    public int hashCode() {
-        return a().hashCode() + (c().hashCode() * 31);
-    }
-
-    public String toString() {
-        return "PrimitiveDescriptor(" + a() + ')';
     }
 }

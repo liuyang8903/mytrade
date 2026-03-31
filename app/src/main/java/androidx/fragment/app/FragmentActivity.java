@@ -11,88 +11,87 @@ import android.view.Window;
 import androidx.activity.ComponentActivity;
 import androidx.fragment.app.FragmentActivity;
 import androidx.lifecycle.i;
-import defpackage.a81;
-import defpackage.ce1;
-import defpackage.dq1;
-import defpackage.fq1;
-import defpackage.fy2;
-import defpackage.gy2;
-import defpackage.jq1;
-import defpackage.mq1;
-import defpackage.oq0;
-import defpackage.p82;
-import defpackage.rq1;
-import defpackage.s2;
-import defpackage.sq1;
-import defpackage.t50;
-import defpackage.u3;
-import defpackage.u82;
-import defpackage.v3;
-import defpackage.wd1;
-import defpackage.yq1;
+import defpackage.a70;
+import defpackage.dd1;
+import defpackage.ey1;
+import defpackage.fj2;
+import defpackage.gy1;
+import defpackage.kj2;
+import defpackage.ky1;
+import defpackage.l2;
+import defpackage.mj1;
+import defpackage.mu0;
+import defpackage.n3;
+import defpackage.ny1;
+import defpackage.o3;
+import defpackage.sj1;
+import defpackage.sy1;
+import defpackage.ty1;
+import defpackage.xb3;
+import defpackage.yb3;
+import defpackage.zy1;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
+public class FragmentActivity extends ComponentActivity implements l2.d {
     boolean J;
     boolean K;
     final h H = h.b(new a());
     final androidx.lifecycle.n I = new androidx.lifecycle.n(this);
     boolean L = true;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends j implements jq1, yq1, rq1, sq1, gy2, fq1, v3, u82, oq0, wd1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends j implements ky1, zy1, sy1, ty1, yb3, gy1, o3, kj2, mu0, mj1 {
         public a() {
             super(FragmentActivity.this);
         }
 
-        @Override // androidx.fragment.app.j
-        /* renamed from: A, reason: merged with bridge method [inline-methods] */
-        public FragmentActivity p() {
-            return FragmentActivity.this;
+        @Override // defpackage.ky1
+        public void A(a70 a70Var) {
+            FragmentActivity.this.A(a70Var);
         }
 
-        @Override // defpackage.sq1
-        public void B(t50 t50Var) {
-            FragmentActivity.this.B(t50Var);
+        @Override // defpackage.ty1
+        public void D(a70 a70Var) {
+            FragmentActivity.this.D(a70Var);
         }
 
-        @Override // defpackage.rq1
-        public void C(t50 t50Var) {
-            FragmentActivity.this.C(t50Var);
+        @Override // defpackage.sy1
+        public void E(a70 a70Var) {
+            FragmentActivity.this.E(a70Var);
         }
 
-        @Override // defpackage.p61
-        public androidx.lifecycle.i E() {
+        @Override // defpackage.ob1
+        public androidx.lifecycle.i G() {
             return FragmentActivity.this.I;
         }
 
-        @Override // defpackage.oq0
+        @Override // defpackage.mu0
         public void a(FragmentManager fragmentManager, Fragment fragment) {
-            FragmentActivity.this.e0(fragment);
+            FragmentActivity.this.g0(fragment);
         }
 
-        @Override // defpackage.fq1
-        public dq1 b() {
+        @Override // defpackage.gy1
+        public ey1 b() {
             return FragmentActivity.this.b();
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public View d(int i) {
             return FragmentActivity.this.findViewById(i);
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public boolean e() {
             Window window = FragmentActivity.this.getWindow();
             return (window == null || window.peekDecorView() == null) ? false : true;
         }
 
-        @Override // defpackage.wd1
-        public void f(ce1 ce1Var) {
-            FragmentActivity.this.f(ce1Var);
+        @Override // defpackage.mj1
+        public void f(sj1 sj1Var) {
+            FragmentActivity.this.f(sj1Var);
         }
 
         @Override // androidx.fragment.app.j
@@ -100,29 +99,29 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
             FragmentActivity.this.dump(str, fileDescriptor, printWriter, strArr);
         }
 
-        @Override // defpackage.sq1
-        public void k(t50 t50Var) {
-            FragmentActivity.this.k(t50Var);
+        @Override // defpackage.ty1
+        public void k(a70 a70Var) {
+            FragmentActivity.this.k(a70Var);
         }
 
-        @Override // defpackage.rq1
-        public void l(t50 t50Var) {
-            FragmentActivity.this.l(t50Var);
+        @Override // defpackage.sy1
+        public void l(a70 a70Var) {
+            FragmentActivity.this.l(a70Var);
         }
 
-        @Override // defpackage.yq1
-        public void m(t50 t50Var) {
-            FragmentActivity.this.m(t50Var);
+        @Override // defpackage.zy1
+        public void m(a70 a70Var) {
+            FragmentActivity.this.m(a70Var);
         }
 
-        @Override // defpackage.v3
-        public u3 n() {
+        @Override // defpackage.o3
+        public n3 n() {
             return FragmentActivity.this.n();
         }
 
-        @Override // defpackage.yq1
-        public void o(t50 t50Var) {
-            FragmentActivity.this.o(t50Var);
+        @Override // defpackage.zy1
+        public void o(a70 a70Var) {
+            FragmentActivity.this.o(a70Var);
         }
 
         @Override // androidx.fragment.app.j
@@ -130,18 +129,18 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
             return FragmentActivity.this.getLayoutInflater().cloneInContext(FragmentActivity.this);
         }
 
-        @Override // defpackage.gy2
-        public fy2 r() {
+        @Override // defpackage.yb3
+        public xb3 r() {
             return FragmentActivity.this.r();
         }
 
         @Override // androidx.fragment.app.j
         public boolean s(String str) {
-            return s2.t(FragmentActivity.this, str);
+            return l2.r(FragmentActivity.this, str);
         }
 
-        @Override // defpackage.u82
-        public p82 u() {
+        @Override // defpackage.kj2
+        public fj2 u() {
             return FragmentActivity.this.u();
         }
 
@@ -151,75 +150,76 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
         }
 
         public void w() {
-            FragmentActivity.this.R();
+            FragmentActivity.this.T();
         }
 
-        @Override // defpackage.wd1
-        public void x(ce1 ce1Var) {
-            FragmentActivity.this.x(ce1Var);
+        @Override // androidx.fragment.app.j
+        /* renamed from: x, reason: merged with bridge method [inline-methods] */
+        public FragmentActivity p() {
+            return FragmentActivity.this;
         }
 
-        @Override // defpackage.jq1
-        public void y(t50 t50Var) {
-            FragmentActivity.this.y(t50Var);
+        @Override // defpackage.mj1
+        public void y(sj1 sj1Var) {
+            FragmentActivity.this.y(sj1Var);
         }
 
-        @Override // defpackage.jq1
-        public void z(t50 t50Var) {
-            FragmentActivity.this.z(t50Var);
+        @Override // defpackage.ky1
+        public void z(a70 a70Var) {
+            FragmentActivity.this.z(a70Var);
         }
     }
 
     public FragmentActivity() {
-        b0();
+        d0();
     }
 
-    public static /* synthetic */ Bundle W(FragmentActivity fragmentActivity) {
-        fragmentActivity.c0();
+    public static /* synthetic */ Bundle Y(FragmentActivity fragmentActivity) {
+        fragmentActivity.e0();
         fragmentActivity.I.i(i.a.ON_STOP);
         return new Bundle();
     }
 
-    private void b0() {
-        u().c("android:support:lifecycle", new p82.b() { // from class: pp0
-            @Override // p82.b
+    private void d0() {
+        u().c("android:support:lifecycle", new fj2.b() { // from class: nt0
+            @Override // fj2.b
             public final Bundle a() {
-                return FragmentActivity.W(FragmentActivity.this);
+                return FragmentActivity.Y(FragmentActivity.this);
             }
         });
-        y(new t50() { // from class: qp0
-            @Override // defpackage.t50
+        z(new a70() { // from class: ot0
+            @Override // defpackage.a70
             public final void accept(Object obj) {
                 FragmentActivity.this.H.m();
             }
         });
-        N(new t50() { // from class: rp0
-            @Override // defpackage.t50
+        P(new a70() { // from class: pt0
+            @Override // defpackage.a70
             public final void accept(Object obj) {
                 FragmentActivity.this.H.m();
             }
         });
-        M(new mq1() { // from class: sp0
-            @Override // defpackage.mq1
+        O(new ny1() { // from class: qt0
+            @Override // defpackage.ny1
             public final void a(Context context) {
                 FragmentActivity.this.H.a(null);
             }
         });
     }
 
-    private static boolean d0(FragmentManager fragmentManager, i.b bVar) {
+    private static boolean f0(FragmentManager fragmentManager, i.b bVar) {
         boolean z = false;
         for (Fragment fragment : fragmentManager.v0()) {
             if (fragment != null) {
                 if (fragment.V() != null) {
-                    z |= d0(fragment.M(), bVar);
+                    z |= f0(fragment.M(), bVar);
                 }
                 u uVar = fragment.g0;
-                if (uVar != null && uVar.E().b().b(i.b.p)) {
+                if (uVar != null && uVar.G().b().e(i.b.p)) {
                     fragment.g0.g(bVar);
                     z = true;
                 }
-                if (fragment.f0.b().b(i.b.p)) {
+                if (fragment.f0.b().e(i.b.p)) {
                     fragment.f0.n(bVar);
                     z = true;
                 }
@@ -228,27 +228,22 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
         return z;
     }
 
-    final View Y(View view, String str, Context context, AttributeSet attributeSet) {
+    final View a0(View view, String str, Context context, AttributeSet attributeSet) {
         return this.H.n(view, str, context, attributeSet);
     }
 
-    public FragmentManager Z() {
+    public FragmentManager b0() {
         return this.H.l();
     }
 
-    public a81 a0() {
-        return a81.b(this);
-    }
-
-    void c0() {
-        while (d0(Z(), i.b.o)) {
-        }
+    public dd1 c0() {
+        return dd1.b(this);
     }
 
     @Override // android.app.Activity
     public void dump(String str, FileDescriptor fileDescriptor, PrintWriter printWriter, String[] strArr) {
         super.dump(str, fileDescriptor, printWriter, strArr);
-        if (F(strArr)) {
+        if (H(strArr)) {
             printWriter.print(str);
             printWriter.print("Local FragmentActivity ");
             printWriter.print(Integer.toHexString(System.identityHashCode(this)));
@@ -262,13 +257,18 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
             printWriter.print(" mStopped=");
             printWriter.print(this.L);
             if (getApplication() != null) {
-                a81.b(this).a(str2, fileDescriptor, printWriter, strArr);
+                dd1.b(this).a(str2, fileDescriptor, printWriter, strArr);
             }
             this.H.l().V(str, fileDescriptor, printWriter, strArr);
         }
     }
 
-    protected void f0() {
+    void e0() {
+        while (f0(b0(), i.b.o)) {
+        }
+    }
+
+    protected void h0() {
         this.I.i(i.a.ON_RESUME);
         this.H.h();
     }
@@ -288,8 +288,8 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory2
     public View onCreateView(View view, String str, Context context, AttributeSet attributeSet) {
-        View Y = Y(view, str, context, attributeSet);
-        return Y == null ? super.onCreateView(view, str, context, attributeSet) : Y;
+        View a0 = a0(view, str, context, attributeSet);
+        return a0 == null ? super.onCreateView(view, str, context, attributeSet) : a0;
     }
 
     @Override // android.app.Activity
@@ -321,7 +321,7 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
     @Override // android.app.Activity
     protected void onPostResume() {
         super.onPostResume();
-        f0();
+        h0();
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
@@ -361,21 +361,21 @@ public class FragmentActivity extends ComponentActivity implements s2.e, s2.f {
     protected void onStop() {
         super.onStop();
         this.L = true;
-        c0();
+        e0();
         this.H.j();
         this.I.i(i.a.ON_STOP);
     }
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory
     public View onCreateView(String str, Context context, AttributeSet attributeSet) {
-        View Y = Y(null, str, context, attributeSet);
-        return Y == null ? super.onCreateView(str, context, attributeSet) : Y;
+        View a0 = a0(null, str, context, attributeSet);
+        return a0 == null ? super.onCreateView(str, context, attributeSet) : a0;
     }
 
-    @Override // s2.f
+    @Override // l2.d
     public final void a(int i) {
     }
 
-    public void e0(Fragment fragment) {
+    public void g0(Fragment fragment) {
     }
 }

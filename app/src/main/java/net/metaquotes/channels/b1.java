@@ -2,18 +2,18 @@ package net.metaquotes.channels;
 
 import android.text.TextUtils;
 import android.util.Log;
-import defpackage.bu0;
-import defpackage.f20;
-import defpackage.f52;
-import defpackage.g20;
-import defpackage.gn1;
-import defpackage.ly;
-import defpackage.n31;
-import defpackage.om;
-import defpackage.pb2;
-import defpackage.ve0;
-import defpackage.wt0;
-import defpackage.zt;
+import defpackage.af2;
+import defpackage.ay0;
+import defpackage.bh0;
+import defpackage.dz;
+import defpackage.f30;
+import defpackage.fy0;
+import defpackage.g30;
+import defpackage.gn;
+import defpackage.h81;
+import defpackage.om2;
+import defpackage.ru;
+import defpackage.st1;
 import java.lang.Thread;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -24,40 +24,40 @@ import java.util.Set;
 import net.metaquotes.channels.SocketChatEngine;
 import net.metaquotes.channels.b1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class b1 {
-    private final om b;
+    private final gn b;
     private Thread c;
-    private final n31 e;
-    private final z1 h;
-    private final gn1 i;
+    private final h81 e;
+    private final a2 h;
+    private final st1 i;
     private final d1 j;
     private final List d = new ArrayList();
     private volatile boolean f = false;
     private final List g = new ArrayList();
     private final Map a = new HashMap();
 
-    public b1(Set set, om omVar, n31 n31Var, z1 z1Var, gn1 gn1Var, d1 d1Var) {
-        this.b = omVar;
-        this.e = n31Var;
-        this.h = z1Var;
-        this.i = gn1Var;
+    public b1(Set set, gn gnVar, h81 h81Var, a2 a2Var, st1 st1Var, d1 d1Var) {
+        this.b = gnVar;
+        this.e = h81Var;
+        this.h = a2Var;
+        this.i = st1Var;
         this.j = d1Var;
         Iterator it = set.iterator();
         while (it.hasNext()) {
-            g20 g20Var = (g20) it.next();
-            this.a.put(g20Var.b(), g20Var);
+            g30 g30Var = (g30) it.next();
+            this.a.put(g30Var.b(), g30Var);
         }
     }
 
     private void c() {
-        f20 f20Var;
+        f30 f30Var;
         boolean a = this.i.a();
         long j = 0;
         while (this.f) {
             if (System.currentTimeMillis() > j) {
-                if (!this.j.g(new Runnable() { // from class: i20
+                if (!this.j.g(new Runnable() { // from class: i30
                     @Override // java.lang.Runnable
                     public final void run() {
                         b1.this.i();
@@ -75,25 +75,25 @@ public class b1 {
             synchronized (this.d) {
                 try {
                     if (this.d.isEmpty()) {
-                        f20Var = !this.g.isEmpty() ? (f20) this.g.remove(0) : null;
+                        f30Var = !this.g.isEmpty() ? (f30) this.g.remove(0) : null;
                     } else {
                         int i = Integer.MAX_VALUE;
                         int i2 = 0;
                         for (int i3 = 0; i3 < this.d.size(); i3++) {
-                            int d = d((f20) this.d.get(i2));
+                            int d = d((f30) this.d.get(i2));
                             if (d < i) {
                                 i2 = i3;
                                 i = d;
                             }
                         }
-                        f20Var = (f20) this.d.remove(i2);
+                        f30Var = (f30) this.d.remove(i2);
                         this.b.nativeTick();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
-            if (f20Var == null) {
+            if (f30Var == null) {
                 synchronized (this.d) {
                     try {
                         this.d.wait(1000L);
@@ -104,30 +104,30 @@ public class b1 {
                 if (!this.j.i(false)) {
                     this.b.nativeTick();
                 }
-            } else if (!e(f20Var)) {
-                b(f20Var);
+            } else if (!e(f30Var)) {
+                b(f30Var);
             }
         }
     }
 
-    private int d(f20 f20Var) {
-        return f20Var instanceof ve0 ? 1 : 0;
+    private int d(f30 f30Var) {
+        return f30Var instanceof bh0 ? 1 : 0;
     }
 
-    private boolean e(f20 f20Var) {
+    private boolean e(f30 f30Var) {
         int i;
-        if (ConnectionState.getState() == 0 && (i = f20Var.a) != 9 && i != 26 && !(f20Var instanceof zt) && !(f20Var instanceof ly) && !(f20Var instanceof wt0) && !(f20Var instanceof bu0) && !(f20Var instanceof pb2)) {
+        if (ConnectionState.getState() == 0 && (i = f30Var.a) != 9 && i != 26 && !(f30Var instanceof ru) && !(f30Var instanceof dz) && !(f30Var instanceof ay0) && !(f30Var instanceof fy0) && !(f30Var instanceof om2)) {
             return false;
         }
-        if (ConnectionState.getState() == 1 && f20Var.a != 9) {
+        if (ConnectionState.getState() == 1 && f30Var.a != 9) {
             return false;
         }
-        g20 g20Var = (g20) this.a.get(f20Var.getClass());
-        if (g20Var != null) {
-            g20Var.a(f20Var);
-        } else if (f20Var instanceof SocketChatEngine.e) {
-            SocketChatEngine.e eVar = (SocketChatEngine.e) f20Var;
-            f52 a = eVar.a();
+        g30 g30Var = (g30) this.a.get(f30Var.getClass());
+        if (g30Var != null) {
+            g30Var.a(f30Var);
+        } else if (f30Var instanceof SocketChatEngine.e) {
+            SocketChatEngine.e eVar = (SocketChatEngine.e) f30Var;
+            af2 a = eVar.a();
             if (a != null) {
                 try {
                     a.a(this.b.nativeGetRecommendedChannels(eVar.b()));
@@ -135,9 +135,9 @@ public class b1 {
                     a.b(e);
                 }
             }
-        } else if (f20Var instanceof SocketChatEngine.f) {
-            SocketChatEngine.f fVar = (SocketChatEngine.f) f20Var;
-            f52 a2 = fVar.a();
+        } else if (f30Var instanceof SocketChatEngine.f) {
+            SocketChatEngine.f fVar = (SocketChatEngine.f) f30Var;
+            af2 a2 = fVar.a();
             if (a2 != null) {
                 try {
                     ArrayList arrayList = new ArrayList();
@@ -147,11 +147,11 @@ public class b1 {
                     a2.b(e2);
                 }
             }
-        } else if (f20Var instanceof SocketChatEngine.g) {
-            SocketChatEngine.g gVar = (SocketChatEngine.g) f20Var;
+        } else if (f30Var instanceof SocketChatEngine.g) {
+            SocketChatEngine.g gVar = (SocketChatEngine.g) f30Var;
             long b = gVar.b();
             boolean c = gVar.c();
-            f52 a3 = gVar.a();
+            af2 a3 = gVar.a();
             if (a3 != null) {
                 try {
                     a3.a(Boolean.valueOf(this.b.nativeSetUserBanned(b, c)));
@@ -159,12 +159,12 @@ public class b1 {
                     a3.b(e3);
                 }
             }
-        } else if (f20Var instanceof SocketChatEngine.c) {
-            SocketChatEngine.c cVar = (SocketChatEngine.c) f20Var;
+        } else if (f30Var instanceof SocketChatEngine.c) {
+            SocketChatEngine.c cVar = (SocketChatEngine.c) f30Var;
             long b2 = cVar.b();
             long c2 = cVar.c();
             int d = cVar.d();
-            f52 a4 = cVar.a();
+            af2 a4 = cVar.a();
             if (a4 != null) {
                 try {
                     List nativeLoadHistoryMessages = this.b.nativeLoadHistoryMessages(b2, c2, d);
@@ -176,11 +176,11 @@ public class b1 {
                     a4.b(e4);
                 }
             }
-        } else if (f20Var instanceof SocketChatEngine.d) {
-            SocketChatEngine.d dVar = (SocketChatEngine.d) f20Var;
+        } else if (f30Var instanceof SocketChatEngine.d) {
+            SocketChatEngine.d dVar = (SocketChatEngine.d) f30Var;
             long b3 = dVar.b();
             long c3 = dVar.c();
-            f52 a5 = dVar.a();
+            af2 a5 = dVar.a();
             if (a5 != null) {
                 try {
                     List nativeLoadNewMessages = this.b.nativeLoadNewMessages(b3, c3);
@@ -193,7 +193,7 @@ public class b1 {
                 }
             }
         } else {
-            int i2 = f20Var.a;
+            int i2 = f30Var.a;
             if (i2 == 9) {
                 this.b.nativeLogout();
                 Publisher.publish(1020, 9, 0, null);
@@ -205,42 +205,42 @@ public class b1 {
             } else if (i2 == 6) {
                 this.b.nativeSendMessages();
             } else if (i2 == 4) {
-                this.b.nativeLoadMessages(f20Var.b, true);
+                this.b.nativeLoadMessages(f30Var.b, true);
             } else if (i2 == 5) {
-                this.b.nativeLoadMessages(f20Var.b, false);
+                this.b.nativeLoadMessages(f30Var.b, false);
             } else if (i2 == 13) {
-                long newPrivateChat = this.b.newPrivateChat(f20Var.d);
+                long newPrivateChat = this.b.newPrivateChat(f30Var.d);
                 if (newPrivateChat <= 0) {
                     Publisher.publish(1020, 13, (int) newPrivateChat, null);
                     return true;
                 }
                 Publisher.publish(1020, 13, 0, this.b.dialogById(newPrivateChat));
             } else if (i2 == 20) {
-                this.b.nativeDialogSyncUsers(f20Var.b, true);
+                this.b.nativeDialogSyncUsers(f30Var.b, true);
             } else if (i2 == 16) {
-                this.b.inviteAccessUserToGroup(f20Var.b, f20Var.d, f20Var.e);
+                this.b.inviteAccessUserToGroup(f30Var.b, f30Var.d, f30Var.e);
             } else if (i2 == 21) {
-                if (!this.b.nativeAccessSet(f20Var.b, f20Var.d, f20Var.e)) {
+                if (!this.b.nativeAccessSet(f30Var.b, f30Var.d, f30Var.e)) {
                     this.e.a("Chat", "unable to change user permissions");
                 }
             } else if (i2 == 14) {
-                long j = f20Var.b;
+                long j = f30Var.b;
                 if (j > 0) {
                     ChatDialog dialogById = this.b.dialogById(j);
-                    long j2 = f20Var.d;
+                    long j2 = f30Var.d;
                     if (j2 == 0) {
-                        Publisher.publish(1020, 14, this.b.nativeDeleteChat(f20Var.b), dialogById);
+                        Publisher.publish(1020, 14, this.b.nativeDeleteChat(f30Var.b), dialogById);
                     } else {
-                        this.b.nativeDeleteChatUser(f20Var.b, j2);
+                        this.b.nativeDeleteChatUser(f30Var.b, j2);
                         Publisher.publish(1020, 38, 0, dialogById);
                         Publisher.publish(1020, 1, 0, dialogById);
                     }
                 }
             } else if (i2 == 26) {
-                long j3 = f20Var.b;
+                long j3 = f30Var.b;
                 if (j3 > 0) {
-                    this.b.nativeDialogMute(j3, f20Var.e != 0);
-                    Publisher.publish(1020, 26, f20Var.e, this.b.dialogById(f20Var.b));
+                    this.b.nativeDialogMute(j3, f30Var.e != 0);
+                    Publisher.publish(1020, 26, f30Var.e, this.b.dialogById(f30Var.b));
                 }
             } else if (i2 == 27) {
                 this.b.nativeInvalidateChat();
@@ -268,50 +268,50 @@ public class b1 {
         this.b.disconnect();
     }
 
-    public void b(f20 f20Var) {
-        if (f20Var == null) {
+    public void b(f30 f30Var) {
+        if (f30Var == null) {
             return;
         }
         synchronized (this.d) {
             try {
-                if (this.d.contains(f20Var)) {
+                if (this.d.contains(f30Var)) {
                     return;
                 }
-                int i = f20Var.a;
+                int i = f30Var.a;
                 int i2 = 0;
                 if (i == 2) {
                     while (i2 < this.g.size()) {
-                        f20 f20Var2 = (f20) this.g.get(i2);
-                        if (f20Var2.a == f20Var.a && f20Var2.b == f20Var.b && TextUtils.equals(f20Var2.c, f20Var.c)) {
-                            this.g.set(i2, f20Var);
+                        f30 f30Var2 = (f30) this.g.get(i2);
+                        if (f30Var2.a == f30Var.a && f30Var2.b == f30Var.b && TextUtils.equals(f30Var2.c, f30Var.c)) {
+                            this.g.set(i2, f30Var);
                             return;
                         }
                         i2++;
                     }
                 } else if (i == 4) {
                     while (i2 < this.d.size()) {
-                        f20 f20Var3 = (f20) this.d.get(i2);
-                        if (f20Var3.a == f20Var.a && f20Var3.b == f20Var.b) {
-                            this.d.set(i2, f20Var);
+                        f30 f30Var3 = (f30) this.d.get(i2);
+                        if (f30Var3.a == f30Var.a && f30Var3.b == f30Var.b) {
+                            this.d.set(i2, f30Var);
                             return;
                         }
                         i2++;
                     }
                 } else if (i == 26) {
                     while (i2 < this.d.size()) {
-                        f20 f20Var4 = (f20) this.d.get(i2);
-                        if (f20Var4.a == f20Var.a && f20Var4.b == f20Var.b) {
-                            this.d.set(i2, f20Var);
+                        f30 f30Var4 = (f30) this.d.get(i2);
+                        if (f30Var4.a == f30Var.a && f30Var4.b == f30Var.b) {
+                            this.d.set(i2, f30Var);
                             return;
                         }
                         i2++;
                     }
                 }
-                if (f20Var.a != 2 && !(f20Var instanceof ve0)) {
-                    this.d.add(f20Var);
+                if (f30Var.a != 2 && !(f30Var instanceof bh0)) {
+                    this.d.add(f30Var);
                     this.d.notify();
                 }
-                this.g.add(f20Var);
+                this.g.add(f30Var);
                 this.d.notify();
             } catch (Throwable th) {
                 throw th;
@@ -326,7 +326,7 @@ public class b1 {
             this.c = null;
         }
         if (this.c == null) {
-            Thread thread2 = new Thread(new Runnable() { // from class: h20
+            Thread thread2 = new Thread(new Runnable() { // from class: h30
                 @Override // java.lang.Runnable
                 public final void run() {
                     b1.this.g();
@@ -357,9 +357,9 @@ public class b1 {
         if (!this.b.hasToken()) {
             return false;
         }
-        f20 f20Var = new f20();
-        f20Var.a = 3;
-        b(f20Var);
+        f30 f30Var = new f30();
+        f30Var.a = 3;
+        b(f30Var);
         return true;
     }
 }

@@ -1,22 +1,20 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ai3 implements rw3 {
-    private final Executor a;
-    private final o70 b;
-    private final px3 c;
-
-    public ai3(Executor executor, o70 o70Var, px3 px3Var) {
-        this.a = executor;
-        this.b = o70Var;
-        this.c = px3Var;
+public abstract /* synthetic */ class ai3 {
+    public static void a(bi3 bi3Var, qs2 qs2Var) {
+        k61.e(qs2Var, "workSpecId");
+        bi3Var.e(qs2Var, null);
     }
 
-    @Override // defpackage.rw3
-    public final void b(bn2 bn2Var) {
-        this.a.execute(new qg3(this, bn2Var));
+    public static void b(bi3 bi3Var, qs2 qs2Var) {
+        k61.e(qs2Var, "workSpecId");
+        bi3Var.a(qs2Var, -512);
+    }
+
+    public static void c(bi3 bi3Var, qs2 qs2Var, int i) {
+        k61.e(qs2Var, "workSpecId");
+        bi3Var.a(qs2Var, i);
     }
 }

@@ -1,33 +1,28 @@
 package defpackage;
 
-import android.graphics.Path;
-import android.view.animation.Interpolator;
-import android.view.animation.PathInterpolator;
+import android.net.NetworkRequest;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class mt1 {
+final class mt1 {
+    public static final mt1 a = new mt1();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class a {
-        static Interpolator a(float f, float f2) {
-            return new PathInterpolator(f, f2);
-        }
-
-        static Interpolator b(float f, float f2, float f3, float f4) {
-            return new PathInterpolator(f, f2, f3, f4);
-        }
-
-        static Interpolator c(Path path) {
-            return new PathInterpolator(path);
-        }
+    private mt1() {
     }
 
-    public static Interpolator a(float f, float f2, float f3, float f4) {
-        return a.b(f, f2, f3, f4);
+    public final int[] a(NetworkRequest networkRequest) {
+        int[] capabilities;
+        k61.e(networkRequest, "request");
+        capabilities = networkRequest.getCapabilities();
+        k61.d(capabilities, "getCapabilities(...)");
+        return capabilities;
     }
 
-    public static Interpolator b(Path path) {
-        return a.c(path);
+    public final int[] b(NetworkRequest networkRequest) {
+        int[] transportTypes;
+        k61.e(networkRequest, "request");
+        transportTypes = networkRequest.getTransportTypes();
+        k61.d(transportTypes, "getTransportTypes(...)");
+        return transportTypes;
     }
 }

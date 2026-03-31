@@ -1,78 +1,78 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.ae0;
-import defpackage.e31;
-import defpackage.g52;
-import defpackage.l80;
-import defpackage.m61;
-import defpackage.mk2;
-import defpackage.n70;
-import defpackage.oh;
-import defpackage.p61;
-import defpackage.qu2;
-import defpackage.v11;
-import defpackage.w11;
-import defpackage.z70;
-import defpackage.zr0;
+import defpackage.b83;
+import defpackage.bf2;
+import defpackage.bw0;
+import defpackage.ci;
+import defpackage.dg0;
+import defpackage.f90;
+import defpackage.k61;
+import defpackage.l61;
+import defpackage.lb1;
+import defpackage.nw2;
+import defpackage.ob1;
+import defpackage.s80;
+import defpackage.w90;
+import defpackage.y71;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class j extends m61 implements l {
+public final class j extends lb1 implements l {
     private final i m;
-    private final z70 n;
+    private final f90 n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class a extends mk2 implements zr0 {
-        int q;
-        private /* synthetic */ Object r;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends nw2 implements bw0 {
+        int n;
+        private /* synthetic */ Object o;
 
-        a(n70 n70Var) {
-            super(2, n70Var);
+        a(s80 s80Var) {
+            super(2, s80Var);
         }
 
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((a) s(l80Var, n70Var)).x(qu2.a);
-        }
-
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            a aVar = j.this.new a(n70Var);
-            aVar.r = obj;
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            a aVar = j.this.new a(s80Var);
+            aVar.o = obj;
             return aVar;
         }
 
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            w11.c();
-            if (this.q != 0) {
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            l61.e();
+            if (this.n != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            g52.b(obj);
-            l80 l80Var = (l80) this.r;
+            bf2.b(obj);
+            w90 w90Var = (w90) this.o;
             if (j.this.a().b().compareTo(i.b.n) >= 0) {
                 j.this.a().a(j.this);
             } else {
-                e31.d(l80Var.L(), null, 1, null);
+                y71.d(w90Var.E(), null, 1, null);
             }
-            return qu2.a;
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(w90 w90Var, s80 s80Var) {
+            return ((a) create(w90Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
-    public j(i iVar, z70 z70Var) {
-        v11.e(iVar, "lifecycle");
-        v11.e(z70Var, "coroutineContext");
+    public j(i iVar, f90 f90Var) {
+        k61.e(iVar, "lifecycle");
+        k61.e(f90Var, "coroutineContext");
         this.m = iVar;
-        this.n = z70Var;
+        this.n = f90Var;
         if (a().b() == i.b.m) {
-            e31.d(L(), null, 1, null);
+            y71.d(E(), null, 1, null);
         }
     }
 
-    @Override // defpackage.l80
-    public z70 L() {
+    @Override // defpackage.w90
+    public f90 E() {
         return this.n;
     }
 
@@ -81,16 +81,16 @@ public final class j extends m61 implements l {
     }
 
     @Override // androidx.lifecycle.l
-    public void b(p61 p61Var, i.a aVar) {
-        v11.e(p61Var, "source");
-        v11.e(aVar, "event");
+    public void b(ob1 ob1Var, i.a aVar) {
+        k61.e(ob1Var, "source");
+        k61.e(aVar, "event");
         if (a().b().compareTo(i.b.m) <= 0) {
             a().d(this);
-            e31.d(L(), null, 1, null);
+            y71.d(E(), null, 1, null);
         }
     }
 
-    public final void f() {
-        oh.b(this, ae0.c().j0(), null, new a(null), 2, null);
+    public final void d() {
+        ci.b(this, dg0.c().s0(), null, new a(null), 2, null);
     }
 }

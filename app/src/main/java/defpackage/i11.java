@@ -1,21 +1,45 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import android.os.Build;
+import java.nio.charset.StandardCharsets;
+import net.metaquotes.metatrader4.tools.Journal;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class i11 implements jl0 {
-    private static final i11 b = new i11(null);
-    private final Object a;
+public abstract class i11 {
+    private static String a;
 
-    private i11(Object obj) {
-        this.a = obj;
+    static {
+        System.setProperty("http.keepAlive", "true");
     }
 
-    public static jl0 a(Object obj) {
-        return new i11(jw1.c(obj, "instance cannot be null"));
+    public static String a() {
+        return a;
     }
 
-    @Override // defpackage.ny1
-    public Object get() {
-        return this.a;
+    public static String b(Context context) {
+        PackageInfo packageInfo;
+        try {
+            packageInfo = context.getPackageManager().getPackageInfo(context.getPackageName(), 0);
+        } catch (PackageManager.NameNotFoundException | RuntimeException e) {
+            Journal.add("HttpLoader", "Can't get package: %1$s", e.getMessage());
+            packageInfo = null;
+        }
+        if (packageInfo != null) {
+            return packageInfo.versionName.substring(4);
+        }
+        return null;
+    }
+
+    public static void c(Context context) {
+        String b = b(context);
+        a = "MetaTrader 4 Android" + (ml1.j() ? " Tablet" : " Mobile") + "/4." + b + " (Android " + Build.VERSION.RELEASE + ")";
+    }
+
+    public static String d(String str) {
+        return new String(str.getBytes(StandardCharsets.US_ASCII));
     }
 }

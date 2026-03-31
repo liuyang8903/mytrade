@@ -1,27 +1,58 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import java.util.List;
+import java.util.UUID;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ei3 extends ni3 {
-    final /* synthetic */ ng3 q;
-    final /* synthetic */ gj3 r;
+public abstract class ei3 {
+    public static final a a = new a(null);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    ei3(gj3 gj3Var, ng3 ng3Var) {
-        super(gj3Var, true);
-        this.r = gj3Var;
-        this.q = ng3Var;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        public ei3 a(Context context) {
+            k61.e(context, "context");
+            hi3 m = hi3.m(context);
+            k61.d(m, "getInstance(...)");
+            return m;
+        }
+
+        public void b(Context context, androidx.work.a aVar) {
+            k61.e(context, "context");
+            k61.e(aVar, "configuration");
+            hi3.g(context, aVar);
+        }
+
+        private a() {
+        }
     }
 
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.r.i;
-        ((eh3) kw1.l(eh3Var)).generateEventId(this.q);
+    public static ei3 e(Context context) {
+        return a.a(context);
     }
 
-    @Override // defpackage.ni3
-    protected final void b() {
-        this.q.a(null);
+    public static void g(Context context, androidx.work.a aVar) {
+        a.b(context, aVar);
     }
+
+    public final tg3 a(cz1 cz1Var) {
+        k61.e(cz1Var, "request");
+        return b(j20.d(cz1Var));
+    }
+
+    public abstract tg3 b(List list);
+
+    public final rz1 c(wi3 wi3Var) {
+        k61.e(wi3Var, "request");
+        return d(j20.d(wi3Var));
+    }
+
+    public abstract rz1 d(List list);
+
+    public abstract nr0 f(UUID uuid);
 }

@@ -9,10 +9,10 @@ import android.graphics.Typeface;
 import android.util.AttributeSet;
 import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import defpackage.o22;
-import defpackage.o50;
+import defpackage.v60;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Placeholder extends View {
     private int m;
@@ -31,16 +31,17 @@ public class Placeholder extends View {
         super.setVisibility(this.o);
         this.m = -1;
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.M2);
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.A3);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.N2) {
+                if (index == yb2.B3) {
                     this.m = obtainStyledAttributes.getResourceId(index, this.m);
-                } else if (index == o22.O2) {
+                } else if (index == yb2.C3) {
                     this.o = obtainStyledAttributes.getInt(index, this.o);
                 }
             }
+            obtainStyledAttributes.recycle();
         }
     }
 
@@ -50,16 +51,16 @@ public class Placeholder extends View {
         }
         ConstraintLayout.LayoutParams layoutParams = (ConstraintLayout.LayoutParams) getLayoutParams();
         ConstraintLayout.LayoutParams layoutParams2 = (ConstraintLayout.LayoutParams) this.n.getLayoutParams();
-        layoutParams2.n0.E0(0);
-        o50.b z = layoutParams.n0.z();
-        o50.b bVar = o50.b.FIXED;
-        if (z != bVar) {
-            layoutParams.n0.F0(layoutParams2.n0.Q());
+        layoutParams2.u0.e1(0);
+        v60.b B = layoutParams.u0.B();
+        v60.b bVar = v60.b.FIXED;
+        if (B != bVar) {
+            layoutParams.u0.f1(layoutParams2.u0.U());
         }
-        if (layoutParams.n0.N() != bVar) {
-            layoutParams.n0.i0(layoutParams2.n0.w());
+        if (layoutParams.u0.R() != bVar) {
+            layoutParams.u0.G0(layoutParams2.u0.y());
         }
-        layoutParams2.n0.E0(8);
+        layoutParams2.u0.e1(8);
     }
 
     public void c(ConstraintLayout constraintLayout) {
@@ -69,7 +70,7 @@ public class Placeholder extends View {
         View findViewById = constraintLayout.findViewById(this.m);
         this.n = findViewById;
         if (findViewById != null) {
-            ((ConstraintLayout.LayoutParams) findViewById.getLayoutParams()).b0 = true;
+            ((ConstraintLayout.LayoutParams) findViewById.getLayoutParams()).i0 = true;
             this.n.setVisibility(0);
             setVisibility(0);
         }
@@ -110,7 +111,7 @@ public class Placeholder extends View {
         View view = this.n;
         if (view != null) {
             view.setVisibility(0);
-            ((ConstraintLayout.LayoutParams) this.n.getLayoutParams()).b0 = false;
+            ((ConstraintLayout.LayoutParams) this.n.getLayoutParams()).i0 = false;
             this.n = null;
         }
         this.m = i;

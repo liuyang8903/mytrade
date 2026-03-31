@@ -1,17 +1,37 @@
 package defpackage;
 
-import com.google.android.material.tabs.TabLayout;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class mx0 {
-    public static void b(nx0 nx0Var, TabLayout.g gVar) {
-        nx0Var.d(gVar);
+public final class mx0 {
+    private static final mx0 b = new a().a();
+    private final iu2 a;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        private iu2 a = null;
+
+        a() {
+        }
+
+        public mx0 a() {
+            return new mx0(this.a);
+        }
+
+        public a b(iu2 iu2Var) {
+            this.a = iu2Var;
+            return this;
+        }
     }
 
-    public static void a(nx0 nx0Var, TabLayout.g gVar) {
+    mx0(iu2 iu2Var) {
+        this.a = iu2Var;
     }
 
-    public static void c(nx0 nx0Var, TabLayout.g gVar) {
+    public static a b() {
+        return new a();
+    }
+
+    public iu2 a() {
+        return this.a;
     }
 }

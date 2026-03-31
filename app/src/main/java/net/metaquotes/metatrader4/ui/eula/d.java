@@ -1,57 +1,57 @@
 package net.metaquotes.metatrader4.ui.eula;
 
-import defpackage.ae0;
-import defpackage.bo0;
-import defpackage.ej0;
-import defpackage.g52;
-import defpackage.ii1;
-import defpackage.j10;
-import defpackage.ji1;
-import defpackage.l80;
-import defpackage.mk2;
-import defpackage.n1;
-import defpackage.n70;
-import defpackage.oh;
-import defpackage.oh2;
-import defpackage.qh2;
-import defpackage.qu2;
-import defpackage.re2;
-import defpackage.t21;
-import defpackage.te2;
-import defpackage.tx2;
-import defpackage.ug0;
-import defpackage.v11;
-import defpackage.w11;
-import defpackage.yi2;
-import defpackage.yx2;
-import defpackage.zg2;
-import defpackage.zr0;
+import defpackage.b83;
+import defpackage.bf2;
+import defpackage.bw0;
+import defpackage.ci;
+import defpackage.dg0;
+import defpackage.g1;
+import defpackage.hs2;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.l61;
+import defpackage.lb3;
+import defpackage.lo1;
+import defpackage.lt2;
+import defpackage.mo1;
+import defpackage.nt2;
+import defpackage.nw2;
+import defpackage.p71;
+import defpackage.qb3;
+import defpackage.rl0;
+import defpackage.s80;
+import defpackage.tr0;
+import defpackage.up2;
+import defpackage.vu2;
+import defpackage.w90;
+import defpackage.wp2;
+import defpackage.zi0;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.finteza.FintezaConnect;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.types.ServerRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class d extends tx2 {
-    private final ji1 n;
-    private final oh2 o;
-    private final ii1 p;
-    private final re2 q;
+public final class d extends lb3 {
+    private final mo1 b;
+    private final lt2 c;
+    private final lo1 d;
+    private final up2 e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.ui.eula.d$a$a, reason: collision with other inner class name */
-        public static final class C0158a implements a {
+        public static final class C0149a implements a {
             private final List a;
             private final String b;
 
-            public C0158a(List list, String str) {
-                v11.e(list, "servers");
-                v11.e(str, "company");
+            public C0149a(List list, String str) {
+                k61.e(list, "servers");
+                k61.e(str, "company");
                 this.a = list;
                 this.b = str;
             }
@@ -60,11 +60,11 @@ public final class d extends tx2 {
                 if (this == obj) {
                     return true;
                 }
-                if (!(obj instanceof C0158a)) {
+                if (!(obj instanceof C0149a)) {
                     return false;
                 }
-                C0158a c0158a = (C0158a) obj;
-                return v11.a(this.a, c0158a.a) && v11.a(this.b, c0158a.b);
+                C0149a c0149a = (C0149a) obj;
+                return k61.a(this.a, c0149a.a) && k61.a(this.b, c0149a.b);
             }
 
             public int hashCode() {
@@ -76,7 +76,7 @@ public final class d extends tx2 {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static final class b implements a {
             public static final b a = new b();
 
@@ -97,141 +97,141 @@ public final class d extends tx2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends mk2 implements zr0 {
-        int q;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends nw2 implements bw0 {
+        int n;
 
-        b(n70 n70Var) {
-            super(2, n70Var);
+        b(s80 s80Var) {
+            super(2, s80Var);
         }
 
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((b) s(l80Var, n70Var)).x(qu2.a);
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            return d.this.new b(s80Var);
         }
 
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            return d.this.new b(n70Var);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            Object c = w11.c();
-            int i = this.q;
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            Object e = l61.e();
+            int i = this.n;
             if (i == 0) {
-                g52.b(obj);
+                bf2.b(obj);
                 Settings.m("Registration.FirstRun", false);
-                ii1 ii1Var = d.this.p;
+                lo1 lo1Var = d.this.d;
                 a.b bVar = a.b.a;
-                this.q = 1;
-                if (ii1Var.a(bVar, this) == c) {
-                    return c;
+                this.n = 1;
+                if (lo1Var.a(bVar, this) == e) {
+                    return e;
                 }
             } else {
                 if (i != 1) {
                     throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                 }
-                g52.b(obj);
+                bf2.b(obj);
             }
-            return qu2.a;
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(w90 w90Var, s80 s80Var) {
+            return ((b) create(w90Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class c extends mk2 implements zr0 {
-        int q;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class c extends nw2 implements bw0 {
+        int n;
 
-        c(n70 n70Var) {
-            super(2, n70Var);
+        c(s80 s80Var) {
+            super(2, s80Var);
         }
 
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((c) s(l80Var, n70Var)).x(qu2.a);
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            return d.this.new c(s80Var);
         }
 
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            return d.this.new c(n70Var);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            w11.c();
-            if (this.q != 0) {
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            l61.e();
+            if (this.n != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            g52.b(obj);
-            ServerRecord u = d.this.u();
-            if (u == null) {
-                return qu2.a;
+            bf2.b(obj);
+            ServerRecord n = d.this.n();
+            if (n == null) {
+                return b83.a;
             }
-            d.this.n.setValue(u);
-            return qu2.a;
+            d.this.b.setValue(n);
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(w90 w90Var, s80 s80Var) {
+            return ((c) create(w90Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.metatrader4.ui.eula.d$d, reason: collision with other inner class name */
-    static final class C0159d extends mk2 implements zr0 {
-        Object q;
-        int r;
+    static final class C0150d extends nw2 implements bw0 {
+        Object n;
+        int o;
 
-        C0159d(n70 n70Var) {
-            super(2, n70Var);
+        C0150d(s80 s80Var) {
+            super(2, s80Var);
         }
 
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((C0159d) s(l80Var, n70Var)).x(qu2.a);
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            return d.this.new C0150d(s80Var);
         }
 
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            return d.this.new C0159d(n70Var);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            Object c = w11.c();
-            int i = this.r;
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            Object e = l61.e();
+            int i = this.o;
             if (i == 0) {
-                g52.b(obj);
-                ServerRecord serverRecord = (ServerRecord) d.this.t().getValue();
+                bf2.b(obj);
+                ServerRecord serverRecord = (ServerRecord) d.this.m().getValue();
                 if (serverRecord == null) {
-                    return qu2.a;
+                    return b83.a;
                 }
                 d dVar = d.this;
-                this.q = zg2.a(serverRecord);
-                this.r = 1;
-                if (dVar.y(serverRecord, this) == c) {
-                    return c;
+                this.n = hs2.a(serverRecord);
+                this.o = 1;
+                if (dVar.r(serverRecord, this) == e) {
+                    return e;
                 }
             } else {
                 if (i != 1) {
                     throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                 }
-                g52.b(obj);
+                bf2.b(obj);
             }
-            return qu2.a;
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(w90 w90Var, s80 s80Var) {
+            return ((C0150d) create(w90Var, s80Var)).invokeSuspend(b83.a);
         }
     }
 
     public d() {
-        ji1 a2 = qh2.a(null);
-        this.n = a2;
-        this.o = bo0.b(a2);
-        ii1 b2 = te2.b(0, 0, null, 7, null);
-        this.p = b2;
-        this.q = bo0.a(b2);
+        mo1 a2 = nt2.a(null);
+        this.b = a2;
+        this.c = tr0.b(a2);
+        lo1 b2 = wp2.b(0, 0, null, 7, null);
+        this.d = b2;
+        this.e = tr0.a(b2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public final ServerRecord u() {
+    public final ServerRecord n() {
         ServerRecord serverRecord;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
@@ -244,8 +244,8 @@ public final class d extends tx2 {
                 return serversGet;
             }
         } else {
-            ArrayList A = n1.A();
-            v11.d(A, "getPriorityServers(...)");
+            ArrayList A = g1.A();
+            k61.d(A, "getPriorityServers(...)");
             if (!A.isEmpty() && (serverRecord = (ServerRecord) A.get(0)) != null) {
                 return serverRecord;
             }
@@ -254,58 +254,58 @@ public final class d extends tx2 {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public final Object y(ServerRecord serverRecord, n70 n70Var) {
-        new ug0().c(ej0.p);
+    public final Object r(ServerRecord serverRecord, s80 s80Var) {
+        new zi0().c(rl0.p);
         String str = serverRecord.n;
-        if (!n1.w().C(serverRecord)) {
-            Object a2 = this.p.a(a.b.a, n70Var);
-            return a2 == w11.c() ? a2 : qu2.a;
+        if (!g1.w().C(serverRecord)) {
+            Object a2 = this.d.a(a.b.a, s80Var);
+            return a2 == l61.e() ? a2 : b83.a;
         }
-        ii1 ii1Var = this.p;
-        List d = j10.d(serverRecord);
-        v11.b(str);
-        Object a3 = ii1Var.a(new a.C0158a(d, str), n70Var);
-        return a3 == w11.c() ? a3 : qu2.a;
+        lo1 lo1Var = this.d;
+        List d = j20.d(serverRecord);
+        k61.b(str);
+        Object a3 = lo1Var.a(new a.C0149a(d, str), s80Var);
+        return a3 == l61.e() ? a3 : b83.a;
     }
 
-    public final t21 r() {
-        t21 b2;
-        b2 = oh.b(yx2.a(this), null, null, new b(null), 3, null);
+    public final p71 k() {
+        p71 b2;
+        b2 = ci.b(qb3.a(this), null, null, new b(null), 3, null);
         return b2;
     }
 
-    public final re2 s() {
-        return this.q;
+    public final up2 l() {
+        return this.e;
     }
 
-    public final oh2 t() {
-        return this.o;
+    public final lt2 m() {
+        return this.c;
     }
 
-    public final String v() {
-        ServerRecord serverRecord = (ServerRecord) this.o.getValue();
+    public final String o() {
+        ServerRecord serverRecord = (ServerRecord) this.c.getValue();
         String str = serverRecord != null ? serverRecord.s : null;
         if (str == null || str.length() == 0) {
             return null;
         }
-        if (yi2.B(str, "http:", false, 2, null)) {
-            return yi2.x(str, "http:", "https:", false, 4, null);
+        if (vu2.H(str, "http:", false, 2, null)) {
+            return vu2.D(str, "http:", "https:", false, 4, null);
         }
-        if (yi2.B(str, "https:", false, 2, null)) {
+        if (vu2.H(str, "https:", false, 2, null)) {
             return str;
         }
         return "https://" + str;
     }
 
-    public final t21 w() {
-        t21 b2;
-        b2 = oh.b(yx2.a(this), ae0.b(), null, new c(null), 2, null);
+    public final p71 p() {
+        p71 b2;
+        b2 = ci.b(qb3.a(this), dg0.b(), null, new c(null), 2, null);
         return b2;
     }
 
-    public final t21 x() {
-        t21 b2;
-        b2 = oh.b(yx2.a(this), null, null, new C0159d(null), 3, null);
+    public final p71 q() {
+        p71 b2;
+        b2 = ci.b(qb3.a(this), null, null, new C0150d(null), 3, null);
         return b2;
     }
 }

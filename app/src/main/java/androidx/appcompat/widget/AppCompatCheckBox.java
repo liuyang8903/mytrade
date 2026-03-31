@@ -8,20 +8,20 @@ import android.text.InputFilter;
 import android.util.AttributeSet;
 import android.widget.CheckBox;
 import defpackage.a7;
-import defpackage.d02;
-import defpackage.vp2;
-import defpackage.wp2;
+import defpackage.h23;
+import defpackage.i23;
+import defpackage.n92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class AppCompatCheckBox extends CheckBox implements vp2, wp2 {
+public class AppCompatCheckBox extends CheckBox implements h23, i23 {
     private final f m;
     private final d n;
     private final p o;
     private i p;
 
     public AppCompatCheckBox(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.o);
+        this(context, attributeSet, n92.o);
     }
 
     private i getEmojiTextViewHelper() {
@@ -60,7 +60,7 @@ public class AppCompatCheckBox extends CheckBox implements vp2, wp2 {
         return null;
     }
 
-    @Override // defpackage.vp2
+    @Override // defpackage.h23
     public ColorStateList getSupportButtonTintList() {
         f fVar = this.m;
         if (fVar != null) {
@@ -159,7 +159,7 @@ public class AppCompatCheckBox extends CheckBox implements vp2, wp2 {
         }
     }
 
-    @Override // defpackage.vp2
+    @Override // defpackage.h23
     public void setSupportButtonTintList(ColorStateList colorStateList) {
         f fVar = this.m;
         if (fVar != null) {
@@ -167,7 +167,7 @@ public class AppCompatCheckBox extends CheckBox implements vp2, wp2 {
         }
     }
 
-    @Override // defpackage.vp2
+    @Override // defpackage.h23
     public void setSupportButtonTintMode(PorterDuff.Mode mode) {
         f fVar = this.m;
         if (fVar != null) {
@@ -175,13 +175,13 @@ public class AppCompatCheckBox extends CheckBox implements vp2, wp2 {
         }
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
         this.o.w(colorStateList);
         this.o.b();
     }
 
-    @Override // defpackage.wp2
+    @Override // defpackage.i23
     public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
         this.o.x(mode);
         this.o.b();

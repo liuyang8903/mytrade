@@ -1,15 +1,54 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class tz2 {
-    public final sz2 a;
+import android.os.Bundle;
+import defpackage.v5;
 
-    public tz2(sz2 sz2Var) {
-        this.a = sz2Var;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class tz2 implements v5.d {
+    public static final tz2 n = a().a();
+    private final String m;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class a {
+        private String a;
+
+        /* synthetic */ a(bm3 bm3Var) {
+        }
+
+        public tz2 a() {
+            return new tz2(this.a, null);
+        }
     }
 
-    public String toString() {
-        return "WaiterEB(" + this.a + ')';
+    /* synthetic */ tz2(String str, dm3 dm3Var) {
+        this.m = str;
+    }
+
+    public static a a() {
+        return new a(null);
+    }
+
+    public final Bundle b() {
+        Bundle bundle = new Bundle();
+        String str = this.m;
+        if (str != null) {
+            bundle.putString("api", str);
+        }
+        return bundle;
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof tz2) {
+            return rx1.a(this.m, ((tz2) obj).m);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return rx1.b(this.m);
     }
 }

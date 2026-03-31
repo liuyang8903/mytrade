@@ -3,14 +3,14 @@ package com.google.android.gms.fido.u2f.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.fido.u2f.api.common.ProtocolVersion;
-import defpackage.mf3;
-import defpackage.sp1;
-import defpackage.wc3;
-import defpackage.z72;
-import defpackage.zc3;
+import defpackage.at3;
+import defpackage.dt3;
+import defpackage.pi2;
+import defpackage.qv3;
+import defpackage.rx1;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class RegisterResponseData extends ResponseData {
@@ -22,19 +22,11 @@ public class RegisterResponseData extends ResponseData {
     RegisterResponseData(byte[] bArr, String str, String str2) {
         this.m = bArr;
         try {
-            this.n = ProtocolVersion.a(str);
+            this.n = ProtocolVersion.d(str);
             this.o = str2;
         } catch (ProtocolVersion.a e) {
             throw new IllegalArgumentException(e);
         }
-    }
-
-    public String c0() {
-        return this.o;
-    }
-
-    public byte[] d0() {
-        return this.m;
     }
 
     public boolean equals(Object obj) {
@@ -42,17 +34,25 @@ public class RegisterResponseData extends ResponseData {
             return false;
         }
         RegisterResponseData registerResponseData = (RegisterResponseData) obj;
-        return sp1.a(this.n, registerResponseData.n) && Arrays.equals(this.m, registerResponseData.m) && sp1.a(this.o, registerResponseData.o);
+        return rx1.a(this.n, registerResponseData.n) && Arrays.equals(this.m, registerResponseData.m) && rx1.a(this.o, registerResponseData.o);
     }
 
     public int hashCode() {
-        return sp1.b(this.n, Integer.valueOf(Arrays.hashCode(this.m)), this.o);
+        return rx1.b(this.n, Integer.valueOf(Arrays.hashCode(this.m)), this.o);
+    }
+
+    public String m0() {
+        return this.o;
+    }
+
+    public byte[] n0() {
+        return this.m;
     }
 
     public String toString() {
-        wc3 a = zc3.a(this);
+        at3 a = dt3.a(this);
         a.b("protocolVersion", this.n);
-        mf3 c = mf3.c();
+        qv3 c = qv3.c();
         byte[] bArr = this.m;
         a.b("registerData", c.d(bArr, 0, bArr.length));
         String str = this.o;
@@ -64,10 +64,10 @@ public class RegisterResponseData extends ResponseData {
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.f(parcel, 2, d0(), false);
-        z72.t(parcel, 3, this.n.toString(), false);
-        z72.t(parcel, 4, c0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.f(parcel, 2, n0(), false);
+        pi2.t(parcel, 3, this.n.toString(), false);
+        pi2.t(parcel, 4, m0(), false);
+        pi2.b(parcel, a);
     }
 }

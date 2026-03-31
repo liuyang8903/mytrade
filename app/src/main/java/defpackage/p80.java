@@ -1,55 +1,131 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.content.res.AssetManager;
+import android.content.res.Configuration;
+import android.content.res.Resources;
+import android.os.Build;
+import android.view.LayoutInflater;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public enum p80 {
-    DEFAULT,
-    LAZY,
-    ATOMIC,
-    UNDISPATCHED;
+public class p80 extends ContextWrapper {
+    private static Configuration f;
+    private int a;
+    private Resources.Theme b;
+    private LayoutInflater c;
+    private Configuration d;
+    private Resources e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public /* synthetic */ class a {
-        public static final /* synthetic */ int[] a;
+    public p80(Context context, int i) {
+        super(context);
+        this.a = i;
+    }
 
-        static {
-            int[] iArr = new int[p80.values().length];
-            try {
-                iArr[p80.DEFAULT.ordinal()] = 1;
-            } catch (NoSuchFieldError unused) {
+    private Resources b() {
+        if (this.e == null) {
+            Configuration configuration = this.d;
+            if (configuration == null || (Build.VERSION.SDK_INT >= 26 && e(configuration))) {
+                this.e = super.getResources();
+            } else {
+                this.e = createConfigurationContext(this.d).getResources();
             }
-            try {
-                iArr[p80.ATOMIC.ordinal()] = 2;
-            } catch (NoSuchFieldError unused2) {
+        }
+        return this.e;
+    }
+
+    private void d() {
+        boolean z = this.b == null;
+        if (z) {
+            this.b = getResources().newTheme();
+            Resources.Theme theme = getBaseContext().getTheme();
+            if (theme != null) {
+                this.b.setTo(theme);
             }
-            try {
-                iArr[p80.UNDISPATCHED.ordinal()] = 3;
-            } catch (NoSuchFieldError unused3) {
-            }
-            try {
-                iArr[p80.LAZY.ordinal()] = 4;
-            } catch (NoSuchFieldError unused4) {
-            }
-            a = iArr;
+        }
+        f(this.b, this.a, z);
+    }
+
+    private static boolean e(Configuration configuration) {
+        if (configuration == null) {
+            return true;
+        }
+        if (f == null) {
+            Configuration configuration2 = new Configuration();
+            configuration2.fontScale = 0.0f;
+            f = configuration2;
+        }
+        return configuration.equals(f);
+    }
+
+    public void a(Configuration configuration) {
+        if (this.e != null) {
+            throw new IllegalStateException("getResources() or getAssets() has already been called");
+        }
+        if (this.d != null) {
+            throw new IllegalStateException("Override configuration has already been set");
+        }
+        this.d = new Configuration(configuration);
+    }
+
+    @Override // android.content.ContextWrapper
+    protected void attachBaseContext(Context context) {
+        super.attachBaseContext(context);
+    }
+
+    public int c() {
+        return this.a;
+    }
+
+    protected void f(Resources.Theme theme, int i, boolean z) {
+        theme.applyStyle(i, true);
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public AssetManager getAssets() {
+        return getResources().getAssets();
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public Resources getResources() {
+        return b();
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public Object getSystemService(String str) {
+        if (!"layout_inflater".equals(str)) {
+            return getBaseContext().getSystemService(str);
+        }
+        if (this.c == null) {
+            this.c = LayoutInflater.from(getBaseContext()).cloneInContext(this);
+        }
+        return this.c;
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public Resources.Theme getTheme() {
+        Resources.Theme theme = this.b;
+        if (theme != null) {
+            return theme;
+        }
+        if (this.a == 0) {
+            this.a = nb2.i;
+        }
+        d();
+        return this.b;
+    }
+
+    @Override // android.content.ContextWrapper, android.content.Context
+    public void setTheme(int i) {
+        if (this.a != i) {
+            this.a = i;
+            d();
         }
     }
 
-    public final void b(zr0 zr0Var, Object obj, n70 n70Var) {
-        int i = a.a[ordinal()];
-        if (i == 1) {
-            aj.d(zr0Var, obj, n70Var, null, 4, null);
-            return;
-        }
-        if (i == 2) {
-            r70.a(zr0Var, obj, n70Var);
-        } else if (i == 3) {
-            iu2.a(zr0Var, obj, n70Var);
-        } else if (i != 4) {
-            throw new bo1();
-        }
-    }
-
-    public final boolean c() {
-        return this == LAZY;
+    public p80(Context context, Resources.Theme theme) {
+        super(context);
+        this.b = theme;
     }
 }

@@ -3,21 +3,21 @@ package com.google.android.gms.signin.internal;
 import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Parcel;
-import defpackage.s53;
-import defpackage.s73;
-import defpackage.x63;
+import defpackage.bn3;
+import defpackage.wl3;
+import defpackage.wn3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class c extends s53 implements IInterface {
+public final class c extends wl3 implements IInterface {
     c(IBinder iBinder) {
         super(iBinder, "com.google.android.gms.signin.internal.ISignInService");
     }
 
-    public final void W(zai zaiVar, s73 s73Var) {
+    public final void W(zai zaiVar, wn3 wn3Var) {
         Parcel e = e();
-        x63.c(e, zaiVar);
-        x63.d(e, s73Var);
+        bn3.c(e, zaiVar);
+        bn3.d(e, wn3Var);
         h(12, e);
     }
 }

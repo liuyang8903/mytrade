@@ -71,6 +71,7 @@
     <string name="auth_ban">Yetkilendirme başarısız: erişim yasaklandı</string>
     <string name="auth_failed">Yetkilendirme başarısız</string>
     <string name="auth_invalid_password">Yetkilendirme başarısız: geçersiz şifre</string>
+    <string name="authorized_in">Authorized broker: %1$s</string>
     <string name="auto_demo_account_desc">Sizin için otomatik olarak isimsiz bir hesap oluşturulacaktır</string>
     <string name="auto_demo_account_title">Kaydolmadan başla</string>
     <string name="auto_demo_wait_desc">Sunucular hala yükleniyor, tamamlandıktan sonra otomatik olarak bir hesap oluşturulacaktır</string>
@@ -78,7 +79,6 @@
     <string name="bottomsheet_action_collapse">Alt sayfayı daralt</string>
     <string name="bottomsheet_action_expand">Alt sayfayı genişlet</string>
     <string name="bottomsheet_action_expand_halfway">Yarım genişlet</string>
-    <string name="bottomsheet_drag_handle_clicked">Sürükleme tutamacına iki kez dokunuldu</string>
     <string name="bottomsheet_drag_handle_content_description">Sürükleme tutamacı</string>
     <string name="broker_info">Aracı kurum bilgileri</string>
     <string name="broker_info_abuse_email">Şikayetler için e-posta</string>
@@ -486,6 +486,7 @@
     <string name="logout">Çıkış yap</string>
     <string name="low">Düşük</string>
     <string name="lower_band">Alt bant</string>
+    <string name="m3_loading_indicator_content_description">Yükleniyor</string>
     <string name="macd_sma">MACD SMA</string>
     <string name="mail_create">E-posta oluştur</string>
     <string name="mail_delete">E-posta sil</string>
@@ -514,6 +515,9 @@
     <string name="material_hour_suffix">Saat %1$s</string>
     <string name="material_minute_selection">Dakikayı seçin</string>
     <string name="material_minute_suffix">%1$s dakika</string>
+    <string name="material_slider_range_end">Aralık sonu</string>
+    <string name="material_slider_range_start">Aralık başlangıcı</string>
+    <string name="material_slider_value">Değer</string>
     <string name="material_timepicker_am">AM</string>
     <string name="material_timepicker_clock_mode_description">Zaman girişi için saat moduna geçin.</string>
     <string name="material_timepicker_hour">Saat</string>
@@ -612,9 +616,11 @@
     <string name="mtrl_picker_text_input_year_abbr">y</string>
     <string name="mtrl_picker_today_description">Bugün, %1$s</string>
     <string name="mtrl_picker_toggle_to_calendar_input_mode">Takvim giriş moduna geç</string>
-    <string name="mtrl_picker_toggle_to_day_selection">Takvim görünümüne geçmek için dokunun</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Takvim görünümüne geç</string>
     <string name="mtrl_picker_toggle_to_text_input_mode">Metin giriş moduna geç</string>
-    <string name="mtrl_picker_toggle_to_year_selection">Yıl görünümüne geçmek için dokunun</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Yıl görünümüne geç</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Takvim görünümüne geçildi</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Yıl görünümüne geçildi</string>
     <string name="mtrl_timepicker_cancel">İptal</string>
     <string name="mtrl_timepicker_confirm">Tamam</string>
     <string name="my_id">ID\'im: %1$s</string>
@@ -648,6 +654,7 @@
     <string name="no_messages_title">MetaQuotes ID\'si MetaTrader 5 mobil terminale MetaQuotes hizmetlerinden bildirimleri almak için kullanılır.\nAnlık olarak alınırlar, asla yolda kaybolmazlar ve mobil terminalinize direkt olarak gelerek yüklenirler.</string>
     <string name="no_positions">Açık pozisyon ve emir yok</string>
     <string name="no_tradable_symbols">Piyasa Gözlemine işlem yapılabilecek herhangi bir sembol eklenmemiştir.</string>
+    <string name="non_regulated">Non-regulated</string>
     <string name="not_registered">Kayıtlı değil</string>
     <string name="object_add_limit">Grafik penceresine %1$d nesneden fazlası eklenemez</string>
     <string name="object_add_title">Nesne ekle</string>
@@ -830,6 +837,8 @@
     <string name="register">Kaydol</string>
     <string name="register_failed">Kayıt yapılamadı</string>
     <string name="registration_button">Kayıt</string>
+    <string name="regulated_in">Regulation: %1$s</string>
+    <string name="regulation_status">Durum</string>
     <string name="regulator_info">Düzenleme</string>
     <string name="reject">Reddet</string>
     <string name="remove">Kaldır</string>

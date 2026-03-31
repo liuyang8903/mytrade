@@ -1,17 +1,38 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class zk extends yk {
-    public static final boolean d(char c, char c2, boolean z) {
-        if (c == c2) {
-            return true;
+public class zk implements cp0 {
+    private final Context a;
+
+    public zk(Context context) {
+        this.a = context;
+    }
+
+    @Override // defpackage.cp0
+    public String a() {
+        return eu2.o(this.a).toString();
+    }
+
+    @Override // defpackage.cp0
+    public String b() {
+        StringBuilder g = eu2.g();
+        if (!eu2.a(g, "community") || !eu2.a(g, "attaches")) {
+            return null;
         }
-        if (!z) {
-            return false;
+        g.append("/");
+        return g.toString();
+    }
+
+    @Override // defpackage.cp0
+    public String c() {
+        StringBuilder g = eu2.g();
+        if (!eu2.a(g, "community")) {
+            return null;
         }
-        char upperCase = Character.toUpperCase(c);
-        char upperCase2 = Character.toUpperCase(c2);
-        return upperCase == upperCase2 || Character.toLowerCase(upperCase) == Character.toLowerCase(upperCase2);
+        g.append("/");
+        return g.toString();
     }
 }

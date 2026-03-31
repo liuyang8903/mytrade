@@ -7,20 +7,20 @@ import android.os.Handler;
 import android.os.ParcelFileDescriptor;
 import android.os.ResultReceiver;
 import com.google.android.gms.common.annotation.KeepName;
-import defpackage.g83;
+import defpackage.ko3;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.concurrent.ExecutorService;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ImageManager {
     private static final Object a = new Object();
     private static final HashSet b = new HashSet();
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @KeepName
     final class ImageReceiver extends ResultReceiver {
         private final Uri m;
@@ -41,7 +41,7 @@ public abstract class ImageManager {
         throw null;
     }
 
-    static /* bridge */ /* synthetic */ g83 c(ImageManager imageManager) {
+    static /* bridge */ /* synthetic */ ko3 c(ImageManager imageManager) {
         throw null;
     }
 

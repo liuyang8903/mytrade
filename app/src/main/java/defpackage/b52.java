@@ -1,56 +1,68 @@
 package defpackage;
 
-import java.io.Serializable;
+import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class b52 implements Serializable {
-    public static final a m = new a(null);
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
-            this();
-        }
-
-        private a() {
+public abstract class b52 {
+    public static void a(boolean z) {
+        if (!z) {
+            throw new IllegalArgumentException();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class b implements Serializable {
-        public final Throwable m;
-
-        public b(Throwable th) {
-            v11.e(th, "exception");
-            this.m = th;
-        }
-
-        public boolean equals(Object obj) {
-            return (obj instanceof b) && v11.a(this.m, ((b) obj).m);
-        }
-
-        public int hashCode() {
-            return this.m.hashCode();
-        }
-
-        public String toString() {
-            return "Failure(" + this.m + ')';
+    public static void b(boolean z, Object obj) {
+        if (!z) {
+            throw new IllegalArgumentException(String.valueOf(obj));
         }
     }
 
-    public static final Throwable b(Object obj) {
-        if (obj instanceof b) {
-            return ((b) obj).m;
+    public static int c(int i, int i2, int i3, String str) {
+        if (i < i2) {
+            throw new IllegalArgumentException(String.format(Locale.US, "%s is out of range of [%d, %d] (too low)", str, Integer.valueOf(i2), Integer.valueOf(i3)));
         }
-        return null;
+        if (i <= i3) {
+            return i;
+        }
+        throw new IllegalArgumentException(String.format(Locale.US, "%s is out of range of [%d, %d] (too high)", str, Integer.valueOf(i2), Integer.valueOf(i3)));
     }
 
-    public static final boolean c(Object obj) {
-        return obj instanceof b;
+    public static int d(int i) {
+        if (i >= 0) {
+            return i;
+        }
+        throw new IllegalArgumentException();
     }
 
-    public static Object a(Object obj) {
+    public static int e(int i, String str) {
+        if (i >= 0) {
+            return i;
+        }
+        throw new IllegalArgumentException(str);
+    }
+
+    public static int f(int i, int i2) {
+        if ((i & i2) == i) {
+            return i;
+        }
+        throw new IllegalArgumentException("Requested flags 0x" + Integer.toHexString(i) + ", but only 0x" + Integer.toHexString(i2) + " are allowed");
+    }
+
+    public static Object g(Object obj) {
+        obj.getClass();
         return obj;
+    }
+
+    public static Object h(Object obj, Object obj2) {
+        if (obj != null) {
+            return obj;
+        }
+        throw new NullPointerException(String.valueOf(obj2));
+    }
+
+    public static void i(boolean z, String str) {
+        if (!z) {
+            throw new IllegalStateException(str);
+        }
     }
 }

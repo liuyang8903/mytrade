@@ -8,10 +8,10 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
-import defpackage.v22;
+import defpackage.fc2;
 import java.lang.ref.WeakReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ViewStubCompat extends View {
     private int m;
@@ -19,7 +19,7 @@ public final class ViewStubCompat extends View {
     private WeakReference o;
     private LayoutInflater p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
     }
 
@@ -106,10 +106,10 @@ public final class ViewStubCompat extends View {
     public ViewStubCompat(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
         this.m = 0;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.a4, i, 0);
-        this.n = obtainStyledAttributes.getResourceId(v22.d4, -1);
-        this.m = obtainStyledAttributes.getResourceId(v22.c4, 0);
-        setId(obtainStyledAttributes.getResourceId(v22.b4, -1));
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.e4, i, 0);
+        this.n = obtainStyledAttributes.getResourceId(fc2.h4, -1);
+        this.m = obtainStyledAttributes.getResourceId(fc2.g4, 0);
+        setId(obtainStyledAttributes.getResourceId(fc2.f4, -1));
         obtainStyledAttributes.recycle();
         setVisibility(8);
         setWillNotDraw(true);

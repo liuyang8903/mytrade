@@ -3,8 +3,8 @@ package net.metaquotes.metatrader4.tools;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.util.Base64;
-import defpackage.ah1;
-import defpackage.zg1;
+import defpackage.an1;
+import defpackage.bn1;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
@@ -12,7 +12,7 @@ import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 import java.io.Serializable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Settings {
     private static Context a;
@@ -47,10 +47,10 @@ public class Settings {
             if (trim.isEmpty()) {
                 return null;
             }
-            if (ah1.a(trim)) {
+            if (bn1.a(trim)) {
                 return trim;
             }
-            return zg1.a(trim);
+            return an1.a(trim);
         }
     }
 
@@ -167,7 +167,7 @@ public class Settings {
     public static synchronized void t(String str) {
         synchronized (Settings.class) {
             if (str != null) {
-                if (!ah1.a(str)) {
+                if (!bn1.a(str)) {
                     ExceptionHandler.d(new Exception("MQID is invalid: [" + str + "]"));
                     return;
                 }

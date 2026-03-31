@@ -1,9 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.Bundle;
-import defpackage.kw1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class z8 implements Runnable {
     final /* synthetic */ String m;
@@ -19,6 +19,6 @@ final class z8 implements Runnable {
 
     @Override // java.lang.Runnable
     public final void run() {
-        this.p.a.k((zzaw) kw1.l(this.p.a.h0().w0(this.m, this.n, this.o, "auto", this.p.a.c().a(), false, true)), this.m);
+        this.p.a.k((zzaw) x42.l(this.p.a.h0().w0(this.m, this.n, this.o, "auto", this.p.a.c().a(), false, true)), this.m);
     }
 }

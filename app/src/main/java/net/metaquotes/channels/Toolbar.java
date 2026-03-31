@@ -16,39 +16,39 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 import android.widget.Toast;
-import defpackage.c12;
-import defpackage.c70;
-import defpackage.ce1;
-import defpackage.dx0;
-import defpackage.i90;
-import defpackage.p12;
-import defpackage.pf1;
-import defpackage.qo0;
-import defpackage.t92;
-import defpackage.tv1;
-import defpackage.u02;
-import defpackage.uo2;
-import defpackage.v10;
+import defpackage.e42;
+import defpackage.ea2;
+import defpackage.i80;
+import defpackage.ls0;
+import defpackage.ma2;
+import defpackage.nl1;
+import defpackage.p11;
+import defpackage.pk2;
+import defpackage.sj1;
+import defpackage.v20;
+import defpackage.va0;
+import defpackage.w03;
+import defpackage.za2;
 import net.metaquotes.channels.Toolbar;
 import net.metaquotes.channels.m2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Toolbar extends FrameLayout {
-    protected static final int x = (int) (pf1.a() * 52.0f);
+    protected static final int x = (int) (nl1.a() * 52.0f);
     private ImageView m;
     private View n;
     private ImageView o;
     private View p;
-    private v10 q;
+    private v20 q;
     private View.OnClickListener r;
-    private tv1 s;
-    private ce1 t;
-    private t92 u;
-    private i90 v;
+    private e42 s;
+    private sj1 t;
+    private pk2 u;
+    private va0 v;
     private ActionMode w;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends net.metaquotes.channels.a {
         a(Context context, Toolbar toolbar, ActionMode.Callback callback) {
             super(context, toolbar, callback);
@@ -61,7 +61,7 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnClickListener {
         final /* synthetic */ MenuItem m;
 
@@ -75,7 +75,7 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements View.OnClickListener {
         final /* synthetic */ MenuItem m;
 
@@ -89,7 +89,7 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements m2.a {
         d() {
         }
@@ -109,7 +109,7 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements View.OnLongClickListener {
         final /* synthetic */ RelativeLayout m;
         final /* synthetic */ Context n;
@@ -140,9 +140,9 @@ public class Toolbar extends FrameLayout {
         k(context);
     }
 
-    public static /* synthetic */ void a(dx0 dx0Var, View view) {
-        if (dx0Var != null) {
-            dx0Var.a();
+    public static /* synthetic */ void a(p11 p11Var, View view) {
+        if (p11Var != null) {
+            p11Var.a();
         }
     }
 
@@ -189,21 +189,20 @@ public class Toolbar extends FrameLayout {
     }
 
     private void k(Context context) {
-        View.inflate(context, p12.c0, this).findViewById(c12.d).setVisibility(8);
-        this.p = findViewById(c12.a);
-        this.o = (ImageView) findViewById(c12.h);
-        this.n = findViewById(c12.f);
-        this.m = (ImageView) findViewById(c12.g);
-        this.q = new v10(context);
-        setBackgroundResource(u02.a);
+        View.inflate(context, za2.b0, this).findViewById(ma2.d).setVisibility(8);
+        this.p = findViewById(ma2.a);
+        this.o = (ImageView) findViewById(ma2.h);
+        this.n = findViewById(ma2.f);
+        this.m = (ImageView) findViewById(ma2.g);
+        this.q = new v20(context);
     }
 
     private boolean n() {
-        t92 t92Var = this.u;
-        if (t92Var == null) {
+        pk2 pk2Var = this.u;
+        if (pk2Var == null) {
             return false;
         }
-        return t92Var.a();
+        return pk2Var.a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -215,30 +214,30 @@ public class Toolbar extends FrameLayout {
         m2 m2Var = new m2(context);
         m2Var.a(this.v);
         m2Var.b(aVar);
-        View findViewById = findViewById(c12.v2);
-        int i = -((int) pf1.b(8.0f));
+        View findViewById = findViewById(ma2.q2);
+        int i = -((int) nl1.b(8.0f));
         int height = i - findViewById.getHeight();
-        tv1 tv1Var = this.s;
-        if (tv1Var != null) {
-            tv1Var.a(m2Var, findViewById, i, height);
+        e42 e42Var = this.s;
+        if (e42Var != null) {
+            e42Var.a(m2Var, findViewById, i, height);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void q(MenuItem menuItem) {
-        ce1 ce1Var = this.t;
-        if (ce1Var != null) {
-            ce1Var.a(menuItem);
+        sj1 sj1Var = this.t;
+        if (sj1Var != null) {
+            sj1Var.a(menuItem);
         }
     }
 
     protected void f(Context context, ViewGroup viewGroup, MenuItem menuItem, Drawable drawable, int i, View.OnClickListener onClickListener) {
-        g(context, viewGroup, menuItem, drawable, i, onClickListener, u02.f);
+        g(context, viewGroup, menuItem, drawable, i, onClickListener, ea2.f);
     }
 
     protected ViewGroup getMenuLayout() {
         try {
-            return (ViewGroup) getCustomView().findViewById(c12.S1);
+            return (ViewGroup) getCustomView().findViewById(ma2.N1);
         } catch (NullPointerException unused) {
             return null;
         }
@@ -250,7 +249,7 @@ public class Toolbar extends FrameLayout {
 
     protected TextView getSubTitleView() {
         try {
-            return (TextView) getCustomView().findViewById(c12.U1);
+            return (TextView) getCustomView().findViewById(ma2.P1);
         } catch (NullPointerException unused) {
             return null;
         }
@@ -258,7 +257,7 @@ public class Toolbar extends FrameLayout {
 
     protected TextView getTitleView() {
         try {
-            return (TextView) getCustomView().findViewById(c12.V1);
+            return (TextView) getCustomView().findViewById(ma2.Q1);
         } catch (NullPointerException unused) {
             return null;
         }
@@ -269,7 +268,7 @@ public class Toolbar extends FrameLayout {
         if (TextUtils.isEmpty(charSequence) || (menuLayout = getMenuLayout()) == null) {
             return;
         }
-        TextView textView = (TextView) LayoutInflater.from(getContext()).inflate(p12.I, (ViewGroup) null, false);
+        TextView textView = (TextView) LayoutInflater.from(getContext()).inflate(za2.H, (ViewGroup) null, false);
         textView.setLayoutParams(new ViewGroup.LayoutParams(-2, -1));
         if (menuItem != null) {
             boolean isEnabled = menuItem.isEnabled();
@@ -280,7 +279,7 @@ public class Toolbar extends FrameLayout {
             textView.setEnabled(isEnabled);
         }
         textView.setText(charSequence);
-        textView.setTypeface(qo0.a(1, getContext()));
+        textView.setTypeface(ls0.a(1, getContext()));
         menuLayout.addView(textView);
     }
 
@@ -304,10 +303,10 @@ public class Toolbar extends FrameLayout {
             }
         }
         if (z) {
-            this.m.setImageDrawable(this.q.c(u02.A));
+            this.m.setImageDrawable(this.q.c(ea2.z));
             return;
         }
-        Drawable c2 = this.q.c(u02.S);
+        Drawable c2 = this.q.c(ea2.R);
         c2.setAutoMirrored(true);
         this.m.setImageDrawable(c2);
     }
@@ -359,11 +358,11 @@ public class Toolbar extends FrameLayout {
         }
         if (menu.size() > i) {
             if (this.v == null) {
-                this.v = new i90(getContext());
+                this.v = new va0(getContext());
             }
             this.v.a(menu, i);
             final d dVar = new d();
-            f(getContext(), getMenuLayout(), null, new v10(getContext()).c(u02.y), c12.v2, new View.OnClickListener() { // from class: dq2
+            f(getContext(), getMenuLayout(), null, new v20(getContext()).c(ea2.x), ma2.q2, new View.OnClickListener() { // from class: p23
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     Toolbar.this.o(dVar, view);
@@ -372,17 +371,17 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    public void r(Drawable drawable, final dx0 dx0Var) {
+    public void r(Drawable drawable, final p11 p11Var) {
         if (drawable == null) {
             j();
             return;
         }
         this.o.setVisibility(0);
         this.o.setImageDrawable(drawable);
-        this.o.setOnClickListener(new View.OnClickListener() { // from class: gq2
+        this.o.setOnClickListener(new View.OnClickListener() { // from class: s23
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                Toolbar.a(dx0.this, view);
+                Toolbar.a(p11.this, view);
             }
         });
     }
@@ -411,8 +410,8 @@ public class Toolbar extends FrameLayout {
         view.setVisibility(z ? 0 : 8);
     }
 
-    public void setMenuProvider(ce1 ce1Var) {
-        this.t = ce1Var;
+    public void setMenuProvider(sj1 sj1Var) {
+        this.t = sj1Var;
     }
 
     public void setOnBackListener(View.OnClickListener onClickListener) {
@@ -423,36 +422,36 @@ public class Toolbar extends FrameLayout {
         }
     }
 
-    public void setPopupManager(tv1 tv1Var) {
-        this.s = tv1Var;
+    public void setPopupManager(e42 e42Var) {
+        this.s = e42Var;
     }
 
-    public void setScreenManager(t92 t92Var) {
-        this.u = t92Var;
+    public void setScreenManager(pk2 pk2Var) {
+        this.u = pk2Var;
     }
 
     public void setSubTitleColor(int i) {
         TextView subTitleView = getSubTitleView();
         if (subTitleView != null) {
-            subTitleView.setTextColor(c70.c(subTitleView.getContext(), i));
+            subTitleView.setTextColor(i80.c(subTitleView.getContext(), i));
         }
     }
 
     public void setTitleColor(int i) {
         TextView titleView = getTitleView();
         if (titleView != null) {
-            titleView.setTextColor(c70.c(titleView.getContext(), i));
+            titleView.setTextColor(i80.c(titleView.getContext(), i));
         }
-        ImageView imageView = (ImageView) getCustomView().findViewById(c12.g);
+        ImageView imageView = (ImageView) getCustomView().findViewById(ma2.g);
         if (imageView != null) {
-            imageView.setColorFilter(c70.c(imageView.getContext(), i));
+            imageView.setColorFilter(i80.c(imageView.getContext(), i));
         }
     }
 
     public void setTitleDrawable(Integer num) {
         TextView titleView = getTitleView();
         if (titleView != null) {
-            uo2.a(titleView, num);
+            w03.a(titleView, num);
         }
     }
 

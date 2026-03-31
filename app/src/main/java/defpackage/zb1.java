@@ -1,71 +1,59 @@
 package defpackage;
 
-import java.util.Collection;
+import java.io.BufferedReader;
 import java.util.Iterator;
-import java.util.Set;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class zb1 extends p implements Set, g41 {
-    private final wb1 m;
+final class zb1 implements um2 {
+    private final BufferedReader a;
 
-    public zb1(wb1 wb1Var) {
-        v11.e(wb1Var, "backing");
-        this.m = wb1Var;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements Iterator, b91 {
+        private String m;
+        private boolean n;
+
+        a() {
+        }
+
+        @Override // java.util.Iterator
+        /* renamed from: c, reason: merged with bridge method [inline-methods] */
+        public String next() {
+            if (!hasNext()) {
+                throw new NoSuchElementException();
+            }
+            String str = this.m;
+            this.m = null;
+            k61.b(str);
+            return str;
+        }
+
+        @Override // java.util.Iterator
+        public boolean hasNext() {
+            if (this.m == null && !this.n) {
+                String readLine = zb1.this.a.readLine();
+                this.m = readLine;
+                if (readLine == null) {
+                    this.n = true;
+                }
+            }
+            return this.m != null;
+        }
+
+        @Override // java.util.Iterator
+        public void remove() {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean add(Object obj) {
-        throw new UnsupportedOperationException();
+    public zb1(BufferedReader bufferedReader) {
+        k61.e(bufferedReader, "reader");
+        this.a = bufferedReader;
     }
 
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean addAll(Collection collection) {
-        v11.e(collection, "elements");
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public void clear() {
-        this.m.clear();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean contains(Object obj) {
-        return this.m.containsKey(obj);
-    }
-
-    @Override // defpackage.p
-    public int f() {
-        return this.m.size();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean isEmpty() {
-        return this.m.isEmpty();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.Set
+    @Override // defpackage.um2
     public Iterator iterator() {
-        return this.m.F();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean remove(Object obj) {
-        return this.m.O(obj);
-    }
-
-    @Override // java.util.AbstractSet, java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean removeAll(Collection collection) {
-        v11.e(collection, "elements");
-        this.m.o();
-        return super.removeAll(collection);
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
-    public boolean retainAll(Collection collection) {
-        v11.e(collection, "elements");
-        this.m.o();
-        return super.retainAll(collection);
+        return new a();
     }
 }

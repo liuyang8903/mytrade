@@ -8,24 +8,24 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.ij1;
-import defpackage.jl1;
-import defpackage.uo1;
+import defpackage.jg2;
+import defpackage.qp1;
+import defpackage.rr1;
+import defpackage.tw1;
 import java.util.Arrays;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.ui.widgets.PassDots;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class OTPPassword extends b implements View.OnClickListener, PassDots.a {
     PassDots J0;
     char[] K0 = null;
     char[] L0 = null;
     int M0 = 0;
-    e62 N0;
+    jg2 N0;
 
-    void H2() {
+    void I2() {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -81,17 +81,17 @@ public class OTPPassword extends b implements View.OnClickListener, PassDots.a {
         if (cArr == null || (r0 = net.metaquotes.metatrader4.terminal.a.r0()) == null) {
             return;
         }
-        if (!new uo1(L()).k()) {
+        if (!new tw1(L()).k()) {
             if (r0.accountsOTPCheck(cArr)) {
                 Bundle bundle = new Bundle();
                 bundle.putBoolean("OTPSecurity.Checked", true);
-                NavHostFragment.o2(this).L(R.id.nav_otp, bundle, new jl1.a().g(R.id.nav_otp_password, true).a());
+                NavHostFragment.o2(this).L(R.id.nav_otp, bundle, new rr1.a().g(R.id.nav_otp_password, true).a());
                 return;
             }
             this.J0.b();
             this.J0.invalidate();
             this.M0 = 1;
-            H2();
+            I2();
             FragmentActivity H = H();
             if (H == null || (vibrator = (Vibrator) H.getSystemService("vibrator")) == null) {
                 return;
@@ -104,12 +104,12 @@ public class OTPPassword extends b implements View.OnClickListener, PassDots.a {
             this.J0.b();
             if (r0.accountsOTPCheck(this.K0)) {
                 this.M0 = 2;
-                H2();
+                I2();
                 return;
             } else {
                 this.K0 = null;
                 this.M0 = 1;
-                H2();
+                I2();
                 return;
             }
         }
@@ -118,48 +118,48 @@ public class OTPPassword extends b implements View.OnClickListener, PassDots.a {
             this.L0 = Arrays.copyOf(cArr, cArr.length);
             this.J0.b();
             this.M0 = 3;
-            H2();
+            I2();
             return;
         }
         if (!Arrays.equals(cArr2, cArr)) {
             this.M0 = 4;
             this.J0.b();
             this.L0 = null;
-            H2();
+            I2();
             return;
         }
         if (r0.accountsOTPPassword(this.K0, cArr)) {
             Bundle bundle2 = new Bundle();
             bundle2.putBoolean("OTPSecurity.Checked", true);
-            ij1 o2 = NavHostFragment.o2(this);
+            qp1 o2 = NavHostFragment.o2(this);
             o2.R(R.id.nav_otp_password, true);
             o2.R(R.id.nav_otp, true);
             o2.L(R.id.nav_otp, bundle2, null);
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        C2();
-        z2(R.string.otp_title);
-        if (new uo1(L()).k()) {
+        D2();
+        A2(R.string.otp_title);
+        if (new tw1(L()).k()) {
             net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
             if (r0 == null || !r0.accountsOTPIsSet()) {
                 this.M0 = 2;
             } else {
                 this.M0 = 0;
             }
-            y2(o0(R.string.otp_change_password));
+            z2(o0(R.string.otp_change_password));
         } else {
             this.M0 = 0;
-            y2(o0(R.string.otp_authorization));
+            z2(o0(R.string.otp_authorization));
         }
         this.J0.b();
-        H2();
+        I2();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         this.J0 = (PassDots) view.findViewById(R.id.dots);

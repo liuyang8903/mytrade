@@ -1,87 +1,75 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.view.MenuItem;
+import android.view.SubMenu;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class tc implements f71 {
-    final f71 a;
-    int b = 0;
-    int c = -1;
-    int d = -1;
-    Object e = null;
+abstract class tc {
+    final Context m;
+    private br2 n;
+    private br2 o;
 
-    public tc(f71 f71Var) {
-        this.a = f71Var;
+    tc(Context context) {
+        this.m = context;
     }
 
-    @Override // defpackage.f71
-    public void a(int i, int i2) {
-        e();
-        this.a.a(i, i2);
-    }
-
-    @Override // defpackage.f71
-    public void b(int i, int i2) {
-        int i3;
-        if (this.b == 1 && i >= (i3 = this.c)) {
-            int i4 = this.d;
-            if (i <= i3 + i4) {
-                this.d = i4 + i2;
-                this.c = Math.min(i, i3);
-                return;
-            }
+    final MenuItem c(MenuItem menuItem) {
+        if (!(menuItem instanceof aw2)) {
+            return menuItem;
         }
-        e();
-        this.c = i;
-        this.d = i2;
-        this.b = 1;
+        aw2 aw2Var = (aw2) menuItem;
+        if (this.n == null) {
+            this.n = new br2();
+        }
+        MenuItem menuItem2 = (MenuItem) this.n.get(aw2Var);
+        if (menuItem2 != null) {
+            return menuItem2;
+        }
+        qj1 qj1Var = new qj1(this.m, aw2Var);
+        this.n.put(aw2Var, qj1Var);
+        return qj1Var;
     }
 
-    @Override // defpackage.f71
-    public void c(int i, int i2) {
-        int i3;
-        if (this.b == 2 && (i3 = this.c) >= i && i3 <= i + i2) {
-            this.d += i2;
-            this.c = i;
-        } else {
-            e();
-            this.c = i;
-            this.d = i2;
-            this.b = 2;
+    final void e() {
+        br2 br2Var = this.n;
+        if (br2Var != null) {
+            br2Var.clear();
+        }
+        br2 br2Var2 = this.o;
+        if (br2Var2 != null) {
+            br2Var2.clear();
         }
     }
 
-    @Override // defpackage.f71
-    public void d(int i, int i2, Object obj) {
-        int i3;
-        if (this.b == 3) {
-            int i4 = this.c;
-            int i5 = this.d;
-            if (i <= i4 + i5 && (i3 = i + i2) >= i4 && this.e == obj) {
-                this.c = Math.min(i, i4);
-                this.d = Math.max(i5 + i4, i3) - this.c;
-                return;
-            }
-        }
-        e();
-        this.c = i;
-        this.d = i2;
-        this.e = obj;
-        this.b = 3;
-    }
-
-    public void e() {
-        int i = this.b;
-        if (i == 0) {
+    final void f(int i) {
+        if (this.n == null) {
             return;
         }
-        if (i == 1) {
-            this.a.b(this.c, this.d);
-        } else if (i == 2) {
-            this.a.c(this.c, this.d);
-        } else if (i == 3) {
-            this.a.d(this.c, this.d, this.e);
+        int i2 = 0;
+        while (i2 < this.n.size()) {
+            if (((aw2) this.n.i(i2)).getGroupId() == i) {
+                this.n.k(i2);
+                i2--;
+            }
+            i2++;
         }
-        this.e = null;
-        this.b = 0;
+    }
+
+    final void g(int i) {
+        if (this.n == null) {
+            return;
+        }
+        for (int i2 = 0; i2 < this.n.size(); i2++) {
+            if (((aw2) this.n.i(i2)).getItemId() == i) {
+                this.n.k(i2);
+                return;
+            }
+        }
+    }
+
+    final SubMenu d(SubMenu subMenu) {
+        return subMenu;
     }
 }

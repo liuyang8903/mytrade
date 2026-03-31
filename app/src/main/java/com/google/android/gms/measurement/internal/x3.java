@@ -2,11 +2,11 @@ package com.google.android.gms.measurement.internal;
 
 import android.content.SharedPreferences;
 import android.util.Pair;
-import defpackage.f4;
-import defpackage.kw1;
-import defpackage.tc3;
+import defpackage.x42;
+import defpackage.xs3;
+import defpackage.z3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class x3 extends h5 {
     static final Pair x = new Pair("", 0L);
@@ -74,7 +74,7 @@ final class x3 extends h5 {
     protected final SharedPreferences o() {
         h();
         k();
-        kw1.l(this.c);
+        x42.l(this.c);
         return this.c;
     }
 
@@ -86,9 +86,9 @@ final class x3 extends h5 {
             return new Pair(str2, Boolean.valueOf(this.i));
         }
         this.j = b + this.a.z().r(str, z2.c);
-        defpackage.f4.b(true);
+        defpackage.z3.b(true);
         try {
-            f4.a a = defpackage.f4.a(this.a.f());
+            z3.a a = defpackage.z3.a(this.a.f());
             this.h = "";
             String a2 = a.a();
             if (a2 != null) {
@@ -99,13 +99,13 @@ final class x3 extends h5 {
             this.a.b().q().b("Unable to get advertising id", e);
             this.h = "";
         }
-        defpackage.f4.b(false);
+        defpackage.z3.b(false);
         return new Pair(this.h, Boolean.valueOf(this.i));
     }
 
-    final tc3 q() {
+    final xs3 q() {
         h();
-        return tc3.b(o().getString("consent_settings", "G1"));
+        return xs3.b(o().getString("consent_settings", "G1"));
     }
 
     final Boolean r() {
@@ -148,6 +148,6 @@ final class x3 extends h5 {
     }
 
     final boolean w(int i) {
-        return tc3.j(i, o().getInt("consent_source", 100));
+        return xs3.j(i, o().getInt("consent_source", 100));
     }
 }

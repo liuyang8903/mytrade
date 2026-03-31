@@ -1,22 +1,13 @@
 package defpackage;
 
-import java.io.Serializable;
+import android.os.Build;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class xo3 implements Serializable {
-    xo3() {
+public abstract class xo3 {
+    public static final int a;
+
+    static {
+        a = Build.VERSION.SDK_INT >= 31 ? 33554432 : 0;
     }
-
-    public static xo3 c() {
-        return uo3.m;
-    }
-
-    public static xo3 d(Object obj) {
-        return new yo3(obj);
-    }
-
-    public abstract Object a();
-
-    public abstract boolean b();
 }

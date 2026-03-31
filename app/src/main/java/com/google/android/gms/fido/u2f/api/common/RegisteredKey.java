@@ -4,33 +4,25 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.Base64;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.tp3;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.w54;
+import defpackage.x42;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class RegisteredKey extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<RegisteredKey> CREATOR = new tp3();
+    public static final Parcelable.Creator<RegisteredKey> CREATOR = new w54();
     private final KeyHandle m;
     private final String n;
     String o;
 
     public RegisteredKey(KeyHandle keyHandle, String str, String str2) {
-        this.m = (KeyHandle) kw1.l(keyHandle);
+        this.m = (KeyHandle) x42.l(keyHandle);
         this.o = str;
         this.n = str2;
-    }
-
-    public String c0() {
-        return this.n;
-    }
-
-    public String d0() {
-        return this.o;
     }
 
     public boolean equals(Object obj) {
@@ -63,10 +55,6 @@ public class RegisteredKey extends AbstractSafeParcelable {
         return true;
     }
 
-    public KeyHandle g0() {
-        return this.m;
-    }
-
     public int hashCode() {
         String str = this.o;
         int hashCode = (((str == null ? 0 : str.hashCode()) + 31) * 31) + this.m.hashCode();
@@ -74,15 +62,27 @@ public class RegisteredKey extends AbstractSafeParcelable {
         return (hashCode * 31) + (str2 != null ? str2.hashCode() : 0);
     }
 
+    public String m0() {
+        return this.n;
+    }
+
+    public String n0() {
+        return this.o;
+    }
+
+    public KeyHandle o0() {
+        return this.m;
+    }
+
     public String toString() {
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("keyHandle", Base64.encodeToString(this.m.c0(), 11));
-            if (this.m.d0() != ProtocolVersion.UNKNOWN) {
-                jSONObject.put("version", this.m.d0().toString());
+            jSONObject.put("keyHandle", Base64.encodeToString(this.m.m0(), 11));
+            if (this.m.n0() != ProtocolVersion.UNKNOWN) {
+                jSONObject.put("version", this.m.n0().toString());
             }
-            if (this.m.g0() != null) {
-                jSONObject.put("transports", this.m.g0().toString());
+            if (this.m.o0() != null) {
+                jSONObject.put("transports", this.m.o0().toString());
             }
             String str = this.o;
             if (str != null) {
@@ -100,10 +100,10 @@ public class RegisteredKey extends AbstractSafeParcelable {
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.r(parcel, 2, g0(), i, false);
-        z72.t(parcel, 3, d0(), false);
-        z72.t(parcel, 4, c0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.r(parcel, 2, o0(), i, false);
+        pi2.t(parcel, 3, n0(), false);
+        pi2.t(parcel, 4, m0(), false);
+        pi2.b(parcel, a);
     }
 }

@@ -13,13 +13,13 @@ import android.os.Handler;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.view.View;
-import defpackage.of1;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.ml1;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.SymbolInfo;
 import net.metaquotes.metatrader4.types.TradeTransaction;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TickChartView extends View {
     private static int G;
@@ -54,7 +54,7 @@ public class TickChartView extends View {
     private static int P = 0;
     private static long Q = -1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -126,7 +126,7 @@ public class TickChartView extends View {
         while (true) {
             int i7 = i6 + 1;
             if (i7 >= P) {
-                float b = of1.b((r1 - 1) - i5) + i;
+                float b = ml1.b((r1 - 1) - i5) + i;
                 float width = (r6 - this.o.width()) - (this.q * 2.0f);
                 Paint paint = D;
                 canvas.drawLine(b, f2, width, f2, paint);
@@ -139,7 +139,7 @@ public class TickChartView extends View {
                 return;
             }
             float f4 = i;
-            canvas.drawLine(of1.b(i6 - i5) + f4, ((float) (d4 - (((dArr[i6] - this.s) * d4) / d3))) + f, f4 + of1.b(i7 - i5), f + ((float) (d4 - (((dArr[i7] - this.s) * d4) / d3))), D);
+            canvas.drawLine(ml1.b(i6 - i5) + f4, ((float) (d4 - (((dArr[i6] - this.s) * d4) / d3))) + f, f4 + ml1.b(i7 - i5), f + ((float) (d4 - (((dArr[i7] - this.s) * d4) / d3))), D);
             i6 = i7;
         }
     }
@@ -153,7 +153,7 @@ public class TickChartView extends View {
         }
         double d5 = i4;
         float f = ((float) (d5 - (((d - d3) * d5) / d4))) + i2;
-        this.p.set((r3 - this.o.width()) - (this.q * 2.0f), (f - (this.o.height() / 2)) - this.q, i3 - i, ((this.o.height() + f) - (this.o.height() / 2)) + this.q);
+        this.p.set((r11 - this.o.width()) - (this.q * 2.0f), (f - (this.o.height() / 2)) - this.q, i3 - i, ((this.o.height() + f) - (this.o.height() / 2)) + this.q);
         Paint paint = D;
         paint.setColor(i5);
         canvas.drawLine(i, f, ((i + i3) - this.o.width()) - (this.q * 2.0f), f, paint);
@@ -161,10 +161,10 @@ public class TickChartView extends View {
         float f2 = this.v;
         canvas.drawRoundRect(rectF, f2, f2, paint);
         paint.setColor(H);
-        canvas.drawText(yn2.n(d, this.t, this.u), (i3 - this.o.width()) - this.q, (this.o.height() + f) - (this.o.height() / 2), paint);
+        canvas.drawText(c03.n(d, this.t, this.u), (i3 - this.o.width()) - this.q, (this.o.height() + f) - (this.o.height() / 2), paint);
         paint.setColor(M);
         if (str != null) {
-            canvas.drawText(str, of1.b(16.0f), (f - paint.getFontMetrics().bottom) - of1.b(0.0f), paint);
+            canvas.drawText(str, ml1.b(16.0f), (f - paint.getFontMetrics().bottom) - ml1.b(0.0f), paint);
         }
     }
 
@@ -190,13 +190,13 @@ public class TickChartView extends View {
             if (f2 <= i2) {
                 return;
             }
-            if (f - f2 >= of1.b(32.0f)) {
+            if (f - f2 >= ml1.b(32.0f)) {
                 Path path = F;
                 path.moveTo(i5, f2);
-                path.lineTo(((i3 + i5) - this.m) - of1.b(8.0f), f2);
+                path.lineTo(((i3 + i5) - this.m) - ml1.b(8.0f), f2);
                 canvas.drawPath(path, E);
                 path.rewind();
-                String n = yn2.n(d8, this.t, this.u);
+                String n = c03.n(d8, this.t, this.u);
                 Paint paint = D;
                 paint.getTextBounds(n, 0, n.length(), this.n);
                 canvas.drawText(n, (i3 - this.n.width()) - this.q, (this.n.height() + f2) - (this.n.height() / 2), paint);
@@ -265,15 +265,15 @@ public class TickChartView extends View {
         }
         Paint paint = D;
         paint.setAntiAlias(true);
-        paint.setStrokeWidth(of1.b(1.0f));
+        paint.setStrokeWidth(ml1.b(1.0f));
         paint.setTypeface(Typeface.DEFAULT);
         Paint paint2 = E;
         paint2.setAntiAlias(true);
         paint2.setStyle(Paint.Style.STROKE);
-        paint2.setPathEffect(new DashPathEffect(new float[]{of1.b(8.0f), of1.b(2.0f)}, 0.0f));
-        paint2.setStrokeWidth(of1.b(1.0f));
-        this.v = of1.b(1.0f);
-        this.q = of1.b(4.0f);
+        paint2.setPathEffect(new DashPathEffect(new float[]{ml1.b(8.0f), ml1.b(2.0f)}, 0.0f));
+        paint2.setStrokeWidth(ml1.b(1.0f));
+        this.v = ml1.b(1.0f);
+        this.q = ml1.b(4.0f);
         DisplayMetrics displayMetrics = resources.getDisplayMetrics();
         if (displayMetrics != null) {
             paint.setTextSize(displayMetrics.scaledDensity * 12.0f);
@@ -320,10 +320,10 @@ public class TickChartView extends View {
             if (r1 >= r4) goto L21
             double r4 = r8.a()
             r0[r1] = r4
-            r0 = 1
+            r0 = r3
             goto L38
         L21:
-            r0 = 0
+            r0 = r2
         L22:
             int r1 = r0 + 1
             double[] r4 = net.metaquotes.metatrader4.ui.trade.widgets.TickChartView.O
@@ -339,7 +339,7 @@ public class TickChartView extends View {
             double r5 = r8.a()
             r4[r0] = r5
         L37:
-            r0 = 0
+            r0 = r2
         L38:
             double[] r1 = net.metaquotes.metatrader4.ui.trade.widgets.TickChartView.N
             int r4 = r1.length
@@ -349,7 +349,7 @@ public class TickChartView extends View {
             if (r4 >= r5) goto L4a
             double r5 = r8.b()
             r1[r4] = r5
-            r0 = 1
+            r0 = r3
             goto L5f
         L4a:
             int r1 = r2 + 1
@@ -426,12 +426,12 @@ public class TickChartView extends View {
             return;
         }
         if (P > 0) {
-            int b = (int) of1.b(16.0f);
+            int b = (int) ml1.b(16.0f);
             int width = getWidth() - b;
-            int max = Math.max(0, P - ((int) ((((width - this.m) / of1.b(1.0f)) - 16.0f) + 1.0f)));
+            int max = Math.max(0, P - ((int) ((((width - this.m) / ml1.b(1.0f)) - 16.0f) + 1.0f)));
             j(max);
-            String n = yn2.n(N[P - 1], this.t, this.u);
-            String n2 = yn2.n(O[P - 1], this.t, this.u);
+            String n = c03.n(N[P - 1], this.t, this.u);
+            String n2 = c03.n(O[P - 1], this.t, this.u);
             int height = (int) (this.o.height() + (this.q * 2.0f));
             this.m = (int) (this.o.width() + (this.q * 2.0f));
             int i2 = height / 2;
@@ -442,7 +442,7 @@ public class TickChartView extends View {
                 Paint paint = D;
                 String str = this.x;
                 paint.getTextBounds(str, 0, str.length(), this.n);
-                i = (int) Math.max(i2, this.n.height() + paint.getFontMetrics().bottom + of1.b(3.0f));
+                i = (int) Math.max(i2, this.n.height() + paint.getFontMetrics().bottom + ml1.b(3.0f));
             }
             int width2 = getWidth() - b;
             int height2 = getHeight() - height;
@@ -456,7 +456,7 @@ public class TickChartView extends View {
     @Override // android.view.View
     protected void onSizeChanged(int i, int i2, int i3, int i4) {
         super.onSizeChanged(i, i2, i3, i4);
-        int ceil = (int) Math.ceil(i / of1.b(1.0f));
+        int ceil = (int) Math.ceil(i / ml1.b(1.0f));
         N = i(ceil, N);
         O = i(ceil, O);
         P = Math.min(P, i);

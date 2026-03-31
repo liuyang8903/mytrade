@@ -8,14 +8,14 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.FrameLayout;
-import defpackage.aq1;
-import defpackage.b22;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.xo2;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.lb2;
+import defpackage.tb2;
 import defpackage.z03;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ScrimInsetsFrameLayout extends FrameLayout {
     Drawable m;
@@ -26,22 +26,22 @@ public class ScrimInsetsFrameLayout extends FrameLayout {
     private boolean r;
     private boolean s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements aq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements by1 {
         a() {
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
             ScrimInsetsFrameLayout scrimInsetsFrameLayout = ScrimInsetsFrameLayout.this;
             if (scrimInsetsFrameLayout.n == null) {
                 scrimInsetsFrameLayout.n = new Rect();
             }
-            ScrimInsetsFrameLayout.this.n.set(z03Var.j(), z03Var.l(), z03Var.k(), z03Var.i());
-            ScrimInsetsFrameLayout.this.e(z03Var);
-            ScrimInsetsFrameLayout.this.setWillNotDraw(!z03Var.m() || ScrimInsetsFrameLayout.this.m == null);
-            ix2.h0(ScrimInsetsFrameLayout.this);
-            return z03Var.c();
+            ScrimInsetsFrameLayout.this.n.set(bf3Var.k(), bf3Var.m(), bf3Var.l(), bf3Var.j());
+            ScrimInsetsFrameLayout.this.e(bf3Var);
+            ScrimInsetsFrameLayout.this.setWillNotDraw(!bf3Var.n() || ScrimInsetsFrameLayout.this.m == null);
+            ScrimInsetsFrameLayout.this.postInvalidateOnAnimation();
+            return bf3Var.c();
         }
     }
 
@@ -131,13 +131,13 @@ public class ScrimInsetsFrameLayout extends FrameLayout {
         this.q = true;
         this.r = true;
         this.s = true;
-        TypedArray i2 = xo2.i(context, attributeSet, j22.t8, i, b22.p, new int[0]);
-        this.m = i2.getDrawable(j22.u8);
+        TypedArray i2 = z03.i(context, attributeSet, tb2.F8, i, lb2.n, new int[0]);
+        this.m = i2.getDrawable(tb2.G8);
         i2.recycle();
         setWillNotDraw(true);
-        ix2.E0(this, new a());
+        ab3.t0(this, new a());
     }
 
-    protected void e(z03 z03Var) {
+    protected void e(bf3 bf3Var) {
     }
 }

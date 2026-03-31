@@ -14,23 +14,23 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.PopupWindow;
-import defpackage.of1;
-import defpackage.ro0;
-import defpackage.u10;
-import defpackage.y10;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.ml1;
+import defpackage.ms0;
+import defpackage.u20;
+import defpackage.y20;
 import java.util.ArrayList;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.ui.common.MetaTraderBaseActivity;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class g extends PopupWindow implements PopupWindow.OnDismissListener {
     private static boolean o = false;
     private Activity m;
     b n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         final String a;
         final Drawable b;
@@ -43,12 +43,12 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface b {
         void a(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c extends View {
         private final ArrayList m;
         private final Paint n;
@@ -63,7 +63,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
         private int w;
         private int x;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Runnable {
             final /* synthetic */ g m;
 
@@ -96,35 +96,35 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
             this.p = new RectF();
             Paint paint2 = new Paint();
             this.o = paint2;
-            paint2.setTypeface(ro0.a(1, context));
+            paint2.setTypeface(ms0.a(1, context));
             this.q = new Rect();
             paint.setAntiAlias(true);
-            this.r = y10.a(context);
+            this.r = y20.a(context);
             net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
             ArrayList arrayList = new ArrayList();
             this.m = arrayList;
             Resources resources = getResources();
             if (resources != null) {
-                u10 u10Var = new u10(context);
+                u20 u20Var = new u20(context);
                 if (this.r) {
                     arrayList.add(new a(null, resources.getDrawable(R.drawable.ic_indicator_white), R.id.menu_indicators));
                     arrayList.add(new a(null, resources.getDrawable(R.drawable.ic_cross_white), R.id.menu_cross));
                     arrayList.add(new a(null, resources.getDrawable(R.drawable.ic_objects_white), R.id.menu_objects));
                 } else {
-                    arrayList.add(new a(null, u10Var.c(R.drawable.ic_chart_indicator, R.color.white), R.id.menu_indicators));
-                    arrayList.add(new a(null, u10Var.c(R.drawable.ic_chart_cross, R.color.white), R.id.menu_cross));
-                    arrayList.add(new a(null, u10Var.c(R.drawable.ic_objects, R.color.white), R.id.menu_objects));
+                    arrayList.add(new a(null, u20Var.c(R.drawable.ic_chart_indicator, R.color.white), R.id.menu_indicators));
+                    arrayList.add(new a(null, u20Var.c(R.drawable.ic_chart_cross, R.color.white), R.id.menu_cross));
+                    arrayList.add(new a(null, u20Var.c(R.drawable.ic_objects, R.color.white), R.id.menu_objects));
                 }
             }
-            arrayList.add(new a(yn2.l(1), null, R.id.submenu_period_m1));
-            arrayList.add(new a(yn2.l(5), null, R.id.submenu_period_m5));
-            arrayList.add(new a(yn2.l(15), null, R.id.submenu_period_m15));
-            arrayList.add(new a(yn2.l(30), null, R.id.submenu_period_m30));
-            arrayList.add(new a(yn2.l(60), null, R.id.submenu_period_h1));
-            arrayList.add(new a(yn2.l(240), null, R.id.submenu_period_h4));
-            arrayList.add(new a(yn2.l(1440), null, R.id.submenu_period_d1));
-            arrayList.add(new a(yn2.l(10080), null, R.id.submenu_period_w1));
-            arrayList.add(new a(yn2.l(43200), null, R.id.submenu_period_mn));
+            arrayList.add(new a(c03.l(1), null, R.id.submenu_period_m1));
+            arrayList.add(new a(c03.l(5), null, R.id.submenu_period_m5));
+            arrayList.add(new a(c03.l(15), null, R.id.submenu_period_m15));
+            arrayList.add(new a(c03.l(30), null, R.id.submenu_period_m30));
+            arrayList.add(new a(c03.l(60), null, R.id.submenu_period_h1));
+            arrayList.add(new a(c03.l(240), null, R.id.submenu_period_h4));
+            arrayList.add(new a(c03.l(1440), null, R.id.submenu_period_d1));
+            arrayList.add(new a(c03.l(10080), null, R.id.submenu_period_w1));
+            arrayList.add(new a(c03.l(43200), null, R.id.submenu_period_mn));
             if (r0 != null) {
                 int W = r0.W();
                 if (W == 1) {
@@ -158,7 +158,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
             double width = d - (getWidth() / 2);
             double height = d2 - (getHeight() / 2);
             double sqrt = Math.sqrt((width * width) + (height * height));
-            if (getResources() == null || sqrt < of1.c(70.0f, r2) || sqrt > of1.c(120.0f, r2) || this.m.size() == 0) {
+            if (getResources() == null || sqrt < ml1.c(70.0f, r2) || sqrt > ml1.c(120.0f, r2) || this.m.size() == 0) {
                 return -1;
             }
             int size = 360 / this.m.size();
@@ -180,7 +180,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
             int color3 = resources.getColor(this.r ? R.color.ring_menu_item_default_dark : R.color.ring_menu_item_default);
             int color4 = resources.getColor(this.r ? R.color.ring_menu_item_selected_dark : R.color.ring_menu_item_selected);
             float f = 50.0f;
-            int c = (int) of1.c(50.0f, resources);
+            int c = (int) ml1.c(50.0f, resources);
             int size = (180 / this.m.size()) + this.u;
             float f2 = c / 2;
             this.p.set(f2, f2, getWidth() - r6, getHeight() - r6);
@@ -195,7 +195,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
             } else {
                 canvas.drawOval(this.p, this.n);
             }
-            this.o.setTextSize(of1.c(16.0f, resources));
+            this.o.setTextSize(ml1.c(16.0f, resources));
             int i3 = 0;
             int i4 = 0;
             while (i4 < this.m.size()) {
@@ -212,7 +212,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
                         canvas.save();
                         canvas.rotate(size3, getWidth() / 2, getHeight() / 2);
                         this.o.getTextBounds(str, i3, str.length(), this.q);
-                        float c2 = of1.c(f, resources);
+                        float c2 = ml1.c(f, resources);
                         Rect rect = this.q;
                         int i5 = ((int) ((c2 + rect.bottom) - rect.top)) / 2;
                         int width = getWidth();
@@ -222,11 +222,11 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
                     } else if (aVar.b != null) {
                         double d = ((size3 - 90.0f) * 3.141592653589793d) / 180.0d;
                         i = i4;
-                        double c3 = of1.c(95.0f, resources);
+                        double c3 = ml1.c(95.0f, resources);
                         i2 = size;
                         int cos = ((int) (c3 * Math.cos(d))) + (getWidth() / 2);
                         int sin = ((int) (c3 * Math.sin(d))) + (getHeight() / 2);
-                        int c4 = (int) of1.c(24.0f, resources);
+                        int c4 = (int) ml1.c(24.0f, resources);
                         int i6 = c4 / 2;
                         aVar.b.setBounds(cos - i6, sin - i6, (cos + c4) - i6, (sin + c4) - i6);
                         aVar.b.draw(canvas);
@@ -254,7 +254,7 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
             }
             Resources resources = getResources();
             if (resources != null) {
-                size = (int) of1.c(240.0f, resources);
+                size = (int) ml1.c(240.0f, resources);
             }
             setMeasuredDimension(size, size);
         }
@@ -309,11 +309,11 @@ public class g extends PopupWindow implements PopupWindow.OnDismissListener {
 
     public void c(Resources resources, View view, float f, float f2) {
         o = true;
-        int c2 = (int) (f - (resources == null ? 0.0f : of1.c(120.0f, resources)));
-        int height = (int) ((f2 - view.getHeight()) - (resources != null ? of1.c(120.0f, resources) : 0.0f));
+        int c2 = (int) (f - (resources == null ? 0.0f : ml1.c(120.0f, resources)));
+        int height = (int) ((f2 - view.getHeight()) - (resources != null ? ml1.c(120.0f, resources) : 0.0f));
         Activity activity = this.m;
         if (activity instanceof MetaTraderBaseActivity) {
-            ((MetaTraderBaseActivity) activity).x0(this, view, c2, height);
+            ((MetaTraderBaseActivity) activity).y0(this, view, c2, height);
         }
         InputMethodManager inputMethodManager = (InputMethodManager) view.getContext().getSystemService("input_method");
         if (inputMethodManager != null) {

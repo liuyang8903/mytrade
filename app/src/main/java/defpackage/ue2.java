@@ -1,27 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ue2 extends x {
-    public long a = -1;
-    public n70 b;
-
-    @Override // defpackage.x
-    /* renamed from: c, reason: merged with bridge method [inline-methods] */
-    public boolean a(se2 se2Var) {
-        if (this.a >= 0) {
-            return false;
+public abstract class ue2 extends hc {
+    public ue2(s80 s80Var) {
+        super(s80Var);
+        if (s80Var != null && s80Var.getContext() != fk0.m) {
+            throw new IllegalArgumentException("Coroutines with restricted suspension must have EmptyCoroutineContext");
         }
-        this.a = se2Var.Z();
-        return true;
     }
 
-    @Override // defpackage.x
-    /* renamed from: d, reason: merged with bridge method [inline-methods] */
-    public n70[] b(se2 se2Var) {
-        long j = this.a;
-        this.a = -1L;
-        this.b = null;
-        return se2Var.Y(j);
+    @Override // defpackage.s80
+    public f90 getContext() {
+        return fk0.m;
     }
 }

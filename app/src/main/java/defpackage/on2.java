@@ -1,15 +1,65 @@
 package defpackage;
 
-import android.content.Context;
+import java.util.ArrayDeque;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class on2 {
-    public static pn2 a(Context context) {
-        return b(context, qn2.n);
+public class on2 implements nn2 {
+    private final Executor n;
+    private Runnable o;
+    private final ArrayDeque m = new ArrayDeque();
+    final Object p = new Object();
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a implements Runnable {
+        final on2 m;
+        final Runnable n;
+
+        a(on2 on2Var, Runnable runnable) {
+            this.m = on2Var;
+            this.n = runnable;
+        }
+
+        @Override // java.lang.Runnable
+        public void run() {
+            try {
+                this.n.run();
+                synchronized (this.m.p) {
+                    this.m.a();
+                }
+            } catch (Throwable th) {
+                synchronized (this.m.p) {
+                    this.m.a();
+                    throw th;
+                }
+            }
+        }
     }
 
-    public static pn2 b(Context context, qn2 qn2Var) {
-        return new o83(context, qn2Var);
+    public on2(Executor executor) {
+        this.n = executor;
+    }
+
+    void a() {
+        Runnable runnable = (Runnable) this.m.poll();
+        this.o = runnable;
+        if (runnable != null) {
+            this.n.execute(runnable);
+        }
+    }
+
+    @Override // java.util.concurrent.Executor
+    public void execute(Runnable runnable) {
+        synchronized (this.p) {
+            try {
+                this.m.add(new a(this, runnable));
+                if (this.o == null) {
+                    a();
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
     }
 }

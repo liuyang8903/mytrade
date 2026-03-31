@@ -1,24 +1,17 @@
 package defpackage;
 
-import java.util.Collections;
-import java.util.Comparator;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class p10 extends o10 {
-    public static final void r(List list) {
-        v11.e(list, "<this>");
-        if (list.size() > 1) {
-            Collections.sort(list);
+public abstract class p10 {
+    public static final o10 a() {
+        f90 f90Var;
+        try {
+            f90Var = dg0.c().s0();
+        } catch (fw1 unused) {
+            f90Var = fk0.m;
+        } catch (IllegalStateException unused2) {
+            f90Var = fk0.m;
         }
-    }
-
-    public static void s(List list, Comparator comparator) {
-        v11.e(list, "<this>");
-        v11.e(comparator, "comparator");
-        if (list.size() > 1) {
-            Collections.sort(list, comparator);
-        }
+        return new o10(f90Var.U(uv2.b(null, 1, null)));
     }
 }

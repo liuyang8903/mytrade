@@ -1,64 +1,58 @@
 package defpackage;
 
-import java.lang.reflect.Field;
-import sun.misc.Unsafe;
+import java.util.NoSuchElementException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class pt3 {
-    final Unsafe a;
+abstract class pt3 extends fv3 {
+    private final int m;
+    private int n;
 
-    pt3(Unsafe unsafe) {
-        this.a = unsafe;
+    protected pt3(int i, int i2) {
+        it3.b(i2, i, "index");
+        this.m = i;
+        this.n = i2;
     }
 
-    public abstract double a(Object obj, long j);
+    protected abstract Object c(int i);
 
-    public abstract float b(Object obj, long j);
-
-    public abstract void c(Object obj, long j, boolean z);
-
-    public abstract void d(Object obj, long j, byte b);
-
-    public abstract void e(Object obj, long j, double d);
-
-    public abstract void f(Object obj, long j, float f);
-
-    public abstract boolean g(Object obj, long j);
-
-    public final int h(Class cls) {
-        return this.a.arrayBaseOffset(cls);
+    @Override // java.util.Iterator, java.util.ListIterator
+    public final boolean hasNext() {
+        return this.n < this.m;
     }
 
-    public final int i(Class cls) {
-        return this.a.arrayIndexScale(cls);
+    @Override // java.util.ListIterator
+    public final boolean hasPrevious() {
+        return this.n > 0;
     }
 
-    public final int j(Object obj, long j) {
-        return this.a.getInt(obj, j);
+    @Override // java.util.Iterator, java.util.ListIterator
+    public final Object next() {
+        if (!hasNext()) {
+            throw new NoSuchElementException();
+        }
+        int i = this.n;
+        this.n = i + 1;
+        return c(i);
     }
 
-    public final long k(Object obj, long j) {
-        return this.a.getLong(obj, j);
+    @Override // java.util.ListIterator
+    public final int nextIndex() {
+        return this.n;
     }
 
-    public final long l(Field field) {
-        return this.a.objectFieldOffset(field);
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        if (!hasPrevious()) {
+            throw new NoSuchElementException();
+        }
+        int i = this.n - 1;
+        this.n = i;
+        return c(i);
     }
 
-    public final Object m(Object obj, long j) {
-        return this.a.getObject(obj, j);
-    }
-
-    public final void n(Object obj, long j, int i) {
-        this.a.putInt(obj, j, i);
-    }
-
-    public final void o(Object obj, long j, long j2) {
-        this.a.putLong(obj, j, j2);
-    }
-
-    public final void p(Object obj, long j, Object obj2) {
-        this.a.putObject(obj, j, obj2);
+    @Override // java.util.ListIterator
+    public final int previousIndex() {
+        return this.n - 1;
     }
 }

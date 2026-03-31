@@ -1,38 +1,54 @@
 package defpackage;
 
-import android.util.SparseArray;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public enum rz1 {
-    DEFAULT(0),
-    UNMETERED_ONLY(1),
-    UNMETERED_OR_DAILY(2),
-    FAST_IF_RADIO_AWAKE(3),
-    NEVER(4),
-    UNRECOGNIZED(-1);
+public interface rz1 {
+    public static final b.c a;
+    public static final b.C0175b b;
 
-    private static final SparseArray t;
-    private final int m;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class b {
 
-    static {
-        rz1 rz1Var = DEFAULT;
-        rz1 rz1Var2 = UNMETERED_ONLY;
-        rz1 rz1Var3 = UNMETERED_OR_DAILY;
-        rz1 rz1Var4 = FAST_IF_RADIO_AWAKE;
-        rz1 rz1Var5 = NEVER;
-        rz1 rz1Var6 = UNRECOGNIZED;
-        SparseArray sparseArray = new SparseArray();
-        t = sparseArray;
-        sparseArray.put(0, rz1Var);
-        sparseArray.put(1, rz1Var2);
-        sparseArray.put(2, rz1Var3);
-        sparseArray.put(3, rz1Var4);
-        sparseArray.put(4, rz1Var5);
-        sparseArray.put(-1, rz1Var6);
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static final class a extends b {
+            private final Throwable a;
+
+            public a(Throwable th) {
+                this.a = th;
+            }
+
+            public String toString() {
+                return "FAILURE (" + this.a.getMessage() + ")";
+            }
+        }
+
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        /* renamed from: rz1$b$b, reason: collision with other inner class name */
+        public static final class C0175b extends b {
+            public String toString() {
+                return "IN_PROGRESS";
+            }
+
+            private C0175b() {
+            }
+        }
+
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        public static final class c extends b {
+            public String toString() {
+                return "SUCCESS";
+            }
+
+            private c() {
+            }
+        }
+
+        b() {
+        }
     }
 
-    rz1(int i) {
-        this.m = i;
+    static {
+        a = new b.c();
+        b = new b.C0175b();
     }
 }

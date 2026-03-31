@@ -1,102 +1,101 @@
 package defpackage;
 
-import android.os.Build;
-import android.os.UserManager;
+import android.content.Context;
+import android.os.Bundle;
+import android.os.Handler;
+import android.util.Log;
+import com.google.android.gms.common.ConnectionResult;
+import com.google.android.gms.common.internal.zav;
+import com.google.android.gms.signin.internal.zak;
+import defpackage.v5;
+import defpackage.yx0;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class kn3 {
-    private static UserManager a;
-    private static volatile boolean b = !b();
+public final class kn3 extends cn3 implements yx0.a, yx0.b {
+    private static final v5.a l = qn3.c;
+    private final Context e;
+    private final Handler f;
+    private final v5.a g;
+    private final Set h;
+    private final f10 i;
+    private vn3 j;
+    private jn3 k;
 
-    /* JADX WARN: Code restructure failed: missing block: B:26:0x003f, code lost:
-    
-        if (r4.isUserRunning(android.os.Process.myUserHandle()) == false) goto L28;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:27:0x0041, code lost:
-    
-        r8 = true;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public static boolean a(android.content.Context r8) {
-        /*
-            boolean r0 = b()
-            r1 = 0
-            if (r0 == 0) goto L60
-            boolean r0 = defpackage.kn3.b
-            if (r0 == 0) goto Lc
-            goto L60
-        Lc:
-            java.lang.Class<kn3> r0 = defpackage.kn3.class
-            monitor-enter(r0)
-            boolean r2 = defpackage.kn3.b     // Catch: java.lang.Throwable -> L15
-            if (r2 == 0) goto L17
-            monitor-exit(r0)     // Catch: java.lang.Throwable -> L15
-            goto L60
-        L15:
-            r8 = move-exception
-            goto L5e
-        L17:
-            r2 = 1
-            r3 = 1
-        L19:
-            r4 = 2
-            r5 = 0
-            if (r3 > r4) goto L43
-            android.os.UserManager r4 = defpackage.kn3.a     // Catch: java.lang.Throwable -> L15
-            if (r4 != 0) goto L2b
-            java.lang.Class<android.os.UserManager> r4 = android.os.UserManager.class
-            java.lang.Object r4 = defpackage.in3.a(r8, r4)     // Catch: java.lang.Throwable -> L15
-            android.os.UserManager r4 = (android.os.UserManager) r4     // Catch: java.lang.Throwable -> L15
-            defpackage.kn3.a = r4     // Catch: java.lang.Throwable -> L15
-        L2b:
-            android.os.UserManager r4 = defpackage.kn3.a     // Catch: java.lang.Throwable -> L15
-            if (r4 != 0) goto L31
-            r8 = 1
-            goto L56
-        L31:
-            boolean r6 = defpackage.jn3.a(r4)     // Catch: java.lang.Throwable -> L15 java.lang.NullPointerException -> L45
-            if (r6 != 0) goto L41
-            android.os.UserHandle r6 = android.os.Process.myUserHandle()     // Catch: java.lang.Throwable -> L15 java.lang.NullPointerException -> L45
-            boolean r8 = r4.isUserRunning(r6)     // Catch: java.lang.Throwable -> L15 java.lang.NullPointerException -> L45
-            if (r8 != 0) goto L43
-        L41:
-            r8 = 1
-            goto L52
-        L43:
-            r8 = 0
-            goto L52
-        L45:
-            r4 = move-exception
-            java.lang.String r6 = "DirectBootUtils"
-            java.lang.String r7 = "Failed to check if user is unlocked."
-            android.util.Log.w(r6, r7, r4)     // Catch: java.lang.Throwable -> L15
-            defpackage.kn3.a = r5     // Catch: java.lang.Throwable -> L15
-            int r3 = r3 + 1
-            goto L19
-        L52:
-            if (r8 == 0) goto L56
-            defpackage.kn3.a = r5     // Catch: java.lang.Throwable -> L15
-        L56:
-            if (r8 == 0) goto L5a
-            defpackage.kn3.b = r2     // Catch: java.lang.Throwable -> L15
-        L5a:
-            monitor-exit(r0)     // Catch: java.lang.Throwable -> L15
-            if (r8 != 0) goto L60
-            return r2
-        L5e:
-            monitor-exit(r0)     // Catch: java.lang.Throwable -> L15
-            throw r8
-        L60:
-            return r1
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.kn3.a(android.content.Context):boolean");
+    public kn3(Context context, Handler handler, f10 f10Var) {
+        v5.a aVar = l;
+        this.e = context;
+        this.f = handler;
+        this.i = (f10) x42.m(f10Var, "ClientSettings must not be null");
+        this.h = f10Var.g();
+        this.g = aVar;
     }
 
-    public static boolean b() {
-        return Build.VERSION.SDK_INT >= 24;
+    static /* bridge */ /* synthetic */ void X(kn3 kn3Var, zak zakVar) {
+        ConnectionResult m0 = zakVar.m0();
+        if (m0.q0()) {
+            zav zavVar = (zav) x42.l(zakVar.n0());
+            ConnectionResult m02 = zavVar.m0();
+            if (!m02.q0()) {
+                String valueOf = String.valueOf(m02);
+                Log.wtf("SignInCoordinator", "Sign-in succeeded with resolve account failure: ".concat(valueOf), new Exception());
+                kn3Var.k.b(m02);
+                kn3Var.j.disconnect();
+                return;
+            }
+            kn3Var.k.c(zavVar.n0(), kn3Var.h);
+        } else {
+            kn3Var.k.b(m0);
+        }
+        kn3Var.j.disconnect();
+    }
+
+    /* JADX WARN: Type inference failed for: r0v3, types: [v5$f, vn3] */
+    public final void Y(jn3 jn3Var) {
+        vn3 vn3Var = this.j;
+        if (vn3Var != null) {
+            vn3Var.disconnect();
+        }
+        this.i.k(Integer.valueOf(System.identityHashCode(this)));
+        v5.a aVar = this.g;
+        Context context = this.e;
+        Handler handler = this.f;
+        f10 f10Var = this.i;
+        this.j = aVar.b(context, handler.getLooper(), f10Var, f10Var.h(), this, this);
+        this.k = jn3Var;
+        Set set = this.h;
+        if (set == null || set.isEmpty()) {
+            this.f.post(new hn3(this));
+        } else {
+            this.j.o();
+        }
+    }
+
+    public final void Z() {
+        vn3 vn3Var = this.j;
+        if (vn3Var != null) {
+            vn3Var.disconnect();
+        }
+    }
+
+    @Override // defpackage.z50
+    public final void e(int i) {
+        this.k.d(i);
+    }
+
+    @Override // defpackage.ly1
+    public final void g(ConnectionResult connectionResult) {
+        this.k.b(connectionResult);
+    }
+
+    @Override // defpackage.z50
+    public final void h(Bundle bundle) {
+        this.j.c(this);
+    }
+
+    @Override // defpackage.wn3
+    public final void w(zak zakVar) {
+        this.f.post(new in3(this, zakVar));
     }
 }

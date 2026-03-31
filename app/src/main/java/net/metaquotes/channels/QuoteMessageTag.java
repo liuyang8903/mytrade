@@ -1,12 +1,12 @@
 package net.metaquotes.channels;
 
-import defpackage.tz1;
+import defpackage.d92;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class QuoteMessageTag extends MessageTag {
-    private final tz1 author;
+    private final d92 author;
     private final long messageId;
     private final String text;
 
@@ -14,7 +14,7 @@ public class QuoteMessageTag extends MessageTag {
         super(i, i2);
         this.messageId = j;
         this.text = str;
-        this.author = new tz1(j2, str2);
+        this.author = new d92(j2, str2);
     }
 
     public boolean equals(Object obj) {
@@ -30,7 +30,7 @@ public class QuoteMessageTag extends MessageTag {
         return false;
     }
 
-    public tz1 getAuthor() {
+    public d92 getAuthor() {
         return this.author;
     }
 

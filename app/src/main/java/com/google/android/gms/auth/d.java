@@ -2,15 +2,15 @@ package com.google.android.gms.auth;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.y72;
+import defpackage.oi2;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class d implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         String str = null;
         Long l = null;
         ArrayList arrayList = null;
@@ -19,35 +19,35 @@ public final class d implements Parcelable.Creator {
         boolean z = false;
         boolean z2 = false;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            switch (y72.v(C)) {
+            int C = oi2.C(parcel);
+            switch (oi2.v(C)) {
                 case 1:
-                    i = y72.E(parcel, C);
+                    i = oi2.E(parcel, C);
                     break;
                 case 2:
-                    str = y72.p(parcel, C);
+                    str = oi2.p(parcel, C);
                     break;
                 case 3:
-                    l = y72.H(parcel, C);
+                    l = oi2.H(parcel, C);
                     break;
                 case 4:
-                    z = y72.w(parcel, C);
+                    z = oi2.w(parcel, C);
                     break;
                 case 5:
-                    z2 = y72.w(parcel, C);
+                    z2 = oi2.w(parcel, C);
                     break;
                 case 6:
-                    arrayList = y72.r(parcel, C);
+                    arrayList = oi2.r(parcel, C);
                     break;
                 case 7:
-                    str2 = y72.p(parcel, C);
+                    str2 = oi2.p(parcel, C);
                     break;
                 default:
-                    y72.K(parcel, C);
+                    oi2.K(parcel, C);
                     break;
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new TokenData(i, str, l, z, z2, arrayList, str2);
     }
 

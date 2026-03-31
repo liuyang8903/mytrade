@@ -3,47 +3,47 @@ package com.google.android.gms.common;
 import android.os.IBinder;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.y72;
+import defpackage.oi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class s implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        String str = null;
-        IBinder iBinder = null;
+        int L = oi2.L(parcel);
         boolean z = false;
         boolean z2 = false;
         boolean z3 = false;
         boolean z4 = false;
+        String str = null;
+        IBinder iBinder = null;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            switch (y72.v(C)) {
+            int C = oi2.C(parcel);
+            switch (oi2.v(C)) {
                 case 1:
-                    str = y72.p(parcel, C);
+                    str = oi2.p(parcel, C);
                     break;
                 case 2:
-                    z = y72.w(parcel, C);
+                    z = oi2.w(parcel, C);
                     break;
                 case 3:
-                    z2 = y72.w(parcel, C);
+                    z2 = oi2.w(parcel, C);
                     break;
                 case 4:
-                    iBinder = y72.D(parcel, C);
+                    iBinder = oi2.D(parcel, C);
                     break;
                 case 5:
-                    z3 = y72.w(parcel, C);
+                    z3 = oi2.w(parcel, C);
                     break;
                 case 6:
-                    z4 = y72.w(parcel, C);
+                    z4 = oi2.w(parcel, C);
                     break;
                 default:
-                    y72.K(parcel, C);
+                    oi2.K(parcel, C);
                     break;
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new zzo(str, z, z2, iBinder, z3, z4);
     }
 

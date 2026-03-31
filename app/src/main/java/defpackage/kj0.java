@@ -1,90 +1,64 @@
 package defpackage;
 
-import defpackage.ma;
-import java.util.Collections;
-import java.util.HashMap;
-import java.util.Map;
+import android.R;
+import android.content.Context;
+import android.os.Build;
+import android.view.Window;
+import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class kj0 {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a {
-        public final a a(String str, int i) {
-            e().put(str, String.valueOf(i));
-            return this;
+    public static void a(Window window, boolean z, Integer num, Integer num2) {
+        boolean z2 = num == null || num.intValue() == 0;
+        boolean z3 = num2 == null || num2.intValue() == 0;
+        if (z2 || z3) {
+            int b = pi1.b(window.getContext(), R.attr.colorBackground, -16777216);
+            if (z2) {
+                num = Integer.valueOf(b);
+            }
+            if (z3) {
+                num2 = Integer.valueOf(b);
+            }
         }
-
-        public final a b(String str, long j) {
-            e().put(str, String.valueOf(j));
-            return this;
-        }
-
-        public final a c(String str, String str2) {
-            e().put(str, str2);
-            return this;
-        }
-
-        public abstract kj0 d();
-
-        protected abstract Map e();
-
-        protected abstract a f(Map map);
-
-        public abstract a g(Integer num);
-
-        public abstract a h(di0 di0Var);
-
-        public abstract a i(long j);
-
-        public abstract a j(String str);
-
-        public abstract a k(long j);
+        ge3.c(window, !z);
+        int c = c(window.getContext(), z);
+        int b2 = b(window.getContext(), z);
+        window.setStatusBarColor(c);
+        window.setNavigationBarColor(b2);
+        f(window, d(c, pi1.h(num.intValue())));
+        e(window, d(b2, pi1.h(num2.intValue())));
     }
 
-    public static a a() {
-        return new ma.b().f(new HashMap());
-    }
-
-    public final String b(String str) {
-        String str2 = (String) c().get(str);
-        return str2 == null ? "" : str2;
-    }
-
-    protected abstract Map c();
-
-    public abstract Integer d();
-
-    public abstract di0 e();
-
-    public abstract long f();
-
-    public final int g(String str) {
-        String str2 = (String) c().get(str);
-        if (str2 == null) {
+    private static int b(Context context, boolean z) {
+        if (z && Build.VERSION.SDK_INT < 27) {
+            return z20.k(pi1.b(context, R.attr.navigationBarColor, -16777216), ChatMessage.IS_IMAGE);
+        }
+        if (z) {
             return 0;
         }
-        return Integer.valueOf(str2).intValue();
+        return pi1.b(context, R.attr.navigationBarColor, -16777216);
     }
 
-    public final long h(String str) {
-        String str2 = (String) c().get(str);
-        if (str2 == null) {
-            return 0L;
+    private static int c(Context context, boolean z) {
+        if (z) {
+            return 0;
         }
-        return Long.valueOf(str2).longValue();
+        return pi1.b(context, R.attr.statusBarColor, -16777216);
     }
 
-    public final Map i() {
-        return Collections.unmodifiableMap(c());
+    private static boolean d(int i, boolean z) {
+        if (pi1.h(i)) {
+            return true;
+        }
+        return i == 0 && z;
     }
 
-    public abstract String j();
+    public static void e(Window window, boolean z) {
+        ge3.b(window, window.getDecorView()).c(z);
+    }
 
-    public abstract long k();
-
-    public a l() {
-        return new ma.b().j(j()).g(d()).h(e()).i(f()).k(k()).f(new HashMap(c()));
+    public static void f(Window window, boolean z) {
+        ge3.b(window, window.getDecorView()).d(z);
     }
 }

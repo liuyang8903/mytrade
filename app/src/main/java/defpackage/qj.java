@@ -1,27 +1,32 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class qj extends pj {
-    private final zr0 p;
-
-    public qj(zr0 zr0Var, z70 z70Var, int i, jh jhVar) {
-        super(z70Var, i, jhVar);
-        this.p = zr0Var;
+public abstract class qj {
+    public static final void a(mj mjVar, og0 og0Var) {
+        c(mjVar, new pg0(og0Var));
     }
 
-    static /* synthetic */ Object p(qj qjVar, px1 px1Var, n70 n70Var) {
-        Object r = qjVar.p.r(px1Var, n70Var);
-        return r == w11.c() ? r : qu2.a;
+    public static final oj b(s80 s80Var) {
+        if (!(s80Var instanceof xf0)) {
+            return new oj(s80Var, 1);
+        }
+        oj l = ((xf0) s80Var).l();
+        if (l != null) {
+            if (!l.O()) {
+                l = null;
+            }
+            if (l != null) {
+                return l;
+            }
+        }
+        return new oj(s80Var, 2);
     }
 
-    @Override // defpackage.pj
-    protected Object g(px1 px1Var, n70 n70Var) {
-        return p(this, px1Var, n70Var);
-    }
-
-    @Override // defpackage.pj
-    public String toString() {
-        return "block[" + this.p + "] -> " + super.toString();
+    public static final void c(mj mjVar, ej ejVar) {
+        if (!(mjVar instanceof oj)) {
+            throw new UnsupportedOperationException("third-party implementation of CancellableContinuation is not supported");
+        }
+        ((oj) mjVar).H(ejVar);
     }
 }

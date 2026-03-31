@@ -16,6 +16,7 @@
             android:layout_marginRight="12dp"
             android:src="@drawable/ic_search_close"
             android:tint="@color/text"
+            android:layout_marginHorizontal="12dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"/>
         <ImageView
@@ -56,6 +57,7 @@
             android:layout_marginRight="16dp"
             android:hint="@string/chat_description"
             android:backgroundTint="@color/gray_10"
+            android:layout_marginHorizontal="16dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/edit_title"/>
@@ -71,6 +73,7 @@
             android:layout_marginRight="16dp"
             android:hint="@string/chat_links"
             android:backgroundTint="@color/gray_10"
+            android:layout_marginHorizontal="16dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/edit_description"/>
@@ -83,6 +86,7 @@
             android:layout_marginLeft="16dp"
             android:layout_marginTop="16dp"
             android:layout_marginRight="16dp"
+            android:layout_marginHorizontal="16dp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/edit_links">
             <TextView
@@ -174,6 +178,7 @@
             android:layout_marginRight="16dp"
             android:layout_centerVertical="true"
             android:layout_alignParentEnd="true"
+            android:layout_marginHorizontal="16dp"
             app:layout_constraintBottom_toBottomOf="@+id/spinner_language_title"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="@+id/spinner_language_title"/>
@@ -185,6 +190,7 @@
             android:layout_width="wrap_content"
             android:layout_marginTop="32dp"
             android:text="@string/save_changes"
+            android:paddingHorizontal="16dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@+id/current_language_title"

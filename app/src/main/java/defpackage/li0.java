@@ -1,75 +1,140 @@
 package defpackage;
 
-import android.text.TextUtils;
-import androidx.work.impl.WorkDatabase;
-import androidx.work.impl.a;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class li0 {
-    private static final String a = e91.i("EnqueueRunnable");
+public abstract class li0 implements Comparable {
+    public static final a m = new a(null);
+    private static final long n = e(0);
+    private static final long o;
+    private static final long p;
 
-    public static boolean a(p23 p23Var) {
-        l33 j = p23Var.j();
-        WorkDatabase r = j.r();
-        r.e();
-        try {
-            mi0.a(r, j.k(), p23Var);
-            boolean e = e(p23Var);
-            r.D();
-            return e;
-        } finally {
-            r.i();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
         }
     }
 
-    public static void b(p23 p23Var) {
-        if (!p23Var.k()) {
-            if (a(p23Var)) {
-                f(p23Var);
+    static {
+        long g;
+        long g2;
+        g = ni0.g(4611686018427387903L);
+        o = g;
+        g2 = ni0.g(-4611686018427387903L);
+        p = g2;
+    }
+
+    private static final long d(long j, long j2, long j3) {
+        long l;
+        long g;
+        long k;
+        long k2;
+        long i;
+        l = ni0.l(j3);
+        long j4 = j2 + l;
+        if (-4611686018426L > j4 || j4 >= 4611686018427L) {
+            g = ni0.g(jc2.h(j4, -4611686018427387903L, 4611686018427387903L));
+            return g;
+        }
+        k = ni0.k(l);
+        long j5 = j3 - k;
+        k2 = ni0.k(j4);
+        i = ni0.i(k2 + j5);
+        return i;
+    }
+
+    public static long e(long j) {
+        if (!mi0.a()) {
+            return j;
+        }
+        if (l(j)) {
+            long i = i(j);
+            if (-4611686018426999999L <= i && i < 4611686018427000000L) {
+                return j;
             }
-        } else {
-            throw new IllegalStateException("WorkContinuation has cycles (" + p23Var + ")");
+            throw new AssertionError(i(j) + " ns is out of nanoseconds range");
         }
+        long i2 = i(j);
+        if (-4611686018427387903L > i2 || i2 >= 4611686018427387904L) {
+            throw new AssertionError(i(j) + " ms is out of milliseconds range");
+        }
+        long i3 = i(j);
+        if (-4611686018426L > i3) {
+            return j;
+        }
+        if (i3 >= 4611686018427L) {
+            return j;
+        }
+        throw new AssertionError(i(j) + " ms is denormalized");
     }
 
-    private static boolean c(p23 p23Var) {
-        boolean d = d(p23Var.j(), p23Var.i(), (String[]) p23.o(p23Var).toArray(new String[0]), p23Var.g(), p23Var.e());
-        p23Var.n();
-        return d;
+    public static final long f(long j) {
+        return (k(j) && j(j)) ? i(j) : p(j, pi0.p);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:62:0x0163  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    private static boolean d(defpackage.l33 r18, java.util.List r19, java.lang.String[] r20, java.lang.String r21, defpackage.uk0 r22) {
-        /*
-            Method dump skipped, instructions count: 491
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.li0.d(l33, java.util.List, java.lang.String[], java.lang.String, uk0):boolean");
+    private static final pi0 g(long j) {
+        return l(j) ? pi0.n : pi0.p;
     }
 
-    private static boolean e(p23 p23Var) {
-        List<p23> h = p23Var.h();
-        boolean z = false;
-        if (h != null) {
-            for (p23 p23Var2 : h) {
-                if (p23Var2.m()) {
-                    e91.e().k(a, "Already enqueued work ids (" + TextUtils.join(", ", p23Var2.f()) + ")");
-                } else {
-                    z |= e(p23Var2);
-                }
+    private static final long i(long j) {
+        return j >> 1;
+    }
+
+    public static final boolean j(long j) {
+        return !m(j);
+    }
+
+    private static final boolean k(long j) {
+        return (((int) j) & 1) == 1;
+    }
+
+    private static final boolean l(long j) {
+        return (((int) j) & 1) == 0;
+    }
+
+    public static final boolean m(long j) {
+        return j == o || j == p;
+    }
+
+    public static final boolean n(long j) {
+        return j > 0;
+    }
+
+    public static final long o(long j, long j2) {
+        long h;
+        long j3;
+        if (m(j)) {
+            if (j(j2) || (j2 ^ j) >= 0) {
+                return j;
             }
+            throw new IllegalArgumentException("Summing infinite durations of different signs yields an undefined result.");
         }
-        return c(p23Var) | z;
+        if (m(j2)) {
+            return j2;
+        }
+        if ((((int) j) & 1) != (((int) j2) & 1)) {
+            return k(j) ? d(j, i(j), i(j2)) : d(j, i(j2), i(j));
+        }
+        long i = i(j) + i(j2);
+        if (l(j)) {
+            j3 = ni0.j(i);
+            return j3;
+        }
+        h = ni0.h(i);
+        return h;
     }
 
-    public static void f(p23 p23Var) {
-        l33 j = p23Var.j();
-        a.f(j.k(), j.r(), j.p());
+    public static final long p(long j, pi0 pi0Var) {
+        k61.e(pi0Var, "unit");
+        if (j == o) {
+            return Long.MAX_VALUE;
+        }
+        if (j == p) {
+            return Long.MIN_VALUE;
+        }
+        return qi0.a(i(j), g(j), pi0Var);
     }
 }

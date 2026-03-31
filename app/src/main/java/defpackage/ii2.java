@@ -1,25 +1,28 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ii2 implements Runnable {
-    private final mx1 m;
-    private final gh2 n;
-    private final boolean o;
-    private final int p;
+public abstract class ii2 {
+    private static final dw0 a;
 
-    public ii2(mx1 mx1Var, gh2 gh2Var, boolean z, int i) {
-        v11.e(mx1Var, "processor");
-        v11.e(gh2Var, "token");
-        this.m = mx1Var;
-        this.n = gh2Var;
-        this.o = z;
-        this.p = i;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    /* synthetic */ class a extends ow0 implements dw0 {
+        public static final a v = new a();
+
+        a() {
+            super(3, or0.class, "emit", "emit(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;", 0);
+        }
+
+        @Override // defpackage.dw0
+        /* renamed from: k, reason: merged with bridge method [inline-methods] */
+        public final Object b(or0 or0Var, Object obj, s80 s80Var) {
+            return or0Var.a(obj, s80Var);
+        }
     }
 
-    @Override // java.lang.Runnable
-    public void run() {
-        boolean s = this.o ? this.m.s(this.n, this.p) : this.m.t(this.n, this.p);
-        e91.e().a(e91.i("StopWorkRunnable"), "StopWorkRunnable for " + this.n.a().b() + "; Processor.stopWork = " + s);
+    static {
+        a aVar = a.v;
+        k61.c(aVar, "null cannot be cast to non-null type kotlin.Function3<kotlinx.coroutines.flow.FlowCollector<kotlin.Any?>, kotlin.Any?, kotlin.coroutines.Continuation<kotlin.Unit>, kotlin.Any?>");
+        a = (dw0) j53.d(aVar, 3);
     }
 }

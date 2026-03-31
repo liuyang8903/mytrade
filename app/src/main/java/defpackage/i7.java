@@ -1,66 +1,61 @@
 package defpackage;
 
-import android.app.Activity;
-import android.os.Bundle;
+import android.app.AppOpsManager;
+import android.content.Context;
+import android.os.Binder;
+import android.os.Build;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class i7 implements yw0 {
-    private int m = 0;
-    private a n;
+public abstract class i7 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface a {
-        void a();
-
-        void b();
-    }
-
-    @Override // defpackage.yw0
-    public void a(a aVar) {
-        this.n = aVar;
-    }
-
-    @Override // defpackage.yw0
-    public void b() {
-        a(null);
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityStarted(Activity activity) {
-        a aVar;
-        if (this.m == 0 && (aVar = this.n) != null) {
-            aVar.a();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a {
+        static Object a(Context context, Class cls) {
+            return context.getSystemService(cls);
         }
-        this.m++;
-    }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityStopped(Activity activity) {
-        a aVar;
-        if (this.m == 1 && (aVar = this.n) != null) {
-            aVar.b();
+        static int b(AppOpsManager appOpsManager, String str, String str2) {
+            return appOpsManager.noteProxyOpNoThrow(str, str2);
         }
-        this.m--;
+
+        static String c(String str) {
+            return AppOpsManager.permissionToOp(str);
+        }
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityDestroyed(Activity activity) {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class b {
+        static int a(AppOpsManager appOpsManager, String str, int i, String str2) {
+            if (appOpsManager == null) {
+                return 1;
+            }
+            return appOpsManager.checkOpNoThrow(str, i, str2);
+        }
+
+        static String b(Context context) {
+            return context.getOpPackageName();
+        }
+
+        static AppOpsManager c(Context context) {
+            return (AppOpsManager) context.getSystemService(AppOpsManager.class);
+        }
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityPaused(Activity activity) {
+    public static int a(Context context, int i, String str, String str2) {
+        if (Build.VERSION.SDK_INT < 29) {
+            return b(context, str, str2);
+        }
+        AppOpsManager c = b.c(context);
+        int a2 = b.a(c, str, Binder.getCallingUid(), str2);
+        return a2 != 0 ? a2 : b.a(c, str, i, b.b(context));
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityResumed(Activity activity) {
+    public static int b(Context context, String str, String str2) {
+        return a.b((AppOpsManager) a.a(context, AppOpsManager.class), str, str2);
     }
 
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivityCreated(Activity activity, Bundle bundle) {
-    }
-
-    @Override // android.app.Application.ActivityLifecycleCallbacks
-    public void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+    public static String c(String str) {
+        return a.c(str);
     }
 }

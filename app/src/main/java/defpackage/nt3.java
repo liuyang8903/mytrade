@@ -1,54 +1,34 @@
 package defpackage;
 
-import sun.misc.Unsafe;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialParameters;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class nt3 extends pt3 {
-    nt3(Unsafe unsafe) {
-        super(unsafe);
-    }
-
-    @Override // defpackage.pt3
-    public final double a(Object obj, long j) {
-        return Double.longBitsToDouble(k(obj, j));
-    }
-
-    @Override // defpackage.pt3
-    public final float b(Object obj, long j) {
-        return Float.intBitsToFloat(j(obj, j));
-    }
-
-    @Override // defpackage.pt3
-    public final void c(Object obj, long j, boolean z) {
-        if (qt3.h) {
-            qt3.d(obj, j, r3 ? (byte) 1 : (byte) 0);
-        } else {
-            qt3.e(obj, j, r3 ? (byte) 1 : (byte) 0);
+public final class nt3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        String str = null;
+        Integer num = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 2) {
+                str = oi2.p(parcel, C);
+            } else if (v != 3) {
+                oi2.K(parcel, C);
+            } else {
+                num = oi2.F(parcel, C);
+            }
         }
+        oi2.u(parcel, L);
+        return new PublicKeyCredentialParameters(str, num.intValue());
     }
 
-    @Override // defpackage.pt3
-    public final void d(Object obj, long j, byte b) {
-        if (qt3.h) {
-            qt3.d(obj, j, b);
-        } else {
-            qt3.e(obj, j, b);
-        }
-    }
-
-    @Override // defpackage.pt3
-    public final void e(Object obj, long j, double d) {
-        o(obj, j, Double.doubleToLongBits(d));
-    }
-
-    @Override // defpackage.pt3
-    public final void f(Object obj, long j, float f) {
-        n(obj, j, Float.floatToIntBits(f));
-    }
-
-    @Override // defpackage.pt3
-    public final boolean g(Object obj, long j) {
-        return qt3.h ? qt3.y(obj, j) : qt3.z(obj, j);
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new PublicKeyCredentialParameters[i];
     }
 }

@@ -1,86 +1,106 @@
 package defpackage;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
+import android.content.Context;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.BaseAdapter;
+import android.widget.TextView;
+import java.lang.ref.WeakReference;
+import net.metaquotes.metatrader4.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class mn0 extends g10 {
-    public mn0() {
-        super(true);
+public class mn0 extends BaseAdapter {
+    private static final int[] q = {0, 1};
+    private final WeakReference m;
+    private long n = 0;
+    private boolean o = false;
+    private View.OnClickListener p = null;
+
+    public mn0(Context context) {
+        this.m = new WeakReference(context);
     }
 
-    @Override // defpackage.ml1
-    public String b() {
-        return "float[]";
+    private String a(int i) {
+        Context context = (Context) this.m.get();
+        return i != 0 ? i != 1 ? "" : context.getString(R.string.time_flag_specified) : context.getString(R.string.time_flag_gtc);
     }
 
-    @Override // defpackage.g10
-    /* renamed from: m, reason: merged with bridge method [inline-methods] */
-    public float[] k() {
-        return new float[0];
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: n, reason: merged with bridge method [inline-methods] */
-    public float[] a(Bundle bundle, String str) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        Bundle a = l82.a(bundle);
-        if (!l82.b(a, str) || l82.w(a, str)) {
-            return null;
-        }
-        return l82.i(a, str);
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: o, reason: merged with bridge method [inline-methods] */
-    public float[] l(String str) {
-        v11.e(str, "value");
-        return new float[]{((Number) ml1.k.l(str)).floatValue()};
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: p, reason: merged with bridge method [inline-methods] */
-    public float[] g(String str, float[] fArr) {
-        float[] n;
-        v11.e(str, "value");
-        return (fArr == null || (n = i8.n(fArr, l(str))) == null) ? l(str) : n;
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: q, reason: merged with bridge method [inline-methods] */
-    public void h(Bundle bundle, String str, float[] fArr) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        Bundle a = w82.a(bundle);
-        if (fArr != null) {
-            w82.f(a, str, fArr);
-        } else {
-            w82.k(a, str);
+    public void c(View.OnClickListener onClickListener) {
+        if (this.p != onClickListener) {
+            this.p = onClickListener;
+            notifyDataSetChanged();
         }
     }
 
-    @Override // defpackage.g10
-    /* renamed from: r, reason: merged with bridge method [inline-methods] */
-    public List l(float[] fArr) {
-        List V;
-        if (fArr == null || (V = i8.V(fArr)) == null) {
-            return j10.h();
-        }
-        ArrayList arrayList = new ArrayList(j10.q(V, 10));
-        Iterator it = V.iterator();
-        while (it.hasNext()) {
-            arrayList.add(String.valueOf(((Number) it.next()).floatValue()));
-        }
-        return arrayList;
+    public void d(long j) {
+        this.n = j;
+        notifyDataSetChanged();
     }
 
-    @Override // defpackage.ml1
-    /* renamed from: s, reason: merged with bridge method [inline-methods] */
-    public boolean j(float[] fArr, float[] fArr2) {
-        return i8.d(fArr != null ? i8.u(fArr) : null, fArr2 != null ? i8.u(fArr2) : null);
+    public void f(boolean z) {
+        if (this.o != z) {
+            this.o = z;
+            notifyDataSetChanged();
+        }
+    }
+
+    @Override // android.widget.Adapter
+    public int getCount() {
+        return q.length;
+    }
+
+    @Override // android.widget.BaseAdapter, android.widget.SpinnerAdapter
+    public View getDropDownView(int i, View view, ViewGroup viewGroup) {
+        if (view == null) {
+            view = ((LayoutInflater) ((Context) this.m.get()).getSystemService("layout_inflater")).inflate(R.layout.record_param_spinner_dropdown, viewGroup, false);
+        }
+        int intValue = ((Integer) getItem(i)).intValue();
+        TextView textView = (TextView) view.findViewById(R.id.param_title);
+        if (textView != null) {
+            textView.setText(a(intValue));
+        }
+        return view;
+    }
+
+    @Override // android.widget.Adapter
+    public Object getItem(int i) {
+        return Integer.valueOf(q[i]);
+    }
+
+    @Override // android.widget.Adapter
+    public long getItemId(int i) {
+        return q[i];
+    }
+
+    @Override // android.widget.Adapter
+    public View getView(int i, View view, ViewGroup viewGroup) {
+        Context context = (Context) this.m.get();
+        if (view == null) {
+            view = ((LayoutInflater) context.getSystemService("layout_inflater")).inflate(R.layout.record_expiration_type_spinner, viewGroup, false);
+        }
+        int intValue = ((Integer) getItem(i)).intValue();
+        TextView textView = (TextView) view.findViewById(R.id.param_title);
+        if (textView != null) {
+            long j = this.n;
+            if (j == 0) {
+                textView.setText(a(intValue));
+            } else if (intValue != 1) {
+                textView.setText(a(intValue));
+            } else {
+                textView.setText(c03.e(j));
+            }
+        }
+        View findViewById = view.findViewById(R.id.expiration_time_change);
+        if (findViewById != null) {
+            findViewById.setVisibility(this.o ? 0 : 8);
+            findViewById.setOnClickListener(this.p);
+        }
+        TextView textView2 = (TextView) view.findViewById(R.id.param_hint);
+        if (textView2 != null) {
+            textView2.setText(context.getResources().getString(R.string.expiration) + ":");
+        }
+        return view;
     }
 }

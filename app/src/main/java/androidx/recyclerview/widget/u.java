@@ -1,20 +1,20 @@
 package androidx.recyclerview.widget;
 
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.dv1;
-import defpackage.fv1;
-import defpackage.uf2;
-import defpackage.w91;
+import defpackage.br2;
+import defpackage.o32;
+import defpackage.q32;
+import defpackage.ye1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class u {
-    final uf2 a = new uf2();
-    final w91 b = new w91();
+    final br2 a = new br2();
+    final ye1 b = new ye1();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
-        static dv1 d = new fv1(20);
+        static o32 d = new q32(20);
         int a;
         RecyclerView.m.c b;
         RecyclerView.m.c c;
@@ -40,7 +40,7 @@ class u {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface b {
         void a(RecyclerView.d0 d0Var);
 
@@ -101,7 +101,7 @@ class u {
     }
 
     void c(long j, RecyclerView.d0 d0Var) {
-        this.b.l(j, d0Var);
+        this.b.m(j, d0Var);
     }
 
     void d(RecyclerView.d0 d0Var, RecyclerView.m.c cVar) {
@@ -195,16 +195,16 @@ class u {
     }
 
     void q(RecyclerView.d0 d0Var) {
-        int o = this.b.o() - 1;
+        int p = this.b.p() - 1;
         while (true) {
-            if (o < 0) {
+            if (p < 0) {
                 break;
             }
-            if (d0Var == this.b.p(o)) {
-                this.b.n(o);
+            if (d0Var == this.b.q(p)) {
+                this.b.o(p);
                 break;
             }
-            o--;
+            p--;
         }
         a aVar = (a) this.a.remove(d0Var);
         if (aVar != null) {

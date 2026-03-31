@@ -1,71 +1,127 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.graphics.Canvas;
+import android.graphics.ColorFilter;
+import android.graphics.drawable.Drawable;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract /* synthetic */ class eo0 {
+public class eo0 extends Drawable {
+    private final Drawable a;
+    private final Drawable b;
+    private final float[] c;
+    private float d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class a extends mk2 implements zr0 {
-        int q;
-        final /* synthetic */ vn0 r;
+    public eo0(Drawable drawable, Drawable drawable2) {
+        Drawable mutate = drawable != null ? drawable.getConstantState().newDrawable().mutate() : new b();
+        this.a = mutate;
+        Drawable mutate2 = drawable2 != null ? drawable2.getConstantState().newDrawable().mutate() : new b();
+        this.b = mutate2;
+        int f = drawable != null ? rh0.f(drawable) : 3;
+        int f2 = drawable2 != null ? rh0.f(drawable2) : 3;
+        rh0.m(mutate, f);
+        rh0.m(mutate2, f2);
+        mutate2.setAlpha(0);
+        this.c = new float[2];
+    }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(vn0 vn0Var, n70 n70Var) {
-            super(2, n70Var);
-            this.r = vn0Var;
-        }
-
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((a) s(l80Var, n70Var)).x(qu2.a);
-        }
-
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            return new a(this.r, n70Var);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            Object c = w11.c();
-            int i = this.q;
-            if (i == 0) {
-                g52.b(obj);
-                vn0 vn0Var = this.r;
-                this.q = 1;
-                if (bo0.g(vn0Var, this) == c) {
-                    return c;
-                }
-            } else {
-                if (i != 1) {
-                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-                }
-                g52.b(obj);
-            }
-            return qu2.a;
+    public void a(float f) {
+        if (this.d != f) {
+            this.d = f;
+            go0.a(f, this.c);
+            this.a.setAlpha((int) (this.c[0] * 255.0f));
+            this.b.setAlpha((int) (this.c[1] * 255.0f));
+            invalidateSelf();
         }
     }
 
-    public static final Object a(vn0 vn0Var, n70 n70Var) {
-        Object b = vn0Var.b(go1.m, n70Var);
-        return b == w11.c() ? b : qu2.a;
+    @Override // android.graphics.drawable.Drawable
+    public void draw(Canvas canvas) {
+        this.a.draw(canvas);
+        this.b.draw(canvas);
     }
 
-    public static final Object b(vn0 vn0Var, zr0 zr0Var, n70 n70Var) {
-        Object g = bo0.g(fo0.b(bo0.y(vn0Var, zr0Var), 0, null, 2, null), n70Var);
-        return g == w11.c() ? g : qu2.a;
+    @Override // android.graphics.drawable.Drawable
+    public int getIntrinsicHeight() {
+        return Math.max(this.a.getIntrinsicHeight(), this.b.getIntrinsicHeight());
     }
 
-    public static final Object c(wn0 wn0Var, vn0 vn0Var, n70 n70Var) {
-        bo0.o(wn0Var);
-        Object b = vn0Var.b(wn0Var, n70Var);
-        return b == w11.c() ? b : qu2.a;
+    @Override // android.graphics.drawable.Drawable
+    public int getIntrinsicWidth() {
+        return Math.max(this.a.getIntrinsicWidth(), this.b.getIntrinsicWidth());
     }
 
-    public static final t21 d(vn0 vn0Var, l80 l80Var) {
-        t21 b;
-        b = oh.b(l80Var, null, null, new a(vn0Var, null), 3, null);
-        return b;
+    @Override // android.graphics.drawable.Drawable
+    public int getMinimumHeight() {
+        return Math.max(this.a.getMinimumHeight(), this.b.getMinimumHeight());
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public int getMinimumWidth() {
+        return Math.max(this.a.getMinimumWidth(), this.b.getMinimumWidth());
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public int getOpacity() {
+        return -3;
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public boolean isStateful() {
+        return this.a.isStateful() || this.b.isStateful();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setAlpha(int i) {
+        if (this.d <= 0.5f) {
+            this.a.setAlpha(i);
+            this.b.setAlpha(0);
+        } else {
+            this.a.setAlpha(0);
+            this.b.setAlpha(i);
+        }
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setBounds(int i, int i2, int i3, int i4) {
+        super.setBounds(i, i2, i3, i4);
+        this.a.setBounds(i, i2, i3, i4);
+        this.b.setBounds(i, i2, i3, i4);
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public void setColorFilter(ColorFilter colorFilter) {
+        this.a.setColorFilter(colorFilter);
+        this.b.setColorFilter(colorFilter);
+        invalidateSelf();
+    }
+
+    @Override // android.graphics.drawable.Drawable
+    public boolean setState(int[] iArr) {
+        return this.a.setState(iArr) || this.b.setState(iArr);
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class b extends Drawable {
+        private b() {
+        }
+
+        @Override // android.graphics.drawable.Drawable
+        public int getOpacity() {
+            return -2;
+        }
+
+        @Override // android.graphics.drawable.Drawable
+        public void draw(Canvas canvas) {
+        }
+
+        @Override // android.graphics.drawable.Drawable
+        public void setAlpha(int i) {
+        }
+
+        @Override // android.graphics.drawable.Drawable
+        public void setColorFilter(ColorFilter colorFilter) {
+        }
     }
 }

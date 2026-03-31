@@ -4,10 +4,10 @@ import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
 import android.widget.CompoundButton;
-import defpackage.lf0;
-import defpackage.n40;
+import defpackage.l50;
+import defpackage.rh0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class f {
     private final CompoundButton a;
@@ -22,15 +22,15 @@ class f {
     }
 
     void a() {
-        Drawable a = n40.a(this.a);
+        Drawable a = l50.a(this.a);
         if (a != null) {
             if (this.d || this.e) {
-                Drawable mutate = lf0.r(a).mutate();
+                Drawable mutate = rh0.r(a).mutate();
                 if (this.d) {
-                    lf0.o(mutate, this.b);
+                    rh0.o(mutate, this.b);
                 }
                 if (this.e) {
-                    lf0.p(mutate, this.c);
+                    rh0.p(mutate, this.c);
                 }
                 if (mutate.isStateful()) {
                     mutate.setState(this.a.getDrawableState());
@@ -59,7 +59,7 @@ class f {
             r10 = this;
             android.widget.CompoundButton r0 = r10.a
             android.content.Context r0 = r0.getContext()
-            int[] r3 = defpackage.v22.W0
+            int[] r3 = defpackage.fc2.W0
             r8 = 0
             androidx.appcompat.widget.e0 r9 = androidx.appcompat.widget.e0.v(r0, r11, r3, r12, r8)
             android.widget.CompoundButton r1 = r10.a
@@ -68,8 +68,8 @@ class f {
             r7 = 0
             r4 = r11
             r6 = r12
-            defpackage.ix2.o0(r1, r2, r3, r4, r5, r6, r7)
-            int r11 = defpackage.v22.Y0     // Catch: java.lang.Throwable -> L39
+            defpackage.ab3.h0(r1, r2, r3, r4, r5, r6, r7)
+            int r11 = defpackage.fc2.Y0     // Catch: java.lang.Throwable -> L39
             boolean r12 = r9.s(r11)     // Catch: java.lang.Throwable -> L39
             if (r12 == 0) goto L3c
             int r11 = r9.n(r11, r8)     // Catch: java.lang.Throwable -> L39
@@ -84,7 +84,7 @@ class f {
             r11 = r0
             goto L83
         L3c:
-            int r11 = defpackage.v22.X0     // Catch: java.lang.Throwable -> L39
+            int r11 = defpackage.fc2.X0     // Catch: java.lang.Throwable -> L39
             boolean r12 = r9.s(r11)     // Catch: java.lang.Throwable -> L39
             if (r12 == 0) goto L57
             int r11 = r9.n(r11, r8)     // Catch: java.lang.Throwable -> L39
@@ -94,14 +94,14 @@ class f {
             android.graphics.drawable.Drawable r11 = defpackage.a7.b(r0, r11)     // Catch: java.lang.Throwable -> L39
             r12.setButtonDrawable(r11)     // Catch: java.lang.Throwable -> L39
         L57:
-            int r11 = defpackage.v22.Z0     // Catch: java.lang.Throwable -> L39
+            int r11 = defpackage.fc2.Z0     // Catch: java.lang.Throwable -> L39
             boolean r12 = r9.s(r11)     // Catch: java.lang.Throwable -> L39
             if (r12 == 0) goto L68
             android.widget.CompoundButton r12 = r10.a     // Catch: java.lang.Throwable -> L39
             android.content.res.ColorStateList r11 = r9.c(r11)     // Catch: java.lang.Throwable -> L39
-            defpackage.n40.d(r12, r11)     // Catch: java.lang.Throwable -> L39
+            defpackage.l50.d(r12, r11)     // Catch: java.lang.Throwable -> L39
         L68:
-            int r11 = defpackage.v22.a1     // Catch: java.lang.Throwable -> L39
+            int r11 = defpackage.fc2.a1     // Catch: java.lang.Throwable -> L39
             boolean r12 = r9.s(r11)     // Catch: java.lang.Throwable -> L39
             if (r12 == 0) goto L7f
             android.widget.CompoundButton r12 = r10.a     // Catch: java.lang.Throwable -> L39
@@ -109,7 +109,7 @@ class f {
             int r11 = r9.k(r11, r0)     // Catch: java.lang.Throwable -> L39
             r0 = 0
             android.graphics.PorterDuff$Mode r11 = androidx.appcompat.widget.r.e(r11, r0)     // Catch: java.lang.Throwable -> L39
-            defpackage.n40.e(r12, r11)     // Catch: java.lang.Throwable -> L39
+            defpackage.l50.e(r12, r11)     // Catch: java.lang.Throwable -> L39
         L7f:
             r9.x()
             return

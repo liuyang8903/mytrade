@@ -1,9 +1,13 @@
 package defpackage;
 
-import net.metaquotes.channels.LanguageListFragment;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface k51 {
-    void b(LanguageListFragment languageListFragment);
+public abstract class k51 {
+    public abstract j51 a(String str);
+
+    public final j51 b(String str) {
+        k61.e(str, "className");
+        j51 a = a(str);
+        return a == null ? l51.a(str) : a;
+    }
 }

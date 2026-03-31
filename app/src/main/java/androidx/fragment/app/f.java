@@ -1,6 +1,5 @@
 package androidx.fragment.app;
 
-import android.R;
 import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
@@ -13,15 +12,15 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
-import defpackage.p61;
-import defpackage.ty2;
-import defpackage.vy2;
-import defpackage.w30;
-import defpackage.wy2;
-import defpackage.yp0;
-import defpackage.yp1;
+import defpackage.ob1;
+import defpackage.oc3;
+import defpackage.qc3;
+import defpackage.rc3;
+import defpackage.u40;
+import defpackage.wt0;
+import defpackage.zx1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class f extends Fragment implements DialogInterface.OnCancelListener, DialogInterface.OnDismissListener {
     private Dialog A0;
@@ -38,10 +37,10 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
     private boolean v0 = true;
     private boolean w0 = true;
     private int x0 = -1;
-    private yp1 z0 = new d();
+    private zx1 z0 = new d();
     private boolean E0 = false;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -52,7 +51,7 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements DialogInterface.OnCancelListener {
         b() {
         }
@@ -66,7 +65,7 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements DialogInterface.OnDismissListener {
         c() {
         }
@@ -80,15 +79,15 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d implements yp1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class d implements zx1 {
         d() {
         }
 
-        @Override // defpackage.yp1
+        @Override // defpackage.zx1
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
-        public void d(p61 p61Var) {
-            if (p61Var == null || !f.this.w0) {
+        public void d(ob1 ob1Var) {
+            if (ob1Var == null || !f.this.w0) {
                 return;
             }
             View S1 = f.this.S1();
@@ -104,20 +103,20 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class e extends yp0 {
-        final /* synthetic */ yp0 m;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class e extends wt0 {
+        final /* synthetic */ wt0 m;
 
-        e(yp0 yp0Var) {
-            this.m = yp0Var;
+        e(wt0 wt0Var) {
+            this.m = wt0Var;
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public View d(int i) {
             return this.m.e() ? this.m.d(i) : f.this.t2(i);
         }
 
-        @Override // defpackage.yp0
+        @Override // defpackage.wt0
         public boolean e() {
             return this.m.e() || f.this.u2();
         }
@@ -170,7 +169,7 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
                 Dialog s2 = s2(bundle);
                 this.A0 = s2;
                 if (this.w0) {
-                    A2(s2, this.t0);
+                    z2(s2, this.t0);
                     Context N = N();
                     if (N instanceof Activity) {
                         this.A0.setOwnerActivity((Activity) N);
@@ -191,24 +190,11 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
     }
 
     @Override // androidx.fragment.app.Fragment
-    yp0 A() {
+    wt0 A() {
         return new e(super.A());
     }
 
-    public void A2(Dialog dialog, int i) {
-        if (i != 1 && i != 2) {
-            if (i != 3) {
-                return;
-            }
-            Window window = dialog.getWindow();
-            if (window != null) {
-                window.addFlags(24);
-            }
-        }
-        dialog.requestWindowFeature(1);
-    }
-
-    public void B2(FragmentManager fragmentManager, String str) {
+    public void A2(FragmentManager fragmentManager, String str) {
         this.C0 = false;
         this.D0 = true;
         q n = fragmentManager.n();
@@ -333,9 +319,9 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
             this.B0 = false;
             dialog.show();
             View decorView = this.A0.getWindow().getDecorView();
-            ty2.b(decorView, this);
-            wy2.a(decorView, this);
-            vy2.a(decorView, this);
+            oc3.b(decorView, this);
+            rc3.a(decorView, this);
+            qc3.a(decorView, this);
         }
     }
 
@@ -389,7 +375,7 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         if (FragmentManager.J0(3)) {
             Log.d("FragmentManager", "onCreateDialog called for DialogFragment " + this);
         }
-        return new w30(R1(), r2());
+        return new u40(R1(), r2());
     }
 
     View t2(int i) {
@@ -434,17 +420,17 @@ public class f extends Fragment implements DialogInterface.OnCancelListener, Dia
         this.w0 = z;
     }
 
-    public void z2(int i, int i2) {
-        if (FragmentManager.J0(2)) {
-            Log.d("FragmentManager", "Setting style and theme for DialogFragment " + this + " to " + i + ", " + i2);
+    public void z2(Dialog dialog, int i) {
+        if (i != 1 && i != 2) {
+            if (i != 3) {
+                return;
+            }
+            Window window = dialog.getWindow();
+            if (window != null) {
+                window.addFlags(24);
+            }
         }
-        this.t0 = i;
-        if (i == 2 || i == 3) {
-            this.u0 = R.style.Theme.Panel;
-        }
-        if (i2 != 0) {
-            this.u0 = i2;
-        }
+        dialog.requestWindowFeature(1);
     }
 
     @Override // android.content.DialogInterface.OnCancelListener

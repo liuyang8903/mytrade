@@ -1,336 +1,198 @@
 package defpackage;
 
-import android.R;
-import android.content.Context;
-import android.content.ContextWrapper;
-import android.content.res.TypedArray;
-import android.os.Build;
-import android.util.AttributeSet;
-import android.util.Log;
-import android.view.View;
-import androidx.appcompat.widget.AppCompatAutoCompleteTextView;
-import androidx.appcompat.widget.AppCompatButton;
-import androidx.appcompat.widget.AppCompatCheckBox;
-import androidx.appcompat.widget.AppCompatCheckedTextView;
-import androidx.appcompat.widget.AppCompatEditText;
-import androidx.appcompat.widget.AppCompatImageButton;
-import androidx.appcompat.widget.AppCompatImageView;
-import androidx.appcompat.widget.AppCompatMultiAutoCompleteTextView;
-import androidx.appcompat.widget.AppCompatRadioButton;
-import androidx.appcompat.widget.AppCompatRatingBar;
-import androidx.appcompat.widget.AppCompatSeekBar;
-import androidx.appcompat.widget.AppCompatSpinner;
-import androidx.appcompat.widget.AppCompatTextView;
-import androidx.appcompat.widget.AppCompatToggleButton;
-import androidx.appcompat.widget.b0;
-import java.lang.reflect.Constructor;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class g7 {
-    private static final Class[] b = {Context.class, AttributeSet.class};
-    private static final int[] c = {R.attr.onClick};
-    private static final int[] d = {R.attr.accessibilityHeading};
-    private static final int[] e = {R.attr.accessibilityPaneTitle};
-    private static final int[] f = {R.attr.screenReaderFocusable};
-    private static final String[] g = {"android.widget.", "android.view.", "android.webkit."};
-    private static final uf2 h = new uf2();
-    private final Object[] a = new Object[2];
+public abstract class g7 {
+    private static final Object a = new Object();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a implements View.OnClickListener {
-        private final View m;
-        private final String n;
-        private Method o;
-        private Context p;
-
-        public a(View view, String str) {
-            this.m = view;
-            this.n = str;
-        }
-
-        private void a(Context context) {
-            String str;
-            Method method;
-            while (context != null) {
-                try {
-                    if (!context.isRestricted() && (method = context.getClass().getMethod(this.n, View.class)) != null) {
-                        this.o = method;
-                        this.p = context;
-                        return;
-                    }
-                } catch (NoSuchMethodException unused) {
-                }
-                context = context instanceof ContextWrapper ? ((ContextWrapper) context).getBaseContext() : null;
-            }
-            int id = this.m.getId();
-            if (id == -1) {
-                str = "";
-            } else {
-                str = " with id '" + this.m.getContext().getResources().getResourceEntryName(id) + "'";
-            }
-            throw new IllegalStateException("Could not find method " + this.n + "(View) in a parent or ancestor Context for android:onClick attribute defined on view " + this.m.getClass() + str);
-        }
-
-        @Override // android.view.View.OnClickListener
-        public void onClick(View view) {
-            if (this.o == null) {
-                a(this.m.getContext());
-            }
-            try {
-                this.o.invoke(this.p, view);
-            } catch (IllegalAccessException e) {
-                throw new IllegalStateException("Could not execute non-public method for android:onClick", e);
-            } catch (InvocationTargetException e2) {
-                throw new IllegalStateException("Could not execute method for android:onClick", e2);
-            }
-        }
+    /* JADX WARN: Code restructure failed: missing block: B:17:0x003c, code lost:
+    
+        if (r5 != null) goto L41;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x003e, code lost:
+    
+        r5.close();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:34:0x004c, code lost:
+    
+        if (r5 == null) goto L25;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public static void a(android.content.Context r5, java.lang.String r6) {
+        /*
+            java.lang.Object r0 = defpackage.g7.a
+            monitor-enter(r0)
+            java.lang.String r1 = ""
+            boolean r1 = r6.equals(r1)     // Catch: java.lang.Throwable -> L12
+            if (r1 == 0) goto L14
+            java.lang.String r6 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            r5.deleteFile(r6)     // Catch: java.lang.Throwable -> L12
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+            return
+        L12:
+            r5 = move-exception
+            goto L6b
+        L14:
+            r1 = 0
+            java.lang.String r2 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            java.io.FileOutputStream r5 = r5.openFileOutput(r2, r1)     // Catch: java.lang.Throwable -> L12 java.io.FileNotFoundException -> L57
+            org.xmlpull.v1.XmlSerializer r1 = android.util.Xml.newSerializer()     // Catch: java.lang.Throwable -> L12
+            r2 = 0
+            r1.setOutput(r5, r2)     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            java.lang.String r3 = "UTF-8"
+            java.lang.Boolean r4 = java.lang.Boolean.TRUE     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            r1.startDocument(r3, r4)     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            java.lang.String r3 = "locales"
+            r1.startTag(r2, r3)     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            java.lang.String r3 = "application_locales"
+            r1.attribute(r2, r3, r6)     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            java.lang.String r6 = "locales"
+            r1.endTag(r2, r6)     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            r1.endDocument()     // Catch: java.lang.Throwable -> L42 java.lang.Exception -> L44
+            if (r5 == 0) goto L4f
+        L3e:
+            r5.close()     // Catch: java.lang.Throwable -> L12 java.io.IOException -> L4f
+            goto L4f
+        L42:
+            r6 = move-exception
+            goto L51
+        L44:
+            r6 = move-exception
+            java.lang.String r1 = "AppLocalesStorageHelper"
+            java.lang.String r2 = "Storing App Locales : Failed to persist app-locales in storage "
+            android.util.Log.w(r1, r2, r6)     // Catch: java.lang.Throwable -> L42
+            if (r5 == 0) goto L4f
+            goto L3e
+        L4f:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+            goto L6a
+        L51:
+            if (r5 == 0) goto L56
+            r5.close()     // Catch: java.lang.Throwable -> L12 java.io.IOException -> L56
+        L56:
+            throw r6     // Catch: java.lang.Throwable -> L12
+        L57:
+            java.lang.String r5 = "AppLocalesStorageHelper"
+            java.lang.String r6 = "Storing App Locales : FileNotFoundException: Cannot open file %s for writing "
+            r2 = 1
+            java.lang.Object[] r2 = new java.lang.Object[r2]     // Catch: java.lang.Throwable -> L12
+            java.lang.String r3 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            r2[r1] = r3     // Catch: java.lang.Throwable -> L12
+            java.lang.String r6 = java.lang.String.format(r6, r2)     // Catch: java.lang.Throwable -> L12
+            android.util.Log.w(r5, r6)     // Catch: java.lang.Throwable -> L12
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+        L6a:
+            return
+        L6b:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L12
+            throw r5
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.g7.a(android.content.Context, java.lang.String):void");
     }
 
-    private void a(Context context, View view, AttributeSet attributeSet) {
-        if (Build.VERSION.SDK_INT > 28) {
-            return;
-        }
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, d);
-        if (obtainStyledAttributes.hasValue(0)) {
-            ix2.r0(view, obtainStyledAttributes.getBoolean(0, false));
-        }
-        obtainStyledAttributes.recycle();
-        TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, e);
-        if (obtainStyledAttributes2.hasValue(0)) {
-            ix2.t0(view, obtainStyledAttributes2.getString(0));
-        }
-        obtainStyledAttributes2.recycle();
-        TypedArray obtainStyledAttributes3 = context.obtainStyledAttributes(attributeSet, f);
-        if (obtainStyledAttributes3.hasValue(0)) {
-            ix2.H0(view, obtainStyledAttributes3.getBoolean(0, false));
-        }
-        obtainStyledAttributes3.recycle();
-    }
-
-    private void b(View view, AttributeSet attributeSet) {
-        Context context = view.getContext();
-        if ((context instanceof ContextWrapper) && view.hasOnClickListeners()) {
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, c);
-            String string = obtainStyledAttributes.getString(0);
-            if (string != null) {
-                view.setOnClickListener(new a(view, string));
-            }
-            obtainStyledAttributes.recycle();
-        }
-    }
-
-    private View s(Context context, String str, String str2) {
-        String str3;
-        uf2 uf2Var = h;
-        Constructor constructor = (Constructor) uf2Var.get(str);
-        if (constructor == null) {
-            if (str2 != null) {
-                try {
-                    str3 = str2 + str;
-                } catch (Exception unused) {
-                    return null;
-                }
-            } else {
-                str3 = str;
-            }
-            constructor = Class.forName(str3, false, context.getClassLoader()).asSubclass(View.class).getConstructor(b);
-            uf2Var.put(str, constructor);
-        }
-        constructor.setAccessible(true);
-        return (View) constructor.newInstance(this.a);
-    }
-
-    private View t(Context context, String str, AttributeSet attributeSet) {
-        if (str.equals("view")) {
-            str = attributeSet.getAttributeValue(null, "class");
-        }
-        try {
-            Object[] objArr = this.a;
-            objArr[0] = context;
-            objArr[1] = attributeSet;
-            if (-1 != str.indexOf(46)) {
-                return s(context, str, null);
-            }
-            int i = 0;
-            while (true) {
-                String[] strArr = g;
-                if (i >= strArr.length) {
-                    return null;
-                }
-                View s = s(context, str, strArr[i]);
-                if (s != null) {
-                    return s;
-                }
-                i++;
-            }
-        } catch (Exception unused) {
-            return null;
-        } finally {
-            Object[] objArr2 = this.a;
-            objArr2[0] = null;
-            objArr2[1] = null;
-        }
-    }
-
-    private static Context u(Context context, AttributeSet attributeSet, boolean z, boolean z2) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.T3, 0, 0);
-        int resourceId = z ? obtainStyledAttributes.getResourceId(v22.U3, 0) : 0;
-        if (z2 && resourceId == 0 && (resourceId = obtainStyledAttributes.getResourceId(v22.V3, 0)) != 0) {
-            Log.i("AppCompatViewInflater", "app:theme is now deprecated. Please move to using android:theme instead.");
-        }
-        obtainStyledAttributes.recycle();
-        return (resourceId == 0 || ((context instanceof k70) && ((k70) context).c() == resourceId)) ? context : new k70(context, resourceId);
-    }
-
-    private void v(View view, String str) {
-        if (view != null) {
-            return;
-        }
-        throw new IllegalStateException(getClass().getName() + " asked to inflate view for <" + str + ">, but returned null");
-    }
-
-    protected AppCompatAutoCompleteTextView c(Context context, AttributeSet attributeSet) {
-        return new AppCompatAutoCompleteTextView(context, attributeSet);
-    }
-
-    protected AppCompatButton d(Context context, AttributeSet attributeSet) {
-        return new AppCompatButton(context, attributeSet);
-    }
-
-    protected AppCompatCheckBox e(Context context, AttributeSet attributeSet) {
-        return new AppCompatCheckBox(context, attributeSet);
-    }
-
-    protected AppCompatCheckedTextView f(Context context, AttributeSet attributeSet) {
-        return new AppCompatCheckedTextView(context, attributeSet);
-    }
-
-    protected AppCompatEditText g(Context context, AttributeSet attributeSet) {
-        return new AppCompatEditText(context, attributeSet);
-    }
-
-    protected AppCompatImageButton h(Context context, AttributeSet attributeSet) {
-        return new AppCompatImageButton(context, attributeSet);
-    }
-
-    protected AppCompatImageView i(Context context, AttributeSet attributeSet) {
-        return new AppCompatImageView(context, attributeSet);
-    }
-
-    protected AppCompatMultiAutoCompleteTextView j(Context context, AttributeSet attributeSet) {
-        return new AppCompatMultiAutoCompleteTextView(context, attributeSet);
-    }
-
-    protected AppCompatRadioButton k(Context context, AttributeSet attributeSet) {
-        return new AppCompatRadioButton(context, attributeSet);
-    }
-
-    protected AppCompatRatingBar l(Context context, AttributeSet attributeSet) {
-        return new AppCompatRatingBar(context, attributeSet);
-    }
-
-    protected AppCompatSeekBar m(Context context, AttributeSet attributeSet) {
-        return new AppCompatSeekBar(context, attributeSet);
-    }
-
-    protected AppCompatSpinner n(Context context, AttributeSet attributeSet) {
-        return new AppCompatSpinner(context, attributeSet);
-    }
-
-    protected AppCompatTextView o(Context context, AttributeSet attributeSet) {
-        return new AppCompatTextView(context, attributeSet);
-    }
-
-    protected AppCompatToggleButton p(Context context, AttributeSet attributeSet) {
-        return new AppCompatToggleButton(context, attributeSet);
-    }
-
-    protected View q(Context context, String str, AttributeSet attributeSet) {
-        return null;
-    }
-
-    public final View r(View view, String str, Context context, AttributeSet attributeSet, boolean z, boolean z2, boolean z3, boolean z4) {
-        Context context2;
-        View l;
-        context2 = (!z || view == null) ? context : view.getContext();
-        if (z2 || z3) {
-            context2 = u(context2, attributeSet, z2, z3);
-        }
-        if (z4) {
-            context2 = b0.b(context2);
-        }
-        str.getClass();
-        switch (str) {
-            case "RatingBar":
-                l = l(context2, attributeSet);
-                v(l, str);
-                break;
-            case "CheckedTextView":
-                l = f(context2, attributeSet);
-                v(l, str);
-                break;
-            case "MultiAutoCompleteTextView":
-                l = j(context2, attributeSet);
-                v(l, str);
-                break;
-            case "TextView":
-                l = o(context2, attributeSet);
-                v(l, str);
-                break;
-            case "ImageButton":
-                l = h(context2, attributeSet);
-                v(l, str);
-                break;
-            case "SeekBar":
-                l = m(context2, attributeSet);
-                v(l, str);
-                break;
-            case "Spinner":
-                l = n(context2, attributeSet);
-                v(l, str);
-                break;
-            case "RadioButton":
-                l = k(context2, attributeSet);
-                v(l, str);
-                break;
-            case "ToggleButton":
-                l = p(context2, attributeSet);
-                v(l, str);
-                break;
-            case "ImageView":
-                l = i(context2, attributeSet);
-                v(l, str);
-                break;
-            case "AutoCompleteTextView":
-                l = c(context2, attributeSet);
-                v(l, str);
-                break;
-            case "CheckBox":
-                l = e(context2, attributeSet);
-                v(l, str);
-                break;
-            case "EditText":
-                l = g(context2, attributeSet);
-                v(l, str);
-                break;
-            case "Button":
-                l = d(context2, attributeSet);
-                v(l, str);
-                break;
-            default:
-                l = q(context2, str, attributeSet);
-                break;
-        }
-        if (l == null && context != context2) {
-            l = t(context2, str, attributeSet);
-        }
-        if (l != null) {
-            b(l, attributeSet);
-            a(context2, l, attributeSet);
-        }
-        return l;
+    /* JADX WARN: Code restructure failed: missing block: B:16:0x0044, code lost:
+    
+        if (r2 != null) goto L48;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:25:0x0046, code lost:
+    
+        r2.close();
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:31:0x002e, code lost:
+    
+        if (r5 != 4) goto L57;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:34:0x003b, code lost:
+    
+        if (r3.getName().equals("locales") == false) goto L62;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:36:0x003d, code lost:
+    
+        r1 = r3.getAttributeValue(null, "application_locales");
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:54:0x0053, code lost:
+    
+        if (r2 == null) goto L31;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public static java.lang.String b(android.content.Context r8) {
+        /*
+            java.lang.Object r0 = defpackage.g7.a
+            monitor-enter(r0)
+            java.lang.String r1 = ""
+            java.lang.String r2 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            java.io.FileInputStream r2 = r8.openFileInput(r2)     // Catch: java.lang.Throwable -> L4a java.io.FileNotFoundException -> L6a
+            org.xmlpull.v1.XmlPullParser r3 = android.util.Xml.newPullParser()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            java.lang.String r4 = "UTF-8"
+            r3.setInput(r2, r4)     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            int r4 = r3.getDepth()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+        L18:
+            int r5 = r3.next()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            r6 = 1
+            if (r5 == r6) goto L44
+            r6 = 3
+            if (r5 != r6) goto L2b
+            int r7 = r3.getDepth()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            if (r7 <= r4) goto L44
+            goto L2b
+        L29:
+            r8 = move-exception
+            goto L64
+        L2b:
+            if (r5 == r6) goto L18
+            r6 = 4
+            if (r5 != r6) goto L31
+            goto L18
+        L31:
+            java.lang.String r5 = r3.getName()     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            java.lang.String r6 = "locales"
+            boolean r5 = r5.equals(r6)     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+            if (r5 == 0) goto L18
+            java.lang.String r4 = "application_locales"
+            r5 = 0
+            java.lang.String r1 = r3.getAttributeValue(r5, r4)     // Catch: java.lang.Throwable -> L29 java.lang.Throwable -> L4c
+        L44:
+            if (r2 == 0) goto L56
+        L46:
+            r2.close()     // Catch: java.lang.Throwable -> L4a java.io.IOException -> L56
+            goto L56
+        L4a:
+            r8 = move-exception
+            goto L6c
+        L4c:
+            java.lang.String r3 = "AppLocalesStorageHelper"
+            java.lang.String r4 = "Reading app Locales : Unable to parse through file :androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            android.util.Log.w(r3, r4)     // Catch: java.lang.Throwable -> L29
+            if (r2 == 0) goto L56
+            goto L46
+        L56:
+            boolean r2 = r1.isEmpty()     // Catch: java.lang.Throwable -> L4a
+            if (r2 != 0) goto L5d
+            goto L62
+        L5d:
+            java.lang.String r2 = "androidx.appcompat.app.AppCompatDelegate.application_locales_record_file"
+            r8.deleteFile(r2)     // Catch: java.lang.Throwable -> L4a
+        L62:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L4a
+            return r1
+        L64:
+            if (r2 == 0) goto L69
+            r2.close()     // Catch: java.lang.Throwable -> L4a java.io.IOException -> L69
+        L69:
+            throw r8     // Catch: java.lang.Throwable -> L4a
+        L6a:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L4a
+            return r1
+        L6c:
+            monitor-exit(r0)     // Catch: java.lang.Throwable -> L4a
+            throw r8
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.g7.b(android.content.Context):java.lang.String");
     }
 }

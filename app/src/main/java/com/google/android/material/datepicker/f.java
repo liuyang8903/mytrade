@@ -3,29 +3,29 @@ package com.google.android.material.datepicker;
 import android.content.Context;
 import android.os.Build;
 import android.text.format.DateUtils;
-import defpackage.jt1;
-import defpackage.w12;
+import defpackage.gb2;
+import defpackage.j12;
 import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class f {
-    static jt1 a(Long l, Long l2) {
+    static j12 a(Long l, Long l2) {
         return b(l, l2, null);
     }
 
-    static jt1 b(Long l, Long l2, SimpleDateFormat simpleDateFormat) {
+    static j12 b(Long l, Long l2, SimpleDateFormat simpleDateFormat) {
         if (l == null && l2 == null) {
-            return jt1.a(null, null);
+            return j12.a(null, null);
         }
         if (l == null) {
-            return jt1.a(null, d(l2.longValue(), simpleDateFormat));
+            return j12.a(null, d(l2.longValue(), simpleDateFormat));
         }
         if (l2 == null) {
-            return jt1.a(d(l.longValue(), simpleDateFormat), null);
+            return j12.a(d(l.longValue(), simpleDateFormat), null);
         }
         Calendar p = p.p();
         Calendar r = p.r();
@@ -33,9 +33,9 @@ abstract class f {
         Calendar r2 = p.r();
         r2.setTimeInMillis(l2.longValue());
         if (simpleDateFormat != null) {
-            return jt1.a(simpleDateFormat.format(new Date(l.longValue())), simpleDateFormat.format(new Date(l2.longValue())));
+            return j12.a(simpleDateFormat.format(new Date(l.longValue())), simpleDateFormat.format(new Date(l2.longValue())));
         }
-        return r.get(1) == r2.get(1) ? r.get(1) == p.get(1) ? jt1.a(g(l.longValue(), Locale.getDefault()), g(l2.longValue(), Locale.getDefault())) : jt1.a(g(l.longValue(), Locale.getDefault()), n(l2.longValue(), Locale.getDefault())) : jt1.a(n(l.longValue(), Locale.getDefault()), n(l2.longValue(), Locale.getDefault()));
+        return r.get(1) == r2.get(1) ? r.get(1) == p.get(1) ? j12.a(g(l.longValue(), Locale.getDefault()), g(l2.longValue(), Locale.getDefault())) : j12.a(g(l.longValue(), Locale.getDefault()), n(l2.longValue(), Locale.getDefault())) : j12.a(n(l.longValue(), Locale.getDefault()), n(l2.longValue(), Locale.getDefault()));
     }
 
     static String c(long j) {
@@ -49,9 +49,9 @@ abstract class f {
     static String e(Context context, long j, boolean z, boolean z2, boolean z3) {
         String j2 = j(j);
         if (z) {
-            j2 = String.format(context.getString(w12.S), j2);
+            j2 = String.format(context.getString(gb2.T), j2);
         }
-        return z2 ? String.format(context.getString(w12.O), j2) : z3 ? String.format(context.getString(w12.C), j2) : j2;
+        return z2 ? String.format(context.getString(gb2.P), j2) : z3 ? String.format(context.getString(gb2.D), j2) : j2;
     }
 
     static String f(long j) {
@@ -85,7 +85,7 @@ abstract class f {
     }
 
     static String k(Context context, int i) {
-        return p.p().get(1) == i ? String.format(context.getString(w12.H), Integer.valueOf(i)) : String.format(context.getString(w12.I), Integer.valueOf(i));
+        return p.p().get(1) == i ? String.format(context.getString(gb2.I), Integer.valueOf(i)) : String.format(context.getString(gb2.J), Integer.valueOf(i));
     }
 
     static String l(long j) {

@@ -1,26 +1,20 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.ListIterator;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class fv3 implements ev3 {
-    public static final qo3 a;
-    public static final qo3 b;
-    public static final qo3 c;
-
-    static {
-        go3 a2 = new go3(yn3.a("com.google.android.gms.measurement")).a();
-        a = a2.f("measurement.client.sessions.check_on_reset_and_enable2", true);
-        b = a2.f("measurement.client.sessions.check_on_startup", true);
-        c = a2.f("measurement.client.sessions.start_session_before_view_screen", true);
+public abstract class fv3 extends qu3 implements ListIterator {
+    protected fv3() {
     }
 
-    @Override // defpackage.ev3
-    public final boolean a() {
-        return true;
+    @Override // java.util.ListIterator
+    public final void add(Object obj) {
+        throw new UnsupportedOperationException();
     }
 
-    @Override // defpackage.ev3
-    public final boolean b() {
-        return ((Boolean) a.b()).booleanValue();
+    @Override // java.util.ListIterator
+    public final void set(Object obj) {
+        throw new UnsupportedOperationException();
     }
 }

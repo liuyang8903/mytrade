@@ -1,19 +1,18 @@
 package defpackage;
 
-import android.content.BroadcastReceiver;
-import android.content.Context;
-import android.content.Intent;
-import android.content.IntentFilter;
+import com.google.android.gms.common.Feature;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class p83 extends c70 {
-    public static Intent p(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter) {
-        Intent registerReceiver;
-        if (!k83.a()) {
-            return context.registerReceiver(broadcastReceiver, intentFilter);
-        }
-        registerReceiver = context.registerReceiver(broadcastReceiver, intentFilter, true != k83.a() ? 0 : 2);
-        return registerReceiver;
+public final class p83 extends UnsupportedOperationException {
+    private final Feature m;
+
+    public p83(Feature feature) {
+        this.m = feature;
+    }
+
+    @Override // java.lang.Throwable
+    public String getMessage() {
+        return "Missing ".concat(String.valueOf(this.m));
     }
 }

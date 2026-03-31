@@ -18,20 +18,20 @@ import android.widget.LinearLayout;
 import androidx.appcompat.view.menu.g;
 import androidx.appcompat.view.menu.k;
 import androidx.appcompat.widget.LinearLayoutCompat;
-import defpackage.b0;
-import defpackage.b12;
-import defpackage.d02;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.lf0;
-import defpackage.nq2;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.so2;
-import defpackage.t02;
-import defpackage.u42;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.da2;
+import defpackage.e0;
+import defpackage.la2;
+import defpackage.n92;
+import defpackage.oe2;
+import defpackage.rh0;
+import defpackage.v03;
+import defpackage.y92;
+import defpackage.ya2;
+import defpackage.z23;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class NavigationMenuItemView extends ForegroundLinearLayout implements k.a {
     private static final int[] S = {R.attr.state_checked};
@@ -45,17 +45,17 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
     private ColorStateList O;
     private boolean P;
     private Drawable Q;
-    private final b0 R;
+    private final e0 R;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends e0 {
         a() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.m0(NavigationMenuItemView.this.J);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.s0(NavigationMenuItemView.this.J);
         }
     }
 
@@ -65,7 +65,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
 
     private StateListDrawable A() {
         TypedValue typedValue = new TypedValue();
-        if (!getContext().getTheme().resolveAttribute(d02.t, typedValue, true)) {
+        if (!getContext().getTheme().resolveAttribute(n92.t, typedValue, true)) {
             return null;
         }
         StateListDrawable stateListDrawable = new StateListDrawable();
@@ -81,7 +81,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
     private void setActionView(View view) {
         if (view != null) {
             if (this.M == null) {
-                this.M = (FrameLayout) ((ViewStub) findViewById(b12.g)).inflate();
+                this.M = (FrameLayout) ((ViewStub) findViewById(la2.g)).inflate();
             }
             if (view.getParent() != null) {
                 ((ViewGroup) view.getParent()).removeView(view);
@@ -138,7 +138,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
         }
         setVisibility(gVar.isVisible() ? 0 : 8);
         if (getBackground() == null) {
-            ix2.u0(this, A());
+            setBackground(A());
         }
         setCheckable(gVar.isCheckable());
         setChecked(gVar.isChecked());
@@ -147,7 +147,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
         setIcon(gVar.getIcon());
         setActionView(gVar.getActionView());
         setContentDescription(gVar.getContentDescription());
-        nq2.a(this, gVar.getTooltipText());
+        z23.a(this, gVar.getTooltipText());
         z();
     }
 
@@ -192,14 +192,14 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
                 if (constantState != null) {
                     drawable = constantState.newDrawable();
                 }
-                drawable = lf0.r(drawable).mutate();
-                lf0.o(drawable, this.O);
+                drawable = rh0.r(drawable).mutate();
+                drawable.setTintList(this.O);
             }
             int i = this.H;
             drawable.setBounds(0, 0, i, i);
         } else if (this.I) {
             if (this.Q == null) {
-                Drawable e = u42.e(getResources(), t02.n, getContext().getTheme());
+                Drawable e = oe2.e(getResources(), da2.m, getContext().getTheme());
                 this.Q = e;
                 if (e != null) {
                     int i2 = this.H;
@@ -208,7 +208,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
             }
             drawable = this.Q;
         }
-        so2.l(this.L, drawable, null, null, null);
+        this.L.setCompoundDrawablesRelative(drawable, null, null, null);
     }
 
     public void setIconPadding(int i) {
@@ -237,7 +237,7 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
     }
 
     public void setTextAppearance(int i) {
-        so2.r(this.L, i);
+        v03.o(this.L, i);
     }
 
     public void setTextColor(ColorStateList colorStateList) {
@@ -254,11 +254,10 @@ public class NavigationMenuItemView extends ForegroundLinearLayout implements k.
         a aVar = new a();
         this.R = aVar;
         setOrientation(0);
-        LayoutInflater.from(context).inflate(o12.j, (ViewGroup) this, true);
-        setIconSize(context.getResources().getDimensionPixelSize(o02.k));
-        CheckedTextView checkedTextView = (CheckedTextView) findViewById(b12.h);
+        LayoutInflater.from(context).inflate(ya2.j, (ViewGroup) this, true);
+        setIconSize(context.getResources().getDimensionPixelSize(y92.l));
+        CheckedTextView checkedTextView = (CheckedTextView) findViewById(la2.h);
         this.L = checkedTextView;
-        checkedTextView.setDuplicateParentStateEnabled(true);
-        ix2.q0(checkedTextView, aVar);
+        ab3.j0(checkedTextView, aVar);
     }
 }

@@ -83,7 +83,9 @@
                     android:singleLine="true"
                     android:inputType="text"
                     android:contentDescription="@string/content_desc_mql_login_edit"
-                    android:nextFocusForward="@+id/password"/>
+                    android:nextFocusForward="@+id/password"
+                    android:autofillHints="username"
+                    android:importantForAutofill="no"/>
             </com.google.android.material.textfield.TextInputLayout>
             <TextView
                 android:textSize="@dimen/mql_login_hint_size"
@@ -131,7 +133,8 @@
                     android:layout_marginLeft="8dp"
                     android:layout_marginRight="8dp"
                     android:inputType="textPassword"
-                    android:contentDescription="@string/content_desc_mql_password_edit"/>
+                    android:contentDescription="@string/content_desc_mql_password_edit"
+                    android:importantForAutofill="no"/>
             </com.google.android.material.textfield.TextInputLayout>
             <com.google.android.material.textfield.TextInputLayout
                 android:theme="@style/ThemeMQLLogin"
@@ -166,7 +169,8 @@
                     android:layout_marginLeft="8dp"
                     android:layout_marginRight="8dp"
                     android:inputType="textEmailAddress"
-                    android:contentDescription="@string/content_desc_mql_email_edit"/>
+                    android:contentDescription="@string/content_desc_mql_email_edit"
+                    android:importantForAutofill="no"/>
             </com.google.android.material.textfield.TextInputLayout>
             <TextView
                 android:textSize="@dimen/mql_login_hint_size"
@@ -183,16 +187,18 @@
                 android:singleLine="false"/>
             <LinearLayout
                 android:gravity="center"
+                android:layout_gravity="center"
                 android:orientation="horizontal"
                 android:layout_width="match_parent"
-                android:layout_height="56dp"
+                android:layout_height="40dp"
                 android:layout_marginLeft="23dp"
                 android:layout_marginRight="23dp">
-                <net.metaquotes.channels.CardView
+                <com.google.android.material.card.MaterialCardView
                     android:gravity="center"
                     android:id="@+id/register_button"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
+                    app:strokeWidth="0dp"
                     style="@style/MaterialChatButton">
                     <ProgressBar
                         android:layout_gravity="center"
@@ -209,21 +215,19 @@
                         android:textColor="@color/text_color_default"
                         android:gravity="center"
                         android:id="@+id/register_title"
-                        android:paddingLeft="16dp"
-                        android:paddingTop="8dp"
-                        android:paddingRight="16dp"
-                        android:paddingBottom="8dp"
                         android:visibility="invisible"
                         android:layout_width="match_parent"
-                        android:layout_height="38dp"
+                        android:layout_height="match_parent"
                         android:text="@string/mql_register"
                         android:textAllCaps="false"/>
-                </net.metaquotes.channels.CardView>
-                <net.metaquotes.channels.CardView
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView
                     android:gravity="center"
+                    android:layout_gravity="center"
                     android:id="@+id/login_button"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
+                    android:layout_height="match_parent"
+                    app:strokeWidth="0dp"
                     style="@style/MaterialChatButton">
                     <ProgressBar
                         android:layout_gravity="center"
@@ -239,15 +243,11 @@
                         android:textColor="@color/text_color_default"
                         android:gravity="center"
                         android:id="@+id/login_title"
-                        android:paddingLeft="16dp"
-                        android:paddingTop="12dp"
-                        android:paddingRight="16dp"
-                        android:paddingBottom="12dp"
                         android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
+                        android:layout_height="match_parent"
                         android:text="@string/sign_in"
                         android:textAllCaps="false"/>
-                </net.metaquotes.channels.CardView>
+                </com.google.android.material.card.MaterialCardView>
             </LinearLayout>
             <LinearLayout
                 android:gravity="center"

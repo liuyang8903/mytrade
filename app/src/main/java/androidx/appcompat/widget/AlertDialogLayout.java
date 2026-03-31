@@ -6,10 +6,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import androidx.appcompat.widget.LinearLayoutCompat;
-import defpackage.d12;
-import defpackage.ix2;
+import defpackage.ab3;
+import defpackage.na2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AlertDialogLayout extends LinearLayoutCompat {
     public AlertDialogLayout(Context context, AttributeSet attributeSet) {
@@ -29,12 +29,12 @@ public class AlertDialogLayout extends LinearLayoutCompat {
             View childAt = getChildAt(i7);
             if (childAt.getVisibility() != 8) {
                 int id = childAt.getId();
-                if (id == d12.V) {
+                if (id == na2.V) {
                     view = childAt;
-                } else if (id == d12.l) {
+                } else if (id == na2.l) {
                     view2 = childAt;
                 } else {
-                    if ((id != d12.n && id != d12.p) || view3 != null) {
+                    if ((id != na2.n && id != na2.p) || view3 != null) {
                         return false;
                     }
                     view3 = childAt;
@@ -131,9 +131,9 @@ public class AlertDialogLayout extends LinearLayoutCompat {
     }
 
     private static int z(View view) {
-        int D = ix2.D(view);
-        if (D > 0) {
-            return D;
+        int A = ab3.A(view);
+        if (A > 0) {
+            return A;
         }
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup = (ViewGroup) view;
@@ -188,7 +188,7 @@ public class AlertDialogLayout extends LinearLayoutCompat {
             android.graphics.drawable.Drawable r15 = r10.getDividerDrawable()
             r0 = 0
             if (r15 != 0) goto L4c
-            r15 = 0
+            r15 = r0
             goto L50
         L4c:
             int r15 = r15.getIntrinsicHeight()
@@ -209,7 +209,7 @@ public class AlertDialogLayout extends LinearLayoutCompat {
             r3 = r2
         L74:
             int r5 = r10.getLayoutDirection()
-            int r3 = defpackage.iu0.b(r3, r5)
+            int r3 = defpackage.my0.b(r3, r5)
             r3 = r3 & 7
             r5 = 1
             if (r3 == r5) goto L8f

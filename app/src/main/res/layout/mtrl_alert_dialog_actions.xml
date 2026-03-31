@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:fillViewport="true"
+    android:scrollIndicators="bottom|top"
     style="?attr/buttonBarStyle">
     <androidx.appcompat.widget.ButtonBarLayout
         android:gravity="bottom"
@@ -16,7 +17,9 @@
         android:layout_height="wrap_content"
         android:layoutDirection="locale"
         android:paddingStart="8dp"
-        android:paddingEnd="8dp">
+        android:paddingEnd="8dp"
+        android:paddingHorizontal="8dp"
+        android:paddingVertical="2dp">
         <Button
             android:id="@android:id/button3"
             android:layout_width="wrap_content"

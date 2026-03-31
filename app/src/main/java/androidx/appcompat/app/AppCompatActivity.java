@@ -15,92 +15,92 @@ import android.view.ViewGroup;
 import android.view.Window;
 import androidx.appcompat.widget.g0;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.d81;
+import defpackage.f2;
+import defpackage.fj2;
+import defpackage.gd1;
 import defpackage.i6;
-import defpackage.ln2;
-import defpackage.m2;
-import defpackage.mq1;
-import defpackage.p82;
-import defpackage.ql1;
-import defpackage.s2;
+import defpackage.l2;
+import defpackage.ny1;
+import defpackage.oz2;
+import defpackage.yr1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
+public class AppCompatActivity extends FragmentActivity implements i6, oz2.a {
     private androidx.appcompat.app.b M;
     private Resources N;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements p82.b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements fj2.b {
         a() {
         }
 
-        @Override // p82.b
+        @Override // fj2.b
         public Bundle a() {
             Bundle bundle = new Bundle();
-            AppCompatActivity.this.g0().C(bundle);
+            AppCompatActivity.this.i0().C(bundle);
             return bundle;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements mq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements ny1 {
         b() {
         }
 
-        @Override // defpackage.mq1
+        @Override // defpackage.ny1
         public void a(Context context) {
-            androidx.appcompat.app.b g0 = AppCompatActivity.this.g0();
-            g0.u();
-            g0.y(AppCompatActivity.this.u().a("androidx:appcompat"));
+            androidx.appcompat.app.b i0 = AppCompatActivity.this.i0();
+            i0.u();
+            i0.y(AppCompatActivity.this.u().a("androidx:appcompat"));
         }
     }
 
     public AppCompatActivity() {
-        i0();
+        k0();
     }
 
-    private void i0() {
+    private void k0() {
         u().c("androidx:appcompat", new a());
-        M(new b());
+        O(new b());
     }
 
-    private boolean p0(KeyEvent keyEvent) {
+    private boolean r0(KeyEvent keyEvent) {
         Window window;
         return (Build.VERSION.SDK_INT >= 26 || keyEvent.isCtrlPressed() || KeyEvent.metaStateHasNoModifiers(keyEvent.getMetaState()) || keyEvent.getRepeatCount() != 0 || KeyEvent.isModifierKey(keyEvent.getKeyCode()) || (window = getWindow()) == null || window.getDecorView() == null || !window.getDecorView().dispatchKeyShortcutEvent(keyEvent)) ? false : true;
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void addContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        Q();
-        g0().e(view, layoutParams);
+        S();
+        i0().e(view, layoutParams);
     }
 
     @Override // android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
     protected void attachBaseContext(Context context) {
-        super.attachBaseContext(g0().i(context));
+        super.attachBaseContext(i0().i(context));
     }
 
     @Override // android.app.Activity
     public void closeOptionsMenu() {
-        ActionBar h0 = h0();
+        ActionBar j0 = j0();
         if (getWindow().hasFeature(0)) {
-            if (h0 == null || !h0.f()) {
+            if (j0 == null || !j0.f()) {
                 super.closeOptionsMenu();
             }
         }
     }
 
     @Override // defpackage.i6
-    public m2 d(m2.a aVar) {
+    public f2 d(f2.a aVar) {
         return null;
     }
 
     @Override // androidx.core.app.ComponentActivity, android.app.Activity, android.view.Window.Callback
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
         int keyCode = keyEvent.getKeyCode();
-        ActionBar h0 = h0();
-        if (keyCode == 82 && h0 != null && h0.o(keyEvent)) {
+        ActionBar j0 = j0();
+        if (keyCode == 82 && j0 != null && j0.o(keyEvent)) {
             return true;
         }
         return super.dispatchKeyEvent(keyEvent);
@@ -108,19 +108,12 @@ public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
 
     @Override // android.app.Activity
     public View findViewById(int i) {
-        return g0().l(i);
-    }
-
-    public androidx.appcompat.app.b g0() {
-        if (this.M == null) {
-            this.M = androidx.appcompat.app.b.j(this, this);
-        }
-        return this.M;
+        return i0().l(i);
     }
 
     @Override // android.app.Activity
     public MenuInflater getMenuInflater() {
-        return g0().r();
+        return i0().r();
     }
 
     @Override // android.view.ContextThemeWrapper, android.content.ContextWrapper, android.content.Context
@@ -132,45 +125,30 @@ public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
         return resources == null ? super.getResources() : resources;
     }
 
-    public ActionBar h0() {
-        return g0().t();
+    public androidx.appcompat.app.b i0() {
+        if (this.M == null) {
+            this.M = androidx.appcompat.app.b.j(this, this);
+        }
+        return this.M;
     }
 
     @Override // android.app.Activity
     public void invalidateOptionsMenu() {
-        g0().v();
+        i0().v();
     }
 
-    public void j0(ln2 ln2Var) {
-        ln2Var.h(this);
+    public ActionBar j0() {
+        return i0().t();
     }
 
-    public boolean o0() {
-        Intent q = q();
-        if (q == null) {
-            return false;
-        }
-        if (!s0(q)) {
-            q0(q);
-            return true;
-        }
-        ln2 k = ln2.k(this);
-        j0(k);
-        m0(k);
-        k.o();
-        try {
-            s2.q(this);
-            return true;
-        } catch (IllegalStateException unused) {
-            finish();
-            return true;
-        }
+    public void l0(oz2 oz2Var) {
+        oz2Var.f(this);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        g0().x(configuration);
+        i0().x(configuration);
         if (this.N != null) {
             this.N.updateConfiguration(super.getResources().getConfiguration(), super.getResources().getDisplayMetrics());
         }
@@ -178,18 +156,18 @@ public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
 
     @Override // android.app.Activity, android.view.Window.Callback
     public void onContentChanged() {
-        n0();
+        p0();
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     protected void onDestroy() {
         super.onDestroy();
-        g0().z();
+        i0().z();
     }
 
     @Override // android.app.Activity, android.view.KeyEvent.Callback
     public boolean onKeyDown(int i, KeyEvent keyEvent) {
-        if (p0(keyEvent)) {
+        if (r0(keyEvent)) {
             return true;
         }
         return super.onKeyDown(i, keyEvent);
@@ -200,11 +178,11 @@ public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
         if (super.onMenuItemSelected(i, menuItem)) {
             return true;
         }
-        ActionBar h0 = h0();
-        if (menuItem.getItemId() != 16908332 || h0 == null || (h0.i() & 4) == 0) {
+        ActionBar j0 = j0();
+        if (menuItem.getItemId() != 16908332 || j0 == null || (j0.i() & 4) == 0) {
             return false;
         }
-        return o0();
+        return q0();
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
@@ -220,101 +198,119 @@ public class AppCompatActivity extends FragmentActivity implements i6, ln2.a {
     @Override // android.app.Activity
     protected void onPostCreate(Bundle bundle) {
         super.onPostCreate(bundle);
-        g0().A(bundle);
+        i0().A(bundle);
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     protected void onPostResume() {
         super.onPostResume();
-        g0().B();
+        i0().B();
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     protected void onStart() {
         super.onStart();
-        g0().D();
+        i0().D();
     }
 
     @Override // androidx.fragment.app.FragmentActivity, android.app.Activity
     protected void onStop() {
         super.onStop();
-        g0().E();
+        i0().E();
     }
 
     @Override // android.app.Activity
     protected void onTitleChanged(CharSequence charSequence, int i) {
         super.onTitleChanged(charSequence, i);
-        g0().O(charSequence);
+        i0().O(charSequence);
     }
 
     @Override // android.app.Activity
     public void openOptionsMenu() {
-        ActionBar h0 = h0();
+        ActionBar j0 = j0();
         if (getWindow().hasFeature(0)) {
-            if (h0 == null || !h0.p()) {
+            if (j0 == null || !j0.p()) {
                 super.openOptionsMenu();
             }
         }
     }
 
-    @Override // ln2.a
+    @Override // oz2.a
     public Intent q() {
-        return ql1.a(this);
+        return yr1.a(this);
     }
 
-    public void q0(Intent intent) {
-        ql1.e(this, intent);
+    public boolean q0() {
+        Intent q = q();
+        if (q == null) {
+            return false;
+        }
+        if (!t0(q)) {
+            s0(q);
+            return true;
+        }
+        oz2 i = oz2.i(this);
+        l0(i);
+        o0(i);
+        i.n();
+        try {
+            l2.o(this);
+            return true;
+        } catch (IllegalStateException unused) {
+            finish();
+            return true;
+        }
     }
 
-    public boolean r0(int i) {
-        return g0().H(i);
-    }
-
-    public boolean s0(Intent intent) {
-        return ql1.f(this, intent);
+    public void s0(Intent intent) {
+        yr1.e(this, intent);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(int i) {
-        Q();
-        g0().I(i);
+        S();
+        i0().I(i);
     }
 
     @Override // android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper, android.content.Context
     public void setTheme(int i) {
         super.setTheme(i);
-        g0().N(i);
+        i0().N(i);
+    }
+
+    public boolean t0(Intent intent) {
+        return yr1.f(this, intent);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(View view) {
-        Q();
-        g0().J(view);
+        S();
+        i0().J(view);
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity
     public void setContentView(View view, ViewGroup.LayoutParams layoutParams) {
-        Q();
-        g0().K(view, layoutParams);
+        S();
+        i0().K(view, layoutParams);
     }
 
-    public void n0() {
-    }
-
-    @Override // defpackage.i6
-    public void g(m2 m2Var) {
+    public void p0() {
     }
 
     @Override // defpackage.i6
-    public void h(m2 m2Var) {
+    public void g(f2 f2Var) {
     }
 
-    protected void k0(d81 d81Var) {
+    @Override // defpackage.i6
+    public void h(f2 f2Var) {
     }
 
-    protected void l0(int i) {
+    protected void m0(gd1 gd1Var) {
     }
 
-    public void m0(ln2 ln2Var) {
+    protected void n0(int i) {
+    }
+
+    public void o0(oz2 oz2Var) {
     }
 }

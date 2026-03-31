@@ -1,13 +1,12 @@
 package androidx.emoji2.text;
 
-import android.os.Build;
 import android.text.TextPaint;
 import androidx.emoji2.text.e;
-import defpackage.ht1;
+import defpackage.h12;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class d implements e.InterfaceC0019e {
+class d implements e.InterfaceC0018e {
     private static final ThreadLocal b = new ThreadLocal();
     private final TextPaint a;
 
@@ -25,18 +24,14 @@ class d implements e.InterfaceC0019e {
         return (StringBuilder) threadLocal.get();
     }
 
-    @Override // androidx.emoji2.text.e.InterfaceC0019e
+    @Override // androidx.emoji2.text.e.InterfaceC0018e
     public boolean a(CharSequence charSequence, int i, int i2, int i3) {
-        int i4 = Build.VERSION.SDK_INT;
-        if (i4 < 23 && i3 > i4) {
-            return false;
-        }
         StringBuilder b2 = b();
         b2.setLength(0);
         while (i < i2) {
             b2.append(charSequence.charAt(i));
             i++;
         }
-        return ht1.a(this.a, b2.toString());
+        return h12.a(this.a, b2.toString());
     }
 }

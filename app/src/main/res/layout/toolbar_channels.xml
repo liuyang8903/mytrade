@@ -6,7 +6,6 @@
     <LinearLayout
         android:orientation="horizontal"
         android:id="@+id/action_mode_left"
-        android:background="@drawable/actionbar_background"
         android:visibility="visible"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
@@ -64,7 +63,7 @@
                         android:layout_height="wrap_content"
                         android:src="@drawable/ic_toolbar_back"
                         android:scaleType="centerInside"
-                        android:tint="@color/toolbar_icon_enabled"/>
+                        android:tint="?attr/channelsColorIconNormal"/>
                     <LinearLayout
                         android:layout_gravity="center_vertical"
                         android:orientation="vertical"
@@ -82,7 +81,7 @@
                             android:drawablePadding="4dp"
                             style="@style/Title"/>
                         <net.metaquotes.common.ui.RobotoTextView
-                            android:textColor="@color/nav_bar_subtitle_text"
+                            android:textColor="?attr/channelsColorSecondary"
                             android:ellipsize="end"
                             android:id="@+id/left_subtitle"
                             android:visibility="gone"
@@ -100,7 +99,8 @@
                 android:layout_marginLeft="16dp"
                 android:layout_marginRight="16dp"
                 android:scaleType="centerInside"
-                android:contentDescription="@string/channels_open_chat_properties_screen_button"/>
+                android:contentDescription="@string/channels_open_chat_properties_screen_button"
+                android:layout_marginHorizontal="16dp"/>
             <LinearLayout
                 android:id="@+id/left_header"
                 android:layout_width="wrap_content"
@@ -120,12 +120,12 @@
         <LinearLayout
             android:orientation="horizontal"
             android:id="@+id/action_bar_hrz_container"
-            android:background="@color/background"
             android:paddingLeft="4dp"
             android:paddingRight="4dp"
             android:visibility="gone"
             android:clickable="true"
             android:layout_width="match_parent"
-            android:layout_height="match_parent"/>
+            android:layout_height="match_parent"
+            android:paddingHorizontal="4dp"/>
     </FrameLayout>
 </LinearLayout>

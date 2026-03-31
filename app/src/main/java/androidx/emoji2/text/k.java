@@ -1,15 +1,15 @@
 package androidx.emoji2.text;
 
-import defpackage.mf1;
+import defpackage.kl1;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class k {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a implements c {
         private final ByteBuffer a;
 
@@ -45,7 +45,7 @@ abstract class k {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         private final long a;
         private final long b;
@@ -60,7 +60,7 @@ abstract class k {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface c {
         int a();
 
@@ -112,10 +112,10 @@ abstract class k {
         throw new IOException("Cannot read metadata.");
     }
 
-    static mf1 b(ByteBuffer byteBuffer) {
+    static kl1 b(ByteBuffer byteBuffer) {
         ByteBuffer duplicate = byteBuffer.duplicate();
         duplicate.position((int) a(new a(duplicate)).a());
-        return mf1.h(duplicate);
+        return kl1.h(duplicate);
     }
 
     static long c(int i) {

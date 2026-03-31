@@ -1,15 +1,16 @@
 package defpackage;
 
-import java.io.Serializable;
+import android.util.Base64;
+import java.security.SecureRandom;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class fp3 {
-    public static zo3 a(zo3 zo3Var) {
-        return !(zo3Var instanceof cp3) ? zo3Var instanceof ap3 ? zo3Var : zo3Var instanceof Serializable ? new ap3(zo3Var) : new cp3(zo3Var) : zo3Var;
-    }
+    private static final SecureRandom a = new SecureRandom();
 
-    public static zo3 b(Object obj) {
-        return new dp3(obj);
+    public static String a() {
+        byte[] bArr = new byte[16];
+        a.nextBytes(bArr);
+        return Base64.encodeToString(bArr, 11);
     }
 }

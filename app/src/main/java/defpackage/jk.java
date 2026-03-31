@@ -1,16 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class jk extends fk {
-    private long c;
+public final class jk implements or0 {
+    private final jm2 m;
 
-    public jk(String str, long j) {
-        super(str);
-        this.c = j;
+    public jk(jm2 jm2Var) {
+        k61.e(jm2Var, "channel");
+        this.m = jm2Var;
     }
 
-    public long a() {
-        return this.c;
+    @Override // defpackage.or0
+    public Object a(Object obj, s80 s80Var) {
+        Object g = this.m.g(obj, s80Var);
+        return g == l61.e() ? g : b83.a;
     }
 }

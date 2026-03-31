@@ -10,12 +10,12 @@ import android.view.View;
 import android.view.inputmethod.InputMethodManager;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import defpackage.l22;
+import defpackage.vb2;
 import java.lang.ref.WeakReference;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.ui.trade.widgets.AmountEdit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFocusChangeListener, View.OnTouchListener, Runnable {
     private final Handler m;
@@ -32,7 +32,7 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
     private int x;
     private int y;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         final /* synthetic */ Context m;
 
@@ -50,7 +50,7 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnClickListener {
         final /* synthetic */ Context m;
 
@@ -68,7 +68,7 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         double o(View view);
     }
@@ -92,7 +92,7 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
     }
 
     private void c(Context context, AttributeSet attributeSet) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, l22.u1, 0, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, vb2.E1, 0, 0);
         try {
             if (obtainStyledAttributes.getBoolean(1, false)) {
                 this.y = R.layout.control_deviation;
@@ -104,7 +104,7 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
 
     private void e(Context context, AttributeSet attributeSet) {
         TextView textView;
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, l22.u1, 0, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, vb2.E1, 0, 0);
         try {
             String string = obtainStyledAttributes.getString(0);
             boolean z = obtainStyledAttributes.getBoolean(1, false);
@@ -252,12 +252,12 @@ public class PriceSpinner extends FrameLayout implements AmountEdit.d, View.OnFo
             return r1
         L70:
             int r10 = r9.getId()
-            r0 = 2131361975(0x7f0a00b7, float:1.8343718E38)
+            r0 = 2131361985(0x7f0a00c1, float:1.8343738E38)
             if (r10 != r0) goto L7b
             r10 = -1
             goto L7c
         L7b:
-            r10 = 1
+            r10 = r1
         L7c:
             r8.n = r10
             r8.o = r2

@@ -71,6 +71,7 @@
     <string name="auth_ban">La autorización ha fallado: acceso bloqueado</string>
     <string name="auth_failed">Autorización fallida</string>
     <string name="auth_invalid_password">La autorización ha fallado: contraseña no válida</string>
+    <string name="authorized_in">Authorized broker: %1$s</string>
     <string name="auto_demo_account_desc">Se creará para usted de forma automática una cuenta</string>
     <string name="auto_demo_account_title">Empezar a trabajar sin registro</string>
     <string name="auto_demo_wait_desc">Los servidores no se han cargado, la cuenta se creará al finalizar la carga</string>
@@ -78,7 +79,6 @@
     <string name="bottomsheet_action_collapse">Ocultar la hoja inferior</string>
     <string name="bottomsheet_action_expand">Mostrar la hoja inferior</string>
     <string name="bottomsheet_action_expand_halfway">Desplegar hasta la mitad</string>
-    <string name="bottomsheet_drag_handle_clicked">Controlador de arrastre tocado dos veces</string>
     <string name="bottomsheet_drag_handle_content_description">Controlador de arrastre</string>
     <string name="broker_info">Información sobre el bróker</string>
     <string name="broker_info_abuse_email">Email de denuncia de abusos</string>
@@ -486,6 +486,7 @@
     <string name="logout">Salir</string>
     <string name="low">Low</string>
     <string name="lower_band">Banda inferior</string>
+    <string name="m3_loading_indicator_content_description">Cargando</string>
     <string name="macd_sma">MACD SMA:</string>
     <string name="mail_create">Escribir correo</string>
     <string name="mail_delete">Eliminar correo</string>
@@ -514,6 +515,9 @@
     <string name="material_hour_suffix">%1$s en punto</string>
     <string name="material_minute_selection">Seleccionar minutos</string>
     <string name="material_minute_suffix">%1$s minutos</string>
+    <string name="material_slider_range_end">Fin del intervalo</string>
+    <string name="material_slider_range_start">Inicio del intervalo</string>
+    <string name="material_slider_value">Valor</string>
     <string name="material_timepicker_am">a. m.</string>
     <string name="material_timepicker_clock_mode_description">Cambia al modo de reloj para escribir la hora.</string>
     <string name="material_timepicker_hour">Hora</string>
@@ -612,9 +616,11 @@
     <string name="mtrl_picker_text_input_year_abbr">a</string>
     <string name="mtrl_picker_today_description">Hoy, %1$s</string>
     <string name="mtrl_picker_toggle_to_calendar_input_mode">Cambiar al modo de introducción Calendario</string>
-    <string name="mtrl_picker_toggle_to_day_selection">Toca para cambiar a la vista de calendario</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Cambiar a la vista de calendario</string>
     <string name="mtrl_picker_toggle_to_text_input_mode">Cambiar al modo de introducción Texto</string>
-    <string name="mtrl_picker_toggle_to_year_selection">Toca para cambiar a la vista de año</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Cambiar a la vista de año</string>
+    <string name="mtrl_picker_toggled_to_day_selection">Se ha cambiado a la vista de calendario</string>
+    <string name="mtrl_picker_toggled_to_year_selection">Se ha cambiado a la vista de año</string>
     <string name="mtrl_timepicker_cancel">Cancelar</string>
     <string name="mtrl_timepicker_confirm">Aceptar</string>
     <string name="my_id">Mi ID: %1$s</string>
@@ -648,6 +654,7 @@
     <string name="no_messages_title">MetaQuotes ID se utiliza para recibir notificaciones de los Servicios de MetaQuotes en su terminal móvil MetaTrader 5.\nSe envían momentáneamente, nunca se pierden por el camino y llegan directamente al terminal móvil instalado en su dispositivo.</string>
     <string name="no_positions">No hay posiciones y órdenes abiertas</string>
     <string name="no_tradable_symbols">En Market Watch no hay símbolos con los que se puede tradear.</string>
+    <string name="non_regulated">Non-regulated</string>
     <string name="not_registered">No registrado</string>
     <string name="object_add_limit">No es posible añadir más de %1$d objetos a la ventana del gráfico</string>
     <string name="object_add_title">Añadir objeto</string>
@@ -830,6 +837,8 @@
     <string name="register">Registrarse</string>
     <string name="register_failed">Registro sin exito</string>
     <string name="registration_button">Registrarse</string>
+    <string name="regulated_in">Regulation: %1$s</string>
+    <string name="regulation_status">Estatus</string>
     <string name="regulator_info">Regulación</string>
     <string name="reject">Rechazar</string>
     <string name="remove">Eliminar</string>

@@ -3,23 +3,23 @@ package com.google.firebase.messaging;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
-import defpackage.bn2;
-import defpackage.iq1;
-import defpackage.uz2;
+import defpackage.gz2;
+import defpackage.jy1;
+import defpackage.pd3;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class j0 {
     static final long a = TimeUnit.MINUTES.toMillis(1);
     private static final Object b = new Object();
-    private static uz2 c;
+    private static pd3 c;
 
     private static void b(Context context) {
         if (c == null) {
-            uz2 uz2Var = new uz2(context, 1, "wake:com.google.firebase.iid.WakeLockHolder");
-            c = uz2Var;
-            uz2Var.d(true);
+            pd3 pd3Var = new pd3(context, 1, "wake:com.google.firebase.iid.WakeLockHolder");
+            c = pd3Var;
+            pd3Var.d(true);
         }
     }
 
@@ -50,9 +50,9 @@ abstract class j0 {
                 if (!d) {
                     c.a(a);
                 }
-                o0Var.d(intent).b(new iq1() { // from class: com.google.firebase.messaging.i0
-                    @Override // defpackage.iq1
-                    public final void a(bn2 bn2Var) {
+                o0Var.d(intent).b(new jy1() { // from class: com.google.firebase.messaging.i0
+                    @Override // defpackage.jy1
+                    public final void a(gz2 gz2Var) {
                         j0.c(intent);
                     }
                 });

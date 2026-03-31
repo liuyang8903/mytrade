@@ -16,21 +16,21 @@ import androidx.fragment.app.Fragment;
 import androidx.lifecycle.i;
 import androidx.lifecycle.q;
 import androidx.lifecycle.s;
-import defpackage.g03;
-import defpackage.h12;
-import defpackage.o61;
-import defpackage.p61;
-import defpackage.tq1;
-import defpackage.yp1;
+import defpackage.he3;
+import defpackage.nb1;
+import defpackage.ob1;
+import defpackage.ra2;
+import defpackage.uy1;
+import defpackage.zx1;
 import java.lang.ref.Reference;
 import java.lang.ref.ReferenceQueue;
 import java.lang.ref.WeakReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class k extends androidx.databinding.a {
     private static final int E = 8;
-    private C0016k A;
+    private C0015k A;
     private boolean B;
     protected boolean C;
     private final Runnable n;
@@ -45,7 +45,7 @@ public abstract class k extends androidx.databinding.a {
     private Handler w;
     protected final DataBindingComponent x;
     private k y;
-    private p61 z;
+    private ob1 z;
     static int D = Build.VERSION.SDK_INT;
     private static final boolean F = true;
     private static final androidx.databinding.d G = new a();
@@ -56,7 +56,7 @@ public abstract class k extends androidx.databinding.a {
     private static final ReferenceQueue L = new ReferenceQueue();
     private static final View.OnAttachStateChangeListener M = new f();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements androidx.databinding.d {
         a() {
         }
@@ -67,7 +67,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements androidx.databinding.d {
         b() {
         }
@@ -78,7 +78,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements androidx.databinding.d {
         c() {
         }
@@ -89,7 +89,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements androidx.databinding.d {
         d() {
         }
@@ -100,18 +100,18 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends c.a {
         e() {
         }
 
         @Override // androidx.databinding.c.a
         public /* bridge */ /* synthetic */ void a(Object obj, Object obj2, int i, Object obj3) {
-            g03.a(obj);
+            he3.a(obj);
             b(null, (k) obj2, i, (Void) obj3);
         }
 
-        public void b(tq1 tq1Var, k kVar, int i, Void r4) {
+        public void b(uy1 uy1Var, k kVar, int i, Void r4) {
             if (i == 1) {
                 throw null;
             }
@@ -124,7 +124,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g implements Runnable {
         g() {
         }
@@ -136,7 +136,7 @@ public abstract class k extends androidx.databinding.a {
             }
             k.A();
             if (k.this.r.isAttachedToWindow()) {
-                k.this.o();
+                k.this.n();
             } else {
                 k.this.r.removeOnAttachStateChangeListener(k.M);
                 k.this.r.addOnAttachStateChangeListener(k.M);
@@ -144,7 +144,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class h implements Choreographer.FrameCallback {
         h() {
         }
@@ -155,12 +155,12 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class i {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class j implements yp1, androidx.databinding.i {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class j implements zx1, androidx.databinding.i {
         final androidx.databinding.l m;
         WeakReference n = null;
 
@@ -168,44 +168,44 @@ public abstract class k extends androidx.databinding.a {
             this.m = new androidx.databinding.l(kVar, i, this, referenceQueue);
         }
 
-        private p61 f() {
+        private ob1 f() {
             WeakReference weakReference = this.n;
             if (weakReference == null) {
                 return null;
             }
-            return (p61) weakReference.get();
+            return (ob1) weakReference.get();
         }
 
         @Override // androidx.databinding.i
-        public void a(p61 p61Var) {
-            p61 f = f();
+        public void a(ob1 ob1Var) {
+            ob1 f = f();
             q qVar = (q) this.m.b();
             if (qVar != null) {
                 if (f != null) {
                     qVar.o(this);
                 }
-                if (p61Var != null) {
-                    qVar.j(p61Var, this);
+                if (ob1Var != null) {
+                    qVar.j(ob1Var, this);
                 }
             }
-            if (p61Var != null) {
-                this.n = new WeakReference(p61Var);
+            if (ob1Var != null) {
+                this.n = new WeakReference(ob1Var);
             }
         }
 
-        @Override // defpackage.yp1
+        @Override // defpackage.zx1
         public void d(Object obj) {
             k a = this.m.a();
             if (a != null) {
                 androidx.databinding.l lVar = this.m;
-                a.t(lVar.b, lVar.b(), 0);
+                a.q(lVar.b, lVar.b(), 0);
             }
         }
 
         @Override // androidx.databinding.i
         /* renamed from: e, reason: merged with bridge method [inline-methods] */
         public void c(q qVar) {
-            p61 f = f();
+            ob1 f = f();
             if (f != null) {
                 qVar.j(f, this);
             }
@@ -222,12 +222,12 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.databinding.k$k, reason: collision with other inner class name */
-    static class C0016k implements o61 {
+    static class C0015k implements nb1 {
         final WeakReference m;
 
-        /* synthetic */ C0016k(k kVar, a aVar) {
+        /* synthetic */ C0015k(k kVar, a aVar) {
             this(kVar);
         }
 
@@ -235,11 +235,11 @@ public abstract class k extends androidx.databinding.a {
         public void onStart() {
             k kVar = (k) this.m.get();
             if (kVar != null) {
-                kVar.o();
+                kVar.n();
             }
         }
 
-        private C0016k(k kVar) {
+        private C0015k(k kVar) {
             this.m = new WeakReference(kVar);
         }
     }
@@ -283,7 +283,7 @@ public abstract class k extends androidx.databinding.a {
         return bool.booleanValue();
     }
 
-    private static DataBindingComponent l(Object obj) {
+    private static DataBindingComponent k(Object obj) {
         if (obj == null) {
             return null;
         }
@@ -293,12 +293,12 @@ public abstract class k extends androidx.databinding.a {
         throw new IllegalArgumentException("The provided bindingComponent parameter must be an instance of DataBindingComponent. See  https://issuetracker.google.com/issues/116541301 for details of why this parameter is not defined as DataBindingComponent");
     }
 
-    private void n() {
+    private void m() {
         if (this.t) {
             C();
             return;
         }
-        if (u()) {
+        if (r()) {
             this.t = true;
             this.p = false;
             androidx.databinding.c cVar = this.s;
@@ -309,7 +309,7 @@ public abstract class k extends androidx.databinding.a {
                 }
             }
             if (!this.p) {
-                m();
+                l();
                 androidx.databinding.c cVar2 = this.s;
                 if (cVar2 != null) {
                     cVar2.g(this, 3, null);
@@ -319,14 +319,14 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    static k p(View view) {
+    static k o(View view) {
         if (view != null) {
-            return (k) view.getTag(h12.a);
+            return (k) view.getTag(ra2.a);
         }
         return null;
     }
 
-    private static boolean v(String str, int i2) {
+    private static boolean s(String str, int i2) {
         int length = str.length();
         if (length == i2) {
             return false;
@@ -340,10 +340,10 @@ public abstract class k extends androidx.databinding.a {
         return true;
     }
 
-    private static void w(DataBindingComponent dataBindingComponent, View view, Object[] objArr, i iVar, SparseIntArray sparseIntArray, boolean z) {
+    private static void u(DataBindingComponent dataBindingComponent, View view, Object[] objArr, i iVar, SparseIntArray sparseIntArray, boolean z) {
         int id;
         int i2;
-        if (p(view) != null) {
+        if (o(view) != null) {
             return;
         }
         Object tag = view.getTag();
@@ -353,7 +353,7 @@ public abstract class k extends androidx.databinding.a {
             int lastIndexOf = str.lastIndexOf(95);
             if (lastIndexOf > 0) {
                 int i3 = lastIndexOf + 1;
-                if (v(str, i3)) {
+                if (s(str, i3)) {
                     int z3 = z(str, i3);
                     if (objArr[z3] == null) {
                         objArr[z3] = view;
@@ -377,14 +377,14 @@ public abstract class k extends androidx.databinding.a {
             ViewGroup viewGroup = (ViewGroup) view;
             int childCount = viewGroup.getChildCount();
             for (int i4 = 0; i4 < childCount; i4++) {
-                w(dataBindingComponent, viewGroup.getChildAt(i4), objArr, iVar, sparseIntArray, false);
+                u(dataBindingComponent, viewGroup.getChildAt(i4), objArr, iVar, sparseIntArray, false);
             }
         }
     }
 
-    protected static Object[] x(DataBindingComponent dataBindingComponent, View view, int i2, i iVar, SparseIntArray sparseIntArray) {
+    protected static Object[] v(DataBindingComponent dataBindingComponent, View view, int i2, i iVar, SparseIntArray sparseIntArray) {
         Object[] objArr = new Object[i2];
-        w(dataBindingComponent, view, objArr, iVar, sparseIntArray, true);
+        u(dataBindingComponent, view, objArr, iVar, sparseIntArray, true);
         return objArr;
     }
 
@@ -405,9 +405,9 @@ public abstract class k extends androidx.databinding.a {
         if (lVar == null) {
             lVar = dVar.a(this, i2, L);
             this.q[i2] = lVar;
-            p61 p61Var = this.z;
-            if (p61Var != null) {
-                lVar.c(p61Var);
+            ob1 ob1Var = this.z;
+            if (ob1Var != null) {
+                lVar.c(ob1Var);
             }
         }
         lVar.d(obj);
@@ -419,8 +419,8 @@ public abstract class k extends androidx.databinding.a {
             kVar.C();
             return;
         }
-        p61 p61Var = this.z;
-        if (p61Var == null || p61Var.E().b().b(i.b.p)) {
+        ob1 ob1Var = this.z;
+        if (ob1Var == null || ob1Var.G().b().e(i.b.p)) {
             synchronized (this) {
                 try {
                     if (this.o) {
@@ -439,33 +439,33 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    public void E(p61 p61Var) {
-        if (p61Var instanceof Fragment) {
+    public void E(ob1 ob1Var) {
+        if (ob1Var instanceof Fragment) {
             Log.w("DataBinding", "Setting the fragment as the LifecycleOwner might cause memory leaks because views lives shorter than the Fragment. Consider using Fragment's view lifecycle");
         }
-        p61 p61Var2 = this.z;
-        if (p61Var2 == p61Var) {
+        ob1 ob1Var2 = this.z;
+        if (ob1Var2 == ob1Var) {
             return;
         }
-        if (p61Var2 != null) {
-            p61Var2.E().d(this.A);
+        if (ob1Var2 != null) {
+            ob1Var2.G().d(this.A);
         }
-        this.z = p61Var;
-        if (p61Var != null) {
+        this.z = ob1Var;
+        if (ob1Var != null) {
             if (this.A == null) {
-                this.A = new C0016k(this, null);
+                this.A = new C0015k(this, null);
             }
-            p61Var.E().a(this.A);
+            ob1Var.G().a(this.A);
         }
         for (androidx.databinding.l lVar : this.q) {
             if (lVar != null) {
-                lVar.c(p61Var);
+                lVar.c(ob1Var);
             }
         }
     }
 
     protected void F(View view) {
-        view.setTag(h12.a, this);
+        view.setTag(ra2.a, this);
     }
 
     public abstract boolean G(int i2, Object obj);
@@ -478,16 +478,16 @@ public abstract class k extends androidx.databinding.a {
         return false;
     }
 
-    protected boolean J(int i2, q qVar) {
+    protected boolean I(int i2, q qVar) {
         this.B = true;
         try {
-            return K(i2, qVar, J);
+            return J(i2, qVar, J);
         } finally {
             this.B = false;
         }
     }
 
-    protected boolean K(int i2, Object obj, androidx.databinding.d dVar) {
+    protected boolean J(int i2, Object obj, androidx.databinding.d dVar) {
         if (obj == null) {
             return H(i2);
         }
@@ -504,44 +504,44 @@ public abstract class k extends androidx.databinding.a {
         return true;
     }
 
-    protected abstract void m();
+    protected abstract void l();
 
-    public void o() {
+    public void n() {
         k kVar = this.y;
         if (kVar == null) {
-            n();
+            m();
         } else {
-            kVar.o();
+            kVar.n();
         }
     }
 
-    public View q() {
+    public View p() {
         return this.r;
     }
 
-    protected void t(int i2, Object obj, int i3) {
+    protected void q(int i2, Object obj, int i3) {
         if (this.B || this.C || !y(i2, obj, i3)) {
             return;
         }
         C();
     }
 
-    public abstract boolean u();
+    public abstract boolean r();
 
     protected abstract boolean y(int i2, Object obj, int i3);
 
     protected k(Object obj, View view, int i2) {
-        this(l(obj), view, i2);
+        this(k(obj), view, i2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f implements View.OnAttachStateChangeListener {
         f() {
         }
 
         @Override // android.view.View.OnAttachStateChangeListener
         public void onViewAttachedToWindow(View view) {
-            k.p(view).n.run();
+            k.o(view).n.run();
             view.removeOnAttachStateChangeListener(this);
         }
 
@@ -550,7 +550,7 @@ public abstract class k extends androidx.databinding.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class l extends g.a implements androidx.databinding.i {
         final androidx.databinding.l m;
 
@@ -560,18 +560,18 @@ public abstract class k extends androidx.databinding.a {
 
         @Override // androidx.databinding.i
         public /* bridge */ /* synthetic */ void b(Object obj) {
-            g03.a(obj);
+            he3.a(obj);
             f(null);
         }
 
         @Override // androidx.databinding.i
         public /* bridge */ /* synthetic */ void c(Object obj) {
-            g03.a(obj);
+            he3.a(obj);
             d(null);
         }
 
         public void d(androidx.databinding.g gVar) {
-            gVar.S(this);
+            gVar.Y(this);
         }
 
         public androidx.databinding.l e() {
@@ -579,15 +579,15 @@ public abstract class k extends androidx.databinding.a {
         }
 
         public void f(androidx.databinding.g gVar) {
-            gVar.n(this);
+            gVar.q(this);
         }
 
         @Override // androidx.databinding.i
-        public void a(p61 p61Var) {
+        public void a(ob1 ob1Var) {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class m extends h.a implements androidx.databinding.i {
         final androidx.databinding.l m;
 
@@ -597,18 +597,18 @@ public abstract class k extends androidx.databinding.a {
 
         @Override // androidx.databinding.i
         public /* bridge */ /* synthetic */ void b(Object obj) {
-            g03.a(obj);
+            he3.a(obj);
             f(null);
         }
 
         @Override // androidx.databinding.i
         public /* bridge */ /* synthetic */ void c(Object obj) {
-            g03.a(obj);
+            he3.a(obj);
             d(null);
         }
 
         public void d(androidx.databinding.h hVar) {
-            hVar.b(this);
+            hVar.a(this);
         }
 
         public androidx.databinding.l e() {
@@ -620,11 +620,11 @@ public abstract class k extends androidx.databinding.a {
         }
 
         @Override // androidx.databinding.i
-        public void a(p61 p61Var) {
+        public void a(ob1 ob1Var) {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class n extends e.a implements androidx.databinding.i {
         final androidx.databinding.l m;
 
@@ -636,7 +636,7 @@ public abstract class k extends androidx.databinding.a {
         public void d(androidx.databinding.e eVar, int i) {
             k a = this.m.a();
             if (a != null && ((androidx.databinding.e) this.m.b()) == eVar) {
-                a.t(this.m.b, eVar, i);
+                a.q(this.m.b, eVar, i);
             }
         }
 
@@ -653,11 +653,11 @@ public abstract class k extends androidx.databinding.a {
         @Override // androidx.databinding.i
         /* renamed from: g, reason: merged with bridge method [inline-methods] */
         public void b(androidx.databinding.e eVar) {
-            eVar.e(this);
+            eVar.d(this);
         }
 
         @Override // androidx.databinding.i
-        public void a(p61 p61Var) {
+        public void a(ob1 ob1Var) {
         }
     }
 }

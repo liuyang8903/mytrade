@@ -4,7 +4,7 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialType;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public enum PublicKeyCredentialType implements Parcelable {
     PUBLIC_KEY("public-key");
@@ -13,7 +13,7 @@ public enum PublicKeyCredentialType implements Parcelable {
         @Override // android.os.Parcelable.Creator
         public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
             try {
-                return PublicKeyCredentialType.a(parcel.readString());
+                return PublicKeyCredentialType.d(parcel.readString());
             } catch (PublicKeyCredentialType.a e) {
                 throw new RuntimeException(e);
             }
@@ -26,7 +26,7 @@ public enum PublicKeyCredentialType implements Parcelable {
     };
     private final String m = "public-key";
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(String str) {
             super(str);
@@ -36,7 +36,7 @@ public enum PublicKeyCredentialType implements Parcelable {
     PublicKeyCredentialType(String str) {
     }
 
-    public static PublicKeyCredentialType a(String str) {
+    public static PublicKeyCredentialType d(String str) {
         for (PublicKeyCredentialType publicKeyCredentialType : values()) {
             if (str.equals(publicKeyCredentialType.m)) {
                 return publicKeyCredentialType;

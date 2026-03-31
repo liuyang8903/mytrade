@@ -1,16 +1,16 @@
 package com.google.android.gms.measurement.internal;
 
 import android.util.Pair;
-import defpackage.f4;
-import defpackage.pc3;
-import defpackage.tc3;
+import defpackage.ts3;
+import defpackage.xs3;
+import defpackage.z3;
 import java.math.BigInteger;
 import java.security.MessageDigest;
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class a8 extends t8 {
     private final Map d;
@@ -47,17 +47,17 @@ public final class a8 extends t8 {
 
     final Pair m(String str) {
         z7 z7Var;
-        f4.a a;
+        z3.a a;
         h();
         long b = this.a.c().b();
         z7 z7Var2 = (z7) this.d.get(str);
         if (z7Var2 != null && b < z7Var2.c) {
             return new Pair(z7Var2.a, Boolean.valueOf(z7Var2.b));
         }
-        defpackage.f4.b(true);
+        defpackage.z3.b(true);
         long r = b + this.a.z().r(str, z2.c);
         try {
-            a = defpackage.f4.a(this.a.f());
+            a = defpackage.z3.a(this.a.f());
         } catch (Exception e) {
             this.a.b().q().b("Unable to get advertising id", e);
             z7Var = new z7("", false, r);
@@ -68,12 +68,12 @@ public final class a8 extends t8 {
         String a2 = a.a();
         z7Var = a2 != null ? new z7(a2, a.b(), r) : new z7("", a.b(), r);
         this.d.put(str, z7Var);
-        defpackage.f4.b(false);
+        defpackage.z3.b(false);
         return new Pair(z7Var.a, Boolean.valueOf(z7Var.b));
     }
 
-    final Pair n(String str, tc3 tc3Var) {
-        return tc3Var.i(pc3.AD_STORAGE) ? m(str) : new Pair("", Boolean.FALSE);
+    final Pair n(String str, xs3 xs3Var) {
+        return xs3Var.i(ts3.AD_STORAGE) ? m(str) : new Pair("", Boolean.FALSE);
     }
 
     final String o(String str, boolean z) {

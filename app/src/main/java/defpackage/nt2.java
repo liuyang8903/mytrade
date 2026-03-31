@@ -1,23 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class nt2 extends ww1 implements m41 {
-    public static final nt2 c = new nt2();
+public abstract class nt2 {
+    private static final sw2 a = new sw2("NONE");
+    private static final sw2 b = new sw2("PENDING");
 
-    private nt2() {
-        super(ph.y(lt2.m));
+    public static final mo1 a(Object obj) {
+        if (obj == null) {
+            obj = nw1.a;
+        }
+        return new mt2(obj);
     }
 
-    @Override // defpackage.f
-    public /* bridge */ /* synthetic */ int e(Object obj) {
-        g03.a(obj);
-        throw null;
-    }
-
-    @Override // defpackage.ww1
-    public /* bridge */ /* synthetic */ void f(m40 m40Var, Object obj, int i) {
-        g03.a(obj);
-        throw null;
+    public static final nr0 d(lt2 lt2Var, f90 f90Var, int i, th thVar) {
+        return (((i < 0 || i >= 2) && i != -2) || thVar != th.n) ? wp2.e(lt2Var, f90Var, i, thVar) : lt2Var;
     }
 }

@@ -19,6 +19,7 @@ import android.view.Window;
 import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageButton;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.appcompat.widget.Toolbar;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
@@ -28,53 +29,56 @@ import com.google.android.material.internal.ClippableRoundedCornerLayout;
 import com.google.android.material.internal.TouchObserverFrameLayout;
 import com.google.android.material.search.SearchView;
 import defpackage.a7;
-import defpackage.aq1;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.bg0;
-import defpackage.c02;
-import defpackage.ch0;
-import defpackage.g03;
-import defpackage.gb;
-import defpackage.gd1;
-import defpackage.ix2;
-import defpackage.kd1;
-import defpackage.kl0;
-import defpackage.l70;
-import defpackage.lf0;
-import defpackage.mq2;
-import defpackage.o02;
-import defpackage.od1;
-import defpackage.so2;
-import defpackage.t02;
-import defpackage.vc1;
-import defpackage.wc1;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.ci1;
+import defpackage.da2;
+import defpackage.di1;
+import defpackage.eo0;
+import defpackage.fi0;
+import defpackage.he3;
+import defpackage.kb;
+import defpackage.lb2;
+import defpackage.m92;
+import defpackage.n51;
+import defpackage.pi1;
+import defpackage.pj0;
+import defpackage.q80;
+import defpackage.rh0;
+import defpackage.v03;
+import defpackage.vc3;
+import defpackage.wi1;
+import defpackage.y23;
+import defpackage.y92;
+import defpackage.zi1;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 {
-    private static final int P = b22.w;
-    private final i A;
-    private final wc1 B;
-    private final boolean C;
-    private final ch0 D;
-    private final Set E;
-    private SearchBar F;
-    private int G;
-    private boolean H;
+public class SearchView extends FrameLayout implements CoordinatorLayout.b, ci1 {
+    private static final int Q = lb2.z;
+    private final boolean A;
+    private final l B;
+    private final di1 C;
+    private final boolean D;
+    private final pj0 E;
+    private final Set F;
+    private SearchBar G;
+    private int H;
     private boolean I;
     private boolean J;
-    private final int K;
-    private boolean L;
+    private boolean K;
+    private final int L;
     private boolean M;
-    private b N;
-    private Map O;
+    private boolean N;
+    private b O;
+    private Map P;
     final View m;
     final ClippableRoundedCornerLayout n;
     final View o;
@@ -84,13 +88,13 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     final MaterialToolbar s;
     final Toolbar t;
     final TextView u;
-    final EditText v;
-    final ImageButton w;
-    final View x;
-    final TouchObserverFrameLayout y;
-    private final boolean z;
+    final LinearLayout v;
+    final EditText w;
+    final ImageButton x;
+    final View y;
+    final TouchObserverFrameLayout z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class Behavior extends CoordinatorLayout.Behavior<SearchView> {
         public Behavior() {
         }
@@ -110,13 +114,13 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         String o;
         int p;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -162,7 +166,7 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public enum b {
         HIDING,
         HIDDEN,
@@ -171,27 +175,28 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public SearchView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.S);
+        this(context, attributeSet, m92.P);
     }
 
     private void A(b bVar, boolean z) {
-        if (this.N.equals(bVar)) {
+        if (this.O.equals(bVar)) {
             return;
         }
         if (z) {
-            if (bVar == b.SHOWN) {
-                setModalForAccessibility(true);
-            } else if (bVar == b.HIDDEN) {
-                setModalForAccessibility(false);
-            }
+            O(bVar);
         }
-        this.N = bVar;
-        Iterator it = new LinkedHashSet(this.E).iterator();
+        this.O = bVar;
+        Iterator it = new LinkedHashSet(this.F).iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
         N(bVar);
+        SearchBar searchBar = this.G;
+        if (searchBar == null || bVar != b.HIDDEN) {
+            return;
+        }
+        searchBar.sendAccessibilityEvent(8);
     }
 
     private void B(boolean z, boolean z2) {
@@ -199,16 +204,16 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
             this.s.setNavigationIcon((Drawable) null);
             return;
         }
-        this.s.setNavigationOnClickListener(new View.OnClickListener() { // from class: qa2
+        this.s.setNavigationOnClickListener(new View.OnClickListener() { // from class: ml2
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
                 SearchView.this.r();
             }
         });
         if (z) {
-            bg0 bg0Var = new bg0(getContext());
-            bg0Var.c(gd1.d(this, c02.s));
-            this.s.setNavigationIcon(bg0Var);
+            fi0 fi0Var = new fi0(getContext());
+            fi0Var.c(pi1.d(this, m92.m));
+            this.s.setNavigationIcon(fi0Var);
         }
     }
 
@@ -217,17 +222,17 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private void D() {
-        this.w.setOnClickListener(new View.OnClickListener() { // from class: ga2
+        this.x.setOnClickListener(new View.OnClickListener() { // from class: cl2
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
                 SearchView.j(SearchView.this, view);
             }
         });
-        this.v.addTextChangedListener(new a());
+        this.w.addTextChangedListener(new a());
     }
 
     private void E() {
-        this.y.setOnTouchListener(new View.OnTouchListener() { // from class: pa2
+        this.z.setOnTouchListener(new View.OnTouchListener() { // from class: ll2
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view, MotionEvent motionEvent) {
                 return SearchView.g(SearchView.this, view, motionEvent);
@@ -236,23 +241,23 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private void F() {
-        final ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.x.getLayoutParams();
+        final ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) this.y.getLayoutParams();
         final int i = marginLayoutParams.leftMargin;
         final int i2 = marginLayoutParams.rightMargin;
-        ix2.E0(this.x, new aq1() { // from class: ja2
-            @Override // defpackage.aq1
-            public final z03 a(View view, z03 z03Var) {
-                return SearchView.f(marginLayoutParams, i, i2, view, z03Var);
+        ab3.t0(this.y, new by1() { // from class: fl2
+            @Override // defpackage.by1
+            public final bf3 a(View view, bf3 bf3Var) {
+                return SearchView.f(marginLayoutParams, i, i2, view, bf3Var);
             }
         });
     }
 
     private void G(int i, String str, String str2) {
         if (i != -1) {
-            so2.r(this.v, i);
+            v03.o(this.w, i);
         }
-        this.v.setText(str);
-        this.v.setHint(str2);
+        this.w.setText(str);
+        this.w.setHint(str2);
     }
 
     private void H() {
@@ -262,7 +267,7 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private void I() {
-        this.n.setOnTouchListener(new View.OnTouchListener() { // from class: oa2
+        this.n.setOnTouchListener(new View.OnTouchListener() { // from class: kl2
             @Override // android.view.View.OnTouchListener
             public final boolean onTouch(View view, MotionEvent motionEvent) {
                 return SearchView.m(view, motionEvent);
@@ -272,19 +277,19 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
 
     private void J() {
         setUpStatusBarSpacer(getStatusBarHeight());
-        ix2.E0(this.p, new aq1() { // from class: la2
-            @Override // defpackage.aq1
-            public final z03 a(View view, z03 z03Var) {
-                return SearchView.l(SearchView.this, view, z03Var);
+        ab3.t0(this.p, new by1() { // from class: hl2
+            @Override // defpackage.by1
+            public final bf3 a(View view, bf3 bf3Var) {
+                return SearchView.l(SearchView.this, view, bf3Var);
             }
         });
     }
 
     private void K() {
-        az2.e(this.s, new az2.d() { // from class: ka2
-            @Override // az2.d
-            public final z03 a(View view, z03 z03Var, az2.e eVar) {
-                return SearchView.k(SearchView.this, view, z03Var, eVar);
+        vc3.e(this.s, new vc3.d() { // from class: gl2
+            @Override // vc3.d
+            public final bf3 a(View view, bf3 bf3Var, vc3.e eVar) {
+                return SearchView.k(SearchView.this, view, bf3Var, eVar);
             }
         });
     }
@@ -296,12 +301,12 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
                 if (childAt.findViewById(this.n.getId()) != null) {
                     M((ViewGroup) childAt, z);
                 } else if (z) {
-                    this.O.put(childAt, Integer.valueOf(childAt.getImportantForAccessibility()));
-                    ix2.A0(childAt, 4);
+                    this.P.put(childAt, Integer.valueOf(childAt.getImportantForAccessibility()));
+                    childAt.setImportantForAccessibility(4);
                 } else {
-                    Map map = this.O;
+                    Map map = this.P;
                     if (map != null && map.containsKey(childAt)) {
-                        ix2.A0(childAt, ((Integer) this.O.get(childAt)).intValue());
+                        childAt.setImportantForAccessibility(((Integer) this.P.get(childAt)).intValue());
                     }
                 }
             }
@@ -309,53 +314,63 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private void N(b bVar) {
-        if (this.F == null || !this.C) {
+        if (this.G == null || !this.D) {
             return;
         }
         if (bVar.equals(b.SHOWN)) {
-            this.B.c();
+            this.C.c();
         } else if (bVar.equals(b.HIDDEN)) {
-            this.B.f();
+            this.C.f();
         }
     }
 
-    private void O() {
+    private void O(b bVar) {
+        if (bVar == b.SHOWN) {
+            setModalForAccessibility(true);
+        } else if (bVar == b.HIDDEN) {
+            setModalForAccessibility(false);
+        }
+    }
+
+    private void P() {
         MaterialToolbar materialToolbar = this.s;
         if (materialToolbar == null || w(materialToolbar)) {
             return;
         }
         int defaultNavigationIconResource = getDefaultNavigationIconResource();
-        if (this.F == null) {
+        if (this.G == null) {
             this.s.setNavigationIcon(defaultNavigationIconResource);
             return;
         }
-        Drawable r = lf0.r(a7.b(getContext(), defaultNavigationIconResource).mutate());
+        Drawable r = rh0.r(a7.b(getContext(), defaultNavigationIconResource).mutate());
         if (this.s.getNavigationIconTint() != null) {
-            lf0.n(r, this.s.getNavigationIconTint().intValue());
+            r.setTint(this.s.getNavigationIconTint().intValue());
         }
-        this.s.setNavigationIcon(new kl0(this.F.getNavigationIcon(), r));
-        P();
+        rh0.m(r, getLayoutDirection());
+        this.s.setNavigationIcon(new eo0(this.G.getNavigationIcon(), r));
+        Q();
     }
 
-    private void P() {
-        ImageButton d = mq2.d(this.s);
+    private void Q() {
+        ImageButton d = y23.d(this.s);
         if (d == null) {
             return;
         }
         int i = this.n.getVisibility() == 0 ? 1 : 0;
-        Drawable q = lf0.q(d.getDrawable());
-        if (q instanceof bg0) {
-            ((bg0) q).setProgress(i);
+        Drawable q = rh0.q(d.getDrawable());
+        if (q instanceof fi0) {
+            ((fi0) q).setProgress(i);
         }
-        if (q instanceof kl0) {
-            ((kl0) q).a(i);
+        if (q instanceof eo0) {
+            ((eo0) q).a(i);
         }
     }
 
-    public static /* synthetic */ z03 f(ViewGroup.MarginLayoutParams marginLayoutParams, int i, int i2, View view, z03 z03Var) {
-        marginLayoutParams.leftMargin = i + z03Var.j();
-        marginLayoutParams.rightMargin = i2 + z03Var.k();
-        return z03Var;
+    public static /* synthetic */ bf3 f(ViewGroup.MarginLayoutParams marginLayoutParams, int i, int i2, View view, bf3 bf3Var) {
+        n51 f = bf3Var.f(bf3.p.e() | bf3.p.a());
+        marginLayoutParams.leftMargin = i + f.a;
+        marginLayoutParams.rightMargin = i2 + f.c;
+        return bf3Var;
     }
 
     public static /* synthetic */ boolean g(SearchView searchView, View view, MotionEvent motionEvent) {
@@ -367,7 +382,7 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private Window getActivityWindow() {
-        Activity a2 = l70.a(getContext());
+        Activity a2 = q80.a(getContext());
         if (a2 == null) {
             return null;
         }
@@ -375,8 +390,8 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private float getOverlayElevation() {
-        SearchBar searchBar = this.F;
-        return searchBar != null ? searchBar.getCompatElevation() : getResources().getDimension(o02.O);
+        SearchBar searchBar = this.G;
+        return searchBar != null ? searchBar.getCompatElevation() : getResources().getDimension(y92.V);
     }
 
     private int getStatusBarHeight() {
@@ -388,19 +403,15 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public static /* synthetic */ void h(SearchView searchView) {
-        searchView.v.clearFocus();
-        SearchBar searchBar = searchView.F;
-        if (searchBar != null) {
-            searchBar.requestFocus();
-        }
-        az2.n(searchView.v, searchView.L);
+        searchView.w.clearFocus();
+        vc3.l(searchView.w, searchView.M);
     }
 
     public static /* synthetic */ void i(SearchView searchView) {
-        if (searchView.v.requestFocus()) {
-            searchView.v.sendAccessibilityEvent(8);
+        if (searchView.w.requestFocus()) {
+            searchView.w.sendAccessibilityEvent(8);
         }
-        az2.s(searchView.v, searchView.L);
+        vc3.q(searchView.w, searchView.M);
     }
 
     public static /* synthetic */ void j(SearchView searchView, View view) {
@@ -408,20 +419,23 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
         searchView.z();
     }
 
-    public static /* synthetic */ z03 k(SearchView searchView, View view, z03 z03Var, az2.e eVar) {
-        boolean o = az2.o(searchView.s);
-        searchView.s.setPadding((o ? eVar.c : eVar.a) + z03Var.j(), eVar.b, (o ? eVar.a : eVar.c) + z03Var.k(), eVar.d);
-        return z03Var;
+    public static /* synthetic */ bf3 k(SearchView searchView, View view, bf3 bf3Var, vc3.e eVar) {
+        boolean m = vc3.m(searchView.s);
+        int i = m ? eVar.c : eVar.a;
+        int i2 = m ? eVar.a : eVar.c;
+        n51 f = bf3Var.f(bf3.p.e() | bf3.p.a());
+        searchView.s.setPadding(i + f.a, eVar.b, i2 + f.c, eVar.d);
+        return bf3Var;
     }
 
-    public static /* synthetic */ z03 l(SearchView searchView, View view, z03 z03Var) {
+    public static /* synthetic */ bf3 l(SearchView searchView, View view, bf3 bf3Var) {
         searchView.getClass();
-        int l = z03Var.l();
-        searchView.setUpStatusBarSpacer(l);
-        if (!searchView.M) {
-            searchView.setStatusBarSpacerEnabledInternal(l > 0);
+        int i = bf3Var.f(bf3.p.e() | bf3.p.a()).b;
+        searchView.setUpStatusBarSpacer(i);
+        if (!searchView.N) {
+            searchView.setStatusBarSpacerEnabledInternal(i > 0);
         }
-        return z03Var;
+        return bf3Var;
     }
 
     public static /* synthetic */ boolean m(View view, MotionEvent motionEvent) {
@@ -433,11 +447,11 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private void setUpBackgroundViewElevationOverlay(float f) {
-        ch0 ch0Var = this.D;
-        if (ch0Var == null || this.o == null) {
+        pj0 pj0Var = this.E;
+        if (pj0Var == null || this.o == null) {
             return;
         }
-        this.o.setBackgroundColor(ch0Var.c(this.K, f));
+        this.o.setBackgroundColor(pj0Var.c(this.L, f));
     }
 
     private void setUpHeaderLayout(int i) {
@@ -454,75 +468,79 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     private boolean u() {
-        return this.N.equals(b.HIDDEN) || this.N.equals(b.HIDING);
+        return this.O.equals(b.HIDDEN) || this.O.equals(b.HIDING);
     }
 
     private boolean w(Toolbar toolbar) {
-        return lf0.q(toolbar.getNavigationIcon()) instanceof bg0;
+        return rh0.q(toolbar.getNavigationIcon()) instanceof fi0;
     }
 
     public void L() {
-        if (this.N.equals(b.SHOWN) || this.N.equals(b.SHOWING)) {
+        if (this.O.equals(b.SHOWN) || this.O.equals(b.SHOWING)) {
             return;
         }
-        this.A.U();
+        this.B.i0();
     }
 
-    public void Q() {
+    public void R() {
         Window activityWindow = getActivityWindow();
         if (activityWindow != null) {
-            this.G = activityWindow.getAttributes().softInputMode;
+            this.H = activityWindow.getAttributes().softInputMode;
         }
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void a() {
         if (u()) {
             return;
         }
-        gb N = this.A.N();
-        if (Build.VERSION.SDK_INT < 34 || this.F == null || N == null) {
+        kb b0 = this.B.b0();
+        if (Build.VERSION.SDK_INT < 34 || this.G == null || b0 == null) {
             r();
         } else {
-            this.A.p();
+            this.B.x();
         }
     }
 
     @Override // android.view.ViewGroup
     public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
-        if (this.z) {
-            this.y.addView(view, i, layoutParams);
+        if (this.A) {
+            this.z.addView(view, i, layoutParams);
         } else {
             super.addView(view, i, layoutParams);
         }
     }
 
-    @Override // defpackage.vc1
-    public void b(gb gbVar) {
-        if (u() || this.F == null || Build.VERSION.SDK_INT < 34) {
+    @Override // defpackage.ci1
+    public void b(kb kbVar) {
+        if (u() || this.G == null || Build.VERSION.SDK_INT < 34) {
             return;
         }
-        this.A.a0(gbVar);
+        this.B.o0(kbVar);
     }
 
-    @Override // defpackage.vc1
-    public void c(gb gbVar) {
-        if (u() || this.F == null) {
+    @Override // defpackage.ci1
+    public void c(kb kbVar) {
+        SearchBar searchBar;
+        if (u() || (searchBar = this.G) == null) {
             return;
         }
-        this.A.V(gbVar);
+        if (searchBar != null) {
+            searchBar.setPlaceholderText(this.w.getText().toString());
+        }
+        this.B.j0(kbVar);
     }
 
-    @Override // defpackage.vc1
+    @Override // defpackage.ci1
     public void d() {
-        if (u() || this.F == null || Build.VERSION.SDK_INT < 34) {
+        if (u() || this.G == null || Build.VERSION.SDK_INT < 34) {
             return;
         }
-        this.A.o();
+        this.B.w();
     }
 
-    kd1 getBackHelper() {
-        return this.A.r();
+    wi1 getBackHelper() {
+        return this.B.z();
     }
 
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.b
@@ -531,19 +549,19 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public b getCurrentTransitionState() {
-        return this.N;
+        return this.O;
     }
 
     protected int getDefaultNavigationIconResource() {
-        return t02.b;
+        return da2.b;
     }
 
     public EditText getEditText() {
-        return this.v;
+        return this.w;
     }
 
     public CharSequence getHint() {
-        return this.v.getHint();
+        return this.w.getHint();
     }
 
     public TextView getSearchPrefix() {
@@ -556,12 +574,12 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
 
     @SuppressLint({"KotlinPropertyAccess"})
     public int getSoftInputMode() {
-        return this.G;
+        return this.H;
     }
 
     @SuppressLint({"KotlinPropertyAccess"})
     public Editable getText() {
-        return this.v.getText();
+        return this.w.getText();
     }
 
     public Toolbar getToolbar() {
@@ -576,13 +594,23 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     @Override // android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
+        b currentTransitionState = getCurrentTransitionState();
+        O(currentTransitionState);
+        N(currentTransitionState);
+    }
+
+    @Override // android.view.ViewGroup, android.view.View
+    protected void onDetachedFromWindow() {
+        super.onDetachedFromWindow();
+        setModalForAccessibility(false);
+        this.C.f();
     }
 
     @Override // android.view.View
     protected void onFinishInflate() {
         super.onFinishInflate();
-        Q();
+        R();
     }
 
     @Override // android.view.View
@@ -607,7 +635,7 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public void p() {
-        this.v.post(new Runnable() { // from class: ia2
+        this.w.post(new Runnable() { // from class: el2
             @Override // java.lang.Runnable
             public final void run() {
                 SearchView.h(SearchView.this);
@@ -616,26 +644,40 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public void q() {
-        this.v.setText("");
+        this.w.setText("");
     }
 
     public void r() {
-        if (this.N.equals(b.HIDDEN) || this.N.equals(b.HIDING)) {
+        if (this.O.equals(b.HIDDEN) || this.O.equals(b.HIDING)) {
             return;
         }
-        this.A.M();
+        SearchBar searchBar = this.G;
+        if (searchBar == null || !searchBar.isAttachedToWindow()) {
+            this.B.Y();
+            return;
+        }
+        this.G.setPlaceholderText(this.w.getText().toString());
+        SearchBar searchBar2 = this.G;
+        final l lVar = this.B;
+        Objects.requireNonNull(lVar);
+        searchBar2.post(new Runnable() { // from class: com.google.android.material.search.b
+            @Override // java.lang.Runnable
+            public final void run() {
+                l.this.Y();
+            }
+        });
     }
 
     boolean s() {
-        return this.G == 48;
+        return this.H == 48;
     }
 
     public void setAnimatedNavigationIcon(boolean z) {
-        this.H = z;
+        this.I = z;
     }
 
     public void setAutoShowKeyboard(boolean z) {
-        this.J = z;
+        this.K = z;
     }
 
     @Override // android.view.View
@@ -645,23 +687,23 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public void setHint(CharSequence charSequence) {
-        this.v.setHint(charSequence);
+        this.w.setHint(charSequence);
     }
 
     public void setMenuItemsAnimated(boolean z) {
-        this.I = z;
+        this.J = z;
     }
 
     public void setModalForAccessibility(boolean z) {
         ViewGroup viewGroup = (ViewGroup) getRootView();
         if (z) {
-            this.O = new HashMap(viewGroup.getChildCount());
+            this.P = new HashMap(viewGroup.getChildCount());
         }
         M(viewGroup, z);
         if (z) {
             return;
         }
-        this.O = null;
+        this.P = null;
     }
 
     public void setOnMenuItemClickListener(Toolbar.g gVar) {
@@ -674,13 +716,13 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public void setStatusBarSpacerEnabled(boolean z) {
-        this.M = true;
+        this.N = true;
         setStatusBarSpacerEnabledInternal(z);
     }
 
     @SuppressLint({"KotlinPropertyAccess"})
     public void setText(CharSequence charSequence) {
-        this.v.setText(charSequence);
+        this.w.setText(charSequence);
     }
 
     public void setToolbarTouchscreenBlocksFocus(boolean z) {
@@ -692,21 +734,21 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     public void setUseWindowInsetsController(boolean z) {
-        this.L = z;
+        this.M = z;
     }
 
     public void setVisible(boolean z) {
         boolean z2 = this.n.getVisibility() == 0;
         this.n.setVisibility(z ? 0 : 8);
-        P();
+        Q();
         A(z ? b.SHOWN : b.HIDDEN, z2 != z);
     }
 
     public void setupWithSearchBar(SearchBar searchBar) {
-        this.F = searchBar;
-        this.A.S(searchBar);
+        this.G = searchBar;
+        this.B.g0(searchBar);
         if (searchBar != null) {
-            searchBar.setOnClickListener(new View.OnClickListener() { // from class: ma2
+            searchBar.setOnClickListener(new View.OnClickListener() { // from class: il2
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     SearchView.this.L();
@@ -714,36 +756,36 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
             });
             if (Build.VERSION.SDK_INT >= 34) {
                 try {
-                    searchBar.setHandwritingDelegatorCallback(new Runnable() { // from class: na2
+                    searchBar.setHandwritingDelegatorCallback(new Runnable() { // from class: jl2
                         @Override // java.lang.Runnable
                         public final void run() {
                             SearchView.this.L();
                         }
                     });
-                    this.v.setIsHandwritingDelegate(true);
+                    this.w.setIsHandwritingDelegate(true);
                 } catch (LinkageError unused) {
                 }
             }
         }
-        O();
+        P();
         C();
         N(getCurrentTransitionState());
     }
 
     public boolean t() {
-        return this.H;
-    }
-
-    public boolean v() {
         return this.I;
     }
 
+    public boolean v() {
+        return this.J;
+    }
+
     public boolean x() {
-        return this.F != null;
+        return this.G != null;
     }
 
     public void y() {
-        this.v.postDelayed(new Runnable() { // from class: ha2
+        this.w.postDelayed(new Runnable() { // from class: dl2
             @Override // java.lang.Runnable
             public final void run() {
                 SearchView.i(SearchView.this);
@@ -752,7 +794,7 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     }
 
     void z() {
-        if (this.J) {
+        if (this.K) {
             y();
         }
     }
@@ -764,28 +806,28 @@ public class SearchView extends FrameLayout implements CoordinatorLayout.b, vc1 
     */
     public SearchView(android.content.Context r9, android.util.AttributeSet r10, int r11) {
         /*
-            Method dump skipped, instructions count: 308
+            Method dump skipped, instructions count: 318
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.search.SearchView.<init>(android.content.Context, android.util.AttributeSet, int):void");
     }
 
     public void setHint(int i) {
-        this.v.setHint(i);
+        this.w.setHint(i);
     }
 
     public void setText(int i) {
-        this.v.setText(i);
+        this.w.setText(i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements TextWatcher {
         a() {
         }
 
         @Override // android.text.TextWatcher
         public void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-            SearchView.this.w.setVisibility(charSequence.length() > 0 ? 0 : 8);
+            SearchView.this.x.setVisibility(charSequence.length() > 0 ? 0 : 8);
         }
 
         @Override // android.text.TextWatcher

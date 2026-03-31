@@ -1,15 +1,15 @@
 package com.google.android.material.bottomsheet;
 
 import android.view.View;
-import defpackage.m03;
-import defpackage.p5;
-import defpackage.z03;
+import defpackage.bf3;
+import defpackage.ne3;
+import defpackage.q5;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class c extends m03.b {
+class c extends ne3.b {
     private final View c;
     private int d;
     private int e;
@@ -21,34 +21,34 @@ class c extends m03.b {
         this.c = view;
     }
 
-    @Override // m03.b
-    public void b(m03 m03Var) {
+    @Override // ne3.b
+    public void b(ne3 ne3Var) {
         this.c.setTranslationY(0.0f);
     }
 
-    @Override // m03.b
-    public void c(m03 m03Var) {
+    @Override // ne3.b
+    public void c(ne3 ne3Var) {
         this.c.getLocationOnScreen(this.f);
         this.d = this.f[1];
     }
 
-    @Override // m03.b
-    public z03 d(z03 z03Var, List list) {
+    @Override // ne3.b
+    public bf3 d(bf3 bf3Var, List list) {
         Iterator it = list.iterator();
         while (true) {
             if (!it.hasNext()) {
                 break;
             }
-            if ((((m03) it.next()).c() & z03.m.a()) != 0) {
-                this.c.setTranslationY(p5.c(this.e, 0, r0.b()));
+            if ((((ne3) it.next()).d() & bf3.p.b()) != 0) {
+                this.c.setTranslationY(q5.c(this.e, 0, r0.c()));
                 break;
             }
         }
-        return z03Var;
+        return bf3Var;
     }
 
-    @Override // m03.b
-    public m03.a e(m03 m03Var, m03.a aVar) {
+    @Override // ne3.b
+    public ne3.a e(ne3 ne3Var, ne3.a aVar) {
         this.c.getLocationOnScreen(this.f);
         int i = this.d - this.f[1];
         this.e = i;

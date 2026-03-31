@@ -1,29 +1,8 @@
 package defpackage;
 
-import java.io.Serializable;
-import java.util.UUID;
+import defpackage.v5;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class k9 implements Serializable {
-    private final UUID m = UUID.randomUUID();
-    private final String n;
-    private final String o;
-
-    public k9(String str, String str2) {
-        this.n = str;
-        this.o = str2;
-    }
-
-    public String a() {
-        return this.o;
-    }
-
-    public UUID b() {
-        return this.m;
-    }
-
-    public String c() {
-        return this.n;
-    }
+public abstract class k9 implements v5.d {
 }

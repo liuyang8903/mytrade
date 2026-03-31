@@ -1,110 +1,32 @@
 package defpackage;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class o02 {
-    public static final int A = 2131165409;
-    public static final int A0 = 2131165877;
-    public static final int B = 2131165424;
-    public static final int B0 = 2131165899;
-    public static final int C = 2131165459;
-    public static final int C0 = 2131165901;
-    public static final int D = 2131165461;
-    public static final int D0 = 2131165919;
-    public static final int E = 2131165463;
-    public static final int E0 = 2131165930;
-    public static final int F = 2131165464;
-    public static final int F0 = 2131165931;
-    public static final int G = 2131165555;
-    public static final int G0 = 2131165932;
-    public static final int H = 2131165668;
-    public static final int H0 = 2131165943;
-    public static final int I = 2131165669;
-    public static final int I0 = 2131165945;
-    public static final int J = 2131165687;
-    public static final int J0 = 2131165950;
-    public static final int K = 2131165689;
-    public static final int K0 = 2131165955;
-    public static final int L = 2131165698;
-    public static final int L0 = 2131165961;
-    public static final int M = 2131165699;
-    public static final int M0 = 2131165964;
-    public static final int N = 2131165702;
-    public static final int N0 = 2131165966;
-    public static final int O = 2131165705;
-    public static final int O0 = 2131165970;
-    public static final int P = 2131165773;
-    public static final int P0 = 2131165971;
-    public static final int Q = 2131165774;
-    public static final int Q0 = 2131165972;
-    public static final int R = 2131165775;
-    public static final int R0 = 2131165973;
-    public static final int S = 2131165781;
-    public static final int S0 = 2131165974;
-    public static final int T = 2131165784;
-    public static final int T0 = 2131165975;
-    public static final int U = 2131165789;
-    public static final int U0 = 2131165977;
-    public static final int V = 2131165790;
-    public static final int V0 = 2131165983;
-    public static final int W = 2131165791;
-    public static final int W0 = 2131165990;
-    public static final int X = 2131165792;
-    public static final int X0 = 2131165991;
-    public static final int Y = 2131165793;
-    public static final int Y0 = 2131165992;
-    public static final int Z = 2131165794;
-    public static final int Z0 = 2131165993;
-    public static final int a = 2131165316;
-    public static final int a0 = 2131165795;
-    public static final int a1 = 2131165998;
-    public static final int b = 2131165317;
-    public static final int b0 = 2131165796;
-    public static final int c = 2131165318;
-    public static final int c0 = 2131165797;
-    public static final int d = 2131165323;
-    public static final int d0 = 2131165798;
-    public static final int e = 2131165324;
-    public static final int e0 = 2131165802;
-    public static final int f = 2131165326;
-    public static final int f0 = 2131165803;
-    public static final int g = 2131165327;
-    public static final int g0 = 2131165806;
-    public static final int h = 2131165331;
-    public static final int h0 = 2131165807;
-    public static final int i = 2131165335;
-    public static final int i0 = 2131165808;
-    public static final int j = 2131165336;
-    public static final int j0 = 2131165809;
-    public static final int k = 2131165341;
-    public static final int k0 = 2131165811;
-    public static final int l = 2131165347;
-    public static final int l0 = 2131165812;
-    public static final int m = 2131165356;
-    public static final int m0 = 2131165814;
-    public static final int n = 2131165357;
-    public static final int n0 = 2131165819;
-    public static final int o = 2131165360;
-    public static final int o0 = 2131165820;
-    public static final int p = 2131165362;
-    public static final int p0 = 2131165852;
-    public static final int q = 2131165363;
-    public static final int q0 = 2131165853;
-    public static final int r = 2131165394;
-    public static final int r0 = 2131165855;
-    public static final int s = 2131165395;
-    public static final int s0 = 2131165859;
-    public static final int t = 2131165396;
-    public static final int t0 = 2131165860;
-    public static final int u = 2131165397;
-    public static final int u0 = 2131165861;
-    public static final int v = 2131165398;
-    public static final int v0 = 2131165872;
-    public static final int w = 2131165399;
-    public static final int w0 = 2131165873;
-    public static final int x = 2131165400;
-    public static final int x0 = 2131165874;
-    public static final int y = 2131165403;
-    public static final int y0 = 2131165875;
-    public static final int z = 2131165407;
-    public static final int z0 = 2131165876;
+public final class o02 implements y00 {
+    private final Class a;
+    private final String b;
+
+    public o02(Class cls, String str) {
+        k61.e(cls, "jClass");
+        k61.e(str, "moduleName");
+        this.a = cls;
+        this.b = str;
+    }
+
+    @Override // defpackage.y00
+    public Class d() {
+        return this.a;
+    }
+
+    public boolean equals(Object obj) {
+        return (obj instanceof o02) && k61.a(d(), ((o02) obj).d());
+    }
+
+    public int hashCode() {
+        return d().hashCode();
+    }
+
+    public String toString() {
+        return d().toString() + " (Kotlin reflection is not available)";
+    }
 }

@@ -6,12 +6,12 @@ import android.os.Parcelable;
 import android.os.RemoteException;
 import android.util.Log;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.ix0;
-import defpackage.rp1;
-import defpackage.yx3;
-import defpackage.z72;
+import defpackage.be4;
+import defpackage.pi2;
+import defpackage.qx1;
+import defpackage.u11;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zzs extends AbstractSafeParcelable {
     public static final Parcelable.Creator<zzs> CREATOR = new u();
@@ -30,17 +30,17 @@ public final class zzs extends AbstractSafeParcelable {
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         String str = this.m;
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, str, false);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, str, false);
         n nVar = this.n;
         if (nVar == null) {
             Log.w("GoogleCertificatesQuery", "certificate binder is null");
             nVar = null;
         }
-        z72.k(parcel, 2, nVar, false);
-        z72.c(parcel, 3, this.o);
-        z72.c(parcel, 4, this.p);
-        z72.b(parcel, a);
+        pi2.k(parcel, 2, nVar, false);
+        pi2.c(parcel, 3, this.o);
+        pi2.c(parcel, 4, this.p);
+        pi2.b(parcel, a);
     }
 
     zzs(String str, IBinder iBinder, boolean z, boolean z2) {
@@ -48,8 +48,8 @@ public final class zzs extends AbstractSafeParcelable {
         o oVar = null;
         if (iBinder != null) {
             try {
-                ix0 d = yx3.g(iBinder).d();
-                byte[] bArr = d == null ? null : (byte[]) rp1.h(d);
+                u11 d = be4.g(iBinder).d();
+                byte[] bArr = d == null ? null : (byte[]) qx1.h(d);
                 if (bArr != null) {
                     oVar = new o(bArr);
                 } else {

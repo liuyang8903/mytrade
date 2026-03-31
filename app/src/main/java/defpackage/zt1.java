@@ -1,93 +1,39 @@
 package defpackage;
 
-import defpackage.wa;
-import defpackage.yt1;
+import android.os.Build;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class zt1 {
-    public static zt1 a = a().a();
+public final class zt1 extends gc {
+    private final int b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a {
-        public abstract zt1 a();
-
-        public abstract a b(String str);
-
-        public abstract a c(long j);
-
-        public abstract a d(String str);
-
-        public abstract a e(String str);
-
-        public abstract a f(String str);
-
-        public abstract a g(yt1.a aVar);
-
-        public abstract a h(long j);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zt1(s60 s60Var) {
+        super(s60Var);
+        k61.e(s60Var, "tracker");
+        this.b = 7;
     }
 
-    public static a a() {
-        return new wa.b().h(0L).g(yt1.a.ATTEMPT_MIGRATION).c(0L);
+    @Override // defpackage.p60
+    public boolean c(aj3 aj3Var) {
+        k61.e(aj3Var, "workSpec");
+        yt1 f = aj3Var.j.f();
+        if (f != yt1.o) {
+            return Build.VERSION.SDK_INT >= 30 && f == yt1.r;
+        }
+        return true;
     }
 
-    public abstract String b();
-
-    public abstract long c();
-
-    public abstract String d();
-
-    public abstract String e();
-
-    public abstract String f();
-
-    public abstract yt1.a g();
-
-    public abstract long h();
-
-    public boolean i() {
-        return g() == yt1.a.REGISTER_ERROR;
+    @Override // defpackage.gc
+    protected int e() {
+        return this.b;
     }
 
-    public boolean j() {
-        return g() == yt1.a.NOT_GENERATED || g() == yt1.a.ATTEMPT_MIGRATION;
-    }
-
-    public boolean k() {
-        return g() == yt1.a.REGISTERED;
-    }
-
-    public boolean l() {
-        return g() == yt1.a.UNREGISTERED;
-    }
-
-    public boolean m() {
-        return g() == yt1.a.ATTEMPT_MIGRATION;
-    }
-
-    public abstract a n();
-
-    public zt1 o(String str, long j, long j2) {
-        return n().b(str).c(j).h(j2).a();
-    }
-
-    public zt1 p() {
-        return n().b(null).a();
-    }
-
-    public zt1 q(String str) {
-        return n().e(str).g(yt1.a.REGISTER_ERROR).a();
-    }
-
-    public zt1 r() {
-        return n().g(yt1.a.NOT_GENERATED).a();
-    }
-
-    public zt1 s(String str, String str2, long j, String str3, long j2) {
-        return n().d(str).g(yt1.a.REGISTERED).b(str3).f(str2).c(j2).h(j).a();
-    }
-
-    public zt1 t(String str) {
-        return n().d(str).g(yt1.a.UNREGISTERED).a();
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.gc
+    /* renamed from: g, reason: merged with bridge method [inline-methods] */
+    public boolean f(ut1 ut1Var) {
+        k61.e(ut1Var, "value");
+        return !ut1Var.a() || ut1Var.b();
     }
 }

@@ -1,40 +1,40 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.RemoteException;
-import defpackage.fj3;
-import defpackage.hh3;
-import defpackage.kw1;
-import defpackage.pc3;
+import defpackage.jz3;
+import defpackage.lx3;
+import defpackage.ts3;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class d7 implements Runnable {
     final /* synthetic */ zzq m;
-    final /* synthetic */ hh3 n;
+    final /* synthetic */ lx3 n;
     final /* synthetic */ y7 o;
 
-    d7(y7 y7Var, zzq zzqVar, hh3 hh3Var) {
+    d7(y7 y7Var, zzq zzqVar, lx3 lx3Var) {
         this.o = y7Var;
         this.m = zzqVar;
-        this.n = hh3Var;
+        this.n = lx3Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
         n4 n4Var;
-        fj3 fj3Var;
+        jz3 jz3Var;
         String str = null;
         try {
             try {
-                if (this.o.a.F().q().i(pc3.ANALYTICS_STORAGE)) {
+                if (this.o.a.F().q().i(ts3.ANALYTICS_STORAGE)) {
                     y7 y7Var = this.o;
-                    fj3Var = y7Var.d;
-                    if (fj3Var == null) {
+                    jz3Var = y7Var.d;
+                    if (jz3Var == null) {
                         y7Var.a.b().r().a("Failed to get app instance id");
                         n4Var = this.o.a;
                     } else {
-                        kw1.l(this.m);
-                        str = fj3Var.t(this.m);
+                        x42.l(this.m);
+                        str = jz3Var.t(this.m);
                         if (str != null) {
                             this.o.a.I().C(str);
                             this.o.a.F().g.b(str);

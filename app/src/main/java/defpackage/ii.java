@@ -1,66 +1,30 @@
 package defpackage;
 
-import android.graphics.Typeface;
-import android.os.Handler;
-import defpackage.bp0;
-import defpackage.zo0;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class ii {
-    private final bp0.c a;
-    private final Handler b;
+public final class ii extends a62 implements j91 {
+    public static final ii c = new ii();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements Runnable {
-        final /* synthetic */ bp0.c m;
-        final /* synthetic */ Typeface n;
-
-        a(bp0.c cVar, Typeface typeface) {
-            this.m = cVar;
-            this.n = typeface;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            this.m.b(this.n);
-        }
+    private ii() {
+        super(di.o(ji.a));
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements Runnable {
-        final /* synthetic */ bp0.c m;
-        final /* synthetic */ int n;
-
-        b(bp0.c cVar, int i) {
-            this.m = cVar;
-            this.n = i;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            this.m.a(this.n);
-        }
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.f
+    /* renamed from: g, reason: merged with bridge method [inline-methods] */
+    public int e(byte[] bArr) {
+        k61.e(bArr, "<this>");
+        return bArr.length;
     }
 
-    ii(bp0.c cVar, Handler handler) {
-        this.a = cVar;
-        this.b = handler;
-    }
-
-    private void a(int i) {
-        this.b.post(new b(this.a, i));
-    }
-
-    private void c(Typeface typeface) {
-        this.b.post(new a(this.a, typeface));
-    }
-
-    void b(zo0.e eVar) {
-        if (eVar.a()) {
-            c(eVar.a);
-        } else {
-            a(eVar.b);
+    /* JADX INFO: Access modifiers changed from: protected */
+    @Override // defpackage.a62
+    /* renamed from: h, reason: merged with bridge method [inline-methods] */
+    public void f(k50 k50Var, byte[] bArr, int i) {
+        k61.e(k50Var, "encoder");
+        k61.e(bArr, "content");
+        for (int i2 = 0; i2 < i; i2++) {
+            k50Var.u(a(), i2, bArr[i2]);
         }
     }
 }

@@ -4,10 +4,10 @@ import android.content.Context;
 import android.location.Location;
 import android.location.LocationManager;
 import android.util.Log;
-import defpackage.st1;
+import defpackage.a22;
 import java.util.Calendar;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class i {
     private static i d;
@@ -15,7 +15,7 @@ class i {
     private final LocationManager b;
     private final a c = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         boolean a;
         long b;
@@ -38,8 +38,8 @@ class i {
     }
 
     private Location b() {
-        Location c = st1.b(this.a, "android.permission.ACCESS_COARSE_LOCATION") == 0 ? c("network") : null;
-        Location c2 = st1.b(this.a, "android.permission.ACCESS_FINE_LOCATION") == 0 ? c("gps") : null;
+        Location c = a22.b(this.a, "android.permission.ACCESS_COARSE_LOCATION") == 0 ? c("network") : null;
+        Location c2 = a22.b(this.a, "android.permission.ACCESS_FINE_LOCATION") == 0 ? c("gps") : null;
         return (c2 == null || c == null) ? c2 != null ? c2 : c : c2.getTime() > c.getTime() ? c2 : c;
     }
 

@@ -1,43 +1,43 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.RemoteException;
-import defpackage.fj3;
-import defpackage.hh3;
-import defpackage.kw1;
+import defpackage.jz3;
+import defpackage.lx3;
+import defpackage.x42;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class q7 implements Runnable {
     final /* synthetic */ String m;
     final /* synthetic */ String n;
     final /* synthetic */ zzq o;
-    final /* synthetic */ hh3 p;
+    final /* synthetic */ lx3 p;
     final /* synthetic */ y7 q;
 
-    q7(y7 y7Var, String str, String str2, zzq zzqVar, hh3 hh3Var) {
+    q7(y7 y7Var, String str, String str2, zzq zzqVar, lx3 lx3Var) {
         this.q = y7Var;
         this.m = str;
         this.n = str2;
         this.o = zzqVar;
-        this.p = hh3Var;
+        this.p = lx3Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
         n4 n4Var;
-        fj3 fj3Var;
+        jz3 jz3Var;
         ArrayList arrayList = new ArrayList();
         try {
             try {
                 y7 y7Var = this.q;
-                fj3Var = y7Var.d;
-                if (fj3Var == null) {
+                jz3Var = y7Var.d;
+                if (jz3Var == null) {
                     y7Var.a.b().r().c("Failed to get conditional properties; not connected to service", this.m, this.n);
                     n4Var = this.q.a;
                 } else {
-                    kw1.l(this.o);
-                    arrayList = k9.v(fj3Var.G(this.m, this.n, this.o));
+                    x42.l(this.o);
+                    arrayList = k9.v(jz3Var.G(this.m, this.n, this.o));
                     this.q.E();
                     n4Var = this.q.a;
                 }

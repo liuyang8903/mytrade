@@ -1,39 +1,39 @@
 package net.metaquotes.channels;
 
-import defpackage.ax0;
-import defpackage.gm1;
-import defpackage.n31;
-import defpackage.sb;
-import defpackage.t92;
+import defpackage.h81;
+import defpackage.m11;
+import defpackage.pk2;
+import defpackage.ss1;
+import defpackage.wb;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class z0 {
-    public static void a(ChatShareContentFragment chatShareContentFragment, sb sbVar) {
-        chatShareContentFragment.N0 = sbVar;
+    public static void a(ChatShareContentFragment chatShareContentFragment, wb wbVar) {
+        chatShareContentFragment.N0 = wbVar;
     }
 
-    public static void b(ChatShareContentFragment chatShareContentFragment, ax0 ax0Var) {
-        chatShareContentFragment.R0 = ax0Var;
+    public static void b(ChatShareContentFragment chatShareContentFragment, m11 m11Var) {
+        chatShareContentFragment.R0 = m11Var;
     }
 
-    public static void c(ChatShareContentFragment chatShareContentFragment, n31 n31Var) {
-        chatShareContentFragment.O0 = n31Var;
+    public static void c(ChatShareContentFragment chatShareContentFragment, h81 h81Var) {
+        chatShareContentFragment.O0 = h81Var;
     }
 
-    public static void d(ChatShareContentFragment chatShareContentFragment, d2 d2Var) {
-        chatShareContentFragment.L0 = d2Var;
+    public static void d(ChatShareContentFragment chatShareContentFragment, e2 e2Var) {
+        chatShareContentFragment.L0 = e2Var;
     }
 
-    public static void e(ChatShareContentFragment chatShareContentFragment, gm1 gm1Var) {
-        chatShareContentFragment.P0 = gm1Var;
+    public static void e(ChatShareContentFragment chatShareContentFragment, ss1 ss1Var) {
+        chatShareContentFragment.P0 = ss1Var;
     }
 
     public static void f(ChatShareContentFragment chatShareContentFragment, NotificationsBase notificationsBase) {
         chatShareContentFragment.M0 = notificationsBase;
     }
 
-    public static void g(ChatShareContentFragment chatShareContentFragment, t92 t92Var) {
-        chatShareContentFragment.Q0 = t92Var;
+    public static void g(ChatShareContentFragment chatShareContentFragment, pk2 pk2Var) {
+        chatShareContentFragment.Q0 = pk2Var;
     }
 }

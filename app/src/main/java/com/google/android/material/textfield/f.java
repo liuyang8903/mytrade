@@ -9,13 +9,13 @@ import android.content.Context;
 import android.text.Editable;
 import android.view.View;
 import android.widget.EditText;
-import defpackage.c02;
-import defpackage.p5;
-import defpackage.qg1;
-import defpackage.t02;
-import defpackage.w12;
+import defpackage.da2;
+import defpackage.gb2;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class f extends s {
     private final int e;
@@ -28,7 +28,7 @@ class f extends s {
     private AnimatorSet l;
     private ValueAnimator m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -39,7 +39,7 @@ class f extends s {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends AnimatorListenerAdapter {
         b() {
         }
@@ -65,11 +65,11 @@ class f extends s {
             }
         };
         Context context = rVar.getContext();
-        int i = c02.b0;
-        this.e = qg1.f(context, i, 100);
-        this.f = qg1.f(rVar.getContext(), i, 150);
-        this.g = qg1.g(rVar.getContext(), c02.g0, p5.a);
-        this.h = qg1.g(rVar.getContext(), c02.f0, p5.d);
+        int i = m92.b0;
+        this.e = rm1.f(context, i, 100);
+        this.f = rm1.f(rVar.getContext(), i, 150);
+        this.g = rm1.g(rVar.getContext(), m92.g0, q5.a);
+        this.h = rm1.g(rVar.getContext(), m92.f0, q5.d);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -174,12 +174,12 @@ class f extends s {
 
     @Override // com.google.android.material.textfield.s
     int c() {
-        return w12.h;
+        return gb2.g;
     }
 
     @Override // com.google.android.material.textfield.s
     int d() {
-        return t02.l;
+        return da2.k;
     }
 
     @Override // com.google.android.material.textfield.s

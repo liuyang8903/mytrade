@@ -1,14 +1,19 @@
 package defpackage;
 
-import java.util.List;
-import java.util.RandomAccess;
+import android.os.Process;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface hr3 extends List, RandomAccess {
-    void b();
+final class hr3 implements Runnable {
+    private final Runnable m;
 
-    boolean c();
+    public hr3(Runnable runnable, int i) {
+        this.m = runnable;
+    }
 
-    hr3 j(int i);
+    @Override // java.lang.Runnable
+    public final void run() {
+        Process.setThreadPriority(0);
+        this.m.run();
+    }
 }

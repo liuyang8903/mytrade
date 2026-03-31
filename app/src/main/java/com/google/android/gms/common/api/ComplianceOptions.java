@@ -3,10 +3,10 @@ package com.google.android.gms.common.api;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ComplianceOptions extends AbstractSafeParcelable {
     public static final Parcelable.Creator<ComplianceOptions> CREATOR;
@@ -16,7 +16,7 @@ public final class ComplianceOptions extends AbstractSafeParcelable {
     private final int o;
     private final boolean p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
         private int a = -1;
         private int b = -1;
@@ -49,12 +49,12 @@ public final class ComplianceOptions extends AbstractSafeParcelable {
     }
 
     static {
-        a c0 = c0();
-        c0.b(-1);
-        c0.c(-1);
-        c0.e(0);
-        c0.d(true);
-        q = c0.a();
+        a m0 = m0();
+        m0.b(-1);
+        m0.c(-1);
+        m0.e(0);
+        m0.d(true);
+        q = m0.a();
         CREATOR = new c();
     }
 
@@ -65,7 +65,7 @@ public final class ComplianceOptions extends AbstractSafeParcelable {
         this.p = z;
     }
 
-    public static a c0() {
+    public static a m0() {
         return new a();
     }
 
@@ -78,7 +78,7 @@ public final class ComplianceOptions extends AbstractSafeParcelable {
     }
 
     public final int hashCode() {
-        return sp1.b(Integer.valueOf(this.m), Integer.valueOf(this.n), Integer.valueOf(this.o), Boolean.valueOf(this.p));
+        return rx1.b(Integer.valueOf(this.m), Integer.valueOf(this.n), Integer.valueOf(this.o), Boolean.valueOf(this.p));
     }
 
     public final String toString() {
@@ -88,11 +88,11 @@ public final class ComplianceOptions extends AbstractSafeParcelable {
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         int i2 = this.m;
-        int a2 = z72.a(parcel);
-        z72.l(parcel, 1, i2);
-        z72.l(parcel, 2, this.n);
-        z72.l(parcel, 3, this.o);
-        z72.c(parcel, 4, this.p);
-        z72.b(parcel, a2);
+        int a2 = pi2.a(parcel);
+        pi2.l(parcel, 1, i2);
+        pi2.l(parcel, 2, this.n);
+        pi2.l(parcel, 3, this.o);
+        pi2.c(parcel, 4, this.p);
+        pi2.b(parcel, a2);
     }
 }

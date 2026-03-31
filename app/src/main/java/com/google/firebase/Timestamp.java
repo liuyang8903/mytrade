@@ -2,12 +2,12 @@ package com.google.firebase;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.by1;
-import defpackage.m20;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.g72;
+import defpackage.k61;
+import defpackage.m30;
+import defpackage.qc0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class Timestamp implements Comparable<Timestamp>, Parcelable {
     private final long m;
@@ -15,7 +15,7 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
     public static final b o = new b(null);
     public static final Parcelable.Creator<Timestamp> CREATOR = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a implements Parcelable.Creator {
         a() {
         }
@@ -23,7 +23,7 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
         @Override // android.os.Parcelable.Creator
         /* renamed from: a, reason: merged with bridge method [inline-methods] */
         public Timestamp createFromParcel(Parcel parcel) {
-            v11.e(parcel, "source");
+            k61.e(parcel, "source");
             return new Timestamp(parcel.readLong(), parcel.readInt());
         }
 
@@ -34,9 +34,9 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b {
-        public /* synthetic */ b(sa0 sa0Var) {
+        public /* synthetic */ b(qc0 qc0Var) {
             this();
         }
 
@@ -61,28 +61,20 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
     }
 
     @Override // java.lang.Comparable
-    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
     public int compareTo(Timestamp timestamp) {
-        v11.e(timestamp, "other");
-        return m20.b(this, timestamp, new by1() { // from class: com.google.firebase.Timestamp.c
-            @Override // defpackage.k41
+        k61.e(timestamp, "other");
+        return m30.b(this, timestamp, new g72() { // from class: com.google.firebase.Timestamp.c
+            @Override // defpackage.g91
             public Object get(Object obj) {
-                return Long.valueOf(((Timestamp) obj).c());
+                return Long.valueOf(((Timestamp) obj).f());
             }
-        }, new by1() { // from class: com.google.firebase.Timestamp.d
-            @Override // defpackage.k41
+        }, new g72() { // from class: com.google.firebase.Timestamp.d
+            @Override // defpackage.g91
             public Object get(Object obj) {
-                return Integer.valueOf(((Timestamp) obj).b());
+                return Integer.valueOf(((Timestamp) obj).e());
             }
         });
-    }
-
-    public final int b() {
-        return this.n;
-    }
-
-    public final long c() {
-        return this.m;
     }
 
     @Override // android.os.Parcelable
@@ -90,11 +82,19 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
         return 0;
     }
 
+    public final int e() {
+        return this.n;
+    }
+
     public boolean equals(Object obj) {
         if (obj != this) {
             return (obj instanceof Timestamp) && compareTo((Timestamp) obj) == 0;
         }
         return true;
+    }
+
+    public final long f() {
+        return this.m;
     }
 
     public int hashCode() {
@@ -108,7 +108,7 @@ public final class Timestamp implements Comparable<Timestamp>, Parcelable {
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        v11.e(parcel, "dest");
+        k61.e(parcel, "dest");
         parcel.writeLong(this.m);
         parcel.writeInt(this.n);
     }

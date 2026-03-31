@@ -1,14 +1,14 @@
 package net.metaquotes.channels;
 
-import defpackage.v11;
-import defpackage.w71;
+import defpackage.k61;
+import defpackage.zc1;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface w {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a implements w {
         private final String a;
         private final boolean b;
@@ -17,7 +17,7 @@ public interface w {
         private final ChatDialog e;
 
         public a(String str, boolean z, String str2, String str3, ChatDialog chatDialog) {
-            v11.e(chatDialog, "dialog");
+            k61.e(chatDialog, "dialog");
             this.a = str;
             this.b = z;
             this.c = str2;
@@ -37,13 +37,13 @@ public interface w {
             ChatDialog chatDialog = this.e;
             long j = chatDialog.lastAccess;
             ChatDialog chatDialog2 = aVar.e;
-            if (j != chatDialog2.lastAccess || chatDialog.flags != chatDialog2.flags || !Arrays.equals(chatDialog.avatarHash, chatDialog2.avatarHash) || !v11.a(this.e.name, aVar.e.name)) {
+            if (j != chatDialog2.lastAccess || chatDialog.flags != chatDialog2.flags || !Arrays.equals(chatDialog.avatarHash, chatDialog2.avatarHash) || !k61.a(this.e.name, aVar.e.name)) {
                 return false;
             }
             ChatDialog chatDialog3 = this.e;
             long j2 = chatDialog3.titleUser;
             ChatDialog chatDialog4 = aVar.e;
-            if (j2 != chatDialog4.titleUser || !v11.a(chatDialog3.titleMessage, chatDialog4.titleMessage)) {
+            if (j2 != chatDialog4.titleUser || !k61.a(chatDialog3.titleMessage, chatDialog4.titleMessage)) {
                 return false;
             }
             ChatDialog chatDialog5 = this.e;
@@ -52,7 +52,7 @@ public interface w {
                 return false;
             }
             String str = chatDialog5.avatar;
-            return v11.a(str, str);
+            return k61.a(str, str);
         }
 
         @Override // net.metaquotes.channels.w
@@ -80,7 +80,7 @@ public interface w {
                 return false;
             }
             a aVar = (a) obj;
-            return v11.a(this.a, aVar.a) && this.b == aVar.b && v11.a(this.c, aVar.c) && v11.a(this.d, aVar.d) && v11.a(this.e, aVar.e);
+            return k61.a(this.a, aVar.a) && this.b == aVar.b && k61.a(this.c, aVar.c) && k61.a(this.d, aVar.d) && k61.a(this.e, aVar.e);
         }
 
         public final String f() {
@@ -97,7 +97,7 @@ public interface w {
 
         public int hashCode() {
             String str = this.a;
-            int hashCode = (((str == null ? 0 : str.hashCode()) * 31) + w71.a(this.b)) * 31;
+            int hashCode = (((str == null ? 0 : str.hashCode()) * 31) + zc1.a(this.b)) * 31;
             String str2 = this.c;
             int hashCode2 = (hashCode + (str2 == null ? 0 : str2.hashCode())) * 31;
             String str3 = this.d;
@@ -145,7 +145,7 @@ public interface w {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b implements w {
         private final String a;
         private final String b;
@@ -153,10 +153,10 @@ public interface w {
         private final LastMessage d;
 
         public b(String str, String str2, String str3, LastMessage lastMessage) {
-            v11.e(str, "title");
-            v11.e(str2, "group");
-            v11.e(str3, "category");
-            v11.e(lastMessage, "lastMessage");
+            k61.e(str, "title");
+            k61.e(str2, "group");
+            k61.e(str3, "category");
+            k61.e(lastMessage, "lastMessage");
             this.a = str;
             this.b = str2;
             this.c = str3;
@@ -169,7 +169,7 @@ public interface w {
                 return false;
             }
             b bVar = (b) wVar;
-            return v11.a(this.c, bVar.c) && v11.a(this.b, bVar.b) && v11.a(this.a, bVar.a) && this.d.getId() == bVar.d.getId();
+            return k61.a(this.c, bVar.c) && k61.a(this.b, bVar.b) && k61.a(this.a, bVar.a) && this.d.getId() == bVar.d.getId();
         }
 
         @Override // net.metaquotes.channels.w
@@ -178,7 +178,7 @@ public interface w {
                 return false;
             }
             b bVar = (b) wVar;
-            return v11.a(this.c, bVar.c) && v11.a(this.b, bVar.b);
+            return k61.a(this.c, bVar.c) && k61.a(this.b, bVar.b);
         }
 
         public final String c() {
@@ -201,7 +201,7 @@ public interface w {
                 return false;
             }
             b bVar = (b) obj;
-            return v11.a(this.a, bVar.a) && v11.a(this.b, bVar.b) && v11.a(this.c, bVar.c) && v11.a(this.d, bVar.d);
+            return k61.a(this.a, bVar.a) && k61.a(this.b, bVar.b) && k61.a(this.c, bVar.c) && k61.a(this.d, bVar.d);
         }
 
         public final String f() {
@@ -217,7 +217,7 @@ public interface w {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class c implements w {
         private final int a;
 

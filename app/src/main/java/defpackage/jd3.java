@@ -1,34 +1,57 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialParameters;
+import android.view.View;
+import androidx.transition.y;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class jd3 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        String str = null;
-        Integer num = null;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
-            if (v == 2) {
-                str = y72.p(parcel, C);
-            } else if (v != 3) {
-                y72.K(parcel, C);
-            } else {
-                num = y72.F(parcel, C);
-            }
+public abstract class jd3 extends l43 {
+    private static final String[] a = {"android:visibilityPropagation:visibility", "android:visibilityPropagation:center"};
+
+    private static int d(y yVar, int i) {
+        int[] iArr;
+        if (yVar == null || (iArr = (int[]) yVar.a.get("android:visibilityPropagation:center")) == null) {
+            return -1;
         }
-        y72.u(parcel, L);
-        return new PublicKeyCredentialParameters(str, num.intValue());
+        return iArr[i];
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new PublicKeyCredentialParameters[i];
+    @Override // defpackage.l43
+    public void a(y yVar) {
+        View view = yVar.b;
+        Integer num = (Integer) yVar.a.get("android:visibility:visibility");
+        if (num == null) {
+            num = Integer.valueOf(view.getVisibility());
+        }
+        yVar.a.put("android:visibilityPropagation:visibility", num);
+        int[] iArr = {r4, 0};
+        view.getLocationOnScreen(iArr);
+        int round = iArr[0] + Math.round(view.getTranslationX());
+        iArr[0] = round + (view.getWidth() / 2);
+        int round2 = iArr[1] + Math.round(view.getTranslationY());
+        iArr[1] = round2;
+        iArr[1] = round2 + (view.getHeight() / 2);
+        yVar.a.put("android:visibilityPropagation:center", iArr);
+    }
+
+    @Override // defpackage.l43
+    public String[] b() {
+        return a;
+    }
+
+    public int e(y yVar) {
+        Integer num;
+        if (yVar == null || (num = (Integer) yVar.a.get("android:visibilityPropagation:visibility")) == null) {
+            return 8;
+        }
+        return num.intValue();
+    }
+
+    public int f(y yVar) {
+        return d(yVar, 0);
+    }
+
+    public int g(y yVar) {
+        return d(yVar, 1);
     }
 }

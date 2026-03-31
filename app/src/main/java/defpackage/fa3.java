@@ -1,23 +1,30 @@
 package defpackage;
 
-import com.google.android.gms.common.api.Status;
-import defpackage.u5;
+import net.metaquotes.finteza.FintezaConnect;
+import net.metaquotes.metatrader4.terminal.a;
+import net.metaquotes.metatrader4.tools.Settings;
+import net.metaquotes.metatrader4.types.ServerRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class fa3 extends ga3 {
-    fa3(ut0 ut0Var) {
-        super(ut0Var);
-    }
-
-    @Override // com.google.android.gms.common.api.internal.a
-    protected final /* bridge */ /* synthetic */ void k(u5.b bVar) {
-        z93 z93Var = (z93) bVar;
-        ((na3) z93Var.C()).V(new ea3(this), z93Var.l0());
-    }
-
-    @Override // com.google.android.gms.common.api.internal.BasePendingResult
-    protected final /* bridge */ /* synthetic */ c52 c(Status status) {
-        return status;
+public final class fa3 {
+    public final void a(String str, String str2, String str3, boolean z) {
+        boolean z2 = Settings.i("Preferential.UtmSource", null) != null;
+        boolean z3 = Settings.i("Preferential.UtmCampaign", null) != null;
+        if ((z2 || z3) && !z) {
+            return;
+        }
+        Settings.r("Preferential.UtmSource", str);
+        Settings.r("Preferential.UtmCampaign", str2);
+        FintezaConnect.setCampaignParams(str2, str);
+        Settings.r("Preferential.UtmSource", str);
+        Settings.r("Preferential.UtmCampaign", str2);
+        a r0 = a.r0();
+        ServerRecord serversFind = r0 != null ? r0.serversFind(str3) : null;
+        if (serversFind != null) {
+            FintezaConnect.setCampaignParams(str2, str, serversFind.n, serversFind.s);
+        } else {
+            FintezaConnect.setCampaignParams(str2, str);
+        }
     }
 }

@@ -1,41 +1,20 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.Parcel;
-import com.google.android.gms.common.internal.zzk;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class qb3 extends we3 implements fx0 {
-    public qb3() {
-        super("com.google.android.gms.common.internal.IGmsCallbacks");
-    }
+public abstract class qb3 {
+    private static final kx2 a = new kx2();
 
-    @Override // defpackage.we3
-    protected final boolean e(int i, Parcel parcel, Parcel parcel2, int i2) {
-        if (i == 1) {
-            int readInt = parcel.readInt();
-            IBinder readStrongBinder = parcel.readStrongBinder();
-            Bundle bundle = (Bundle) yg3.a(parcel, Bundle.CREATOR);
-            yg3.b(parcel);
-            H(readInt, readStrongBinder, bundle);
-        } else if (i == 2) {
-            int readInt2 = parcel.readInt();
-            Bundle bundle2 = (Bundle) yg3.a(parcel, Bundle.CREATOR);
-            yg3.b(parcel);
-            A(readInt2, bundle2);
-        } else {
-            if (i != 3) {
-                return false;
+    public static final w90 a(lb3 lb3Var) {
+        o10 o10Var;
+        k61.e(lb3Var, "<this>");
+        synchronized (a) {
+            o10Var = (o10) lb3Var.e("androidx.lifecycle.viewmodel.internal.ViewModelCoroutineScope.JOB_KEY");
+            if (o10Var == null) {
+                o10Var = p10.a();
+                lb3Var.c("androidx.lifecycle.viewmodel.internal.ViewModelCoroutineScope.JOB_KEY", o10Var);
             }
-            int readInt3 = parcel.readInt();
-            IBinder readStrongBinder2 = parcel.readStrongBinder();
-            zzk zzkVar = (zzk) yg3.a(parcel, zzk.CREATOR);
-            yg3.b(parcel);
-            T(readInt3, readStrongBinder2, zzkVar);
         }
-        parcel2.writeNoException();
-        return true;
+        return o10Var;
     }
 }

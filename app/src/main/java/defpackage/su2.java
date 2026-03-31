@@ -1,26 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class su2 extends c80 {
-    public static final su2 o = new su2();
+public abstract class su2 {
+    public static final String[] a = new String[0];
 
-    private su2() {
-    }
-
-    @Override // defpackage.c80
-    public void X(z70 z70Var, Runnable runnable) {
-        gb0.u.l0(runnable, nn2.h, false);
-    }
-
-    @Override // defpackage.c80
-    public void g0(z70 z70Var, Runnable runnable) {
-        gb0.u.l0(runnable, nn2.h, true);
-    }
-
-    @Override // defpackage.c80
-    public c80 i0(int i) {
-        u61.a(i);
-        return i >= nn2.d ? this : super.i0(i);
+    public static final void a(StringBuilder sb, int i) {
+        k61.e(sb, "builder");
+        for (int i2 = 0; i2 < i; i2++) {
+            sb.append("?");
+            if (i2 < i - 1) {
+                sb.append(",");
+            }
+        }
     }
 }

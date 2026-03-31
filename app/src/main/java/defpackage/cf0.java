@@ -1,51 +1,71 @@
 package defpackage;
 
-import android.text.TextUtils;
-import java.io.File;
-import net.metaquotes.channels.MessageAttachment;
+import android.content.Context;
+import android.content.pm.PackageManager;
+import android.os.Build;
+import com.google.android.gms.common.d;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class cf0 {
-    private final bi a;
+public abstract class cf0 {
+    private static Boolean a;
+    private static Boolean b;
+    private static Boolean c;
+    private static Boolean d;
 
-    public cf0(bi biVar) {
-        this.a = biVar;
+    public static boolean a(Context context) {
+        PackageManager packageManager = context.getPackageManager();
+        if (d == null) {
+            boolean z = false;
+            if (q22.e() && packageManager.hasSystemFeature("android.hardware.type.automotive")) {
+                z = true;
+            }
+            d = Boolean.valueOf(z);
+        }
+        return d.booleanValue();
     }
 
-    private String a(byte[] bArr) {
-        if (bArr == null) {
-            return "";
-        }
-        char[] cArr = new char[bArr.length * 2];
-        for (int i = 0; i < bArr.length; i++) {
-            byte b = bArr[i];
-            int i2 = i * 2;
-            cArr[i2] = "0123456789ABCDEF".charAt((b & 255) >>> 4);
-            cArr[i2 + 1] = "0123456789ABCDEF".charAt(b & 15);
-        }
-        return new String(cArr);
+    public static boolean b() {
+        int i = d.a;
+        return "user".equals(Build.TYPE);
     }
 
-    public File b(MessageAttachment messageAttachment) {
-        int lastIndexOf;
-        if ((!messageAttachment.isFile() && !messageAttachment.isImage()) || messageAttachment.getFileSize() == 0 || messageAttachment.getId() < 0) {
-            return null;
-        }
-        String fileName = messageAttachment.getFileName();
-        if (!TextUtils.isEmpty(fileName) && (lastIndexOf = fileName.lastIndexOf(".")) > 0) {
-            fileName = fileName.substring(lastIndexOf);
-        }
-        String str = a(messageAttachment.getFileHash()) + fileName;
-        File b = this.a.b(str, "MQL5");
-        return b == null ? this.a.a(str, "chat_attaches") : b;
+    public static boolean c(Context context) {
+        return g(context.getPackageManager());
     }
 
-    public boolean c(File file, long j) {
-        return file != null && file.exists() && file.length() == j;
+    public static boolean d(Context context) {
+        if (c(context) && !q22.d()) {
+            return true;
+        }
+        if (e(context)) {
+            return !q22.e() || q22.h();
+        }
+        return false;
     }
 
-    public boolean d(MessageAttachment messageAttachment) {
-        return c(b(messageAttachment), messageAttachment.getFileSize());
+    public static boolean e(Context context) {
+        if (b == null) {
+            b = Boolean.valueOf(context.getPackageManager().hasSystemFeature("cn.google"));
+        }
+        return b.booleanValue();
+    }
+
+    public static boolean f(Context context) {
+        if (c == null) {
+            boolean z = true;
+            if (!context.getPackageManager().hasSystemFeature("android.hardware.type.iot") && !context.getPackageManager().hasSystemFeature("android.hardware.type.embedded")) {
+                z = false;
+            }
+            c = Boolean.valueOf(z);
+        }
+        return c.booleanValue();
+    }
+
+    public static boolean g(PackageManager packageManager) {
+        if (a == null) {
+            a = Boolean.valueOf(packageManager.hasSystemFeature("android.hardware.type.watch"));
+        }
+        return a.booleanValue();
     }
 }

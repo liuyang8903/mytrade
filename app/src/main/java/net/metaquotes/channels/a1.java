@@ -1,16 +1,13 @@
 package net.metaquotes.channels;
 
-import defpackage.bb0;
-import defpackage.cb0;
-import defpackage.dz;
-import defpackage.f52;
-import defpackage.gi1;
-import defpackage.p61;
-import defpackage.qi0;
-import defpackage.sx0;
-import defpackage.tx2;
-import defpackage.ty;
-import defpackage.ty1;
+import defpackage.af2;
+import defpackage.dl0;
+import defpackage.e21;
+import defpackage.e82;
+import defpackage.ho1;
+import defpackage.lb3;
+import defpackage.lz;
+import defpackage.vz;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
@@ -18,76 +15,96 @@ import java.util.ListIterator;
 import net.metaquotes.channels.a1;
 import net.metaquotes.channels.v;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class a1 extends tx2 implements cb0 {
-    private d2 n;
-    private dz o;
-    private long s;
-    private qi0.a t;
-    private List p = new ArrayList();
-    private List q = new ArrayList();
-    private List r = new ArrayList();
-    private gi1 u = new gi1();
-    private final ty1 v = new ty1() { // from class: iz
-        @Override // defpackage.ty1
+public class a1 extends lb3 {
+    private e2 b;
+    private vz c;
+    private long g;
+    private dl0.a h;
+    private List d = new ArrayList();
+    private List e = new ArrayList();
+    private List f = new ArrayList();
+    private ho1 i = new ho1();
+    private final e82 j = new e82() { // from class: a00
+        @Override // defpackage.e82
         public final void a(int i, int i2, Object obj) {
-            a1.this.B(i, i2, obj);
+            a1.this.u(i, i2, obj);
         }
     };
-    f52 w = new a();
+    af2 k = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements f52 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements af2 {
         a() {
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         public void b(Exception exc) {
-            a1.this.G(new ArrayList());
+            a1.this.z(new ArrayList());
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void a(List list) {
-            a1.this.G(list);
+            a1.this.z(list);
         }
     }
 
-    public a1(d2 d2Var, dz dzVar) {
-        this.n = d2Var;
-        this.o = dzVar;
+    public a1(e2 e2Var, vz vzVar) {
+        this.b = e2Var;
+        this.c = vzVar;
     }
 
-    private void A(List list) {
-        if (this.n.J(this.s) == null) {
+    private void l(dl0 dl0Var) {
+        if (this.f.contains(dl0Var)) {
+            this.f.remove(dl0Var);
+        } else {
+            this.f.add(dl0Var);
+        }
+        this.i.q(v.b(v.a.USERS_TO_ADD_COUNT_CHANGED, Boolean.valueOf(this.f.size() - dl0.a.values().length > 5)));
+    }
+
+    private void o(List list) {
+        ChatDialog J = this.b.J(this.g);
+        if (J == null) {
             return;
         }
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            qi0 qi0Var = (qi0) it.next();
-            this.n.r0(this.s, qi0Var, ty.c(qi0Var));
+            this.b.G(J, (dl0) it.next());
+        }
+    }
+
+    private void t(List list) {
+        if (this.b.J(this.g) == null) {
+            return;
+        }
+        Iterator it = list.iterator();
+        while (it.hasNext()) {
+            dl0 dl0Var = (dl0) it.next();
+            this.b.r0(this.g, dl0Var, lz.c(dl0Var));
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void B(int i, int i2, Object obj) {
+    public /* synthetic */ void u(int i, int i2, Object obj) {
         if (i == 16) {
             if (i2 < 0) {
                 if (i2 != -9 || !(obj instanceof ChatUser)) {
-                    this.u.q(v.a(v.a.INVITE_FAIL_BANNED));
+                    this.i.q(v.a(v.a.INVITE_FAIL_BANNED));
                     return;
                 }
                 ChatUser chatUser = (ChatUser) obj;
-                ChatDialog J = this.n.J(this.s);
+                ChatDialog J = this.b.J(this.g);
                 if (J == null) {
                     return;
                 }
                 if (J.isGroup()) {
-                    this.u.q(v.b(v.a.INVITE_TO_GROUP_FAIL, chatUser.name));
+                    this.i.q(v.b(v.a.INVITE_TO_GROUP_FAIL, chatUser.name));
                     return;
                 } else {
-                    this.u.q(v.b(v.a.INVITE_TO_CHANNEL_FAIL, chatUser.name));
+                    this.i.q(v.b(v.a.INVITE_TO_CHANNEL_FAIL, chatUser.name));
                     return;
                 }
             }
@@ -95,279 +112,235 @@ public class a1 extends tx2 implements cb0 {
         }
         if (i == 13) {
             if (i2 == -14 || i2 == -9) {
-                this.u.q(v.a(v.a.CREATE_CHAT_BANNED));
+                this.i.q(v.a(v.a.CREATE_CHAT_BANNED));
                 return;
             }
             return;
         }
         if (i == 14) {
-            D();
+            w();
             return;
         }
         if (i == 38) {
             if (i2 < 0) {
-                this.u.q(v.a(v.a.ACCESS_SET_BANNED));
+                this.i.q(v.a(v.a.ACCESS_SET_BANNED));
                 return;
             } else {
-                D();
+                w();
                 return;
             }
         }
-        if ((obj instanceof Long) && ((Long) obj).longValue() == this.s && i == 37) {
-            F();
+        if ((obj instanceof Long) && ((Long) obj).longValue() == this.g && i == 37) {
+            y();
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void C(List list) {
-        this.q = new ArrayList(list);
-        this.p = new ArrayList(list);
-        this.u.q(v.b(v.a.USERS_LOADED, this.q));
+    public /* synthetic */ void v(List list) {
+        this.e = new ArrayList(list);
+        this.d = new ArrayList(list);
+        this.i.q(v.b(v.a.USERS_LOADED, this.e));
     }
 
-    private void F() {
-        this.o.e(this.s, new sx0() { // from class: jz
-            @Override // defpackage.sx0
+    private void y() {
+        this.c.e(this.g, new e21() { // from class: b00
+            @Override // defpackage.e21
             public final void a(Object obj) {
-                a1.this.C((List) obj);
+                a1.this.v((List) obj);
             }
         });
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void G(List list) {
-        this.u.q(v.b(v.a.SEARCH_USERS_LOADED, this.o.a(list, this.t)));
+    public void z(List list) {
+        this.i.q(v.b(v.a.SEARCH_USERS_LOADED, this.c.a(list, this.h)));
     }
 
-    private void s(qi0 qi0Var) {
-        if (this.r.contains(qi0Var)) {
-            this.r.remove(qi0Var);
-        } else {
-            this.r.add(qi0Var);
-        }
-        this.u.q(v.b(v.a.USERS_TO_ADD_COUNT_CHANGED, Boolean.valueOf(this.r.size() - qi0.a.values().length > 5)));
-    }
-
-    private void v(List list) {
-        ChatDialog J = this.n.J(this.s);
-        if (J == null) {
-            return;
-        }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            this.n.G(J, (qi0) it.next());
-        }
-    }
-
-    public void D() {
-        ChatDialog J = this.n.J(this.s);
-        if (J == null || J.isPreSubscribe() || J.isPrivate() || !J.hasPermissionAdmin()) {
-            return;
-        }
-        this.u.q(v.a(v.a.LOADING));
-        this.n.N(this.s);
-    }
-
-    public List E() {
-        ArrayList arrayList = new ArrayList();
-        for (qi0 qi0Var : this.q) {
-            if (qi0Var.d() == 2) {
-                Iterator it = this.p.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        arrayList.add(qi0Var);
-                        break;
-                    }
-                    if (qi0Var.id == ((qi0) it.next()).id) {
-                        break;
-                    }
-                }
-            }
-        }
-        ArrayList arrayList2 = new ArrayList();
-        for (qi0 qi0Var2 : this.p) {
-            if (qi0Var2.d() == 2) {
-                Iterator it2 = this.q.iterator();
-                while (true) {
-                    if (!it2.hasNext()) {
-                        arrayList2.add(qi0Var2);
-                        break;
-                    }
-                    if (qi0Var2.id == ((qi0) it2.next()).id) {
-                        break;
-                    }
-                }
-            }
-        }
-        ArrayList arrayList3 = new ArrayList();
-        for (qi0 qi0Var3 : this.p) {
-            if (!arrayList2.contains(qi0Var3)) {
-                arrayList3.add(qi0Var3);
-            }
-        }
-        for (qi0 qi0Var4 : this.q) {
-            if (!arrayList3.contains(qi0Var4)) {
-                arrayList3.add(qi0Var4);
-            }
-        }
-        return arrayList3;
-    }
-
-    public void H(qi0 qi0Var) {
-        ListIterator listIterator = this.q.listIterator();
+    public void A(dl0 dl0Var) {
+        ListIterator listIterator = this.e.listIterator();
         while (true) {
             if (!listIterator.hasNext()) {
                 break;
-            } else if (((qi0) listIterator.next()).id == qi0Var.id) {
+            } else if (((dl0) listIterator.next()).id == dl0Var.id) {
                 listIterator.remove();
                 break;
             }
         }
-        this.u.q(v.b(v.a.USERS_CHANGED, this.q));
-        s(qi0Var);
+        this.i.q(v.b(v.a.USERS_CHANGED, this.e));
+        l(dl0Var);
     }
 
-    public void I() {
+    public void B() {
         ArrayList arrayList = new ArrayList();
-        for (qi0 qi0Var : this.q) {
-            if (qi0Var.d() == 2) {
-                Iterator it = this.p.iterator();
+        for (dl0 dl0Var : this.e) {
+            if (dl0Var.d() == 2) {
+                Iterator it = this.d.iterator();
                 while (true) {
                     if (it.hasNext()) {
-                        if (qi0Var.id == ((qi0) it.next()).id) {
+                        if (dl0Var.id == ((dl0) it.next()).id) {
                             break;
                         }
                     } else {
-                        arrayList.add(qi0Var);
+                        arrayList.add(dl0Var);
                         break;
                     }
                 }
             }
         }
         ArrayList arrayList2 = new ArrayList();
-        for (qi0 qi0Var2 : this.p) {
-            if (qi0Var2.d() == 2) {
-                Iterator it2 = this.q.iterator();
+        for (dl0 dl0Var2 : this.d) {
+            if (dl0Var2.d() == 2) {
+                Iterator it2 = this.e.iterator();
                 while (true) {
                     if (it2.hasNext()) {
-                        if (qi0Var2.id == ((qi0) it2.next()).id) {
+                        if (dl0Var2.id == ((dl0) it2.next()).id) {
                             break;
                         }
                     } else {
-                        arrayList2.add(qi0Var2);
+                        arrayList2.add(dl0Var2);
                         break;
                     }
                 }
             }
         }
-        v(arrayList2);
-        A(arrayList);
+        o(arrayList2);
+        t(arrayList);
     }
 
-    public void J(String str) {
-        this.o.d(str, this.w);
+    public void C(String str) {
+        this.c.d(str, this.k);
     }
 
-    public a1 K(long j) {
-        this.s = j;
+    public a1 D(long j) {
+        this.g = j;
         return this;
     }
 
-    public a1 L(qi0.a aVar) {
-        this.t = aVar;
+    public a1 E(dl0.a aVar) {
+        this.h = aVar;
         return this;
     }
 
-    public a1 M(List list) {
-        this.p = new ArrayList(list);
-        this.q = new ArrayList(list);
-        this.r = new ArrayList(list);
-        this.u.q(v.b(v.a.USERS_LOADED, this.q));
+    public a1 F(List list) {
+        this.d = new ArrayList(list);
+        this.e = new ArrayList(list);
+        this.f = new ArrayList(list);
+        this.i.q(v.b(v.a.USERS_LOADED, this.e));
         return this;
     }
 
-    @Override // defpackage.cb0
-    public void c(p61 p61Var) {
-        bb0.f(this, p61Var);
-        Publisher.unsubscribe(1020, this.v);
+    public void G() {
+        Publisher.subscribe(1020, this.j);
     }
 
-    @Override // defpackage.cb0
-    public void d(p61 p61Var) {
-        bb0.e(this, p61Var);
-        Publisher.subscribe(1020, this.v);
+    public void H() {
+        Publisher.unsubscribe(1020, this.j);
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void e(p61 p61Var) {
-        bb0.c(this, p61Var);
+    public void j(dl0 dl0Var) {
+        this.e.add(dl0Var);
+        this.i.q(v.b(v.a.USERS_CHANGED, this.e));
+        l(dl0Var);
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void g(p61 p61Var) {
-        bb0.b(this, p61Var);
-    }
-
-    @Override // defpackage.cb0
-    public /* synthetic */ void j(p61 p61Var) {
-        bb0.d(this, p61Var);
-    }
-
-    @Override // defpackage.cb0
-    public /* synthetic */ void n(p61 p61Var) {
-        bb0.a(this, p61Var);
-    }
-
-    public void q(qi0 qi0Var) {
-        this.q.add(qi0Var);
-        this.u.q(v.b(v.a.USERS_CHANGED, this.q));
-        s(qi0Var);
-    }
-
-    public boolean r(qi0 qi0Var) {
-        ChatDialog J = this.n.J(this.s);
-        if (J == null || !J.hasPermissionModerator() || qi0Var.id == this.n.D()) {
+    public boolean k(dl0 dl0Var) {
+        ChatDialog J = this.b.J(this.g);
+        if (J == null || !J.hasPermissionModerator() || dl0Var.id == this.b.D()) {
             return false;
         }
-        if ((qi0Var.a()[0] & 4) == 0 || J.hasPermissionAdmin()) {
-            return (qi0Var.a()[0] & 2) == 0 || J.hasPermissionAdmin();
+        if ((dl0Var.a()[0] & 4) == 0 || J.hasPermissionAdmin()) {
+            return (dl0Var.a()[0] & 2) == 0 || J.hasPermissionAdmin();
         }
         return false;
     }
 
-    public boolean t(qi0 qi0Var) {
-        Iterator it = this.q.iterator();
+    public boolean m(dl0 dl0Var) {
+        Iterator it = this.e.iterator();
         while (it.hasNext()) {
-            if (qi0Var.id == ((qi0) it.next()).id) {
+            if (dl0Var.id == ((dl0) it.next()).id) {
                 return true;
             }
         }
         return false;
     }
 
-    public void u(qi0 qi0Var) {
-        this.n.R0(qi0Var);
+    public void n(dl0 dl0Var) {
+        this.b.R0(dl0Var);
     }
 
-    public void w(List list, qi0.a aVar) {
-        this.o.b(list, aVar);
-        this.o.b(this.p, aVar);
+    public void p(List list, dl0.a aVar) {
+        this.c.b(list, aVar);
+        this.c.b(this.d, aVar);
     }
 
-    public List x() {
-        return this.q;
+    public List q() {
+        return this.e;
     }
 
-    public String y(List list) {
+    public String r(List list) {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < list.size(); i++) {
-            qi0 qi0Var = (qi0) list.get(i);
-            sb.append(i != 0 ? ", " + qi0Var.name : qi0Var.name);
+            dl0 dl0Var = (dl0) list.get(i);
+            sb.append(i != 0 ? ", " + dl0Var.name : dl0Var.name);
         }
         return sb.toString();
     }
 
-    public androidx.lifecycle.q z() {
-        return this.u;
+    public androidx.lifecycle.q s() {
+        return this.i;
+    }
+
+    public void w() {
+        ChatDialog J = this.b.J(this.g);
+        if (J == null || J.isPreSubscribe() || J.isPrivate() || !J.hasPermissionAdmin()) {
+            return;
+        }
+        this.i.q(v.a(v.a.LOADING));
+        this.b.N(this.g);
+    }
+
+    public List x() {
+        ArrayList arrayList = new ArrayList();
+        for (dl0 dl0Var : this.e) {
+            if (dl0Var.d() == 2) {
+                Iterator it = this.d.iterator();
+                while (true) {
+                    if (!it.hasNext()) {
+                        arrayList.add(dl0Var);
+                        break;
+                    }
+                    if (dl0Var.id == ((dl0) it.next()).id) {
+                        break;
+                    }
+                }
+            }
+        }
+        ArrayList arrayList2 = new ArrayList();
+        for (dl0 dl0Var2 : this.d) {
+            if (dl0Var2.d() == 2) {
+                Iterator it2 = this.e.iterator();
+                while (true) {
+                    if (!it2.hasNext()) {
+                        arrayList2.add(dl0Var2);
+                        break;
+                    }
+                    if (dl0Var2.id == ((dl0) it2.next()).id) {
+                        break;
+                    }
+                }
+            }
+        }
+        ArrayList arrayList3 = new ArrayList();
+        for (dl0 dl0Var3 : this.d) {
+            if (!arrayList2.contains(dl0Var3)) {
+                arrayList3.add(dl0Var3);
+            }
+        }
+        for (dl0 dl0Var4 : this.e) {
+            if (!arrayList3.contains(dl0Var4)) {
+                arrayList3.add(dl0Var4);
+            }
+        }
+        return arrayList3;
     }
 }

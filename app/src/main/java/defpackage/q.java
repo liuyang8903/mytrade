@@ -1,19 +1,18 @@
 package defpackage;
 
-import java.util.Random;
+import java.util.AbstractSet;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class q extends x22 {
-    @Override // defpackage.x22
-    public int b() {
-        return d().nextInt();
+public abstract class q extends AbstractSet implements Set, c91 {
+    protected q() {
     }
 
-    @Override // defpackage.x22
-    public int c(int i) {
-        return d().nextInt(i);
-    }
+    public abstract int a();
 
-    public abstract Random d();
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.Set
+    public final /* bridge */ int size() {
+        return a();
+    }
 }

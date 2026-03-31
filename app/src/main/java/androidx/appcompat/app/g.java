@@ -5,9 +5,8 @@ import android.os.Build;
 import android.util.Log;
 import android.util.LongSparseArray;
 import java.lang.reflect.Field;
-import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class g {
     private static Field a;
@@ -25,37 +24,9 @@ abstract class g {
             return;
         }
         if (i >= 24) {
-            d(resources);
-        } else if (i >= 23) {
             c(resources);
         } else {
             b(resources);
-        }
-    }
-
-    private static void b(Resources resources) {
-        Map map;
-        if (!b) {
-            try {
-                Field declaredField = Resources.class.getDeclaredField("mDrawableCache");
-                a = declaredField;
-                declaredField.setAccessible(true);
-            } catch (NoSuchFieldException e2) {
-                Log.e("ResourcesFlusher", "Could not retrieve Resources#mDrawableCache field", e2);
-            }
-            b = true;
-        }
-        Field field = a;
-        if (field != null) {
-            try {
-                map = (Map) field.get(resources);
-            } catch (IllegalAccessException e3) {
-                Log.e("ResourcesFlusher", "Could not retrieve value from Resources#mDrawableCache", e3);
-                map = null;
-            }
-            if (map != null) {
-                map.clear();
-            }
         }
     }
 
@@ -65,7 +36,7 @@ abstract class g {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    private static void c(android.content.res.Resources r4) {
+    private static void b(android.content.res.Resources r4) {
         /*
             boolean r0 = androidx.appcompat.app.g.b
             java.lang.String r1 = "ResourcesFlusher"
@@ -98,13 +69,13 @@ abstract class g {
             if (r4 != 0) goto L30
             return
         L30:
-            e(r4)
+            d(r4)
             return
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.g.c(android.content.res.Resources):void");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.g.b(android.content.res.Resources):void");
     }
 
-    private static void d(Resources resources) {
+    private static void c(Resources resources) {
         Object obj;
         if (!h) {
             try {
@@ -149,11 +120,11 @@ abstract class g {
             }
         }
         if (obj2 != null) {
-            e(obj2);
+            d(obj2);
         }
     }
 
-    private static void e(Object obj) {
+    private static void d(Object obj) {
         LongSparseArray longSparseArray;
         if (!d) {
             try {

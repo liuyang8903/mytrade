@@ -2,13 +2,13 @@ package androidx.lifecycle;
 
 import androidx.lifecycle.a;
 import androidx.lifecycle.i;
-import defpackage.p61;
+import defpackage.ob1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class u implements l {
     private final Object m;
-    private final a.C0023a n;
+    private final a.C0022a n;
 
     u(Object obj) {
         this.m = obj;
@@ -16,7 +16,7 @@ class u implements l {
     }
 
     @Override // androidx.lifecycle.l
-    public void b(p61 p61Var, i.a aVar) {
-        this.n.a(p61Var, aVar, this.m);
+    public void b(ob1 ob1Var, i.a aVar) {
+        this.n.a(ob1Var, aVar, this.m);
     }
 }

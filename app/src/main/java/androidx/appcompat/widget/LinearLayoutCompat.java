@@ -9,10 +9,10 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.LinearLayout;
-import defpackage.ix2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class LinearLayoutCompat extends ViewGroup {
     private int A;
@@ -31,7 +31,7 @@ public class LinearLayoutCompat extends ViewGroup {
     private int y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends LinearLayout.LayoutParams {
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
@@ -349,7 +349,7 @@ public class LinearLayoutCompat extends ViewGroup {
     */
     void s(int r22, int r23, int r24, int r25) {
         /*
-            Method dump skipped, instructions count: 319
+            Method dump skipped, instructions count: 321
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.LinearLayoutCompat.s(int, int, int, int):void");
@@ -511,7 +511,7 @@ public class LinearLayoutCompat extends ViewGroup {
             r3 = r2
         L6e:
             int r5 = r11.getLayoutDirection()
-            int r3 = defpackage.iu0.b(r3, r5)
+            int r3 = defpackage.my0.b(r3, r5)
             r3 = r3 & 7
             if (r3 == r9) goto L88
             r5 = 5
@@ -568,14 +568,14 @@ public class LinearLayoutCompat extends ViewGroup {
         measureChildWithMargins(view, i2, i3, i4, i5);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:180:0x0460  */
+    /* JADX WARN: Removed duplicated region for block: B:180:0x0461  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     void v(int r39, int r40) {
         /*
-            Method dump skipped, instructions count: 1293
+            Method dump skipped, instructions count: 1294
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.LinearLayoutCompat.v(int, int):void");
@@ -585,15 +585,15 @@ public class LinearLayoutCompat extends ViewGroup {
         return 0;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:46:0x0155  */
-    /* JADX WARN: Removed duplicated region for block: B:51:0x015f  */
+    /* JADX WARN: Removed duplicated region for block: B:46:0x0156  */
+    /* JADX WARN: Removed duplicated region for block: B:51:0x0160  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     void x(int r28, int r29) {
         /*
-            Method dump skipped, instructions count: 878
+            Method dump skipped, instructions count: 879
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.LinearLayoutCompat.x(int, int):void");
@@ -605,27 +605,27 @@ public class LinearLayoutCompat extends ViewGroup {
         this.n = -1;
         this.o = 0;
         this.q = 8388659;
-        int[] iArr = v22.k1;
+        int[] iArr = fc2.k1;
         e0 v = e0.v(context, attributeSet, iArr, i, 0);
-        ix2.o0(this, context, iArr, attributeSet, v.r(), i, 0);
-        int k = v.k(v22.m1, -1);
+        ab3.h0(this, context, iArr, attributeSet, v.r(), i, 0);
+        int k = v.k(fc2.m1, -1);
         if (k >= 0) {
             setOrientation(k);
         }
-        int k2 = v.k(v22.l1, -1);
+        int k2 = v.k(fc2.l1, -1);
         if (k2 >= 0) {
             setGravity(k2);
         }
-        boolean a = v.a(v22.n1, true);
+        boolean a = v.a(fc2.n1, true);
         if (!a) {
             setBaselineAligned(a);
         }
-        this.s = v.i(v22.p1, -1.0f);
-        this.n = v.k(v22.o1, -1);
-        this.t = v.a(v22.s1, false);
-        setDividerDrawable(v.g(v22.q1));
-        this.z = v.k(v22.t1, 0);
-        this.A = v.f(v22.r1, 0);
+        this.s = v.i(fc2.p1, -1.0f);
+        this.n = v.k(fc2.o1, -1);
+        this.t = v.a(fc2.s1, false);
+        setDividerDrawable(v.g(fc2.q1));
+        this.z = v.k(fc2.t1, 0);
+        this.A = v.f(fc2.r1, 0);
         v.x();
     }
 }

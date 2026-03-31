@@ -4,6 +4,7 @@
         android:textAppearance="@style/TextAppearance.AppCompat.Body2"
         android:gravity="start|center_vertical"
         android:id="@+id/design_menu_item_text"
+        android:duplicateParentState="true"
         android:layout_width="0dp"
         android:layout_height="match_parent"
         android:maxLines="1"

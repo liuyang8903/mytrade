@@ -4,13 +4,13 @@ import android.accounts.Account;
 import android.accounts.AccountManager;
 import android.accounts.AuthenticatorException;
 import android.accounts.OperationCanceledException;
-import defpackage.c70;
+import defpackage.i80;
 import java.io.IOException;
 import java.util.Calendar;
 import java.util.Locale;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class o extends h5 {
     private long c;
@@ -66,7 +66,7 @@ public final class o extends h5 {
         if (bool != null) {
             return bool.booleanValue();
         }
-        if (c70.a(this.a.f(), "android.permission.GET_ACCOUNTS") != 0) {
+        if (i80.a(this.a.f(), "android.permission.GET_ACCOUNTS") != 0) {
             this.a.b().y().a("Permission error checking for dasher/unicorn accounts");
             this.g = a;
             this.f = Boolean.FALSE;

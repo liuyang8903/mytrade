@@ -4,15 +4,15 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import androidx.customview.view.AbsSavedState;
-import defpackage.uf2;
+import defpackage.br2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ExtendableSavedState extends AbsSavedState {
     public static final Parcelable.Creator<ExtendableSavedState> CREATOR = new a();
-    public final uf2 o;
+    public final br2 o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Parcelable.ClassLoaderCreator {
         a() {
         }
@@ -61,7 +61,7 @@ public class ExtendableSavedState extends AbsSavedState {
 
     public ExtendableSavedState(Parcelable parcelable) {
         super(parcelable);
-        this.o = new uf2();
+        this.o = new br2();
     }
 
     private ExtendableSavedState(Parcel parcel, ClassLoader classLoader) {
@@ -71,7 +71,7 @@ public class ExtendableSavedState extends AbsSavedState {
         parcel.readStringArray(strArr);
         Bundle[] bundleArr = new Bundle[readInt];
         parcel.readTypedArray(bundleArr, Bundle.CREATOR);
-        this.o = new uf2(readInt);
+        this.o = new br2(readInt);
         for (int i = 0; i < readInt; i++) {
             this.o.put(strArr[i], bundleArr[i]);
         }

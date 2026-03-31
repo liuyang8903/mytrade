@@ -1,30 +1,25 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.we2;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class df2 extends ww1 implements m41 {
-    public static final df2 c = new df2();
+final class df2 extends z71 {
+    private final s80 q;
 
-    private df2() {
-        super(ph.v(ef2.a));
+    public df2(s80 s80Var) {
+        this.q = s80Var;
     }
 
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.f
-    /* renamed from: g, reason: merged with bridge method [inline-methods] */
-    public int e(short[] sArr) {
-        v11.e(sArr, "<this>");
-        return sArr.length;
+    @Override // defpackage.z71
+    public boolean w() {
+        return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.ww1
-    /* renamed from: h, reason: merged with bridge method [inline-methods] */
-    public void f(m40 m40Var, short[] sArr, int i) {
-        v11.e(m40Var, "encoder");
-        v11.e(sArr, "content");
-        for (int i2 = 0; i2 < i; i2++) {
-            m40Var.r(a(), i2, sArr[i2]);
-        }
+    @Override // defpackage.z71
+    public void x(Throwable th) {
+        s80 s80Var = this.q;
+        we2.a aVar = we2.n;
+        s80Var.resumeWith(we2.b(b83.a));
     }
 }

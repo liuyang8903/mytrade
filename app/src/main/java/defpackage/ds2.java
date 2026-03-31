@@ -1,36 +1,45 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ds2 implements wr2 {
-    private final zr2 a;
-    private final String b;
-    private final gi0 c;
-    private final rr2 d;
-    private final es2 e;
+public abstract class ds2 {
+    private static final Object a = new Object();
 
-    ds2(zr2 zr2Var, String str, gi0 gi0Var, rr2 rr2Var, es2 es2Var) {
-        this.a = zr2Var;
-        this.b = str;
-        this.c = gi0Var;
-        this.d = rr2Var;
-        this.e = es2Var;
+    public static final Object c(cs2 cs2Var, int i) {
+        Object obj;
+        k61.e(cs2Var, "<this>");
+        int a2 = t70.a(cs2Var.n, cs2Var.p, i);
+        if (a2 < 0 || (obj = cs2Var.o[a2]) == a) {
+            return null;
+        }
+        return obj;
     }
 
-    @Override // defpackage.wr2
-    public void a(gj0 gj0Var) {
-        c(gj0Var, new ls2() { // from class: cs2
-            @Override // defpackage.ls2
-            public final void a(Exception exc) {
-                ds2.b(exc);
+    public static final Object d(cs2 cs2Var, int i, Object obj) {
+        Object obj2;
+        k61.e(cs2Var, "<this>");
+        int a2 = t70.a(cs2Var.n, cs2Var.p, i);
+        return (a2 < 0 || (obj2 = cs2Var.o[a2]) == a) ? obj : obj2;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final void e(cs2 cs2Var) {
+        int i = cs2Var.p;
+        int[] iArr = cs2Var.n;
+        Object[] objArr = cs2Var.o;
+        int i2 = 0;
+        for (int i3 = 0; i3 < i; i3++) {
+            Object obj = objArr[i3];
+            if (obj != a) {
+                if (i3 != i2) {
+                    iArr[i2] = iArr[i3];
+                    objArr[i2] = obj;
+                    objArr[i3] = null;
+                }
+                i2++;
             }
-        });
-    }
-
-    public void c(gj0 gj0Var, ls2 ls2Var) {
-        this.e.a(sb2.a().e(this.a).c(gj0Var).f(this.b).d(this.d).b(this.c).a(), ls2Var);
-    }
-
-    public static /* synthetic */ void b(Exception exc) {
+        }
+        cs2Var.m = false;
+        cs2Var.p = i2;
     }
 }

@@ -1,118 +1,35 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Bitmap;
-import android.widget.ImageView;
-import java.util.concurrent.ExecutorService;
-import net.metaquotes.channels.ChatDialog;
-import net.metaquotes.channels.Publisher;
-import net.metaquotes.channels.d2;
+import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class gd0 extends wb {
-    private d2 d;
-    private final ExecutorService e;
-    final ty1 f = new ty1() { // from class: ed0
-        @Override // defpackage.ty1
-        public final void a(int i, int i2, Object obj) {
-            gd0.this.m(i, i2, obj);
-        }
-    };
+public final class gd0 implements do0 {
+    private final y72 a;
+    private final y72 b;
+    private final y72 c;
+    private final y72 d;
+    private final y72 e;
 
-    public gd0(ExecutorService executorService) {
-        this.e = executorService;
+    public gd0(y72 y72Var, y72 y72Var2, y72 y72Var3, y72 y72Var4, y72 y72Var5) {
+        this.a = y72Var;
+        this.b = y72Var2;
+        this.c = y72Var3;
+        this.d = y72Var4;
+        this.e = y72Var5;
     }
 
-    private Context l() {
-        ImageView imageView = (ImageView) this.b.get();
-        if (imageView != null) {
-            return imageView.getContext();
-        }
-        return null;
+    public static gd0 a(y72 y72Var, y72 y72Var2, y72 y72Var3, y72 y72Var4, y72 y72Var5) {
+        return new gd0(y72Var, y72Var2, y72Var3, y72Var4, y72Var5);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void m(int i, int i2, Object obj) {
-        Object obj2;
-        if (((i == 1 && i2 == 32) || i == 2) && (obj2 = this.a) != null && (obj instanceof Long) && obj.equals(Long.valueOf(((ChatDialog) obj2).id))) {
-            q(true);
-        }
+    public static fd0 c(Executor executor, mb mbVar, xi3 xi3Var, em0 em0Var, gx2 gx2Var) {
+        return new fd0(executor, mbVar, xi3Var, em0Var, gx2Var);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void n(fb fbVar) {
-        if (d()) {
-            ((ImageView) this.b.get()).setImageDrawable(fbVar);
-        }
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void o(boolean z) {
-        h("dal-", ((ChatDialog) this.a).id);
-        if (d()) {
-            p();
-            Bitmap a0 = this.d.a0((ChatDialog) this.a);
-            if (a0 == null) {
-                a0 = mm.c(this.d, (ChatDialog) this.a);
-            }
-            if (a0 == null && !z) {
-                this.d.D0((ChatDialog) this.a);
-            }
-            String a = jd0.a((ChatDialog) this.a);
-            String b = ns2.b(a);
-            Context l = l();
-            if (l == null) {
-                return;
-            }
-            final fb fbVar = new fb(l, b, a, a0);
-            ob1.a().c(new Runnable() { // from class: fd0
-                @Override // java.lang.Runnable
-                public final void run() {
-                    gd0.this.n(fbVar);
-                }
-            });
-        }
-    }
-
-    private void p() {
-        ChatDialog J = this.d.J(((ChatDialog) this.a).id);
-        if (J != null) {
-            this.a = J;
-        }
-    }
-
-    private void q(final boolean z) {
-        this.e.execute(new Runnable() { // from class: dd0
-            @Override // java.lang.Runnable
-            public final void run() {
-                gd0.this.o(z);
-            }
-        });
-    }
-
-    @Override // defpackage.wb
-    public void a() {
-        q(false);
-    }
-
-    @Override // defpackage.wb
-    public boolean d() {
-        return super.d() && this.a != null;
-    }
-
-    @Override // defpackage.wb
-    protected void f() {
-        Publisher.subscribe(1020, this.f);
-    }
-
-    @Override // defpackage.wb
-    protected void g() {
-        Publisher.unsubscribe(1020, this.f);
-    }
-
-    protected gd0 r(d2 d2Var) {
-        this.d = d2Var;
-        return this;
+    @Override // defpackage.y72
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public fd0 get() {
+        return c((Executor) this.a.get(), (mb) this.b.get(), (xi3) this.c.get(), (em0) this.d.get(), (gx2) this.e.get());
     }
 }

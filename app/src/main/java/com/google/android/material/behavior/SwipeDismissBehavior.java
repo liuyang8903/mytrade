@@ -5,15 +5,15 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.m1;
-import defpackage.qx2;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.f1;
+import defpackage.hb3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Behavior<V> {
-    qx2 m;
+    hb3 m;
     private boolean n;
     private boolean o;
     private boolean q;
@@ -22,10 +22,10 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
     float s = 0.5f;
     float t = 0.0f;
     float u = 0.5f;
-    private final qx2.c v = new a();
+    private final hb3.c v = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends qx2.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends hb3.c {
         private int a;
         private int b = -1;
 
@@ -36,7 +36,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
             if (f == 0.0f) {
                 return Math.abs(view.getLeft() - this.a) >= Math.round(((float) view.getWidth()) * SwipeDismissBehavior.this.s);
             }
-            boolean z = ix2.C(view) == 1;
+            boolean z = view.getLayoutDirection() == 1;
             int i = SwipeDismissBehavior.this.r;
             if (i == 2) {
                 return true;
@@ -55,12 +55,12 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
             return false;
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int a(View view, int i, int i2) {
             int width;
             int width2;
             int width3;
-            boolean z = ix2.C(view) == 1;
+            boolean z = view.getLayoutDirection() == 1;
             int i3 = SwipeDismissBehavior.this.r;
             if (i3 == 0) {
                 if (z) {
@@ -85,17 +85,17 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
             return SwipeDismissBehavior.L(width, i, width2);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int b(View view, int i, int i2) {
             return view.getTop();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int d(View view) {
             return view.getWidth();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void i(View view, int i) {
             this.b = i;
             this.a = view.getLeft();
@@ -107,12 +107,12 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void j(int i) {
             SwipeDismissBehavior.this.getClass();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void k(View view, int i, int i2, int i3, int i4) {
             float width = view.getWidth() * SwipeDismissBehavior.this.t;
             float width2 = view.getWidth() * SwipeDismissBehavior.this.u;
@@ -126,7 +126,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void l(View view, float f, float f2) {
             int i;
             boolean z;
@@ -148,39 +148,39 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
                 z = false;
             }
             if (SwipeDismissBehavior.this.m.P(i, view.getTop())) {
-                ix2.i0(view, new c(view, z));
+                view.postOnAnimation(new c(view, z));
             } else if (z) {
                 SwipeDismissBehavior.this.getClass();
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean m(View view, int i) {
             int i2 = this.b;
             return (i2 == -1 || i2 == i) && SwipeDismissBehavior.this.J(view);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements m1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements f1 {
         b() {
         }
 
-        @Override // defpackage.m1
-        public boolean a(View view, m1.a aVar) {
+        @Override // defpackage.f1
+        public boolean a(View view, f1.a aVar) {
             if (!SwipeDismissBehavior.this.J(view)) {
                 return false;
             }
-            boolean z = ix2.C(view) == 1;
+            boolean z = view.getLayoutDirection() == 1;
             int i = SwipeDismissBehavior.this.r;
-            ix2.a0(view, (!(i == 0 && z) && (i != 1 || z)) ? view.getWidth() : -view.getWidth());
+            ab3.T(view, (!(i == 0 && z) && (i != 1 || z)) ? view.getWidth() : -view.getWidth());
             view.setAlpha(0.0f);
             SwipeDismissBehavior.this.getClass();
             return true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c implements Runnable {
         private final View m;
         private final boolean n;
@@ -192,9 +192,9 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
 
         @Override // java.lang.Runnable
         public void run() {
-            qx2 qx2Var = SwipeDismissBehavior.this.m;
-            if (qx2Var != null && qx2Var.n(true)) {
-                ix2.i0(this.m, this);
+            hb3 hb3Var = SwipeDismissBehavior.this.m;
+            if (hb3Var != null && hb3Var.n(true)) {
+                this.m.postOnAnimation(this);
             } else if (this.n) {
                 SwipeDismissBehavior.this.getClass();
             }
@@ -211,7 +211,7 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
 
     private void M(ViewGroup viewGroup) {
         if (this.m == null) {
-            this.m = this.q ? qx2.o(viewGroup, this.p, this.v) : qx2.p(viewGroup, this.v);
+            this.m = this.q ? hb3.o(viewGroup, this.p, this.v) : hb3.p(viewGroup, this.v);
         }
     }
 
@@ -220,9 +220,9 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
     }
 
     private void R(View view) {
-        ix2.k0(view, 1048576);
+        ab3.d0(view, 1048576);
         if (J(view)) {
-            ix2.m0(view, j1.a.y, null, new b());
+            ab3.f0(view, c1.a.y, null, new b());
         }
     }
 
@@ -276,8 +276,8 @@ public class SwipeDismissBehavior<V extends View> extends CoordinatorLayout.Beha
     @Override // androidx.coordinatorlayout.widget.CoordinatorLayout.Behavior
     public boolean p(CoordinatorLayout coordinatorLayout, View view, int i) {
         boolean p = super.p(coordinatorLayout, view, i);
-        if (ix2.A(view) == 0) {
-            ix2.A0(view, 1);
+        if (view.getImportantForAccessibility() == 0) {
+            view.setImportantForAccessibility(1);
             R(view);
         }
         return p;

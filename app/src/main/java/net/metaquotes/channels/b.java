@@ -7,41 +7,42 @@ import android.text.TextUtils;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.PopupWindow;
-import defpackage.aa2;
-import defpackage.c12;
-import defpackage.c22;
-import defpackage.et0;
-import defpackage.f52;
-import defpackage.p12;
-import defpackage.pf1;
+import defpackage.af2;
+import defpackage.ag2;
+import defpackage.ix0;
+import defpackage.ma2;
+import defpackage.mb2;
+import defpackage.nl1;
+import defpackage.wk2;
+import defpackage.za2;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.channels.ChatSearchView;
 import net.metaquotes.channels.SearchView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class b extends PopupWindow implements SearchView.b, AdapterView.OnItemClickListener, ChatSearchView.b {
     private ChatSearchView m;
     private View n;
     private List o;
-    private final d2 p;
+    private final e2 p;
     private final long q;
-    private final f52 r;
+    private final af2 r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements f52 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements af2 {
         a() {
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         public void b(Exception exc) {
             if (b.this.m != null) {
                 b.this.m.e(new ArrayList());
             }
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void a(List list) {
             if (b.this.m != null) {
@@ -50,23 +51,23 @@ class b extends PopupWindow implements SearchView.b, AdapterView.OnItemClickList
         }
     }
 
-    b(Context context, d2 d2Var, long j) {
+    b(Context context, e2 e2Var, long j) {
         super(context);
         this.r = new a();
-        this.p = d2Var;
+        this.p = e2Var;
         this.q = j;
-        View inflate = View.inflate(context, p12.J, null);
+        View inflate = View.inflate(context, za2.I, null);
         setContentView(inflate);
         setTouchable(true);
         setFocusable(true);
         setOutsideTouchable(true);
-        setAnimationStyle(c22.a);
+        setAnimationStyle(mb2.a);
         setHeight(-2);
         setWidth(300);
         Resources resources = context.getResources();
         if (resources != null) {
-            setBackgroundDrawable(new j2(resources, 0, pf1.b(2.0f), pf1.b(5.0f), pf1.b(5.0f)));
-            setWidth((int) pf1.b(300.0f));
+            setBackgroundDrawable(new ag2(resources, 0, nl1.b(2.0f), nl1.b(5.0f), nl1.b(5.0f)));
+            setWidth((int) nl1.b(300.0f));
         }
         c(inflate, null);
     }
@@ -77,13 +78,13 @@ class b extends PopupWindow implements SearchView.b, AdapterView.OnItemClickList
     }
 
     public void c(View view, Bundle bundle) {
-        SearchView searchView = (SearchView) view.findViewById(c12.q1);
+        SearchView searchView = (SearchView) view.findViewById(ma2.l1);
         if (searchView != null) {
             searchView.b("", true);
             searchView.setOnQueryTextListener(this);
         }
-        this.m = (ChatSearchView) view.findViewById(c12.x0);
-        this.n = view.findViewById(c12.i2);
+        this.m = (ChatSearchView) view.findViewById(ma2.u0);
+        this.n = view.findViewById(ma2.d2);
         ChatSearchView chatSearchView = this.m;
         if (chatSearchView != null) {
             chatSearchView.setMql5Chat(this.p);
@@ -130,11 +131,11 @@ class b extends PopupWindow implements SearchView.b, AdapterView.OnItemClickList
             str = str.trim();
         }
         if (str != null && str.length() >= 3) {
-            this.p.r(new aa2(str, this.r));
+            this.p.r(new wk2(str, this.r));
             return true;
         }
         if (TextUtils.isEmpty(str)) {
-            this.p.r(new et0(4, c12.x0));
+            this.p.r(new ix0(4, ma2.u0));
             return true;
         }
         d(null);

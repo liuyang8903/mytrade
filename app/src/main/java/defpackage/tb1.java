@@ -1,7 +1,16 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class tb1 {
-    public static String a = "net.metaquotes.metatrader4.ui.a";
+    public static final void a(int i) {
+        if (i >= 1) {
+            return;
+        }
+        throw new IllegalArgumentException(("Expected positive parallelism level, but got " + i).toString());
+    }
+
+    public static final m90 b(m90 m90Var, String str) {
+        return str != null ? new vo1(m90Var, str) : m90Var;
+    }
 }

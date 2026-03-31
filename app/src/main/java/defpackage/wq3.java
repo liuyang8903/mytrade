@@ -1,25 +1,34 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.List;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.auth.api.identity.SignInPassword;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wq3 extends sc3 {
-    private final ob3 o;
-
-    public wq3(ob3 ob3Var) {
-        super("internal.eventLogger");
-        this.o = ob3Var;
+public final class wq3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        String str = null;
+        String str2 = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                str = oi2.p(parcel, C);
+            } else if (v != 2) {
+                oi2.K(parcel, C);
+            } else {
+                str2 = oi2.p(parcel, C);
+            }
+        }
+        oi2.u(parcel, L);
+        return new SignInPassword(str, str2);
     }
 
-    @Override // defpackage.sc3
-    public final nd3 a(rl3 rl3Var, List list) {
-        en3.h(this.m, 3, list);
-        String f = rl3Var.b((nd3) list.get(0)).f();
-        long a = (long) en3.a(rl3Var.b((nd3) list.get(1)).e().doubleValue());
-        nd3 b = rl3Var.b((nd3) list.get(2));
-        this.o.e(f, a, b instanceof fd3 ? en3.g((fd3) b) : new HashMap());
-        return nd3.e;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new SignInPassword[i];
     }
 }

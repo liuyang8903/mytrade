@@ -1,10 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class uk {
-    public static final uk a = new uk();
+import net.metaquotes.analytics.Analytics;
 
-    private uk() {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class uk implements l4 {
+    @Override // defpackage.l4
+    public void a(String str) {
+        b(new o4(str));
+    }
+
+    @Override // defpackage.l4
+    public void b(o4 o4Var) {
+        Analytics.sendEvent(o4Var);
     }
 }

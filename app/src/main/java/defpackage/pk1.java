@@ -1,203 +1,251 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.Context;
-import android.content.ContextWrapper;
-import android.content.Intent;
-import android.os.Bundle;
-import android.os.Parcelable;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class pk1 {
-    private final Context a;
-    private final bj1 b;
-    private final Activity c;
-    private final Intent d;
-    private zk1 e;
-    private final List f;
-    private Bundle g;
+    private static final pk1 p = new a().a();
+    private final long a;
+    private final String b;
+    private final String c;
+    private final c d;
+    private final d e;
+    private final String f;
+    private final String g;
+    private final int h;
+    private final int i;
+    private final String j;
+    private final long k;
+    private final b l;
+    private final String m;
+    private final long n;
+    private final String o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        private final int a;
-        private final Bundle b;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        private long a = 0;
+        private String b = "";
+        private String c = "";
+        private c d = c.UNKNOWN;
+        private d e = d.UNKNOWN_OS;
+        private String f = "";
+        private String g = "";
+        private int h = 0;
+        private int i = 0;
+        private String j = "";
+        private long k = 0;
+        private b l = b.UNKNOWN_EVENT;
+        private String m = "";
+        private long n = 0;
+        private String o = "";
 
-        public a(int i, Bundle bundle) {
-            this.a = i;
-            this.b = bundle;
+        a() {
         }
 
-        public final Bundle a() {
-            return this.b;
+        public pk1 a() {
+            return new pk1(this.a, this.b, this.c, this.d, this.e, this.f, this.g, this.h, this.i, this.j, this.k, this.l, this.m, this.n, this.o);
         }
 
-        public final int b() {
-            return this.a;
+        public a b(String str) {
+            this.m = str;
+            return this;
         }
-    }
 
-    public pk1(Context context) {
-        Intent launchIntentForPackage;
-        v11.e(context, "context");
-        this.a = context;
-        this.b = new bj1(context);
-        Activity activity = (Activity) wb2.l(wb2.p(wb2.d(context, new lr0() { // from class: nk1
-            @Override // defpackage.lr0
-            public final Object g(Object obj) {
-                Context c;
-                c = pk1.c((Context) obj);
-                return c;
-            }
-        }), new lr0() { // from class: ok1
-            @Override // defpackage.lr0
-            public final Object g(Object obj) {
-                Activity d;
-                d = pk1.d((Context) obj);
-                return d;
-            }
-        }));
-        this.c = activity;
-        if (activity != null) {
-            launchIntentForPackage = new Intent(context, activity.getClass());
-        } else {
-            launchIntentForPackage = context.getPackageManager().getLaunchIntentForPackage(context.getPackageName());
-            if (launchIntentForPackage == null) {
-                launchIntentForPackage = new Intent();
-            }
+        public a c(String str) {
+            this.g = str;
+            return this;
         }
-        launchIntentForPackage.addFlags(268468224);
-        this.d = launchIntentForPackage;
-        this.f = new ArrayList();
-    }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final Context c(Context context) {
-        v11.e(context, "it");
-        ContextWrapper contextWrapper = context instanceof ContextWrapper ? (ContextWrapper) context : null;
-        if (contextWrapper != null) {
-            return contextWrapper.getBaseContext();
+        public a d(String str) {
+            this.o = str;
+            return this;
         }
-        return null;
-    }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final Activity d(Context context) {
-        v11.e(context, "it");
-        if (context instanceof Activity) {
-            return (Activity) context;
+        public a e(b bVar) {
+            this.l = bVar;
+            return this;
         }
-        return null;
-    }
 
-    private final void g() {
-        ArrayList arrayList = new ArrayList();
-        ArrayList<? extends Parcelable> arrayList2 = new ArrayList<>();
-        sk1 sk1Var = null;
-        for (a aVar : this.f) {
-            int b = aVar.b();
-            Bundle a2 = aVar.a();
-            sk1 h = h(b);
-            if (h == null) {
-                throw new IllegalArgumentException("Navigation destination " + sk1.r.d(this.b, b) + " cannot be found in the navigation graph " + this.e);
-            }
-            for (int i : h.k(sk1Var)) {
-                arrayList.add(Integer.valueOf(i));
-                arrayList2.add(a2);
-            }
-            sk1Var = h;
+        public a f(String str) {
+            this.c = str;
+            return this;
         }
-        this.d.putExtra("android-support-nav:controller:deepLinkIds", j10.n0(arrayList));
-        this.d.putParcelableArrayListExtra("android-support-nav:controller:deepLinkArgs", arrayList2);
-    }
 
-    private final sk1 h(int i) {
-        y7 y7Var = new y7();
-        zk1 zk1Var = this.e;
-        v11.b(zk1Var);
-        y7Var.add(zk1Var);
-        while (!y7Var.isEmpty()) {
-            sk1 sk1Var = (sk1) y7Var.removeFirst();
-            if (sk1Var.s() == i) {
-                return sk1Var;
-            }
-            if (sk1Var instanceof zk1) {
-                Iterator it = ((zk1) sk1Var).iterator();
-                while (it.hasNext()) {
-                    y7Var.add((sk1) it.next());
-                }
-            }
+        public a g(String str) {
+            this.b = str;
+            return this;
         }
-        return null;
-    }
 
-    public static /* synthetic */ pk1 k(pk1 pk1Var, int i, Bundle bundle, int i2, Object obj) {
-        if ((i2 & 2) != 0) {
-            bundle = null;
+        public a h(c cVar) {
+            this.d = cVar;
+            return this;
         }
-        return pk1Var.j(i, bundle);
-    }
 
-    private final void l() {
-        Iterator it = this.f.iterator();
-        while (it.hasNext()) {
-            int b = ((a) it.next()).b();
-            if (h(b) == null) {
-                throw new IllegalArgumentException("Navigation destination " + sk1.r.d(this.b, b) + " cannot be found in the navigation graph " + this.e);
-            }
+        public a i(String str) {
+            this.f = str;
+            return this;
+        }
+
+        public a j(int i) {
+            this.h = i;
+            return this;
+        }
+
+        public a k(long j) {
+            this.a = j;
+            return this;
+        }
+
+        public a l(d dVar) {
+            this.e = dVar;
+            return this;
+        }
+
+        public a m(String str) {
+            this.j = str;
+            return this;
+        }
+
+        public a n(int i) {
+            this.i = i;
+            return this;
         }
     }
 
-    public final pk1 e(int i, Bundle bundle) {
-        this.f.add(new a(i, bundle));
-        if (this.e != null) {
-            l();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum b implements n72 {
+        UNKNOWN_EVENT(0),
+        MESSAGE_DELIVERED(1),
+        MESSAGE_OPEN(2);
+
+        private final int m;
+
+        b(int i) {
+            this.m = i;
         }
-        return this;
+
+        @Override // defpackage.n72
+        public int a() {
+            return this.m;
+        }
     }
 
-    public final ln2 f() {
-        if (this.e == null) {
-            throw new IllegalStateException("You must call setGraph() before constructing the deep link");
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum c implements n72 {
+        UNKNOWN(0),
+        DATA_MESSAGE(1),
+        TOPIC(2),
+        DISPLAY_NOTIFICATION(3);
+
+        private final int m;
+
+        c(int i) {
+            this.m = i;
         }
-        if (this.f.isEmpty()) {
-            throw new IllegalStateException("You must call setDestination() or addDestination() before constructing the deep link");
+
+        @Override // defpackage.n72
+        public int a() {
+            return this.m;
         }
-        g();
-        ln2 f = ln2.k(this.a).f(new Intent(this.d));
-        v11.d(f, "addNextIntentWithParentStack(...)");
-        int m = f.m();
-        for (int i = 0; i < m; i++) {
-            Intent l = f.l(i);
-            if (l != null) {
-                l.putExtra("android-support-nav:controller:deepLinkIntent", this.d);
-            }
-        }
-        return f;
     }
 
-    public final pk1 i(Bundle bundle) {
-        this.g = bundle;
-        this.d.putExtra("android-support-nav:controller:deepLinkExtras", bundle);
-        return this;
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum d implements n72 {
+        UNKNOWN_OS(0),
+        ANDROID(1),
+        IOS(2),
+        WEB(3);
 
-    public final pk1 j(int i, Bundle bundle) {
-        this.f.clear();
-        this.f.add(new a(i, bundle));
-        if (this.e != null) {
-            l();
+        private final int m;
+
+        d(int i) {
+            this.m = i;
         }
-        return this;
+
+        @Override // defpackage.n72
+        public int a() {
+            return this.m;
+        }
     }
 
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public pk1(ij1 ij1Var) {
-        this(ij1Var.t());
-        v11.e(ij1Var, "navController");
-        this.e = ij1Var.x();
+    pk1(long j, String str, String str2, c cVar, d dVar, String str3, String str4, int i, int i2, String str5, long j2, b bVar, String str6, long j3, String str7) {
+        this.a = j;
+        this.b = str;
+        this.c = str2;
+        this.d = cVar;
+        this.e = dVar;
+        this.f = str3;
+        this.g = str4;
+        this.h = i;
+        this.i = i2;
+        this.j = str5;
+        this.k = j2;
+        this.l = bVar;
+        this.m = str6;
+        this.n = j3;
+        this.o = str7;
+    }
+
+    public static a p() {
+        return new a();
+    }
+
+    public String a() {
+        return this.m;
+    }
+
+    public long b() {
+        return this.k;
+    }
+
+    public long c() {
+        return this.n;
+    }
+
+    public String d() {
+        return this.g;
+    }
+
+    public String e() {
+        return this.o;
+    }
+
+    public b f() {
+        return this.l;
+    }
+
+    public String g() {
+        return this.c;
+    }
+
+    public String h() {
+        return this.b;
+    }
+
+    public c i() {
+        return this.d;
+    }
+
+    public String j() {
+        return this.f;
+    }
+
+    public int k() {
+        return this.h;
+    }
+
+    public long l() {
+        return this.a;
+    }
+
+    public d m() {
+        return this.e;
+    }
+
+    public String n() {
+        return this.j;
+    }
+
+    public int o() {
+        return this.i;
     }
 }

@@ -10,17 +10,17 @@ import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.transition.Transition;
-import defpackage.a12;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.ka2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangeClipBounds extends Transition {
     private static final String[] Z = {"android:clipBounds:clip"};
     static final Rect a0 = new Rect();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a extends AnimatorListenerAdapter implements Transition.g {
         private final Rect a;
         private final Rect b;
         private final View c;
@@ -31,30 +31,30 @@ public class ChangeClipBounds extends Transition {
             this.b = rect2;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
             Rect clipBounds = this.c.getClipBounds();
             if (clipBounds == null) {
                 clipBounds = ChangeClipBounds.a0;
             }
-            this.c.setTag(a12.e, clipBounds);
+            this.c.setTag(ka2.e, clipBounds);
             this.c.setClipBounds(this.b);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
             View view = this.c;
-            int i = a12.e;
+            int i = ka2.e;
             this.c.setClipBounds((Rect) view.getTag(i));
             this.c.setTag(i, null);
         }
@@ -73,15 +73,15 @@ public class ChangeClipBounds extends Transition {
             }
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
         }
     }
@@ -90,12 +90,12 @@ public class ChangeClipBounds extends Transition {
         super(context, attributeSet);
     }
 
-    private void o0(y yVar, boolean z) {
+    private void t0(y yVar, boolean z) {
         View view = yVar.b;
         if (view.getVisibility() == 8) {
             return;
         }
-        Rect rect = z ? (Rect) view.getTag(a12.e) : null;
+        Rect rect = z ? (Rect) view.getTag(ka2.e) : null;
         if (rect == null) {
             rect = view.getClipBounds();
         }
@@ -107,22 +107,22 @@ public class ChangeClipBounds extends Transition {
     }
 
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return Z;
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar, false);
+    public void m(y yVar) {
+        t0(yVar, false);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
-        o0(yVar, true);
+    public void p(y yVar) {
+        t0(yVar, true);
     }
 
     @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
         if (yVar == null || yVar2 == null || !yVar.a.containsKey("android:clipBounds:clip") || !yVar2.a.containsKey("android:clipBounds:clip")) {
             return null;
         }
@@ -140,7 +140,7 @@ public class ChangeClipBounds extends Transition {
         ObjectAnimator ofObject = ObjectAnimator.ofObject(yVar2.b, (Property<View, V>) c0.c, new m(new Rect()), rect3, rect4);
         a aVar = new a(yVar2.b, rect, rect2);
         ofObject.addListener(aVar);
-        b(aVar);
+        a(aVar);
         return ofObject;
     }
 }

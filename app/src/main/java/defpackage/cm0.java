@@ -1,11 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface cm0 {
-    String a();
+public abstract class cm0 {
+    private static final sw2 a = new sw2("REMOVED_TASK");
+    private static final sw2 b = new sw2("CLOSED_EMPTY");
 
-    String b();
-
-    String c();
+    public static final long c(long j) {
+        if (j <= 0) {
+            return 0L;
+        }
+        if (j >= 9223372036854L) {
+            return Long.MAX_VALUE;
+        }
+        return j * 1000000;
+    }
 }

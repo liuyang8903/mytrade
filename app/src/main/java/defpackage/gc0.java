@@ -1,52 +1,61 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.Map;
+import android.content.Context;
+import android.view.View;
+import androidx.constraintlayout.motion.widget.MotionLayout;
+import java.nio.CharBuffer;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class gc0 {
-    static final String e = e91.i("DelayedWorkTracker");
-    final b92 a;
-    private final l62 b;
-    private final s00 c;
-    private final Map d = new HashMap();
+public abstract class gc0 {
+    public static String a() {
+        StackTraceElement stackTraceElement = new Throwable().getStackTrace()[1];
+        return ".(" + stackTraceElement.getFileName() + ":" + stackTraceElement.getLineNumber() + ") " + stackTraceElement.getMethodName() + "()";
+    }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements Runnable {
-        final /* synthetic */ a43 m;
+    public static String b() {
+        StackTraceElement stackTraceElement = new Throwable().getStackTrace()[1];
+        return ".(" + stackTraceElement.getFileName() + ":" + stackTraceElement.getLineNumber() + ")";
+    }
 
-        a(a43 a43Var) {
-            this.m = a43Var;
+    public static String c(Context context, int i) {
+        if (i == -1) {
+            return "UNKNOWN";
         }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            e91.e().a(gc0.e, "Scheduling work " + this.m.a);
-            gc0.this.a.e(this.m);
+        try {
+            return context.getResources().getResourceEntryName(i);
+        } catch (Exception unused) {
+            return "?" + i;
         }
     }
 
-    public gc0(b92 b92Var, l62 l62Var, s00 s00Var) {
-        this.a = b92Var;
-        this.b = l62Var;
-        this.c = s00Var;
+    public static String d(View view) {
+        try {
+            return view.getContext().getResources().getResourceEntryName(view.getId());
+        } catch (Exception unused) {
+            return "UNKNOWN";
+        }
     }
 
-    public void a(a43 a43Var, long j) {
-        Runnable runnable = (Runnable) this.d.remove(a43Var.a);
-        if (runnable != null) {
-            this.b.b(runnable);
-        }
-        a aVar = new a(a43Var);
-        this.d.put(a43Var.a, aVar);
-        this.b.a(j - this.c.a(), aVar);
+    public static String e(MotionLayout motionLayout, int i) {
+        return f(motionLayout, i, -1);
     }
 
-    public void b(String str) {
-        Runnable runnable = (Runnable) this.d.remove(str);
-        if (runnable != null) {
-            this.b.b(runnable);
+    public static String f(MotionLayout motionLayout, int i, int i2) {
+        int length;
+        if (i == -1) {
+            return "UNDEFINED";
         }
+        String resourceEntryName = motionLayout.getContext().getResources().getResourceEntryName(i);
+        if (i2 == -1) {
+            return resourceEntryName;
+        }
+        if (resourceEntryName.length() > i2) {
+            resourceEntryName = resourceEntryName.replaceAll("([^_])[aeiou]+", "$1");
+        }
+        if (resourceEntryName.length() <= i2 || (length = resourceEntryName.replaceAll("[^_]", "").length()) <= 0) {
+            return resourceEntryName;
+        }
+        return resourceEntryName.replaceAll(CharBuffer.allocate((resourceEntryName.length() - i2) / length).toString().replace((char) 0, '.') + "_", "_");
     }
 }

@@ -8,10 +8,10 @@ import android.view.ActionMode;
 import android.view.MotionEvent;
 import android.view.View;
 import android.widget.FrameLayout;
-import defpackage.d12;
-import defpackage.v22;
+import defpackage.fc2;
+import defpackage.na2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ActionBarContainer extends FrameLayout {
     private boolean m;
@@ -25,7 +25,7 @@ public class ActionBarContainer extends FrameLayout {
     boolean u;
     private int v;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         public static void a(ActionBarContainer actionBarContainer) {
             actionBarContainer.invalidateOutline();
@@ -35,14 +35,14 @@ public class ActionBarContainer extends FrameLayout {
     public ActionBarContainer(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setBackground(new b(this));
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.a);
-        this.q = obtainStyledAttributes.getDrawable(v22.b);
-        this.r = obtainStyledAttributes.getDrawable(v22.d);
-        this.v = obtainStyledAttributes.getDimensionPixelSize(v22.j, -1);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.a);
+        this.q = obtainStyledAttributes.getDrawable(fc2.b);
+        this.r = obtainStyledAttributes.getDrawable(fc2.d);
+        this.v = obtainStyledAttributes.getDimensionPixelSize(fc2.j, -1);
         boolean z = true;
-        if (getId() == d12.N) {
+        if (getId() == na2.N) {
             this.t = true;
-            this.s = obtainStyledAttributes.getDrawable(v22.c);
+            this.s = obtainStyledAttributes.getDrawable(fc2.c);
         }
         obtainStyledAttributes.recycle();
         if (!this.t ? this.q != null || this.r != null : this.s != null) {
@@ -102,8 +102,8 @@ public class ActionBarContainer extends FrameLayout {
     @Override // android.view.View
     public void onFinishInflate() {
         super.onFinishInflate();
-        this.o = findViewById(d12.a);
-        this.p = findViewById(d12.f);
+        this.o = findViewById(na2.a);
+        this.p = findViewById(na2.f);
     }
 
     @Override // android.view.View
@@ -136,9 +136,8 @@ public class ActionBarContainer extends FrameLayout {
             Drawable drawable2 = this.s;
             if (drawable2 != null) {
                 drawable2.setBounds(0, 0, getMeasuredWidth(), getMeasuredHeight());
-            } else {
-                z2 = false;
             }
+            z2 = z3;
         } else {
             if (this.q != null) {
                 if (this.o.getVisibility() == 0) {
@@ -154,11 +153,10 @@ public class ActionBarContainer extends FrameLayout {
                 z3 = true;
             }
             this.u = z4;
-            if (!z4 || (drawable = this.r) == null) {
-                z2 = z3;
-            } else {
+            if (z4 && (drawable = this.r) != null) {
                 drawable.setBounds(view.getLeft(), view.getTop(), view.getRight(), view.getBottom());
             }
+            z2 = z3;
         }
         if (z2) {
             invalidate();

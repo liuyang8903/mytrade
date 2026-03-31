@@ -1,11 +1,29 @@
 package defpackage;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class y42 implements my1 {
-    public static t42 a(x42 x42Var, Context context) {
-        return (t42) nw1.d(x42Var.a(context));
+public abstract class y42 {
+    public static void a(boolean z, String str) {
+        if (!z) {
+            throw new IllegalArgumentException(str);
+        }
+    }
+
+    public static Object b(Object obj) {
+        obj.getClass();
+        return obj;
+    }
+
+    public static Object c(Object obj, String str) {
+        if (obj != null) {
+            return obj;
+        }
+        throw new NullPointerException(str);
+    }
+
+    public static void d(boolean z, String str) {
+        if (!z) {
+            throw new IllegalStateException(str);
+        }
     }
 }

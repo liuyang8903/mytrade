@@ -1,47 +1,45 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.res.ColorStateList;
+import android.graphics.PorterDuff;
+import android.widget.ImageView;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class o21 extends n21 {
+public abstract class o21 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        public static final a a = new a();
-        public static final Integer b;
-
-        static {
-            Integer num;
-            Object obj;
-            Integer num2 = null;
-            try {
-                obj = Class.forName("android.os.Build$VERSION").getField("SDK_INT").get(null);
-            } catch (Throwable unused) {
-            }
-            if (obj instanceof Integer) {
-                num = (Integer) obj;
-                if (num != null && num.intValue() > 0) {
-                    num2 = num;
-                }
-                b = num2;
-            }
-            num = null;
-            if (num != null) {
-                num2 = num;
-            }
-            b = num2;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static class a {
+        static ColorStateList a(ImageView imageView) {
+            return imageView.getImageTintList();
         }
 
-        private a() {
+        static PorterDuff.Mode b(ImageView imageView) {
+            return imageView.getImageTintMode();
+        }
+
+        static void c(ImageView imageView, ColorStateList colorStateList) {
+            imageView.setImageTintList(colorStateList);
+        }
+
+        static void d(ImageView imageView, PorterDuff.Mode mode) {
+            imageView.setImageTintMode(mode);
         }
     }
 
-    private final boolean c(int i) {
-        Integer num = a.b;
-        return num == null || num.intValue() >= i;
+    public static ColorStateList a(ImageView imageView) {
+        return a.a(imageView);
     }
 
-    @Override // defpackage.hu1
-    public x22 b() {
-        return c(34) ? new ku1() : super.b();
+    public static PorterDuff.Mode b(ImageView imageView) {
+        return a.b(imageView);
+    }
+
+    public static void c(ImageView imageView, ColorStateList colorStateList) {
+        a.c(imageView, colorStateList);
+    }
+
+    public static void d(ImageView imageView, PorterDuff.Mode mode) {
+        a.d(imageView, mode);
     }
 }

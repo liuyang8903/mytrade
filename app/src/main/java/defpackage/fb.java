@@ -1,172 +1,148 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Bitmap;
-import android.graphics.BitmapShader;
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.LinearGradient;
-import android.graphics.Matrix;
-import android.graphics.Paint;
-import android.graphics.Rect;
-import android.graphics.RectF;
-import android.graphics.Shader;
-import android.graphics.drawable.Drawable;
-import android.text.TextUtils;
-import net.metaquotes.channels.ChatUser;
+import defpackage.rm2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class fb extends Drawable {
-    private static final Rect i = new Rect();
-    private static final RectF j = new RectF();
-    private final Paint a;
-    private final Shader b;
-    private String c;
-    private final Context d;
-    private final int e;
-    private final int f;
-    private boolean g;
-    private Bitmap h;
+final class fb extends rm2 {
+    private final p43 a;
+    private final String b;
+    private final tl0 c;
+    private final i43 d;
+    private final tk0 e;
 
-    public fb(Context context, String str, String str2, Bitmap bitmap) {
-        Paint paint = new Paint();
-        this.a = paint;
-        this.c = "";
-        this.g = true;
-        this.d = context;
-        this.h = bitmap;
-        paint.setAntiAlias(true);
-        if (bitmap != null) {
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            this.b = new BitmapShader(bitmap, tileMode, tileMode);
-            int max = Math.max(bitmap.getWidth(), bitmap.getHeight());
-            this.e = max;
-            this.f = max;
-        } else {
-            int b = (int) pf1.b(48.0f);
-            this.e = b;
-            this.f = b;
-            this.c = str;
-            int[] generateAvatar = ChatUser.generateAvatar(str2);
-            this.b = new LinearGradient(0.0f, 0.0f, 0.0f, b, generateAvatar[0], generateAvatar[1], Shader.TileMode.CLAMP);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends rm2.a {
+        private p43 a;
+        private String b;
+        private tl0 c;
+        private i43 d;
+        private tk0 e;
+
+        b() {
         }
-        setBounds(0, 0, this.e, this.f);
-        if (bitmap == null || bitmap.getWidth() == bitmap.getHeight()) {
-            return;
+
+        @Override // rm2.a
+        public rm2 a() {
+            String str = "";
+            if (this.a == null) {
+                str = " transportContext";
+            }
+            if (this.b == null) {
+                str = str + " transportName";
+            }
+            if (this.c == null) {
+                str = str + " event";
+            }
+            if (this.d == null) {
+                str = str + " transformer";
+            }
+            if (this.e == null) {
+                str = str + " encoding";
+            }
+            if (str.isEmpty()) {
+                return new fb(this.a, this.b, this.c, this.d, this.e);
+            }
+            throw new IllegalStateException("Missing required properties:" + str);
         }
-        Matrix matrix = new Matrix();
-        float min = Math.min(bitmap.getWidth(), bitmap.getHeight());
-        float max2 = Math.max(bitmap.getWidth(), bitmap.getHeight());
-        float f = max2 / min;
-        matrix.postScale(f, f);
-        matrix.postTranslate((max2 - (bitmap.getWidth() * f)) / 2.0f, (max2 - (bitmap.getHeight() * f)) / 2.0f);
-        this.b.setLocalMatrix(matrix);
-    }
 
-    public Bitmap a() {
-        return this.h;
-    }
-
-    public void b() {
-        this.g = true;
-        invalidateSelf();
-    }
-
-    public void c() {
-        this.g = false;
-        invalidateSelf();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void draw(Canvas canvas) {
-        int intrinsicWidth = getIntrinsicWidth() / 2;
-        int intrinsicHeight = getIntrinsicHeight() / 2;
-        this.a.setShader(this.b);
-        if (this.g) {
-            canvas.drawCircle(intrinsicWidth, intrinsicHeight, Math.min(intrinsicWidth, intrinsicHeight), this.a);
-        } else {
-            float b = pf1.b(2.0f) / (canvas.getWidth() / getIntrinsicWidth());
-            RectF rectF = j;
-            rectF.set(0.0f, 0.0f, getIntrinsicWidth(), getIntrinsicHeight());
-            canvas.drawRoundRect(rectF, b, b, this.a);
+        @Override // rm2.a
+        rm2.a b(tk0 tk0Var) {
+            if (tk0Var == null) {
+                throw new NullPointerException("Null encoding");
+            }
+            this.e = tk0Var;
+            return this;
         }
-        this.a.setColor(-1);
-        this.a.setTextSize(this.f / 3.0f);
-        this.a.setShader(null);
-        this.a.setTypeface(qo0.a(3, this.d));
-        Paint paint = this.a;
-        String str = this.c;
-        paint.getTextBounds(str, 0, str.length(), i);
-        this.a.setColor(-1);
-        canvas.drawText(this.c, intrinsicWidth - (r7.width() / 2.0f), intrinsicHeight - ((this.a.ascent() + this.a.descent()) / 2.0f), this.a);
+
+        @Override // rm2.a
+        rm2.a c(tl0 tl0Var) {
+            if (tl0Var == null) {
+                throw new NullPointerException("Null event");
+            }
+            this.c = tl0Var;
+            return this;
+        }
+
+        @Override // rm2.a
+        rm2.a d(i43 i43Var) {
+            if (i43Var == null) {
+                throw new NullPointerException("Null transformer");
+            }
+            this.d = i43Var;
+            return this;
+        }
+
+        @Override // rm2.a
+        public rm2.a e(p43 p43Var) {
+            if (p43Var == null) {
+                throw new NullPointerException("Null transportContext");
+            }
+            this.a = p43Var;
+            return this;
+        }
+
+        @Override // rm2.a
+        public rm2.a f(String str) {
+            if (str == null) {
+                throw new NullPointerException("Null transportName");
+            }
+            this.b = str;
+            return this;
+        }
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicHeight() {
-        return this.f;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicWidth() {
+    @Override // defpackage.rm2
+    public tk0 b() {
         return this.e;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public int getOpacity() {
-        return -3;
+    @Override // defpackage.rm2
+    tl0 c() {
+        return this.c;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void setAlpha(int i2) {
-        this.a.setAlpha(i2);
+    @Override // defpackage.rm2
+    i43 e() {
+        return this.d;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void setColorFilter(ColorFilter colorFilter) {
-        this.a.setColorFilter(colorFilter);
-    }
-
-    public fb(Context context, String str, String str2) {
-        Paint paint = new Paint();
-        this.a = paint;
-        this.c = "";
-        this.g = true;
-        this.d = context;
-        paint.setAntiAlias(true);
-        int b = (int) pf1.b(48.0f);
-        this.e = b;
-        this.f = b;
-        int[] generateAvatar = ChatUser.generateAvatar(str2);
-        this.c = str;
-        if (TextUtils.isEmpty(str2)) {
-            this.b = new LinearGradient(0.0f, 0.0f, 0.0f, b, -2236963, -2236963, Shader.TileMode.CLAMP);
-        } else {
-            this.b = new LinearGradient(0.0f, 0.0f, 0.0f, b, generateAvatar[0], generateAvatar[1], Shader.TileMode.CLAMP);
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        setBounds(0, 0, b, b);
+        if (obj instanceof rm2) {
+            rm2 rm2Var = (rm2) obj;
+            if (this.a.equals(rm2Var.f()) && this.b.equals(rm2Var.g()) && this.c.equals(rm2Var.c()) && this.d.equals(rm2Var.e()) && this.e.equals(rm2Var.b())) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    public fb(Context context, Bitmap bitmap) {
-        Paint paint = new Paint();
-        this.a = paint;
-        this.c = "";
-        this.g = true;
-        this.d = context;
-        this.h = bitmap;
-        paint.setAntiAlias(true);
-        if (bitmap != null) {
-            Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-            this.b = new BitmapShader(bitmap, tileMode, tileMode);
-            this.e = bitmap.getWidth();
-            this.f = bitmap.getHeight();
-        } else {
-            int b = (int) pf1.b(48.0f);
-            this.e = b;
-            this.f = b;
-            int[] generateAvatar = ChatUser.generateAvatar(null);
-            this.b = new LinearGradient(0.0f, 0.0f, 0.0f, b, generateAvatar[0], generateAvatar[1], Shader.TileMode.CLAMP);
-        }
-        setBounds(0, 0, this.e, this.f);
+    @Override // defpackage.rm2
+    public p43 f() {
+        return this.a;
+    }
+
+    @Override // defpackage.rm2
+    public String g() {
+        return this.b;
+    }
+
+    public int hashCode() {
+        return ((((((((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode()) * 1000003) ^ this.c.hashCode()) * 1000003) ^ this.d.hashCode()) * 1000003) ^ this.e.hashCode();
+    }
+
+    public String toString() {
+        return "SendRequest{transportContext=" + this.a + ", transportName=" + this.b + ", event=" + this.c + ", transformer=" + this.d + ", encoding=" + this.e + "}";
+    }
+
+    private fb(p43 p43Var, String str, tl0 tl0Var, i43 i43Var, tk0 tk0Var) {
+        this.a = p43Var;
+        this.b = str;
+        this.c = tl0Var;
+        this.d = i43Var;
+        this.e = tk0Var;
     }
 }

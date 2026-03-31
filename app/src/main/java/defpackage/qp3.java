@@ -1,40 +1,63 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+import java.util.Objects;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class qp3 extends yp3 {
-    private final int r;
+final class qp3 extends rp3 {
+    final transient int o;
+    final transient int p;
+    final /* synthetic */ rp3 q;
 
-    qp3(byte[] bArr, int i, int i2) {
-        super(bArr);
-        bq3.p(0, i2, bArr.length);
-        this.r = i2;
+    qp3(rp3 rp3Var, int i, int i2) {
+        Objects.requireNonNull(rp3Var);
+        this.q = rp3Var;
+        this.o = i;
+        this.p = i2;
     }
 
-    @Override // defpackage.yp3, defpackage.bq3
-    public final byte d(int i) {
-        int i2 = this.r;
-        if (((i2 - (i + 1)) | i) >= 0) {
-            return this.q[i];
-        }
-        if (i < 0) {
-            throw new ArrayIndexOutOfBoundsException("Index < 0: " + i);
-        }
-        throw new ArrayIndexOutOfBoundsException("Index > length: " + i + ", " + i2);
+    @Override // defpackage.op3
+    final Object[] a() {
+        return this.q.a();
     }
 
-    @Override // defpackage.yp3, defpackage.bq3
-    final byte f(int i) {
-        return this.q[i];
+    @Override // defpackage.op3
+    final int d() {
+        return this.q.d() + this.o;
     }
 
-    @Override // defpackage.yp3, defpackage.bq3
-    public final int h() {
-        return this.r;
+    @Override // defpackage.op3
+    final int f() {
+        return this.q.d() + this.o + this.p;
     }
 
-    @Override // defpackage.yp3
-    protected final int v() {
-        return 0;
+    @Override // java.util.List
+    public final Object get(int i) {
+        kp3.a(i, this.p, "index");
+        return this.q.get(i + this.o);
+    }
+
+    @Override // defpackage.op3
+    final boolean i() {
+        return true;
+    }
+
+    @Override // defpackage.rp3
+    /* renamed from: m */
+    public final rp3 subList(int i, int i2) {
+        kp3.c(i, i2, this.p);
+        int i3 = this.o;
+        return this.q.subList(i + i3, i2 + i3);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
+    public final int size() {
+        return this.p;
+    }
+
+    @Override // defpackage.rp3, java.util.List
+    public final /* bridge */ /* synthetic */ List subList(int i, int i2) {
+        return subList(i, i2);
     }
 }

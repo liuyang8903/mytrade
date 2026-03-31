@@ -1,18 +1,11 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.view.DisplayCutout;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class lg3 {
-    private static final ig3 a;
-    private static volatile ig3 b;
-
-    static {
-        kg3 kg3Var = new kg3(null);
-        a = kg3Var;
-        b = kg3Var;
-    }
-
-    public static ig3 a() {
-        return b;
+public abstract /* synthetic */ class lg3 {
+    public static /* bridge */ /* synthetic */ DisplayCutout a(Object obj) {
+        return (DisplayCutout) obj;
     }
 }

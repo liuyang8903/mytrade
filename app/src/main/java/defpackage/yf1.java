@@ -1,18 +1,28 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import net.metaquotes.metatrader4.R;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class yf1 extends rf1 {
-    public static final yf1 c = new yf1();
+public final class yf1 {
+    public static final yf1 a = new yf1();
 
     private yf1() {
-        super(4, 5);
     }
 
-    @Override // defpackage.rf1
-    public void a(hk2 hk2Var) {
-        v11.e(hk2Var, "db");
-        hk2Var.o("ALTER TABLE workspec ADD COLUMN `trigger_content_update_delay` INTEGER NOT NULL DEFAULT -1");
-        hk2Var.o("ALTER TABLE workspec ADD COLUMN `trigger_max_content_delay` INTEGER NOT NULL DEFAULT -1");
+    public final hr1 a(qr1 qr1Var) {
+        k61.e(qr1Var, "inflater");
+        hr1 b = qr1Var.b(R.navigation.mt4);
+        b.K(qr1Var.b(R.navigation.channels));
+        b.K(qr1Var.b(R.navigation.tablet));
+        b.K(qr1Var.b(R.navigation.stub));
+        b.K(qr1Var.b(R.navigation.accounts));
+        b.K(qr1Var.b(R.navigation.mailbox));
+        b.K(qr1Var.b(R.navigation.news));
+        b.K(qr1Var.b(R.navigation.quotes));
+        b.K(qr1Var.b(R.navigation.trade));
+        b.K(qr1Var.b(R.navigation.charts));
+        b.K(qr1Var.b(R.navigation.journal));
+        return b;
     }
 }

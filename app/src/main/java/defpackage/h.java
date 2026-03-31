@@ -1,39 +1,39 @@
 package defpackage;
 
-import defpackage.z70;
+import defpackage.f90;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class h implements z70.b {
-    private final z70.c m;
+public abstract class h implements f90.b {
+    private final f90.c m;
 
-    public h(z70.c cVar) {
-        v11.e(cVar, "key");
+    public h(f90.c cVar) {
+        k61.e(cVar, "key");
         this.m = cVar;
     }
 
-    @Override // defpackage.z70
-    public z70 N(z70 z70Var) {
-        return z70.b.a.d(this, z70Var);
+    @Override // defpackage.f90
+    public /* bridge */ f90 A(f90.c cVar) {
+        return f90.b.a.c(this, cVar);
     }
 
-    @Override // z70.b, defpackage.z70
-    public z70.b b(z70.c cVar) {
-        return z70.b.a.b(this, cVar);
+    @Override // defpackage.f90
+    public /* bridge */ f90 U(f90 f90Var) {
+        return f90.b.a.d(this, f90Var);
     }
 
-    @Override // z70.b
-    public z70.c getKey() {
+    @Override // f90.b, defpackage.f90
+    public /* bridge */ f90.b c(f90.c cVar) {
+        return f90.b.a.b(this, cVar);
+    }
+
+    @Override // f90.b
+    public f90.c getKey() {
         return this.m;
     }
 
-    @Override // defpackage.z70
-    public Object s(Object obj, zr0 zr0Var) {
-        return z70.b.a.a(this, obj, zr0Var);
-    }
-
-    @Override // defpackage.z70
-    public z70 v(z70.c cVar) {
-        return z70.b.a.c(this, cVar);
+    @Override // defpackage.f90
+    public /* bridge */ Object x(Object obj, bw0 bw0Var) {
+        return f90.b.a.a(this, obj, bw0Var);
     }
 }

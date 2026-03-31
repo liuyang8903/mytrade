@@ -1,153 +1,178 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.List;
+import android.app.Activity;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class le3 extends de3 {
-    protected le3() {
-        this.a.add(yf3.APPLY);
-        this.a.add(yf3.BLOCK);
-        this.a.add(yf3.BREAK);
-        this.a.add(yf3.CASE);
-        this.a.add(yf3.DEFAULT);
-        this.a.add(yf3.CONTINUE);
-        this.a.add(yf3.DEFINE_FUNCTION);
-        this.a.add(yf3.FN);
-        this.a.add(yf3.IF);
-        this.a.add(yf3.QUOTE);
-        this.a.add(yf3.RETURN);
-        this.a.add(yf3.SWITCH);
-        this.a.add(yf3.TERNARY);
+public final class le3 implements je3 {
+    public static final a d = new a(null);
+    private final jg3 b;
+    private final ae3 c;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
     }
 
-    private static nd3 c(rl3 rl3Var, List list) {
-        en3.i(yf3.FN.name(), 2, list);
-        nd3 b = rl3Var.b((nd3) list.get(0));
-        nd3 b2 = rl3Var.b((nd3) list.get(1));
-        if (!(b2 instanceof bc3)) {
-            throw new IllegalArgumentException(String.format("FN requires an ArrayValue of parameter names found %s", b2.getClass().getCanonicalName()));
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends nw2 implements bw0 {
+        Object n;
+        Object o;
+        int p;
+        private /* synthetic */ Object q;
+        final /* synthetic */ Activity s;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        b(Activity activity, s80 s80Var) {
+            super(2, s80Var);
+            this.s = activity;
         }
-        List v = ((bc3) b2).v();
-        List arrayList = new ArrayList();
-        if (list.size() > 2) {
-            arrayList = list.subList(2, list.size());
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public static final void r(ek ekVar, hg3 hg3Var) {
+            k61.d(hg3Var, "info");
+            ekVar.r(hg3Var);
         }
-        return new kd3(b.f(), v, arrayList, rl3Var);
+
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            b bVar = le3.this.new b(this.s, s80Var);
+            bVar.q = obj;
+            return bVar;
+        }
+
+        /* JADX WARN: Code restructure failed: missing block: B:18:0x0090, code lost:
+        
+            if (r5.a(r10, r9) == r0) goto L26;
+         */
+        /* JADX WARN: Removed duplicated region for block: B:11:0x0072  */
+        /* JADX WARN: Removed duplicated region for block: B:14:0x0073  */
+        /* JADX WARN: Removed duplicated region for block: B:17:0x007e A[Catch: all -> 0x001f, TRY_LEAVE, TryCatch #0 {all -> 0x001f, blocks: (B:7:0x001a, B:9:0x0064, B:15:0x0076, B:17:0x007e, B:25:0x0036, B:27:0x0060), top: B:2:0x0008 }] */
+        /* JADX WARN: Removed duplicated region for block: B:19:0x0093  */
+        /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:18:0x0090 -> B:8:0x001d). Please report as a decompilation issue!!! */
+        @Override // defpackage.hc
+        /*
+            Code decompiled incorrectly, please refer to instructions dump.
+            To view partially-correct code enable 'Show inconsistent code' option in preferences
+        */
+        public final java.lang.Object invokeSuspend(java.lang.Object r10) {
+            /*
+                r9 = this;
+                java.lang.Object r0 = defpackage.l61.e()
+                int r1 = r9.p
+                r2 = 2
+                r3 = 1
+                if (r1 == 0) goto L3a
+                if (r1 == r3) goto L2a
+                if (r1 != r2) goto L22
+                java.lang.Object r1 = r9.o
+                ok r1 = (defpackage.ok) r1
+                java.lang.Object r4 = r9.n
+                a70 r4 = (defpackage.a70) r4
+                java.lang.Object r5 = r9.q
+                or0 r5 = (defpackage.or0) r5
+                defpackage.bf2.b(r10)     // Catch: java.lang.Throwable -> L1f
+            L1d:
+                r10 = r5
+                goto L64
+            L1f:
+                r10 = move-exception
+                goto L9f
+            L22:
+                java.lang.IllegalStateException r10 = new java.lang.IllegalStateException
+                java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
+                r10.<init>(r0)
+                throw r10
+            L2a:
+                java.lang.Object r1 = r9.o
+                ok r1 = (defpackage.ok) r1
+                java.lang.Object r4 = r9.n
+                a70 r4 = (defpackage.a70) r4
+                java.lang.Object r5 = r9.q
+                or0 r5 = (defpackage.or0) r5
+                defpackage.bf2.b(r10)     // Catch: java.lang.Throwable -> L1f
+                goto L76
+            L3a:
+                defpackage.bf2.b(r10)
+                java.lang.Object r10 = r9.q
+                or0 r10 = (defpackage.or0) r10
+                th r1 = defpackage.th.n
+                r4 = 4
+                r5 = 10
+                r6 = 0
+                ek r1 = defpackage.pk.b(r5, r1, r6, r4, r6)
+                me3 r4 = new me3
+                r4.<init>()
+                le3 r5 = defpackage.le3.this
+                ae3 r5 = defpackage.le3.b(r5)
+                android.app.Activity r6 = r9.s
+                v62 r7 = new v62
+                r7.<init>()
+                r5.a(r6, r7, r4)
+                ok r1 = r1.iterator()     // Catch: java.lang.Throwable -> L1f
+            L64:
+                r9.q = r10     // Catch: java.lang.Throwable -> L1f
+                r9.n = r4     // Catch: java.lang.Throwable -> L1f
+                r9.o = r1     // Catch: java.lang.Throwable -> L1f
+                r9.p = r3     // Catch: java.lang.Throwable -> L1f
+                java.lang.Object r5 = r1.b(r9)     // Catch: java.lang.Throwable -> L1f
+                if (r5 != r0) goto L73
+                goto L92
+            L73:
+                r8 = r5
+                r5 = r10
+                r10 = r8
+            L76:
+                java.lang.Boolean r10 = (java.lang.Boolean) r10     // Catch: java.lang.Throwable -> L1f
+                boolean r10 = r10.booleanValue()     // Catch: java.lang.Throwable -> L1f
+                if (r10 == 0) goto L93
+                java.lang.Object r10 = r1.next()     // Catch: java.lang.Throwable -> L1f
+                hg3 r10 = (defpackage.hg3) r10     // Catch: java.lang.Throwable -> L1f
+                r9.q = r5     // Catch: java.lang.Throwable -> L1f
+                r9.n = r4     // Catch: java.lang.Throwable -> L1f
+                r9.o = r1     // Catch: java.lang.Throwable -> L1f
+                r9.p = r2     // Catch: java.lang.Throwable -> L1f
+                java.lang.Object r10 = r5.a(r10, r9)     // Catch: java.lang.Throwable -> L1f
+                if (r10 != r0) goto L1d
+            L92:
+                return r0
+            L93:
+                le3 r10 = defpackage.le3.this
+                ae3 r10 = defpackage.le3.b(r10)
+                r10.b(r4)
+                b83 r10 = defpackage.b83.a
+                return r10
+            L9f:
+                le3 r0 = defpackage.le3.this
+                ae3 r0 = defpackage.le3.b(r0)
+                r0.b(r4)
+                throw r10
+            */
+            throw new UnsupportedOperationException("Method not decompiled: le3.b.invokeSuspend(java.lang.Object):java.lang.Object");
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: q, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(or0 or0Var, s80 s80Var) {
+            return ((b) create(or0Var, s80Var)).invokeSuspend(b83.a);
+        }
     }
 
-    @Override // defpackage.de3
-    public final nd3 a(String str, rl3 rl3Var, List list) {
-        yf3 yf3Var = yf3.ADD;
-        int ordinal = en3.e(str).ordinal();
-        if (ordinal == 2) {
-            en3.h(yf3.APPLY.name(), 3, list);
-            nd3 b = rl3Var.b((nd3) list.get(0));
-            String f = rl3Var.b((nd3) list.get(1)).f();
-            nd3 b2 = rl3Var.b((nd3) list.get(2));
-            if (!(b2 instanceof bc3)) {
-                throw new IllegalArgumentException(String.format("Function arguments for Apply are not a list found %s", b2.getClass().getCanonicalName()));
-            }
-            if (f.isEmpty()) {
-                throw new IllegalArgumentException("Function name for apply is undefined");
-            }
-            return b.k(f, rl3Var, ((bc3) b2).v());
-        }
-        if (ordinal == 15) {
-            en3.h(yf3.BREAK.name(), 0, list);
-            return nd3.g;
-        }
-        if (ordinal == 25) {
-            return c(rl3Var, list);
-        }
-        if (ordinal == 41) {
-            en3.i(yf3.IF.name(), 2, list);
-            nd3 b3 = rl3Var.b((nd3) list.get(0));
-            nd3 b4 = rl3Var.b((nd3) list.get(1));
-            nd3 b5 = list.size() > 2 ? rl3Var.b((nd3) list.get(2)) : null;
-            nd3 nd3Var = nd3.e;
-            nd3 c = b3.h().booleanValue() ? rl3Var.c((bc3) b4) : b5 != null ? rl3Var.c((bc3) b5) : nd3Var;
-            return c instanceof jc3 ? c : nd3Var;
-        }
-        if (ordinal == 54) {
-            return new bc3(list);
-        }
-        if (ordinal == 57) {
-            if (list.isEmpty()) {
-                return nd3.i;
-            }
-            en3.h(yf3.RETURN.name(), 1, list);
-            return new jc3("return", rl3Var.b((nd3) list.get(0)));
-        }
-        if (ordinal != 19) {
-            if (ordinal == 20) {
-                en3.i(yf3.DEFINE_FUNCTION.name(), 2, list);
-                nd3 c2 = c(rl3Var, list);
-                sc3 sc3Var = (sc3) c2;
-                if (sc3Var.b() == null) {
-                    rl3Var.g("", c2);
-                    return c2;
-                }
-                rl3Var.g(sc3Var.b(), c2);
-                return c2;
-            }
-            if (ordinal == 60) {
-                en3.h(yf3.SWITCH.name(), 3, list);
-                nd3 b6 = rl3Var.b((nd3) list.get(0));
-                nd3 b7 = rl3Var.b((nd3) list.get(1));
-                nd3 b8 = rl3Var.b((nd3) list.get(2));
-                if (!(b7 instanceof bc3)) {
-                    throw new IllegalArgumentException("Malformed SWITCH statement, cases are not a list");
-                }
-                if (!(b8 instanceof bc3)) {
-                    throw new IllegalArgumentException("Malformed SWITCH statement, case statements are not a list");
-                }
-                bc3 bc3Var = (bc3) b7;
-                bc3 bc3Var2 = (bc3) b8;
-                boolean z = false;
-                for (int i = 0; i < bc3Var.r(); i++) {
-                    if (z || b6.equals(rl3Var.b(bc3Var.s(i)))) {
-                        nd3 b9 = rl3Var.b(bc3Var2.s(i));
-                        if (b9 instanceof jc3) {
-                            return ((jc3) b9).b().equals("break") ? nd3.e : b9;
-                        }
-                        z = true;
-                    } else {
-                        z = false;
-                    }
-                }
-                if (bc3Var.r() + 1 == bc3Var2.r()) {
-                    nd3 b10 = rl3Var.b(bc3Var2.s(bc3Var.r()));
-                    if (b10 instanceof jc3) {
-                        String b11 = ((jc3) b10).b();
-                        if (b11.equals("return") || b11.equals("continue")) {
-                            return b10;
-                        }
-                    }
-                }
-                return nd3.e;
-            }
-            if (ordinal == 61) {
-                en3.h(yf3.TERNARY.name(), 3, list);
-                return rl3Var.b((nd3) list.get(0)).h().booleanValue() ? rl3Var.b((nd3) list.get(1)) : rl3Var.b((nd3) list.get(2));
-            }
-            switch (ordinal) {
-                case 11:
-                    return rl3Var.a().c(new bc3(list));
-                case 12:
-                    en3.h(yf3.BREAK.name(), 0, list);
-                    return nd3.h;
-                case 13:
-                    break;
-                default:
-                    return super.b(str);
-            }
-        }
-        if (list.isEmpty()) {
-            return nd3.e;
-        }
-        nd3 b12 = rl3Var.b((nd3) list.get(0));
-        return b12 instanceof bc3 ? rl3Var.c((bc3) b12) : nd3.e;
+    public le3(jg3 jg3Var, ae3 ae3Var) {
+        k61.e(jg3Var, "windowMetricsCalculator");
+        k61.e(ae3Var, "windowBackend");
+        this.b = jg3Var;
+        this.c = ae3Var;
+    }
+
+    @Override // defpackage.je3
+    public nr0 a(Activity activity) {
+        k61.e(activity, "activity");
+        return tr0.v(new b(activity, null));
     }
 }

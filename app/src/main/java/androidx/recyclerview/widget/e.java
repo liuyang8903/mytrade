@@ -1,8 +1,8 @@
 package androidx.recyclerview.widget;
 
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.f71;
-import defpackage.tc;
+import defpackage.bd;
+import defpackage.jc1;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -12,12 +12,12 @@ import java.util.Comparator;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class e {
     private static final Comparator a = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Comparator {
         a() {
         }
@@ -29,7 +29,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class b {
         public abstract boolean a(int i, int i2);
 
@@ -44,7 +44,7 @@ public abstract class e {
         public abstract int e();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         private final int[] a;
         private final int b;
@@ -68,7 +68,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d {
         public final int a;
         public final int b;
@@ -89,9 +89,9 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.recyclerview.widget.e$e, reason: collision with other inner class name */
-    public static class C0036e {
+    public static class C0035e {
         private final List a;
         private final int[] b;
         private final int[] c;
@@ -100,7 +100,7 @@ public abstract class e {
         private final int f;
         private final boolean g;
 
-        C0036e(b bVar, List list, int[] iArr, int[] iArr2, boolean z) {
+        C0035e(b bVar, List list, int[] iArr, int[] iArr2, boolean z) {
             this.a = list;
             this.b = iArr;
             this.c = iArr2;
@@ -204,9 +204,9 @@ public abstract class e {
             throw new IndexOutOfBoundsException("Index out of bounds - passed position = " + i + ", old list size = " + this.e);
         }
 
-        public void c(f71 f71Var) {
+        public void c(jc1 jc1Var) {
             int i;
-            tc tcVar = f71Var instanceof tc ? (tc) f71Var : new tc(f71Var);
+            bd bdVar = jc1Var instanceof bd ? (bd) jc1Var : new bd(jc1Var);
             int i2 = this.e;
             ArrayDeque arrayDeque = new ArrayDeque();
             int i3 = this.e;
@@ -226,15 +226,15 @@ public abstract class e {
                         g h = h(arrayDeque, i6, false);
                         if (h != null) {
                             int i7 = (i2 - h.b) - 1;
-                            tcVar.a(i3, i7);
+                            bdVar.a(i3, i7);
                             if ((i5 & 4) != 0) {
-                                tcVar.d(i7, 1, this.d.c(i3, i6));
+                                bdVar.d(i7, 1, this.d.c(i3, i6));
                             }
                         } else {
                             arrayDeque.add(new g(i3, (i2 - i3) - 1, true));
                         }
                     } else {
-                        tcVar.c(i3, 1);
+                        bdVar.c(i3, 1);
                         i2--;
                     }
                 }
@@ -247,13 +247,13 @@ public abstract class e {
                         if (h2 == null) {
                             arrayDeque.add(new g(i4, i2 - i3, false));
                         } else {
-                            tcVar.a((i2 - h2.b) - 1, i3);
+                            bdVar.a((i2 - h2.b) - 1, i3);
                             if ((i8 & 4) != 0) {
-                                tcVar.d(i3, 1, this.d.c(i9, i4));
+                                bdVar.d(i3, 1, this.d.c(i9, i4));
                             }
                         }
                     } else {
-                        tcVar.b(i3, 1);
+                        bdVar.b(i3, 1);
                         i2++;
                     }
                 }
@@ -261,7 +261,7 @@ public abstract class e {
                 int i11 = dVar.b;
                 for (i = 0; i < dVar.c; i++) {
                     if ((this.b[i10] & 15) == 2) {
-                        tcVar.d(i10, 1, this.d.c(i10, i11));
+                        bdVar.d(i10, 1, this.d.c(i10, i11));
                     }
                     i10++;
                     i11++;
@@ -269,7 +269,7 @@ public abstract class e {
                 i3 = dVar.a;
                 i4 = dVar.b;
             }
-            tcVar.e();
+            bdVar.e();
         }
 
         public void d(RecyclerView.h hVar) {
@@ -277,7 +277,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class f {
         public abstract boolean a(Object obj, Object obj2);
 
@@ -288,7 +288,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class g {
         int a;
         int b;
@@ -301,7 +301,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class h {
         int a;
         int b;
@@ -327,7 +327,7 @@ public abstract class e {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class i {
         public int a;
         public int b;
@@ -394,11 +394,11 @@ public abstract class e {
         return null;
     }
 
-    public static C0036e b(b bVar) {
+    public static C0035e b(b bVar) {
         return c(bVar, true);
     }
 
-    public static C0036e c(b bVar, boolean z) {
+    public static C0035e c(b bVar, boolean z) {
         int e = bVar.e();
         int d2 = bVar.d();
         ArrayList arrayList = new ArrayList();
@@ -431,7 +431,7 @@ public abstract class e {
             }
         }
         Collections.sort(arrayList, a);
-        return new C0036e(bVar, arrayList, cVar.a(), cVar2.a(), z);
+        return new C0035e(bVar, arrayList, cVar.a(), cVar2.a(), z);
     }
 
     private static i d(h hVar, b bVar, c cVar, c cVar2, int i2) {

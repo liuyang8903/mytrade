@@ -1,99 +1,76 @@
 package defpackage;
 
-import android.graphics.Canvas;
-import android.graphics.ColorFilter;
-import android.graphics.drawable.Drawable;
+import defpackage.nv2;
+import defpackage.pn2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class kl0 extends Drawable {
-    private final Drawable a;
-    private final Drawable b;
-    private final float[] c;
-    private float d;
+public final class kl0 extends x22 {
+    private final pn2 l;
+    private final ra1 m;
 
-    public kl0(Drawable drawable, Drawable drawable2) {
-        this.a = drawable.getConstantState().newDrawable().mutate();
-        Drawable mutate = drawable2.getConstantState().newDrawable().mutate();
-        this.b = mutate;
-        mutate.setAlpha(0);
-        this.c = new float[2];
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public kl0(final String str, final int i) {
+        super(str, null, i, 2, null);
+        k61.e(str, "name");
+        this.l = pn2.b.a;
+        this.m = va1.a(new lv0() { // from class: jl0
+            @Override // defpackage.lv0
+            public final Object invoke() {
+                gn2[] w;
+                w = kl0.w(i, str, this);
+                return w;
+            }
+        });
     }
 
-    public void a(float f) {
-        if (this.d != f) {
-            this.d = f;
-            ml0.a(f, this.c);
-            this.a.setAlpha((int) (this.c[0] * 255.0f));
-            this.b.setAlpha((int) (this.c[1] * 255.0f));
-            invalidateSelf();
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final gn2[] w(int i, String str, kl0 kl0Var) {
+        gn2[] gn2VarArr = new gn2[i];
+        for (int i2 = 0; i2 < i; i2++) {
+            gn2VarArr[i2] = mn2.c(str + '.' + kl0Var.e(i2), nv2.c.a, new gn2[0], null, 8, null);
         }
+        return gn2VarArr;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void draw(Canvas canvas) {
-        this.a.draw(canvas);
-        this.b.draw(canvas);
+    private final gn2[] x() {
+        return (gn2[]) this.m.getValue();
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicHeight() {
-        return Math.max(this.a.getIntrinsicHeight(), this.b.getIntrinsicHeight());
+    @Override // defpackage.x22, defpackage.gn2
+    public pn2 c() {
+        return this.l;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public int getIntrinsicWidth() {
-        return Math.max(this.a.getIntrinsicWidth(), this.b.getIntrinsicWidth());
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getMinimumHeight() {
-        return Math.max(this.a.getMinimumHeight(), this.b.getMinimumHeight());
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getMinimumWidth() {
-        return Math.max(this.a.getMinimumWidth(), this.b.getMinimumWidth());
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public int getOpacity() {
-        return -3;
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public boolean isStateful() {
-        return this.a.isStateful() || this.b.isStateful();
-    }
-
-    @Override // android.graphics.drawable.Drawable
-    public void setAlpha(int i) {
-        if (this.d <= 0.5f) {
-            this.a.setAlpha(i);
-            this.b.setAlpha(0);
-        } else {
-            this.a.setAlpha(0);
-            this.b.setAlpha(i);
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        invalidateSelf();
+        if (obj == null || !(obj instanceof gn2)) {
+            return false;
+        }
+        gn2 gn2Var = (gn2) obj;
+        return gn2Var.c() == pn2.b.a && k61.a(a(), gn2Var.a()) && k61.a(r22.a(this), r22.a(gn2Var));
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void setBounds(int i, int i2, int i3, int i4) {
-        super.setBounds(i, i2, i3, i4);
-        this.a.setBounds(i, i2, i3, i4);
-        this.b.setBounds(i, i2, i3, i4);
+    @Override // defpackage.x22, defpackage.gn2
+    public gn2 f(int i) {
+        return x()[i];
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public void setColorFilter(ColorFilter colorFilter) {
-        this.a.setColorFilter(colorFilter);
-        this.b.setColorFilter(colorFilter);
-        invalidateSelf();
+    @Override // defpackage.x22
+    public int hashCode() {
+        int hashCode = a().hashCode();
+        int i = 1;
+        for (String str : kn2.b(this)) {
+            int i2 = i * 31;
+            i = i2 + (str != null ? str.hashCode() : 0);
+        }
+        return (hashCode * 31) + i;
     }
 
-    @Override // android.graphics.drawable.Drawable
-    public boolean setState(int[] iArr) {
-        return this.a.setState(iArr) || this.b.setState(iArr);
+    @Override // defpackage.x22
+    public String toString() {
+        return j20.c0(kn2.b(this), ", ", a() + '(', ")", 0, null, null, 56, null);
     }
 }

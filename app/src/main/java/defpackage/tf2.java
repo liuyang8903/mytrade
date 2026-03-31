@@ -1,7 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Set;
+
 /* loaded from: classes.dex */
-public interface tf2 {
-    String a(String str);
+public abstract class tf2 {
+    public static final void a(sf2 sf2Var, zb0 zb0Var) {
+        uf2.a(sf2Var, zb0Var);
+    }
+
+    public static final void b(Set set, Set set2) {
+        uf2.b(set, set2);
+    }
+
+    public static final void c(sf2 sf2Var, zb0 zb0Var) {
+        uf2.c(sf2Var, zb0Var);
+    }
 }

@@ -1,72 +1,87 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.List;
-import net.metaquotes.metatrader4.R;
-import net.metaquotes.metatrader4.types.IndicatorInfo;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class sy0 extends xy0 {
-    private final IndicatorInfo.GraphInfo b;
-
-    public sy0(Context context) {
-        super(context);
-        this.b = new IndicatorInfo.GraphInfo();
+class sy0 extends zd3 {
+    public sy0(v60 v60Var) {
+        super(v60Var);
+        v60Var.e.f();
+        v60Var.f.f();
+        this.f = ((ry0) v60Var).n1();
     }
 
-    @Override // d01.c
-    public int a(int i) {
-        return 0;
+    private void q(te0 te0Var) {
+        this.h.k.add(te0Var);
+        te0Var.l.add(this.h);
     }
 
-    @Override // defpackage.xy0, d01.c
-    public int b(IndicatorInfo indicatorInfo) {
-        return 2;
+    @Override // defpackage.zd3, defpackage.je0
+    public void a(je0 je0Var) {
+        te0 te0Var = this.h;
+        if (te0Var.c && !te0Var.j) {
+            this.h.d((int) ((((te0) te0Var.l.get(0)).g * ((ry0) this.b).q1()) + 0.5f));
+        }
     }
 
-    @Override // defpackage.xy0, d01.c
-    public void c(int i, IndicatorInfo indicatorInfo, IndicatorInfo.GraphInfo graphInfo) {
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list == null) {
+    @Override // defpackage.zd3
+    void d() {
+        ry0 ry0Var = (ry0) this.b;
+        int o1 = ry0Var.o1();
+        int p1 = ry0Var.p1();
+        ry0Var.q1();
+        if (ry0Var.n1() == 1) {
+            if (o1 != -1) {
+                this.h.l.add(this.b.b0.e.h);
+                this.b.b0.e.h.k.add(this.h);
+                this.h.f = o1;
+            } else if (p1 != -1) {
+                this.h.l.add(this.b.b0.e.i);
+                this.b.b0.e.i.k.add(this.h);
+                this.h.f = -p1;
+            } else {
+                te0 te0Var = this.h;
+                te0Var.b = true;
+                te0Var.l.add(this.b.b0.e.i);
+                this.b.b0.e.i.k.add(this.h);
+            }
+            q(this.b.e.h);
+            q(this.b.e.i);
             return;
         }
-        IndicatorInfo.GraphInfo graphInfo2 = list.get(0);
-        if (i == 1) {
-            int[] iArr = graphInfo.colors;
-            iArr[1] = iArr[0];
-            iArr[0] = graphInfo2.colors[0];
+        if (o1 != -1) {
+            this.h.l.add(this.b.b0.f.h);
+            this.b.b0.f.h.k.add(this.h);
+            this.h.f = o1;
+        } else if (p1 != -1) {
+            this.h.l.add(this.b.b0.f.i);
+            this.b.b0.f.i.k.add(this.h);
+            this.h.f = -p1;
         } else {
-            graphInfo.colors[1] = graphInfo2.colors[1];
+            te0 te0Var2 = this.h;
+            te0Var2.b = true;
+            te0Var2.l.add(this.b.b0.f.i);
+            this.b.b0.f.i.k.add(this.h);
         }
-        graphInfo2.a(graphInfo);
+        q(this.b.f.h);
+        q(this.b.f.i);
     }
 
-    @Override // d01.c
-    public int getCount() {
-        return 0;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        return 0;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public IndicatorInfo.GraphInfo h(int i, IndicatorInfo indicatorInfo) {
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list != null) {
-            this.b.a(list.get(0));
-            if (i == 1) {
-                int[] iArr = this.b.colors;
-                iArr[0] = iArr[1];
-            }
+    @Override // defpackage.zd3
+    public void e() {
+        if (((ry0) this.b).n1() == 1) {
+            this.b.h1(this.h.g);
+        } else {
+            this.b.i1(this.h.g);
         }
-        return this.b;
     }
 
-    @Override // defpackage.xy0, d01.c
-    public String j(Context context, int i) {
-        return i == 1 ? context.getString(R.string.value_down) : context.getString(R.string.value_up);
+    @Override // defpackage.zd3
+    void f() {
+        this.h.c();
+    }
+
+    @Override // defpackage.zd3
+    boolean m() {
+        return false;
     }
 }

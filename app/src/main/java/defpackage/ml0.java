@@ -1,15 +1,10 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class ml0 {
-    static void a(float f, float[] fArr) {
-        if (f <= 0.5f) {
-            fArr[0] = 1.0f - (f * 2.0f);
-            fArr[1] = 0.0f;
-        } else {
-            fArr[0] = 0.0f;
-            fArr[1] = (f * 2.0f) - 1.0f;
-        }
+public abstract class ml0 {
+    public static final ll0 a(Enum[] enumArr) {
+        k61.e(enumArr, "entries");
+        return new nl0(enumArr);
     }
 }

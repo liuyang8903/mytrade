@@ -1,20 +1,20 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.p61;
-import defpackage.v11;
+import defpackage.k61;
+import defpackage.ob1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class d0 implements l {
     public d0(f fVar) {
-        v11.e(fVar, "generatedAdapter");
+        k61.e(fVar, "generatedAdapter");
     }
 
     @Override // androidx.lifecycle.l
-    public void b(p61 p61Var, i.a aVar) {
-        v11.e(p61Var, "source");
-        v11.e(aVar, "event");
+    public void b(ob1 ob1Var, i.a aVar) {
+        k61.e(ob1Var, "source");
+        k61.e(aVar, "event");
         throw null;
     }
 }

@@ -1,20 +1,141 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.app.Activity;
+import android.content.Context;
+import android.content.ContextWrapper;
+import android.content.res.Resources;
+import android.graphics.Rect;
+import android.util.DisplayMetrics;
+import android.util.Log;
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.view.WindowManager;
+import android.widget.TextView;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class e33 {
-    public static void a(f33 f33Var, gh2 gh2Var) {
-        v11.e(gh2Var, "workSpecId");
-        f33Var.e(gh2Var, null);
+class e33 {
+    private final Context a;
+    private final View b;
+    private final TextView c;
+    private final WindowManager.LayoutParams d;
+    private final Rect e;
+    private final int[] f;
+    private final int[] g;
+
+    e33(Context context) {
+        WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams();
+        this.d = layoutParams;
+        this.e = new Rect();
+        this.f = new int[2];
+        this.g = new int[2];
+        this.a = context;
+        View inflate = LayoutInflater.from(context).inflate(ab2.u, (ViewGroup) null);
+        this.b = inflate;
+        this.c = (TextView) inflate.findViewById(na2.y);
+        layoutParams.setTitle(getClass().getSimpleName());
+        layoutParams.packageName = context.getPackageName();
+        layoutParams.type = 1002;
+        layoutParams.width = -2;
+        layoutParams.height = -2;
+        layoutParams.format = -3;
+        layoutParams.windowAnimations = nb2.a;
+        layoutParams.flags = 24;
     }
 
-    public static void b(f33 f33Var, gh2 gh2Var) {
-        v11.e(gh2Var, "workSpecId");
-        f33Var.a(gh2Var, -512);
+    private void a(View view, int i, int i2, boolean z, WindowManager.LayoutParams layoutParams) {
+        int height;
+        int i3;
+        layoutParams.token = view.getApplicationWindowToken();
+        int dimensionPixelOffset = this.a.getResources().getDimensionPixelOffset(aa2.k);
+        if (view.getWidth() < dimensionPixelOffset) {
+            i = view.getWidth() / 2;
+        }
+        if (view.getHeight() >= dimensionPixelOffset) {
+            int dimensionPixelOffset2 = this.a.getResources().getDimensionPixelOffset(aa2.j);
+            height = i2 + dimensionPixelOffset2;
+            i3 = i2 - dimensionPixelOffset2;
+        } else {
+            height = view.getHeight();
+            i3 = 0;
+        }
+        layoutParams.gravity = 49;
+        int dimensionPixelOffset3 = this.a.getResources().getDimensionPixelOffset(z ? aa2.m : aa2.l);
+        View b = b(view);
+        if (b == null) {
+            Log.e("TooltipPopup", "Cannot find app view");
+            return;
+        }
+        b.getWindowVisibleDisplayFrame(this.e);
+        Rect rect = this.e;
+        if (rect.left < 0 && rect.top < 0) {
+            Resources resources = this.a.getResources();
+            int identifier = resources.getIdentifier("status_bar_height", "dimen", "android");
+            int dimensionPixelSize = identifier != 0 ? resources.getDimensionPixelSize(identifier) : 0;
+            DisplayMetrics displayMetrics = resources.getDisplayMetrics();
+            this.e.set(0, dimensionPixelSize, displayMetrics.widthPixels, displayMetrics.heightPixels);
+        }
+        b.getLocationOnScreen(this.g);
+        view.getLocationOnScreen(this.f);
+        int[] iArr = this.f;
+        int i4 = iArr[0];
+        int[] iArr2 = this.g;
+        int i5 = i4 - iArr2[0];
+        iArr[0] = i5;
+        iArr[1] = iArr[1] - iArr2[1];
+        layoutParams.x = (i5 + i) - (b.getWidth() / 2);
+        int makeMeasureSpec = View.MeasureSpec.makeMeasureSpec(0, 0);
+        this.b.measure(makeMeasureSpec, makeMeasureSpec);
+        int measuredHeight = this.b.getMeasuredHeight();
+        int i6 = this.f[1];
+        int i7 = ((i3 + i6) - dimensionPixelOffset3) - measuredHeight;
+        int i8 = i6 + height + dimensionPixelOffset3;
+        if (z) {
+            if (i7 >= 0) {
+                layoutParams.y = i7;
+                return;
+            } else {
+                layoutParams.y = i8;
+                return;
+            }
+        }
+        if (measuredHeight + i8 <= this.e.height()) {
+            layoutParams.y = i8;
+        } else {
+            layoutParams.y = i7;
+        }
     }
 
-    public static void c(f33 f33Var, gh2 gh2Var, int i) {
-        v11.e(gh2Var, "workSpecId");
-        f33Var.a(gh2Var, i);
+    private static View b(View view) {
+        View rootView = view.getRootView();
+        ViewGroup.LayoutParams layoutParams = rootView.getLayoutParams();
+        if (!(layoutParams instanceof WindowManager.LayoutParams) || ((WindowManager.LayoutParams) layoutParams).type != 2) {
+            for (Context context = view.getContext(); context instanceof ContextWrapper; context = ((ContextWrapper) context).getBaseContext()) {
+                if (context instanceof Activity) {
+                    return ((Activity) context).getWindow().getDecorView();
+                }
+            }
+        }
+        return rootView;
+    }
+
+    void c() {
+        if (d()) {
+            ((WindowManager) this.a.getSystemService("window")).removeView(this.b);
+        }
+    }
+
+    boolean d() {
+        return this.b.getParent() != null;
+    }
+
+    void e(View view, int i, int i2, boolean z, CharSequence charSequence) {
+        if (d()) {
+            c();
+        }
+        this.c.setText(charSequence);
+        a(view, i, i2, z, this.d);
+        ((WindowManager) this.a.getSystemService("window")).addView(this.b, this.d);
     }
 }

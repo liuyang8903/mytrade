@@ -5,50 +5,50 @@ import android.os.Bundle;
 import android.util.Pair;
 import android.view.View;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.c12;
-import defpackage.dx0;
+import defpackage.e21;
 import defpackage.ff;
-import defpackage.jl1;
-import defpackage.oq1;
-import defpackage.p12;
-import defpackage.pq1;
-import defpackage.qk1;
-import defpackage.sx0;
-import defpackage.uq;
-import defpackage.x12;
-import defpackage.xe;
-import defpackage.xy2;
-import defpackage.yp1;
+import defpackage.hb2;
+import defpackage.ma2;
+import defpackage.mr;
+import defpackage.of;
+import defpackage.p11;
+import defpackage.py1;
+import defpackage.qy1;
+import defpackage.rr1;
+import defpackage.sc3;
+import defpackage.yq1;
+import defpackage.za2;
+import defpackage.zx1;
 import net.metaquotes.channels.ChatDialogsFragmentChannels;
 import net.metaquotes.channels.i0;
 import net.metaquotes.channels.z;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChatDialogsFragmentChannels extends n1 {
-    uq k1;
-    private ff l1;
-    private final sx0 m1;
-    private final pq1 n1;
+public class ChatDialogsFragmentChannels extends o1 {
+    mr k1;
+    private of l1;
+    private final e21 m1;
+    private final qy1 n1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements pq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements qy1 {
         a() {
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         public /* synthetic */ void a(Object obj) {
-            oq1.b(this, obj);
+            py1.b(this, obj);
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void b(Pair pair) {
-            ChatDialogsFragmentChannels.this.z3((w) pair.first, (Long) pair.second);
+            ChatDialogsFragmentChannels.this.B3((w) pair.first, (Long) pair.second);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class b {
         static final /* synthetic */ int[] a;
 
@@ -92,124 +92,130 @@ public class ChatDialogsFragmentChannels extends n1 {
 
     public ChatDialogsFragmentChannels() {
         super(1);
-        this.m1 = new sx0() { // from class: os
-            @Override // defpackage.sx0
+        this.m1 = new e21() { // from class: gt
+            @Override // defpackage.e21
             public final void a(Object obj) {
-                ChatDialogsFragmentChannels.this.Z3((Boolean) obj);
+                ChatDialogsFragmentChannels.this.b4((Boolean) obj);
             }
         };
         this.n1 = new a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Z3(Boolean bool) {
+    public /* synthetic */ void b4(Boolean bool) {
         this.a1.N(bool.booleanValue());
         if (bool.booleanValue()) {
-            xy2.i(Q1().getWindow(), this.a1.d);
+            sc3.i(Q1().getWindow(), this.a1.d);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void a4(String str) {
+    public /* synthetic */ void c4(String str) {
         this.a1.P(str);
     }
 
-    private void b4() {
+    private void d4() {
         if (this.y0.a()) {
             return;
         }
-        this.l1.P(this.Z0.y(R1()));
+        this.l1.P(this.Z0.r(R1()));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void c4(i0 i0Var) {
+    public void e4(i0 i0Var) {
         switch (b.a[i0Var.a.ordinal()]) {
             case 1:
-                U3(((Long) i0Var.b).longValue(), z.b.USER);
+                W3(((Long) i0Var.b).longValue(), z.b.USER);
                 break;
             case 2:
-                S3(((Long) i0Var.b).longValue(), z.b.ICON);
+                U3(((Long) i0Var.b).longValue(), z.b.ICON);
                 break;
             case 3:
-                S3(((Long) i0Var.b).longValue(), z.b.UNREAD_MARK);
+                U3(((Long) i0Var.b).longValue(), z.b.UNREAD_MARK);
                 break;
             case 4:
-                b4();
+                d4();
                 break;
             case 5:
-                R3(i0Var.b);
+                T3(i0Var.b);
                 break;
             case 6:
-                E3();
+                G3();
                 break;
             case 7:
-                this.Z0.O(true);
+                this.Z0.H(true);
                 break;
             case 8:
-                e4();
+                g4();
                 break;
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void d4() {
+    public void f4() {
         Bundle bundle = new Bundle();
-        bundle.putString("TITLE", o0(x12.t));
+        bundle.putString("TITLE", o0(hb2.t));
         if (this.y0.a()) {
-            this.O0.d(c12.w0, c12.H2, bundle);
+            this.O0.d(ma2.t0, ma2.C2, bundle);
         } else {
-            this.O0.d(c12.v0, c12.H2, null);
+            this.O0.d(ma2.s0, ma2.C2, null);
         }
     }
 
-    private void e4() {
-        jl1 a2 = new jl1.a().g(c12.R, true).a();
-        NavHostFragment.o2(this).N(qk1.a.b(Uri.parse("app://net.metaquotes.channels/onboarding")).a(), a2);
+    private void g4() {
+        rr1 a2 = new rr1.a().g(ma2.O, true).a();
+        NavHostFragment.o2(this).N(yq1.a.b(Uri.parse("app://net.metaquotes.channels/onboarding")).a(), a2);
     }
 
     @Override // net.metaquotes.channels.c0
-    protected int i3() {
-        return p12.r;
+    protected int k3() {
+        return za2.r;
     }
 
     @Override // net.metaquotes.channels.c0, net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        xe xeVar = new xe(Q1(), R1(), view, this.M0, this.N0, this.k1, this.X0);
-        this.a1 = xeVar;
-        xeVar.L(this.n1);
-        this.l1 = new ff(Q1(), R1(), view).P(this.Z0.y(R1())).Q(new dx0() { // from class: net.metaquotes.channels.f0
-            @Override // defpackage.dx0
+        e1.j(this.b1).c().a();
+        ff ffVar = new ff(Q1(), R1(), view, this.M0, this.N0, this.k1, this.X0);
+        this.a1 = ffVar;
+        ffVar.L(this.n1);
+        this.l1 = new of(Q1(), R1(), view).P(this.Z0.r(R1())).Q(new p11() { // from class: net.metaquotes.channels.f0
+            @Override // defpackage.p11
             public final void a() {
-                ChatDialogsFragmentChannels.this.O3();
+                ChatDialogsFragmentChannels.this.Q3();
             }
-        }).T(this.m1).U(new sx0() { // from class: ls
-            @Override // defpackage.sx0
+        }).T(this.m1).U(new e21() { // from class: dt
+            @Override // defpackage.e21
             public final void a(Object obj) {
-                ChatDialogsFragmentChannels.this.a4((String) obj);
+                ChatDialogsFragmentChannels.this.c4((String) obj);
             }
-        }).S(new dx0() { // from class: ms
-            @Override // defpackage.dx0
+        }).S(new p11() { // from class: et
+            @Override // defpackage.p11
             public final void a() {
-                ChatDialogsFragmentChannels.this.d4();
+                ChatDialogsFragmentChannels.this.f4();
             }
         });
         if (this.y0.a()) {
             this.l1.y();
         }
-        this.Z0.C().j(t0(), new yp1() { // from class: ns
-            @Override // defpackage.yp1
+        this.Z0.v().j(t0(), new zx1() { // from class: ft
+            @Override // defpackage.zx1
             public final void d(Object obj) {
-                ChatDialogsFragmentChannels.this.c4((i0) obj);
+                ChatDialogsFragmentChannels.this.e4((i0) obj);
             }
         });
     }
 
     @Override // net.metaquotes.channels.c0
-    protected void n3() {
-        super.n3();
+    protected void p3() {
+        super.p3();
         if (this.L0 == -1) {
             this.L0 = 3;
         }
+    }
+
+    @Override // net.metaquotes.channels.n
+    protected boolean r2() {
+        return false;
     }
 }

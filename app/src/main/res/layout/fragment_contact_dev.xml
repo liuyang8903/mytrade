@@ -9,7 +9,6 @@
         android:layout_height="?android:attr/actionBarSize"
         app:layout_constraintTop_toTopOf="parent"/>
     <androidx.constraintlayout.widget.ConstraintLayout
-        android:background="@color/about_sub_background"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
         <ScrollView
@@ -28,7 +27,6 @@
                 android:weightSum="4">
                 <LinearLayout
                     android:orientation="vertical"
-                    android:background="@color/about_background"
                     android:paddingLeft="16dp"
                     android:paddingRight="16dp"
                     android:paddingBottom="16dp"
@@ -114,6 +112,7 @@
                     android:layout_marginTop="12dp"
                     android:layout_marginRight="14dp"
                     android:layout_below="@+id/contact_agrement_apply"
+                    android:layout_marginHorizontal="14dp"
                     style="@style/TextCaption"/>
             </LinearLayout>
         </ScrollView>
@@ -134,6 +133,7 @@
                 android:text="@string/contact_dev_company_info"
                 android:layout_above="@+id/btn_contact_send"
                 android:layout_centerHorizontal="true"
+                android:layout_marginHorizontal="14dp"
                 style="@style/TextCaption"/>
             <net.metaquotes.common.ui.RobotoButton
                 android:enabled="true"

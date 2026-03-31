@@ -1,6 +1,20 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import androidx.appcompat.view.menu.e;
+import androidx.appcompat.view.menu.g;
+import androidx.appcompat.view.menu.m;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract /* synthetic */ class ms1 {
+public class ms1 extends m {
+    public ms1(Context context, ks1 ks1Var, g gVar) {
+        super(context, ks1Var, gVar);
+    }
+
+    @Override // androidx.appcompat.view.menu.e
+    public void N(boolean z) {
+        super.N(z);
+        ((e) j0()).N(z);
+    }
 }

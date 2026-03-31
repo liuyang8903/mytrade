@@ -1,151 +1,77 @@
 package defpackage;
 
+import android.app.job.JobScheduler;
+import android.content.Context;
 import android.os.Build;
-import android.os.LocaleList;
-import java.util.Locale;
+import androidx.work.a;
+import androidx.work.impl.WorkDatabase;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class d81 {
-    private static final d81 b = a(new Locale[0]);
-    private final f81 a;
+public abstract class d81 {
+    private static final String a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class a {
-        private static final Locale[] a = {new Locale("en", "XA"), new Locale("ar", "XB")};
+    static {
+        String i = ge1.i("SystemJobScheduler");
+        k61.d(i, "tagWithPrefix(...)");
+        a = i;
+    }
 
-        static Locale a(String str) {
-            return Locale.forLanguageTag(str);
-        }
-
-        private static boolean b(Locale locale) {
-            for (Locale locale2 : a) {
-                if (locale2.equals(locale)) {
-                    return true;
+    public static final String a(Context context, WorkDatabase workDatabase, a aVar) {
+        String str;
+        k61.e(context, "context");
+        k61.e(workDatabase, "workDatabase");
+        k61.e(aVar, "configuration");
+        int i = Build.VERSION.SDK_INT;
+        int i2 = i >= 31 ? 150 : 100;
+        int size = workDatabase.W().j().size();
+        String str2 = "<faulty JobScheduler failed to getPendingJobs>";
+        if (i >= 34) {
+            JobScheduler c = c(context);
+            List b = b(c);
+            if (b != null) {
+                List g = ky2.g(context, c);
+                int size2 = g != null ? b.size() - g.size() : 0;
+                String str3 = null;
+                if (size2 == 0) {
+                    str = null;
+                } else {
+                    str = size2 + " of which are not owned by WorkManager";
                 }
-            }
-            return false;
-        }
-
-        static boolean c(Locale locale, Locale locale2) {
-            if (locale.equals(locale2)) {
-                return true;
-            }
-            if (!locale.getLanguage().equals(locale2.getLanguage()) || b(locale) || b(locale2)) {
-                return false;
-            }
-            String a2 = zw0.a(locale);
-            if (!a2.isEmpty()) {
-                return a2.equals(zw0.a(locale2));
-            }
-            String country = locale.getCountry();
-            return country.isEmpty() || country.equals(locale2.getCountry());
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class b {
-        static LocaleList a(Locale... localeArr) {
-            return new LocaleList(localeArr);
-        }
-
-        static LocaleList b() {
-            return LocaleList.getAdjustedDefault();
-        }
-
-        static LocaleList c() {
-            return LocaleList.getDefault();
-        }
-    }
-
-    private d81(f81 f81Var) {
-        this.a = f81Var;
-    }
-
-    public static d81 a(Locale... localeArr) {
-        return Build.VERSION.SDK_INT >= 24 ? j(b.a(localeArr)) : new d81(new e81(localeArr));
-    }
-
-    static Locale b(String str) {
-        if (str.contains("-")) {
-            String[] split = str.split("-", -1);
-            if (split.length > 2) {
-                return new Locale(split[0], split[1], split[2]);
-            }
-            if (split.length > 1) {
-                return new Locale(split[0], split[1]);
-            }
-            if (split.length == 1) {
-                return new Locale(split[0]);
+                Object systemService = context.getSystemService("jobscheduler");
+                k61.c(systemService, "null cannot be cast to non-null type android.app.job.JobScheduler");
+                List g2 = ky2.g(context, (JobScheduler) systemService);
+                int size3 = g2 != null ? g2.size() : 0;
+                if (size3 != 0) {
+                    str3 = size3 + " from WorkManager in the default namespace";
+                }
+                str2 = j20.c0(j20.n(b.size() + " jobs in \"androidx.work.systemjobscheduler\" namespace", str, str3), ",\n", null, null, 0, null, null, 62, null);
             }
         } else {
-            if (!str.contains("_")) {
-                return new Locale(str);
-            }
-            String[] split2 = str.split("_", -1);
-            if (split2.length > 2) {
-                return new Locale(split2[0], split2[1], split2[2]);
-            }
-            if (split2.length > 1) {
-                return new Locale(split2[0], split2[1]);
-            }
-            if (split2.length == 1) {
-                return new Locale(split2[0]);
+            List g3 = ky2.g(context, c(context));
+            if (g3 != null) {
+                str2 = g3.size() + " jobs from WorkManager";
             }
         }
-        throw new IllegalArgumentException("Can not parse language tag: [" + str + "]");
+        return "JobScheduler " + i2 + " job limit exceeded.\nIn JobScheduler there are " + str2 + ".\nThere are " + size + " jobs tracked by WorkManager's database;\nthe Configuration limit is " + aVar.h() + '.';
     }
 
-    public static d81 c(String str) {
-        if (str == null || str.isEmpty()) {
-            return e();
+    public static final List b(JobScheduler jobScheduler) {
+        k61.e(jobScheduler, "<this>");
+        try {
+            return a81.a.a(jobScheduler);
+        } catch (Throwable th) {
+            ge1.e().d(a, "getAllPendingJobs() is not reliable on this device.", th);
+            return null;
         }
-        String[] split = str.split(",", -1);
-        int length = split.length;
-        Locale[] localeArr = new Locale[length];
-        for (int i = 0; i < length; i++) {
-            localeArr[i] = a.a(split[i]);
-        }
-        return a(localeArr);
     }
 
-    public static d81 e() {
-        return b;
-    }
-
-    public static d81 j(LocaleList localeList) {
-        return new d81(new m81(localeList));
-    }
-
-    public Locale d(int i) {
-        return this.a.get(i);
-    }
-
-    public boolean equals(Object obj) {
-        return (obj instanceof d81) && this.a.equals(((d81) obj).a);
-    }
-
-    public boolean f() {
-        return this.a.isEmpty();
-    }
-
-    public int g() {
-        return this.a.size();
-    }
-
-    public String h() {
-        return this.a.a();
-    }
-
-    public int hashCode() {
-        return this.a.hashCode();
-    }
-
-    public Object i() {
-        return this.a.b();
-    }
-
-    public String toString() {
-        return this.a.toString();
+    public static final JobScheduler c(Context context) {
+        k61.e(context, "<this>");
+        Object systemService = context.getSystemService("jobscheduler");
+        k61.c(systemService, "null cannot be cast to non-null type android.app.job.JobScheduler");
+        JobScheduler jobScheduler = (JobScheduler) systemService;
+        return Build.VERSION.SDK_INT >= 34 ? c81.a.a(jobScheduler) : jobScheduler;
     }
 }

@@ -1,12 +1,29 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-import java.util.concurrent.Executors;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class dk0 {
-    static Executor a() {
-        return new x72(Executors.newSingleThreadExecutor());
+final class dk0 implements s21 {
+    private final boolean m;
+
+    public dk0(boolean z) {
+        this.m = z;
+    }
+
+    @Override // defpackage.s21
+    public boolean b() {
+        return this.m;
+    }
+
+    @Override // defpackage.s21
+    public zv1 c() {
+        return null;
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append("Empty{");
+        sb.append(b() ? "Active" : "New");
+        sb.append('}');
+        return sb.toString();
     }
 }

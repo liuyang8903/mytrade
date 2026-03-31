@@ -1,68 +1,55 @@
 package defpackage;
 
-import android.view.View;
-import android.widget.ImageView;
-import java.lang.ref.WeakReference;
+import java.util.List;
+import net.metaquotes.channels.ChatUser;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class wb {
-    protected Object a;
-    protected WeakReference b;
-    protected View.OnAttachStateChangeListener c = new a();
+public class wb {
+    private final e2 a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements View.OnAttachStateChangeListener {
-        a() {
-        }
+    public wb(e2 e2Var) {
+        this.a = e2Var;
+    }
 
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewAttachedToWindow(View view) {
-            wb.this.f();
-        }
-
-        @Override // android.view.View.OnAttachStateChangeListener
-        public void onViewDetachedFromWindow(View view) {
-            wb.this.g();
-            view.removeOnAttachStateChangeListener(this);
+    public static /* synthetic */ void a(e21 e21Var, Boolean bool) {
+        if (e21Var != null) {
+            e21Var.a(bool);
         }
     }
 
-    protected abstract void a();
-
-    public wb b(Object obj) {
-        this.a = obj;
-        return this;
+    public List b() {
+        return this.a.c0();
     }
 
-    public wb c(ImageView imageView) {
-        this.b = new WeakReference(imageView);
-        return this;
-    }
-
-    protected boolean d() {
-        WeakReference weakReference = this.b;
-        return (weakReference == null || weakReference.get() == null) ? false : true;
-    }
-
-    public wb e() {
-        ((ImageView) this.b.get()).addOnAttachStateChangeListener(this.c);
-        a();
-        return this;
-    }
-
-    protected void h(String str, long j) {
-        String valueOf = String.valueOf(j);
-        int length = valueOf.length();
-        if (length > 11) {
-            valueOf = valueOf.substring(length - 11);
+    public boolean c(ChatUser chatUser) {
+        if (chatUser == null) {
+            return false;
         }
-        Thread.currentThread().setName(str + valueOf);
+        for (ChatUser chatUser2 : this.a.c0()) {
+            if (chatUser2 != null && chatUser2.id == chatUser.id) {
+                return true;
+            }
+        }
+        return false;
     }
 
-    protected void f() {
-    }
+    public void d(ChatUser chatUser, boolean z, final e21 e21Var) {
+        if (chatUser != null) {
+            this.a.f1(chatUser.id, z, new af2() { // from class: vb
+                @Override // defpackage.af2
+                public final void a(Object obj) {
+                    wb.a(e21.this, (Boolean) obj);
+                }
 
-    protected void g() {
+                @Override // defpackage.af2
+                public /* synthetic */ void b(Exception exc) {
+                    ye2.a(this, exc);
+                }
+            });
+        } else if (e21Var != null) {
+            e21Var.a(Boolean.FALSE);
+        }
     }
 }

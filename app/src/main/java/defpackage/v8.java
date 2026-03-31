@@ -1,48 +1,21 @@
 package defpackage;
 
-import android.os.Handler;
-import android.os.Looper;
-import java.util.concurrent.Callable;
+import java.util.concurrent.atomic.AtomicBoolean;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class v8 implements Runnable {
-    private final Handler m = new Handler(Looper.getMainLooper());
-    private final Callable n;
-    private final e52 o;
+public final class v8 {
+    private final AtomicBoolean a;
 
-    public v8(Callable callable, e52 e52Var) {
-        this.n = callable;
-        this.o = e52Var;
+    public v8(boolean z) {
+        this.a = new AtomicBoolean(z);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void c(Object obj) {
-        this.o.a(obj);
+    public final boolean a() {
+        return this.a.get();
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void d(Exception exc) {
-        this.o.b(exc);
-    }
-
-    @Override // java.lang.Runnable
-    public void run() {
-        try {
-            final Object call = this.n.call();
-            this.m.post(new Runnable() { // from class: t8
-                @Override // java.lang.Runnable
-                public final void run() {
-                    v8.this.c(call);
-                }
-            });
-        } catch (Exception e) {
-            this.m.post(new Runnable() { // from class: u8
-                @Override // java.lang.Runnable
-                public final void run() {
-                    v8.this.d(e);
-                }
-            });
-        }
+    public final void b(boolean z) {
+        this.a.set(z);
     }
 }

@@ -16,11 +16,11 @@ import androidx.appcompat.view.menu.k;
 import androidx.appcompat.widget.ActionMenuView;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.appcompat.widget.t;
-import defpackage.jf2;
-import defpackage.nq2;
-import defpackage.v22;
+import defpackage.fc2;
+import defpackage.pq2;
+import defpackage.z23;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ActionMenuItemView extends AppCompatTextView implements k.a, View.OnClickListener, ActionMenuView.a {
     private boolean A;
@@ -35,14 +35,14 @@ public class ActionMenuItemView extends AppCompatTextView implements k.a, View.O
     b y;
     private boolean z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends t {
         public a() {
             super(ActionMenuItemView.this);
         }
 
         @Override // androidx.appcompat.widget.t
-        public jf2 b() {
+        public pq2 b() {
             b bVar = ActionMenuItemView.this.y;
             if (bVar != null) {
                 return bVar.a();
@@ -52,16 +52,16 @@ public class ActionMenuItemView extends AppCompatTextView implements k.a, View.O
 
         @Override // androidx.appcompat.widget.t
         protected boolean c() {
-            jf2 b;
+            pq2 b;
             ActionMenuItemView actionMenuItemView = ActionMenuItemView.this;
             e.b bVar = actionMenuItemView.w;
             return bVar != null && bVar.a(actionMenuItemView.t) && (b = b()) != null && b.a();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class b {
-        public abstract jf2 a();
+        public abstract pq2 a();
     }
 
     public ActionMenuItemView(Context context, AttributeSet attributeSet) {
@@ -94,9 +94,9 @@ public class ActionMenuItemView extends AppCompatTextView implements k.a, View.O
         }
         CharSequence tooltipText = this.t.getTooltipText();
         if (TextUtils.isEmpty(tooltipText)) {
-            nq2.a(this, z3 ? null : this.t.getTitle());
+            z23.a(this, z3 ? null : this.t.getTitle());
         } else {
-            nq2.a(this, tooltipText);
+            z23.a(this, tooltipText);
         }
     }
 
@@ -246,8 +246,8 @@ public class ActionMenuItemView extends AppCompatTextView implements k.a, View.O
         super(context, attributeSet, i);
         Resources resources = context.getResources();
         this.z = t();
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.v, i, 0);
-        this.B = obtainStyledAttributes.getDimensionPixelSize(v22.w, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.v, i, 0);
+        this.B = obtainStyledAttributes.getDimensionPixelSize(fc2.w, 0);
         obtainStyledAttributes.recycle();
         this.D = (int) ((resources.getDisplayMetrics().density * 32.0f) + 0.5f);
         setOnClickListener(this);

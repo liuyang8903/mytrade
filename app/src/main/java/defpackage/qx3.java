@@ -1,74 +1,62 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.Intent;
-import android.content.pm.PackageInfo;
-import android.content.pm.PackageManager;
-import android.content.pm.ResolveInfo;
-import android.util.Log;
-import java.util.List;
+import android.os.Bundle;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.internal.measurement.zzcl;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class qx3 {
-    private final Context a;
-    private int b;
-    private int c = 0;
-
-    public qx3(Context context) {
-        this.a = context;
+public final class qx3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        long j = 0;
+        long j2 = 0;
+        boolean z = false;
+        String str = null;
+        String str2 = null;
+        String str3 = null;
+        Bundle bundle = null;
+        String str4 = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            switch (oi2.v(C)) {
+                case 1:
+                    j = oi2.G(parcel, C);
+                    break;
+                case 2:
+                    j2 = oi2.G(parcel, C);
+                    break;
+                case 3:
+                    z = oi2.w(parcel, C);
+                    break;
+                case 4:
+                    str = oi2.p(parcel, C);
+                    break;
+                case 5:
+                    str2 = oi2.p(parcel, C);
+                    break;
+                case 6:
+                    str3 = oi2.p(parcel, C);
+                    break;
+                case 7:
+                    bundle = oi2.f(parcel, C);
+                    break;
+                case 8:
+                    str4 = oi2.p(parcel, C);
+                    break;
+                default:
+                    oi2.K(parcel, C);
+                    break;
+            }
+        }
+        oi2.u(parcel, L);
+        return new zzcl(j, j2, z, str, str2, str3, bundle, str4);
     }
 
-    public final synchronized int a() {
-        PackageInfo packageInfo;
-        if (this.b == 0) {
-            try {
-                packageInfo = g53.a(this.a).e("com.google.android.gms", 0);
-            } catch (PackageManager.NameNotFoundException e) {
-                Log.w("Metadata", "Failed to find package ".concat(e.toString()));
-                packageInfo = null;
-            }
-            if (packageInfo != null) {
-                this.b = packageInfo.versionCode;
-            }
-        }
-        return this.b;
-    }
-
-    public final synchronized int b() {
-        int i = this.c;
-        if (i != 0) {
-            return i;
-        }
-        Context context = this.a;
-        PackageManager packageManager = context.getPackageManager();
-        if (g53.a(context).b("com.google.android.c2dm.permission.SEND", "com.google.android.gms") == -1) {
-            Log.e("Metadata", "Google Play services missing or without correct permission.");
-            return 0;
-        }
-        int i2 = 1;
-        if (!lu1.e()) {
-            Intent intent = new Intent("com.google.android.c2dm.intent.REGISTER");
-            intent.setPackage("com.google.android.gms");
-            List<ResolveInfo> queryIntentServices = packageManager.queryIntentServices(intent, 0);
-            if (queryIntentServices != null && !queryIntentServices.isEmpty()) {
-                this.c = i2;
-                return i2;
-            }
-        }
-        Intent intent2 = new Intent("com.google.iid.TOKEN_REQUEST");
-        intent2.setPackage("com.google.android.gms");
-        List<ResolveInfo> queryBroadcastReceivers = packageManager.queryBroadcastReceivers(intent2, 0);
-        if (queryBroadcastReceivers != null && !queryBroadcastReceivers.isEmpty()) {
-            i2 = 2;
-            this.c = i2;
-            return i2;
-        }
-        Log.w("Metadata", "Failed to resolve IID implementation package, falling back");
-        if (true == lu1.e()) {
-            i2 = 2;
-        }
-        this.c = i2;
-        return i2;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new zzcl[i];
     }
 }

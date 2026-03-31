@@ -6,7 +6,7 @@ import android.view.View;
 import androidx.appcompat.widget.AppCompatCheckedTextView;
 import net.metaquotes.channels.MaterialCheckedView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MaterialCheckedView extends AppCompatCheckedTextView {
     private View.OnClickListener q;
@@ -20,7 +20,7 @@ public class MaterialCheckedView extends AppCompatCheckedTextView {
     }
 
     private void b() {
-        super.setOnClickListener(new View.OnClickListener() { // from class: fd1
+        super.setOnClickListener(new View.OnClickListener() { // from class: oi1
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
                 MaterialCheckedView.this.c(view);

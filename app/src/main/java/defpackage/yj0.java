@@ -1,58 +1,55 @@
 package defpackage;
 
-import net.metaquotes.finteza.FintezaConnect;
+import android.text.Editable;
+import android.text.method.KeyListener;
+import android.view.KeyEvent;
+import android.view.View;
+import androidx.emoji2.text.e;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class yj0 {
+final class yj0 implements KeyListener {
+    private final KeyListener m;
+    private final a n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum a {
-        SYMBOLS("Symbols"),
-        MARKET_WATCH("MarketWatch");
-
-        private String m;
-
-        a(String str) {
-            this.m = str;
-        }
-
-        public void b() {
-            if (yj0.c()) {
-                yj0.d("View", this.m);
-            }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class a {
+        public boolean a(Editable editable, int i, KeyEvent keyEvent) {
+            return e.g(editable, i, keyEvent);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public enum b {
-        JOURNAL("Journal"),
-        TRADE("Trade"),
-        MAIL("Mail"),
-        HISTORY("History"),
-        NEWS("News");
-
-        private String m;
-
-        b(String str) {
-            this.m = str;
-        }
-
-        public void b() {
-            if (yj0.c()) {
-                yj0.d("Window", this.m);
-            }
-        }
+    yj0(KeyListener keyListener) {
+        this(keyListener, new a());
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static boolean c() {
-        of1.j();
-        return false;
+    @Override // android.text.method.KeyListener
+    public void clearMetaKeyState(View view, Editable editable, int i) {
+        this.m.clearMetaKeyState(view, editable, i);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static void d(String str, String str2) {
-        FintezaConnect.pushEventOur(str + " " + str2);
+    @Override // android.text.method.KeyListener
+    public int getInputType() {
+        return this.m.getInputType();
+    }
+
+    @Override // android.text.method.KeyListener
+    public boolean onKeyDown(View view, Editable editable, int i, KeyEvent keyEvent) {
+        return this.n.a(editable, i, keyEvent) || this.m.onKeyDown(view, editable, i, keyEvent);
+    }
+
+    @Override // android.text.method.KeyListener
+    public boolean onKeyOther(View view, Editable editable, KeyEvent keyEvent) {
+        return this.m.onKeyOther(view, editable, keyEvent);
+    }
+
+    @Override // android.text.method.KeyListener
+    public boolean onKeyUp(View view, Editable editable, int i, KeyEvent keyEvent) {
+        return this.m.onKeyUp(view, editable, i, keyEvent);
+    }
+
+    yj0(KeyListener keyListener, a aVar) {
+        this.m = keyListener;
+        this.n = aVar;
     }
 }

@@ -12,6 +12,9 @@
     <cache-path
         name="Logs"
         path="logs/"/>
+    <files-path
+        name="files"
+        path="mt4/"/>
     <external-path
         name="Download"
         path="Download/MQL5"/>

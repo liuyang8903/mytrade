@@ -3,7 +3,7 @@ package androidx.databinding;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class c implements Cloneable {
     private List m = new ArrayList();
@@ -12,7 +12,7 @@ public abstract class c implements Cloneable {
     private int p;
     private final a q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class a {
         public abstract void a(Object obj, Object obj2, int i, Object obj3);
     }
@@ -44,30 +44,30 @@ public abstract class c implements Cloneable {
         }
     }
 
-    private void j(Object obj, int i, Object obj2) {
+    private void i(Object obj, int i, Object obj2) {
         h(obj, i, obj2, 0, Math.min(64, this.m.size()), this.n);
     }
 
     private void k(Object obj, int i, Object obj2) {
         int size = this.m.size();
         int length = this.o == null ? -1 : r0.length - 1;
-        l(obj, i, obj2, length);
+        m(obj, i, obj2, length);
         h(obj, i, obj2, (length + 2) * 64, size, 0L);
     }
 
-    private void l(Object obj, int i, Object obj2, int i2) {
+    private void m(Object obj, int i, Object obj2, int i2) {
         if (i2 < 0) {
-            j(obj, i, obj2);
+            i(obj, i, obj2);
             return;
         }
         long j = this.o[i2];
         int i3 = (i2 + 1) * 64;
         int min = Math.min(this.m.size(), i3 + 64);
-        l(obj, i, obj2, i2 - 1);
+        m(obj, i, obj2, i2 - 1);
         h(obj, i, obj2, i3, min, j);
     }
 
-    private void n(int i, long j) {
+    private void o(int i, long j) {
         long j2 = Long.MIN_VALUE;
         for (int i2 = i + 63; i2 >= i; i2--) {
             if ((j & j2) != 0) {
@@ -77,7 +77,7 @@ public abstract class c implements Cloneable {
         }
     }
 
-    private void o(int i) {
+    private void p(int i) {
         if (i < 64) {
             this.n = (1 << i) | this.n;
             return;
@@ -97,7 +97,7 @@ public abstract class c implements Cloneable {
         jArr4[i2] = j | jArr4[i2];
     }
 
-    public synchronized void b(Object obj) {
+    public synchronized void a(Object obj) {
         try {
             if (obj == null) {
                 throw new IllegalArgumentException("callback cannot be null");
@@ -154,14 +154,14 @@ public abstract class c implements Cloneable {
                     for (int length = jArr.length - 1; length >= 0; length--) {
                         long j = this.o[length];
                         if (j != 0) {
-                            n((length + 1) * 64, j);
+                            o((length + 1) * 64, j);
                             this.o[length] = 0;
                         }
                     }
                 }
                 long j2 = this.n;
                 if (j2 != 0) {
-                    n(0, j2);
+                    o(0, j2);
                     this.n = 0L;
                 }
             }
@@ -170,14 +170,14 @@ public abstract class c implements Cloneable {
         }
     }
 
-    public synchronized void m(Object obj) {
+    public synchronized void n(Object obj) {
         try {
             if (this.p == 0) {
                 this.m.remove(obj);
             } else {
                 int lastIndexOf = this.m.lastIndexOf(obj);
                 if (lastIndexOf >= 0) {
-                    o(lastIndexOf);
+                    p(lastIndexOf);
                 }
             }
         } catch (Throwable th) {

@@ -8,20 +8,20 @@ import android.os.Bundle;
 import android.os.RemoteException;
 import android.util.Pair;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.e50;
-import defpackage.fj3;
-import defpackage.hh3;
-import defpackage.kw1;
+import defpackage.jz3;
+import defpackage.k60;
+import defpackage.lx3;
+import defpackage.x42;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class y7 extends u3 {
     private final x7 c;
-    private fj3 d;
+    private jz3 d;
     private volatile Boolean e;
     private final n f;
     private final p8 g;
@@ -114,14 +114,14 @@ public final class y7 extends u3 {
         return !B() || this.a.N().o0() >= ((Integer) z2.h0.a(null)).intValue();
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:20:0x012c  */
+    /* JADX WARN: Removed duplicated region for block: B:20:0x012e  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
     final boolean B() {
         /*
-            Method dump skipped, instructions count: 337
+            Method dump skipped, instructions count: 339
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.y7.B():boolean");
@@ -170,16 +170,16 @@ public final class y7 extends u3 {
         i();
         this.c.d();
         try {
-            e50.b().c(this.a.f(), this.c);
+            k60.b().c(this.a.f(), this.c);
         } catch (IllegalArgumentException | IllegalStateException unused) {
         }
         this.d = null;
     }
 
-    public final void R(hh3 hh3Var) {
+    public final void R(lx3 lx3Var) {
         h();
         i();
-        F(new d7(this, C(false), hh3Var));
+        F(new d7(this, C(false), lx3Var));
     }
 
     public final void S(AtomicReference atomicReference) {
@@ -188,10 +188,10 @@ public final class y7 extends u3 {
         F(new c7(this, atomicReference, C(false)));
     }
 
-    protected final void T(hh3 hh3Var, String str, String str2) {
+    protected final void T(lx3 lx3Var, String str, String str2) {
         h();
         i();
-        F(new q7(this, str, str2, C(false), hh3Var));
+        F(new q7(this, str, str2, C(false), lx3Var));
     }
 
     protected final void U(AtomicReference atomicReference, String str, String str2, String str3) {
@@ -200,10 +200,10 @@ public final class y7 extends u3 {
         F(new p7(this, atomicReference, null, str2, str3, C(false)));
     }
 
-    protected final void V(hh3 hh3Var, String str, String str2, boolean z) {
+    protected final void V(lx3 lx3Var, String str, String str2, boolean z) {
         h();
         i();
-        F(new z6(this, str, str2, C(false), z, hh3Var));
+        F(new z6(this, str, str2, C(false), z, lx3Var));
     }
 
     protected final void W(AtomicReference atomicReference, String str, String str2, String str3, boolean z) {
@@ -218,21 +218,21 @@ public final class y7 extends u3 {
     }
 
     protected final void o(zzaw zzawVar, String str) {
-        kw1.l(zzawVar);
+        x42.l(zzawVar);
         h();
         i();
         G();
         F(new n7(this, true, C(true), this.a.C().v(zzawVar), zzawVar, str));
     }
 
-    public final void p(hh3 hh3Var, zzaw zzawVar, String str) {
+    public final void p(lx3 lx3Var, zzaw zzawVar, String str) {
         h();
         i();
         if (this.a.N().p0(com.google.android.gms.common.d.a) == 0) {
-            F(new j7(this, zzawVar, str, hh3Var));
+            F(new j7(this, zzawVar, str, lx3Var));
         } else {
             this.a.b().w().a("Not bundling data. Service unavailable or out of date");
-            this.a.N().G(hh3Var, new byte[0]);
+            this.a.N().G(lx3Var, new byte[0]);
         }
     }
 
@@ -245,15 +245,15 @@ public final class y7 extends u3 {
         F(new b7(this, C));
     }
 
-    final void r(fj3 fj3Var, AbstractSafeParcelable abstractSafeParcelable, zzq zzqVar) {
+    final void r(jz3 jz3Var, AbstractSafeParcelable abstractSafeParcelable, zzq zzqVar) {
         int i;
         h();
         i();
         G();
         this.a.z();
-        int i2 = 0;
-        int i3 = 100;
-        while (i2 < 1001 && i3 == 100) {
+        int i2 = 100;
+        int i3 = 0;
+        while (i3 < 1001 && i2 == 100) {
             ArrayList arrayList = new ArrayList();
             List p = this.a.C().p(100);
             if (p != null) {
@@ -270,19 +270,19 @@ public final class y7 extends u3 {
                 AbstractSafeParcelable abstractSafeParcelable2 = (AbstractSafeParcelable) arrayList.get(i4);
                 if (abstractSafeParcelable2 instanceof zzaw) {
                     try {
-                        fj3Var.E((zzaw) abstractSafeParcelable2, zzqVar);
+                        jz3Var.E((zzaw) abstractSafeParcelable2, zzqVar);
                     } catch (RemoteException e) {
                         this.a.b().r().b("Failed to send event to the service", e);
                     }
                 } else if (abstractSafeParcelable2 instanceof zzlc) {
                     try {
-                        fj3Var.L((zzlc) abstractSafeParcelable2, zzqVar);
+                        jz3Var.L((zzlc) abstractSafeParcelable2, zzqVar);
                     } catch (RemoteException e2) {
                         this.a.b().r().b("Failed to send user property to the service", e2);
                     }
                 } else if (abstractSafeParcelable2 instanceof zzac) {
                     try {
-                        fj3Var.R((zzac) abstractSafeParcelable2, zzqVar);
+                        jz3Var.R((zzac) abstractSafeParcelable2, zzqVar);
                     } catch (RemoteException e3) {
                         this.a.b().r().b("Failed to send conditional user property to the service", e3);
                     }
@@ -290,13 +290,13 @@ public final class y7 extends u3 {
                     this.a.b().r().a("Discarding data. Unrecognized parcel type.");
                 }
             }
-            i2++;
-            i3 = i;
+            i3++;
+            i2 = i;
         }
     }
 
     protected final void s(zzac zzacVar) {
-        kw1.l(zzacVar);
+        x42.l(zzacVar);
         h();
         i();
         this.a.d();
@@ -333,10 +333,10 @@ public final class y7 extends u3 {
         F(new l7(this, C(true)));
     }
 
-    protected final void x(fj3 fj3Var) {
+    protected final void x(jz3 jz3Var) {
         h();
-        kw1.l(fj3Var);
-        this.d = fj3Var;
+        x42.l(jz3Var);
+        this.d = jz3Var;
         E();
         D();
     }

@@ -6,7 +6,6 @@ import android.content.DialogInterface;
 import android.content.res.TypedArray;
 import android.database.Cursor;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.os.Handler;
 import android.os.Message;
 import android.text.TextUtils;
@@ -19,7 +18,6 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import android.view.ViewStub;
 import android.view.Window;
-import android.widget.AbsListView;
 import android.widget.AdapterView;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
@@ -34,14 +32,14 @@ import android.widget.SimpleCursorAdapter;
 import android.widget.TextView;
 import androidx.appcompat.widget.LinearLayoutCompat;
 import androidx.core.widget.NestedScrollView;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
+import defpackage.n92;
+import defpackage.na2;
 import defpackage.y6;
 import java.lang.ref.WeakReference;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class AlertController {
     NestedScrollView A;
@@ -90,16 +88,16 @@ class AlertController {
     private int Q = 0;
     private final View.OnClickListener S = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class RecycleListView extends ListView {
         private final int m;
         private final int n;
 
         public RecycleListView(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.m2);
-            this.n = obtainStyledAttributes.getDimensionPixelOffset(v22.n2, -1);
-            this.m = obtainStyledAttributes.getDimensionPixelOffset(v22.o2, -1);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.m2);
+            this.n = obtainStyledAttributes.getDimensionPixelOffset(fc2.n2, -1);
+            this.m = obtainStyledAttributes.getDimensionPixelOffset(fc2.o2, -1);
         }
 
         public void a(boolean z, boolean z2) {
@@ -110,7 +108,7 @@ class AlertController {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         a() {
         }
@@ -130,56 +128,8 @@ class AlertController {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements NestedScrollView.d {
-        final /* synthetic */ View a;
-        final /* synthetic */ View b;
-
-        b(View view, View view2) {
-            this.a = view;
-            this.b = view2;
-        }
-
-        @Override // androidx.core.widget.NestedScrollView.d
-        public void a(NestedScrollView nestedScrollView, int i, int i2, int i3, int i4) {
-            AlertController.f(nestedScrollView, this.a, this.b);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements Runnable {
-        final /* synthetic */ View m;
-        final /* synthetic */ View n;
-
-        c(View view, View view2) {
-            this.m = view;
-            this.n = view2;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            AlertController.f(AlertController.this.A, this.m, this.n);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class e implements Runnable {
-        final /* synthetic */ View m;
-        final /* synthetic */ View n;
-
-        e(View view, View view2) {
-            this.m = view;
-            this.n = view2;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            AlertController.f(AlertController.this.g, this.m, this.n);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static class f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class b {
         public int A;
         public int B;
         public int C;
@@ -222,7 +172,7 @@ class AlertController {
         public boolean O = true;
         public boolean r = true;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a extends ArrayAdapter {
             final /* synthetic */ RecycleListView m;
 
@@ -235,7 +185,7 @@ class AlertController {
             @Override // android.widget.ArrayAdapter, android.widget.Adapter
             public View getView(int i, View view, ViewGroup viewGroup) {
                 View view2 = super.getView(i, view, viewGroup);
-                boolean[] zArr = f.this.F;
+                boolean[] zArr = b.this.F;
                 if (zArr != null && zArr[i]) {
                     this.m.setItemChecked(i, true);
                 }
@@ -243,21 +193,22 @@ class AlertController {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class b extends CursorAdapter {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        /* renamed from: androidx.appcompat.app.AlertController$b$b, reason: collision with other inner class name */
+        class C0006b extends CursorAdapter {
             private final int m;
             private final int n;
             final /* synthetic */ RecycleListView o;
             final /* synthetic */ AlertController p;
 
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-            b(Context context, Cursor cursor, boolean z, RecycleListView recycleListView, AlertController alertController) {
+            C0006b(Context context, Cursor cursor, boolean z, RecycleListView recycleListView, AlertController alertController) {
                 super(context, cursor, z);
                 this.o = recycleListView;
                 this.p = alertController;
                 Cursor cursor2 = getCursor();
-                this.m = cursor2.getColumnIndexOrThrow(f.this.L);
-                this.n = cursor2.getColumnIndexOrThrow(f.this.M);
+                this.m = cursor2.getColumnIndexOrThrow(b.this.L);
+                this.n = cursor2.getColumnIndexOrThrow(b.this.M);
             }
 
             @Override // android.widget.CursorAdapter
@@ -268,11 +219,11 @@ class AlertController {
 
             @Override // android.widget.CursorAdapter
             public View newView(Context context, Cursor cursor, ViewGroup viewGroup) {
-                return f.this.b.inflate(this.p.M, viewGroup, false);
+                return b.this.b.inflate(this.p.M, viewGroup, false);
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class c implements AdapterView.OnItemClickListener {
             final /* synthetic */ AlertController m;
 
@@ -282,15 +233,15 @@ class AlertController {
 
             @Override // android.widget.AdapterView.OnItemClickListener
             public void onItemClick(AdapterView adapterView, View view, int i, long j) {
-                f.this.x.onClick(this.m.b, i);
-                if (f.this.H) {
+                b.this.x.onClick(this.m.b, i);
+                if (b.this.H) {
                     return;
                 }
                 this.m.b.dismiss();
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class d implements AdapterView.OnItemClickListener {
             final /* synthetic */ RecycleListView m;
             final /* synthetic */ AlertController n;
@@ -302,60 +253,60 @@ class AlertController {
 
             @Override // android.widget.AdapterView.OnItemClickListener
             public void onItemClick(AdapterView adapterView, View view, int i, long j) {
-                boolean[] zArr = f.this.F;
+                boolean[] zArr = b.this.F;
                 if (zArr != null) {
                     zArr[i] = this.m.isItemChecked(i);
                 }
-                f.this.J.onClick(this.n.b, i, this.m.isItemChecked(i));
+                b.this.J.onClick(this.n.b, i, this.m.isItemChecked(i));
             }
         }
 
-        public f(Context context) {
+        public b(Context context) {
             this.a = context;
             this.b = (LayoutInflater) context.getSystemService("layout_inflater");
         }
 
         private void b(AlertController alertController) {
-            f fVar;
+            b bVar;
             AlertController alertController2;
             ListAdapter listAdapter;
             RecycleListView recycleListView = (RecycleListView) this.b.inflate(alertController.L, (ViewGroup) null);
             if (!this.G) {
-                fVar = this;
+                bVar = this;
                 alertController2 = alertController;
-                int i = fVar.H ? alertController2.N : alertController2.O;
-                if (fVar.K != null) {
-                    listAdapter = new SimpleCursorAdapter(fVar.a, i, fVar.K, new String[]{fVar.L}, new int[]{R.id.text1});
+                int i = bVar.H ? alertController2.N : alertController2.O;
+                if (bVar.K != null) {
+                    listAdapter = new SimpleCursorAdapter(bVar.a, i, bVar.K, new String[]{bVar.L}, new int[]{R.id.text1});
                 } else {
-                    listAdapter = fVar.w;
+                    listAdapter = bVar.w;
                     if (listAdapter == null) {
-                        listAdapter = new h(fVar.a, i, R.id.text1, fVar.v);
+                        listAdapter = new d(bVar.a, i, R.id.text1, bVar.v);
                     }
                 }
             } else if (this.K == null) {
-                fVar = this;
-                listAdapter = fVar.new a(this.a, alertController.M, R.id.text1, this.v, recycleListView);
+                bVar = this;
+                listAdapter = bVar.new a(this.a, alertController.M, R.id.text1, this.v, recycleListView);
                 recycleListView = recycleListView;
                 alertController2 = alertController;
             } else {
-                fVar = this;
+                bVar = this;
                 alertController2 = alertController;
-                listAdapter = fVar.new b(fVar.a, fVar.K, false, recycleListView, alertController2);
+                listAdapter = bVar.new C0006b(bVar.a, bVar.K, false, recycleListView, alertController2);
             }
             alertController2.H = listAdapter;
-            alertController2.I = fVar.I;
-            if (fVar.x != null) {
+            alertController2.I = bVar.I;
+            if (bVar.x != null) {
                 recycleListView.setOnItemClickListener(new c(alertController2));
-            } else if (fVar.J != null) {
+            } else if (bVar.J != null) {
                 recycleListView.setOnItemClickListener(new d(recycleListView, alertController2));
             }
-            AdapterView.OnItemSelectedListener onItemSelectedListener = fVar.N;
+            AdapterView.OnItemSelectedListener onItemSelectedListener = bVar.N;
             if (onItemSelectedListener != null) {
                 recycleListView.setOnItemSelectedListener(onItemSelectedListener);
             }
-            if (fVar.H) {
+            if (bVar.H) {
                 recycleListView.setChoiceMode(1);
-            } else if (fVar.G) {
+            } else if (bVar.G) {
                 recycleListView.setChoiceMode(2);
             }
             alertController2.g = recycleListView;
@@ -365,43 +316,43 @@ class AlertController {
             AlertController alertController2;
             View view = this.g;
             if (view != null) {
-                alertController.l(view);
+                alertController.k(view);
             } else {
                 CharSequence charSequence = this.f;
                 if (charSequence != null) {
-                    alertController.q(charSequence);
+                    alertController.p(charSequence);
                 }
                 Drawable drawable = this.d;
                 if (drawable != null) {
-                    alertController.n(drawable);
+                    alertController.m(drawable);
                 }
                 int i = this.c;
                 if (i != 0) {
-                    alertController.m(i);
+                    alertController.l(i);
                 }
                 int i2 = this.e;
                 if (i2 != 0) {
-                    alertController.m(alertController.c(i2));
+                    alertController.l(alertController.c(i2));
                 }
             }
             CharSequence charSequence2 = this.h;
             if (charSequence2 != null) {
-                alertController.o(charSequence2);
+                alertController.n(charSequence2);
             }
             CharSequence charSequence3 = this.i;
             if (charSequence3 == null && this.j == null) {
                 alertController2 = alertController;
             } else {
-                alertController.k(-1, charSequence3, this.k, null, this.j);
+                alertController.j(-1, charSequence3, this.k, null, this.j);
                 alertController2 = alertController;
             }
             CharSequence charSequence4 = this.l;
             if (charSequence4 != null || this.m != null) {
-                alertController2.k(-2, charSequence4, this.n, null, this.m);
+                alertController2.j(-2, charSequence4, this.n, null, this.m);
             }
             CharSequence charSequence5 = this.o;
             if (charSequence5 != null || this.p != null) {
-                alertController2.k(-3, charSequence5, this.q, null, this.p);
+                alertController2.j(-3, charSequence5, this.q, null, this.p);
             }
             if (this.v != null || this.K != null || this.w != null) {
                 b(alertController2);
@@ -409,25 +360,25 @@ class AlertController {
             View view2 = this.z;
             if (view2 != null) {
                 if (this.E) {
-                    alertController2.t(view2, this.A, this.B, this.C, this.D);
+                    alertController2.s(view2, this.A, this.B, this.C, this.D);
                     return;
                 } else {
-                    alertController2.s(view2);
+                    alertController2.r(view2);
                     return;
                 }
             }
             int i3 = this.y;
             if (i3 != 0) {
-                alertController2.r(i3);
+                alertController2.q(i3);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class g extends Handler {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class c extends Handler {
         private WeakReference a;
 
-        public g(DialogInterface dialogInterface) {
+        public c(DialogInterface dialogInterface) {
             this.a = new WeakReference(dialogInterface);
         }
 
@@ -445,9 +396,9 @@ class AlertController {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class h extends ArrayAdapter {
-        public h(Context context, int i, int i2, CharSequence[] charSequenceArr) {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class d extends ArrayAdapter {
+        public d(Context context, int i, int i2, CharSequence[] charSequenceArr) {
             super(context, i, i2, charSequenceArr);
         }
 
@@ -466,16 +417,16 @@ class AlertController {
         this.a = context;
         this.b = y6Var;
         this.c = window;
-        this.R = new g(y6Var);
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(null, v22.H, d02.k, 0);
-        this.J = obtainStyledAttributes.getResourceId(v22.I, 0);
-        this.K = obtainStyledAttributes.getResourceId(v22.K, 0);
-        this.L = obtainStyledAttributes.getResourceId(v22.M, 0);
-        this.M = obtainStyledAttributes.getResourceId(v22.N, 0);
-        this.N = obtainStyledAttributes.getResourceId(v22.P, 0);
-        this.O = obtainStyledAttributes.getResourceId(v22.L, 0);
-        this.P = obtainStyledAttributes.getBoolean(v22.O, true);
-        this.d = obtainStyledAttributes.getDimensionPixelSize(v22.J, 0);
+        this.R = new c(y6Var);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(null, fc2.H, n92.k, 0);
+        this.J = obtainStyledAttributes.getResourceId(fc2.I, 0);
+        this.K = obtainStyledAttributes.getResourceId(fc2.K, 0);
+        this.L = obtainStyledAttributes.getResourceId(fc2.M, 0);
+        this.M = obtainStyledAttributes.getResourceId(fc2.N, 0);
+        this.N = obtainStyledAttributes.getResourceId(fc2.P, 0);
+        this.O = obtainStyledAttributes.getResourceId(fc2.L, 0);
+        this.P = obtainStyledAttributes.getBoolean(fc2.O, true);
+        this.d = obtainStyledAttributes.getDimensionPixelSize(fc2.J, 0);
         obtainStyledAttributes.recycle();
         y6Var.l(1);
     }
@@ -505,16 +456,7 @@ class AlertController {
         button.setLayoutParams(layoutParams);
     }
 
-    static void f(View view, View view2, View view3) {
-        if (view2 != null) {
-            view2.setVisibility(view.canScrollVertically(-1) ? 0 : 4);
-        }
-        if (view3 != null) {
-            view3.setVisibility(view.canScrollVertically(1) ? 0 : 4);
-        }
-    }
-
-    private ViewGroup i(View view, View view2) {
+    private ViewGroup h(View view, View view2) {
         if (view == null) {
             if (view2 instanceof ViewStub) {
                 view2 = ((ViewStub) view2).inflate();
@@ -533,47 +475,15 @@ class AlertController {
         return (ViewGroup) view;
     }
 
-    private int j() {
+    private int i() {
         int i = this.K;
         return i == 0 ? this.J : this.Q == 1 ? i : this.J;
     }
 
-    private void p(ViewGroup viewGroup, View view, int i, int i2) {
-        View findViewById = this.c.findViewById(d12.B);
-        View findViewById2 = this.c.findViewById(d12.A);
-        if (Build.VERSION.SDK_INT >= 23) {
-            ix2.I0(view, i, i2);
-            if (findViewById != null) {
-                viewGroup.removeView(findViewById);
-            }
-            if (findViewById2 != null) {
-                viewGroup.removeView(findViewById2);
-                return;
-            }
-            return;
-        }
-        if (findViewById != null && (i & 1) == 0) {
-            viewGroup.removeView(findViewById);
-            findViewById = null;
-        }
-        if (findViewById2 != null && (i & 2) == 0) {
-            viewGroup.removeView(findViewById2);
-            findViewById2 = null;
-        }
-        if (findViewById == null && findViewById2 == null) {
-            return;
-        }
-        if (this.f != null) {
-            this.A.setOnScrollChangeListener(new b(findViewById, findViewById2));
-            this.A.post(new c(findViewById, findViewById2));
-            return;
-        }
-        ListView listView = this.g;
-        if (listView != null) {
-            listView.setOnScrollListener(new d(findViewById, findViewById2));
-            this.g.post(new e(findViewById, findViewById2));
-            return;
-        }
+    private void o(ViewGroup viewGroup, View view, int i, int i2) {
+        View findViewById = this.c.findViewById(na2.B);
+        View findViewById2 = this.c.findViewById(na2.A);
+        ab3.w0(view, i, i2);
         if (findViewById != null) {
             viewGroup.removeView(findViewById);
         }
@@ -582,7 +492,7 @@ class AlertController {
         }
     }
 
-    private void u(ViewGroup viewGroup) {
+    private void t(ViewGroup viewGroup) {
         int i;
         Button button = (Button) viewGroup.findViewById(R.id.button1);
         this.o = button;
@@ -633,7 +543,7 @@ class AlertController {
             this.w.setVisibility(0);
             i |= 4;
         }
-        if (z(this.a)) {
+        if (y(this.a)) {
             if (i == 1) {
                 b(this.o);
             } else if (i == 2) {
@@ -648,8 +558,8 @@ class AlertController {
         viewGroup.setVisibility(8);
     }
 
-    private void v(ViewGroup viewGroup) {
-        NestedScrollView nestedScrollView = (NestedScrollView) this.c.findViewById(d12.C);
+    private void u(ViewGroup viewGroup) {
+        NestedScrollView nestedScrollView = (NestedScrollView) this.c.findViewById(na2.C);
         this.A = nestedScrollView;
         nestedScrollView.setFocusable(false);
         this.A.setNestedScrollingEnabled(false);
@@ -675,7 +585,7 @@ class AlertController {
         viewGroup2.addView(this.g, indexOfChild, new ViewGroup.LayoutParams(-1, -1));
     }
 
-    private void w(ViewGroup viewGroup) {
+    private void v(ViewGroup viewGroup) {
         View view = this.h;
         if (view == null) {
             view = this.i != 0 ? LayoutInflater.from(this.a).inflate(this.i, viewGroup, false) : null;
@@ -688,7 +598,7 @@ class AlertController {
             viewGroup.setVisibility(8);
             return;
         }
-        FrameLayout frameLayout = (FrameLayout) this.c.findViewById(d12.o);
+        FrameLayout frameLayout = (FrameLayout) this.c.findViewById(na2.o);
         frameLayout.addView(view, new ViewGroup.LayoutParams(-1, -1));
         if (this.n) {
             frameLayout.setPadding(this.j, this.k, this.l, this.m);
@@ -698,20 +608,20 @@ class AlertController {
         }
     }
 
-    private void x(ViewGroup viewGroup) {
+    private void w(ViewGroup viewGroup) {
         if (this.G != null) {
             viewGroup.addView(this.G, 0, new ViewGroup.LayoutParams(-1, -2));
-            this.c.findViewById(d12.U).setVisibility(8);
+            this.c.findViewById(na2.U).setVisibility(8);
             return;
         }
         this.D = (ImageView) this.c.findViewById(R.id.icon);
         if (TextUtils.isEmpty(this.e) || !this.P) {
-            this.c.findViewById(d12.U).setVisibility(8);
+            this.c.findViewById(na2.U).setVisibility(8);
             this.D.setVisibility(8);
             viewGroup.setVisibility(8);
             return;
         }
-        TextView textView = (TextView) this.c.findViewById(d12.k);
+        TextView textView = (TextView) this.c.findViewById(na2.k);
         this.E = textView;
         textView.setText(this.e);
         int i = this.B;
@@ -729,32 +639,32 @@ class AlertController {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    private void y() {
+    private void x() {
         View findViewById;
         ListAdapter listAdapter;
         View findViewById2;
-        View findViewById3 = this.c.findViewById(d12.z);
-        int i = d12.V;
+        View findViewById3 = this.c.findViewById(na2.z);
+        int i = na2.V;
         View findViewById4 = findViewById3.findViewById(i);
-        int i2 = d12.n;
+        int i2 = na2.n;
         View findViewById5 = findViewById3.findViewById(i2);
-        int i3 = d12.l;
+        int i3 = na2.l;
         View findViewById6 = findViewById3.findViewById(i3);
-        ViewGroup viewGroup = (ViewGroup) findViewById3.findViewById(d12.p);
-        w(viewGroup);
+        ViewGroup viewGroup = (ViewGroup) findViewById3.findViewById(na2.p);
+        v(viewGroup);
         View findViewById7 = viewGroup.findViewById(i);
         View findViewById8 = viewGroup.findViewById(i2);
         View findViewById9 = viewGroup.findViewById(i3);
-        ViewGroup i4 = i(findViewById7, findViewById4);
-        ViewGroup i5 = i(findViewById8, findViewById5);
-        ViewGroup i6 = i(findViewById9, findViewById6);
-        v(i5);
-        u(i6);
-        x(i4);
+        ViewGroup h = h(findViewById7, findViewById4);
+        ViewGroup h2 = h(findViewById8, findViewById5);
+        ViewGroup h3 = h(findViewById9, findViewById6);
+        u(h2);
+        t(h3);
+        w(h);
         boolean z = viewGroup.getVisibility() != 8;
-        boolean z2 = (i4 == null || i4.getVisibility() == 8) ? 0 : 1;
-        boolean z3 = (i6 == null || i6.getVisibility() == 8) ? false : true;
-        if (!z3 && i5 != null && (findViewById2 = i5.findViewById(d12.Q)) != null) {
+        boolean z2 = (h == null || h.getVisibility() == 8) ? 0 : 1;
+        boolean z3 = (h3 == null || h3.getVisibility() == 8) ? false : true;
+        if (!z3 && h2 != null && (findViewById2 = h2.findViewById(na2.Q)) != null) {
             findViewById2.setVisibility(0);
         }
         if (z2 != 0) {
@@ -762,11 +672,11 @@ class AlertController {
             if (nestedScrollView != null) {
                 nestedScrollView.setClipToPadding(true);
             }
-            View findViewById10 = (this.f == null && this.g == null) ? null : i4.findViewById(d12.T);
+            View findViewById10 = (this.f == null && this.g == null) ? null : h.findViewById(na2.T);
             if (findViewById10 != null) {
                 findViewById10.setVisibility(0);
             }
-        } else if (i5 != null && (findViewById = i5.findViewById(d12.R)) != null) {
+        } else if (h2 != null && (findViewById = h2.findViewById(na2.R)) != null) {
             findViewById.setVisibility(0);
         }
         ListView listView = this.g;
@@ -779,7 +689,7 @@ class AlertController {
                 view = this.A;
             }
             if (view != null) {
-                p(i5, view, z2 | (z3 ? 2 : 0), 3);
+                o(h2, view, z2 | (z3 ? 2 : 0), 3);
             }
         }
         ListView listView2 = this.g;
@@ -787,16 +697,16 @@ class AlertController {
             return;
         }
         listView2.setAdapter(listAdapter);
-        int i7 = this.I;
-        if (i7 > -1) {
-            listView2.setItemChecked(i7, true);
-            listView2.setSelection(i7);
+        int i4 = this.I;
+        if (i4 > -1) {
+            listView2.setItemChecked(i4, true);
+            listView2.setSelection(i4);
         }
     }
 
-    private static boolean z(Context context) {
+    private static boolean y(Context context) {
         TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(d02.j, typedValue, true);
+        context.getTheme().resolveAttribute(n92.j, typedValue, true);
         return typedValue.data != 0;
     }
 
@@ -811,8 +721,13 @@ class AlertController {
     }
 
     public void e() {
-        this.b.setContentView(j());
-        y();
+        this.b.setContentView(i());
+        x();
+    }
+
+    public boolean f(int i, KeyEvent keyEvent) {
+        NestedScrollView nestedScrollView = this.A;
+        return nestedScrollView != null && nestedScrollView.t(keyEvent);
     }
 
     public boolean g(int i, KeyEvent keyEvent) {
@@ -820,12 +735,7 @@ class AlertController {
         return nestedScrollView != null && nestedScrollView.t(keyEvent);
     }
 
-    public boolean h(int i, KeyEvent keyEvent) {
-        NestedScrollView nestedScrollView = this.A;
-        return nestedScrollView != null && nestedScrollView.t(keyEvent);
-    }
-
-    public void k(int i, CharSequence charSequence, DialogInterface.OnClickListener onClickListener, Message message, Drawable drawable) {
+    public void j(int i, CharSequence charSequence, DialogInterface.OnClickListener onClickListener, Message message, Drawable drawable) {
         if (message == null && onClickListener != null) {
             message = this.R.obtainMessage(i, onClickListener);
         }
@@ -847,11 +757,11 @@ class AlertController {
         }
     }
 
-    public void l(View view) {
+    public void k(View view) {
         this.G = view;
     }
 
-    public void m(int i) {
+    public void l(int i) {
         this.C = null;
         this.B = i;
         ImageView imageView = this.D;
@@ -865,7 +775,7 @@ class AlertController {
         }
     }
 
-    public void n(Drawable drawable) {
+    public void m(Drawable drawable) {
         this.C = drawable;
         this.B = 0;
         ImageView imageView = this.D;
@@ -879,7 +789,7 @@ class AlertController {
         }
     }
 
-    public void o(CharSequence charSequence) {
+    public void n(CharSequence charSequence) {
         this.f = charSequence;
         TextView textView = this.F;
         if (textView != null) {
@@ -887,7 +797,7 @@ class AlertController {
         }
     }
 
-    public void q(CharSequence charSequence) {
+    public void p(CharSequence charSequence) {
         this.e = charSequence;
         TextView textView = this.E;
         if (textView != null) {
@@ -895,19 +805,19 @@ class AlertController {
         }
     }
 
-    public void r(int i) {
+    public void q(int i) {
         this.h = null;
         this.i = i;
         this.n = false;
     }
 
-    public void s(View view) {
+    public void r(View view) {
         this.h = view;
         this.i = 0;
         this.n = false;
     }
 
-    public void t(View view, int i, int i2, int i3, int i4) {
+    public void s(View view, int i, int i2, int i3, int i4) {
         this.h = view;
         this.i = 0;
         this.n = true;
@@ -915,25 +825,5 @@ class AlertController {
         this.k = i2;
         this.l = i3;
         this.m = i4;
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d implements AbsListView.OnScrollListener {
-        final /* synthetic */ View a;
-        final /* synthetic */ View b;
-
-        d(View view, View view2) {
-            this.a = view;
-            this.b = view2;
-        }
-
-        @Override // android.widget.AbsListView.OnScrollListener
-        public void onScroll(AbsListView absListView, int i, int i2, int i3) {
-            AlertController.f(absListView, this.a, this.b);
-        }
-
-        @Override // android.widget.AbsListView.OnScrollListener
-        public void onScrollStateChanged(AbsListView absListView, int i) {
-        }
     }
 }

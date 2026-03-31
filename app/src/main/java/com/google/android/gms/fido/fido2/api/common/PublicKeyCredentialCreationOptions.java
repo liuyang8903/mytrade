@@ -3,13 +3,13 @@ package com.google.android.gms.fido.fido2.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.fido.fido2.api.common.AttestationConveyancePreference;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
 import java.util.Arrays;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class PublicKeyCredentialCreationOptions extends RequestOptions {
     public static final Parcelable.Creator<PublicKeyCredentialCreationOptions> CREATOR = new c();
@@ -26,10 +26,10 @@ public class PublicKeyCredentialCreationOptions extends RequestOptions {
     private final AuthenticationExtensions w;
 
     PublicKeyCredentialCreationOptions(PublicKeyCredentialRpEntity publicKeyCredentialRpEntity, PublicKeyCredentialUserEntity publicKeyCredentialUserEntity, byte[] bArr, List list, Double d, List list2, AuthenticatorSelectionCriteria authenticatorSelectionCriteria, Integer num, TokenBinding tokenBinding, String str, AuthenticationExtensions authenticationExtensions) {
-        this.m = (PublicKeyCredentialRpEntity) kw1.l(publicKeyCredentialRpEntity);
-        this.n = (PublicKeyCredentialUserEntity) kw1.l(publicKeyCredentialUserEntity);
-        this.o = (byte[]) kw1.l(bArr);
-        this.p = (List) kw1.l(list);
+        this.m = (PublicKeyCredentialRpEntity) x42.l(publicKeyCredentialRpEntity);
+        this.n = (PublicKeyCredentialUserEntity) x42.l(publicKeyCredentialUserEntity);
+        this.o = (byte[]) x42.l(bArr);
+        this.p = (List) x42.l(list);
         this.q = d;
         this.r = list2;
         this.s = authenticatorSelectionCriteria;
@@ -37,7 +37,7 @@ public class PublicKeyCredentialCreationOptions extends RequestOptions {
         this.u = tokenBinding;
         if (str != null) {
             try {
-                this.v = AttestationConveyancePreference.a(str);
+                this.v = AttestationConveyancePreference.d(str);
             } catch (AttestationConveyancePreference.a e) {
                 throw new IllegalArgumentException(e);
             }
@@ -47,18 +47,6 @@ public class PublicKeyCredentialCreationOptions extends RequestOptions {
         this.w = authenticationExtensions;
     }
 
-    public String c0() {
-        AttestationConveyancePreference attestationConveyancePreference = this.v;
-        if (attestationConveyancePreference == null) {
-            return null;
-        }
-        return attestationConveyancePreference.toString();
-    }
-
-    public AuthenticationExtensions d0() {
-        return this.w;
-    }
-
     public boolean equals(Object obj) {
         List list;
         List list2;
@@ -66,63 +54,75 @@ public class PublicKeyCredentialCreationOptions extends RequestOptions {
             return false;
         }
         PublicKeyCredentialCreationOptions publicKeyCredentialCreationOptions = (PublicKeyCredentialCreationOptions) obj;
-        return sp1.a(this.m, publicKeyCredentialCreationOptions.m) && sp1.a(this.n, publicKeyCredentialCreationOptions.n) && Arrays.equals(this.o, publicKeyCredentialCreationOptions.o) && sp1.a(this.q, publicKeyCredentialCreationOptions.q) && this.p.containsAll(publicKeyCredentialCreationOptions.p) && publicKeyCredentialCreationOptions.p.containsAll(this.p) && (((list = this.r) == null && publicKeyCredentialCreationOptions.r == null) || (list != null && (list2 = publicKeyCredentialCreationOptions.r) != null && list.containsAll(list2) && publicKeyCredentialCreationOptions.r.containsAll(this.r))) && sp1.a(this.s, publicKeyCredentialCreationOptions.s) && sp1.a(this.t, publicKeyCredentialCreationOptions.t) && sp1.a(this.u, publicKeyCredentialCreationOptions.u) && sp1.a(this.v, publicKeyCredentialCreationOptions.v) && sp1.a(this.w, publicKeyCredentialCreationOptions.w);
-    }
-
-    public AuthenticatorSelectionCriteria g0() {
-        return this.s;
-    }
-
-    public byte[] h0() {
-        return this.o;
+        return rx1.a(this.m, publicKeyCredentialCreationOptions.m) && rx1.a(this.n, publicKeyCredentialCreationOptions.n) && Arrays.equals(this.o, publicKeyCredentialCreationOptions.o) && rx1.a(this.q, publicKeyCredentialCreationOptions.q) && this.p.containsAll(publicKeyCredentialCreationOptions.p) && publicKeyCredentialCreationOptions.p.containsAll(this.p) && (((list = this.r) == null && publicKeyCredentialCreationOptions.r == null) || (list != null && (list2 = publicKeyCredentialCreationOptions.r) != null && list.containsAll(list2) && publicKeyCredentialCreationOptions.r.containsAll(this.r))) && rx1.a(this.s, publicKeyCredentialCreationOptions.s) && rx1.a(this.t, publicKeyCredentialCreationOptions.t) && rx1.a(this.u, publicKeyCredentialCreationOptions.u) && rx1.a(this.v, publicKeyCredentialCreationOptions.v) && rx1.a(this.w, publicKeyCredentialCreationOptions.w);
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n, Integer.valueOf(Arrays.hashCode(this.o)), this.p, this.q, this.r, this.s, this.t, this.u, this.v, this.w);
+        return rx1.b(this.m, this.n, Integer.valueOf(Arrays.hashCode(this.o)), this.p, this.q, this.r, this.s, this.t, this.u, this.v, this.w);
     }
 
-    public List i0() {
+    public String m0() {
+        AttestationConveyancePreference attestationConveyancePreference = this.v;
+        if (attestationConveyancePreference == null) {
+            return null;
+        }
+        return attestationConveyancePreference.toString();
+    }
+
+    public AuthenticationExtensions n0() {
+        return this.w;
+    }
+
+    public AuthenticatorSelectionCriteria o0() {
+        return this.s;
+    }
+
+    public byte[] p0() {
+        return this.o;
+    }
+
+    public List q0() {
         return this.r;
     }
 
-    public List j0() {
+    public List r0() {
         return this.p;
     }
 
-    public Integer k0() {
+    public Integer s0() {
         return this.t;
     }
 
-    public PublicKeyCredentialRpEntity l0() {
+    public PublicKeyCredentialRpEntity t0() {
         return this.m;
     }
 
-    public Double m0() {
+    public Double u0() {
         return this.q;
     }
 
-    public TokenBinding n0() {
+    public TokenBinding v0() {
         return this.u;
     }
 
-    public PublicKeyCredentialUserEntity o0() {
+    public PublicKeyCredentialUserEntity w0() {
         return this.n;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.r(parcel, 2, l0(), i, false);
-        z72.r(parcel, 3, o0(), i, false);
-        z72.f(parcel, 4, h0(), false);
-        z72.x(parcel, 5, j0(), false);
-        z72.h(parcel, 6, m0(), false);
-        z72.x(parcel, 7, i0(), false);
-        z72.r(parcel, 8, g0(), i, false);
-        z72.n(parcel, 9, k0(), false);
-        z72.r(parcel, 10, n0(), i, false);
-        z72.t(parcel, 11, c0(), false);
-        z72.r(parcel, 12, d0(), i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.r(parcel, 2, t0(), i, false);
+        pi2.r(parcel, 3, w0(), i, false);
+        pi2.f(parcel, 4, p0(), false);
+        pi2.x(parcel, 5, r0(), false);
+        pi2.h(parcel, 6, u0(), false);
+        pi2.x(parcel, 7, q0(), false);
+        pi2.r(parcel, 8, o0(), i, false);
+        pi2.n(parcel, 9, s0(), false);
+        pi2.r(parcel, 10, v0(), i, false);
+        pi2.t(parcel, 11, m0(), false);
+        pi2.r(parcel, 12, n0(), i, false);
+        pi2.b(parcel, a);
     }
 }

@@ -17,7 +17,7 @@ import androidx.appcompat.view.menu.e;
 import androidx.appcompat.view.menu.j;
 import androidx.appcompat.widget.LinearLayoutCompat;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.appcompat.view.menu.k {
     private androidx.appcompat.view.menu.e B;
@@ -33,7 +33,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
     private int L;
     d M;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends LinearLayoutCompat.LayoutParams {
         public boolean a;
         public int b;
@@ -61,14 +61,14 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         boolean a();
 
         boolean b();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c implements e.a {
         c() {
         }
@@ -88,7 +88,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
         boolean onMenuItemClick(MenuItem menuItem);
     }
@@ -135,14 +135,15 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         return i5;
     }
 
-    /* JADX WARN: Type inference failed for: r3v32 */
-    /* JADX WARN: Type inference failed for: r3v33, types: [boolean, int] */
-    /* JADX WARN: Type inference failed for: r3v47 */
+    /* JADX WARN: Type inference failed for: r3v33 */
+    /* JADX WARN: Type inference failed for: r3v34, types: [boolean, int] */
+    /* JADX WARN: Type inference failed for: r3v48 */
     private void K(int i, int i2) {
         long j;
         int i3;
         int i4;
         boolean z;
+        boolean z2;
         ?? r3;
         int i5;
         int mode = View.MeasureSpec.getMode(i2);
@@ -163,7 +164,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         int childCount = getChildCount();
         int i11 = 0;
         int i12 = 0;
-        boolean z2 = false;
+        boolean z3 = false;
         int i13 = 0;
         int i14 = 0;
         int i15 = 0;
@@ -174,15 +175,15 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
             if (childAt.getVisibility() == 8) {
                 i5 = i10;
             } else {
-                boolean z3 = childAt instanceof ActionMenuItemView;
+                boolean z4 = childAt instanceof ActionMenuItemView;
                 i13++;
-                if (z3) {
+                if (z4) {
                     int i17 = this.L;
-                    z = z3;
+                    z2 = z4;
                     r3 = 0;
                     childAt.setPadding(i17, 0, i17, 0);
                 } else {
-                    z = z3;
+                    z2 = z4;
                     r3 = 0;
                 }
                 LayoutParams layoutParams = (LayoutParams) childAt.getLayoutParams();
@@ -192,7 +193,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                 layoutParams.d = r3;
                 ((LinearLayout.LayoutParams) layoutParams).leftMargin = r3;
                 ((LinearLayout.LayoutParams) layoutParams).rightMargin = r3;
-                layoutParams.e = z && ((ActionMenuItemView) childAt).s();
+                layoutParams.e = z2 && ((ActionMenuItemView) childAt).s();
                 int J = J(childAt, i10, layoutParams.a ? 1 : i8, childMeasureSpec, paddingTop);
                 i14 = Math.max(i14, J);
                 i5 = i10;
@@ -200,7 +201,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                     i15++;
                 }
                 if (layoutParams.a) {
-                    z2 = true;
+                    z3 = true;
                 }
                 i8 -= J;
                 i11 = Math.max(i11, childAt.getMeasuredHeight());
@@ -214,17 +215,19 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         }
         int i18 = size2;
         int i19 = i10;
-        boolean z4 = z2 && i13 == 2;
-        boolean z5 = false;
+        char c2 = 2;
+        boolean z5 = z3 && i13 == 2;
+        boolean z6 = false;
         while (i15 > 0 && i8 > 0) {
             int i20 = Integer.MAX_VALUE;
             long j3 = 0;
+            char c3 = c2;
             int i21 = 0;
             int i22 = 0;
             j = 1;
             while (i22 < childCount) {
                 LayoutParams layoutParams2 = (LayoutParams) getChildAt(i22).getLayoutParams();
-                boolean z6 = z4;
+                boolean z7 = z5;
                 if (layoutParams2.d) {
                     int i23 = layoutParams2.b;
                     if (i23 < i20) {
@@ -237,9 +240,9 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                     }
                 }
                 i22++;
-                z4 = z6;
+                z5 = z7;
             }
-            boolean z7 = z4;
+            boolean z8 = z5;
             j2 |= j3;
             if (i21 > i8) {
                 break;
@@ -256,29 +259,35 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                     }
                     i4 = i25;
                 } else {
-                    if (z7 && layoutParams3.e && i8 == 1) {
+                    if (!z8 || !layoutParams3.e) {
+                        i4 = i25;
+                        z = true;
+                    } else if (i8 == 1) {
                         int i26 = this.L;
+                        z = true;
                         i4 = i25;
                         childAt2.setPadding(i26 + i19, 0, i26, 0);
                     } else {
                         i4 = i25;
+                        z = true;
                     }
                     layoutParams3.b++;
-                    layoutParams3.f = true;
+                    layoutParams3.f = z;
                     i8--;
                 }
                 i25 = i4 + 1;
             }
-            z4 = z7;
-            z5 = true;
+            c2 = c3;
+            z5 = z8;
+            z6 = true;
         }
         j = 1;
-        boolean z8 = !z2 && i13 == 1;
-        if (i8 <= 0 || j2 == 0 || (i8 >= i13 - 1 && !z8 && i14 <= 1)) {
+        boolean z9 = !z3 && i13 == 1;
+        if (i8 <= 0 || j2 == 0 || (i8 >= i13 - 1 && !z9 && i14 <= 1)) {
             i3 = 0;
         } else {
             float bitCount = Long.bitCount(j2);
-            if (z8) {
+            if (z9) {
                 i3 = 0;
             } else {
                 if ((j2 & j) != 0) {
@@ -294,8 +303,9 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                     bitCount -= 0.5f;
                 }
             }
-            int i28 = bitCount > 0.0f ? (int) ((i8 * i19) / bitCount) : 0;
-            for (int i29 = 0; i29 < childCount; i29++) {
+            int i28 = bitCount > 0.0f ? (int) ((i8 * i19) / bitCount) : i3;
+            boolean z10 = z6;
+            for (int i29 = i3; i29 < childCount; i29++) {
                 if ((j2 & (1 << i29)) != 0) {
                     View childAt3 = getChildAt(i29);
                     LayoutParams layoutParams4 = (LayoutParams) childAt3.getLayoutParams();
@@ -305,13 +315,13 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                         if (i29 == 0 && !layoutParams4.e) {
                             ((LinearLayout.LayoutParams) layoutParams4).leftMargin = (-i28) / 2;
                         }
-                        z5 = true;
+                        z10 = true;
                     } else {
                         if (layoutParams4.a) {
                             layoutParams4.c = i28;
                             layoutParams4.f = true;
                             ((LinearLayout.LayoutParams) layoutParams4).rightMargin = (-i28) / 2;
-                            z5 = true;
+                            z10 = true;
                         } else {
                             if (i29 != 0) {
                                 ((LinearLayout.LayoutParams) layoutParams4).leftMargin = i28 / 2;
@@ -323,15 +333,15 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
                     }
                 }
             }
+            z6 = z10;
         }
-        if (z5) {
-            while (i3 < childCount) {
-                View childAt4 = getChildAt(i3);
+        if (z6) {
+            for (int i30 = i3; i30 < childCount; i30++) {
+                View childAt4 = getChildAt(i30);
                 LayoutParams layoutParams5 = (LayoutParams) childAt4.getLayoutParams();
                 if (layoutParams5.f) {
                     childAt4.measure(View.MeasureSpec.makeMeasureSpec((layoutParams5.b * i19) + layoutParams5.c, 1073741824), childMeasureSpec);
                 }
-                i3++;
             }
         }
         setMeasuredDimension(i6, mode != 1073741824 ? i11 : i18);
@@ -654,7 +664,7 @@ public class ActionMenuView extends LinearLayoutCompat implements e.b, androidx.
         this.D = 0;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b implements j.a {
         b() {
         }

@@ -7,17 +7,17 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
-import defpackage.jr2;
-import defpackage.kp2;
-import defpackage.nw0;
-import defpackage.of1;
-import defpackage.yn2;
+import defpackage.a11;
+import defpackage.c03;
+import defpackage.ml1;
+import defpackage.t13;
+import defpackage.v33;
 import java.lang.ref.WeakReference;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.HistoryInfoRecord;
 import net.metaquotes.metatrader4.ui.trade.widgets.TradeTableRowView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class c extends BaseAdapter implements TradeTableRowView.b {
     private static final int[] s = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12};
@@ -28,8 +28,8 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
     private HistoryInfoRecord p = new HistoryInfoRecord();
     private int q = 0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends jr2.b {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends v33.b {
         final /* synthetic */ Resources c;
 
         a(Resources resources) {
@@ -47,7 +47,7 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements TradeTableRowView.b {
         final /* synthetic */ c m;
         final /* synthetic */ TradeTableRowView n;
@@ -77,16 +77,16 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.metatrader4.ui.history.c$c, reason: collision with other inner class name */
-    public interface InterfaceC0161c {
+    public interface InterfaceC0152c {
         void v(int i, boolean z);
     }
 
-    public c(Context context, InterfaceC0161c interfaceC0161c) {
+    public c(Context context, InterfaceC0152c interfaceC0152c) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         this.m = context;
-        this.r = new WeakReference(interfaceC0161c);
+        this.r = new WeakReference(interfaceC0152c);
         if (r0 != null) {
             this.o = r0.tradeHistoryTotal();
         } else {
@@ -105,7 +105,7 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
         ((HistoryInfoViewWide) view.findViewById(R.id.info)).setInfo(this.p);
         TextView textView = (TextView) view.findViewById(R.id.profit);
         HistoryInfoRecord historyInfoRecord = this.p;
-        textView.setText(yn2.i(historyInfoRecord.e, historyInfoRecord.f));
+        textView.setText(c03.i(historyInfoRecord.e, historyInfoRecord.f));
         Resources resources = this.m.getResources();
         if (this.p.a < 0.0d) {
             textView.setTextColor(resources.getColor(R.color.color_direction_down));
@@ -143,7 +143,7 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
 
     @Override // net.metaquotes.metatrader4.ui.trade.widgets.TradeTableRowView.b
     public boolean c(View view, int i) {
-        InterfaceC0161c interfaceC0161c;
+        InterfaceC0152c interfaceC0152c;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
             return false;
@@ -156,8 +156,8 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
                 int i2 = iArr[i];
                 r0.tradeHistorySort(i2, (tradeHistorySortMode == i2) ^ tradeHistorySortDirection);
                 WeakReference weakReference = this.r;
-                if (weakReference != null && (interfaceC0161c = (InterfaceC0161c) weakReference.get()) != null) {
-                    interfaceC0161c.v(i2, (tradeHistorySortMode == i2) ^ tradeHistorySortDirection);
+                if (weakReference != null && (interfaceC0152c = (InterfaceC0152c) weakReference.get()) != null) {
+                    interfaceC0152c.v(i2, (tradeHistorySortMode == i2) ^ tradeHistorySortDirection);
                 }
                 return true;
             }
@@ -180,7 +180,7 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
         int i;
         synchronized (this.n) {
             try {
-                i = of1.j() ? this.o + 1 : this.o;
+                i = ml1.j() ? this.o + 1 : this.o;
             } catch (Throwable th) {
                 throw th;
             }
@@ -204,7 +204,7 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
 
     @Override // android.widget.BaseAdapter, android.widget.Adapter
     public int getItemViewType(int i) {
-        if (!of1.j()) {
+        if (!ml1.j()) {
             return 0;
         }
         synchronized (this.n) {
@@ -223,13 +223,13 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
             return d(view, viewGroup);
         }
         if (view == null) {
-            if (of1.j()) {
-                jr2 jr2Var = new jr2(this.m);
-                jr2Var.setOnClickListener(this);
-                jr2Var.v();
-                view2 = jr2Var;
+            if (ml1.j()) {
+                v33 v33Var = new v33(this.m);
+                v33Var.setOnClickListener(this);
+                v33Var.v();
+                view2 = v33Var;
             } else {
-                view2 = new nw0(this.m);
+                view2 = new a11(this.m);
             }
         }
         view2.setTag(getItem(i));
@@ -242,9 +242,9 @@ public class c extends BaseAdapter implements TradeTableRowView.b {
     }
 
     public boolean i() {
-        kp2.a();
+        t13.a();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        if (r0 != null && of1.j()) {
+        if (r0 != null && ml1.j()) {
             r0.tradeHistoryInfo(this.p);
         }
         synchronized (this.n) {

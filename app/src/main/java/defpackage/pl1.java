@@ -1,40 +1,26 @@
 package defpackage;
 
-import android.net.Uri;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class pl1 {
-    public static final pl1 a = new pl1();
+public abstract class pl1 {
+    public final int a;
+    public final int b;
 
-    private pl1() {
+    public pl1(int i, int i2) {
+        this.a = i;
+        this.b = i2;
     }
 
-    public static /* synthetic */ String c(pl1 pl1Var, String str, String str2, int i, Object obj) {
-        if ((i & 2) != 0) {
-            str2 = null;
+    public void a(vg2 vg2Var) {
+        k61.e(vg2Var, "connection");
+        if (!(vg2Var instanceof cw2)) {
+            throw new fw1("Migration functionality with a provided SQLiteDriver requires overriding the migrate(SQLiteConnection) function.");
         }
-        return pl1Var.b(str, str2);
+        b(((cw2) vg2Var).b());
     }
 
-    public final String a(String str) {
-        v11.e(str, "s");
-        String decode = Uri.decode(str);
-        v11.d(decode, "decode(...)");
-        return decode;
-    }
-
-    public final String b(String str, String str2) {
-        v11.e(str, "s");
-        String encode = Uri.encode(str, str2);
-        v11.d(encode, "encode(...)");
-        return encode;
-    }
-
-    public final Uri d(String str) {
-        v11.e(str, "uriString");
-        Uri parse = Uri.parse(str);
-        v11.d(parse, "parse(...)");
-        return parse;
+    public void b(fw2 fw2Var) {
+        k61.e(fw2Var, "db");
+        throw new fw1("Migration functionality with a SupportSQLiteDatabase (without a provided SQLiteDriver) requires overriding the migrate(SupportSQLiteDatabase) function.");
     }
 }

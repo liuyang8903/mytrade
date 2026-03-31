@@ -1,114 +1,98 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.eh1;
+import java.util.List;
+import java.util.Map;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class kl3 extends zq3 implements ns3 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    /* synthetic */ kl3(defpackage.wk3 r1) {
-        /*
-            r0 = this;
-            ml3 r1 = defpackage.ml3.E()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.kl3.<init>(wk3):void");
+interface kl3 {
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum a {
+        ASCENDING,
+        DESCENDING
     }
 
-    public final kl3 A(double d) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.N((ml3) this.n, d);
-        return this;
-    }
+    void A(int i, List list, ck2 ck2Var);
 
-    public final kl3 B(long j) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.L((ml3) this.n, j);
-        return this;
-    }
+    void B(int i, List list, boolean z);
 
-    public final kl3 C(String str) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.I((ml3) this.n, str);
-        return this;
-    }
+    void C(int i, List list, ck2 ck2Var);
 
-    public final kl3 D(String str) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.J((ml3) this.n, str);
-        return this;
-    }
+    void D(int i, List list, boolean z);
 
-    public final int t() {
-        return ((ml3) this.n).B();
-    }
+    void E(int i, List list, boolean z);
 
-    public final kl3 u(Iterable iterable) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.Q((ml3) this.n, iterable);
-        return this;
-    }
+    void F(int i, long j);
 
-    public final kl3 v(kl3 kl3Var) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.P((ml3) this.n, (ml3) kl3Var.q());
-        return this;
-    }
+    void G(int i, float f);
 
-    public final kl3 w() {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.O((ml3) this.n);
-        return this;
-    }
+    void H(int i);
 
-    public final kl3 x() {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.M((ml3) this.n);
-        return this;
-    }
+    void I(int i, List list, boolean z);
 
-    public final kl3 y() {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ((ml3) this.n).zzk = br3.q();
-        return this;
-    }
+    void J(int i, int i2);
 
-    public final kl3 z() {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        ml3.K((ml3) this.n);
-        return this;
-    }
+    void K(int i, List list, boolean z);
+
+    void L(int i, List list, boolean z);
+
+    void M(int i, List list, boolean z);
+
+    void N(int i, int i2);
+
+    void O(int i, List list);
+
+    void a(int i, Object obj, ck2 ck2Var);
+
+    void b(int i, List list, boolean z);
+
+    void c(int i, int i2);
+
+    void d(int i, Object obj);
+
+    void e(int i, ni niVar);
+
+    void f(int i, int i2);
+
+    void g(int i, double d);
+
+    void h(int i, List list, boolean z);
+
+    void i(int i, List list, boolean z);
+
+    void j(int i, long j);
+
+    a k();
+
+    void l(int i, List list);
+
+    void m(int i, String str);
+
+    void n(int i, long j);
+
+    void o(int i, Object obj, ck2 ck2Var);
+
+    void p(int i, List list, boolean z);
+
+    void q(int i, long j);
+
+    void r(int i, boolean z);
+
+    void s(int i, eh1.a aVar, Map map);
+
+    void t(int i, int i2);
+
+    void u(int i);
+
+    void v(int i, int i2);
+
+    void w(int i, List list, boolean z);
+
+    void x(int i, List list, boolean z);
+
+    void y(int i, long j);
+
+    void z(int i, List list, boolean z);
 }

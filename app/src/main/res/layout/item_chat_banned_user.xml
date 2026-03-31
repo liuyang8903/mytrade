@@ -7,7 +7,8 @@
     android:layout_width="match_parent"
     android:layout_height="60dp"
     android:foreground="?attr/selectableItemBackgroundBorderless"
-    android:stateListAnimator="@animator/pressed_animator">
+    android:stateListAnimator="@animator/pressed_animator"
+    android:paddingHorizontal="12dp">
     <ImageView
         android:id="@+id/icon"
         android:padding="4dp"

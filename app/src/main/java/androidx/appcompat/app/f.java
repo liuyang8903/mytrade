@@ -1,26 +1,26 @@
 package androidx.appcompat.app;
 
-import defpackage.d81;
+import defpackage.gd1;
 import java.util.LinkedHashSet;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class f {
-    private static d81 a(d81 d81Var, d81 d81Var2) {
+    private static gd1 a(gd1 gd1Var, gd1 gd1Var2) {
         LinkedHashSet linkedHashSet = new LinkedHashSet();
         int i = 0;
-        while (i < d81Var.g() + d81Var2.g()) {
-            Locale d = i < d81Var.g() ? d81Var.d(i) : d81Var2.d(i - d81Var.g());
+        while (i < gd1Var.g() + gd1Var2.g()) {
+            Locale d = i < gd1Var.g() ? gd1Var.d(i) : gd1Var2.d(i - gd1Var.g());
             if (d != null) {
                 linkedHashSet.add(d);
             }
             i++;
         }
-        return d81.a((Locale[]) linkedHashSet.toArray(new Locale[linkedHashSet.size()]));
+        return gd1.a((Locale[]) linkedHashSet.toArray(new Locale[linkedHashSet.size()]));
     }
 
-    static d81 b(d81 d81Var, d81 d81Var2) {
-        return (d81Var == null || d81Var.f()) ? d81.e() : a(d81Var, d81Var2);
+    static gd1 b(gd1 gd1Var, gd1 gd1Var2) {
+        return (gd1Var == null || gd1Var.f()) ? gd1.e() : a(gd1Var, gd1Var2);
     }
 }

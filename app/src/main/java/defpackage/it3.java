@@ -1,54 +1,56 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class it3 extends gt3 {
-    it3() {
+public abstract class it3 {
+    public static int a(int i, int i2, String str) {
+        String a;
+        if (i >= 0 && i < i2) {
+            return i;
+        }
+        if (i < 0) {
+            a = lt3.a("%s (%s) must not be negative", "index", Integer.valueOf(i));
+        } else {
+            if (i2 < 0) {
+                throw new IllegalArgumentException("negative size: " + i2);
+            }
+            a = lt3.a("%s (%s) must be less than size (%s)", "index", Integer.valueOf(i), Integer.valueOf(i2));
+        }
+        throw new IndexOutOfBoundsException(a);
     }
 
-    @Override // defpackage.gt3
-    final /* synthetic */ int a(Object obj) {
-        return ((ht3) obj).a();
+    public static int b(int i, int i2, String str) {
+        if (i < 0 || i > i2) {
+            throw new IndexOutOfBoundsException(f(i, i2, "index"));
+        }
+        return i;
     }
 
-    @Override // defpackage.gt3
-    final /* synthetic */ int b(Object obj) {
-        return ((ht3) obj).b();
+    public static void c(boolean z) {
+        if (!z) {
+            throw new IllegalArgumentException();
+        }
     }
 
-    @Override // defpackage.gt3
-    final /* synthetic */ Object c(Object obj) {
-        return ((br3) obj).zzc;
+    public static void d(boolean z, String str, char c) {
+        if (!z) {
+            throw new IllegalArgumentException(lt3.a(str, Character.valueOf(c)));
+        }
     }
 
-    @Override // defpackage.gt3
-    final /* bridge */ /* synthetic */ Object d(Object obj, Object obj2) {
-        ht3 ht3Var = (ht3) obj2;
-        return ht3Var.equals(ht3.c()) ? obj : ht3.d((ht3) obj, ht3Var);
+    public static void e(int i, int i2, int i3) {
+        if (i < 0 || i2 < i || i2 > i3) {
+            throw new IndexOutOfBoundsException((i < 0 || i > i3) ? f(i, i3, "start index") : (i2 < 0 || i2 > i3) ? f(i2, i3, "end index") : lt3.a("end index (%s) must not be less than start index (%s)", Integer.valueOf(i2), Integer.valueOf(i)));
+        }
     }
 
-    @Override // defpackage.gt3
-    final /* synthetic */ Object e() {
-        return ht3.e();
-    }
-
-    @Override // defpackage.gt3
-    final /* bridge */ /* synthetic */ void f(Object obj, int i, long j) {
-        ((ht3) obj).h(i << 3, Long.valueOf(j));
-    }
-
-    @Override // defpackage.gt3
-    final void g(Object obj) {
-        ((br3) obj).zzc.f();
-    }
-
-    @Override // defpackage.gt3
-    final /* synthetic */ void h(Object obj, Object obj2) {
-        ((br3) obj).zzc = (ht3) obj2;
-    }
-
-    @Override // defpackage.gt3
-    final /* synthetic */ void i(Object obj, zt3 zt3Var) {
-        ((ht3) obj).i(zt3Var);
+    private static String f(int i, int i2, String str) {
+        if (i < 0) {
+            return lt3.a("%s (%s) must not be negative", str, Integer.valueOf(i));
+        }
+        if (i2 >= 0) {
+            return lt3.a("%s (%s) must not be greater than size (%s)", str, Integer.valueOf(i), Integer.valueOf(i2));
+        }
+        throw new IllegalArgumentException("negative size: " + i2);
     }
 }

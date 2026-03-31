@@ -1,14 +1,26 @@
 package defpackage;
 
-import android.content.Context;
+import android.os.RemoteException;
+import com.google.android.gms.common.api.Status;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class ho3 {
-    ho3() {
+public abstract class ho3 {
+    public final int a;
+
+    public ho3(int i) {
+        this.a = i;
     }
 
-    abstract Context a();
+    static /* bridge */ /* synthetic */ Status e(RemoteException remoteException) {
+        return new Status(19, remoteException.getClass().getSimpleName() + ": " + remoteException.getLocalizedMessage());
+    }
 
-    abstract zo3 b();
+    public abstract void a(Status status);
+
+    public abstract void b(Exception exc);
+
+    public abstract void c(rm3 rm3Var);
+
+    public abstract void d(em3 em3Var, boolean z);
 }

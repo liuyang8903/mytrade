@@ -8,7 +8,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.BaseExpandableListAdapter;
 import android.widget.TextView;
-import defpackage.rk2;
+import defpackage.tw2;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
@@ -16,7 +16,7 @@ import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.ExceptionHandler;
 import net.metaquotes.metatrader4.types.SymbolRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class d extends BaseExpandableListAdapter {
     private List a = new ArrayList();
@@ -24,7 +24,7 @@ public class d extends BaseExpandableListAdapter {
     private int c;
     private int d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class a {
         static final /* synthetic */ int[] a;
 
@@ -58,8 +58,8 @@ public class d extends BaseExpandableListAdapter {
         }
     }
 
-    public rk2 a(int i) {
-        return (rk2) this.a.get(i);
+    public tw2 a(int i) {
+        return (tw2) this.a.get(i);
     }
 
     public void c(List list, CharSequence charSequence) {
@@ -72,7 +72,7 @@ public class d extends BaseExpandableListAdapter {
 
     @Override // android.widget.ExpandableListAdapter
     public Object getChild(int i, int i2) {
-        return ((rk2) this.a.get(i)).c.get(i2);
+        return ((tw2) this.a.get(i)).c.get(i2);
     }
 
     @Override // android.widget.ExpandableListAdapter
@@ -85,7 +85,7 @@ public class d extends BaseExpandableListAdapter {
         if (view == null) {
             view = ((LayoutInflater) this.b.getSystemService("layout_inflater")).inflate(R.layout.record_symbol, (ViewGroup) null);
         }
-        SymbolRecord symbolRecord = (SymbolRecord) ((rk2) this.a.get(i)).c.get(i2);
+        SymbolRecord symbolRecord = (SymbolRecord) ((tw2) this.a.get(i)).c.get(i2);
         TextView textView = (TextView) view.findViewById(R.id.symbol_name);
         TextView textView2 = (TextView) view.findViewById(R.id.symbol_description);
         textView.setText(symbolRecord.b);
@@ -106,7 +106,7 @@ public class d extends BaseExpandableListAdapter {
 
     @Override // android.widget.ExpandableListAdapter
     public int getChildrenCount(int i) {
-        return ((rk2) this.a.get(i)).c.size();
+        return ((tw2) this.a.get(i)).c.size();
     }
 
     @Override // android.widget.ExpandableListAdapter
@@ -129,7 +129,7 @@ public class d extends BaseExpandableListAdapter {
         if (view == null) {
             view = ((LayoutInflater) this.b.getSystemService("layout_inflater")).inflate(R.layout.record_symbol_group, (ViewGroup) null);
         }
-        ((TextView) view.findViewById(R.id.group)).setText(((rk2) this.a.get(i)).b);
+        ((TextView) view.findViewById(R.id.group)).setText(((tw2) this.a.get(i)).b);
         return view;
     }
 

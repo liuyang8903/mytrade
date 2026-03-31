@@ -59,62 +59,64 @@ import androidx.appcompat.widget.g0;
 import androidx.appcompat.widget.h0;
 import androidx.lifecycle.i;
 import defpackage.a7;
-import defpackage.ak2;
-import defpackage.aq1;
-import defpackage.c70;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.d22;
-import defpackage.d81;
-import defpackage.e03;
-import defpackage.g7;
+import defpackage.ab2;
+import defpackage.ab3;
+import defpackage.be3;
+import defpackage.bf3;
+import defpackage.br2;
+import defpackage.by1;
+import defpackage.d7;
+import defpackage.dc3;
+import defpackage.f2;
+import defpackage.fc2;
+import defpackage.gc3;
+import defpackage.gd1;
 import defpackage.i6;
-import defpackage.ix2;
-import defpackage.k02;
-import defpackage.k70;
-import defpackage.m2;
-import defpackage.my2;
-import defpackage.o22;
-import defpackage.p41;
-import defpackage.p61;
-import defpackage.pa0;
-import defpackage.py2;
-import defpackage.q12;
-import defpackage.q51;
-import defpackage.ql1;
+import defpackage.i80;
+import defpackage.n91;
+import defpackage.n92;
+import defpackage.na2;
+import defpackage.nb2;
+import defpackage.nc0;
+import defpackage.oa1;
+import defpackage.ob1;
+import defpackage.oe2;
+import defpackage.p80;
 import defpackage.s6;
+import defpackage.sx1;
 import defpackage.t6;
-import defpackage.tp1;
-import defpackage.u42;
-import defpackage.uf2;
-import defpackage.v22;
-import defpackage.xj2;
+import defpackage.u92;
+import defpackage.wv2;
 import defpackage.y6;
-import defpackage.z03;
+import defpackage.yb2;
+import defpackage.yr1;
+import defpackage.zv2;
 import java.util.List;
 import java.util.Locale;
 import java.util.Objects;
 import net.metaquotes.channels.ChatMessage;
+import okio.Segment;
+import okio.internal.Buffer;
 import org.xmlpull.v1.XmlPullParser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, LayoutInflater.Factory2 {
-    private static final uf2 v0 = new uf2();
+    private static final br2 v0 = new br2();
     private static final boolean w0 = false;
     private static final int[] x0 = {R.attr.windowBackground};
     private static final boolean y0 = !"robolectric".equals(Build.FINGERPRINT);
     ActionBar A;
     MenuInflater B;
     private CharSequence C;
-    private pa0 D;
+    private nc0 D;
     private f E;
     private q F;
-    m2 G;
+    f2 G;
     ActionBarContextView H;
     PopupWindow I;
     Runnable J;
-    my2 K;
+    dc3 K;
     private boolean L;
     private boolean M;
     ViewGroup N;
@@ -147,7 +149,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     private boolean o0;
     private Rect p0;
     private Rect q0;
-    private g7 r0;
+    private d7 r0;
     private androidx.appcompat.app.e s0;
     private OnBackInvokedDispatcher t0;
     private OnBackInvokedCallback u0;
@@ -157,7 +159,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     private l y;
     final i6 z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static final class PanelFeatureState {
         int a;
         int b;
@@ -179,7 +181,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         boolean r;
         Bundle s;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         @SuppressLint({"BanParcelableUsage"})
         private static class SavedState implements Parcelable {
             public static final Parcelable.Creator<SavedState> CREATOR = new a();
@@ -187,7 +189,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             boolean n;
             Bundle o;
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             class a implements Parcelable.ClassLoaderCreator {
                 a() {
                 }
@@ -249,7 +251,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 return null;
             }
             if (this.k == null) {
-                androidx.appcompat.view.menu.c cVar = new androidx.appcompat.view.menu.c(this.l, q12.l);
+                androidx.appcompat.view.menu.c cVar = new androidx.appcompat.view.menu.c(this.l, ab2.l);
                 this.k = cVar;
                 cVar.g(aVar);
                 this.j.b(this.k);
@@ -284,29 +286,29 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             TypedValue typedValue = new TypedValue();
             Resources.Theme newTheme = context.getResources().newTheme();
             newTheme.setTo(context.getTheme());
-            newTheme.resolveAttribute(d02.a, typedValue, true);
+            newTheme.resolveAttribute(n92.a, typedValue, true);
             int i = typedValue.resourceId;
             if (i != 0) {
                 newTheme.applyStyle(i, true);
             }
-            newTheme.resolveAttribute(d02.E, typedValue, true);
+            newTheme.resolveAttribute(n92.F, typedValue, true);
             int i2 = typedValue.resourceId;
             if (i2 != 0) {
                 newTheme.applyStyle(i2, true);
             } else {
-                newTheme.applyStyle(d22.d, true);
+                newTheme.applyStyle(nb2.g, true);
             }
-            k70 k70Var = new k70(context, 0);
-            k70Var.getTheme().setTo(newTheme);
-            this.l = k70Var;
-            TypedArray obtainStyledAttributes = k70Var.obtainStyledAttributes(v22.A0);
-            this.b = obtainStyledAttributes.getResourceId(v22.D0, 0);
-            this.f = obtainStyledAttributes.getResourceId(v22.C0, 0);
+            p80 p80Var = new p80(context, 0);
+            p80Var.getTheme().setTo(newTheme);
+            this.l = p80Var;
+            TypedArray obtainStyledAttributes = p80Var.obtainStyledAttributes(fc2.A0);
+            this.b = obtainStyledAttributes.getResourceId(fc2.D0, 0);
+            this.f = obtainStyledAttributes.getResourceId(fc2.C0, 0);
             obtainStyledAttributes.recycle();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -318,8 +320,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 appCompatDelegateImpl.h0(0);
             }
             AppCompatDelegateImpl appCompatDelegateImpl2 = AppCompatDelegateImpl.this;
-            if ((appCompatDelegateImpl2.m0 & 4096) != 0) {
-                appCompatDelegateImpl2.h0(o22.Z0);
+            if ((appCompatDelegateImpl2.m0 & Buffer.SEGMENTING_THRESHOLD) != 0) {
+                appCompatDelegateImpl2.h0(108);
             }
             AppCompatDelegateImpl appCompatDelegateImpl3 = AppCompatDelegateImpl.this;
             appCompatDelegateImpl3.l0 = false;
@@ -327,38 +329,38 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements aq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements by1 {
         b() {
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
-            int l = z03Var.l();
-            int e1 = AppCompatDelegateImpl.this.e1(z03Var, null);
-            if (l != e1) {
-                z03Var = z03Var.r(z03Var.j(), e1, z03Var.k(), z03Var.i());
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
+            int m = bf3Var.m();
+            int e1 = AppCompatDelegateImpl.this.e1(bf3Var, null);
+            if (m != e1) {
+                bf3Var = bf3Var.s(bf3Var.k(), e1, bf3Var.l(), bf3Var.j());
             }
-            return ix2.c0(view, z03Var);
+            return ab3.V(view, bf3Var);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements Runnable {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a extends py2 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class a extends gc3 {
             a() {
             }
 
-            @Override // defpackage.oy2
+            @Override // defpackage.fc3
             public void b(View view) {
                 AppCompatDelegateImpl.this.H.setAlpha(1.0f);
                 AppCompatDelegateImpl.this.K.g(null);
                 AppCompatDelegateImpl.this.K = null;
             }
 
-            @Override // defpackage.py2, defpackage.oy2
+            @Override // defpackage.gc3, defpackage.fc3
             public void c(View view) {
                 AppCompatDelegateImpl.this.H.setVisibility(0);
             }
@@ -378,34 +380,34 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             } else {
                 AppCompatDelegateImpl.this.H.setAlpha(0.0f);
                 AppCompatDelegateImpl appCompatDelegateImpl2 = AppCompatDelegateImpl.this;
-                appCompatDelegateImpl2.K = ix2.e(appCompatDelegateImpl2.H).b(1.0f);
+                appCompatDelegateImpl2.K = ab3.e(appCompatDelegateImpl2.H).b(1.0f);
                 AppCompatDelegateImpl.this.K.g(new a());
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class e extends py2 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class e extends gc3 {
         e() {
         }
 
-        @Override // defpackage.oy2
+        @Override // defpackage.fc3
         public void b(View view) {
             AppCompatDelegateImpl.this.H.setAlpha(1.0f);
             AppCompatDelegateImpl.this.K.g(null);
             AppCompatDelegateImpl.this.K = null;
         }
 
-        @Override // defpackage.py2, defpackage.oy2
+        @Override // defpackage.gc3, defpackage.fc3
         public void c(View view) {
             AppCompatDelegateImpl.this.H.setVisibility(0);
             if (AppCompatDelegateImpl.this.H.getParent() instanceof View) {
-                ix2.n0((View) AppCompatDelegateImpl.this.H.getParent());
+                ab3.g0((View) AppCompatDelegateImpl.this.H.getParent());
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private final class f implements j.a {
         f() {
         }
@@ -421,21 +423,21 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             if (u0 == null) {
                 return true;
             }
-            u0.onMenuOpened(o22.Z0, eVar);
+            u0.onMenuOpened(108, eVar);
             return true;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class g implements m2.a {
-        private m2.a a;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class g implements f2.a {
+        private f2.a a;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a extends py2 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class a extends gc3 {
             a() {
             }
 
-            @Override // defpackage.oy2
+            @Override // defpackage.fc3
             public void b(View view) {
                 AppCompatDelegateImpl.this.H.setVisibility(8);
                 AppCompatDelegateImpl appCompatDelegateImpl = AppCompatDelegateImpl.this;
@@ -443,28 +445,28 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 if (popupWindow != null) {
                     popupWindow.dismiss();
                 } else if (appCompatDelegateImpl.H.getParent() instanceof View) {
-                    ix2.n0((View) AppCompatDelegateImpl.this.H.getParent());
+                    ab3.g0((View) AppCompatDelegateImpl.this.H.getParent());
                 }
                 AppCompatDelegateImpl.this.H.k();
                 AppCompatDelegateImpl.this.K.g(null);
                 AppCompatDelegateImpl appCompatDelegateImpl2 = AppCompatDelegateImpl.this;
                 appCompatDelegateImpl2.K = null;
-                ix2.n0(appCompatDelegateImpl2.N);
+                ab3.g0(appCompatDelegateImpl2.N);
             }
         }
 
-        public g(m2.a aVar) {
+        public g(f2.a aVar) {
             this.a = aVar;
         }
 
-        @Override // m2.a
-        public boolean a(m2 m2Var, MenuItem menuItem) {
-            return this.a.a(m2Var, menuItem);
+        @Override // f2.a
+        public boolean a(f2 f2Var, MenuItem menuItem) {
+            return this.a.a(f2Var, menuItem);
         }
 
-        @Override // m2.a
-        public void b(m2 m2Var) {
-            this.a.b(m2Var);
+        @Override // f2.a
+        public void b(f2 f2Var) {
+            this.a.b(f2Var);
             AppCompatDelegateImpl appCompatDelegateImpl = AppCompatDelegateImpl.this;
             if (appCompatDelegateImpl.I != null) {
                 appCompatDelegateImpl.x.getDecorView().removeCallbacks(AppCompatDelegateImpl.this.J);
@@ -473,7 +475,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             if (appCompatDelegateImpl2.H != null) {
                 appCompatDelegateImpl2.i0();
                 AppCompatDelegateImpl appCompatDelegateImpl3 = AppCompatDelegateImpl.this;
-                appCompatDelegateImpl3.K = ix2.e(appCompatDelegateImpl3.H).b(0.0f);
+                appCompatDelegateImpl3.K = ab3.e(appCompatDelegateImpl3.H).b(0.0f);
                 AppCompatDelegateImpl.this.K.g(new a());
             }
             AppCompatDelegateImpl appCompatDelegateImpl4 = AppCompatDelegateImpl.this;
@@ -483,23 +485,23 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             }
             AppCompatDelegateImpl appCompatDelegateImpl5 = AppCompatDelegateImpl.this;
             appCompatDelegateImpl5.G = null;
-            ix2.n0(appCompatDelegateImpl5.N);
+            ab3.g0(appCompatDelegateImpl5.N);
             AppCompatDelegateImpl.this.c1();
         }
 
-        @Override // m2.a
-        public boolean c(m2 m2Var, Menu menu) {
-            return this.a.c(m2Var, menu);
+        @Override // f2.a
+        public boolean c(f2 f2Var, Menu menu) {
+            return this.a.c(f2Var, menu);
         }
 
-        @Override // m2.a
-        public boolean d(m2 m2Var, Menu menu) {
-            ix2.n0(AppCompatDelegateImpl.this.N);
-            return this.a.d(m2Var, menu);
+        @Override // f2.a
+        public boolean d(f2 f2Var, Menu menu) {
+            ab3.g0(AppCompatDelegateImpl.this.N);
+            return this.a.d(f2Var, menu);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class h {
         static boolean a(PowerManager powerManager) {
             return powerManager.isPowerSaveMode();
@@ -510,7 +512,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class i {
         static void a(Configuration configuration, Configuration configuration2, Configuration configuration3) {
             LocaleList locales;
@@ -526,28 +528,28 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             configuration3.locale = configuration2.locale;
         }
 
-        static d81 b(Configuration configuration) {
+        static gd1 b(Configuration configuration) {
             LocaleList locales;
             String languageTags;
             locales = configuration.getLocales();
             languageTags = locales.toLanguageTags();
-            return d81.c(languageTags);
+            return gd1.c(languageTags);
         }
 
-        public static void c(d81 d81Var) {
+        public static void c(gd1 gd1Var) {
             LocaleList forLanguageTags;
-            forLanguageTags = LocaleList.forLanguageTags(d81Var.h());
+            forLanguageTags = LocaleList.forLanguageTags(gd1Var.h());
             LocaleList.setDefault(forLanguageTags);
         }
 
-        static void d(Configuration configuration, d81 d81Var) {
+        static void d(Configuration configuration, gd1 gd1Var) {
             LocaleList forLanguageTags;
-            forLanguageTags = LocaleList.forLanguageTags(d81Var.h());
+            forLanguageTags = LocaleList.forLanguageTags(gd1Var.h());
             configuration.setLocales(forLanguageTags);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class j {
         static void a(Configuration configuration, Configuration configuration2, Configuration configuration3) {
             int i;
@@ -577,7 +579,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class k {
         static OnBackInvokedDispatcher a(Activity activity) {
             OnBackInvokedDispatcher onBackInvokedDispatcher;
@@ -588,7 +590,6 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         static OnBackInvokedCallback b(Object obj, final AppCompatDelegateImpl appCompatDelegateImpl) {
             Objects.requireNonNull(appCompatDelegateImpl);
             OnBackInvokedCallback onBackInvokedCallback = new OnBackInvokedCallback() { // from class: androidx.appcompat.app.d
-                @Override // android.window.OnBackInvokedCallback
                 public final void onBackInvoked() {
                     AppCompatDelegateImpl.this.C0();
                 }
@@ -602,7 +603,138 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class l extends be3 {
+        private boolean n;
+        private boolean o;
+        private boolean p;
+
+        l(Window.Callback callback) {
+            super(callback);
+        }
+
+        public boolean b(Window.Callback callback, KeyEvent keyEvent) {
+            try {
+                this.o = true;
+                return callback.dispatchKeyEvent(keyEvent);
+            } finally {
+                this.o = false;
+            }
+        }
+
+        public void c(Window.Callback callback) {
+            try {
+                this.n = true;
+                callback.onContentChanged();
+            } finally {
+                this.n = false;
+            }
+        }
+
+        public void d(Window.Callback callback, int i, Menu menu) {
+            try {
+                this.p = true;
+                callback.onPanelClosed(i, menu);
+            } finally {
+                this.p = false;
+            }
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public boolean dispatchKeyEvent(KeyEvent keyEvent) {
+            return this.o ? a().dispatchKeyEvent(keyEvent) : AppCompatDelegateImpl.this.g0(keyEvent) || super.dispatchKeyEvent(keyEvent);
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
+            return super.dispatchKeyShortcutEvent(keyEvent) || AppCompatDelegateImpl.this.F0(keyEvent.getKeyCode(), keyEvent);
+        }
+
+        final ActionMode e(ActionMode.Callback callback) {
+            wv2.a aVar = new wv2.a(AppCompatDelegateImpl.this.w, callback);
+            f2 W0 = AppCompatDelegateImpl.this.W0(aVar);
+            if (W0 != null) {
+                return aVar.e(W0);
+            }
+            return null;
+        }
+
+        @Override // android.view.Window.Callback
+        public void onContentChanged() {
+            if (this.n) {
+                a().onContentChanged();
+            }
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public boolean onCreatePanelMenu(int i, Menu menu) {
+            if (i != 0 || (menu instanceof androidx.appcompat.view.menu.e)) {
+                return super.onCreatePanelMenu(i, menu);
+            }
+            return false;
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public View onCreatePanelView(int i) {
+            return super.onCreatePanelView(i);
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public boolean onMenuOpened(int i, Menu menu) {
+            super.onMenuOpened(i, menu);
+            AppCompatDelegateImpl.this.I0(i);
+            return true;
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public void onPanelClosed(int i, Menu menu) {
+            if (this.p) {
+                a().onPanelClosed(i, menu);
+            } else {
+                super.onPanelClosed(i, menu);
+                AppCompatDelegateImpl.this.J0(i);
+            }
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public boolean onPreparePanel(int i, View view, Menu menu) {
+            androidx.appcompat.view.menu.e eVar = menu instanceof androidx.appcompat.view.menu.e ? (androidx.appcompat.view.menu.e) menu : null;
+            if (i == 0 && eVar == null) {
+                return false;
+            }
+            if (eVar != null) {
+                eVar.f0(true);
+            }
+            boolean onPreparePanel = super.onPreparePanel(i, view, menu);
+            if (eVar != null) {
+                eVar.f0(false);
+            }
+            return onPreparePanel;
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public void onProvideKeyboardShortcuts(List list, Menu menu, int i) {
+            androidx.appcompat.view.menu.e eVar;
+            PanelFeatureState s0 = AppCompatDelegateImpl.this.s0(0, true);
+            if (s0 == null || (eVar = s0.j) == null) {
+                super.onProvideKeyboardShortcuts(list, menu, i);
+            } else {
+                super.onProvideKeyboardShortcuts(list, eVar, i);
+            }
+        }
+
+        @Override // android.view.Window.Callback
+        public ActionMode onWindowStartingActionMode(ActionMode.Callback callback) {
+            return null;
+        }
+
+        @Override // defpackage.be3, android.view.Window.Callback
+        public ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i) {
+            return (AppCompatDelegateImpl.this.A0() && i == 0) ? e(callback) : super.onWindowStartingActionMode(callback, i);
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class m extends n {
         private final PowerManager c;
 
@@ -629,11 +761,11 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     abstract class n {
         private BroadcastReceiver a;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a extends BroadcastReceiver {
             a() {
             }
@@ -677,7 +809,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class o extends n {
         private final androidx.appcompat.app.i c;
 
@@ -706,7 +838,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class p extends ContentFrameLayout {
         public p(Context context) {
             super(context);
@@ -736,7 +868,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private final class q implements j.a {
         q() {
         }
@@ -770,7 +902,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             if (!appCompatDelegateImpl.S || (u0 = appCompatDelegateImpl.u0()) == null || AppCompatDelegateImpl.this.d0) {
                 return true;
             }
-            u0.onMenuOpened(o22.Z0, eVar);
+            u0.onMenuOpened(108, eVar);
             return true;
         }
     }
@@ -792,13 +924,13 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
 
     private boolean H0(int i2, KeyEvent keyEvent) {
         boolean z;
-        pa0 pa0Var;
+        nc0 nc0Var;
         if (this.G != null) {
             return false;
         }
         boolean z2 = true;
         PanelFeatureState s0 = s0(i2, true);
-        if (i2 != 0 || (pa0Var = this.D) == null || !pa0Var.d() || ViewConfiguration.get(this.w).hasPermanentMenuKey()) {
+        if (i2 != 0 || (nc0Var = this.D) == null || !nc0Var.d() || ViewConfiguration.get(this.w).hasPermanentMenuKey()) {
             boolean z3 = s0.o;
             if (z3 || s0.n) {
                 b0(s0, true);
@@ -818,10 +950,10 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 z2 = false;
             }
         } else if (this.D.b()) {
-            z2 = this.D.g();
+            z2 = this.D.f();
         } else {
             if (!this.d0 && O0(s0, keyEvent)) {
-                z2 = this.D.h();
+                z2 = this.D.g();
             }
             z2 = false;
         }
@@ -866,9 +998,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     }
 
     private boolean O0(PanelFeatureState panelFeatureState, KeyEvent keyEvent) {
-        pa0 pa0Var;
-        pa0 pa0Var2;
-        pa0 pa0Var3;
+        nc0 nc0Var;
+        nc0 nc0Var2;
+        nc0 nc0Var3;
         if (this.d0) {
             return false;
         }
@@ -885,8 +1017,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
         int i2 = panelFeatureState.a;
         boolean z = i2 == 0 || i2 == 108;
-        if (z && (pa0Var3 = this.D) != null) {
-            pa0Var3.c();
+        if (z && (nc0Var3 = this.D) != null) {
+            nc0Var3.c();
         }
         if (panelFeatureState.i == null) {
             if (z) {
@@ -906,8 +1038,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 panelFeatureState.j.i0();
                 if (!u0.onCreatePanelMenu(panelFeatureState.a, panelFeatureState.j)) {
                     panelFeatureState.c(null);
-                    if (z && (pa0Var = this.D) != null) {
-                        pa0Var.a(null, this.E);
+                    if (z && (nc0Var = this.D) != null) {
+                        nc0Var.a(null, this.E);
                     }
                     return false;
                 }
@@ -920,8 +1052,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 panelFeatureState.s = null;
             }
             if (!u0.onPreparePanel(0, panelFeatureState.i, panelFeatureState.j)) {
-                if (z && (pa0Var2 = this.D) != null) {
-                    pa0Var2.a(null, this.E);
+                if (z && (nc0Var2 = this.D) != null) {
+                    nc0Var2.a(null, this.E);
                 }
                 panelFeatureState.j.h0();
                 return false;
@@ -938,8 +1070,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     }
 
     private void P0(boolean z) {
-        pa0 pa0Var = this.D;
-        if (pa0Var == null || !pa0Var.d() || (ViewConfiguration.get(this.w).hasPermanentMenuKey() && !this.D.f())) {
+        nc0 nc0Var = this.D;
+        if (nc0Var == null || !nc0Var.d() || (ViewConfiguration.get(this.w).hasPermanentMenuKey() && !this.D.e())) {
             PanelFeatureState s0 = s0(0, true);
             s0.q = true;
             b0(s0, false);
@@ -948,11 +1080,11 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
         Window.Callback u0 = u0();
         if (this.D.b() && z) {
-            this.D.g();
+            this.D.f();
             if (this.d0) {
                 return;
             }
-            u0.onPanelClosed(o22.Z0, s0(0, true).j);
+            u0.onPanelClosed(108, s0(0, true).j);
             return;
         }
         if (u0 == null || this.d0) {
@@ -967,20 +1099,20 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (eVar == null || s02.r || !u0.onPreparePanel(0, s02.i, eVar)) {
             return;
         }
-        u0.onMenuOpened(o22.Z0, s02.j);
-        this.D.h();
+        u0.onMenuOpened(108, s02.j);
+        this.D.g();
     }
 
     private int Q0(int i2) {
         if (i2 == 8) {
             Log.i("AppCompatDelegate", "You should now use the AppCompatDelegate.FEATURE_SUPPORT_ACTION_BAR id when requesting this feature.");
-            return o22.Z0;
+            return 108;
         }
         if (i2 != 9) {
             return i2;
         }
         Log.i("AppCompatDelegate", "You should now use the AppCompatDelegate.FEATURE_SUPPORT_ACTION_BAR_OVERLAY id when requesting this feature.");
-        return 109;
+        return yb2.q3;
     }
 
     private boolean R(boolean z) {
@@ -993,7 +1125,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
         int W = W();
         int B0 = B0(this.w, W);
-        d81 V = Build.VERSION.SDK_INT < 33 ? V(this.w) : null;
+        gd1 V = Build.VERSION.SDK_INT < 33 ? V(this.w) : null;
         if (!z2 && V != null) {
             V = r0(this.w.getResources().getConfiguration());
         }
@@ -1021,22 +1153,22 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         ContentFrameLayout contentFrameLayout = (ContentFrameLayout) this.N.findViewById(R.id.content);
         View decorView = this.x.getDecorView();
         contentFrameLayout.a(decorView.getPaddingLeft(), decorView.getPaddingTop(), decorView.getPaddingRight(), decorView.getPaddingBottom());
-        TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(v22.A0);
-        obtainStyledAttributes.getValue(v22.M0, contentFrameLayout.getMinWidthMajor());
-        obtainStyledAttributes.getValue(v22.N0, contentFrameLayout.getMinWidthMinor());
-        int i2 = v22.K0;
+        TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(fc2.A0);
+        obtainStyledAttributes.getValue(fc2.M0, contentFrameLayout.getMinWidthMajor());
+        obtainStyledAttributes.getValue(fc2.N0, contentFrameLayout.getMinWidthMinor());
+        int i2 = fc2.K0;
         if (obtainStyledAttributes.hasValue(i2)) {
             obtainStyledAttributes.getValue(i2, contentFrameLayout.getFixedWidthMajor());
         }
-        int i3 = v22.L0;
+        int i3 = fc2.L0;
         if (obtainStyledAttributes.hasValue(i3)) {
             obtainStyledAttributes.getValue(i3, contentFrameLayout.getFixedWidthMinor());
         }
-        int i4 = v22.I0;
+        int i4 = fc2.I0;
         if (obtainStyledAttributes.hasValue(i4)) {
             obtainStyledAttributes.getValue(i4, contentFrameLayout.getFixedHeightMajor());
         }
-        int i5 = v22.J0;
+        int i5 = fc2.J0;
         if (obtainStyledAttributes.hasValue(i5)) {
             obtainStyledAttributes.getValue(i5, contentFrameLayout.getFixedHeightMinor());
         }
@@ -1119,8 +1251,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     /* JADX WARN: Multi-variable type inference failed */
     private void a1(Configuration configuration) {
         Activity activity = (Activity) this.v;
-        if (activity instanceof p61) {
-            if (((p61) activity).E().b().b(i.b.o)) {
+        if (activity instanceof ob1) {
+            if (((ob1) activity).G().b().e(i.b.o)) {
                 activity.onConfigurationChanged(configuration);
             }
         } else {
@@ -1137,7 +1269,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    private boolean b1(int r11, defpackage.d81 r12, boolean r13) {
+    private boolean b1(int r11, defpackage.gd1 r12, boolean r13) {
         /*
             r10 = this;
             android.content.Context r1 = r10.w
@@ -1159,20 +1291,20 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             r4 = r4 & 48
             int r5 = r11.uiMode
             r5 = r5 & 48
-            d81 r1 = r10.r0(r1)
+            gd1 r1 = r10.r0(r1)
             r6 = 0
             if (r3 != 0) goto L30
             r7 = r6
             goto L34
         L30:
-            d81 r7 = r10.r0(r11)
+            gd1 r7 = r10.r0(r11)
         L34:
             r8 = 0
             if (r4 == r5) goto L3a
             r4 = 512(0x200, float:7.17E-43)
             goto L3b
         L3a:
-            r4 = 0
+            r4 = r8
         L3b:
             if (r7 == 0) goto L45
             boolean r1 = r1.equals(r7)
@@ -1211,17 +1343,17 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         L83:
             java.lang.Object r11 = r0.v
             android.app.Activity r11 = (android.app.Activity) r11
-            defpackage.s2.r(r11)
-            r11 = 1
+            defpackage.l2.p(r11)
+            r11 = r9
             goto L8d
         L8c:
-            r11 = 0
+            r11 = r8
         L8d:
             if (r11 != 0) goto L9a
             if (r4 == 0) goto L9a
             r11 = r4 & r12
             if (r11 != r4) goto L96
-            r8 = 1
+            r8 = r9
         L96:
             r10.d1(r5, r7, r8, r6)
             goto L9b
@@ -1235,27 +1367,27 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             r12 = r4 & 512(0x200, float:7.17E-43)
             if (r12 == 0) goto Lac
             androidx.appcompat.app.AppCompatActivity r11 = (androidx.appcompat.app.AppCompatActivity) r11
-            r11.l0(r2)
+            r11.n0(r2)
         Lac:
             r11 = r4 & 4
             if (r11 == 0) goto Lb7
             java.lang.Object r11 = r0.v
             androidx.appcompat.app.AppCompatActivity r11 = (androidx.appcompat.app.AppCompatActivity) r11
-            r11.k0(r3)
+            r11.m0(r3)
         Lb7:
             if (r7 == 0) goto Lca
             android.content.Context r11 = r0.w
             android.content.res.Resources r11 = r11.getResources()
             android.content.res.Configuration r11 = r11.getConfiguration()
-            d81 r11 = r10.r0(r11)
+            gd1 r11 = r10.r0(r11)
             r10.S0(r11)
         Lca:
             return r9
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.AppCompatDelegateImpl.b1(int, d81, boolean):boolean");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.AppCompatDelegateImpl.b1(int, gd1, boolean):boolean");
     }
 
-    private Configuration c0(Context context, int i2, d81 d81Var, Configuration configuration, boolean z) {
+    private Configuration c0(Context context, int i2, gd1 gd1Var, Configuration configuration, boolean z) {
         int i3 = i2 != 1 ? i2 != 2 ? z ? 0 : context.getApplicationContext().getResources().getConfiguration().uiMode & 48 : 32 : 16;
         Configuration configuration2 = new Configuration();
         configuration2.fontScale = 0.0f;
@@ -1263,57 +1395,57 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             configuration2.setTo(configuration);
         }
         configuration2.uiMode = i3 | (configuration2.uiMode & (-49));
-        if (d81Var != null) {
-            R0(configuration2, d81Var);
+        if (gd1Var != null) {
+            R0(configuration2, gd1Var);
         }
         return configuration2;
     }
 
     private ViewGroup d0() {
         ViewGroup viewGroup;
-        TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(v22.A0);
-        int i2 = v22.F0;
+        TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(fc2.A0);
+        int i2 = fc2.F0;
         if (!obtainStyledAttributes.hasValue(i2)) {
             obtainStyledAttributes.recycle();
             throw new IllegalStateException("You need to use a Theme.AppCompat theme (or descendant) with this activity.");
         }
-        if (obtainStyledAttributes.getBoolean(v22.O0, false)) {
+        if (obtainStyledAttributes.getBoolean(fc2.O0, false)) {
             H(1);
         } else if (obtainStyledAttributes.getBoolean(i2, false)) {
-            H(o22.Z0);
+            H(108);
         }
-        if (obtainStyledAttributes.getBoolean(v22.G0, false)) {
-            H(109);
+        if (obtainStyledAttributes.getBoolean(fc2.G0, false)) {
+            H(yb2.q3);
         }
-        if (obtainStyledAttributes.getBoolean(v22.H0, false)) {
+        if (obtainStyledAttributes.getBoolean(fc2.H0, false)) {
             H(10);
         }
-        this.V = obtainStyledAttributes.getBoolean(v22.B0, false);
+        this.V = obtainStyledAttributes.getBoolean(fc2.B0, false);
         obtainStyledAttributes.recycle();
         k0();
         this.x.getDecorView();
         LayoutInflater from = LayoutInflater.from(this.w);
         if (this.W) {
-            viewGroup = this.U ? (ViewGroup) from.inflate(q12.q, (ViewGroup) null) : (ViewGroup) from.inflate(q12.p, (ViewGroup) null);
+            viewGroup = this.U ? (ViewGroup) from.inflate(ab2.q, (ViewGroup) null) : (ViewGroup) from.inflate(ab2.p, (ViewGroup) null);
         } else if (this.V) {
-            viewGroup = (ViewGroup) from.inflate(q12.h, (ViewGroup) null);
+            viewGroup = (ViewGroup) from.inflate(ab2.h, (ViewGroup) null);
             this.T = false;
             this.S = false;
         } else if (this.S) {
             TypedValue typedValue = new TypedValue();
-            this.w.getTheme().resolveAttribute(d02.d, typedValue, true);
-            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new k70(this.w, typedValue.resourceId) : this.w).inflate(q12.r, (ViewGroup) null);
-            pa0 pa0Var = (pa0) viewGroup.findViewById(d12.q);
-            this.D = pa0Var;
-            pa0Var.setWindowCallback(u0());
+            this.w.getTheme().resolveAttribute(n92.d, typedValue, true);
+            viewGroup = (ViewGroup) LayoutInflater.from(typedValue.resourceId != 0 ? new p80(this.w, typedValue.resourceId) : this.w).inflate(ab2.r, (ViewGroup) null);
+            nc0 nc0Var = (nc0) viewGroup.findViewById(na2.q);
+            this.D = nc0Var;
+            nc0Var.setWindowCallback(u0());
             if (this.T) {
-                this.D.i(109);
+                this.D.h(yb2.q3);
             }
             if (this.Q) {
-                this.D.i(2);
+                this.D.h(2);
             }
             if (this.R) {
-                this.D.i(5);
+                this.D.h(5);
             }
         } else {
             viewGroup = null;
@@ -1321,12 +1453,12 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (viewGroup == null) {
             throw new IllegalArgumentException("AppCompat does not support the current theme features: { windowActionBar: " + this.S + ", windowActionBarOverlay: " + this.T + ", android:windowIsFloating: " + this.V + ", windowActionModeOverlay: " + this.U + ", windowNoTitle: " + this.W + " }");
         }
-        ix2.E0(viewGroup, new b());
+        ab3.t0(viewGroup, new b());
         if (this.D == null) {
-            this.O = (TextView) viewGroup.findViewById(d12.S);
+            this.O = (TextView) viewGroup.findViewById(na2.S);
         }
         h0.c(viewGroup);
-        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(d12.b);
+        ContentFrameLayout contentFrameLayout = (ContentFrameLayout) viewGroup.findViewById(na2.b);
         ViewGroup viewGroup2 = (ViewGroup) this.x.findViewById(R.id.content);
         if (viewGroup2 != null) {
             while (viewGroup2.getChildCount() > 0) {
@@ -1345,27 +1477,24 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         return viewGroup;
     }
 
-    private void d1(int i2, d81 d81Var, boolean z, Configuration configuration) {
+    private void d1(int i2, gd1 gd1Var, boolean z, Configuration configuration) {
         Resources resources = this.w.getResources();
         Configuration configuration2 = new Configuration(resources.getConfiguration());
         if (configuration != null) {
             configuration2.updateFrom(configuration);
         }
         configuration2.uiMode = i2 | (resources.getConfiguration().uiMode & (-49));
-        if (d81Var != null) {
-            R0(configuration2, d81Var);
+        if (gd1Var != null) {
+            R0(configuration2, gd1Var);
         }
         resources.updateConfiguration(configuration2, null);
-        int i3 = Build.VERSION.SDK_INT;
-        if (i3 < 26) {
+        if (Build.VERSION.SDK_INT < 26) {
             androidx.appcompat.app.g.a(resources);
         }
-        int i4 = this.g0;
-        if (i4 != 0) {
-            this.w.setTheme(i4);
-            if (i3 >= 23) {
-                this.w.getTheme().applyStyle(this.g0, true);
-            }
+        int i3 = this.g0;
+        if (i3 != 0) {
+            this.w.setTheme(i3);
+            this.w.getTheme().applyStyle(this.g0, true);
         }
         if (z && (this.v instanceof Activity)) {
             a1(configuration2);
@@ -1373,7 +1502,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     }
 
     private void f1(View view) {
-        view.setBackgroundColor((ix2.O(view) & 8192) != 0 ? c70.c(this.w, k02.b) : c70.c(this.w, k02.a));
+        view.setBackgroundColor((ab3.J(view) & Segment.SIZE) != 0 ? i80.c(this.w, u92.b) : i80.c(this.w, u92.a));
     }
 
     private void j0() {
@@ -1383,9 +1512,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         this.N = d0();
         CharSequence t0 = t0();
         if (!TextUtils.isEmpty(t0)) {
-            pa0 pa0Var = this.D;
-            if (pa0Var != null) {
-                pa0Var.setWindowTitle(t0);
+            nc0 nc0Var = this.D;
+            if (nc0Var != null) {
+                nc0Var.setWindowTitle(t0);
             } else if (M0() != null) {
                 M0().s(t0);
             } else {
@@ -1403,7 +1532,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             return;
         }
         if (s0 == null || s0.j == null) {
-            z0(o22.Z0);
+            z0(108);
         }
     }
 
@@ -1441,7 +1570,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             int i6 = Build.VERSION.SDK_INT;
             if (i6 >= 24) {
                 i.a(configuration, configuration2, configuration3);
-            } else if (!tp1.a(configuration.locale, configuration2.locale)) {
+            } else if (!sx1.a(configuration.locale, configuration2.locale)) {
                 configuration3.locale = configuration2.locale;
             }
             int i7 = configuration.touchscreen;
@@ -1613,14 +1742,14 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if ((i2 == 0 || i2 == 108) && this.D != null) {
             TypedValue typedValue = new TypedValue();
             Resources.Theme theme2 = context.getTheme();
-            theme2.resolveAttribute(d02.d, typedValue, true);
+            theme2.resolveAttribute(n92.d, typedValue, true);
             if (typedValue.resourceId != 0) {
                 theme = context.getResources().newTheme();
                 theme.setTo(theme2);
                 theme.applyStyle(typedValue.resourceId, true);
-                theme.resolveAttribute(d02.e, typedValue, true);
+                theme.resolveAttribute(n92.e, typedValue, true);
             } else {
-                theme2.resolveAttribute(d02.e, typedValue, true);
+                theme2.resolveAttribute(n92.e, typedValue, true);
                 theme = null;
             }
             if (typedValue.resourceId != 0) {
@@ -1631,9 +1760,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 theme.applyStyle(typedValue.resourceId, true);
             }
             if (theme != null) {
-                k70 k70Var = new k70(context, 0);
-                k70Var.getTheme().setTo(theme);
-                context = k70Var;
+                p80 p80Var = new p80(context, 0);
+                p80Var.getTheme().setTo(theme);
+                context = p80Var;
             }
         }
         androidx.appcompat.view.menu.e eVar = new androidx.appcompat.view.menu.e(context);
@@ -1647,7 +1776,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (this.l0) {
             return;
         }
-        ix2.i0(this.x.getDecorView(), this.n0);
+        ab3.b0(this.x.getDecorView(), this.n0);
         this.l0 = true;
     }
 
@@ -1674,10 +1803,10 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
         if (i2 != -1) {
             if (i2 == 0) {
-                if (Build.VERSION.SDK_INT < 23 || ((UiModeManager) context.getApplicationContext().getSystemService("uimode")).getNightMode() != 0) {
-                    return q0(context).c();
+                if (((UiModeManager) context.getApplicationContext().getSystemService("uimode")).getNightMode() == 0) {
+                    return -1;
                 }
-                return -1;
+                return q0(context).c();
             }
             if (i2 != 1 && i2 != 2) {
                 if (i2 == 3) {
@@ -1699,9 +1828,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             }
             return true;
         }
-        m2 m2Var = this.G;
-        if (m2Var != null) {
-            m2Var.c();
+        f2 f2Var = this.G;
+        if (f2Var != null) {
+            f2Var.c();
             return true;
         }
         ActionBar t = t();
@@ -1894,9 +2023,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     @Override // androidx.appcompat.app.b
     public final void O(CharSequence charSequence) {
         this.C = charSequence;
-        pa0 pa0Var = this.D;
-        if (pa0Var != null) {
-            pa0Var.setWindowTitle(charSequence);
+        nc0 nc0Var = this.D;
+        if (nc0Var != null) {
+            nc0Var.setWindowTitle(charSequence);
             return;
         }
         if (M0() != null) {
@@ -1909,20 +2038,20 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    void R0(Configuration configuration, d81 d81Var) {
+    void R0(Configuration configuration, gd1 gd1Var) {
         if (Build.VERSION.SDK_INT >= 24) {
-            i.d(configuration, d81Var);
+            i.d(configuration, gd1Var);
         } else {
-            configuration.setLocale(d81Var.d(0));
-            configuration.setLayoutDirection(d81Var.d(0));
+            configuration.setLocale(gd1Var.d(0));
+            configuration.setLayoutDirection(gd1Var.d(0));
         }
     }
 
-    void S0(d81 d81Var) {
+    void S0(gd1 gd1Var) {
         if (Build.VERSION.SDK_INT >= 24) {
-            i.c(d81Var);
+            i.c(gd1Var);
         } else {
-            Locale.setDefault(d81Var.d(0));
+            Locale.setDefault(gd1Var.d(0));
         }
     }
 
@@ -1931,14 +2060,14 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         return this.M && (viewGroup = this.N) != null && viewGroup.isLaidOut();
     }
 
-    d81 V(Context context) {
-        d81 s;
+    gd1 V(Context context) {
+        gd1 s;
         int i2 = Build.VERSION.SDK_INT;
         if (i2 >= 33 || (s = androidx.appcompat.app.b.s()) == null) {
             return null;
         }
-        d81 r0 = r0(context.getApplicationContext().getResources().getConfiguration());
-        d81 b2 = i2 >= 24 ? androidx.appcompat.app.f.b(s, r0) : s.f() ? d81.e() : d81.c(h.b(s.d(0)));
+        gd1 r0 = r0(context.getApplicationContext().getResources().getConfiguration());
+        gd1 b2 = i2 >= 24 ? androidx.appcompat.app.f.b(s, r0) : s.f() ? gd1.e() : gd1.c(h.b(s.d(0)));
         return b2.f() ? r0 : b2;
     }
 
@@ -1950,19 +2079,19 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         return (s0 != null && s0.o) || this.G != null;
     }
 
-    public m2 W0(m2.a aVar) {
+    public f2 W0(f2.a aVar) {
         i6 i6Var;
         if (aVar == null) {
             throw new IllegalArgumentException("ActionMode callback can not be null.");
         }
-        m2 m2Var = this.G;
-        if (m2Var != null) {
-            m2Var.c();
+        f2 f2Var = this.G;
+        if (f2Var != null) {
+            f2Var.c();
         }
         g gVar = new g(aVar);
         ActionBar t = t();
         if (t != null) {
-            m2 t2 = t.t(gVar);
+            f2 t2 = t.t(gVar);
             this.G = t2;
             if (t2 != null && (i6Var = this.z) != null) {
                 i6Var.h(t2);
@@ -1992,18 +2121,18 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:14:0x0026  */
-    /* JADX WARN: Removed duplicated region for block: B:23:0x002a  */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x0025  */
+    /* JADX WARN: Removed duplicated region for block: B:23:0x0029  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    defpackage.m2 X0(m2.a r8) {
+    defpackage.f2 X0(f2.a r8) {
         /*
-            Method dump skipped, instructions count: 365
+            Method dump skipped, instructions count: 364
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.AppCompatDelegateImpl.X0(m2$a):m2");
+        throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.app.AppCompatDelegateImpl.X0(f2$a):f2");
     }
 
     void Y(androidx.appcompat.view.menu.e eVar) {
@@ -2011,10 +2140,10 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             return;
         }
         this.X = true;
-        this.D.j();
+        this.D.i();
         Window.Callback u0 = u0();
         if (u0 != null && !this.d0) {
-            u0.onPanelClosed(o22.Z0, eVar);
+            u0.onPanelClosed(108, eVar);
         }
         this.X = false;
     }
@@ -2040,8 +2169,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
 
     void b0(PanelFeatureState panelFeatureState, boolean z) {
         ViewGroup viewGroup;
-        pa0 pa0Var;
-        if (z && panelFeatureState.a == 0 && (pa0Var = this.D) != null && pa0Var.b()) {
+        nc0 nc0Var;
+        if (z && panelFeatureState.a == 0 && (nc0Var = this.D) != null && nc0Var.b()) {
             Y(panelFeatureState.j);
             return;
         }
@@ -2092,17 +2221,17 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     public View e0(View view, String str, Context context, AttributeSet attributeSet) {
         boolean z;
         if (this.r0 == null) {
-            TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(v22.A0);
-            String string = obtainStyledAttributes.getString(v22.E0);
+            TypedArray obtainStyledAttributes = this.w.obtainStyledAttributes(fc2.A0);
+            String string = obtainStyledAttributes.getString(fc2.E0);
             obtainStyledAttributes.recycle();
             if (string == null) {
-                this.r0 = new g7();
+                this.r0 = new d7();
             } else {
                 try {
-                    this.r0 = (g7) this.w.getClassLoader().loadClass(string).getDeclaredConstructor(null).newInstance(null);
+                    this.r0 = (d7) this.w.getClassLoader().loadClass(string).getDeclaredConstructor(null).newInstance(null);
                 } catch (Throwable th) {
                     Log.i("AppCompatDelegate", "Failed to instantiate custom view inflater " + string + ". Falling back to default.", th);
-                    this.r0 = new g7();
+                    this.r0 = new d7();
                 }
             }
         }
@@ -2114,24 +2243,22 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             }
             if (this.s0.a(attributeSet)) {
                 z = true;
-            } else {
-                if (!(attributeSet instanceof XmlPullParser)) {
-                    z3 = U0((ViewParent) view);
-                } else if (((XmlPullParser) attributeSet).getDepth() > 1) {
-                    z3 = true;
-                }
-                z = z3;
+                return this.r0.r(view, str, context, attributeSet, z, z2, true, g0.c());
             }
-        } else {
-            z = false;
+            if (!(attributeSet instanceof XmlPullParser)) {
+                z3 = U0((ViewParent) view);
+            } else if (((XmlPullParser) attributeSet).getDepth() > 1) {
+                z3 = true;
+            }
         }
+        z = z3;
         return this.r0.r(view, str, context, attributeSet, z, z2, true, g0.c());
     }
 
-    final int e1(z03 z03Var, Rect rect) {
+    final int e1(bf3 bf3Var, Rect rect) {
         boolean z;
         boolean z2;
-        int l2 = z03Var != null ? z03Var.l() : rect != null ? rect.top : 0;
+        int m2 = bf3Var != null ? bf3Var.m() : rect != null ? rect.top : 0;
         ActionBarContextView actionBarContextView = this.H;
         if (actionBarContextView == null || !(actionBarContextView.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) {
             z = false;
@@ -2144,18 +2271,18 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                 }
                 Rect rect2 = this.p0;
                 Rect rect3 = this.q0;
-                if (z03Var == null) {
+                if (bf3Var == null) {
                     rect2.set(rect);
                 } else {
-                    rect2.set(z03Var.j(), z03Var.l(), z03Var.k(), z03Var.i());
+                    rect2.set(bf3Var.k(), bf3Var.m(), bf3Var.l(), bf3Var.j());
                 }
                 h0.a(this.N, rect2, rect3);
                 int i2 = rect2.top;
                 int i3 = rect2.left;
                 int i4 = rect2.right;
-                z03 J = ix2.J(this.N);
-                int j2 = J == null ? 0 : J.j();
-                int k2 = J == null ? 0 : J.k();
+                bf3 E = ab3.E(this.N);
+                int k2 = E == null ? 0 : E.k();
+                int l2 = E == null ? 0 : E.l();
                 if (marginLayoutParams.topMargin == i2 && marginLayoutParams.leftMargin == i3 && marginLayoutParams.rightMargin == i4) {
                     z2 = false;
                 } else {
@@ -2170,10 +2297,10 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                         ViewGroup.MarginLayoutParams marginLayoutParams2 = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
                         int i5 = marginLayoutParams2.height;
                         int i6 = marginLayoutParams.topMargin;
-                        if (i5 != i6 || marginLayoutParams2.leftMargin != j2 || marginLayoutParams2.rightMargin != k2) {
+                        if (i5 != i6 || marginLayoutParams2.leftMargin != k2 || marginLayoutParams2.rightMargin != l2) {
                             marginLayoutParams2.height = i6;
-                            marginLayoutParams2.leftMargin = j2;
-                            marginLayoutParams2.rightMargin = k2;
+                            marginLayoutParams2.leftMargin = k2;
+                            marginLayoutParams2.rightMargin = l2;
                             this.P.setLayoutParams(marginLayoutParams2);
                         }
                     }
@@ -2182,8 +2309,8 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                     this.P = view2;
                     view2.setVisibility(8);
                     FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, marginLayoutParams.topMargin, 51);
-                    layoutParams.leftMargin = j2;
-                    layoutParams.rightMargin = k2;
+                    layoutParams.leftMargin = k2;
+                    layoutParams.rightMargin = l2;
                     this.N.addView(this.P, -1, layoutParams);
                 }
                 View view3 = this.P;
@@ -2192,7 +2319,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
                     f1(this.P);
                 }
                 if (!this.U && r5) {
-                    l2 = 0;
+                    m2 = 0;
                 }
                 z = r5;
                 r5 = z2;
@@ -2211,7 +2338,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (view4 != null) {
             view4.setVisibility(z ? 0 : 8);
         }
-        return l2;
+        return m2;
     }
 
     @Override // androidx.appcompat.app.b
@@ -2221,9 +2348,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
 
     void f0() {
         androidx.appcompat.view.menu.e eVar;
-        pa0 pa0Var = this.D;
-        if (pa0Var != null) {
-            pa0Var.j();
+        nc0 nc0Var = this.D;
+        if (nc0Var != null) {
+            nc0Var.i();
         }
         if (this.I != null) {
             this.x.getDecorView().removeCallbacks(this.J);
@@ -2246,7 +2373,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     boolean g0(KeyEvent keyEvent) {
         View decorView;
         Object obj = this.v;
-        if (((obj instanceof p41.a) || (obj instanceof y6)) && (decorView = this.x.getDecorView()) != null && p41.d(decorView, keyEvent)) {
+        if (((obj instanceof n91.a) || (obj instanceof y6)) && (decorView = this.x.getDecorView()) != null && n91.d(decorView, keyEvent)) {
             return true;
         }
         if (keyEvent.getKeyCode() == 82 && this.y.b(this.x.getCallback(), keyEvent)) {
@@ -2285,7 +2412,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (androidx.appcompat.app.b.w(context)) {
             androidx.appcompat.app.b.Q(context);
         }
-        d81 V = V(context);
+        gd1 V = V(context);
         if (context instanceof ContextThemeWrapper) {
             context2 = context;
             try {
@@ -2296,9 +2423,9 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         } else {
             context2 = context;
         }
-        if (context2 instanceof k70) {
+        if (context2 instanceof p80) {
             try {
-                ((k70) context2).a(c0(context2, B0, V, null, false));
+                ((p80) context2).a(c0(context2, B0, V, null, false));
                 return context2;
             } catch (IllegalStateException unused2) {
             }
@@ -2313,21 +2440,21 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         Configuration configuration3 = context2.getResources().getConfiguration();
         configuration2.uiMode = configuration3.uiMode;
         Configuration c0 = c0(context2, B0, V, !configuration2.equals(configuration3) ? m0(configuration2, configuration3) : null, true);
-        k70 k70Var = new k70(context2, d22.e);
-        k70Var.a(c0);
+        p80 p80Var = new p80(context2, nb2.h);
+        p80Var.a(c0);
         try {
             if (context2.getTheme() != null) {
-                u42.f.a(k70Var.getTheme());
+                oe2.f.a(p80Var.getTheme());
             }
         } catch (NullPointerException unused3) {
         }
-        return super.i(k70Var);
+        return super.i(p80Var);
     }
 
     void i0() {
-        my2 my2Var = this.K;
-        if (my2Var != null) {
-            my2Var.c();
+        dc3 dc3Var = this.K;
+        if (dc3Var != null) {
+            dc3Var.c();
         }
     }
 
@@ -2375,13 +2502,13 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         if (this.B == null) {
             v0();
             ActionBar actionBar = this.A;
-            this.B = new ak2(actionBar != null ? actionBar.j() : this.w);
+            this.B = new zv2(actionBar != null ? actionBar.j() : this.w);
         }
         return this.B;
     }
 
-    d81 r0(Configuration configuration) {
-        return Build.VERSION.SDK_INT >= 24 ? i.b(configuration) : d81.c(h.b(configuration.locale));
+    gd1 r0(Configuration configuration) {
+        return Build.VERSION.SDK_INT >= 24 ? i.b(configuration) : gd1.c(h.b(configuration.locale));
     }
 
     protected PanelFeatureState s0(int i2, boolean z) {
@@ -2418,7 +2545,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
     public void u() {
         LayoutInflater from = LayoutInflater.from(this.w);
         if (from.getFactory() == null) {
-            q51.a(from, this);
+            oa1.a(from, this);
         } else {
             if (from.getFactory2() instanceof AppCompatDelegateImpl) {
                 return;
@@ -2459,7 +2586,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         Object obj = this.v;
         if (obj instanceof Activity) {
             try {
-                str = ql1.c((Activity) obj);
+                str = yr1.c((Activity) obj);
             } catch (IllegalArgumentException unused) {
                 str = null;
             }
@@ -2509,7 +2636,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             android.app.Activity r0 = (android.app.Activity) r0
             boolean r0 = r0.isChangingConfigurations()
             if (r0 == 0) goto L45
-            uf2 r0 = androidx.appcompat.app.AppCompatDelegateImpl.v0
+            br2 r0 = androidx.appcompat.app.AppCompatDelegateImpl.v0
             java.lang.Object r1 = r3.v
             java.lang.Class r1 = r1.getClass()
             java.lang.String r1 = r1.getName()
@@ -2518,7 +2645,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
             r0.put(r1, r2)
             goto L54
         L45:
-            uf2 r0 = androidx.appcompat.app.AppCompatDelegateImpl.v0
+            br2 r0 = androidx.appcompat.app.AppCompatDelegateImpl.v0
             java.lang.Object r1 = r3.v
             java.lang.Class r1 = r1.getClass()
             java.lang.String r1 = r1.getName()
@@ -2553,14 +2680,14 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         this.z = i6Var;
         this.v = obj;
         if (this.f0 == -100 && (obj instanceof Dialog) && (Z0 = Z0()) != null) {
-            this.f0 = Z0.g0().p();
+            this.f0 = Z0.i0().p();
         }
         if (this.f0 == -100) {
-            uf2 uf2Var = v0;
-            Integer num = (Integer) uf2Var.get(obj.getClass().getName());
+            br2 br2Var = v0;
+            Integer num = (Integer) br2Var.get(obj.getClass().getName());
             if (num != null) {
                 this.f0 = num.intValue();
-                uf2Var.remove(obj.getClass().getName());
+                br2Var.remove(obj.getClass().getName());
             }
         }
         if (window != null) {
@@ -2569,144 +2696,7 @@ class AppCompatDelegateImpl extends androidx.appcompat.app.b implements e.a, Lay
         androidx.appcompat.widget.g.h();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class l extends e03 {
-        private boolean n;
-        private boolean o;
-        private boolean p;
-
-        l(Window.Callback callback) {
-            super(callback);
-        }
-
-        public boolean b(Window.Callback callback, KeyEvent keyEvent) {
-            try {
-                this.o = true;
-                return callback.dispatchKeyEvent(keyEvent);
-            } finally {
-                this.o = false;
-            }
-        }
-
-        public void c(Window.Callback callback) {
-            try {
-                this.n = true;
-                callback.onContentChanged();
-            } finally {
-                this.n = false;
-            }
-        }
-
-        public void d(Window.Callback callback, int i, Menu menu) {
-            try {
-                this.p = true;
-                callback.onPanelClosed(i, menu);
-            } finally {
-                this.p = false;
-            }
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public boolean dispatchKeyEvent(KeyEvent keyEvent) {
-            return this.o ? a().dispatchKeyEvent(keyEvent) : AppCompatDelegateImpl.this.g0(keyEvent) || super.dispatchKeyEvent(keyEvent);
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
-            return super.dispatchKeyShortcutEvent(keyEvent) || AppCompatDelegateImpl.this.F0(keyEvent.getKeyCode(), keyEvent);
-        }
-
-        final ActionMode e(ActionMode.Callback callback) {
-            xj2.a aVar = new xj2.a(AppCompatDelegateImpl.this.w, callback);
-            m2 W0 = AppCompatDelegateImpl.this.W0(aVar);
-            if (W0 != null) {
-                return aVar.e(W0);
-            }
-            return null;
-        }
-
-        @Override // android.view.Window.Callback
-        public void onContentChanged() {
-            if (this.n) {
-                a().onContentChanged();
-            }
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public boolean onCreatePanelMenu(int i, Menu menu) {
-            if (i != 0 || (menu instanceof androidx.appcompat.view.menu.e)) {
-                return super.onCreatePanelMenu(i, menu);
-            }
-            return false;
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public View onCreatePanelView(int i) {
-            return super.onCreatePanelView(i);
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public boolean onMenuOpened(int i, Menu menu) {
-            super.onMenuOpened(i, menu);
-            AppCompatDelegateImpl.this.I0(i);
-            return true;
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public void onPanelClosed(int i, Menu menu) {
-            if (this.p) {
-                a().onPanelClosed(i, menu);
-            } else {
-                super.onPanelClosed(i, menu);
-                AppCompatDelegateImpl.this.J0(i);
-            }
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public boolean onPreparePanel(int i, View view, Menu menu) {
-            androidx.appcompat.view.menu.e eVar = menu instanceof androidx.appcompat.view.menu.e ? (androidx.appcompat.view.menu.e) menu : null;
-            if (i == 0 && eVar == null) {
-                return false;
-            }
-            if (eVar != null) {
-                eVar.f0(true);
-            }
-            boolean onPreparePanel = super.onPreparePanel(i, view, menu);
-            if (eVar != null) {
-                eVar.f0(false);
-            }
-            return onPreparePanel;
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public void onProvideKeyboardShortcuts(List list, Menu menu, int i) {
-            androidx.appcompat.view.menu.e eVar;
-            PanelFeatureState s0 = AppCompatDelegateImpl.this.s0(0, true);
-            if (s0 == null || (eVar = s0.j) == null) {
-                super.onProvideKeyboardShortcuts(list, menu, i);
-            } else {
-                super.onProvideKeyboardShortcuts(list, eVar, i);
-            }
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public ActionMode onWindowStartingActionMode(ActionMode.Callback callback) {
-            if (Build.VERSION.SDK_INT >= 23) {
-                return null;
-            }
-            return AppCompatDelegateImpl.this.A0() ? e(callback) : super.onWindowStartingActionMode(callback);
-        }
-
-        @Override // defpackage.e03, android.view.Window.Callback
-        public ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i) {
-            if (AppCompatDelegateImpl.this.A0() && i == 0) {
-                return e(callback);
-            }
-            return super.onWindowStartingActionMode(callback, i);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements ContentFrameLayout.a {
         c() {
         }

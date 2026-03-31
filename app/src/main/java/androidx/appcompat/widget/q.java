@@ -16,15 +16,15 @@ import android.util.DisplayMetrics;
 import android.util.Log;
 import android.util.TypedValue;
 import android.widget.TextView;
-import defpackage.ix2;
-import defpackage.v22;
+import defpackage.ab3;
+import defpackage.fc2;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class q {
     private static final RectF l = new RectF();
@@ -41,7 +41,7 @@ class q {
     private final Context j;
     private final d k;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static final class a {
         static StaticLayout a(CharSequence charSequence, Layout.Alignment alignment, int i, int i2, TextView textView, TextPaint textPaint, d dVar) {
             StaticLayout.Builder obtain = StaticLayout.Builder.obtain(charSequence, 0, charSequence.length(), textPaint, i);
@@ -59,7 +59,7 @@ class q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b extends d {
         b() {
         }
@@ -70,7 +70,7 @@ class q {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends b {
         c() {
         }
@@ -90,16 +90,25 @@ class q {
         }
     }
 
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class d {
+        d() {
+        }
+
+        abstract void a(StaticLayout.Builder builder, TextView textView);
+
+        boolean b(TextView textView) {
+            return ((Boolean) q.m(textView, "getHorizontallyScrolling", Boolean.FALSE)).booleanValue();
+        }
+    }
+
     q(TextView textView) {
         this.i = textView;
         this.j = textView.getContext();
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 29) {
+        if (Build.VERSION.SDK_INT >= 29) {
             this.k = new c();
-        } else if (i >= 23) {
-            this.k = new b();
         } else {
-            this.k = new d();
+            this.k = new b();
         }
     }
 
@@ -309,10 +318,7 @@ class q {
     }
 
     StaticLayout d(CharSequence charSequence, Layout.Alignment alignment, int i, int i2) {
-        if (Build.VERSION.SDK_INT >= 23) {
-            return a.a(charSequence, alignment, i, i2, this.i, this.h, this.k);
-        }
-        return new StaticLayout(charSequence, this.h, i, alignment, this.i.getLineSpacingMultiplier(), this.i.getLineSpacingExtra(), this.i.getIncludeFontPadding());
+        return a.a(charSequence, alignment, i, i2, this.i, this.h, this.k);
     }
 
     int f() {
@@ -353,21 +359,21 @@ class q {
     void o(AttributeSet attributeSet, int i) {
         int resourceId;
         Context context = this.j;
-        int[] iArr = v22.i0;
+        int[] iArr = fc2.i0;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, i, 0);
         TextView textView = this.i;
-        ix2.o0(textView, textView.getContext(), iArr, attributeSet, obtainStyledAttributes, i, 0);
-        int i2 = v22.n0;
+        ab3.h0(textView, textView.getContext(), iArr, attributeSet, obtainStyledAttributes, i, 0);
+        int i2 = fc2.n0;
         if (obtainStyledAttributes.hasValue(i2)) {
             this.a = obtainStyledAttributes.getInt(i2, 0);
         }
-        int i3 = v22.m0;
+        int i3 = fc2.m0;
         float dimension = obtainStyledAttributes.hasValue(i3) ? obtainStyledAttributes.getDimension(i3, -1.0f) : -1.0f;
-        int i4 = v22.k0;
+        int i4 = fc2.k0;
         float dimension2 = obtainStyledAttributes.hasValue(i4) ? obtainStyledAttributes.getDimension(i4, -1.0f) : -1.0f;
-        int i5 = v22.j0;
+        int i5 = fc2.j0;
         float dimension3 = obtainStyledAttributes.hasValue(i5) ? obtainStyledAttributes.getDimension(i5, -1.0f) : -1.0f;
-        int i6 = v22.l0;
+        int i6 = fc2.l0;
         if (obtainStyledAttributes.hasValue(i6) && (resourceId = obtainStyledAttributes.getResourceId(i6, 0)) > 0) {
             TypedArray obtainTypedArray = obtainStyledAttributes.getResources().obtainTypedArray(resourceId);
             v(obtainTypedArray);
@@ -452,18 +458,5 @@ class q {
     void t(int i, float f) {
         Context context = this.j;
         s(TypedValue.applyDimension(i, f, (context == null ? Resources.getSystem() : context.getResources()).getDisplayMetrics()));
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class d {
-        d() {
-        }
-
-        boolean b(TextView textView) {
-            return ((Boolean) q.m(textView, "getHorizontallyScrolling", Boolean.FALSE)).booleanValue();
-        }
-
-        void a(StaticLayout.Builder builder, TextView textView) {
-        }
     }
 }

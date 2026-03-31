@@ -40,7 +40,7 @@
                 android:text="@string/new_channel_chat"/>
         </com.google.android.material.tabs.TabLayout>
         <View
-            android:background="@color/separator_color"
+            android:background="?attr/channelsColorBorder"
             android:layout_width="match_parent"
             android:layout_height="1dp"
             android:layout_marginBottom="8dp"/>
@@ -52,7 +52,8 @@
             android:layout_height="match_parent"
             android:layout_marginLeft="16dp"
             android:layout_marginTop="8dp"
-            android:layout_marginRight="16dp">
+            android:layout_marginRight="16dp"
+            android:layout_marginHorizontal="16dp">
             <RelativeLayout
                 android:background="@drawable/chat_create_edit_text_search_bg"
                 android:layout_width="match_parent"
@@ -69,7 +70,8 @@
                     android:layout_height="wrap_content"
                     android:minHeight="40dp"
                     android:hint="@string/find_friend"
-                    android:singleLine="true"/>
+                    android:singleLine="true"
+                    android:paddingHorizontal="8dp"/>
                 <androidx.appcompat.widget.AppCompatImageView
                     android:id="@+id/search_close"
                     android:padding="8dp"
@@ -89,14 +91,14 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_marginTop="8dp">
-                <ImageView
+                <androidx.appcompat.widget.AppCompatImageView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:src="@drawable/ic_background_accounts"
                     android:tint="@color/blue_1"/>
                 <TextView
                     android:textSize="14sp"
-                    android:textColor="@color/hint_text"
+                    android:textColor="?attr/channelsColorSecondary"
                     android:gravity="center"
                     android:layout_gravity="center"
                     android:padding="16dp"
@@ -107,9 +109,10 @@
             <net.metaquotes.channels.ChatSearchView
                 android:orientation="vertical"
                 android:id="@+id/content_list"
+                android:clipToPadding="false"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
-                android:divider="@color/color_list_divider"
+                android:divider="?attr/channelsColorBorder"
                 android:dividerHeight="1dp"/>
         </LinearLayout>
         <ScrollView
@@ -124,14 +127,16 @@
                 android:paddingLeft="16dp"
                 android:paddingRight="16dp"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content">
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp">
                 <LinearLayout
                     android:gravity="center_vertical"
                     android:orientation="horizontal"
                     android:paddingLeft="8dp"
                     android:paddingRight="8dp"
                     android:layout_width="match_parent"
-                    android:layout_height="wrap_content">
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="8dp">
                     <ImageView
                         android:layout_gravity="center"
                         android:id="@+id/avatar"
@@ -139,7 +144,8 @@
                         android:layout_height="60dp"
                         android:layout_marginTop="12dp"
                         android:layout_marginBottom="12dp"
-                        android:src="@drawable/bg_chat_create_empty_avatar"/>
+                        android:src="@drawable/bg_chat_create_empty_avatar"
+                        android:layout_marginVertical="12dp"/>
                     <EditText
                         android:id="@+id/group_name"
                         android:background="@null"
@@ -148,7 +154,7 @@
                         style="@style/RegistrationTextInput"/>
                 </LinearLayout>
                 <View
-                    android:background="@color/separator_color"
+                    android:background="?attr/channelsColorBorder"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
                 <EditText
@@ -159,10 +165,11 @@
                     android:layout_height="wrap_content"
                     android:hint="@string/chat_description"
                     android:maxLength="1024"
+                    android:paddingVertical="12dp"
                     app:inputType=""
                     style="@style/RegistrationTextInput"/>
                 <View
-                    android:background="@color/separator_color"
+                    android:background="?attr/channelsColorBorder"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
                 <EditText
@@ -172,10 +179,11 @@
                     android:paddingBottom="12dp"
                     android:hint="@string/chat_links"
                     android:maxLength="1024"
+                    android:paddingVertical="12dp"
                     app:inputType=""
                     style="@style/RegistrationTextInput"/>
                 <View
-                    android:background="@color/separator_color"
+                    android:background="?attr/channelsColorBorder"
                     android:layout_width="match_parent"
                     android:layout_height="1dp"/>
                 <LinearLayout
@@ -185,7 +193,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="@dimen/chat_create_invite_link_margin_top"
-                    android:layout_marginBottom="@dimen/chat_create_invite_link_margin_top">
+                    android:layout_marginBottom="@dimen/chat_create_invite_link_margin_top"
+                    android:layout_marginVertical="@dimen/chat_create_invite_link_margin_top">
                     <TextView
                         android:textSize="@dimen/text_size_regular"
                         android:textColor="@color/gray_5"
@@ -212,6 +221,7 @@
                             android:includeFontPadding="false"
                             android:maxLength="1024"
                             android:layout_marginStart="@dimen/chat_create_invite_link_margin_start"
+                            android:paddingVertical="12dp"
                             app:inputType=""
                             style="@style/RegistrationTextInput"/>
                     </LinearLayout>
@@ -252,8 +262,9 @@
             android:id="@+id/create_group"
             android:layout_marginLeft="12dp"
             android:layout_marginRight="12dp"
-            android:layout_marginBottom="12dp"
+            android:layout_marginBottom="16dp"
             android:text="@string/next"
+            android:layout_marginHorizontal="12dp"
             style="@style/ChatButton"/>
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>

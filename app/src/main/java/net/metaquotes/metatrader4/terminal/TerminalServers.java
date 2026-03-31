@@ -1,23 +1,22 @@
 package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
-import defpackage.g61;
-import defpackage.gh;
-import defpackage.ji2;
-import defpackage.ku0;
-import defpackage.uw1;
+import defpackage.eu2;
+import defpackage.fb1;
+import defpackage.oy0;
+import defpackage.qh;
+import defpackage.y52;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Set;
-import net.metaquotes.metatrader4.MT4Application;
 import net.metaquotes.metatrader4.network.BrokerInfo;
 import net.metaquotes.metatrader4.types.ServerLabelInfo;
 import net.metaquotes.metatrader4.types.ServerRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalServers extends TerminalNetwork {
     protected TerminalServers(Context context) {
@@ -52,7 +51,7 @@ public abstract class TerminalServers extends TerminalNetwork {
 
     public static Set y() {
         HashSet hashSet = new HashSet();
-        List d = uw1.d();
+        List d = y52.d();
         if (d != null && !d.isEmpty()) {
             hashSet.addAll(d);
         }
@@ -84,8 +83,8 @@ public abstract class TerminalServers extends TerminalNetwork {
         serversBaseShutdown();
     }
 
-    public boolean C(String str, String str2, String str3, gh ghVar) {
-        return updateServer(str, str2, str3, ghVar.f(), ghVar.c(), ghVar.b(), ghVar.h(), (String[]) ghVar.a().toArray(new String[0]), new g61().a(ghVar.e()), new ku0().a(ghVar.d()));
+    public boolean C(String str, String str2, String str3, qh qhVar) {
+        return updateServer(str, str2, str3, qhVar.f(), qhVar.c(), qhVar.b(), qhVar.h(), (String[]) qhVar.a().toArray(new String[0]), new fb1().a(qhVar.e()), new oy0().a(qhVar.d()));
     }
 
     public final native ServerRecord filteredAt(int i);
@@ -109,23 +108,23 @@ public abstract class TerminalServers extends TerminalNetwork {
     public final native ServerRecord seversGetForAccount(long j);
 
     public boolean u(BrokerInfo brokerInfo) {
-        gh ghVar;
-        if (brokerInfo == null || brokerInfo.getServers() == null || brokerInfo.getServers().isEmpty() || (ghVar = brokerInfo.getServers().get(0)) == null) {
+        qh qhVar;
+        if (brokerInfo == null || brokerInfo.getServers() == null || brokerInfo.getServers().isEmpty() || (qhVar = brokerInfo.getServers().get(0)) == null) {
             return false;
         }
-        return v(brokerInfo.getCompany(), brokerInfo.website, brokerInfo.logoHash, ghVar);
+        return v(brokerInfo.getCompany(), brokerInfo.website, brokerInfo.logoHash, qhVar);
     }
 
-    public boolean v(String str, String str2, String str3, gh ghVar) {
-        return addServer(TerminalNative._sAppContext, str, str2, str3, ghVar.f(), ghVar.c(), ghVar.b(), ghVar.h(), (String[]) ghVar.a().toArray(new String[0]), new g61().a(ghVar.e()), new ku0().a(ghVar.d()));
+    public boolean v(String str, String str2, String str3, qh qhVar) {
+        return addServer(TerminalNative._sAppContext, str, str2, str3, qhVar.f(), qhVar.c(), qhVar.b(), qhVar.h(), (String[]) qhVar.a().toArray(new String[0]), new fb1().a(qhVar.e()), new oy0().a(qhVar.d()));
     }
 
     public boolean z(Context context) {
-        StringBuilder p;
-        if (!MT4Application.g() || (p = ji2.p(context)) == null) {
+        StringBuilder o = eu2.o(context);
+        if (o == null) {
             return false;
         }
-        p.append("servers.dat");
-        return serversBaseInitialize(p.toString(), uw1.d()) != -1;
+        o.append("servers.dat");
+        return serversBaseInitialize(o.toString(), y52.d()) != -1;
     }
 }

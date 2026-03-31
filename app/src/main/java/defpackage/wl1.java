@@ -1,40 +1,17 @@
 package defpackage;
 
-import android.content.Context;
-import android.view.MenuItem;
-import android.view.SubMenu;
-import androidx.appcompat.view.menu.e;
-import androidx.appcompat.view.menu.g;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wl1 extends e {
-    private final Class N;
-    private final int O;
+public final class wl1 extends pl1 {
+    public static final wl1 c = new wl1();
 
-    public wl1(Context context, Class cls, int i) {
-        super(context);
-        this.N = cls;
-        this.O = i;
+    private wl1() {
+        super(3, 4);
     }
 
-    @Override // androidx.appcompat.view.menu.e
-    protected MenuItem a(int i, int i2, int i3, CharSequence charSequence) {
-        if (size() + 1 <= this.O) {
-            i0();
-            MenuItem a = super.a(i, i2, i3, charSequence);
-            if (a instanceof g) {
-                ((g) a).t(true);
-            }
-            h0();
-            return a;
-        }
-        String simpleName = this.N.getSimpleName();
-        throw new IllegalArgumentException("Maximum number of items supported by " + simpleName + " is " + this.O + ". Limit can be checked with " + simpleName + "#getMaxItemCount()");
-    }
-
-    @Override // androidx.appcompat.view.menu.e, android.view.Menu
-    public SubMenu addSubMenu(int i, int i2, int i3, CharSequence charSequence) {
-        throw new UnsupportedOperationException(this.N.getSimpleName() + " does not support submenus");
+    @Override // defpackage.pl1
+    public void b(fw2 fw2Var) {
+        k61.e(fw2Var, "db");
+        fw2Var.r("\n    UPDATE workspec SET schedule_requested_at = 0\n    WHERE state NOT IN (2, 3, 5)\n        AND schedule_requested_at = -1\n        AND interval_duration <> 0\n    ");
     }
 }

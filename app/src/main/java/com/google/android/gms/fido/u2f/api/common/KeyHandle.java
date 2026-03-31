@@ -4,13 +4,13 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.fido.u2f.api.common.ProtocolVersion;
-import defpackage.sp1;
-import defpackage.vb;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.zb;
 import java.util.Arrays;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class KeyHandle extends AbstractSafeParcelable {
@@ -24,19 +24,11 @@ public class KeyHandle extends AbstractSafeParcelable {
         this.m = i;
         this.n = bArr;
         try {
-            this.o = ProtocolVersion.a(str);
+            this.o = ProtocolVersion.d(str);
             this.p = list;
         } catch (ProtocolVersion.a e) {
             throw new IllegalArgumentException(e);
         }
-    }
-
-    public byte[] c0() {
-        return this.n;
-    }
-
-    public ProtocolVersion d0() {
-        return this.o;
     }
 
     public boolean equals(Object obj) {
@@ -58,30 +50,38 @@ public class KeyHandle extends AbstractSafeParcelable {
         return list2 != null && (list = keyHandle.p) != null && list2.containsAll(list) && keyHandle.p.containsAll(this.p);
     }
 
-    public List g0() {
+    public int hashCode() {
+        return rx1.b(Integer.valueOf(Arrays.hashCode(this.n)), this.o, this.p);
+    }
+
+    public byte[] m0() {
+        return this.n;
+    }
+
+    public ProtocolVersion n0() {
+        return this.o;
+    }
+
+    public List o0() {
         return this.p;
     }
 
-    public int h0() {
+    public int p0() {
         return this.m;
-    }
-
-    public int hashCode() {
-        return sp1.b(Integer.valueOf(Arrays.hashCode(this.n)), this.o, this.p);
     }
 
     public String toString() {
         List list = this.p;
-        return String.format("{keyHandle: %s, version: %s, transports: %s}", vb.a(this.n), this.o, list == null ? "null" : list.toString());
+        return String.format("{keyHandle: %s, version: %s, transports: %s}", zb.a(this.n), this.o, list == null ? "null" : list.toString());
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, h0());
-        z72.f(parcel, 2, c0(), false);
-        z72.t(parcel, 3, this.o.toString(), false);
-        z72.x(parcel, 4, g0(), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, p0());
+        pi2.f(parcel, 2, m0(), false);
+        pi2.t(parcel, 3, this.o.toString(), false);
+        pi2.x(parcel, 4, o0(), false);
+        pi2.b(parcel, a);
     }
 }

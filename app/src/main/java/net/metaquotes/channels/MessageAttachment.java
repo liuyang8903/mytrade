@@ -1,12 +1,12 @@
 package net.metaquotes.channels;
 
 import android.graphics.Bitmap;
-import defpackage.dg1;
+import defpackage.cm1;
 import java.io.File;
 import java.util.Arrays;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MessageAttachment {
     private File file;
@@ -18,7 +18,7 @@ public class MessageAttachment {
     private Bitmap fullImage;
     private final long id;
     private final short mineInt;
-    private dg1 miniature;
+    private cm1 miniature;
 
     public MessageAttachment(long j, String str, int i, byte[] bArr, short s, int i2) {
         this.id = j;
@@ -74,7 +74,7 @@ public class MessageAttachment {
         return this.mineInt;
     }
 
-    public dg1 getMiniature() {
+    public cm1 getMiniature() {
         return this.miniature;
     }
 
@@ -114,7 +114,7 @@ public class MessageAttachment {
         this.fullImage = bitmap;
     }
 
-    public void setMiniature(dg1 dg1Var) {
-        this.miniature = dg1Var;
+    public void setMiniature(cm1 cm1Var) {
+        this.miniature = cm1Var;
     }
 }

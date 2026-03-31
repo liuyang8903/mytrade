@@ -1,12 +1,12 @@
 package androidx.fragment.app;
 
 import androidx.fragment.app.Fragment;
-import defpackage.uf2;
+import defpackage.br2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class i {
-    private static final uf2 a = new uf2();
+    private static final br2 a = new br2();
 
     static boolean b(ClassLoader classLoader, String str) {
         try {
@@ -17,18 +17,18 @@ public abstract class i {
     }
 
     private static Class c(ClassLoader classLoader, String str) {
-        uf2 uf2Var = a;
-        uf2 uf2Var2 = (uf2) uf2Var.get(classLoader);
-        if (uf2Var2 == null) {
-            uf2Var2 = new uf2();
-            uf2Var.put(classLoader, uf2Var2);
+        br2 br2Var = a;
+        br2 br2Var2 = (br2) br2Var.get(classLoader);
+        if (br2Var2 == null) {
+            br2Var2 = new br2();
+            br2Var.put(classLoader, br2Var2);
         }
-        Class cls = (Class) uf2Var2.get(str);
+        Class cls = (Class) br2Var2.get(str);
         if (cls != null) {
             return cls;
         }
         Class<?> cls2 = Class.forName(str, false, classLoader);
-        uf2Var2.put(str, cls2);
+        br2Var2.put(str, cls2);
         return cls2;
     }
 

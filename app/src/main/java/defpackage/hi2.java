@@ -1,198 +1,116 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.f90;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class hi2 extends ng1 {
-    private float a;
-    private float b;
-    private float c;
-    private float d;
-    private float e;
-    private float f;
-    private float g;
-    private float h;
-    private float i;
-    private int j;
-    private String k;
-    private boolean l = false;
-    private float m;
-    private float n;
+public final class hi2 extends u80 implements or0, z90 {
+    public final or0 m;
+    public final f90 n;
+    public final int o;
+    private f90 p;
+    private s80 q;
 
-    private float b(float f) {
-        float f2 = this.d;
-        if (f <= f2) {
-            float f3 = this.a;
-            return (f3 * f) + ((((this.b - f3) * f) * f) / (f2 * 2.0f));
-        }
-        int i = this.j;
-        if (i == 1) {
-            return this.g;
-        }
-        float f4 = f - f2;
-        float f5 = this.e;
-        if (f4 < f5) {
-            float f6 = this.g;
-            float f7 = this.b;
-            return f6 + (f7 * f4) + ((((this.c - f7) * f4) * f4) / (f5 * 2.0f));
-        }
-        if (i == 2) {
-            return this.h;
-        }
-        float f8 = f4 - f5;
-        float f9 = this.f;
-        if (f8 >= f9) {
-            return this.i;
-        }
-        float f10 = this.h;
-        float f11 = this.c;
-        return (f10 + (f11 * f8)) - (((f11 * f8) * f8) / (f9 * 2.0f));
-    }
-
-    private void e(float f, float f2, float f3, float f4, float f5) {
-        if (f == 0.0f) {
-            f = 1.0E-4f;
-        }
-        this.a = f;
-        float f6 = f / f3;
-        float f7 = (f6 * f) / 2.0f;
-        if (f < 0.0f) {
-            float sqrt = (float) Math.sqrt((f2 - ((((-f) / f3) * f) / 2.0f)) * f3);
-            if (sqrt < f4) {
-                this.k = "backward accelerate, decelerate";
-                this.j = 2;
-                this.a = f;
-                this.b = sqrt;
-                this.c = 0.0f;
-                float f8 = (sqrt - f) / f3;
-                this.d = f8;
-                this.e = sqrt / f3;
-                this.g = ((f + sqrt) * f8) / 2.0f;
-                this.h = f2;
-                this.i = f2;
-                return;
+    public hi2(or0 or0Var, f90 f90Var) {
+        super(vv1.m, fk0.m);
+        this.m = or0Var;
+        this.n = f90Var;
+        this.o = ((Number) f90Var.x(0, new bw0() { // from class: gi2
+            @Override // defpackage.bw0
+            public final Object invoke(Object obj, Object obj2) {
+                int r;
+                r = hi2.r(((Integer) obj).intValue(), (f90.b) obj2);
+                return Integer.valueOf(r);
             }
-            this.k = "backward accelerate cruse decelerate";
-            this.j = 3;
-            this.a = f;
-            this.b = f4;
-            this.c = f4;
-            float f9 = (f4 - f) / f3;
-            this.d = f9;
-            float f10 = f4 / f3;
-            this.f = f10;
-            float f11 = ((f + f4) * f9) / 2.0f;
-            float f12 = (f10 * f4) / 2.0f;
-            this.e = ((f2 - f11) - f12) / f4;
-            this.g = f11;
-            this.h = f2 - f12;
-            this.i = f2;
-            return;
-        }
-        if (f7 >= f2) {
-            this.k = "hard stop";
-            this.j = 1;
-            this.a = f;
-            this.b = 0.0f;
-            this.g = f2;
-            this.d = (2.0f * f2) / f;
-            return;
-        }
-        float f13 = f2 - f7;
-        float f14 = f13 / f;
-        if (f14 + f6 < f5) {
-            this.k = "cruse decelerate";
-            this.j = 2;
-            this.a = f;
-            this.b = f;
-            this.c = 0.0f;
-            this.g = f13;
-            this.h = f2;
-            this.d = f14;
-            this.e = f6;
-            return;
-        }
-        float sqrt2 = (float) Math.sqrt((f3 * f2) + ((f * f) / 2.0f));
-        float f15 = (sqrt2 - f) / f3;
-        this.d = f15;
-        float f16 = sqrt2 / f3;
-        this.e = f16;
-        if (sqrt2 < f4) {
-            this.k = "accelerate decelerate";
-            this.j = 2;
-            this.a = f;
-            this.b = sqrt2;
-            this.c = 0.0f;
-            this.d = f15;
-            this.e = f16;
-            this.g = ((f + sqrt2) * f15) / 2.0f;
-            this.h = f2;
-            return;
-        }
-        this.k = "accelerate cruse decelerate";
-        this.j = 3;
-        this.a = f;
-        this.b = f4;
-        this.c = f4;
-        float f17 = (f4 - f) / f3;
-        this.d = f17;
-        float f18 = f4 / f3;
-        this.f = f18;
-        float f19 = ((f + f4) * f17) / 2.0f;
-        float f20 = (f18 * f4) / 2.0f;
-        this.e = ((f2 - f19) - f20) / f4;
-        this.g = f19;
-        this.h = f2 - f20;
-        this.i = f2;
+        })).intValue();
     }
 
-    @Override // defpackage.ng1
-    public float a() {
-        return this.l ? -d(this.n) : d(this.n);
+    private final void q(f90 f90Var, f90 f90Var2, Object obj) {
+        if (f90Var2 instanceof kh0) {
+            t((kh0) f90Var2, obj);
+        }
+        ki2.b(this, f90Var);
     }
 
-    public void c(float f, float f2, float f3, float f4, float f5, float f6) {
-        this.m = f;
-        boolean z = f > f2;
-        this.l = z;
-        if (z) {
-            e(-f3, f - f2, f5, f6, f4);
-        } else {
-            e(f3, f2 - f, f5, f6, f4);
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final int r(int i, f90.b bVar) {
+        return i + 1;
+    }
+
+    private final Object s(s80 s80Var, Object obj) {
+        dw0 dw0Var;
+        f90 context = s80Var.getContext();
+        x71.f(context);
+        f90 f90Var = this.p;
+        if (f90Var != context) {
+            q(context, f90Var, obj);
+            this.p = context;
+        }
+        this.q = s80Var;
+        dw0Var = ii2.a;
+        or0 or0Var = this.m;
+        k61.c(or0Var, "null cannot be cast to non-null type kotlinx.coroutines.flow.FlowCollector<kotlin.Any?>");
+        k61.c(this, "null cannot be cast to non-null type kotlin.coroutines.Continuation<kotlin.Unit>");
+        Object b = dw0Var.b(or0Var, obj, this);
+        if (!k61.a(b, l61.e())) {
+            this.q = null;
+        }
+        return b;
+    }
+
+    private final void t(kh0 kh0Var, Object obj) {
+        throw new IllegalStateException(vu2.n("\n            Flow exception transparency is violated:\n                Previous 'emit' call has thrown exception " + kh0Var.n + ", but then emission attempt of value '" + obj + "' has been detected.\n                Emissions from 'catch' blocks are prohibited in order to avoid unspecified behaviour, 'Flow.catch' operator can be used instead.\n                For a more detailed explanation, please refer to Flow documentation.\n            ").toString());
+    }
+
+    @Override // defpackage.or0
+    public Object a(Object obj, s80 s80Var) {
+        try {
+            Object s = s(s80Var, obj);
+            if (s == l61.e()) {
+                jc0.c(s80Var);
+            }
+            return s == l61.e() ? s : b83.a;
+        } catch (Throwable th) {
+            this.p = new kh0(th, s80Var.getContext());
+            throw th;
         }
     }
 
-    public float d(float f) {
-        float f2 = this.d;
-        if (f <= f2) {
-            float f3 = this.a;
-            return f3 + (((this.b - f3) * f) / f2);
+    @Override // defpackage.hc, defpackage.z90
+    public z90 getCallerFrame() {
+        s80 s80Var = this.q;
+        if (s80Var instanceof z90) {
+            return (z90) s80Var;
         }
-        int i = this.j;
-        if (i == 1) {
-            return 0.0f;
-        }
-        float f4 = f - f2;
-        float f5 = this.e;
-        if (f4 < f5) {
-            float f6 = this.b;
-            return f6 + (((this.c - f6) * f4) / f5);
-        }
-        if (i == 2) {
-            return this.h;
-        }
-        float f7 = f4 - f5;
-        float f8 = this.f;
-        if (f7 >= f8) {
-            return this.i;
-        }
-        float f9 = this.c;
-        return f9 - ((f7 * f9) / f8);
+        return null;
     }
 
-    @Override // android.animation.TimeInterpolator
-    public float getInterpolation(float f) {
-        float b = b(f);
-        this.n = f;
-        return this.l ? this.m - b : this.m + b;
+    @Override // defpackage.u80, defpackage.s80
+    public f90 getContext() {
+        f90 f90Var = this.p;
+        return f90Var == null ? fk0.m : f90Var;
+    }
+
+    @Override // defpackage.hc
+    public StackTraceElement getStackTraceElement() {
+        return null;
+    }
+
+    @Override // defpackage.hc
+    protected Object invokeSuspend(Object obj) {
+        Throwable d = we2.d(obj);
+        if (d != null) {
+            this.p = new kh0(d, getContext());
+        }
+        s80 s80Var = this.q;
+        if (s80Var != null) {
+            s80Var.resumeWith(obj);
+        }
+        return l61.e();
+    }
+
+    @Override // defpackage.u80, defpackage.hc
+    public void releaseIntercepted() {
+        super.releaseIntercepted();
     }
 }

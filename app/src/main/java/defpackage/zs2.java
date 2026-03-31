@@ -1,104 +1,58 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.Resources;
-import android.graphics.Typeface;
-import android.os.CancellationSignal;
-import defpackage.ap0;
-import defpackage.bp0;
-import java.io.File;
-import java.io.InputStream;
-import java.util.concurrent.ConcurrentHashMap;
+import android.text.TextUtils;
+import java.util.Vector;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class zs2 {
-    private ConcurrentHashMap a = new ConcurrentHashMap();
+public abstract class zs2 {
+    private static final Vector a = new Vector();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements b {
-        a() {
-        }
-
-        @Override // zs2.b
-        /* renamed from: c, reason: merged with bridge method [inline-methods] */
-        public int a(bp0.b bVar) {
-            return bVar.e();
-        }
-
-        @Override // zs2.b
-        /* renamed from: d, reason: merged with bridge method [inline-methods] */
-        public boolean b(bp0.b bVar) {
-            return bVar.f();
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private interface b {
-        int a(Object obj);
-
-        boolean b(Object obj);
-    }
-
-    zs2() {
-    }
-
-    private static Object e(Object[] objArr, int i, b bVar) {
-        return f(objArr, (i & 1) == 0 ? 400 : 700, (i & 2) != 0, bVar);
-    }
-
-    private static Object f(Object[] objArr, int i, boolean z, b bVar) {
-        Object obj = null;
-        int i2 = Integer.MAX_VALUE;
-        for (Object obj2 : objArr) {
-            int abs = (Math.abs(bVar.a(obj2) - i) * 2) + (bVar.b(obj2) == z ? 0 : 1);
-            if (obj == null || i2 > abs) {
-                obj = obj2;
-                i2 = abs;
+    public static synchronized void a(String str) {
+        synchronized (zs2.class) {
+            int i = 0;
+            while (true) {
+                Vector vector = a;
+                if (i >= vector.size()) {
+                    vector.add(str);
+                    return;
+                } else if (TextUtils.equals((CharSequence) vector.get(i), str)) {
+                    return;
+                } else {
+                    i++;
+                }
             }
         }
-        return obj;
     }
 
-    public abstract Typeface a(Context context, ap0.c cVar, Resources resources, int i);
-
-    public abstract Typeface b(Context context, CancellationSignal cancellationSignal, bp0.b[] bVarArr, int i);
-
-    protected Typeface c(Context context, InputStream inputStream) {
-        File e = at2.e(context);
-        if (e == null) {
-            return null;
-        }
-        try {
-            if (at2.d(e, inputStream)) {
-                return Typeface.createFromFile(e.getPath());
+    public static synchronized String b() {
+        String sb;
+        synchronized (zs2.class) {
+            try {
+                StringBuilder sb2 = new StringBuilder();
+                int i = 0;
+                while (true) {
+                    Vector vector = a;
+                    if (i < vector.size()) {
+                        sb2.append((String) vector.get(i));
+                        sb2.append('\n');
+                        i++;
+                    } else {
+                        sb = sb2.toString();
+                    }
+                }
+            } catch (Throwable th) {
+                throw th;
             }
-            return null;
-        } catch (RuntimeException unused) {
-            return null;
-        } finally {
-            e.delete();
         }
+        return sb;
     }
 
-    public Typeface d(Context context, Resources resources, int i, String str, int i2) {
-        File e = at2.e(context);
-        if (e == null) {
-            return null;
+    public static synchronized boolean c() {
+        boolean z;
+        synchronized (zs2.class) {
+            z = !a.isEmpty();
         }
-        try {
-            if (at2.c(e, resources, i)) {
-                return Typeface.createFromFile(e.getPath());
-            }
-            return null;
-        } catch (RuntimeException unused) {
-            return null;
-        } finally {
-            e.delete();
-        }
-    }
-
-    protected bp0.b g(bp0.b[] bVarArr, int i) {
-        return (bp0.b) e(bVarArr, i, new a());
+        return z;
     }
 }

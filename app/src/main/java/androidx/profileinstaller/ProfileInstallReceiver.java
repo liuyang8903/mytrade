@@ -7,13 +7,13 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Process;
 import androidx.profileinstaller.f;
-import defpackage.rx1;
+import defpackage.v62;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ProfileInstallReceiver extends BroadcastReceiver {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements f.c {
         a() {
         }
@@ -47,7 +47,7 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
         }
         String action = intent.getAction();
         if ("androidx.profileinstaller.action.INSTALL_PROFILE".equals(action)) {
-            f.j(context, new rx1(), new a(), true);
+            f.j(context, new v62(), new a(), true);
             return;
         }
         if ("androidx.profileinstaller.action.SKIP_FILE".equals(action)) {
@@ -55,11 +55,11 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
             if (extras2 != null) {
                 String string = extras2.getString("EXTRA_SKIP_FILE_OPERATION");
                 if ("WRITE_SKIP_FILE".equals(string)) {
-                    f.k(context, new rx1(), new a());
+                    f.k(context, new v62(), new a());
                     return;
                 } else {
                     if ("DELETE_SKIP_FILE".equals(string)) {
-                        f.c(context, new rx1(), new a());
+                        f.c(context, new v62(), new a());
                         return;
                     }
                     return;

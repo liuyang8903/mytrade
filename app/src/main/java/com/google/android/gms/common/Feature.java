@@ -3,14 +3,14 @@ package com.google.android.gms.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.sp1;
-import defpackage.tg3;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.xw3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Feature extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<Feature> CREATOR = new tg3();
+    public static final Parcelable.Creator<Feature> CREATOR = new xw3();
     private final String m;
     private final int n;
     private final long o;
@@ -21,19 +21,10 @@ public class Feature extends AbstractSafeParcelable {
         this.o = j;
     }
 
-    public String c0() {
-        return this.m;
-    }
-
-    public long d0() {
-        long j = this.o;
-        return j == -1 ? this.n : j;
-    }
-
     public final boolean equals(Object obj) {
         if (obj instanceof Feature) {
             Feature feature = (Feature) obj;
-            if (((c0() != null && c0().equals(feature.c0())) || (c0() == null && feature.c0() == null)) && d0() == feature.d0()) {
+            if (((m0() != null && m0().equals(feature.m0())) || (m0() == null && feature.m0() == null)) && n0() == feature.n0()) {
                 return true;
             }
         }
@@ -41,23 +32,32 @@ public class Feature extends AbstractSafeParcelable {
     }
 
     public final int hashCode() {
-        return sp1.b(c0(), Long.valueOf(d0()));
+        return rx1.b(m0(), Long.valueOf(n0()));
+    }
+
+    public String m0() {
+        return this.m;
+    }
+
+    public long n0() {
+        long j = this.o;
+        return j == -1 ? this.n : j;
     }
 
     public final String toString() {
-        sp1.a c = sp1.c(this);
-        c.a("name", c0());
-        c.a("version", Long.valueOf(d0()));
+        rx1.a c = rx1.c(this);
+        c.a("name", m0());
+        c.a("version", Long.valueOf(n0()));
         return c.toString();
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 1, c0(), false);
-        z72.l(parcel, 2, this.n);
-        z72.o(parcel, 3, d0());
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 1, m0(), false);
+        pi2.l(parcel, 2, this.n);
+        pi2.o(parcel, 3, n0());
+        pi2.b(parcel, a);
     }
 
     public Feature(String str, long j) {

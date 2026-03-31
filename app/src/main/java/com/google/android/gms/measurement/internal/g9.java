@@ -4,31 +4,31 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
-import defpackage.bk3;
-import defpackage.cl3;
-import defpackage.dm3;
-import defpackage.fl3;
-import defpackage.fm3;
-import defpackage.gl3;
-import defpackage.gm3;
-import defpackage.hl3;
-import defpackage.hm3;
-import defpackage.kl3;
-import defpackage.kw1;
-import defpackage.lb3;
-import defpackage.ls3;
-import defpackage.mj3;
-import defpackage.ml3;
-import defpackage.nq3;
-import defpackage.oj3;
-import defpackage.sm3;
-import defpackage.tj3;
-import defpackage.wj3;
-import defpackage.wl3;
-import defpackage.xl3;
-import defpackage.y72;
-import defpackage.yl3;
-import defpackage.yv3;
+import defpackage.a04;
+import defpackage.a24;
+import defpackage.b24;
+import defpackage.bc4;
+import defpackage.c24;
+import defpackage.f04;
+import defpackage.g14;
+import defpackage.h24;
+import defpackage.j14;
+import defpackage.j24;
+import defpackage.k14;
+import defpackage.k24;
+import defpackage.l14;
+import defpackage.l24;
+import defpackage.o14;
+import defpackage.o84;
+import defpackage.oi2;
+import defpackage.pr3;
+import defpackage.q14;
+import defpackage.q64;
+import defpackage.qz3;
+import defpackage.sz3;
+import defpackage.w24;
+import defpackage.x42;
+import defpackage.xz3;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
 import java.security.MessageDigest;
@@ -39,16 +39,16 @@ import java.util.List;
 import java.util.Map;
 import java.util.zip.GZIPOutputStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class g9 extends t8 {
     g9(d9 d9Var) {
         super(d9Var);
     }
 
-    static ls3 C(ls3 ls3Var, byte[] bArr) {
-        nq3 a = nq3.a();
-        return a != null ? ls3Var.a(bArr, a) : ls3Var.c(bArr);
+    static o84 C(o84 o84Var, byte[] bArr) {
+        q64 a = q64.a();
+        return a != null ? o84Var.b(bArr, a) : o84Var.c(bArr);
     }
 
     static List H(BitSet bitSet) {
@@ -81,48 +81,48 @@ public final class g9 extends t8 {
         return str != null && str.matches("([+-])?([0-9]+\\.?[0-9]*|[0-9]*\\.?[0-9]+)") && str.length() <= 310;
     }
 
-    static final void P(gl3 gl3Var, String str, Object obj) {
-        List I = gl3Var.I();
+    static final void P(k14 k14Var, String str, Object obj) {
+        List J = k14Var.J();
         int i = 0;
         while (true) {
-            if (i >= I.size()) {
+            if (i >= J.size()) {
                 i = -1;
                 break;
-            } else if (str.equals(((ml3) I.get(i)).F())) {
+            } else if (str.equals(((q14) J.get(i)).F())) {
                 break;
             } else {
                 i++;
             }
         }
-        kl3 D = ml3.D();
-        D.C(str);
+        o14 D = q14.D();
+        D.D(str);
         if (obj instanceof Long) {
-            D.B(((Long) obj).longValue());
+            D.C(((Long) obj).longValue());
         }
         if (i >= 0) {
-            gl3Var.C(i, D);
+            k14Var.D(i, D);
         } else {
-            gl3Var.x(D);
+            k14Var.y(D);
         }
     }
 
     static final boolean m(zzaw zzawVar, zzq zzqVar) {
-        kw1.l(zzawVar);
-        kw1.l(zzqVar);
+        x42.l(zzawVar);
+        x42.l(zzqVar);
         return (TextUtils.isEmpty(zzqVar.n) && TextUtils.isEmpty(zzqVar.C)) ? false : true;
     }
 
-    static final ml3 n(hl3 hl3Var, String str) {
-        for (ml3 ml3Var : hl3Var.H()) {
-            if (ml3Var.F().equals(str)) {
-                return ml3Var;
+    static final q14 n(l14 l14Var, String str) {
+        for (q14 q14Var : l14Var.H()) {
+            if (q14Var.F().equals(str)) {
+                return q14Var;
             }
         }
         return null;
     }
 
-    static final Object o(hl3 hl3Var, String str) {
-        ml3 n = n(hl3Var, str);
+    static final Object o(l14 l14Var, String str) {
+        q14 n = n(l14Var, str);
         if (n == null) {
             return null;
         }
@@ -138,18 +138,18 @@ public final class g9 extends t8 {
         if (n.B() <= 0) {
             return null;
         }
-        List<ml3> H = n.H();
+        List<q14> H = n.H();
         ArrayList arrayList = new ArrayList();
-        for (ml3 ml3Var : H) {
-            if (ml3Var != null) {
+        for (q14 q14Var : H) {
+            if (q14Var != null) {
                 Bundle bundle = new Bundle();
-                for (ml3 ml3Var2 : ml3Var.H()) {
-                    if (ml3Var2.W()) {
-                        bundle.putString(ml3Var2.F(), ml3Var2.G());
-                    } else if (ml3Var2.U()) {
-                        bundle.putLong(ml3Var2.F(), ml3Var2.C());
-                    } else if (ml3Var2.S()) {
-                        bundle.putDouble(ml3Var2.F(), ml3Var2.z());
+                for (q14 q14Var2 : q14Var.H()) {
+                    if (q14Var2.W()) {
+                        bundle.putString(q14Var2.F(), q14Var2.G());
+                    } else if (q14Var2.U()) {
+                        bundle.putLong(q14Var2.F(), q14Var2.C());
+                    } else if (q14Var2.S()) {
+                        bundle.putDouble(q14Var2.F(), q14Var2.z());
                     }
                 }
                 if (!bundle.isEmpty()) {
@@ -167,16 +167,16 @@ public final class g9 extends t8 {
         int i2 = i + 1;
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            ml3 ml3Var = (ml3) it.next();
-            if (ml3Var != null) {
+            q14 q14Var = (q14) it.next();
+            if (q14Var != null) {
                 r(sb, i2);
                 sb.append("param {\n");
-                u(sb, i2, "name", ml3Var.V() ? this.a.D().e(ml3Var.F()) : null);
-                u(sb, i2, "string_value", ml3Var.W() ? ml3Var.G() : null);
-                u(sb, i2, "int_value", ml3Var.U() ? Long.valueOf(ml3Var.C()) : null);
-                u(sb, i2, "double_value", ml3Var.S() ? Double.valueOf(ml3Var.z()) : null);
-                if (ml3Var.B() > 0) {
-                    p(sb, i2, ml3Var.H());
+                u(sb, i2, "name", q14Var.V() ? this.a.D().e(q14Var.F()) : null);
+                u(sb, i2, "string_value", q14Var.W() ? q14Var.G() : null);
+                u(sb, i2, "int_value", q14Var.U() ? Long.valueOf(q14Var.C()) : null);
+                u(sb, i2, "double_value", q14Var.S() ? Double.valueOf(q14Var.z()) : null);
+                if (q14Var.B() > 0) {
+                    p(sb, i2, q14Var.H());
                 }
                 r(sb, i2);
                 sb.append("}\n");
@@ -184,22 +184,22 @@ public final class g9 extends t8 {
         }
     }
 
-    private final void q(StringBuilder sb, int i, oj3 oj3Var) {
+    private final void q(StringBuilder sb, int i, sz3 sz3Var) {
         String str;
-        if (oj3Var == null) {
+        if (sz3Var == null) {
             return;
         }
         r(sb, i);
         sb.append("filter {\n");
-        if (oj3Var.G()) {
-            u(sb, i, "complement", Boolean.valueOf(oj3Var.F()));
+        if (sz3Var.G()) {
+            u(sb, i, "complement", Boolean.valueOf(sz3Var.F()));
         }
-        if (oj3Var.I()) {
-            u(sb, i, "param_name", this.a.D().e(oj3Var.D()));
+        if (sz3Var.I()) {
+            u(sb, i, "param_name", this.a.D().e(sz3Var.D()));
         }
-        if (oj3Var.J()) {
+        if (sz3Var.J()) {
             int i2 = i + 1;
-            bk3 C = oj3Var.C();
+            f04 C = sz3Var.C();
             if (C != null) {
                 r(sb, i2);
                 sb.append("string_filter {\n");
@@ -249,8 +249,8 @@ public final class g9 extends t8 {
                 sb.append("}\n");
             }
         }
-        if (oj3Var.H()) {
-            v(sb, i + 1, "number_filter", oj3Var.B());
+        if (sz3Var.H()) {
+            v(sb, i + 1, "number_filter", sz3Var.B());
         }
         r(sb, i);
         sb.append("}\n");
@@ -276,18 +276,18 @@ public final class g9 extends t8 {
         return sb.toString();
     }
 
-    private static final void t(StringBuilder sb, int i, String str, dm3 dm3Var) {
-        if (dm3Var == null) {
+    private static final void t(StringBuilder sb, int i, String str, h24 h24Var) {
+        if (h24Var == null) {
             return;
         }
         r(sb, 3);
         sb.append(str);
         sb.append(" {\n");
-        if (dm3Var.A() != 0) {
+        if (h24Var.A() != 0) {
             r(sb, 4);
             sb.append("results: ");
             int i2 = 0;
-            for (Long l : dm3Var.J()) {
+            for (Long l : h24Var.J()) {
                 int i3 = i2 + 1;
                 if (i2 != 0) {
                     sb.append(", ");
@@ -297,11 +297,11 @@ public final class g9 extends t8 {
             }
             sb.append('\n');
         }
-        if (dm3Var.C() != 0) {
+        if (h24Var.C() != 0) {
             r(sb, 4);
             sb.append("status: ");
             int i4 = 0;
-            for (Long l2 : dm3Var.L()) {
+            for (Long l2 : h24Var.L()) {
                 int i5 = i4 + 1;
                 if (i4 != 0) {
                     sb.append(", ");
@@ -311,34 +311,34 @@ public final class g9 extends t8 {
             }
             sb.append('\n');
         }
-        if (dm3Var.z() != 0) {
+        if (h24Var.z() != 0) {
             r(sb, 4);
             sb.append("dynamic_filter_timestamps: {");
             int i6 = 0;
-            for (fl3 fl3Var : dm3Var.I()) {
+            for (j14 j14Var : h24Var.I()) {
                 int i7 = i6 + 1;
                 if (i6 != 0) {
                     sb.append(", ");
                 }
-                sb.append(fl3Var.G() ? Integer.valueOf(fl3Var.z()) : null);
+                sb.append(j14Var.G() ? Integer.valueOf(j14Var.z()) : null);
                 sb.append(":");
-                sb.append(fl3Var.F() ? Long.valueOf(fl3Var.A()) : null);
+                sb.append(j14Var.F() ? Long.valueOf(j14Var.A()) : null);
                 i6 = i7;
             }
             sb.append("}\n");
         }
-        if (dm3Var.B() != 0) {
+        if (h24Var.B() != 0) {
             r(sb, 4);
             sb.append("sequence_filter_timestamps: {");
             int i8 = 0;
-            for (fm3 fm3Var : dm3Var.K()) {
+            for (j24 j24Var : h24Var.K()) {
                 int i9 = i8 + 1;
                 if (i8 != 0) {
                     sb.append(", ");
                 }
-                sb.append(fm3Var.H() ? Integer.valueOf(fm3Var.A()) : null);
+                sb.append(j24Var.H() ? Integer.valueOf(j24Var.A()) : null);
                 sb.append(": [");
-                Iterator it = fm3Var.E().iterator();
+                Iterator it = j24Var.E().iterator();
                 int i10 = 0;
                 while (it.hasNext()) {
                     long longValue = ((Long) it.next()).longValue();
@@ -369,37 +369,37 @@ public final class g9 extends t8 {
         sb.append('\n');
     }
 
-    private static final void v(StringBuilder sb, int i, String str, tj3 tj3Var) {
-        if (tj3Var == null) {
+    private static final void v(StringBuilder sb, int i, String str, xz3 xz3Var) {
+        if (xz3Var == null) {
             return;
         }
         r(sb, i);
         sb.append(str);
         sb.append(" {\n");
-        if (tj3Var.F()) {
-            int K = tj3Var.K();
+        if (xz3Var.F()) {
+            int K = xz3Var.K();
             u(sb, i, "comparison_type", K != 1 ? K != 2 ? K != 3 ? K != 4 ? "BETWEEN" : "EQUAL" : "GREATER_THAN" : "LESS_THAN" : "UNKNOWN_COMPARISON_TYPE");
         }
-        if (tj3Var.H()) {
-            u(sb, i, "match_as_float", Boolean.valueOf(tj3Var.E()));
+        if (xz3Var.H()) {
+            u(sb, i, "match_as_float", Boolean.valueOf(xz3Var.E()));
         }
-        if (tj3Var.G()) {
-            u(sb, i, "comparison_value", tj3Var.B());
+        if (xz3Var.G()) {
+            u(sb, i, "comparison_value", xz3Var.B());
         }
-        if (tj3Var.J()) {
-            u(sb, i, "min_comparison_value", tj3Var.D());
+        if (xz3Var.J()) {
+            u(sb, i, "min_comparison_value", xz3Var.D());
         }
-        if (tj3Var.I()) {
-            u(sb, i, "max_comparison_value", tj3Var.C());
+        if (xz3Var.I()) {
+            u(sb, i, "max_comparison_value", xz3Var.C());
         }
         r(sb, i);
         sb.append("}\n");
     }
 
-    static int w(xl3 xl3Var, String str) {
-        if (xl3Var != null) {
-            for (int i = 0; i < xl3Var.o0(); i++) {
-                if (str.equals(xl3Var.i0(i).E())) {
+    static int w(b24 b24Var, String str) {
+        if (b24Var != null) {
+            for (int i = 0; i < b24Var.p0(); i++) {
+                if (str.equals(b24Var.j0(i).E())) {
                     return i;
                 }
             }
@@ -407,170 +407,170 @@ public final class g9 extends t8 {
         return -1;
     }
 
-    final zzaw A(lb3 lb3Var) {
+    final zzaw A(pr3 pr3Var) {
         Object obj;
-        Bundle y = y(lb3Var.e(), true);
+        Bundle y = y(pr3Var.e(), true);
         String obj2 = (!y.containsKey("_o") || (obj = y.get("_o")) == null) ? "app" : obj.toString();
-        String b = sm3.b(lb3Var.d());
+        String b = w24.b(pr3Var.d());
         if (b == null) {
-            b = lb3Var.d();
+            b = pr3Var.d();
         }
-        return new zzaw(b, new zzau(y), obj2, lb3Var.a());
+        return new zzaw(b, new zzau(y), obj2, pr3Var.a());
     }
 
-    final hl3 B(p pVar) {
-        gl3 D = hl3.D();
-        D.E(pVar.e);
+    final l14 B(p pVar) {
+        k14 D = l14.D();
+        D.F(pVar.e);
         r rVar = new r(pVar.f);
         while (rVar.hasNext()) {
             String next = rVar.next();
-            kl3 D2 = ml3.D();
-            D2.C(next);
-            Object j0 = pVar.f.j0(next);
-            kw1.l(j0);
-            J(D2, j0);
-            D.x(D2);
+            o14 D2 = q14.D();
+            D2.D(next);
+            Object r0 = pVar.f.r0(next);
+            x42.l(r0);
+            J(D2, r0);
+            D.y(D2);
         }
-        return (hl3) D.q();
+        return (l14) D.r();
     }
 
-    final String D(wl3 wl3Var) {
-        if (wl3Var == null) {
+    final String D(a24 a24Var) {
+        if (a24Var == null) {
             return "";
         }
         StringBuilder sb = new StringBuilder();
         sb.append("\nbatch {\n");
-        for (yl3 yl3Var : wl3Var.C()) {
-            if (yl3Var != null) {
+        for (c24 c24Var : a24Var.C()) {
+            if (c24Var != null) {
                 r(sb, 1);
                 sb.append("bundle {\n");
-                if (yl3Var.m1()) {
-                    u(sb, 1, "protocol_version", Integer.valueOf(yl3Var.v1()));
+                if (c24Var.m1()) {
+                    u(sb, 1, "protocol_version", Integer.valueOf(c24Var.v1()));
                 }
-                yv3.c();
-                if (this.a.z().B(null, z2.t0) && yl3Var.p1()) {
-                    u(sb, 1, "session_stitching_token", yl3Var.J());
+                bc4.c();
+                if (this.a.z().B(null, z2.t0) && c24Var.p1()) {
+                    u(sb, 1, "session_stitching_token", c24Var.J());
                 }
-                u(sb, 1, "platform", yl3Var.H());
-                if (yl3Var.i1()) {
-                    u(sb, 1, "gmp_version", Long.valueOf(yl3Var.D1()));
+                u(sb, 1, "platform", c24Var.H());
+                if (c24Var.i1()) {
+                    u(sb, 1, "gmp_version", Long.valueOf(c24Var.D1()));
                 }
-                if (yl3Var.t1()) {
-                    u(sb, 1, "uploading_gmp_version", Long.valueOf(yl3Var.I1()));
+                if (c24Var.t1()) {
+                    u(sb, 1, "uploading_gmp_version", Long.valueOf(c24Var.I1()));
                 }
-                if (yl3Var.g1()) {
-                    u(sb, 1, "dynamite_version", Long.valueOf(yl3Var.B1()));
+                if (c24Var.g1()) {
+                    u(sb, 1, "dynamite_version", Long.valueOf(c24Var.B1()));
                 }
-                if (yl3Var.d1()) {
-                    u(sb, 1, "config_version", Long.valueOf(yl3Var.z1()));
+                if (c24Var.d1()) {
+                    u(sb, 1, "config_version", Long.valueOf(c24Var.z1()));
                 }
-                u(sb, 1, "gmp_app_id", yl3Var.E());
-                u(sb, 1, "admob_app_id", yl3Var.N1());
-                u(sb, 1, "app_id", yl3Var.O1());
-                u(sb, 1, "app_version", yl3Var.z());
-                if (yl3Var.y0()) {
-                    u(sb, 1, "app_version_major", Integer.valueOf(yl3Var.Z()));
+                u(sb, 1, "gmp_app_id", c24Var.E());
+                u(sb, 1, "admob_app_id", c24Var.N1());
+                u(sb, 1, "app_id", c24Var.O1());
+                u(sb, 1, "app_version", c24Var.z());
+                if (c24Var.y0()) {
+                    u(sb, 1, "app_version_major", Integer.valueOf(c24Var.Z()));
                 }
-                u(sb, 1, "firebase_instance_id", yl3Var.D());
-                if (yl3Var.f1()) {
-                    u(sb, 1, "dev_cert_hash", Long.valueOf(yl3Var.A1()));
+                u(sb, 1, "firebase_instance_id", c24Var.D());
+                if (c24Var.f1()) {
+                    u(sb, 1, "dev_cert_hash", Long.valueOf(c24Var.A1()));
                 }
-                u(sb, 1, "app_store", yl3Var.Q1());
-                if (yl3Var.s1()) {
-                    u(sb, 1, "upload_timestamp_millis", Long.valueOf(yl3Var.H1()));
+                u(sb, 1, "app_store", c24Var.Q1());
+                if (c24Var.s1()) {
+                    u(sb, 1, "upload_timestamp_millis", Long.valueOf(c24Var.H1()));
                 }
-                if (yl3Var.q1()) {
-                    u(sb, 1, "start_timestamp_millis", Long.valueOf(yl3Var.G1()));
+                if (c24Var.q1()) {
+                    u(sb, 1, "start_timestamp_millis", Long.valueOf(c24Var.G1()));
                 }
-                if (yl3Var.h1()) {
-                    u(sb, 1, "end_timestamp_millis", Long.valueOf(yl3Var.C1()));
+                if (c24Var.h1()) {
+                    u(sb, 1, "end_timestamp_millis", Long.valueOf(c24Var.C1()));
                 }
-                if (yl3Var.l1()) {
-                    u(sb, 1, "previous_bundle_start_timestamp_millis", Long.valueOf(yl3Var.F1()));
+                if (c24Var.l1()) {
+                    u(sb, 1, "previous_bundle_start_timestamp_millis", Long.valueOf(c24Var.F1()));
                 }
-                if (yl3Var.k1()) {
-                    u(sb, 1, "previous_bundle_end_timestamp_millis", Long.valueOf(yl3Var.E1()));
+                if (c24Var.k1()) {
+                    u(sb, 1, "previous_bundle_end_timestamp_millis", Long.valueOf(c24Var.E1()));
                 }
-                u(sb, 1, "app_instance_id", yl3Var.P1());
-                u(sb, 1, "resettable_device_id", yl3Var.I());
-                u(sb, 1, "ds_id", yl3Var.C());
-                if (yl3Var.j1()) {
-                    u(sb, 1, "limited_ad_tracking", Boolean.valueOf(yl3Var.w0()));
+                u(sb, 1, "app_instance_id", c24Var.P1());
+                u(sb, 1, "resettable_device_id", c24Var.I());
+                u(sb, 1, "ds_id", c24Var.C());
+                if (c24Var.j1()) {
+                    u(sb, 1, "limited_ad_tracking", Boolean.valueOf(c24Var.w0()));
                 }
-                u(sb, 1, "os_version", yl3Var.G());
-                u(sb, 1, "device_model", yl3Var.B());
-                u(sb, 1, "user_default_language", yl3Var.K());
-                if (yl3Var.r1()) {
-                    u(sb, 1, "time_zone_offset_minutes", Integer.valueOf(yl3Var.x1()));
+                u(sb, 1, "os_version", c24Var.G());
+                u(sb, 1, "device_model", c24Var.B());
+                u(sb, 1, "user_default_language", c24Var.K());
+                if (c24Var.r1()) {
+                    u(sb, 1, "time_zone_offset_minutes", Integer.valueOf(c24Var.x1()));
                 }
-                if (yl3Var.z0()) {
-                    u(sb, 1, "bundle_sequential_index", Integer.valueOf(yl3Var.a1()));
+                if (c24Var.z0()) {
+                    u(sb, 1, "bundle_sequential_index", Integer.valueOf(c24Var.a1()));
                 }
-                if (yl3Var.o1()) {
-                    u(sb, 1, "service_upload", Boolean.valueOf(yl3Var.x0()));
+                if (c24Var.o1()) {
+                    u(sb, 1, "service_upload", Boolean.valueOf(c24Var.x0()));
                 }
-                u(sb, 1, "health_monitor", yl3Var.F());
-                if (yl3Var.n1()) {
-                    u(sb, 1, "retry_counter", Integer.valueOf(yl3Var.w1()));
+                u(sb, 1, "health_monitor", c24Var.F());
+                if (c24Var.n1()) {
+                    u(sb, 1, "retry_counter", Integer.valueOf(c24Var.w1()));
                 }
-                if (yl3Var.e1()) {
-                    u(sb, 1, "consent_signals", yl3Var.A());
+                if (c24Var.e1()) {
+                    u(sb, 1, "consent_signals", c24Var.A());
                 }
-                List<hm3> N = yl3Var.N();
+                List<l24> N = c24Var.N();
                 if (N != null) {
-                    for (hm3 hm3Var : N) {
-                        if (hm3Var != null) {
+                    for (l24 l24Var : N) {
+                        if (l24Var != null) {
                             r(sb, 2);
                             sb.append("user_property {\n");
-                            u(sb, 2, "set_timestamp_millis", hm3Var.Q() ? Long.valueOf(hm3Var.B()) : null);
-                            u(sb, 2, "name", this.a.D().f(hm3Var.E()));
-                            u(sb, 2, "string_value", hm3Var.F());
-                            u(sb, 2, "int_value", hm3Var.P() ? Long.valueOf(hm3Var.A()) : null);
-                            u(sb, 2, "double_value", hm3Var.O() ? Double.valueOf(hm3Var.z()) : null);
+                            u(sb, 2, "set_timestamp_millis", l24Var.Q() ? Long.valueOf(l24Var.B()) : null);
+                            u(sb, 2, "name", this.a.D().f(l24Var.E()));
+                            u(sb, 2, "string_value", l24Var.F());
+                            u(sb, 2, "int_value", l24Var.P() ? Long.valueOf(l24Var.A()) : null);
+                            u(sb, 2, "double_value", l24Var.O() ? Double.valueOf(l24Var.z()) : null);
                             r(sb, 2);
                             sb.append("}\n");
                         }
                     }
                 }
-                List<cl3> L = yl3Var.L();
+                List<g14> L = c24Var.L();
                 if (L != null) {
-                    for (cl3 cl3Var : L) {
-                        if (cl3Var != null) {
+                    for (g14 g14Var : L) {
+                        if (g14Var != null) {
                             r(sb, 2);
                             sb.append("audience_membership {\n");
-                            if (cl3Var.J()) {
-                                u(sb, 2, "audience_id", Integer.valueOf(cl3Var.z()));
+                            if (g14Var.J()) {
+                                u(sb, 2, "audience_id", Integer.valueOf(g14Var.z()));
                             }
-                            if (cl3Var.K()) {
-                                u(sb, 2, "new_audience", Boolean.valueOf(cl3Var.I()));
+                            if (g14Var.K()) {
+                                u(sb, 2, "new_audience", Boolean.valueOf(g14Var.I()));
                             }
-                            t(sb, 2, "current_data", cl3Var.C());
-                            if (cl3Var.L()) {
-                                t(sb, 2, "previous_data", cl3Var.D());
+                            t(sb, 2, "current_data", g14Var.C());
+                            if (g14Var.L()) {
+                                t(sb, 2, "previous_data", g14Var.D());
                             }
                             r(sb, 2);
                             sb.append("}\n");
                         }
                     }
                 }
-                List<hl3> M = yl3Var.M();
+                List<l14> M = c24Var.M();
                 if (M != null) {
-                    for (hl3 hl3Var : M) {
-                        if (hl3Var != null) {
+                    for (l14 l14Var : M) {
+                        if (l14Var != null) {
                             r(sb, 2);
                             sb.append("event {\n");
-                            u(sb, 2, "name", this.a.D().d(hl3Var.G()));
-                            if (hl3Var.S()) {
-                                u(sb, 2, "timestamp_millis", Long.valueOf(hl3Var.C()));
+                            u(sb, 2, "name", this.a.D().d(l14Var.G()));
+                            if (l14Var.S()) {
+                                u(sb, 2, "timestamp_millis", Long.valueOf(l14Var.C()));
                             }
-                            if (hl3Var.R()) {
-                                u(sb, 2, "previous_timestamp_millis", Long.valueOf(hl3Var.B()));
+                            if (l14Var.R()) {
+                                u(sb, 2, "previous_timestamp_millis", Long.valueOf(l14Var.B()));
                             }
-                            if (hl3Var.Q()) {
-                                u(sb, 2, "count", Integer.valueOf(hl3Var.z()));
+                            if (l14Var.Q()) {
+                                u(sb, 2, "count", Integer.valueOf(l14Var.z()));
                             }
-                            if (hl3Var.A() != 0) {
-                                p(sb, 2, hl3Var.H());
+                            if (l14Var.A() != 0) {
+                                p(sb, 2, l14Var.H());
                             }
                             r(sb, 2);
                             sb.append("}\n");
@@ -585,28 +585,28 @@ public final class g9 extends t8 {
         return sb.toString();
     }
 
-    final String E(mj3 mj3Var) {
-        if (mj3Var == null) {
+    final String E(qz3 qz3Var) {
+        if (qz3Var == null) {
             return "null";
         }
         StringBuilder sb = new StringBuilder();
         sb.append("\nevent_filter {\n");
-        if (mj3Var.N()) {
-            u(sb, 0, "filter_id", Integer.valueOf(mj3Var.A()));
+        if (qz3Var.N()) {
+            u(sb, 0, "filter_id", Integer.valueOf(qz3Var.A()));
         }
-        u(sb, 0, "event_name", this.a.D().d(mj3Var.F()));
-        String s = s(mj3Var.J(), mj3Var.K(), mj3Var.L());
+        u(sb, 0, "event_name", this.a.D().d(qz3Var.F()));
+        String s = s(qz3Var.J(), qz3Var.K(), qz3Var.L());
         if (!s.isEmpty()) {
             u(sb, 0, "filter_type", s);
         }
-        if (mj3Var.M()) {
-            v(sb, 1, "event_count_filter", mj3Var.E());
+        if (qz3Var.M()) {
+            v(sb, 1, "event_count_filter", qz3Var.E());
         }
-        if (mj3Var.z() > 0) {
+        if (qz3Var.z() > 0) {
             sb.append("  filters {\n");
-            Iterator it = mj3Var.G().iterator();
+            Iterator it = qz3Var.G().iterator();
             while (it.hasNext()) {
-                q(sb, 2, (oj3) it.next());
+                q(sb, 2, (sz3) it.next());
             }
         }
         r(sb, 1);
@@ -614,21 +614,21 @@ public final class g9 extends t8 {
         return sb.toString();
     }
 
-    final String F(wj3 wj3Var) {
-        if (wj3Var == null) {
+    final String F(a04 a04Var) {
+        if (a04Var == null) {
             return "null";
         }
         StringBuilder sb = new StringBuilder();
         sb.append("\nproperty_filter {\n");
-        if (wj3Var.I()) {
-            u(sb, 0, "filter_id", Integer.valueOf(wj3Var.z()));
+        if (a04Var.I()) {
+            u(sb, 0, "filter_id", Integer.valueOf(a04Var.z()));
         }
-        u(sb, 0, "property_name", this.a.D().f(wj3Var.D()));
-        String s = s(wj3Var.F(), wj3Var.G(), wj3Var.H());
+        u(sb, 0, "property_name", this.a.D().f(a04Var.D()));
+        String s = s(a04Var.F(), a04Var.G(), a04Var.H());
         if (!s.isEmpty()) {
             u(sb, 0, "filter_type", s);
         }
-        q(sb, 1, wj3Var.A());
+        q(sb, 1, a04Var.A());
         sb.append("}\n");
         return sb.toString();
     }
@@ -776,7 +776,7 @@ public final class g9 extends t8 {
             if (r4 == 0) goto L52
             android.os.Parcelable[] r3 = (android.os.Parcelable[]) r3
             int r4 = r3.length
-            r7 = 0
+            r7 = r6
         L3e:
             if (r7 >= r4) goto L80
             r8 = r3[r7]
@@ -793,7 +793,7 @@ public final class g9 extends t8 {
             if (r4 == 0) goto L73
             java.util.ArrayList r3 = (java.util.ArrayList) r3
             int r4 = r3.size()
-            r7 = 0
+            r7 = r6
         L5d:
             if (r7 >= r4) goto L80
             java.lang.Object r8 = r3.get(r7)
@@ -820,22 +820,22 @@ public final class g9 extends t8 {
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.g9.I(android.os.Bundle, boolean):java.util.Map");
     }
 
-    final void J(kl3 kl3Var, Object obj) {
-        kw1.l(obj);
-        kl3Var.z();
-        kl3Var.x();
-        kl3Var.w();
-        kl3Var.y();
+    final void J(o14 o14Var, Object obj) {
+        x42.l(obj);
+        o14Var.A();
+        o14Var.y();
+        o14Var.x();
+        o14Var.z();
         if (obj instanceof String) {
-            kl3Var.D((String) obj);
+            o14Var.E((String) obj);
             return;
         }
         if (obj instanceof Long) {
-            kl3Var.B(((Long) obj).longValue());
+            o14Var.C(((Long) obj).longValue());
             return;
         }
         if (obj instanceof Double) {
-            kl3Var.A(((Double) obj).doubleValue());
+            o14Var.B(((Double) obj).doubleValue());
             return;
         }
         if (!(obj instanceof Bundle[])) {
@@ -845,41 +845,41 @@ public final class g9 extends t8 {
         ArrayList arrayList = new ArrayList();
         for (Bundle bundle : (Bundle[]) obj) {
             if (bundle != null) {
-                kl3 D = ml3.D();
+                o14 D = q14.D();
                 for (String str : bundle.keySet()) {
-                    kl3 D2 = ml3.D();
-                    D2.C(str);
+                    o14 D2 = q14.D();
+                    D2.D(str);
                     Object obj2 = bundle.get(str);
                     if (obj2 instanceof Long) {
-                        D2.B(((Long) obj2).longValue());
+                        D2.C(((Long) obj2).longValue());
                     } else if (obj2 instanceof String) {
-                        D2.D((String) obj2);
+                        D2.E((String) obj2);
                     } else if (obj2 instanceof Double) {
-                        D2.A(((Double) obj2).doubleValue());
+                        D2.B(((Double) obj2).doubleValue());
                     }
-                    D.v(D2);
+                    D.w(D2);
                 }
-                if (D.t() > 0) {
-                    arrayList.add((ml3) D.q());
+                if (D.u() > 0) {
+                    arrayList.add((q14) D.r());
                 }
             }
         }
-        kl3Var.u(arrayList);
+        o14Var.v(arrayList);
     }
 
-    final void K(gm3 gm3Var, Object obj) {
-        kw1.l(obj);
-        gm3Var.v();
-        gm3Var.u();
-        gm3Var.t();
+    final void K(k24 k24Var, Object obj) {
+        x42.l(obj);
+        k24Var.w();
+        k24Var.v();
+        k24Var.u();
         if (obj instanceof String) {
-            gm3Var.A((String) obj);
+            k24Var.B((String) obj);
             return;
         }
         if (obj instanceof Long) {
-            gm3Var.x(((Long) obj).longValue());
+            k24Var.y(((Long) obj).longValue());
         } else if (obj instanceof Double) {
-            gm3Var.w(((Double) obj).doubleValue());
+            k24Var.x(((Double) obj).doubleValue());
         } else {
             this.a.b().r().b("Ignoring invalid (type) user attribute value", obj);
         }
@@ -909,7 +909,7 @@ public final class g9 extends t8 {
     }
 
     final long x(byte[] bArr) {
-        kw1.l(bArr);
+        x42.l(bArr);
         this.a.N().h();
         MessageDigest t = k9.t();
         if (t != null) {
@@ -953,7 +953,7 @@ public final class g9 extends t8 {
             obtain.unmarshall(bArr, 0, bArr.length);
             obtain.setDataPosition(0);
             return (Parcelable) creator.createFromParcel(obtain);
-        } catch (y72.a unused) {
+        } catch (oi2.a unused) {
             this.a.b().r().a("Failed to load parcelable from buffer");
             return null;
         } finally {

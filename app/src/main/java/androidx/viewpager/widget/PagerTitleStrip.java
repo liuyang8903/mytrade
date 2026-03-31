@@ -13,11 +13,11 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import android.widget.TextView;
 import androidx.viewpager.widget.ViewPager;
-import defpackage.so2;
+import defpackage.v03;
 import java.lang.ref.WeakReference;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @ViewPager.e
 /* loaded from: classes.dex */
 public class PagerTitleStrip extends ViewGroup {
@@ -38,7 +38,7 @@ public class PagerTitleStrip extends ViewGroup {
     private int y;
     int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends DataSetObserver implements ViewPager.i, ViewPager.h {
         private int a;
 
@@ -90,7 +90,7 @@ public class PagerTitleStrip extends ViewGroup {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b extends SingleLineTransformationMethod {
         private Locale m;
 
@@ -126,9 +126,9 @@ public class PagerTitleStrip extends ViewGroup {
         boolean z = false;
         int resourceId = obtainStyledAttributes.getResourceId(0, 0);
         if (resourceId != 0) {
-            so2.r(this.n, resourceId);
-            so2.r(this.o, resourceId);
-            so2.r(this.p, resourceId);
+            v03.o(this.n, resourceId);
+            v03.o(this.o, resourceId);
+            v03.o(this.p, resourceId);
         }
         int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(1, 0);
         if (dimensionPixelSize != 0) {

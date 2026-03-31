@@ -16,36 +16,36 @@ import android.widget.LinearLayout;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.cf0;
-import defpackage.ed;
-import defpackage.eg1;
-import defpackage.f52;
-import defpackage.gi1;
-import defpackage.ha0;
-import defpackage.he1;
-import defpackage.ie1;
-import defpackage.iu;
-import defpackage.j02;
-import defpackage.jd0;
-import defpackage.lr1;
-import defpackage.mm;
-import defpackage.nb;
-import defpackage.ni0;
-import defpackage.oq1;
-import defpackage.p12;
-import defpackage.pf1;
-import defpackage.pq1;
-import defpackage.pr1;
-import defpackage.pz2;
-import defpackage.re;
-import defpackage.tt1;
-import defpackage.ty;
-import defpackage.ty1;
-import defpackage.u02;
-import defpackage.uo2;
-import defpackage.us0;
-import defpackage.yz2;
+import defpackage.af2;
+import defpackage.al0;
+import defpackage.av;
+import defpackage.b22;
+import defpackage.dm1;
+import defpackage.e82;
+import defpackage.ea2;
+import defpackage.en;
+import defpackage.fc0;
+import defpackage.ho1;
+import defpackage.ih0;
+import defpackage.kd3;
+import defpackage.lf0;
+import defpackage.lz;
+import defpackage.lz1;
+import defpackage.ma2;
+import defpackage.md;
+import defpackage.nl1;
+import defpackage.py1;
+import defpackage.pz1;
+import defpackage.qy1;
+import defpackage.rb;
+import defpackage.t92;
+import defpackage.td3;
+import defpackage.w03;
+import defpackage.ww0;
+import defpackage.yj1;
+import defpackage.za2;
+import defpackage.ze;
+import defpackage.zj1;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.HashMap;
@@ -59,43 +59,43 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import net.metaquotes.channels.q0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class q0 extends RecyclerView.h implements iu {
-    private final pq1 d;
+public class q0 extends RecyclerView.h implements av {
+    private final qy1 d;
     private RecyclerView e;
     private final Context f;
     private ChatDialog g;
-    protected final gi1 j;
-    private final tt1 k;
-    private final pr1 l;
-    private final lr1 m;
-    private final cf0 n;
-    private final d2 o;
-    private final pz2 p;
+    protected final ho1 j;
+    private final b22 k;
+    private final pz1 l;
+    private final lz1 m;
+    private final ih0 n;
+    private final e2 o;
+    private final kd3 p;
     private final DownloadDispatcher q;
-    private final yz2 r;
-    private pq1 s;
+    private final td3 r;
+    private qy1 s;
     private long i = 0;
     public LinkedList t = new LinkedList();
     private boolean u = false;
     private final Map v = new HashMap();
     private int h = N();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements pq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements qy1 {
         final /* synthetic */ HashSet a;
 
         a(HashSet hashSet) {
             this.a = hashSet;
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         public /* synthetic */ void a(Object obj) {
-            oq1.b(this, obj);
+            py1.b(this, obj);
         }
 
-        @Override // defpackage.pq1
+        @Override // defpackage.qy1
         public void b(Object obj) {
             if (obj instanceof PushMessage) {
                 PushMessage pushMessage = (PushMessage) obj;
@@ -116,7 +116,7 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b {
         h a;
         Object b;
@@ -131,27 +131,27 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c extends h {
         public c(View view) {
             super(view);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class e extends h {
         private final TextView w;
         private ChatMessage x;
         private ChatDialog y;
-        private final d2 z;
+        private final e2 z;
 
-        public e(View view, d2 d2Var) {
+        public e(View view, e2 e2Var) {
             super(view);
-            this.z = d2Var;
-            this.w = (TextView) view.findViewById(c12.w2);
+            this.z = e2Var;
+            this.w = (TextView) view.findViewById(ma2.r2);
             view.setClickable(false);
-            Publisher.subscribe(1020, new ty1() { // from class: net.metaquotes.channels.t0
-                @Override // defpackage.ty1
+            Publisher.subscribe(1020, new e82() { // from class: net.metaquotes.channels.t0
+                @Override // defpackage.e82
                 public final void a(int i, int i2, Object obj) {
                     q0.e.this.U(i, i2, obj);
                 }
@@ -168,7 +168,7 @@ public class q0 extends RecyclerView.h implements iu {
         private void V() {
             ChatMessage chatMessage = this.x;
             if (chatMessage != null) {
-                this.w.setText(new ie1().a(this.a.getResources(), this.x, this.y, this.z.l1(chatMessage.author)));
+                this.w.setText(new zj1().a(this.a.getResources(), this.x, this.y, this.z.l1(chatMessage.author)));
             }
         }
 
@@ -180,7 +180,7 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class f implements Linkify.MatchFilter {
         f() {
         }
@@ -191,19 +191,19 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    public q0(ChatDialog chatDialog, gi1 gi1Var, Context context, tt1 tt1Var, pq1 pq1Var, d2 d2Var, cf0 cf0Var, lr1 lr1Var, pz2 pz2Var, DownloadDispatcher downloadDispatcher, pr1 pr1Var, yz2 yz2Var) {
-        this.d = pq1Var;
+    public q0(ChatDialog chatDialog, ho1 ho1Var, Context context, b22 b22Var, qy1 qy1Var, e2 e2Var, ih0 ih0Var, lz1 lz1Var, kd3 kd3Var, DownloadDispatcher downloadDispatcher, pz1 pz1Var, td3 td3Var) {
+        this.d = qy1Var;
         this.g = chatDialog;
-        this.j = gi1Var;
+        this.j = ho1Var;
         this.f = context;
-        this.k = tt1Var;
-        this.l = pr1Var;
-        this.o = d2Var;
-        this.n = cf0Var;
-        this.m = lr1Var;
-        this.p = pz2Var;
+        this.k = b22Var;
+        this.l = pz1Var;
+        this.o = e2Var;
+        this.n = ih0Var;
+        this.m = lz1Var;
+        this.p = kd3Var;
         this.q = downloadDispatcher;
-        this.r = yz2Var;
+        this.r = td3Var;
     }
 
     private void L(b bVar) {
@@ -226,7 +226,7 @@ public class q0 extends RecyclerView.h implements iu {
     }
 
     private View Q(int i, ViewGroup viewGroup) {
-        return LayoutInflater.from(this.f).inflate(i != 1 ? i != 2 ? p12.S : p12.R : p12.U, viewGroup, false);
+        return LayoutInflater.from(this.f).inflate(i != 1 ? i != 2 ? za2.R : za2.Q : za2.T, viewGroup, false);
     }
 
     private h R(View view, int i) {
@@ -252,18 +252,18 @@ public class q0 extends RecyclerView.h implements iu {
 
     private void c0(UUID uuid) {
         if (this.v.containsKey(uuid)) {
-            Publisher.unsubscribe(1020, (ty1) this.v.get(uuid));
+            Publisher.unsubscribe(1020, (e82) this.v.get(uuid));
             this.v.remove(uuid);
         }
     }
 
     public int N() {
-        d2 d2Var;
+        e2 e2Var;
         ChatDialog chatDialog = this.g;
-        if (chatDialog == null || (d2Var = this.o) == null) {
+        if (chatDialog == null || (e2Var = this.o) == null) {
             return 0;
         }
-        return (int) d2Var.M0(chatDialog.id);
+        return (int) e2Var.M0(chatDialog.id);
     }
 
     public void O() {
@@ -320,14 +320,14 @@ public class q0 extends RecyclerView.h implements iu {
     public void B(h hVar) {
         if (hVar instanceof d) {
             final d dVar = (d) hVar;
-            ty1 ty1Var = new ty1() { // from class: ku
-                @Override // defpackage.ty1
+            e82 e82Var = new e82() { // from class: cv
+                @Override // defpackage.e82
                 public final void a(int i, int i2, Object obj) {
                     q0.d.this.o0(i, obj);
                 }
             };
-            this.v.put(hVar.v, ty1Var);
-            Publisher.subscribe(1020, ty1Var);
+            this.v.put(hVar.v, e82Var);
+            Publisher.subscribe(1020, e82Var);
         }
     }
 
@@ -346,16 +346,16 @@ public class q0 extends RecyclerView.h implements iu {
         return this.h;
     }
 
-    public void a0(pq1 pq1Var) {
-        this.s = pq1Var;
+    public void a0(qy1 qy1Var) {
+        this.s = qy1Var;
     }
 
-    @Override // defpackage.iu
+    @Override // defpackage.av
     public void b() {
         this.u = true;
     }
 
-    @Override // defpackage.iu
+    @Override // defpackage.av
     public void c() {
         this.o.Y0();
         Iterator it = this.t.iterator();
@@ -367,7 +367,7 @@ public class q0 extends RecyclerView.h implements iu {
         this.u = false;
     }
 
-    @Override // defpackage.iu
+    @Override // defpackage.av
     public void d() {
         ChatDialog chatDialog = this.g;
         ChatDialog J = chatDialog == null ? null : this.o.J(chatDialog.id);
@@ -417,7 +417,7 @@ public class q0 extends RecyclerView.h implements iu {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class d extends h {
         private final TextView A;
         private final TextView B;
@@ -428,7 +428,7 @@ public class q0 extends RecyclerView.h implements iu {
         private final ImageView G;
         private final CheckBox H;
         private final LinearLayout I;
-        private final re J;
+        private final ze J;
         private final TextView K;
         private final TextView L;
         private final ImageView M;
@@ -441,36 +441,36 @@ public class q0 extends RecyclerView.h implements iu {
         private ChatDialog T;
         private final RecyclerView U;
         private final RecyclerView V;
-        private final us0 W;
-        private final he1 X;
-        private pq1 Y;
-        private final pq1 Z;
-        private final d2 a0;
-        private final yz2 b0;
+        private final ww0 W;
+        private final yj1 X;
+        private qy1 Y;
+        private final qy1 Z;
+        private final e2 a0;
+        private final td3 b0;
         private final Pattern w;
         private final Pattern x;
         private final f y;
         private final g z;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a implements pq1 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class a implements qy1 {
             final /* synthetic */ q0 a;
-            final /* synthetic */ lr1 b;
+            final /* synthetic */ lz1 b;
             final /* synthetic */ View c;
 
-            a(q0 q0Var, lr1 lr1Var, View view) {
+            a(q0 q0Var, lz1 lz1Var, View view) {
                 this.a = q0Var;
-                this.b = lr1Var;
+                this.b = lz1Var;
                 this.c = view;
             }
 
-            @Override // defpackage.pq1
+            @Override // defpackage.qy1
             /* renamed from: c, reason: merged with bridge method [inline-methods] */
             public void b(MessageAttachment messageAttachment) {
                 this.b.a(messageAttachment, this.c.getContext());
             }
 
-            @Override // defpackage.pq1
+            @Override // defpackage.qy1
             /* renamed from: d, reason: merged with bridge method [inline-methods] */
             public void a(MessageAttachment messageAttachment) {
                 if (d.this.Z == null || d.this.P == null) {
@@ -480,25 +480,25 @@ public class q0 extends RecyclerView.h implements iu {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class b implements pq1 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class b implements qy1 {
             final /* synthetic */ q0 a;
-            final /* synthetic */ lr1 b;
+            final /* synthetic */ lz1 b;
             final /* synthetic */ View c;
 
-            b(q0 q0Var, lr1 lr1Var, View view) {
+            b(q0 q0Var, lz1 lz1Var, View view) {
                 this.a = q0Var;
-                this.b = lr1Var;
+                this.b = lz1Var;
                 this.c = view;
             }
 
-            @Override // defpackage.pq1
+            @Override // defpackage.qy1
             /* renamed from: c, reason: merged with bridge method [inline-methods] */
             public void b(MessageAttachment messageAttachment) {
                 this.b.a(messageAttachment, this.c.getContext());
             }
 
-            @Override // defpackage.pq1
+            @Override // defpackage.qy1
             /* renamed from: d, reason: merged with bridge method [inline-methods] */
             public void a(MessageAttachment messageAttachment) {
                 if (d.this.Z == null || d.this.P == null) {
@@ -508,8 +508,8 @@ public class q0 extends RecyclerView.h implements iu {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class c implements f52 {
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+        class c implements af2 {
             c() {
             }
 
@@ -523,7 +523,7 @@ public class q0 extends RecyclerView.h implements iu {
                 d.this.r0(bitmap);
             }
 
-            @Override // defpackage.f52
+            @Override // defpackage.af2
             public void b(Exception exc) {
                 d.this.I.post(new Runnable() { // from class: net.metaquotes.channels.r0
                     @Override // java.lang.Runnable
@@ -533,7 +533,7 @@ public class q0 extends RecyclerView.h implements iu {
                 });
             }
 
-            @Override // defpackage.f52
+            @Override // defpackage.af2
             /* renamed from: g, reason: merged with bridge method [inline-methods] */
             public void a(final Bitmap bitmap) {
                 d.this.I.post(new Runnable() { // from class: net.metaquotes.channels.s0
@@ -545,57 +545,57 @@ public class q0 extends RecyclerView.h implements iu {
             }
         }
 
-        public d(View view, tt1 tt1Var, pq1 pq1Var, lr1 lr1Var, d2 d2Var, cf0 cf0Var, pz2 pz2Var, DownloadDispatcher downloadDispatcher, yz2 yz2Var) {
+        public d(View view, b22 b22Var, qy1 qy1Var, lz1 lz1Var, e2 e2Var, ih0 ih0Var, kd3 kd3Var, DownloadDispatcher downloadDispatcher, td3 td3Var) {
             super(view);
             this.w = Pattern.compile("((metatrader4):\\/\\/)([\\a-zA-Z0-9 -\ud7ff豈-﷏ﷰ-\uffef\\/]*)*\\/?");
             this.x = Pattern.compile("((metatrader5):\\/\\/)([\\a-zA-Z0-9 -\ud7ff豈-﷏ﷰ-\uffef\\/]*)*\\/?");
             this.y = new f();
             this.z = new g();
-            this.Z = pq1Var;
-            this.b0 = yz2Var;
-            this.A = (TextView) view.findViewById(c12.m4);
-            TextView textView = (TextView) view.findViewById(c12.f4);
+            this.Z = qy1Var;
+            this.b0 = td3Var;
+            this.A = (TextView) view.findViewById(ma2.g4);
+            TextView textView = (TextView) view.findViewById(ma2.Z3);
             this.B = textView;
-            this.C = (TextView) view.findViewById(c12.i4);
-            this.D = (ImageView) view.findViewById(c12.I3);
-            this.E = (LinearLayout) view.findViewById(c12.j4);
-            View findViewById = view.findViewById(c12.r0);
+            this.C = (TextView) view.findViewById(ma2.c4);
+            this.D = (ImageView) view.findViewById(ma2.C3);
+            this.E = (LinearLayout) view.findViewById(ma2.d4);
+            View findViewById = view.findViewById(ma2.o0);
             this.F = findViewById;
-            this.G = (ImageView) view.findViewById(c12.z4);
-            CheckBox checkBox = (CheckBox) view.findViewById(c12.H0);
+            this.G = (ImageView) view.findViewById(ma2.t4);
+            CheckBox checkBox = (CheckBox) view.findViewById(ma2.E0);
             this.H = checkBox;
-            LinearLayout linearLayout = (LinearLayout) view.findViewById(c12.g1);
+            LinearLayout linearLayout = (LinearLayout) view.findViewById(ma2.b1);
             this.I = linearLayout;
-            TextView textView2 = (TextView) view.findViewById(c12.k1);
+            TextView textView2 = (TextView) view.findViewById(ma2.f1);
             this.K = textView2;
-            TextView textView3 = (TextView) view.findViewById(c12.j1);
+            TextView textView3 = (TextView) view.findViewById(ma2.e1);
             this.L = textView3;
-            this.M = (ImageView) view.findViewById(c12.i1);
-            re t = new re(view.getContext(), view, d2Var).t();
+            this.M = (ImageView) view.findViewById(ma2.d1);
+            ze t = new ze(view.getContext(), view, e2Var).t();
             this.J = t;
-            this.N = view.findViewById(c12.X2);
-            this.O = (Button) view.findViewById(c12.x);
-            this.a0 = d2Var;
+            this.N = view.findViewById(ma2.S2);
+            this.O = (Button) view.findViewById(ma2.w);
+            this.a0 = e2Var;
             if (checkBox != null) {
-                checkBox.setOnClickListener(new View.OnClickListener() { // from class: nu
+                checkBox.setOnClickListener(new View.OnClickListener() { // from class: fv
                     @Override // android.view.View.OnClickListener
                     public final void onClick(View view2) {
                         q0.d.this.g0(view2);
                     }
                 });
             }
-            a aVar = new a(q0.this, lr1Var, view);
-            b bVar = new b(q0.this, lr1Var, view);
-            us0 us0Var = new us0(aVar, pz2Var, d2Var);
-            this.W = us0Var;
-            RecyclerView recyclerView = (RecyclerView) view.findViewById(c12.s1);
+            a aVar = new a(q0.this, lz1Var, view);
+            b bVar = new b(q0.this, lz1Var, view);
+            ww0 ww0Var = new ww0(aVar, kd3Var, e2Var);
+            this.W = ww0Var;
+            RecyclerView recyclerView = (RecyclerView) view.findViewById(ma2.n1);
             this.U = recyclerView;
-            recyclerView.setAdapter(us0Var);
-            he1 he1Var = new he1(tt1Var, cf0Var, bVar, d2Var, downloadDispatcher);
-            this.X = he1Var;
-            RecyclerView recyclerView2 = (RecyclerView) view.findViewById(c12.k);
+            recyclerView.setAdapter(ww0Var);
+            yj1 yj1Var = new yj1(b22Var, ih0Var, bVar, e2Var, downloadDispatcher);
+            this.X = yj1Var;
+            RecyclerView recyclerView2 = (RecyclerView) view.findViewById(ma2.k);
             this.V = recyclerView2;
-            recyclerView2.setAdapter(he1Var);
+            recyclerView2.setAdapter(yj1Var);
             u0(findViewById, textView, linearLayout, textView2, textView3, t.f());
         }
 
@@ -604,7 +604,7 @@ public class q0 extends RecyclerView.h implements iu {
             boolean f0 = f0(this.T, this.P, this.Q);
             x0(this.G.getContext(), this.G, this.P, this.T, f0);
             ChatUser l1 = this.a0.l1(this.P.author);
-            String b2 = l1 == null ? null : ty.b(l1);
+            String b2 = l1 == null ? null : lz.b(l1);
             if (this.A != null) {
                 ChatDialog chatDialog = this.T;
                 if (chatDialog == null || chatDialog.type != 3 || chatDialog.hasPermissionModerator()) {
@@ -618,7 +618,7 @@ public class q0 extends RecyclerView.h implements iu {
                         this.A.setTextColor(generateAvatar[0]);
                     }
                 } else {
-                    String a2 = jd0.a(this.T);
+                    String a2 = lf0.a(this.T);
                     int[] generateAvatar2 = ChatUser.generateAvatar(a2);
                     this.A.setVisibility(z ? 8 : 0);
                     this.A.setText(a2);
@@ -668,7 +668,7 @@ public class q0 extends RecyclerView.h implements iu {
             z0(this.B, pushMessage.getPayload());
             this.C.setText(D0(pushMessage.getTime()));
             if (this.F != null && resources != null) {
-                this.F.setBackground(new nb(resources.getColor(j02.j), resources.getColor(j02.i), false, !z));
+                this.F.setBackground(new rb(resources.getColor(t92.j), resources.getColor(t92.i), false, !z));
             }
             this.G.setVisibility(8);
             TextView textView = this.A;
@@ -680,7 +680,7 @@ public class q0 extends RecyclerView.h implements iu {
         }
 
         private String D0(long j) {
-            return ha0.b(this.a.getContext(), j);
+            return fc0.b(this.a.getContext(), j);
         }
 
         private EnrichMessageTag d0(List list) {
@@ -697,14 +697,14 @@ public class q0 extends RecyclerView.h implements iu {
             return null;
         }
 
-        private Bitmap e0(ni0 ni0Var) {
-            if (ni0Var == null || ni0Var.b() <= 0 || ni0Var.c() <= 0) {
+        private Bitmap e0(al0 al0Var) {
+            if (al0Var == null || al0Var.b() <= 0 || al0Var.c() <= 0) {
                 return null;
             }
-            Bitmap createBitmap = Bitmap.createBitmap(ni0Var.c(), ni0Var.b(), Bitmap.Config.ARGB_8888);
-            this.a.measure(View.MeasureSpec.makeMeasureSpec((int) pf1.d(), 1073741824), 0);
+            Bitmap createBitmap = Bitmap.createBitmap(al0Var.c(), al0Var.b(), Bitmap.Config.ARGB_8888);
+            this.a.measure(View.MeasureSpec.makeMeasureSpec((int) nl1.d(), 1073741824), 0);
             int measuredWidth = this.M.getMeasuredWidth();
-            return createBitmap.getWidth() * 2 > measuredWidth ? ed.b(createBitmap, measuredWidth, createBitmap.getHeight()) : createBitmap;
+            return createBitmap.getWidth() * 2 > measuredWidth ? md.b(createBitmap, measuredWidth, createBitmap.getHeight()) : createBitmap;
         }
 
         private boolean f0(ChatDialog chatDialog, ChatMessage chatMessage, ChatMessage chatMessage2) {
@@ -721,11 +721,11 @@ public class q0 extends RecyclerView.h implements iu {
             if (obj == null) {
                 obj = this.R;
             }
-            pq1 pq1Var = this.Y;
-            if (pq1Var == null || obj == null) {
+            qy1 qy1Var = this.Y;
+            if (qy1Var == null || obj == null) {
                 return;
             }
-            pq1Var.b(obj);
+            qy1Var.b(obj);
         }
 
         /* JADX INFO: Access modifiers changed from: private */
@@ -741,11 +741,11 @@ public class q0 extends RecyclerView.h implements iu {
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ boolean j0(View view) {
             ChatMessage chatMessage;
-            pq1 pq1Var = this.Z;
-            if (pq1Var == null || (chatMessage = this.P) == null) {
+            qy1 qy1Var = this.Z;
+            if (qy1Var == null || (chatMessage = this.P) == null) {
                 return true;
             }
-            pq1Var.a(chatMessage);
+            qy1Var.a(chatMessage);
             return true;
         }
 
@@ -763,7 +763,7 @@ public class q0 extends RecyclerView.h implements iu {
             if (chatMessage == null || chatDialog == null || chatMessage.id < 0 || chatDialog.totalUsers <= 1 || chatMessage.author != this.a0.D()) {
                 return null;
             }
-            return Integer.valueOf(chatMessage.id <= chatDialog.lastSeen ? u02.l : u02.m);
+            return Integer.valueOf(chatMessage.id <= chatDialog.lastSeen ? ea2.l : ea2.m);
         }
 
         private void n0(String str) {
@@ -781,15 +781,15 @@ public class q0 extends RecyclerView.h implements iu {
         }
 
         private void q0(int i, int i2, boolean z, boolean z2) {
-            nb nbVar;
+            rb rbVar;
             Drawable background = this.F.getBackground();
-            if (background instanceof nb) {
-                nbVar = (nb) background;
-                nbVar.a(i, i2, z, z2);
+            if (background instanceof rb) {
+                rbVar = (rb) background;
+                rbVar.a(i, i2, z, z2);
             } else {
-                nbVar = new nb(i, i2, z, z2);
+                rbVar = new rb(i, i2, z, z2);
             }
-            this.F.setBackground(nbVar);
+            this.F.setBackground(rbVar);
             this.M.setBackgroundColor(i);
         }
 
@@ -798,7 +798,7 @@ public class q0 extends RecyclerView.h implements iu {
             boolean z = false;
             this.N.setVisibility(bitmap == null ? 0 : 8);
             if (bitmap == null) {
-                this.M.setImageResource(u02.d);
+                this.M.setImageResource(ea2.c);
                 return;
             }
             if (bitmap.getWidth() < 150 && bitmap.getHeight() < 150) {
@@ -810,17 +810,17 @@ public class q0 extends RecyclerView.h implements iu {
         }
 
         private void s0(final EnrichMessageTag enrichMessageTag) {
-            uo2.c(this.K, enrichMessageTag.getTitle());
-            uo2.c(this.L, enrichMessageTag.getDescription());
+            w03.c(this.K, enrichMessageTag.getTitle());
+            w03.c(this.L, enrichMessageTag.getDescription());
             z0(this.K, enrichMessageTag.getTitle());
             z0(this.L, enrichMessageTag.getDescription());
-            this.K.setOnClickListener(new View.OnClickListener() { // from class: pu
+            this.K.setOnClickListener(new View.OnClickListener() { // from class: hv
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     q0.d.this.h0(enrichMessageTag, view);
                 }
             });
-            this.L.setOnClickListener(new View.OnClickListener() { // from class: qu
+            this.L.setOnClickListener(new View.OnClickListener() { // from class: iv
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     q0.d.this.i0(enrichMessageTag, view);
@@ -831,7 +831,7 @@ public class q0 extends RecyclerView.h implements iu {
         private void u0(View... viewArr) {
             for (View view : viewArr) {
                 if (view != null) {
-                    view.setOnLongClickListener(new View.OnLongClickListener() { // from class: ou
+                    view.setOnLongClickListener(new View.OnLongClickListener() { // from class: gv
                         @Override // android.view.View.OnLongClickListener
                         public final boolean onLongClick(View view2) {
                             boolean j0;
@@ -848,7 +848,7 @@ public class q0 extends RecyclerView.h implements iu {
                 this.I.setVisibility(8);
                 return;
             }
-            this.O.setOnClickListener(new View.OnClickListener() { // from class: lu
+            this.O.setOnClickListener(new View.OnClickListener() { // from class: dv
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     q0.d.this.k0(enrichMessageTag, view);
@@ -856,19 +856,19 @@ public class q0 extends RecyclerView.h implements iu {
             });
             s0(enrichMessageTag);
             this.I.setVisibility(0);
-            this.I.setOnClickListener(new View.OnClickListener() { // from class: mu
+            this.I.setOnClickListener(new View.OnClickListener() { // from class: ev
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     q0.d.this.l0(enrichMessageTag, view);
                 }
             });
-            ni0 preview = enrichMessageTag.getPreview();
+            al0 preview = enrichMessageTag.getPreview();
             this.M.setVisibility(preview == null ? 8 : 0);
             if (preview != null) {
                 r0(e0(preview));
                 c cVar = new c();
                 if (z) {
-                    this.a0.h0(eg1.Enrichment, preview.a(), cVar);
+                    this.a0.h0(dm1.Enrichment, preview.a(), cVar);
                 } else {
                     this.a0.g0(this.P.id, preview.a(), cVar);
                 }
@@ -896,9 +896,9 @@ public class q0 extends RecyclerView.h implements iu {
                 return;
             }
             if (chatDialog.type != 3 || chatDialog.hasPermissionModerator()) {
-                imageView.setImageDrawable(mm.b(context, this.a0, l1));
+                imageView.setImageDrawable(en.b(context, this.a0, l1));
             } else {
-                imageView.setImageDrawable(mm.a(context, this.a0, chatDialog));
+                imageView.setImageDrawable(en.a(context, this.a0, chatDialog));
             }
             imageView.setVisibility(0);
         }
@@ -966,8 +966,8 @@ public class q0 extends RecyclerView.h implements iu {
             }
         }
 
-        public void t0(pq1 pq1Var) {
-            this.Y = pq1Var;
+        public void t0(qy1 qy1Var) {
+            this.Y = qy1Var;
         }
 
         protected void v0(ChatMessage chatMessage, boolean z) {
@@ -978,13 +978,13 @@ public class q0 extends RecyclerView.h implements iu {
             boolean z2 = chatMessage.author == this.a0.D();
             LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) this.F.getLayoutParams();
             if (chatMessage.isError()) {
-                q0(resources.getColor(j02.h), resources.getColor(j02.g), false, !z);
+                q0(resources.getColor(t92.h), resources.getColor(t92.g), false, !z);
             } else if (chatMessage.isPending()) {
-                q0(resources.getColor(j02.r), resources.getColor(j02.q), false, !z);
+                q0(resources.getColor(t92.r), resources.getColor(t92.q), false, !z);
             } else if (z2) {
-                q0(resources.getColor(j02.p), resources.getColor(j02.o), false, !z);
+                q0(resources.getColor(t92.p), resources.getColor(t92.o), false, !z);
             } else {
-                q0(resources.getColor(j02.j), resources.getColor(j02.i), !z, false);
+                q0(resources.getColor(t92.j), resources.getColor(t92.i), !z, false);
             }
             layoutParams.gravity = z2 ? 5 : 3;
             this.F.setLayoutParams(layoutParams);
@@ -994,7 +994,7 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class g implements Linkify.TransformFilter {
         g() {
         }
@@ -1005,7 +1005,7 @@ public class q0 extends RecyclerView.h implements iu {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static abstract class h extends RecyclerView.d0 {
         private final ChatTimeSpacer u;
         private final UUID v;
@@ -1013,7 +1013,7 @@ public class q0 extends RecyclerView.h implements iu {
         public h(View view) {
             super(view);
             this.v = UUID.randomUUID();
-            this.u = (ChatTimeSpacer) view.findViewById(c12.N3);
+            this.u = (ChatTimeSpacer) view.findViewById(ma2.H3);
         }
 
         public void P(Object obj, Object obj2, ChatDialog chatDialog) {

@@ -1,25 +1,92 @@
 package defpackage;
 
-import java.util.Comparator;
+import java.io.Serializable;
+import java.util.AbstractCollection;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.Spliterator;
+import java.util.Spliterators;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class op3 implements Comparator {
+public abstract class op3 extends AbstractCollection implements Serializable {
+    private static final Object[] m = new Object[0];
+
     op3() {
     }
 
-    @Override // java.util.Comparator
-    public final /* synthetic */ int compare(Object obj, Object obj2) {
-        bq3 bq3Var = (bq3) obj;
-        bq3 bq3Var2 = (bq3) obj2;
-        np3 np3Var = new np3(bq3Var);
-        np3 np3Var2 = new np3(bq3Var2);
-        while (np3Var.hasNext() && np3Var2.hasNext()) {
-            int compareTo = Integer.valueOf(np3Var.a() & 255).compareTo(Integer.valueOf(np3Var2.a() & 255));
-            if (compareTo != 0) {
-                return compareTo;
+    abstract Object[] a();
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean add(Object obj) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean addAll(Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final void clear() {
+        throw new UnsupportedOperationException();
+    }
+
+    abstract int d();
+
+    abstract int f();
+
+    public abstract rp3 h();
+
+    abstract boolean i();
+
+    abstract int k(Object[] objArr, int i);
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean remove(Object obj) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean removeAll(Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final boolean retainAll(Collection collection) {
+        throw new UnsupportedOperationException();
+    }
+
+    @Override // java.util.Collection, java.lang.Iterable
+    public final Spliterator spliterator() {
+        Spliterator spliterator;
+        spliterator = Spliterators.spliterator(this, 1296);
+        return spliterator;
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final Object[] toArray() {
+        return toArray(m);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public final Object[] toArray(Object[] objArr) {
+        objArr.getClass();
+        int size = size();
+        int length = objArr.length;
+        if (length < size) {
+            Object[] a = a();
+            if (a != null) {
+                return Arrays.copyOfRange(a, d(), f(), objArr.getClass());
             }
+            if (length != 0) {
+                objArr = Arrays.copyOf(objArr, 0);
+            }
+            objArr = Arrays.copyOf(objArr, size);
+        } else if (length > size) {
+            objArr[size] = null;
         }
-        return Integer.valueOf(bq3Var.h()).compareTo(Integer.valueOf(bq3Var2.h()));
+        k(objArr, 0);
+        return objArr;
     }
 }

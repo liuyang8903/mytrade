@@ -9,10 +9,10 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
 import android.os.PersistableBundle;
-import defpackage.fg3;
-import defpackage.gg3;
+import defpackage.jw3;
+import defpackage.kw3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class r8 extends t8 {
     private final AlarmManager d;
@@ -33,7 +33,7 @@ public final class r8 extends t8 {
 
     private final PendingIntent p() {
         Context f = this.a.f();
-        return PendingIntent.getBroadcast(f, 0, new Intent().setClassName(f, "com.google.android.gms.measurement.AppMeasurementReceiver").setAction("com.google.android.gms.measurement.UPLOAD"), fg3.a);
+        return PendingIntent.getBroadcast(f, 0, new Intent().setClassName(f, "com.google.android.gms.measurement.AppMeasurementReceiver").setAction("com.google.android.gms.measurement.UPLOAD"), jw3.a);
     }
 
     private final n q() {
@@ -108,6 +108,6 @@ public final class r8 extends t8 {
         int o = o();
         PersistableBundle persistableBundle = new PersistableBundle();
         persistableBundle.putString("action", "com.google.android.gms.measurement.UPLOAD");
-        gg3.a(f2, new JobInfo.Builder(o, componentName).setMinimumLatency(j).setOverrideDeadline(j + j).setExtras(persistableBundle).build(), "com.google.android.gms", "UploadAlarm");
+        kw3.a(f2, new JobInfo.Builder(o, componentName).setMinimumLatency(j).setOverrideDeadline(j + j).setExtras(persistableBundle).build(), "com.google.android.gms", "UploadAlarm");
     }
 }

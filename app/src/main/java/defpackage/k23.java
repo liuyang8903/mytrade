@@ -1,43 +1,38 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Point;
-import android.graphics.Rect;
-import android.os.Build;
-import android.view.Display;
-import android.view.WindowManager;
-import android.view.WindowMetrics;
+import defpackage.mj;
+import defpackage.we2;
+import java.util.concurrent.ExecutionException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class k23 {
+final class k23 implements Runnable {
+    private final mc1 m;
+    private final mj n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a {
-        static Rect a(WindowManager windowManager) {
-            Display defaultDisplay = windowManager.getDefaultDisplay();
-            Point point = new Point();
-            defaultDisplay.getRealSize(point);
-            Rect rect = new Rect();
-            rect.right = point.x;
-            rect.bottom = point.y;
-            return rect;
-        }
+    public k23(mc1 mc1Var, mj mjVar) {
+        k61.f(mc1Var, "futureToObserve");
+        k61.f(mjVar, "continuation");
+        this.m = mc1Var;
+        this.n = mjVar;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class b {
-        static Rect a(WindowManager windowManager) {
-            WindowMetrics currentWindowMetrics;
-            Rect bounds;
-            currentWindowMetrics = windowManager.getCurrentWindowMetrics();
-            bounds = currentWindowMetrics.getBounds();
-            return bounds;
+    @Override // java.lang.Runnable
+    public void run() {
+        Throwable c;
+        if (this.m.isCancelled()) {
+            mj.a.a(this.n, null, 1, null);
+            return;
         }
-    }
-
-    public static Rect a(Context context) {
-        WindowManager windowManager = (WindowManager) context.getSystemService("window");
-        return Build.VERSION.SDK_INT >= 30 ? b.a(windowManager) : a.a(windowManager);
+        try {
+            mj mjVar = this.n;
+            we2.a aVar = we2.n;
+            mjVar.resumeWith(we2.b(w.n(this.m)));
+        } catch (ExecutionException e) {
+            mj mjVar2 = this.n;
+            c = sc1.c(e);
+            we2.a aVar2 = we2.n;
+            mjVar2.resumeWith(we2.b(bf2.a(c)));
+        }
     }
 }

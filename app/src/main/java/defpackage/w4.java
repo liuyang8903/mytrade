@@ -1,32 +1,20 @@
 package defpackage;
 
-import android.content.ClipData;
-import android.content.ClipboardManager;
-import android.content.Context;
-import android.text.TextUtils;
+import android.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class w4 implements o00 {
-    private final Context a;
-
-    public w4(Context context) {
-        this.a = context;
-    }
-
-    @Override // defpackage.o00
-    public void a(String str) {
-        if (this.a == null || TextUtils.isEmpty(str)) {
-            return;
-        }
-        ClipboardManager clipboardManager = (ClipboardManager) this.a.getSystemService("clipboard");
-        ClipData newPlainText = ClipData.newPlainText("simple text", str);
-        if (newPlainText == null || clipboardManager == null) {
-            return;
-        }
-        try {
-            clipboardManager.setPrimaryClip(newPlainText);
-        } catch (NullPointerException unused) {
-        }
-    }
+abstract class w4 {
+    static final int[] a = {R.attr.name, R.attr.tint, R.attr.height, R.attr.width, R.attr.alpha, R.attr.autoMirrored, R.attr.tintMode, R.attr.viewportWidth, R.attr.viewportHeight};
+    static final int[] b = {R.attr.name, R.attr.pivotX, R.attr.pivotY, R.attr.scaleX, R.attr.scaleY, R.attr.rotation, R.attr.translateX, R.attr.translateY};
+    static final int[] c = {R.attr.name, R.attr.fillColor, R.attr.pathData, R.attr.strokeColor, R.attr.strokeWidth, R.attr.trimPathStart, R.attr.trimPathEnd, R.attr.trimPathOffset, R.attr.strokeLineCap, R.attr.strokeLineJoin, R.attr.strokeMiterLimit, R.attr.strokeAlpha, R.attr.fillAlpha, R.attr.fillType};
+    static final int[] d = {R.attr.name, R.attr.pathData, R.attr.fillType};
+    static final int[] e = {R.attr.drawable};
+    static final int[] f = {R.attr.name, R.attr.animation};
+    public static final int[] g = {R.attr.interpolator, R.attr.duration, R.attr.startOffset, R.attr.repeatCount, R.attr.repeatMode, R.attr.valueFrom, R.attr.valueTo, R.attr.valueType};
+    public static final int[] h = {R.attr.ordering};
+    public static final int[] i = {R.attr.valueFrom, R.attr.valueTo, R.attr.valueType, R.attr.propertyName};
+    public static final int[] j = {R.attr.value, R.attr.interpolator, R.attr.valueType, R.attr.fraction};
+    public static final int[] k = {R.attr.propertyName, R.attr.pathData, R.attr.propertyXName, R.attr.propertyYName};
+    public static final int[] l = {R.attr.controlX1, R.attr.controlY1, R.attr.controlX2, R.attr.controlY2, R.attr.pathData};
 }

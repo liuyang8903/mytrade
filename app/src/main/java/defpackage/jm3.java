@@ -1,20 +1,21 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import android.os.Looper;
+import com.google.android.gms.signin.internal.a;
+import defpackage.v5;
+import defpackage.yx0;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class jm3 extends zq3 implements ns3 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    /* synthetic */ jm3(defpackage.im3 r1) {
-        /*
-            r0 = this;
-            km3 r1 = defpackage.km3.A()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.jm3.<init>(im3):void");
+final class jm3 extends v5.a {
+    jm3() {
+    }
+
+    @Override // v5.a
+    public final /* bridge */ /* synthetic */ v5.f b(Context context, Looper looper, f10 f10Var, Object obj, yx0.a aVar, yx0.b bVar) {
+        he3.a(obj);
+        int i = a.M;
+        throw null;
     }
 }

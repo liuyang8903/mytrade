@@ -3,30 +3,26 @@ package com.google.android.material.textfield;
 import android.content.res.ColorStateList;
 import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
-import android.os.Build;
 import android.view.View;
 import android.widget.ImageView;
 import com.google.android.material.internal.CheckableImageButton;
-import defpackage.az2;
-import defpackage.ix2;
-import defpackage.lf0;
-import defpackage.r52;
+import defpackage.rh0;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class t {
     static void a(TextInputLayout textInputLayout, CheckableImageButton checkableImageButton, ColorStateList colorStateList, PorterDuff.Mode mode) {
         Drawable drawable = checkableImageButton.getDrawable();
         if (drawable != null) {
-            drawable = lf0.r(drawable).mutate();
+            drawable = rh0.r(drawable).mutate();
             if (colorStateList == null || !colorStateList.isStateful()) {
-                lf0.o(drawable, colorStateList);
+                drawable.setTintList(colorStateList);
             } else {
-                lf0.o(drawable, ColorStateList.valueOf(colorStateList.getColorForState(c(textInputLayout, checkableImageButton), colorStateList.getDefaultColor())));
+                drawable.setTintList(ColorStateList.valueOf(colorStateList.getColorForState(c(textInputLayout, checkableImageButton), colorStateList.getDefaultColor())));
             }
             if (mode != null) {
-                lf0.p(drawable, mode);
+                drawable.setTintMode(mode);
             }
         }
         if (checkableImageButton.getDrawable() != drawable) {
@@ -53,26 +49,20 @@ abstract class t {
             return;
         }
         int colorForState = colorStateList.getColorForState(c(textInputLayout, checkableImageButton), colorStateList.getDefaultColor());
-        Drawable mutate = lf0.r(drawable).mutate();
-        lf0.o(mutate, ColorStateList.valueOf(colorForState));
+        Drawable mutate = rh0.r(drawable).mutate();
+        mutate.setTintList(ColorStateList.valueOf(colorForState));
         checkableImageButton.setImageDrawable(mutate);
     }
 
-    static void e(CheckableImageButton checkableImageButton) {
-        if (Build.VERSION.SDK_INT <= 22) {
-            checkableImageButton.setBackground(r52.b(checkableImageButton.getContext(), (int) az2.g(checkableImageButton.getContext(), 4)));
-        }
-    }
-
     private static void f(CheckableImageButton checkableImageButton, View.OnLongClickListener onLongClickListener) {
-        boolean R = ix2.R(checkableImageButton);
+        boolean hasOnClickListeners = checkableImageButton.hasOnClickListeners();
         boolean z = onLongClickListener != null;
-        boolean z2 = R || z;
+        boolean z2 = hasOnClickListeners || z;
         checkableImageButton.setFocusable(z2);
-        checkableImageButton.setClickable(R);
-        checkableImageButton.setPressable(R);
+        checkableImageButton.setClickable(hasOnClickListeners);
+        checkableImageButton.setPressable(hasOnClickListeners);
         checkableImageButton.setLongClickable(z);
-        ix2.A0(checkableImageButton, z2 ? 1 : 2);
+        checkableImageButton.setImportantForAccessibility(z2 ? 1 : 2);
     }
 
     static void g(CheckableImageButton checkableImageButton, int i) {
@@ -92,5 +82,8 @@ abstract class t {
 
     static void j(CheckableImageButton checkableImageButton, ImageView.ScaleType scaleType) {
         checkableImageButton.setScaleType(scaleType);
+    }
+
+    static void e(CheckableImageButton checkableImageButton) {
     }
 }

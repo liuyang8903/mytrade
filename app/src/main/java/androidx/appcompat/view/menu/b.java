@@ -22,18 +22,18 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.appcompat.view.menu.j;
 import androidx.appcompat.widget.u;
-import defpackage.iu0;
-import defpackage.q02;
-import defpackage.q12;
-import defpackage.zd1;
+import defpackage.aa2;
+import defpackage.ab2;
+import defpackage.my0;
+import defpackage.pj1;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissListener {
-    private static final int N = q12.g;
+    private static final int N = ab2.g;
     private View A;
     View B;
     private boolean D;
@@ -54,14 +54,14 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
     private final List t = new ArrayList();
     final List u = new ArrayList();
     final ViewTreeObserver.OnGlobalLayoutListener v = new a();
-    private final View.OnAttachStateChangeListener w = new ViewOnAttachStateChangeListenerC0008b();
-    private final zd1 x = new c();
+    private final View.OnAttachStateChangeListener w = new ViewOnAttachStateChangeListenerC0009b();
+    private final pj1 x = new c();
     private int y = 0;
     private int z = 0;
     private boolean H = false;
     private int C = F();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ViewTreeObserver.OnGlobalLayoutListener {
         a() {
         }
@@ -83,10 +83,10 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements zd1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements pj1 {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Runnable {
             final /* synthetic */ d m;
             final /* synthetic */ MenuItem n;
@@ -115,7 +115,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         c() {
         }
 
-        @Override // defpackage.zd1
+        @Override // defpackage.pj1
         public void d(e eVar, MenuItem menuItem) {
             b.this.s.removeCallbacksAndMessages(null);
             int size = b.this.u.size();
@@ -137,13 +137,13 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
             b.this.s.postAtTime(new a(i2 < b.this.u.size() ? (d) b.this.u.get(i2) : null, menuItem, eVar), eVar, SystemClock.uptimeMillis() + 200);
         }
 
-        @Override // defpackage.zd1
+        @Override // defpackage.pj1
         public void g(e eVar, MenuItem menuItem) {
             b.this.s.removeCallbacksAndMessages(eVar);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class d {
         public final u a;
         public final e b;
@@ -167,7 +167,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         this.q = i2;
         this.r = z;
         Resources resources = context.getResources();
-        this.o = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(q02.b));
+        this.o = Math.max(resources.getDisplayMetrics().widthPixels / 2, resources.getDimensionPixelSize(aa2.b));
         this.s = new Handler();
     }
 
@@ -332,7 +332,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         ListView k = B.k();
         k.setOnKeyListener(this);
         if (dVar == null && this.I && eVar.z() != null) {
-            FrameLayout frameLayout = (FrameLayout) from.inflate(q12.n, (ViewGroup) k, false);
+            FrameLayout frameLayout = (FrameLayout) from.inflate(ab2.n, (ViewGroup) k, false);
             TextView textView = (TextView) frameLayout.findViewById(R.id.title);
             frameLayout.setEnabled(false);
             textView.setText(eVar.z());
@@ -341,7 +341,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         }
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public boolean a() {
         return this.u.size() > 0 && ((d) this.u.get(0)).a.a();
     }
@@ -405,7 +405,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         return false;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void dismiss() {
         int size = this.u.size();
         if (size > 0) {
@@ -424,7 +424,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         this.J = aVar;
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public void h() {
         if (a()) {
             return;
@@ -447,7 +447,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         }
     }
 
-    @Override // defpackage.jf2
+    @Override // defpackage.pq2
     public ListView k() {
         if (this.u.isEmpty()) {
             return null;
@@ -529,7 +529,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
     public void r(View view) {
         if (this.A != view) {
             this.A = view;
-            this.z = iu0.b(this.y, view.getLayoutDirection());
+            this.z = my0.b(this.y, view.getLayoutDirection());
         }
     }
 
@@ -542,7 +542,7 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
     public void u(int i) {
         if (this.y != i) {
             this.y = i;
-            this.z = iu0.b(i, this.A.getLayoutDirection());
+            this.z = my0.b(i, this.A.getLayoutDirection());
         }
     }
 
@@ -568,10 +568,10 @@ final class b extends h implements j, View.OnKeyListener, PopupWindow.OnDismissL
         this.G = i;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.appcompat.view.menu.b$b, reason: collision with other inner class name */
-    class ViewOnAttachStateChangeListenerC0008b implements View.OnAttachStateChangeListener {
-        ViewOnAttachStateChangeListenerC0008b() {
+    class ViewOnAttachStateChangeListenerC0009b implements View.OnAttachStateChangeListener {
+        ViewOnAttachStateChangeListenerC0009b() {
         }
 
         @Override // android.view.View.OnAttachStateChangeListener

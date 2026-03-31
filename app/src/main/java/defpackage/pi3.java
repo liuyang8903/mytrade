@@ -1,24 +1,6 @@
 package defpackage;
 
-import android.app.Activity;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class pi3 extends ni3 {
-    final /* synthetic */ Activity q;
-    final /* synthetic */ ej3 r;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    pi3(ej3 ej3Var, Activity activity) {
-        super(ej3Var.m, true);
-        this.r = ej3Var;
-        this.q = activity;
-    }
-
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.r.m.i;
-        ((eh3) kw1.l(eh3Var)).onActivityStarted(rp1.V(this.q), this.n);
-    }
+public abstract class pi3 {
 }

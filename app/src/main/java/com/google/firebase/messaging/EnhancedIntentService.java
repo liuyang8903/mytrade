@@ -8,14 +8,14 @@ import android.os.IBinder;
 import android.util.Log;
 import com.google.firebase.messaging.EnhancedIntentService;
 import com.google.firebase.messaging.l0;
-import defpackage.bn2;
-import defpackage.dn2;
-import defpackage.iq1;
-import defpackage.mn2;
-import defpackage.rx1;
+import defpackage.gz2;
+import defpackage.iz2;
+import defpackage.jy1;
+import defpackage.pz2;
+import defpackage.v62;
 import java.util.concurrent.ExecutorService;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"UnwrappedWakefulBroadcastReceiver"})
 /* loaded from: classes.dex */
 public abstract class EnhancedIntentService extends Service {
@@ -25,23 +25,23 @@ public abstract class EnhancedIntentService extends Service {
     private final Object o = new Object();
     private int q = 0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements l0.a {
         a() {
         }
 
         @Override // com.google.firebase.messaging.l0.a
-        public bn2 a(Intent intent) {
+        public gz2 a(Intent intent) {
             return EnhancedIntentService.this.i(intent);
         }
     }
 
-    public static /* synthetic */ void a(EnhancedIntentService enhancedIntentService, Intent intent, dn2 dn2Var) {
+    public static /* synthetic */ void a(EnhancedIntentService enhancedIntentService, Intent intent, iz2 iz2Var) {
         enhancedIntentService.getClass();
         try {
             enhancedIntentService.g(intent);
         } finally {
-            dn2Var.c(null);
+            iz2Var.c(null);
         }
     }
 
@@ -64,18 +64,18 @@ public abstract class EnhancedIntentService extends Service {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public bn2 i(final Intent intent) {
+    public gz2 i(final Intent intent) {
         if (h(intent)) {
-            return mn2.e(null);
+            return pz2.e(null);
         }
-        final dn2 dn2Var = new dn2();
-        this.m.execute(new Runnable() { // from class: ki0
+        final iz2 iz2Var = new iz2();
+        this.m.execute(new Runnable() { // from class: xk0
             @Override // java.lang.Runnable
             public final void run() {
-                EnhancedIntentService.a(EnhancedIntentService.this, intent, dn2Var);
+                EnhancedIntentService.a(EnhancedIntentService.this, intent, iz2Var);
             }
         });
-        return dn2Var.a();
+        return iz2Var.a();
     }
 
     public abstract void g(Intent intent);
@@ -120,14 +120,14 @@ public abstract class EnhancedIntentService extends Service {
             d(intent);
             return 2;
         }
-        bn2 i3 = i(f);
+        gz2 i3 = i(f);
         if (i3.l()) {
             d(intent);
             return 2;
         }
-        i3.c(new rx1(), new iq1() { // from class: ji0
-            @Override // defpackage.iq1
-            public final void a(bn2 bn2Var) {
+        i3.c(new v62(), new jy1() { // from class: wk0
+            @Override // defpackage.jy1
+            public final void a(gz2 gz2Var) {
                 EnhancedIntentService.this.d(intent);
             }
         });

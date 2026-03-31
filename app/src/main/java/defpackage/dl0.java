@@ -1,88 +1,87 @@
 package defpackage;
 
-import android.app.Activity;
-import android.graphics.Rect;
-import androidx.window.extensions.layout.FoldingFeature;
-import androidx.window.extensions.layout.WindowLayoutInfo;
-import defpackage.po0;
-import defpackage.vu0;
-import java.util.ArrayList;
-import java.util.List;
+import java.util.Arrays;
+import java.util.Objects;
+import net.metaquotes.channels.ChatUser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class dl0 {
-    public static final dl0 a = new dl0();
+public class dl0 extends ChatUser {
+    private int a;
+    private a b;
+    private int c;
+    private int[] d;
 
-    private dl0() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum a {
+        ADMIN,
+        MODERATOR,
+        WRITER,
+        READER
     }
 
-    private final boolean c(Activity activity, hg hgVar) {
-        Rect a2 = i23.a.a(activity).a();
-        if (hgVar.e()) {
-            return false;
+    public dl0() {
+        super(0L, "", "", "", 0L);
+        this.a = 2;
+    }
+
+    public int[] a() {
+        return this.d;
+    }
+
+    public a b() {
+        return this.b;
+    }
+
+    public int c() {
+        return this.c;
+    }
+
+    public int d() {
+        return this.a;
+    }
+
+    public void e(int[] iArr) {
+        this.d = iArr;
+    }
+
+    @Override // net.metaquotes.channels.ChatUser
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        if (hgVar.d() != a2.width() && hgVar.a() != a2.height()) {
-            return false;
-        }
-        if (hgVar.d() >= a2.width() || hgVar.a() >= a2.height()) {
-            return (hgVar.d() == a2.width() && hgVar.a() == a2.height()) ? false : true;
+        if (obj != null && getClass() == obj.getClass()) {
+            dl0 dl0Var = (dl0) obj;
+            if (Objects.equals(this.avatar, dl0Var.avatar) && Long.valueOf(this.id).equals(Long.valueOf(dl0Var.id)) && Objects.equals(this.login, dl0Var.login) && Objects.equals(this.name, dl0Var.name) && Objects.equals(this.b, dl0Var.b) && Arrays.equals(this.d, dl0Var.d)) {
+                return true;
+            }
         }
         return false;
     }
 
-    public final po0 a(Activity activity, FoldingFeature foldingFeature) {
-        vu0.b a2;
-        po0.b bVar;
-        v11.e(activity, "activity");
-        v11.e(foldingFeature, "oemFeature");
-        int type = foldingFeature.getType();
-        if (type == 1) {
-            a2 = vu0.b.b.a();
-        } else {
-            if (type != 2) {
-                return null;
-            }
-            a2 = vu0.b.b.b();
-        }
-        int state = foldingFeature.getState();
-        if (state == 1) {
-            bVar = po0.b.c;
-        } else {
-            if (state != 2) {
-                return null;
-            }
-            bVar = po0.b.d;
-        }
-        Rect bounds = foldingFeature.getBounds();
-        v11.d(bounds, "oemFeature.bounds");
-        if (!c(activity, new hg(bounds))) {
-            return null;
-        }
-        Rect bounds2 = foldingFeature.getBounds();
-        v11.d(bounds2, "oemFeature.bounds");
-        return new vu0(new hg(bounds2), a2, bVar);
+    public void f(a aVar) {
+        this.b = aVar;
     }
 
-    public final d23 b(Activity activity, WindowLayoutInfo windowLayoutInfo) {
-        po0 po0Var;
-        v11.e(activity, "activity");
-        v11.e(windowLayoutInfo, "info");
-        List<FoldingFeature> displayFeatures = windowLayoutInfo.getDisplayFeatures();
-        v11.d(displayFeatures, "info.displayFeatures");
-        ArrayList arrayList = new ArrayList();
-        for (FoldingFeature foldingFeature : displayFeatures) {
-            if (foldingFeature instanceof FoldingFeature) {
-                dl0 dl0Var = a;
-                v11.d(foldingFeature, "feature");
-                po0Var = dl0Var.a(activity, foldingFeature);
-            } else {
-                po0Var = null;
-            }
-            if (po0Var != null) {
-                arrayList.add(po0Var);
-            }
-        }
-        return new d23(arrayList);
+    public void g(int i) {
+        this.c = i;
+    }
+
+    public void h(int i) {
+        this.a = i;
+    }
+
+    @Override // net.metaquotes.channels.ChatUser
+    public int hashCode() {
+        return Objects.hash(this.avatar, Long.valueOf(this.id), this.login, this.name, this.b, Integer.valueOf(Arrays.hashCode(this.d)));
+    }
+
+    public String toString() {
+        return "EntityChatUser{id=" + this.id + ", name='" + this.name + "', viewType=" + this.a + ", role=" + this.b + ", usersCount=" + this.c + ", permissions=" + Arrays.toString(this.d) + '}';
+    }
+
+    public dl0(ChatUser chatUser) {
+        super(chatUser.id, chatUser.login, chatUser.name, chatUser.avatar, chatUser.flags);
+        this.a = 2;
     }
 }

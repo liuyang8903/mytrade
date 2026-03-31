@@ -1,7 +1,20 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface o80 {
-    o80 h();
+public final class o80 implements w90 {
+    private final f90 m;
+
+    public o80(f90 f90Var) {
+        this.m = f90Var;
+    }
+
+    @Override // defpackage.w90
+    public f90 E() {
+        return this.m;
+    }
+
+    public String toString() {
+        return "CoroutineScope(coroutineContext=" + E() + ')';
+    }
 }

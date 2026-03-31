@@ -6,9 +6,9 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.content.pm.Signature;
 import android.util.Log;
-import defpackage.kw1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class e {
     private static e c;
@@ -20,7 +20,7 @@ public class e {
     }
 
     public static e a(Context context) {
-        kw1.l(context);
+        x42.l(context);
         synchronized (e.class) {
             try {
                 if (c == null) {
@@ -76,13 +76,13 @@ public class e {
             android.content.pm.ApplicationInfo r5 = r4.applicationInfo
             if (r5 != 0) goto L20
         L1e:
-            r5 = 0
+            r5 = r1
             goto L27
         L20:
             int r5 = r5.flags
             r5 = r5 & 129(0x81, float:1.81E-43)
             if (r5 == 0) goto L1e
-            r5 = 1
+            r5 = r0
         L27:
             r2 = r4
             goto L2a
@@ -174,7 +174,7 @@ public class e {
             int i2 = 0;
             while (true) {
                 if (i2 >= length) {
-                    kw1.l(c2);
+                    x42.l(c2);
                     break;
                 }
                 c2 = f(packagesForUid[i2], false, false);

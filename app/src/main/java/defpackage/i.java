@@ -1,27 +1,27 @@
 package defpackage;
 
-import defpackage.z70;
+import defpackage.f90;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class i implements z70.c {
-    private final lr0 m;
-    private final z70.c n;
+public abstract class i implements f90.c {
+    private final nv0 m;
+    private final f90.c n;
 
-    public i(z70.c cVar, lr0 lr0Var) {
-        v11.e(cVar, "baseKey");
-        v11.e(lr0Var, "safeCast");
-        this.m = lr0Var;
+    public i(f90.c cVar, nv0 nv0Var) {
+        k61.e(cVar, "baseKey");
+        k61.e(nv0Var, "safeCast");
+        this.m = nv0Var;
         this.n = cVar instanceof i ? ((i) cVar).n : cVar;
     }
 
-    public final boolean a(z70.c cVar) {
-        v11.e(cVar, "key");
+    public final boolean a(f90.c cVar) {
+        k61.e(cVar, "key");
         return cVar == this || this.n == cVar;
     }
 
-    public final z70.b b(z70.b bVar) {
-        v11.e(bVar, "element");
-        return (z70.b) this.m.g(bVar);
+    public final f90.b b(f90.b bVar) {
+        k61.e(bVar, "element");
+        return (f90.b) this.m.invoke(bVar);
     }
 }

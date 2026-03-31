@@ -5,7 +5,7 @@ import java.io.IOException;
 import java.nio.channels.FileChannel;
 import java.nio.channels.FileLock;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class b {
     private final FileChannel a;
@@ -16,7 +16,7 @@ class b {
         this.b = fileLock;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0044 A[EXC_TOP_SPLITTER, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:17:0x0042 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* JADX WARN: Removed duplicated region for block: B:21:0x003d A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -72,14 +72,12 @@ class b {
             java.lang.String r2 = "CrossProcessLock"
             java.lang.String r3 = "encountered error while creating and acquiring the lock, ignoring"
             android.util.Log.e(r2, r3, r1)
-            if (r5 == 0) goto L42
-            r5.release()     // Catch: java.io.IOException -> L41
-            goto L42
-        L41:
-        L42:
-            if (r4 == 0) goto L47
-            r4.close()     // Catch: java.io.IOException -> L47
-        L47:
+            if (r5 == 0) goto L40
+            r5.release()     // Catch: java.io.IOException -> L40
+        L40:
+            if (r4 == 0) goto L45
+            r4.close()     // Catch: java.io.IOException -> L45
+        L45:
             return r0
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.firebase.installations.b.a(android.content.Context, java.lang.String):com.google.firebase.installations.b");

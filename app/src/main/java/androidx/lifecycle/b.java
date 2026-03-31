@@ -1,25 +1,25 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.nf1;
-import defpackage.p61;
-import defpackage.v11;
+import defpackage.k61;
+import defpackage.ll1;
+import defpackage.ob1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class b implements l {
     private final f[] m;
 
     public b(f[] fVarArr) {
-        v11.e(fVarArr, "generatedAdapters");
+        k61.e(fVarArr, "generatedAdapters");
         this.m = fVarArr;
     }
 
     @Override // androidx.lifecycle.l
-    public void b(p61 p61Var, i.a aVar) {
-        v11.e(p61Var, "source");
-        v11.e(aVar, "event");
-        new nf1();
+    public void b(ob1 ob1Var, i.a aVar) {
+        k61.e(ob1Var, "source");
+        k61.e(aVar, "event");
+        new ll1();
         f[] fVarArr = this.m;
         if (fVarArr.length > 0) {
             f fVar = fVarArr[0];

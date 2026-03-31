@@ -27,6 +27,7 @@
         <ImageView
             android:id="@+id/add_indicator"
             android:background="@drawable/list_selector"
+            android:focusable="true"
             android:clickable="true"
             android:layout_width="?android:attr/listPreferredItemHeight"
             android:layout_height="?android:attr/listPreferredItemHeight"

@@ -1,35 +1,31 @@
 package defpackage;
 
-import android.os.Bundle;
-import java.util.List;
-import java.util.Map;
+import com.google.android.gms.common.api.Status;
+import defpackage.x12;
+import defpackage.y12;
+import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface vo3 {
-    long b();
+final class vo3 implements x12.a {
+    final /* synthetic */ x12 a;
+    final /* synthetic */ iz2 b;
+    final /* synthetic */ y12.a c;
+    final /* synthetic */ ap3 d;
 
-    String e();
+    vo3(x12 x12Var, iz2 iz2Var, y12.a aVar, ap3 ap3Var) {
+        this.a = x12Var;
+        this.b = iz2Var;
+        this.c = aVar;
+        this.d = ap3Var;
+    }
 
-    String f();
-
-    String j();
-
-    String k();
-
-    int l(String str);
-
-    List m(String str, String str2);
-
-    Map n(String str, String str2, boolean z);
-
-    void o(Bundle bundle);
-
-    void p(String str, String str2, Bundle bundle);
-
-    void q(String str);
-
-    void r(String str, String str2, Bundle bundle);
-
-    void s(String str);
+    @Override // x12.a
+    public final void a(Status status) {
+        if (!status.q0()) {
+            this.b.b(c6.a(status));
+        } else {
+            this.b.c(this.c.a(this.a.b(0L, TimeUnit.MILLISECONDS)));
+        }
+    }
 }

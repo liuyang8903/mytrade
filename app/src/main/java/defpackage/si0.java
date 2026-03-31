@@ -1,23 +1,11 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import dalvik.system.DelegateLastClassLoader;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class si0 extends ze2 {
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public si0(t52 t52Var) {
-        super(t52Var);
-        v11.e(t52Var, "database");
-    }
-
-    protected abstract void i(lk2 lk2Var, Object obj);
-
-    public final void j(Object obj) {
-        lk2 b = b();
-        try {
-            i(b, obj);
-            b.f0();
-        } finally {
-            h(b);
-        }
+public abstract /* synthetic */ class si0 {
+    public static /* synthetic */ DelegateLastClassLoader a(String str, ClassLoader classLoader) {
+        return new DelegateLastClassLoader(str, classLoader);
     }
 }

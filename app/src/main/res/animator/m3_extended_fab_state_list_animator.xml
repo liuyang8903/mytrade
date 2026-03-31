@@ -7,12 +7,12 @@
             <set>
                 <objectAnimator
                     android:duration="@integer/mtrl_btn_anim_duration_ms"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_pressed_container_elevation"
+                    android:valueTo="@dimen/m3_extended_fab_translation_z_pressed"
                     android:valueType="floatType"
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_elevation"
+                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -23,12 +23,12 @@
             <set>
                 <objectAnimator
                     android:duration="@integer/mtrl_btn_anim_duration_ms"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_hover_container_elevation"
+                    android:valueTo="@dimen/m3_extended_fab_translation_z_hovered"
                     android:valueType="floatType"
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_elevation"
+                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -39,12 +39,12 @@
             <set>
                 <objectAnimator
                     android:duration="@integer/mtrl_btn_anim_duration_ms"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_focus_container_elevation"
+                    android:valueTo="@dimen/m3_extended_fab_translation_z_focused"
                     android:valueType="floatType"
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_elevation"
+                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -53,13 +53,13 @@
             <set>
                 <objectAnimator
                     android:duration="@integer/mtrl_btn_anim_duration_ms"
-                    android:valueTo="@dimen/mtrl_extended_fab_translation_z_base"
+                    android:valueTo="@dimen/m3_extended_fab_translation_z_base"
                     android:valueType="floatType"
                     android:propertyName="translationZ"
                     android:startDelay="@integer/mtrl_btn_anim_delay_ms"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_elevation"
+                    android:valueTo="@dimen/m3_comp_extended_fab_primary_container_container_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>
@@ -68,12 +68,12 @@
             <set>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/mtrl_extended_fab_disabled_translation_z"
+                    android:valueTo="@dimen/m3_extended_fab_disabled_translation_z"
                     android:valueType="floatType"
                     android:propertyName="translationZ"/>
                 <objectAnimator
                     android:duration="0"
-                    android:valueTo="@dimen/mtrl_extended_fab_disabled_elevation"
+                    android:valueTo="@dimen/m3_extended_fab_disabled_elevation"
                     android:valueType="floatType"
                     android:propertyName="elevation"/>
             </set>

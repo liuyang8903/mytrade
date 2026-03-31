@@ -1,67 +1,51 @@
 package defpackage;
 
-import android.R;
-import android.content.Context;
-import android.os.Build;
-import android.view.Window;
-import net.metaquotes.channels.ChatMessage;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class xg0 {
-    public static void a(Window window, boolean z, Integer num, Integer num2) {
-        boolean z2 = num == null || num.intValue() == 0;
-        boolean z3 = num2 == null || num2.intValue() == 0;
-        if (z2 || z3) {
-            int b = gd1.b(window.getContext(), R.attr.colorBackground, -16777216);
-            if (z2) {
-                num = Integer.valueOf(b);
+public final class xg0 implements y72 {
+    private static final Object c = new Object();
+    private volatile y72 a;
+    private volatile Object b = c;
+
+    private xg0(y72 y72Var) {
+        this.a = y72Var;
+    }
+
+    public static y72 a(y72 y72Var) {
+        w42.b(y72Var);
+        return y72Var instanceof xg0 ? y72Var : new xg0(y72Var);
+    }
+
+    public static Object b(Object obj, Object obj2) {
+        if (obj == c) {
+            return obj2;
+        }
+        if (obj == obj2) {
+            return obj2;
+        }
+        throw new IllegalStateException("Scoped provider was invoked recursively returning different results: " + obj + " & " + obj2 + ". This is likely due to a circular dependency.");
+    }
+
+    @Override // defpackage.y72
+    public Object get() {
+        Object obj;
+        Object obj2 = this.b;
+        Object obj3 = c;
+        if (obj2 != obj3) {
+            return obj2;
+        }
+        synchronized (this) {
+            try {
+                obj = this.b;
+                if (obj == obj3) {
+                    obj = this.a.get();
+                    this.b = b(this.b, obj);
+                    this.a = null;
+                }
+            } catch (Throwable th) {
+                throw th;
             }
-            if (z3) {
-                num2 = Integer.valueOf(b);
-            }
         }
-        f03.b(window, !z);
-        int c = c(window.getContext(), z);
-        int b2 = b(window.getContext(), z);
-        window.setStatusBarColor(c);
-        window.setNavigationBarColor(b2);
-        f(window, d(c, gd1.i(num.intValue())));
-        e(window, d(b2, gd1.i(num2.intValue())));
-    }
-
-    private static int b(Context context, boolean z) {
-        if (z && Build.VERSION.SDK_INT < 27) {
-            return z10.k(gd1.b(context, R.attr.navigationBarColor, -16777216), ChatMessage.IS_IMAGE);
-        }
-        if (z) {
-            return 0;
-        }
-        return gd1.b(context, R.attr.navigationBarColor, -16777216);
-    }
-
-    private static int c(Context context, boolean z) {
-        if (z && Build.VERSION.SDK_INT < 23) {
-            return z10.k(gd1.b(context, R.attr.statusBarColor, -16777216), ChatMessage.IS_IMAGE);
-        }
-        if (z) {
-            return 0;
-        }
-        return gd1.b(context, R.attr.statusBarColor, -16777216);
-    }
-
-    private static boolean d(int i, boolean z) {
-        if (gd1.i(i)) {
-            return true;
-        }
-        return i == 0 && z;
-    }
-
-    public static void e(Window window, boolean z) {
-        f03.a(window, window.getDecorView()).c(z);
-    }
-
-    public static void f(Window window, boolean z) {
-        f03.a(window, window.getDecorView()).d(z);
+        return obj;
     }
 }

@@ -10,7 +10,6 @@
     <LinearLayout
         android:orientation="vertical"
         android:id="@+id/focus_patch_histoiry"
-        android:background="@color/background"
         android:focusable="true"
         android:focusableInTouchMode="true"
         android:layout_width="match_parent"
@@ -37,6 +36,7 @@
             android:id="@+id/trades"
             android:background="@color/trade_background"
             android:visibility="gone"
+            android:clipToPadding="false"
             android:layout_width="match_parent"
             android:layout_height="0px"
             android:scrollingCache="true"

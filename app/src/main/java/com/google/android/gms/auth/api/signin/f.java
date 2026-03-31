@@ -1,17 +1,17 @@
 package com.google.android.gms.auth.api.signin;
 
-import defpackage.c52;
-import defpackage.gu0;
-import defpackage.qt1;
+import defpackage.ky0;
+import defpackage.xe2;
+import defpackage.y12;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class f implements qt1.a {
+final class f implements y12.a {
     /* synthetic */ f(byte[] bArr) {
     }
 
-    @Override // qt1.a
-    public final /* synthetic */ Object a(c52 c52Var) {
-        return ((gu0) c52Var).a();
+    @Override // y12.a
+    public final /* synthetic */ Object a(xe2 xe2Var) {
+        return ((ky0) xe2Var).a();
     }
 }

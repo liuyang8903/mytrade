@@ -3,19 +3,19 @@ package com.google.android.gms.measurement.internal;
 import android.content.ServiceConnection;
 import android.net.Uri;
 import android.os.Bundle;
-import defpackage.e50;
-import defpackage.eg3;
+import defpackage.iw3;
+import defpackage.k60;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class y3 implements Runnable {
-    final /* synthetic */ eg3 m;
+    final /* synthetic */ iw3 m;
     final /* synthetic */ ServiceConnection n;
     final /* synthetic */ z3 o;
 
-    y3(z3 z3Var, eg3 eg3Var, ServiceConnection serviceConnection) {
+    y3(z3 z3Var, iw3 iw3Var, ServiceConnection serviceConnection) {
         this.o = z3Var;
-        this.m = eg3Var;
+        this.m = iw3Var;
         this.n = serviceConnection;
     }
 
@@ -25,14 +25,14 @@ final class y3 implements Runnable {
         z3 z3Var = this.o;
         a4 a4Var = z3Var.b;
         str = z3Var.a;
-        eg3 eg3Var = this.m;
+        iw3 iw3Var = this.m;
         ServiceConnection serviceConnection = this.n;
         a4Var.a.a().h();
         Bundle bundle = new Bundle();
         bundle.putString("package_name", str);
         Bundle bundle2 = null;
         try {
-            Bundle a = eg3Var.a(bundle);
+            Bundle a = iw3Var.a(bundle);
             if (a == null) {
                 a4Var.a.b().r().a("Install Referrer Service returned a null response");
             } else {
@@ -79,6 +79,6 @@ final class y3 implements Runnable {
                 }
             }
         }
-        e50.b().c(a4Var.a.f(), serviceConnection);
+        k60.b().c(a4Var.a.f(), serviceConnection);
     }
 }

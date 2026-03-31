@@ -1,35 +1,39 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.pm.PackageInfo;
-import android.content.pm.Signature;
-import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
+import android.graphics.drawable.Animatable2;
+import android.graphics.drawable.Drawable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class c5 {
-    public static byte[] a(Context context, String str) {
-        MessageDigest b;
-        PackageInfo e = g53.a(context).e(str, 64);
-        Signature[] signatureArr = e.signatures;
-        if (signatureArr == null || signatureArr.length != 1 || (b = b("SHA1")) == null) {
-            return null;
+    Animatable2.AnimationCallback a;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends Animatable2.AnimationCallback {
+        a() {
         }
-        return b.digest(e.signatures[0].toByteArray());
+
+        @Override // android.graphics.drawable.Animatable2.AnimationCallback
+        public void onAnimationEnd(Drawable drawable) {
+            c5.this.b(drawable);
+        }
+
+        @Override // android.graphics.drawable.Animatable2.AnimationCallback
+        public void onAnimationStart(Drawable drawable) {
+            c5.this.c(drawable);
+        }
     }
 
-    public static MessageDigest b(String str) {
-        MessageDigest messageDigest;
-        for (int i = 0; i < 2; i++) {
-            try {
-                messageDigest = MessageDigest.getInstance(str);
-            } catch (NoSuchAlgorithmException unused) {
-            }
-            if (messageDigest != null) {
-                return messageDigest;
-            }
+    Animatable2.AnimationCallback a() {
+        if (this.a == null) {
+            this.a = new a();
         }
-        return null;
+        return this.a;
+    }
+
+    public void b(Drawable drawable) {
+    }
+
+    public void c(Drawable drawable) {
     }
 }

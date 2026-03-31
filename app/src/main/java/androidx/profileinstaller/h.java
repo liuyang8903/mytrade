@@ -4,7 +4,7 @@ import android.content.Context;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.Build;
-import defpackage.q42;
+import defpackage.ke2;
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
 import java.io.File;
@@ -12,21 +12,21 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class h {
-    private static final q42 a = q42.s();
+    private static final ke2 a = ke2.w();
     private static final Object b = new Object();
     private static c c = null;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         static PackageInfo a(PackageManager packageManager, Context context) {
             return packageManager.getPackageInfo(context.getPackageName(), PackageManager.PackageInfoFlags.of(0L));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         final int a;
         final int b;
@@ -87,7 +87,7 @@ public abstract class h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class c {
         final int a;
         private final boolean b;
@@ -110,16 +110,16 @@ public abstract class h {
     private static c b(int i, boolean z, boolean z2, boolean z3) {
         c cVar = new c(i, z, z2, z3);
         c = cVar;
-        a.o(cVar);
+        a.s(cVar);
         return c;
     }
 
-    /* JADX WARN: Can't wrap try/catch for region: R(17:33|34|35|(2:75|76)(1:37)|38|(8:45|(1:49)|(1:68)(1:56)|57|(2:64|65)|61|62|63)|(1:72)(1:(1:74))|(1:49)|(1:51)|68|57|(1:59)|64|65|61|62|63) */
-    /* JADX WARN: Code restructure failed: missing block: B:67:0x00fc, code lost:
+    /* JADX WARN: Can't wrap try/catch for region: R(20:23|(1:89)(1:27)|28|(1:88)(1:32)|33|34|35|(2:74|75)(1:37)|38|(8:45|(1:49)|(1:56)|57|(2:64|65)|61|62|63)|(1:71)(1:(1:73))|(1:49)|(3:51|54|56)|57|(1:59)|64|65|61|62|63) */
+    /* JADX WARN: Code restructure failed: missing block: B:67:0x00fa, code lost:
     
         r14 = 196608;
      */
-    /* JADX WARN: Code restructure failed: missing block: B:70:0x00c7, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:69:0x00c7, code lost:
     
         r5 = 327680;
      */
@@ -129,7 +129,7 @@ public abstract class h {
     */
     static androidx.profileinstaller.h.c c(android.content.Context r19, boolean r20) {
         /*
-            Method dump skipped, instructions count: 278
+            Method dump skipped, instructions count: 276
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.profileinstaller.h.c(android.content.Context, boolean):androidx.profileinstaller.h$c");

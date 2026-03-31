@@ -1,36 +1,18 @@
 package defpackage;
 
-import android.window.BackEvent;
+import android.app.Application;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class x5 {
+final class x5 {
     public static final x5 a = new x5();
 
     private x5() {
     }
 
-    public final BackEvent a(float f, float f2, float f3, int i) {
-        return new BackEvent(f, f2, f3, i);
-    }
-
-    public final float b(BackEvent backEvent) {
-        v11.e(backEvent, "backEvent");
-        return backEvent.getProgress();
-    }
-
-    public final int c(BackEvent backEvent) {
-        v11.e(backEvent, "backEvent");
-        return backEvent.getSwipeEdge();
-    }
-
-    public final float d(BackEvent backEvent) {
-        v11.e(backEvent, "backEvent");
-        return backEvent.getTouchX();
-    }
-
-    public final float e(BackEvent backEvent) {
-        v11.e(backEvent, "backEvent");
-        return backEvent.getTouchY();
+    public final String a() {
+        String processName = Application.getProcessName();
+        k61.d(processName, "getProcessName(...)");
+        return processName;
     }
 }

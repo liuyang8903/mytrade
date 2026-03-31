@@ -1,34 +1,34 @@
 package androidx.transition;
 
 import androidx.transition.Transition;
-import defpackage.tr2;
+import defpackage.k43;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class v implements Transition.f {
-    @Override // androidx.transition.Transition.f
+public abstract class v implements Transition.g {
+    @Override // androidx.transition.Transition.g
     public /* synthetic */ void c(Transition transition, boolean z) {
-        tr2.a(this, transition, z);
+        k43.a(this, transition, z);
     }
 
-    @Override // androidx.transition.Transition.f
+    @Override // androidx.transition.Transition.g
     public /* synthetic */ void f(Transition transition, boolean z) {
-        tr2.b(this, transition, z);
+        k43.b(this, transition, z);
     }
 
-    @Override // androidx.transition.Transition.f
+    @Override // androidx.transition.Transition.g
     public void a(Transition transition) {
     }
 
-    @Override // androidx.transition.Transition.f
+    @Override // androidx.transition.Transition.g
     public void b(Transition transition) {
     }
 
-    @Override // androidx.transition.Transition.f
+    @Override // androidx.transition.Transition.g
     public void e(Transition transition) {
     }
 
-    @Override // androidx.transition.Transition.f
+    @Override // androidx.transition.Transition.g
     public void g(Transition transition) {
     }
 }

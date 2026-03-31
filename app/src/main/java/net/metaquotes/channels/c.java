@@ -4,25 +4,25 @@ import android.text.format.Formatter;
 import android.view.View;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.cf0;
-import defpackage.m21;
-import defpackage.p12;
-import defpackage.pq1;
+import defpackage.c71;
+import defpackage.ih0;
+import defpackage.ma2;
+import defpackage.qy1;
+import defpackage.za2;
 import java.io.File;
 import java.util.Objects;
 import net.metaquotes.channels.ChatDownloadButtonNew;
 import net.metaquotes.channels.c;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class c extends m21 {
-    private final cf0 e;
-    private final d2 f;
+public class c extends c71 {
+    private final ih0 e;
+    private final e2 f;
     private final DownloadDispatcher g;
-    private pq1 h;
+    private qy1 h;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class a extends RecyclerView.d0 {
         private final ChatDownloadButtonNew u;
         private final TextView v;
@@ -30,9 +30,9 @@ public class c extends m21 {
 
         public a(View view) {
             super(view);
-            this.u = (ChatDownloadButtonNew) view.findViewById(c12.N0);
-            this.v = (TextView) view.findViewById(c12.o1);
-            this.w = (TextView) view.findViewById(c12.p1);
+            this.u = (ChatDownloadButtonNew) view.findViewById(ma2.I0);
+            this.v = (TextView) view.findViewById(ma2.j1);
+            this.w = (TextView) view.findViewById(ma2.k1);
         }
 
         private void R(MessageAttachment messageAttachment) {
@@ -90,13 +90,13 @@ public class c extends m21 {
                 formatShortFileSize = Formatter.formatShortFileSize(this.a.getContext(), Math.max(fileState, 0)) + " / " + formatShortFileSize;
             }
             this.w.setText(formatShortFileSize);
-            this.a.setOnClickListener(new View.OnClickListener() { // from class: d9
+            this.a.setOnClickListener(new View.OnClickListener() { // from class: a9
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     c.a.this.S(c, messageAttachment, view);
                 }
             });
-            this.a.setOnLongClickListener(new View.OnLongClickListener() { // from class: e9
+            this.a.setOnLongClickListener(new View.OnLongClickListener() { // from class: b9
                 @Override // android.view.View.OnLongClickListener
                 public final boolean onLongClick(View view) {
                     boolean T;
@@ -112,33 +112,33 @@ public class c extends m21 {
         }
     }
 
-    public c(d2 d2Var, cf0 cf0Var, DownloadDispatcher downloadDispatcher) {
-        this.f = d2Var;
-        this.e = cf0Var;
+    public c(e2 e2Var, ih0 ih0Var, DownloadDispatcher downloadDispatcher) {
+        this.f = e2Var;
+        this.e = ih0Var;
         this.g = downloadDispatcher;
     }
 
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     protected int O(int i) {
-        return p12.N;
+        return za2.M;
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: X, reason: merged with bridge method [inline-methods] */
     public boolean I(MessageAttachment messageAttachment, MessageAttachment messageAttachment2) {
         return messageAttachment.getFileSize() == messageAttachment2.getFileSize() && (messageAttachment.getFileName() != null && messageAttachment.getFileName().equals(messageAttachment2.getFileName())) && messageAttachment.getFileState() == messageAttachment2.getFileState() && Objects.equals(messageAttachment.getFile(), messageAttachment2.getFile());
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: Y, reason: merged with bridge method [inline-methods] */
     public boolean J(MessageAttachment messageAttachment, MessageAttachment messageAttachment2) {
         return messageAttachment.getId() == messageAttachment2.getId();
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: Z, reason: merged with bridge method [inline-methods] */
     public void P(a aVar, MessageAttachment messageAttachment) {
         if (messageAttachment != null) {
@@ -147,14 +147,14 @@ public class c extends m21 {
     }
 
     /* JADX INFO: Access modifiers changed from: protected */
-    @Override // defpackage.m21
+    @Override // defpackage.c71
     /* renamed from: a0, reason: merged with bridge method [inline-methods] */
     public a R(View view, int i) {
         return new a(view);
     }
 
-    public c b0(pq1 pq1Var) {
-        this.h = pq1Var;
+    public c b0(qy1 qy1Var) {
+        this.h = qy1Var;
         return this;
     }
 }

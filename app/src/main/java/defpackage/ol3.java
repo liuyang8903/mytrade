@@ -1,42 +1,33 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ol3 extends br3 implements ns3 {
-    private static final ol3 zza;
-    private int zze;
-    private String zzf = "";
-    private String zzg = "";
-    private al3 zzh;
-
-    static {
-        ol3 ol3Var = new ol3();
-        zza = ol3Var;
-        br3.u(ol3.class, ol3Var);
-    }
-
-    private ol3() {
-    }
-
-    @Override // defpackage.br3
-    protected final Object y(int i, Object obj, Object obj2) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+public abstract class ol3 {
+    public static final Object a(s80 s80Var) {
+        Object e;
+        f90 context = s80Var.getContext();
+        x71.f(context);
+        s80 c = l61.c(s80Var);
+        xf0 xf0Var = c instanceof xf0 ? (xf0) c : null;
+        if (xf0Var == null) {
+            e = b83.a;
+        } else {
+            if (xf0Var.p.o0(context)) {
+                xf0Var.m(context, b83.a);
+            } else {
+                nl3 nl3Var = new nl3();
+                f90 U = context.U(nl3Var);
+                b83 b83Var = b83.a;
+                xf0Var.m(U, b83Var);
+                if (nl3Var.n) {
+                    e = yf0.c(xf0Var) ? l61.e() : b83Var;
+                }
+            }
+            e = l61.e();
         }
-        if (i2 == 2) {
-            return br3.t(zza, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001ဈ\u0000\u0002ဈ\u0001\u0003ဉ\u0002", new Object[]{"zze", "zzf", "zzg", "zzh"});
+        if (e == l61.e()) {
+            jc0.c(s80Var);
         }
-        if (i2 == 3) {
-            return new ol3();
-        }
-        wk3 wk3Var = null;
-        if (i2 == 4) {
-            return new nl3(wk3Var);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zza;
+        return e == l61.e() ? e : b83.a;
     }
 }

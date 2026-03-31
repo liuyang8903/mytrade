@@ -2,10 +2,10 @@ package com.google.firebase.messaging;
 
 import android.text.TextUtils;
 import android.util.Log;
-import defpackage.sp1;
+import defpackage.rx1;
 import java.util.regex.Pattern;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class d0 {
     private static final Pattern d = Pattern.compile("[a-zA-Z0-9-_.~%]{1,900}");
@@ -62,6 +62,6 @@ final class d0 {
     }
 
     public int hashCode() {
-        return sp1.b(this.b, this.a);
+        return rx1.b(this.b, this.a);
     }
 }

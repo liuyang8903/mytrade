@@ -1,15 +1,42 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.bx0;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class u52 {
-    public static final u52 a = new u52();
+abstract /* synthetic */ class u52 {
+    static final /* synthetic */ int[] a;
 
-    private u52() {
-    }
-
-    public static final String a(String str) {
-        v11.e(str, "hash");
-        return "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '" + str + "')";
+    static {
+        int[] iArr = new int[bx0.d.values().length];
+        a = iArr;
+        try {
+            iArr[bx0.d.NEW_MUTABLE_INSTANCE.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            a[bx0.d.NEW_BUILDER.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            a[bx0.d.BUILD_MESSAGE_INFO.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            a[bx0.d.GET_DEFAULT_INSTANCE.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            a[bx0.d.GET_PARSER.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            a[bx0.d.GET_MEMOIZED_IS_INITIALIZED.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            a[bx0.d.SET_MEMOIZED_IS_INITIALIZED.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
     }
 }

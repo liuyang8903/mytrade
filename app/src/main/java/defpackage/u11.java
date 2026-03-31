@@ -1,28 +1,24 @@
 package defpackage;
 
-import defpackage.xw1;
+import android.os.IBinder;
+import android.os.IInterface;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class u11 implements m41 {
-    public static final u11 a = new u11();
-    private static final fc2 b = new yw1("kotlin.Int", xw1.f.a);
+public interface u11 extends IInterface {
 
-    private u11() {
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a extends av3 implements u11 {
+        public a() {
+            super("com.google.android.gms.dynamic.IObjectWrapper");
+        }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return b;
-    }
-
-    @Override // defpackage.sc2
-    public /* bridge */ /* synthetic */ void c(ei0 ei0Var, Object obj) {
-        e(ei0Var, ((Number) obj).intValue());
-    }
-
-    public void e(ei0 ei0Var, int i) {
-        v11.e(ei0Var, "encoder");
-        ei0Var.q(i);
+        public static u11 g(IBinder iBinder) {
+            if (iBinder == null) {
+                return null;
+            }
+            IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.dynamic.IObjectWrapper");
+            return queryLocalInterface instanceof u11 ? (u11) queryLocalInterface : new wu3(iBinder);
+        }
     }
 }

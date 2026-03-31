@@ -8,30 +8,29 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.widget.GridView;
 import android.widget.ListAdapter;
-import defpackage.az2;
-import defpackage.b0;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.jt1;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.j12;
+import defpackage.la2;
+import defpackage.vc3;
 import java.util.Calendar;
-import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class MaterialCalendarGridView extends GridView {
     private final Calendar m;
     private final boolean n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends e0 {
         a() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.q0(null);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.w0(null);
         }
     }
 
@@ -79,8 +78,8 @@ final class MaterialCalendarGridView extends GridView {
         int d;
         int a3;
         int d2;
+        int width;
         int i;
-        int i2;
         MaterialCalendarGridView materialCalendarGridView = this;
         super.onDraw(canvas);
         k adapter = materialCalendarGridView.getAdapter();
@@ -90,21 +89,19 @@ final class MaterialCalendarGridView extends GridView {
         int min = Math.min(adapter.o(), materialCalendarGridView.getLastVisiblePosition());
         Long item = adapter.getItem(max);
         Long item2 = adapter.getItem(min);
-        Iterator it = dateSelector.r().iterator();
-        while (it.hasNext()) {
-            jt1 jt1Var = (jt1) it.next();
-            Object obj = jt1Var.a;
+        for (j12 j12Var : dateSelector.w()) {
+            Object obj = j12Var.a;
             if (obj == null) {
                 materialCalendarGridView = this;
-            } else if (jt1Var.b != null) {
+            } else if (j12Var.b != null) {
                 Long l = (Long) obj;
                 long longValue = l.longValue();
-                Long l2 = (Long) jt1Var.b;
+                Long l2 = (Long) j12Var.b;
                 long longValue2 = l2.longValue();
                 if (!e(item, item2, l, l2)) {
-                    boolean o = az2.o(materialCalendarGridView);
+                    boolean m = vc3.m(materialCalendarGridView);
                     if (longValue < item.longValue()) {
-                        d = adapter.j(max) ? 0 : !o ? materialCalendarGridView.c(max - 1).getRight() : materialCalendarGridView.c(max - 1).getLeft();
+                        d = adapter.j(max) ? 0 : !m ? materialCalendarGridView.c(max - 1).getRight() : materialCalendarGridView.c(max - 1).getLeft();
                         a2 = max;
                     } else {
                         materialCalendarGridView.m.setTimeInMillis(longValue);
@@ -112,7 +109,7 @@ final class MaterialCalendarGridView extends GridView {
                         d = d(materialCalendarGridView.c(a2));
                     }
                     if (longValue2 > item2.longValue()) {
-                        d2 = adapter.k(min) ? materialCalendarGridView.getWidth() : !o ? materialCalendarGridView.c(min).getRight() : materialCalendarGridView.c(min).getLeft();
+                        d2 = adapter.k(min) ? materialCalendarGridView.getWidth() : !m ? materialCalendarGridView.c(min).getRight() : materialCalendarGridView.c(min).getLeft();
                         a3 = min;
                     } else {
                         materialCalendarGridView.m.setTimeInMillis(longValue2);
@@ -120,35 +117,32 @@ final class MaterialCalendarGridView extends GridView {
                         d2 = d(materialCalendarGridView.c(a3));
                     }
                     int itemId = (int) adapter.getItemId(a2);
-                    int i3 = max;
-                    int i4 = min;
+                    int i2 = max;
+                    int i3 = min;
                     int itemId2 = (int) adapter.getItemId(a3);
                     while (itemId <= itemId2) {
                         int numColumns = materialCalendarGridView.getNumColumns() * itemId;
-                        k kVar = adapter;
                         int numColumns2 = (numColumns + materialCalendarGridView.getNumColumns()) - 1;
                         View c = materialCalendarGridView.c(numColumns);
                         int top = c.getTop() + bVar.a.c();
-                        Iterator it2 = it;
+                        k kVar = adapter;
                         int bottom = c.getBottom() - bVar.a.b();
-                        if (o) {
-                            int i5 = a3 > numColumns2 ? 0 : d2;
-                            int width = numColumns > a2 ? getWidth() : d;
-                            i = i5;
-                            i2 = width;
+                        if (m) {
+                            int i4 = a3 > numColumns2 ? 0 : d2;
+                            width = numColumns > a2 ? getWidth() : d;
+                            i = i4;
                         } else {
                             i = numColumns > a2 ? 0 : d;
-                            i2 = a3 > numColumns2 ? getWidth() : d2;
+                            width = a3 > numColumns2 ? getWidth() : d2;
                         }
-                        canvas.drawRect(i, top, i2, bottom, bVar.h);
+                        canvas.drawRect(i, top, width, bottom, bVar.h);
                         itemId++;
                         materialCalendarGridView = this;
                         adapter = kVar;
-                        it = it2;
                     }
                     materialCalendarGridView = this;
-                    max = i3;
-                    min = i4;
+                    max = i2;
+                    min = i3;
                 }
             }
         }
@@ -168,7 +162,8 @@ final class MaterialCalendarGridView extends GridView {
         if (!super.onKeyDown(i, keyEvent)) {
             return false;
         }
-        if (getSelectedItemPosition() == -1 || getSelectedItemPosition() >= getAdapter().c()) {
+        int selectedItemPosition = getSelectedItemPosition();
+        if (selectedItemPosition == -1 || (selectedItemPosition >= getAdapter().c() && selectedItemPosition <= getAdapter().o())) {
             return true;
         }
         if (19 != i) {
@@ -200,12 +195,12 @@ final class MaterialCalendarGridView extends GridView {
     public MaterialCalendarGridView(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
         this.m = p.r();
-        if (i.R2(getContext())) {
-            setNextFocusLeftId(b12.a);
-            setNextFocusRightId(b12.d);
+        if (i.O2(getContext())) {
+            setNextFocusLeftId(la2.a);
+            setNextFocusRightId(la2.d);
         }
-        this.n = i.T2(getContext());
-        ix2.q0(this, new a());
+        this.n = i.Q2(getContext());
+        ab3.j0(this, new a());
     }
 
     @Override // android.widget.AdapterView

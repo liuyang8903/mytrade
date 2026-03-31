@@ -2,10 +2,11 @@ package defpackage;
 
 import com.google.android.gms.common.api.Status;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class b6 {
-    public static z5 a(Status status) {
-        return status.h0() ? new p42(status) : new z5(status);
+public class b6 implements wt2 {
+    @Override // defpackage.wt2
+    public final Exception a(Status status) {
+        return c6.a(status);
     }
 }

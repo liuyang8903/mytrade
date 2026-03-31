@@ -2,33 +2,36 @@ package defpackage;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import com.google.android.gms.fido.fido2.api.common.zzf;
+import com.google.android.gms.common.server.FavaDiagnosticsEntity;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class vl3 implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        byte[] bArr = null;
-        byte[] bArr2 = null;
+        int L = oi2.L(parcel);
+        int i = 0;
+        String str = null;
+        int i2 = 0;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
             if (v == 1) {
-                bArr = y72.g(parcel, C);
-            } else if (v != 2) {
-                y72.K(parcel, C);
+                i = oi2.E(parcel, C);
+            } else if (v == 2) {
+                str = oi2.p(parcel, C);
+            } else if (v != 3) {
+                oi2.K(parcel, C);
             } else {
-                bArr2 = y72.g(parcel, C);
+                i2 = oi2.E(parcel, C);
             }
         }
-        y72.u(parcel, L);
-        return new zzf(bArr, bArr2);
+        oi2.u(parcel, L);
+        return new FavaDiagnosticsEntity(i, str, i2);
     }
 
     @Override // android.os.Parcelable.Creator
     public final /* synthetic */ Object[] newArray(int i) {
-        return new zzf[i];
+        return new FavaDiagnosticsEntity[i];
     }
 }

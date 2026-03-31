@@ -8,10 +8,10 @@ import android.view.View;
 import android.widget.FrameLayout;
 import com.google.android.gms.common.api.Scope;
 import com.google.android.gms.common.internal.zaaa;
-import defpackage.b42;
-import defpackage.i22;
+import defpackage.sb2;
+import defpackage.ud2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class SignInButton extends FrameLayout implements View.OnClickListener {
     private int m;
@@ -30,7 +30,7 @@ public final class SignInButton extends FrameLayout implements View.OnClickListe
         }
         try {
             this.o = com.google.android.gms.common.internal.l.c(context, this.m, this.n);
-        } catch (b42.a unused) {
+        } catch (ud2.a unused) {
             Log.w("SignInButton", "Sign in button not found, using placeholder instead");
             int i = this.m;
             int i2 = this.n;
@@ -89,10 +89,10 @@ public final class SignInButton extends FrameLayout implements View.OnClickListe
     public SignInButton(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
         this.p = null;
-        TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, i22.b, 0, 0);
+        TypedArray obtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, sb2.b, 0, 0);
         try {
-            this.m = obtainStyledAttributes.getInt(i22.c, 0);
-            this.n = obtainStyledAttributes.getInt(i22.d, 2);
+            this.m = obtainStyledAttributes.getInt(sb2.c, 0);
+            this.n = obtainStyledAttributes.getInt(sb2.d, 2);
             obtainStyledAttributes.recycle();
             a(this.m, this.n);
         } catch (Throwable th) {

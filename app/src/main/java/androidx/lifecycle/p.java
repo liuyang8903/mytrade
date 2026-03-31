@@ -1,12 +1,12 @@
 package androidx.lifecycle;
 
-import defpackage.a8;
-import defpackage.cb0;
-import defpackage.g03;
-import defpackage.j10;
-import defpackage.o61;
-import defpackage.v11;
-import defpackage.yi2;
+import defpackage.ad0;
+import defpackage.he3;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.nb1;
+import defpackage.vu2;
+import defpackage.x7;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
@@ -16,7 +16,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class p {
     public static final p a = new p();
@@ -29,8 +29,8 @@ public final class p {
     private final f a(Constructor constructor, Object obj) {
         try {
             Object newInstance = constructor.newInstance(obj);
-            v11.b(newInstance);
-            g03.a(newInstance);
+            k61.b(newInstance);
+            he3.a(newInstance);
             return null;
         } catch (IllegalAccessException e) {
             throw new RuntimeException(e);
@@ -47,19 +47,19 @@ public final class p {
             Package r0 = cls.getPackage();
             String canonicalName = cls.getCanonicalName();
             String name = r0 != null ? r0.getName() : "";
-            v11.b(name);
+            k61.b(name);
             if (name.length() != 0) {
-                v11.b(canonicalName);
+                k61.b(canonicalName);
                 canonicalName = canonicalName.substring(name.length() + 1);
-                v11.d(canonicalName, "substring(...)");
+                k61.d(canonicalName, "substring(...)");
             }
-            v11.b(canonicalName);
+            k61.b(canonicalName);
             String c2 = c(canonicalName);
             if (name.length() != 0) {
                 c2 = name + '.' + c2;
             }
             Class<?> cls2 = Class.forName(c2);
-            v11.c(cls2, "null cannot be cast to non-null type java.lang.Class<out androidx.lifecycle.GeneratedAdapter>");
+            k61.c(cls2, "null cannot be cast to non-null type java.lang.Class<out androidx.lifecycle.GeneratedAdapter>");
             Constructor declaredConstructor = cls2.getDeclaredConstructor(cls);
             if (!declaredConstructor.isAccessible()) {
                 declaredConstructor.setAccessible(true);
@@ -73,8 +73,8 @@ public final class p {
     }
 
     public static final String c(String str) {
-        v11.e(str, "className");
-        return yi2.x(str, ".", "_", false, 4, null) + "_LifecycleAdapter";
+        k61.e(str, "className");
+        return vu2.D(str, ".", "_", false, 4, null) + "_LifecycleAdapter";
     }
 
     private final int d(Class cls) {
@@ -89,18 +89,18 @@ public final class p {
     }
 
     private final boolean e(Class cls) {
-        return cls != null && o61.class.isAssignableFrom(cls);
+        return cls != null && nb1.class.isAssignableFrom(cls);
     }
 
     public static final l f(Object obj) {
-        v11.e(obj, "object");
+        k61.e(obj, "object");
         boolean z = obj instanceof l;
-        boolean z2 = obj instanceof cb0;
+        boolean z2 = obj instanceof ad0;
         if (z && z2) {
-            return new c((cb0) obj, (l) obj);
+            return new c((ad0) obj, (l) obj);
         }
         if (z2) {
-            return new c((cb0) obj, null);
+            return new c((ad0) obj, null);
         }
         if (z) {
             return (l) obj;
@@ -111,7 +111,7 @@ public final class p {
             return new u(obj);
         }
         Object obj2 = c.get(cls);
-        v11.b(obj2);
+        k61.b(obj2);
         List list = (List) obj2;
         if (list.size() == 1) {
             pVar.a((Constructor) list.get(0), obj);
@@ -133,7 +133,7 @@ public final class p {
         }
         Constructor b2 = b(cls);
         if (b2 != null) {
-            c.put(cls, j10.d(b2));
+            c.put(cls, j20.d(b2));
             return 2;
         }
         if (a.c.d(cls)) {
@@ -141,21 +141,21 @@ public final class p {
         }
         Class superclass = cls.getSuperclass();
         if (e(superclass)) {
-            v11.b(superclass);
+            k61.b(superclass);
             if (d(superclass) == 1) {
                 return 1;
             }
             Object obj = c.get(superclass);
-            v11.b(obj);
+            k61.b(obj);
             arrayList = new ArrayList((Collection) obj);
         } else {
             arrayList = null;
         }
-        Iterator a2 = a8.a(cls.getInterfaces());
+        Iterator a2 = x7.a(cls.getInterfaces());
         while (a2.hasNext()) {
             Class cls2 = (Class) a2.next();
             if (e(cls2)) {
-                v11.b(cls2);
+                k61.b(cls2);
                 if (d(cls2) == 1) {
                     return 1;
                 }
@@ -163,7 +163,7 @@ public final class p {
                     arrayList = new ArrayList();
                 }
                 Object obj2 = c.get(cls2);
-                v11.b(obj2);
+                k61.b(obj2);
                 arrayList.addAll((Collection) obj2);
             }
         }

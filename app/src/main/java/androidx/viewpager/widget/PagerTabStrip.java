@@ -9,9 +9,9 @@ import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewConfiguration;
-import defpackage.c70;
+import defpackage.i80;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class PagerTabStrip extends PagerTitleStrip {
     private int C;
@@ -31,7 +31,7 @@ public class PagerTabStrip extends PagerTitleStrip {
     private float Q;
     private int R;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         a() {
         }
@@ -42,7 +42,7 @@ public class PagerTabStrip extends PagerTitleStrip {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements View.OnClickListener {
         b() {
         }
@@ -203,7 +203,7 @@ public class PagerTabStrip extends PagerTitleStrip {
     }
 
     public void setTabIndicatorColorResource(int i) {
-        setTabIndicatorColor(c70.c(getContext(), i));
+        setTabIndicatorColor(i80.c(getContext(), i));
     }
 
     @Override // androidx.viewpager.widget.PagerTitleStrip

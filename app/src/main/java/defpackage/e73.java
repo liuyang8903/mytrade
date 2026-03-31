@@ -1,20 +1,23 @@
 package defpackage;
 
-import com.google.android.gms.signin.internal.zak;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class e73 implements Runnable {
-    final /* synthetic */ zak m;
-    final /* synthetic */ g73 n;
+public final class e73 extends a62 implements j91 {
+    public static final e73 c = new e73();
 
-    e73(g73 g73Var, zak zakVar) {
-        this.n = g73Var;
-        this.m = zakVar;
+    private e73() {
+        super(di.A(c73.m));
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        g73.X(this.n, this.m);
+    @Override // defpackage.f
+    public /* bridge */ /* synthetic */ int e(Object obj) {
+        he3.a(obj);
+        throw null;
+    }
+
+    @Override // defpackage.a62
+    public /* bridge */ /* synthetic */ void f(k50 k50Var, Object obj, int i) {
+        he3.a(obj);
+        throw null;
     }
 }

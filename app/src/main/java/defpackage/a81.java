@@ -1,29 +1,21 @@
 package defpackage;
 
-import android.os.Bundle;
-import java.io.FileDescriptor;
-import java.io.PrintWriter;
+import android.app.job.JobInfo;
+import android.app.job.JobScheduler;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class a81 {
+final class a81 {
+    public static final a81 a = new a81();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface a {
-        void a(z71 z71Var);
-
-        void b(z71 z71Var, Object obj);
-
-        z71 c(int i, Bundle bundle);
+    private a81() {
     }
 
-    public static a81 b(p61 p61Var) {
-        return new b81(p61Var, ((gy2) p61Var).r());
+    public final List a(JobScheduler jobScheduler) {
+        k61.e(jobScheduler, "jobScheduler");
+        List<JobInfo> allPendingJobs = jobScheduler.getAllPendingJobs();
+        k61.d(allPendingJobs, "getAllPendingJobs(...)");
+        return allPendingJobs;
     }
-
-    public abstract void a(String str, FileDescriptor fileDescriptor, PrintWriter printWriter, String[] strArr);
-
-    public abstract z71 c(int i, Bundle bundle, a aVar);
-
-    public abstract void d();
 }

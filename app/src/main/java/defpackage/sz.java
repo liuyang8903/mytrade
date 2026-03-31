@@ -1,34 +1,16 @@
 package defpackage;
 
-import android.content.res.ColorStateList;
-import android.graphics.PorterDuff;
-import android.graphics.drawable.Drawable;
-import android.widget.CheckedTextView;
+import defpackage.dl0;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class sz {
+public interface sz {
+    List a(List list, dl0.a aVar);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a {
-        static void a(CheckedTextView checkedTextView, ColorStateList colorStateList) {
-            checkedTextView.setCheckMarkTintList(colorStateList);
-        }
+    void b(List list, dl0.a aVar);
 
-        static void b(CheckedTextView checkedTextView, PorterDuff.Mode mode) {
-            checkedTextView.setCheckMarkTintMode(mode);
-        }
-    }
+    List c(List list);
 
-    public static Drawable a(CheckedTextView checkedTextView) {
-        return checkedTextView.getCheckMarkDrawable();
-    }
-
-    public static void b(CheckedTextView checkedTextView, ColorStateList colorStateList) {
-        a.a(checkedTextView, colorStateList);
-    }
-
-    public static void c(CheckedTextView checkedTextView, PorterDuff.Mode mode) {
-        a.b(checkedTextView, mode);
-    }
+    List d();
 }

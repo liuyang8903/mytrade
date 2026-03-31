@@ -1,11 +1,25 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface hm0 {
-    void a(String str, Object... objArr);
+public final class hm0 implements do0 {
 
-    void b(String str, Object... objArr);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class a {
+        private static final hm0 a = new hm0();
+    }
 
-    void c(Throwable th, String str, Object... objArr);
+    public static hm0 a() {
+        return a.a;
+    }
+
+    public static String b() {
+        return (String) w42.c(gm0.a(), "Cannot return null from a non-@Nullable @Provides method");
+    }
+
+    @Override // defpackage.y72
+    /* renamed from: c, reason: merged with bridge method [inline-methods] */
+    public String get() {
+        return b();
+    }
 }

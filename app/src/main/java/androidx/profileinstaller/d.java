@@ -10,7 +10,7 @@ import java.util.zip.Deflater;
 import java.util.zip.DeflaterOutputStream;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class d {
     static int a(int i) {
@@ -76,8 +76,8 @@ abstract class d {
             r2 = 2048(0x800, float:2.87E-42)
             byte[] r2 = new byte[r2]     // Catch: java.lang.Throwable -> L2e
             r3 = 0
-            r4 = 0
-            r5 = 0
+            r4 = r3
+            r5 = r4
         Le:
             boolean r6 = r0.finished()     // Catch: java.lang.Throwable -> L2e
             if (r6 != 0) goto L55

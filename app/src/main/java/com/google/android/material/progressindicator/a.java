@@ -8,21 +8,21 @@ import android.os.SystemClock;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.ProgressBar;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.f5;
-import defpackage.gd1;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.qd1;
-import defpackage.r5;
-import defpackage.xo2;
+import defpackage.c5;
+import defpackage.ej1;
+import defpackage.lb2;
+import defpackage.n92;
+import defpackage.pi1;
+import defpackage.s5;
+import defpackage.tb2;
+import defpackage.z03;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a extends ProgressBar {
-    static final int A = b22.O;
+    static final int B = lb2.R;
+    private final c5 A;
     com.google.android.material.progressindicator.b m;
     private int n;
     private boolean o;
@@ -30,18 +30,18 @@ public abstract class a extends ProgressBar {
     private final int q;
     private final int r;
     private long s;
-    r5 t;
+    s5 t;
     private boolean u;
     private int v;
-    private final Runnable w;
+    boolean w;
     private final Runnable x;
-    private final f5 y;
-    private final f5 z;
+    private final Runnable y;
+    private final c5 z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.progressindicator.a$a, reason: collision with other inner class name */
-    class RunnableC0083a implements Runnable {
-        RunnableC0083a() {
+    class RunnableC0078a implements Runnable {
+        RunnableC0078a() {
         }
 
         @Override // java.lang.Runnable
@@ -50,7 +50,7 @@ public abstract class a extends ProgressBar {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -62,25 +62,25 @@ public abstract class a extends ProgressBar {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c extends f5 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c extends c5 {
         c() {
         }
 
-        @Override // defpackage.f5
+        @Override // defpackage.c5
         public void b(Drawable drawable) {
             a.this.setIndeterminate(false);
             a aVar = a.this;
-            aVar.o(aVar.n, a.this.o);
+            aVar.p(aVar.n, a.this.o);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d extends f5 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class d extends c5 {
         d() {
         }
 
-        @Override // defpackage.f5
+        @Override // defpackage.c5
         public void b(Drawable drawable) {
             super.b(drawable);
             if (a.this.u) {
@@ -92,40 +92,40 @@ public abstract class a extends ProgressBar {
     }
 
     protected a(Context context, AttributeSet attributeSet, int i, int i2) {
-        super(qd1.c(context, attributeSet, i, A), attributeSet, i);
+        super(ej1.d(context, attributeSet, i, B), attributeSet, i);
         this.s = -1L;
         this.u = false;
         this.v = 4;
-        this.w = new RunnableC0083a();
-        this.x = new b();
-        this.y = new c();
-        this.z = new d();
+        this.x = new RunnableC0078a();
+        this.y = new b();
+        this.z = new c();
+        this.A = new d();
         Context context2 = getContext();
         this.m = i(context2, attributeSet);
-        TypedArray i3 = xo2.i(context2, attributeSet, j22.h0, i, i2, new int[0]);
-        this.q = i3.getInt(j22.n0, -1);
-        this.r = Math.min(i3.getInt(j22.l0, -1), 1000);
+        TypedArray i3 = z03.i(context2, attributeSet, tb2.S, i, i2, new int[0]);
+        this.q = i3.getInt(tb2.Z, -1);
+        this.r = Math.min(i3.getInt(tb2.X, -1), 1000);
         i3.recycle();
-        this.t = new r5();
+        this.t = new s5();
         this.p = true;
     }
 
-    private g getCurrentDrawingDelegate() {
+    private h getCurrentDrawingDelegate() {
         if (isIndeterminate()) {
             if (getIndeterminateDrawable() == null) {
                 return null;
             }
-            return getIndeterminateDrawable().w();
+            return getIndeterminateDrawable().y();
         }
         if (getProgressDrawable() == null) {
             return null;
         }
-        return getProgressDrawable().x();
+        return getProgressDrawable().D();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void j() {
-        ((f) getCurrentDrawable()).q(false, false, true);
+        ((g) getCurrentDrawable()).s(false, false, true);
         if (m()) {
             setVisibility(4);
         }
@@ -147,24 +147,22 @@ public abstract class a extends ProgressBar {
     }
 
     private void n() {
-        if (getProgressDrawable() != null && getIndeterminateDrawable() != null) {
-            getIndeterminateDrawable().v().d(this.y);
-        }
+        o();
         if (getProgressDrawable() != null) {
-            getProgressDrawable().m(this.z);
+            getProgressDrawable().o(this.A);
         }
         if (getIndeterminateDrawable() != null) {
-            getIndeterminateDrawable().m(this.z);
+            getIndeterminateDrawable().o(this.A);
         }
     }
 
-    private void p() {
+    private void q() {
         if (getIndeterminateDrawable() != null) {
-            getIndeterminateDrawable().s(this.z);
-            getIndeterminateDrawable().v().h();
+            getIndeterminateDrawable().u(this.A);
+            getIndeterminateDrawable().x().h();
         }
         if (getProgressDrawable() != null) {
-            getProgressDrawable().s(this.z);
+            getProgressDrawable().u(this.A);
         }
     }
 
@@ -174,36 +172,56 @@ public abstract class a extends ProgressBar {
     }
 
     public int getHideAnimationBehavior() {
-        return this.m.f;
+        return this.m.h;
     }
 
     public int[] getIndicatorColor() {
-        return this.m.c;
-    }
-
-    public int getIndicatorTrackGapSize() {
-        return this.m.g;
-    }
-
-    public int getShowAnimationBehavior() {
         return this.m.e;
     }
 
+    public int getIndicatorTrackGapSize() {
+        return this.m.i;
+    }
+
+    public int getShowAnimationBehavior() {
+        return this.m.g;
+    }
+
     public int getTrackColor() {
-        return this.m.d;
+        return this.m.f;
     }
 
     public int getTrackCornerRadius() {
         return this.m.b;
     }
 
+    public float getTrackCornerRadiusFraction() {
+        return this.m.c;
+    }
+
     public int getTrackThickness() {
         return this.m.a;
     }
 
+    public int getWaveAmplitude() {
+        return this.m.l;
+    }
+
+    public int getWaveSpeed() {
+        return this.m.m;
+    }
+
+    public int getWavelengthDeterminate() {
+        return this.m.j;
+    }
+
+    public int getWavelengthIndeterminate() {
+        return this.m.k;
+    }
+
     protected void h(boolean z) {
         if (this.p) {
-            ((f) getCurrentDrawable()).q(q(), false, z);
+            ((g) getCurrentDrawable()).s(r(), false, z);
         }
     }
 
@@ -232,42 +250,28 @@ public abstract class a extends ProgressBar {
         return false;
     }
 
-    public void o(int i, boolean z) {
-        if (!isIndeterminate()) {
-            super.setProgress(i);
-            if (getProgressDrawable() == null || z) {
-                return;
-            }
-            getProgressDrawable().jumpToCurrentState();
+    void o() {
+        if (getProgressDrawable() == null || getIndeterminateDrawable() == null) {
             return;
         }
-        if (getProgressDrawable() != null) {
-            this.n = i;
-            this.o = z;
-            this.u = true;
-            if (!getIndeterminateDrawable().isVisible() || this.t.a(getContext().getContentResolver()) == 0.0f) {
-                this.y.b(getIndeterminateDrawable());
-            } else {
-                getIndeterminateDrawable().v().f();
-            }
-        }
+        getIndeterminateDrawable().x().d(this.z);
     }
 
     @Override // android.widget.ProgressBar, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
         n();
-        if (q()) {
+        if (r()) {
             k();
         }
     }
 
     @Override // android.widget.ProgressBar, android.view.View
     protected void onDetachedFromWindow() {
+        removeCallbacks(this.y);
         removeCallbacks(this.x);
-        removeCallbacks(this.w);
-        ((f) getCurrentDrawable()).i();
-        p();
+        ((g) getCurrentDrawable()).j();
+        q();
         super.onDetachedFromWindow();
     }
 
@@ -295,10 +299,16 @@ public abstract class a extends ProgressBar {
         }
     }
 
+    @Override // android.view.View
+    protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        getCurrentDrawingDelegate().g();
+    }
+
     @Override // android.widget.ProgressBar, android.view.View
     protected synchronized void onMeasure(int i, int i2) {
         try {
-            g currentDrawingDelegate = getCurrentDrawingDelegate();
+            h currentDrawingDelegate = getCurrentDrawingDelegate();
             if (currentDrawingDelegate == null) {
                 return;
             }
@@ -320,22 +330,43 @@ public abstract class a extends ProgressBar {
         h(false);
     }
 
-    boolean q() {
-        return ix2.U(this) && getWindowVisibility() == 0 && l();
+    public void p(int i, boolean z) {
+        if (!isIndeterminate()) {
+            super.setProgress(i);
+            if (getProgressDrawable() == null || z) {
+                return;
+            }
+            getProgressDrawable().jumpToCurrentState();
+            return;
+        }
+        if (getProgressDrawable() != null) {
+            this.n = i;
+            this.o = z;
+            this.u = true;
+            if (!getIndeterminateDrawable().isVisible() || this.t.a(getContext().getContentResolver()) == 0.0f) {
+                this.z.b(getIndeterminateDrawable());
+            } else {
+                getIndeterminateDrawable().x().f();
+            }
+        }
     }
 
-    public void setAnimatorDurationScaleProvider(r5 r5Var) {
-        this.t = r5Var;
+    boolean r() {
+        return isAttachedToWindow() && getWindowVisibility() == 0 && l();
+    }
+
+    public void setAnimatorDurationScaleProvider(s5 s5Var) {
+        this.t = s5Var;
         if (getProgressDrawable() != null) {
-            getProgressDrawable().o = r5Var;
+            getProgressDrawable().o = s5Var;
         }
         if (getIndeterminateDrawable() != null) {
-            getIndeterminateDrawable().o = r5Var;
+            getIndeterminateDrawable().o = s5Var;
         }
     }
 
     public void setHideAnimationBehavior(int i) {
-        this.m.f = i;
+        this.m.h = i;
         invalidate();
     }
 
@@ -345,17 +376,17 @@ public abstract class a extends ProgressBar {
             if (z == isIndeterminate()) {
                 return;
             }
-            f fVar = (f) getCurrentDrawable();
-            if (fVar != null) {
-                fVar.i();
+            g gVar = (g) getCurrentDrawable();
+            if (gVar != null) {
+                gVar.j();
             }
             super.setIndeterminate(z);
-            f fVar2 = (f) getCurrentDrawable();
-            if (fVar2 != null) {
-                fVar2.q(q(), false, false);
+            g gVar2 = (g) getCurrentDrawable();
+            if (gVar2 != null) {
+                gVar2.s(r(), false, false);
             }
-            if ((fVar2 instanceof i) && q()) {
-                ((i) fVar2).v().g();
+            if ((gVar2 instanceof j) && r()) {
+                ((j) gVar2).x().g();
             }
             this.u = false;
         } catch (Throwable th) {
@@ -363,36 +394,44 @@ public abstract class a extends ProgressBar {
         }
     }
 
+    public void setIndeterminateAnimatorDurationScale(float f) {
+        com.google.android.material.progressindicator.b bVar = this.m;
+        if (bVar.n != f) {
+            bVar.n = f;
+            getIndeterminateDrawable().x().c();
+        }
+    }
+
     @Override // android.widget.ProgressBar
     public void setIndeterminateDrawable(Drawable drawable) {
-        if (drawable == null) {
-            super.setIndeterminateDrawable(null);
+        if (drawable instanceof j) {
+            ((g) drawable).j();
+            super.setIndeterminateDrawable(drawable);
         } else {
-            if (!(drawable instanceof i)) {
+            if (this.w) {
                 throw new IllegalArgumentException("Cannot set framework drawable as indeterminate drawable.");
             }
-            ((f) drawable).i();
             super.setIndeterminateDrawable(drawable);
         }
     }
 
     public void setIndicatorColor(int... iArr) {
         if (iArr.length == 0) {
-            iArr = new int[]{gd1.b(getContext(), c02.u, -1)};
+            iArr = new int[]{pi1.b(getContext(), n92.w, -1)};
         }
         if (Arrays.equals(getIndicatorColor(), iArr)) {
             return;
         }
-        this.m.c = iArr;
-        getIndeterminateDrawable().v().c();
+        this.m.e = iArr;
+        getIndeterminateDrawable().x().c();
         invalidate();
     }
 
     public void setIndicatorTrackGapSize(int i) {
         com.google.android.material.progressindicator.b bVar = this.m;
-        if (bVar.g != i) {
-            bVar.g = i;
-            bVar.e();
+        if (bVar.i != i) {
+            bVar.i = i;
+            bVar.h();
             invalidate();
         }
     }
@@ -402,33 +441,33 @@ public abstract class a extends ProgressBar {
         if (isIndeterminate()) {
             return;
         }
-        o(i, false);
+        p(i, false);
     }
 
     @Override // android.widget.ProgressBar
     public void setProgressDrawable(Drawable drawable) {
-        if (drawable == null) {
-            super.setProgressDrawable(null);
-        } else {
-            if (!(drawable instanceof e)) {
+        if (!(drawable instanceof f)) {
+            if (this.w) {
                 throw new IllegalArgumentException("Cannot set framework drawable as progress drawable.");
             }
-            e eVar = (e) drawable;
-            eVar.i();
-            super.setProgressDrawable(eVar);
-            eVar.B(getProgress() / getMax());
+            super.setProgressDrawable(drawable);
+        } else {
+            f fVar = (f) drawable;
+            fVar.j();
+            super.setProgressDrawable(fVar);
+            fVar.L(getProgress() / getMax());
         }
     }
 
     public void setShowAnimationBehavior(int i) {
-        this.m.e = i;
+        this.m.g = i;
         invalidate();
     }
 
     public void setTrackColor(int i) {
         com.google.android.material.progressindicator.b bVar = this.m;
-        if (bVar.d != i) {
-            bVar.d = i;
+        if (bVar.f != i) {
+            bVar.f = i;
             invalidate();
         }
     }
@@ -437,6 +476,16 @@ public abstract class a extends ProgressBar {
         com.google.android.material.progressindicator.b bVar = this.m;
         if (bVar.b != i) {
             bVar.b = Math.min(i, bVar.a / 2);
+            this.m.d = false;
+            invalidate();
+        }
+    }
+
+    public void setTrackCornerRadiusFraction(float f) {
+        com.google.android.material.progressindicator.b bVar = this.m;
+        if (bVar.c != f) {
+            bVar.c = Math.min(f, 0.5f);
+            this.m.d = true;
             invalidate();
         }
     }
@@ -456,13 +505,52 @@ public abstract class a extends ProgressBar {
         this.v = i;
     }
 
-    @Override // android.widget.ProgressBar
-    public i getIndeterminateDrawable() {
-        return (i) super.getIndeterminateDrawable();
+    public void setWaveAmplitude(int i) {
+        com.google.android.material.progressindicator.b bVar = this.m;
+        if (bVar.l != i) {
+            bVar.l = Math.abs(i);
+            requestLayout();
+        }
+    }
+
+    public void setWaveSpeed(int i) {
+        this.m.m = i;
+        getProgressDrawable().J(this.m.m != 0);
+    }
+
+    public void setWavelength(int i) {
+        setWavelengthDeterminate(i);
+        setWavelengthIndeterminate(i);
+    }
+
+    public void setWavelengthDeterminate(int i) {
+        com.google.android.material.progressindicator.b bVar = this.m;
+        if (bVar.j != i) {
+            bVar.j = Math.abs(i);
+            if (isIndeterminate()) {
+                return;
+            }
+            requestLayout();
+        }
+    }
+
+    public void setWavelengthIndeterminate(int i) {
+        com.google.android.material.progressindicator.b bVar = this.m;
+        if (bVar.k != i) {
+            bVar.k = Math.abs(i);
+            if (isIndeterminate()) {
+                requestLayout();
+            }
+        }
     }
 
     @Override // android.widget.ProgressBar
-    public e getProgressDrawable() {
-        return (e) super.getProgressDrawable();
+    public j getIndeterminateDrawable() {
+        return (j) super.getIndeterminateDrawable();
+    }
+
+    @Override // android.widget.ProgressBar
+    public f getProgressDrawable() {
+        return (f) super.getProgressDrawable();
     }
 }

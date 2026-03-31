@@ -15,18 +15,16 @@ import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.appcompat.widget.e0;
 import com.google.android.material.internal.CheckableImageButton;
-import defpackage.az2;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.j22;
-import defpackage.jc1;
-import defpackage.md1;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.so2;
+import defpackage.c1;
+import defpackage.la2;
+import defpackage.tb2;
+import defpackage.v03;
+import defpackage.vc3;
+import defpackage.xi1;
+import defpackage.y92;
+import defpackage.ya2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class y extends LinearLayout {
     private final TextInputLayout m;
@@ -46,7 +44,7 @@ class y extends LinearLayout {
         setVisibility(8);
         setOrientation(0);
         setLayoutParams(new FrameLayout.LayoutParams(-2, -1, 8388611));
-        CheckableImageButton checkableImageButton = (CheckableImageButton) LayoutInflater.from(getContext()).inflate(o12.l, (ViewGroup) this, false);
+        CheckableImageButton checkableImageButton = (CheckableImageButton) LayoutInflater.from(getContext()).inflate(ya2.l, (ViewGroup) this, false);
         this.p = checkableImageButton;
         t.e(checkableImageButton);
         AppCompatTextView appCompatTextView = new AppCompatTextView(getContext());
@@ -61,67 +59,67 @@ class y extends LinearLayout {
         int i = (this.o == null || this.v) ? 8 : 0;
         setVisibility((this.p.getVisibility() == 0 || i == 0) ? 0 : 8);
         this.n.setVisibility(i);
-        this.m.m0();
+        this.m.p0();
     }
 
     private void i(e0 e0Var) {
         this.n.setVisibility(8);
-        this.n.setId(b12.r0);
+        this.n.setId(la2.w0);
         this.n.setLayoutParams(new LinearLayout.LayoutParams(-2, -2));
-        ix2.s0(this.n, 1);
-        o(e0Var.n(j22.Cc, 0));
-        int i = j22.Dc;
+        this.n.setAccessibilityLiveRegion(1);
+        o(e0Var.n(tb2.Mc, 0));
+        int i = tb2.Nc;
         if (e0Var.s(i)) {
             p(e0Var.c(i));
         }
-        n(e0Var.p(j22.Bc));
+        n(e0Var.p(tb2.Lc));
     }
 
     private void j(e0 e0Var) {
-        if (md1.j(getContext())) {
-            jc1.c((ViewGroup.MarginLayoutParams) this.p.getLayoutParams(), 0);
+        if (xi1.k(getContext())) {
+            ((ViewGroup.MarginLayoutParams) this.p.getLayoutParams()).setMarginEnd(0);
         }
         u(null);
         v(null);
-        int i = j22.Jc;
+        int i = tb2.Tc;
         if (e0Var.s(i)) {
-            this.q = md1.b(getContext(), e0Var, i);
+            this.q = xi1.b(getContext(), e0Var, i);
         }
-        int i2 = j22.Kc;
+        int i2 = tb2.Uc;
         if (e0Var.s(i2)) {
-            this.r = az2.p(e0Var.k(i2, -1), null);
+            this.r = vc3.n(e0Var.k(i2, -1), null);
         }
-        int i3 = j22.Gc;
+        int i3 = tb2.Qc;
         if (e0Var.s(i3)) {
             s(e0Var.g(i3));
-            int i4 = j22.Fc;
+            int i4 = tb2.Pc;
             if (e0Var.s(i4)) {
                 r(e0Var.p(i4));
             }
-            q(e0Var.a(j22.Ec, true));
+            q(e0Var.a(tb2.Oc, true));
         }
-        t(e0Var.f(j22.Hc, getResources().getDimensionPixelSize(o02.E0)));
-        int i5 = j22.Ic;
+        t(e0Var.f(tb2.Rc, getResources().getDimensionPixelSize(y92.M0)));
+        int i5 = tb2.Sc;
         if (e0Var.s(i5)) {
             w(t.b(e0Var.k(i5, -1)));
         }
     }
 
-    void A(j1 j1Var) {
+    void A(c1 c1Var) {
         if (this.n.getVisibility() != 0) {
-            j1Var.S0(this.p);
+            c1Var.Y0(this.p);
         } else {
-            j1Var.A0(this.n);
-            j1Var.S0(this.n);
+            c1Var.G0(this.n);
+            c1Var.Y0(this.n);
         }
     }
 
     void B() {
-        EditText editText = this.m.p;
+        EditText editText = this.m.q;
         if (editText == null) {
             return;
         }
-        ix2.F0(this.n, k() ? 0 : ix2.H(editText), editText.getCompoundPaddingTop(), getContext().getResources().getDimensionPixelSize(o02.d0), editText.getCompoundPaddingBottom());
+        this.n.setPaddingRelative(k() ? 0 : editText.getPaddingStart(), editText.getCompoundPaddingTop(), getContext().getResources().getDimensionPixelSize(y92.l0), editText.getCompoundPaddingBottom());
     }
 
     CharSequence a() {
@@ -133,7 +131,7 @@ class y extends LinearLayout {
     }
 
     int c() {
-        return ix2.H(this) + ix2.H(this.n) + (k() ? this.p.getMeasuredWidth() + jc1.a((ViewGroup.MarginLayoutParams) this.p.getLayoutParams()) : 0);
+        return getPaddingStart() + this.n.getPaddingStart() + (k() ? this.p.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) this.p.getLayoutParams()).getMarginEnd() : 0);
     }
 
     TextView d() {
@@ -176,7 +174,7 @@ class y extends LinearLayout {
     }
 
     void o(int i) {
-        so2.r(this.n, i);
+        v03.o(this.n, i);
     }
 
     @Override // android.widget.LinearLayout, android.view.View

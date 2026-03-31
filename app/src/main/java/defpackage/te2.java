@@ -1,51 +1,112 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Set;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class te2 {
-    public static final qk2 a = new qk2("NO_VALUE");
+final class te2 implements r40 {
+    private final Set a;
+    private final Set b;
+    private final Set c;
+    private final Set d;
+    private final Set e;
+    private final Set f;
+    private final r40 g;
 
-    public static final ii1 a(int i, int i2, jh jhVar) {
-        if (i < 0) {
-            throw new IllegalArgumentException(("replay cannot be negative, but was " + i).toString());
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a implements g82 {
+        private final Set a;
+        private final g82 b;
+
+        public a(Set set, g82 g82Var) {
+            this.a = set;
+            this.b = g82Var;
         }
-        if (i2 < 0) {
-            throw new IllegalArgumentException(("extraBufferCapacity cannot be negative, but was " + i2).toString());
-        }
-        if (i > 0 || i2 > 0 || jhVar == jh.SUSPEND) {
-            int i3 = i2 + i;
-            if (i3 < 0) {
-                i3 = Integer.MAX_VALUE;
+    }
+
+    te2(l40 l40Var, r40 r40Var) {
+        HashSet hashSet = new HashSet();
+        HashSet hashSet2 = new HashSet();
+        HashSet hashSet3 = new HashSet();
+        HashSet hashSet4 = new HashSet();
+        HashSet hashSet5 = new HashSet();
+        for (ie0 ie0Var : l40Var.g()) {
+            if (ie0Var.d()) {
+                if (ie0Var.f()) {
+                    hashSet4.add(ie0Var.b());
+                } else {
+                    hashSet.add(ie0Var.b());
+                }
+            } else if (ie0Var.c()) {
+                hashSet3.add(ie0Var.b());
+            } else if (ie0Var.f()) {
+                hashSet5.add(ie0Var.b());
+            } else {
+                hashSet2.add(ie0Var.b());
             }
-            return new se2(i, i3, jhVar);
         }
-        throw new IllegalArgumentException(("replay or extraBufferCapacity must be positive with non-default onBufferOverflow strategy " + jhVar).toString());
+        if (!l40Var.k().isEmpty()) {
+            hashSet.add(c92.b(g82.class));
+        }
+        this.a = Collections.unmodifiableSet(hashSet);
+        this.b = Collections.unmodifiableSet(hashSet2);
+        this.c = Collections.unmodifiableSet(hashSet3);
+        this.d = Collections.unmodifiableSet(hashSet4);
+        this.e = Collections.unmodifiableSet(hashSet5);
+        this.f = l40Var.k();
+        this.g = r40Var;
     }
 
-    public static /* synthetic */ ii1 b(int i, int i2, jh jhVar, int i3, Object obj) {
-        if ((i3 & 1) != 0) {
-            i = 0;
+    @Override // defpackage.r40
+    public Object a(Class cls) {
+        if (!this.a.contains(c92.b(cls))) {
+            throw new re0(String.format("Attempting to request an undeclared dependency %s.", cls));
         }
-        if ((i3 & 2) != 0) {
-            i2 = 0;
-        }
-        if ((i3 & 4) != 0) {
-            jhVar = jh.SUSPEND;
-        }
-        return a(i, i2, jhVar);
+        Object a2 = this.g.a(cls);
+        return !cls.equals(g82.class) ? a2 : new a(this.f, (g82) a2);
     }
 
-    public static final vn0 e(re2 re2Var, z70 z70Var, int i, jh jhVar) {
-        return ((i == 0 || i == -3) && jhVar == jh.SUSPEND) ? re2Var : new uj(re2Var, z70Var, i, jhVar);
+    @Override // defpackage.r40
+    public Set b(c92 c92Var) {
+        if (this.d.contains(c92Var)) {
+            return this.g.b(c92Var);
+        }
+        throw new re0(String.format("Attempting to request an undeclared dependency Set<%s>.", c92Var));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final Object f(Object[] objArr, long j) {
-        return objArr[(objArr.length - 1) & ((int) j)];
+    @Override // defpackage.r40
+    public z72 c(Class cls) {
+        return f(c92.b(cls));
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final void g(Object[] objArr, long j, Object obj) {
-        objArr[(objArr.length - 1) & ((int) j)] = obj;
+    @Override // defpackage.r40
+    public z72 d(c92 c92Var) {
+        if (this.e.contains(c92Var)) {
+            return this.g.d(c92Var);
+        }
+        throw new re0(String.format("Attempting to request an undeclared dependency Provider<Set<%s>>.", c92Var));
+    }
+
+    @Override // defpackage.r40
+    public /* synthetic */ Set e(Class cls) {
+        return q40.e(this, cls);
+    }
+
+    @Override // defpackage.r40
+    public z72 f(c92 c92Var) {
+        if (this.b.contains(c92Var)) {
+            return this.g.f(c92Var);
+        }
+        throw new re0(String.format("Attempting to request an undeclared dependency Provider<%s>.", c92Var));
+    }
+
+    @Override // defpackage.r40
+    public Object g(c92 c92Var) {
+        if (this.a.contains(c92Var)) {
+            return this.g.g(c92Var);
+        }
+        throw new re0(String.format("Attempting to request an undeclared dependency %s.", c92Var));
     }
 }

@@ -1,26 +1,15 @@
 package defpackage;
 
-import defpackage.xw1;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class sw2 implements m41 {
-    public static final sw2 a = new sw2();
-    private static final fc2 b = new yw1("kotlin.uuid.Uuid", xw1.i.a);
+public final class sw2 {
+    public final String a;
 
-    private sw2() {
+    public sw2(String str) {
+        this.a = str;
     }
 
-    @Override // defpackage.m41, defpackage.sc2
-    public fc2 a() {
-        return b;
-    }
-
-    @Override // defpackage.sc2
-    /* renamed from: e, reason: merged with bridge method [inline-methods] */
-    public void c(ei0 ei0Var, pw2 pw2Var) {
-        v11.e(ei0Var, "encoder");
-        v11.e(pw2Var, "value");
-        ei0Var.v(pw2Var.toString());
+    public String toString() {
+        return '<' + this.a + '>';
     }
 }

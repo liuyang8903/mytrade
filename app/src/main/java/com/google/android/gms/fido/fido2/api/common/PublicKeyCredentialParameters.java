@@ -5,23 +5,23 @@ import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.google.android.gms.fido.fido2.api.common.COSEAlgorithmIdentifier;
 import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialType;
-import defpackage.jd3;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.nt3;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class PublicKeyCredentialParameters extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<PublicKeyCredentialParameters> CREATOR = new jd3();
+    public static final Parcelable.Creator<PublicKeyCredentialParameters> CREATOR = new nt3();
     private final PublicKeyCredentialType m;
     private final COSEAlgorithmIdentifier n;
 
     public PublicKeyCredentialParameters(String str, int i) {
-        kw1.l(str);
+        x42.l(str);
         try {
-            this.m = PublicKeyCredentialType.a(str);
-            kw1.l(Integer.valueOf(i));
+            this.m = PublicKeyCredentialType.d(str);
+            x42.l(Integer.valueOf(i));
             try {
                 this.n = COSEAlgorithmIdentifier.a(i);
             } catch (COSEAlgorithmIdentifier.a e) {
@@ -30,14 +30,6 @@ public class PublicKeyCredentialParameters extends AbstractSafeParcelable {
         } catch (PublicKeyCredentialType.a e2) {
             throw new IllegalArgumentException(e2);
         }
-    }
-
-    public int c0() {
-        return this.n.b();
-    }
-
-    public String d0() {
-        return this.m.toString();
     }
 
     public boolean equals(Object obj) {
@@ -49,14 +41,22 @@ public class PublicKeyCredentialParameters extends AbstractSafeParcelable {
     }
 
     public int hashCode() {
-        return sp1.b(this.m, this.n);
+        return rx1.b(this.m, this.n);
+    }
+
+    public int m0() {
+        return this.n.b();
+    }
+
+    public String n0() {
+        return this.m.toString();
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.t(parcel, 2, d0(), false);
-        z72.n(parcel, 3, Integer.valueOf(c0()), false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.t(parcel, 2, n0(), false);
+        pi2.n(parcel, 3, Integer.valueOf(m0()), false);
+        pi2.b(parcel, a);
     }
 }

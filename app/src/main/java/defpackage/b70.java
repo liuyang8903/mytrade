@@ -1,11 +1,21 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class b70 {
-    public static final fc2 a(fc2 fc2Var, c41 c41Var) {
-        v11.e(fc2Var, "<this>");
-        v11.e(c41Var, "context");
-        return new e70(fc2Var, c41Var);
+public enum b70 {
+    SELECT_CATEGORY(""),
+    BUG("bug"),
+    SUGGESTION("suggestion"),
+    TRADING_ACCOUNT("trading_account"),
+    OTHER("other");
+
+    private final String m;
+
+    b70(String str) {
+        this.m = str;
+    }
+
+    public String e() {
+        return this.m;
     }
 }

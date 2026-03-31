@@ -1,116 +1,97 @@
 package defpackage;
 
 import android.content.Context;
-import androidx.work.impl.WorkDatabase;
-import androidx.work.impl.background.systemalarm.RescheduleReceiver;
-import java.util.concurrent.TimeUnit;
+import android.content.Intent;
+import android.content.IntentFilter;
+import androidx.work.impl.constraints.trackers.BroadcastReceiverConstraintTracker;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ku2 {
-    private static final String a;
-    private static final long b;
+public final class ku2 extends BroadcastReceiverConstraintTracker {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ku2(Context context, kz2 kz2Var) {
+        super(context, kz2Var);
+        k61.e(context, "context");
+        k61.e(kz2Var, "taskExecutor");
+    }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class a extends mk2 implements cs0 {
-        int q;
-        /* synthetic */ Object r;
-        /* synthetic */ long s;
+    @Override // androidx.work.impl.constraints.trackers.BroadcastReceiverConstraintTracker
+    public IntentFilter j() {
+        IntentFilter intentFilter = new IntentFilter();
+        intentFilter.addAction("android.intent.action.DEVICE_STORAGE_OK");
+        intentFilter.addAction("android.intent.action.DEVICE_STORAGE_LOW");
+        return intentFilter;
+    }
 
-        a(n70 n70Var) {
-            super(4, n70Var);
+    @Override // androidx.work.impl.constraints.trackers.BroadcastReceiverConstraintTracker
+    public void k(Intent intent) {
+        String str;
+        k61.e(intent, "intent");
+        if (intent.getAction() == null) {
+            return;
         }
-
-        public final Object B(wn0 wn0Var, Throwable th, long j, n70 n70Var) {
-            a aVar = new a(n70Var);
-            aVar.r = th;
-            aVar.s = j;
-            return aVar.x(qu2.a);
-        }
-
-        @Override // defpackage.cs0
-        public /* bridge */ /* synthetic */ Object m(Object obj, Object obj2, Object obj3, Object obj4) {
-            return B((wn0) obj, (Throwable) obj2, ((Number) obj3).longValue(), (n70) obj4);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            Object c = w11.c();
-            int i = this.q;
-            if (i == 0) {
-                g52.b(obj);
-                Throwable th = (Throwable) this.r;
-                long j = this.s;
-                e91.e().d(ku2.a, "Cannot check for unfinished work", th);
-                long min = Math.min(j * 30000, ku2.b);
-                this.q = 1;
-                if (bc0.b(min, this) == c) {
-                    return c;
+        ge1 e = ge1.e();
+        str = lu2.a;
+        e.a(str, "Received " + intent.getAction());
+        String action = intent.getAction();
+        if (action != null) {
+            int hashCode = action.hashCode();
+            if (hashCode == -1181163412) {
+                if (action.equals("android.intent.action.DEVICE_STORAGE_LOW")) {
+                    g(Boolean.FALSE);
                 }
-            } else {
-                if (i != 1) {
-                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-                }
-                g52.b(obj);
+            } else if (hashCode == -730838620 && action.equals("android.intent.action.DEVICE_STORAGE_OK")) {
+                g(Boolean.TRUE);
             }
-            return ig.a(true);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends mk2 implements zr0 {
-        int q;
-        /* synthetic */ boolean r;
-        final /* synthetic */ Context s;
-
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        b(Context context, n70 n70Var) {
-            super(2, n70Var);
-            this.s = context;
-        }
-
-        public final Object B(boolean z, n70 n70Var) {
-            return ((b) s(Boolean.valueOf(z), n70Var)).x(qu2.a);
-        }
-
-        @Override // defpackage.zr0
-        public /* bridge */ /* synthetic */ Object r(Object obj, Object obj2) {
-            return B(((Boolean) obj).booleanValue(), (n70) obj2);
-        }
-
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            b bVar = new b(this.s, n70Var);
-            bVar.r = ((Boolean) obj).booleanValue();
-            return bVar;
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            w11.c();
-            if (this.q != 0) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-            }
-            g52.b(obj);
-            ls1.c(this.s, RescheduleReceiver.class, this.r);
-            return qu2.a;
-        }
-    }
-
-    static {
-        String i = e91.i("UnfinishedWorkListener");
-        v11.d(i, "tagWithPrefix(\"UnfinishedWorkListener\")");
-        a = i;
-        b = TimeUnit.HOURS.toMillis(1L);
-    }
-
-    public static final void c(l80 l80Var, Context context, androidx.work.a aVar, WorkDatabase workDatabase) {
-        v11.e(l80Var, "<this>");
-        v11.e(context, "appContext");
-        v11.e(aVar, "configuration");
-        v11.e(workDatabase, "db");
-        if (ix1.b(context, aVar)) {
-            bo0.x(bo0.C(bo0.k(bo0.i(bo0.F(workDatabase.K().e(), new a(null)))), new b(context, null)), l80Var);
-        }
+    /* JADX WARN: Code restructure failed: missing block: B:12:0x0033, code lost:
+    
+        if (r0.equals("android.intent.action.DEVICE_STORAGE_OK") == false) goto L18;
+     */
+    @Override // defpackage.s60
+    /* renamed from: l, reason: merged with bridge method [inline-methods] */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public java.lang.Boolean e() {
+        /*
+            r5 = this;
+            android.content.Context r0 = r5.d()
+            r1 = 0
+            android.content.IntentFilter r2 = r5.j()
+            android.content.Intent r0 = r0.registerReceiver(r1, r2)
+            r1 = 1
+            if (r0 == 0) goto L3d
+            java.lang.String r2 = r0.getAction()
+            if (r2 != 0) goto L17
+            goto L3d
+        L17:
+            java.lang.String r0 = r0.getAction()
+            r2 = 0
+            if (r0 == 0) goto L3c
+            int r3 = r0.hashCode()
+            r4 = -1181163412(0xffffffffb998e06c, float:-2.9158907E-4)
+            if (r3 == r4) goto L36
+            r4 = -730838620(0xffffffffd47049a4, float:-4.1281105E12)
+            if (r3 == r4) goto L2d
+            goto L3c
+        L2d:
+            java.lang.String r3 = "android.intent.action.DEVICE_STORAGE_OK"
+            boolean r0 = r0.equals(r3)
+            if (r0 != 0) goto L3d
+            goto L3c
+        L36:
+            java.lang.String r1 = "android.intent.action.DEVICE_STORAGE_LOW"
+            boolean r0 = r0.equals(r1)
+        L3c:
+            r1 = r2
+        L3d:
+            java.lang.Boolean r0 = java.lang.Boolean.valueOf(r1)
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.ku2.e():java.lang.Boolean");
     }
 }

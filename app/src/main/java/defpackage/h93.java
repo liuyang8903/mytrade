@@ -1,73 +1,84 @@
 package defpackage;
 
-import java.util.logging.Level;
-import java.util.logging.Logger;
+import android.content.Context;
+import android.content.res.Configuration;
+import java.util.Arrays;
+import java.util.Locale;
+import net.metaquotes.channels.e2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class h93 {
-    public static String a(String str, Object... objArr) {
-        int length;
-        int length2;
-        int indexOf;
-        String sb;
-        int i = 0;
-        int i2 = 0;
-        while (true) {
-            length = objArr.length;
-            if (i2 >= length) {
-                break;
-            }
-            Object obj = objArr[i2];
-            if (obj == null) {
-                sb = "null";
-            } else {
-                try {
-                    sb = obj.toString();
-                } catch (Exception e) {
-                    String name = obj.getClass().getName();
-                    String hexString = Integer.toHexString(System.identityHashCode(obj));
-                    StringBuilder sb2 = new StringBuilder(name.length() + 1 + String.valueOf(hexString).length());
-                    sb2.append(name);
-                    sb2.append("@");
-                    sb2.append(hexString);
-                    String sb3 = sb2.toString();
-                    Logger.getLogger("com.google.common.base.Strings").logp(Level.WARNING, "com.google.common.base.Strings", "lenientToString", "Exception during lenientFormat for ".concat(sb3), (Throwable) e);
-                    String name2 = e.getClass().getName();
-                    StringBuilder sb4 = new StringBuilder(sb3.length() + 8 + name2.length() + 1);
-                    sb4.append("<");
-                    sb4.append(sb3);
-                    sb4.append(" threw ");
-                    sb4.append(name2);
-                    sb4.append(">");
-                    sb = sb4.toString();
-                }
-            }
-            objArr[i2] = sb;
-            i2++;
+public final class h93 {
+    private final e2 a;
+    private final tn1 b;
+    private final y72 c;
+    private final bg1 d;
+
+    public h93(e2 e2Var, tn1 tn1Var, y72 y72Var, bg1 bg1Var) {
+        k61.e(e2Var, "mql5Chat");
+        k61.e(tn1Var, "mql5LoginManager");
+        k61.e(y72Var, "mqUrlBuilder");
+        k61.e(bg1Var, "webBrowser");
+        this.a = e2Var;
+        this.b = tn1Var;
+        this.c = y72Var;
+        this.d = bg1Var;
+    }
+
+    private final Locale a(Context context) {
+        Configuration configuration = context.getResources().getConfiguration();
+        if (configuration == null) {
+            return null;
         }
-        StringBuilder sb5 = new StringBuilder(str.length() + (length * 16));
-        int i3 = 0;
-        while (true) {
-            length2 = objArr.length;
-            if (i >= length2 || (indexOf = str.indexOf("%s", i3)) == -1) {
-                break;
-            }
-            sb5.append((CharSequence) str, i3, indexOf);
-            sb5.append(objArr[i]);
-            i++;
-            i3 = indexOf + 2;
+        return configuration.locale;
+    }
+
+    private final String c(Locale locale) {
+        String language = locale != null ? locale.getLanguage() : null;
+        if (language == null) {
+            return "https://t.me/mql5dev";
         }
-        sb5.append((CharSequence) str, i3, str.length());
-        if (i < length2) {
-            sb5.append(" [");
-            sb5.append(objArr[i]);
-            for (int i4 = i + 1; i4 < objArr.length; i4++) {
-                sb5.append(", ");
-                sb5.append(objArr[i4]);
-            }
-            sb5.append(']');
+        int hashCode = language.hashCode();
+        return hashCode != 3246 ? hashCode != 3276 ? (hashCode == 3651 && language.equals("ru")) ? "https://t.me/mql5ru" : "https://t.me/mql5dev" : !language.equals("fr") ? "https://t.me/mql5dev" : "https://t.me/mql5fr" : language.equals("es") ? "https://t.me/mql5es" : "https://t.me/mql5dev";
+    }
+
+    public final String b(Context context) {
+        k61.e(context, "context");
+        Locale a = a(context);
+        String language = a != null ? a.getLanguage() : null;
+        if (language == null) {
+            return "en";
         }
-        return sb5.toString();
+        int hashCode = language.hashCode();
+        if (hashCode != 3179) {
+            if (hashCode == 3651) {
+                return !language.equals("ru") ? "en" : "ru";
+            }
+            if (hashCode != 3886 || !language.equals("zh")) {
+                return "en";
+            }
+        } else if (!language.equals("cn")) {
+            return "en";
+        }
+        return "cn";
+    }
+
+    public final void d(Context context) {
+        k61.e(context, "context");
+        this.d.a(context, c(a(context)));
+    }
+
+    public final void e(Context context) {
+        k61.e(context, "context");
+        dm0.i();
+        if (this.a.D() == 0) {
+            this.b.b(true);
+            return;
+        }
+        String j = fd1.j(Locale.getDefault());
+        nu2 nu2Var = nu2.a;
+        String format = String.format("https://mql5.com/%s", Arrays.copyOf(new Object[]{j}, 1));
+        k61.d(format, "format(...)");
+        ((cn1) this.c.get()).h(format).g("menu").e("traders.community").f(context);
     }
 }

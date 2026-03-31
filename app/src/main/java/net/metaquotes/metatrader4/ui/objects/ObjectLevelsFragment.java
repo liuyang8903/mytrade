@@ -17,11 +17,11 @@ import android.widget.CompoundButton;
 import android.widget.EditText;
 import android.widget.SpinnerAdapter;
 import android.widget.TableLayout;
-import defpackage.e62;
-import defpackage.lp1;
-import defpackage.sy1;
-import defpackage.v10;
-import defpackage.w10;
+import defpackage.d82;
+import defpackage.jg2;
+import defpackage.kx1;
+import defpackage.v20;
+import defpackage.w20;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.common.ui.MetaTraderSpinner;
@@ -32,23 +32,23 @@ import net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet;
 import net.metaquotes.metatrader4.ui.indicators.view.LineStyleView;
 import net.metaquotes.metatrader4.ui.objects.ObjectLevelsFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.c implements View.OnClickListener {
     private ObjectInfo N0;
     private int O0;
     private int P0;
     private int Q0;
-    e62 R0;
-    private final sy1 S0;
+    jg2 R0;
+    private final d82 S0;
     private ViewGroup T0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (obj == null || ObjectLevelsFragment.this.N0 == null || !obj.equals(ObjectLevelsFragment.this.N0.name)) {
                 return;
@@ -58,7 +58,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements AdapterView.OnItemSelectedListener {
         b() {
         }
@@ -90,7 +90,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class e implements InputFilter {
         @Override // android.text.InputFilter
         public CharSequence filter(CharSequence charSequence, int i, int i2, Spanned spanned, int i3, int i4) {
@@ -115,7 +115,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         this.S0 = new a();
     }
 
-    private View U2(ViewGroup viewGroup) {
+    private View V2(ViewGroup viewGroup) {
         ObjectInfo objectDefaultGet;
         List<ObjectInfo.Level> list;
         ObjectInfo.Level level;
@@ -152,19 +152,19 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
                 this.Q0 = level.style;
             }
             lineStyleView.setColor(this.O0);
-            lineStyleView.setOnClickListener(new View.OnClickListener() { // from class: gp1
+            lineStyleView.setOnClickListener(new View.OnClickListener() { // from class: fx1
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
-                    ObjectLevelsFragment.this.X2(lineStyleView, view);
+                    ObjectLevelsFragment.this.Y2(lineStyleView, view);
                 }
             });
-            MetaTraderSpinner.a Y2 = ObjectInfoFragment.Y2(H());
-            Y2.a(R.string.objects_style);
-            metaTraderSpinner.setAdapter((SpinnerAdapter) Y2);
+            MetaTraderSpinner.a Z2 = ObjectInfoFragment.Z2(H());
+            Z2.a(R.string.objects_style);
+            metaTraderSpinner.setAdapter((SpinnerAdapter) Z2);
             if (this.N0.levels != null) {
                 for (int i3 = 0; i3 < this.N0.levels.size(); i3++) {
                     ObjectInfo.Level level3 = this.N0.levels.get(i3);
-                    if (level3 != null && ((i = level3.width) < 1 || i > Y2.getCount())) {
+                    if (level3 != null && ((i = level3.width) < 1 || i > Z2.getCount())) {
                         level3.width = 1;
                     }
                 }
@@ -176,7 +176,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void W2(LineStyleView lineStyleView, w10 w10Var, int i) {
+    public /* synthetic */ void X2(LineStyleView lineStyleView, w20 w20Var, int i) {
         ObjectInfo objectInfo = this.N0;
         if (objectInfo == null || objectInfo.levels == null) {
             return;
@@ -189,28 +189,28 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         }
         this.O0 = i;
         lineStyleView.setColor(i);
-        w10Var.n2();
+        w20Var.n2();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void X2(final LineStyleView lineStyleView, View view) {
-        final w10 w10Var = new w10();
-        w10Var.C2(this.O0);
-        w10Var.B2(M(), "");
-        w10Var.D2(new ColorsPallet.a() { // from class: ip1
+    public /* synthetic */ void Y2(final LineStyleView lineStyleView, View view) {
+        final w20 w20Var = new w20();
+        w20Var.B2(this.O0);
+        w20Var.A2(M(), "");
+        w20Var.C2(new ColorsPallet.a() { // from class: hx1
             @Override // net.metaquotes.metatrader4.ui.indicators.view.ColorsPallet.a
             public final void a(int i) {
-                ObjectLevelsFragment.this.W2(lineStyleView, w10Var, i);
+                ObjectLevelsFragment.this.X2(lineStyleView, w20Var, i);
             }
         });
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void Y2(int i, CompoundButton compoundButton, boolean z) {
-        K2(i);
+    public /* synthetic */ void Z2(int i, CompoundButton compoundButton, boolean z) {
+        L2(i);
     }
 
-    private void Z2() {
+    private void a3() {
         List<ObjectInfo.Level> list;
         ViewGroup viewGroup = this.T0;
         if (viewGroup == null || this.N0 == null) {
@@ -220,19 +220,19 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         ObjectInfo objectInfo = this.N0;
         int size = (objectInfo == null || (list = objectInfo.levels) == null) ? 0 : list.size();
         for (int i = 0; i < size; i++) {
-            View V2 = V2(i, this.T0);
-            if (V2 != null) {
-                this.T0.addView(V2, new TableLayout.LayoutParams(-1, -2));
+            View W2 = W2(i, this.T0);
+            if (W2 != null) {
+                this.T0.addView(W2, new TableLayout.LayoutParams(-1, -2));
             }
         }
-        View U2 = U2(this.T0);
-        if (U2 != null) {
-            this.T0.addView(U2, new TableLayout.LayoutParams(-1, -2));
+        View V2 = V2(this.T0);
+        if (V2 != null) {
+            this.T0.addView(V2, new TableLayout.LayoutParams(-1, -2));
         }
     }
 
-    @Override // defpackage.nc
-    protected void H2() {
+    @Override // defpackage.sc
+    protected void I2() {
         List<ObjectInfo.Level> list;
         ObjectInfo objectInfo = this.N0;
         if (objectInfo == null || (list = objectInfo.levels) == null) {
@@ -244,38 +244,38 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
             }
         }
         this.G0.clear();
-        Z2();
+        a3();
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         List<ObjectInfo.Level> list;
         ObjectInfo objectInfo = this.N0;
         return ((objectInfo == null || (list = objectInfo.levels) == null) ? 0 : list.size()) == this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         if (this.G0 == null) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             this.G0.clear();
         } else {
             for (int size = this.N0.levels.size() - 1; size >= 0; size--) {
                 this.G0.add(Long.valueOf(size));
             }
         }
-        Z2();
+        a3();
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (!super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (!super.O2(z)) {
             return false;
         }
         this.G0.clear();
-        Z2();
+        a3();
         return true;
     }
 
@@ -284,7 +284,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         return layoutInflater.inflate(R.layout.fragment_objects, viewGroup, false);
     }
 
-    public View V2(final int i, ViewGroup viewGroup) {
+    public View W2(final int i, ViewGroup viewGroup) {
         List<ObjectInfo.Level> list;
         ObjectInfo.Level level;
         View inflate = ((LayoutInflater) R1().getSystemService("layout_inflater")).inflate(R.layout.record_object_level_edit, viewGroup, false);
@@ -303,14 +303,14 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
             }
             CheckBox checkBox = (CheckBox) inflate.findViewById(R.id.check);
             if (checkBox != null) {
-                if (I2()) {
+                if (J2()) {
                     checkBox.setVisibility(0);
                     checkBox.setOnCheckedChangeListener(null);
                     checkBox.setChecked(this.G0.contains(Long.valueOf(i)));
-                    checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: hp1
+                    checkBox.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: gx1
                         @Override // android.widget.CompoundButton.OnCheckedChangeListener
                         public final void onCheckedChanged(CompoundButton compoundButton, boolean z) {
-                            ObjectLevelsFragment.this.Y2(i, compoundButton, z);
+                            ObjectLevelsFragment.this.Z2(i, compoundButton, z);
                         }
                     });
                     return inflate;
@@ -321,7 +321,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         return inflate;
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem == null || menuItem.getItemId() != R.id.menu_add_level) {
             return super.c1(menuItem);
@@ -333,37 +333,37 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
             }
             this.N0.levels.add(new ObjectInfo.Level("", 0.0d, this.O0, this.P0, this.Q0));
         }
-        u2();
-        Z2();
+        v2();
+        a3();
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
         Publisher.subscribe(7000, this.S0);
-        Z2();
+        a3();
         ObjectInfo objectInfo = this.N0;
         if (objectInfo != null) {
-            A2(objectInfo.name);
+            B2(objectInfo.name);
         }
-        C2();
+        D2();
         try {
             Q1().getWindow().setSoftInputMode(32);
         } catch (NullPointerException unused) {
         }
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
         Publisher.unsubscribe(7000, this.S0);
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        this.N0 = new lp1(L()).k();
+        this.N0 = new kx1(L()).k();
         this.T0 = (ViewGroup) view.findViewById(R.id.levels);
         View findViewById = view.findViewById(R.id.tab_levels);
         if (findViewById != null) {
@@ -388,27 +388,27 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
             return;
         }
         this.N0.levels = objectDefaultGet.levels;
-        Z2();
+        a3();
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         List<ObjectInfo.Level> list;
         boolean z = false;
         MenuItem add = menu.add(0, R.id.menu_add_level, 0, R.string.menu_add);
         if (add != null) {
             add.setShowAsAction(2);
-            add.setIcon(new v10(R1()).c(R.drawable.ic_menu_add));
+            add.setIcon(new v20(R1()).c(R.drawable.ic_menu_add));
             ObjectInfo objectInfo = this.N0;
             if (objectInfo != null && ((list = objectInfo.levels) == null || list.size() < 32)) {
                 z = true;
             }
             add.setEnabled(z);
-            super.w2(menu, menuInflater);
+            super.x2(menu, menuInflater);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements TextWatcher {
         final /* synthetic */ ObjectInfo.Level m;
 
@@ -440,7 +440,7 @@ public class ObjectLevelsFragment extends net.metaquotes.metatrader4.ui.objects.
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements TextWatcher {
         final /* synthetic */ ObjectInfo.Level m;
 

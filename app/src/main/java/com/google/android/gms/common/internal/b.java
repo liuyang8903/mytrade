@@ -16,17 +16,17 @@ import android.util.Log;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.Feature;
 import com.google.android.gms.common.api.Scope;
-import defpackage.gx0;
-import defpackage.kw1;
-import defpackage.uu3;
-import defpackage.y52;
+import defpackage.s11;
+import defpackage.x42;
+import defpackage.xa4;
+import defpackage.zf2;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Set;
 import java.util.concurrent.Executor;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class b {
     private boolean A;
@@ -46,14 +46,14 @@ public abstract class b {
     final Handler l;
     private final Object m;
     private final Object n;
-    private gx0 o;
+    private s11 o;
     protected c p;
     private IInterface q;
     private final ArrayList r;
     private s s;
     private int t;
     private final a u;
-    private final InterfaceC0070b v;
+    private final InterfaceC0064b v;
     private final int w;
     private final String x;
     private volatile String y;
@@ -61,32 +61,32 @@ public abstract class b {
     private static final Feature[] E = new Feature[0];
     public static final String[] D = {"service_esmobile", "service_googleme"};
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         void e(int i);
 
         void h(Bundle bundle);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.gms.common.internal.b$b, reason: collision with other inner class name */
-    public interface InterfaceC0070b {
+    public interface InterfaceC0064b {
         void g(ConnectionResult connectionResult);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         void a(ConnectionResult connectionResult);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected class d implements c {
         public d() {
         }
 
         @Override // com.google.android.gms.common.internal.b.c
         public final void a(ConnectionResult connectionResult) {
-            if (connectionResult.i0()) {
+            if (connectionResult.q0()) {
                 b bVar = b.this;
                 bVar.b(null, bVar.B());
             } else if (b.this.v != null) {
@@ -95,7 +95,7 @@ public abstract class b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface e {
         void a();
     }
@@ -105,13 +105,13 @@ public abstract class b {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    protected b(android.content.Context r10, android.os.Looper r11, int r12, com.google.android.gms.common.internal.b.a r13, com.google.android.gms.common.internal.b.InterfaceC0070b r14, java.lang.String r15) {
+    protected b(android.content.Context r10, android.os.Looper r11, int r12, com.google.android.gms.common.internal.b.a r13, com.google.android.gms.common.internal.b.InterfaceC0064b r14, java.lang.String r15) {
         /*
             r9 = this;
             com.google.android.gms.common.internal.d r3 = com.google.android.gms.common.internal.d.a(r10)
             com.google.android.gms.common.b r4 = com.google.android.gms.common.b.f()
-            defpackage.kw1.l(r13)
-            defpackage.kw1.l(r14)
+            defpackage.x42.l(r13)
+            defpackage.x42.l(r14)
             r0 = r9
             r1 = r10
             r2 = r11
@@ -129,7 +129,7 @@ public abstract class b {
         bVar.B = zzkVar;
         if (bVar.R()) {
             ConnectionTelemetryConfiguration connectionTelemetryConfiguration = zzkVar.p;
-            y52.b().c(connectionTelemetryConfiguration == null ? null : connectionTelemetryConfiguration.j0());
+            zf2.b().c(connectionTelemetryConfiguration == null ? null : connectionTelemetryConfiguration.r0());
         }
     }
 
@@ -178,7 +178,7 @@ public abstract class b {
     /* JADX INFO: Access modifiers changed from: private */
     public final void h0(int i, IInterface iInterface) {
         b0 b0Var;
-        kw1.a((i == 4) == (iInterface != null));
+        x42.a((i == 4) == (iInterface != null));
         synchronized (this.m) {
             try {
                 this.t = i;
@@ -189,7 +189,7 @@ public abstract class b {
                     if (sVar != null) {
                         com.google.android.gms.common.internal.d dVar = this.j;
                         String b = this.g.b();
-                        kw1.l(b);
+                        x42.l(b);
                         dVar.e(b, this.g.a(), 4225, sVar, W(), this.g.c());
                         this.s = null;
                     }
@@ -199,7 +199,7 @@ public abstract class b {
                         Log.e("GmsClient", "Calling connect() while still connected, missing disconnect() for " + b0Var.b() + " on " + b0Var.a());
                         com.google.android.gms.common.internal.d dVar2 = this.j;
                         String b2 = this.g.b();
-                        kw1.l(b2);
+                        x42.l(b2);
                         dVar2.e(b2, this.g.a(), 4225, sVar2, W(), this.g.c());
                         this.C.incrementAndGet();
                     }
@@ -212,19 +212,19 @@ public abstract class b {
                     }
                     com.google.android.gms.common.internal.d dVar3 = this.j;
                     String b3 = this.g.b();
-                    kw1.l(b3);
-                    ConnectionResult c2 = dVar3.c(new uu3(b3, this.g.a(), 4225, this.g.c()), sVar3, W(), v());
-                    if (!c2.i0()) {
+                    x42.l(b3);
+                    ConnectionResult c2 = dVar3.c(new xa4(b3, this.g.a(), 4225, this.g.c()), sVar3, W(), v());
+                    if (!c2.q0()) {
                         Log.w("GmsClient", "unable to connect to service: " + this.g.b() + " on " + this.g.a());
-                        int c0 = c2.c0() == -1 ? 16 : c2.c0();
-                        if (c2.g0() != null) {
+                        int m0 = c2.m0() == -1 ? 16 : c2.m0();
+                        if (c2.o0() != null) {
                             bundle = new Bundle();
-                            bundle.putParcelable("pendingIntent", c2.g0());
+                            bundle.putParcelable("pendingIntent", c2.o0());
                         }
-                        d0(c0, bundle, this.C.get());
+                        d0(m0, bundle, this.C.get());
                     }
                 } else if (i == 4) {
-                    kw1.l(iInterface);
+                    x42.l(iInterface);
                     J(iInterface);
                 }
             } finally {
@@ -249,7 +249,7 @@ public abstract class b {
                 }
                 q();
                 iInterface = this.q;
-                kw1.m(iInterface, "Client is connected but service is null");
+                x42.m(iInterface, "Client is connected but service is null");
             } catch (Throwable th) {
                 throw th;
             }
@@ -286,7 +286,7 @@ public abstract class b {
     }
 
     protected void K(ConnectionResult connectionResult) {
-        this.d = connectionResult.c0();
+        this.d = connectionResult.m0();
         this.e = System.currentTimeMillis();
     }
 
@@ -312,7 +312,7 @@ public abstract class b {
     }
 
     protected void Q(c cVar, int i, PendingIntent pendingIntent) {
-        kw1.m(cVar, "Connection progress callbacks cannot be null.");
+        x42.m(cVar, "Connection progress callbacks cannot be null.");
         this.p = cVar;
         this.l.sendMessage(this.l.obtainMessage(3, this.C.get(), i, pendingIntent));
     }
@@ -360,9 +360,9 @@ public abstract class b {
         try {
             synchronized (this.n) {
                 try {
-                    gx0 gx0Var = this.o;
-                    if (gx0Var != null) {
-                        gx0Var.C(new r(this, this.C.get()), getServiceRequest);
+                    s11 s11Var = this.o;
+                    if (s11Var != null) {
+                        s11Var.C(new r(this, this.C.get()), getServiceRequest);
                     } else {
                         Log.w("GmsClient", "mServiceBroker is null, client disconnected");
                     }
@@ -434,7 +434,7 @@ public abstract class b {
     }
 
     public void g(c cVar) {
-        kw1.m(cVar, "Connection progress callbacks cannot be null.");
+        x42.m(cVar, "Connection progress callbacks cannot be null.");
         this.p = cVar;
         h0(2, null);
     }
@@ -523,7 +523,7 @@ public abstract class b {
         return new Bundle();
     }
 
-    protected b(Context context, Looper looper, com.google.android.gms.common.internal.d dVar, com.google.android.gms.common.b bVar, int i, a aVar, InterfaceC0070b interfaceC0070b, String str) {
+    protected b(Context context, Looper looper, com.google.android.gms.common.internal.d dVar, com.google.android.gms.common.b bVar, int i, a aVar, InterfaceC0064b interfaceC0064b, String str) {
         this.f = null;
         this.m = new Object();
         this.n = new Object();
@@ -533,18 +533,18 @@ public abstract class b {
         this.A = false;
         this.B = null;
         this.C = new AtomicInteger(0);
-        kw1.m(context, "Context must not be null");
+        x42.m(context, "Context must not be null");
         this.h = context;
-        kw1.m(looper, "Looper must not be null");
+        x42.m(looper, "Looper must not be null");
         this.i = looper;
-        kw1.m(dVar, "Supervisor must not be null");
+        x42.m(dVar, "Supervisor must not be null");
         this.j = dVar;
-        kw1.m(bVar, "API availability must not be null");
+        x42.m(bVar, "API availability must not be null");
         this.k = bVar;
         this.l = new p(this, looper);
         this.w = i;
         this.u = aVar;
-        this.v = interfaceC0070b;
+        this.v = interfaceC0064b;
         this.x = str;
     }
 }

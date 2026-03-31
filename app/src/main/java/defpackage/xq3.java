@@ -1,33 +1,44 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class xq3 implements Runnable {
-    final /* synthetic */ bn2 m;
-    final /* synthetic */ zr3 n;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-    xq3(zr3 zr3Var, bn2 bn2Var) {
-        this.n = zr3Var;
-        this.m = bn2Var;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public abstract class xq3 implements IInterface {
+    private final IBinder e;
+    private final String f;
+
+    protected xq3(IBinder iBinder, String str) {
+        this.e = iBinder;
+        this.f = str;
     }
 
-    @Override // java.lang.Runnable
-    public final void run() {
-        Object obj;
-        nq1 nq1Var;
-        nq1 nq1Var2;
-        obj = this.n.b;
-        synchronized (obj) {
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.e;
+    }
+
+    protected final Parcel e(int i, Parcel parcel) {
+        Parcel obtain = Parcel.obtain();
+        try {
             try {
-                zr3 zr3Var = this.n;
-                nq1Var = zr3Var.c;
-                if (nq1Var != null) {
-                    nq1Var2 = zr3Var.c;
-                    nq1Var2.d((Exception) kw1.l(this.m.h()));
-                }
-            } catch (Throwable th) {
-                throw th;
+                this.e.transact(i, parcel, obtain, 0);
+                obtain.readException();
+                return obtain;
+            } catch (RuntimeException e) {
+                obtain.recycle();
+                throw e;
             }
+        } finally {
+            parcel.recycle();
         }
+    }
+
+    protected final Parcel g() {
+        Parcel obtain = Parcel.obtain();
+        obtain.writeInterfaceToken(this.f);
+        return obtain;
     }
 }

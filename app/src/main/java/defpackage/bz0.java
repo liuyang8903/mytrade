@@ -1,38 +1,42 @@
 package defpackage;
 
-import android.content.Context;
-import java.nio.ByteBuffer;
-import net.metaquotes.metatrader4.R;
+import android.os.Build;
+import android.os.Handler;
+import android.os.Looper;
+import android.view.Choreographer;
+import defpackage.we2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class bz0 extends xy0 {
-    public bz0(Context context) {
-        super(context);
+public abstract class bz0 {
+    public static final az0 a;
+    private static volatile Choreographer choreographer;
+
+    static {
+        Object b;
+        try {
+            we2.a aVar = we2.n;
+            b = we2.b(new zy0(a(Looper.getMainLooper(), true), null, 2, null));
+        } catch (Throwable th) {
+            we2.a aVar2 = we2.n;
+            b = we2.b(bf2.a(th));
+        }
+        a = (az0) (we2.f(b) ? null : b);
     }
 
-    @Override // d01.c
-    public int a(int i) {
-        return R.string.period;
-    }
-
-    @Override // d01.c
-    public int getCount() {
-        return 1;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        return 1;
-    }
-
-    @Override // defpackage.xy0
-    public void k(int i, Object obj, ByteBuffer byteBuffer) {
-        byteBuffer.asIntBuffer().put(((Integer) obj).intValue());
-    }
-
-    @Override // defpackage.xy0
-    public String r(int i, ByteBuffer byteBuffer) {
-        return String.valueOf(byteBuffer.asIntBuffer().get());
+    public static final Handler a(Looper looper, boolean z) {
+        if (!z) {
+            return new Handler(looper);
+        }
+        if (Build.VERSION.SDK_INT < 28) {
+            try {
+                return (Handler) Handler.class.getDeclaredConstructor(Looper.class, Handler.Callback.class, Boolean.TYPE).newInstance(looper, null, Boolean.TRUE);
+            } catch (NoSuchMethodException unused) {
+                return new Handler(looper);
+            }
+        }
+        Object invoke = Handler.class.getDeclaredMethod("createAsync", Looper.class).invoke(null, looper);
+        k61.c(invoke, "null cannot be cast to non-null type android.os.Handler");
+        return (Handler) invoke;
     }
 }

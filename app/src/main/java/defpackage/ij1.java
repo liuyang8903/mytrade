@@ -1,766 +1,282 @@
 package defpackage;
 
-import android.app.Activity;
-import android.content.Context;
-import android.content.ContextWrapper;
-import android.content.Intent;
-import android.os.Bundle;
-import defpackage.fm1;
-import defpackage.ij1;
-import defpackage.jl1;
-import defpackage.sk1;
+import defpackage.so0;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
-import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ij1 {
-    public static final a j = new a(null);
-    private static boolean k = true;
-    private final Context a;
-    private final xj1 b;
-    private final bj1 c;
-    private Activity d;
-    private il1 e;
-    private boolean f;
-    private final bq1 g;
-    private boolean h;
-    private final t51 i;
+public final class ij1 extends l {
+    public static final a p = new a(null);
+    private final jj1 m;
+    private final List n;
+    private final List o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
+        }
+
+        public final ij1 a(jj1 jj1Var, dg2 dg2Var) {
+            List list;
+            String unused;
+            k61.e(jj1Var, "measurer");
+            k61.e(dg2Var, "polygon");
+            ArrayList arrayList = new ArrayList();
+            ArrayList arrayList2 = new ArrayList();
+            int size = dg2Var.g().size();
+            for (int i = 0; i < size; i++) {
+                so0 so0Var = (so0) dg2Var.g().get(i);
+                int size2 = so0Var.a().size();
+                for (int i2 = 0; i2 < size2; i2++) {
+                    if ((so0Var instanceof so0.a) && i2 == so0Var.a().size() / 2) {
+                        arrayList2.add(f53.a(so0Var, Integer.valueOf(arrayList.size())));
+                    }
+                    arrayList.add(so0Var.a().get(i2));
+                }
+            }
+            Float valueOf = Float.valueOf(0.0f);
+            int t = j20.t(arrayList, 9);
+            if (t == 0) {
+                list = j20.d(valueOf);
+            } else {
+                ArrayList arrayList3 = new ArrayList(t + 1);
+                arrayList3.add(valueOf);
+                int size3 = arrayList.size();
+                int i3 = 0;
+                while (i3 < size3) {
+                    Object obj = arrayList.get(i3);
+                    i3++;
+                    float floatValue = valueOf.floatValue();
+                    float b = jj1Var.b((na0) obj);
+                    if (b < 0.0f) {
+                        throw new IllegalArgumentException("Measured cubic is expected to be greater or equal to zero");
+                    }
+                    b83 b83Var = b83.a;
+                    valueOf = Float.valueOf(floatValue + b);
+                    arrayList3.add(valueOf);
+                }
+                list = arrayList3;
+            }
+            float floatValue2 = ((Number) j20.e0(list)).floatValue();
+            fo1 fo1Var = new fo1(list.size());
+            int size4 = list.size();
+            for (int i4 = 0; i4 < size4; i4++) {
+                fo1Var.h(((Number) list.get(i4)).floatValue() / floatValue2);
+            }
+            unused = d32.a;
+            List c = j20.c();
+            int size5 = arrayList2.size();
+            for (int i5 = 0; i5 < size5; i5++) {
+                int intValue = ((Number) ((i12) arrayList2.get(i5)).d()).intValue();
+                c.add(new b72((fo1Var.b(intValue) + fo1Var.b(intValue + 1)) / 2, (so0) ((i12) arrayList2.get(i5)).c()));
+            }
+            return new ij1(jj1Var, j20.a(c), arrayList, fo1Var, null);
         }
 
         private a() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public class b extends im1 {
-        private final fm1 g;
-        final /* synthetic */ ij1 h;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public final class b {
+        private final na0 a;
+        private final float b;
+        private float c;
+        private float d;
+        final /* synthetic */ ij1 e;
 
-        public b(ij1 ij1Var, fm1 fm1Var) {
-            v11.e(fm1Var, "navigator");
-            this.h = ij1Var;
-            this.g = fm1Var;
-        }
-
-        /* JADX INFO: Access modifiers changed from: private */
-        public static final qu2 s(b bVar, ui1 ui1Var) {
-            super.f(ui1Var);
-            return qu2.a;
-        }
-
-        /* JADX INFO: Access modifiers changed from: private */
-        public static final qu2 t(b bVar, ui1 ui1Var, boolean z) {
-            super.i(ui1Var, z);
-            return qu2.a;
-        }
-
-        @Override // defpackage.im1
-        public ui1 b(sk1 sk1Var, Bundle bundle) {
-            v11.e(sk1Var, "destination");
-            return this.h.b.s(sk1Var, bundle);
-        }
-
-        @Override // defpackage.im1
-        public void f(final ui1 ui1Var) {
-            v11.e(ui1Var, "entry");
-            this.h.b.Z(this, ui1Var, new jr0() { // from class: jj1
-                @Override // defpackage.jr0
-                public final Object b() {
-                    qu2 s;
-                    s = ij1.b.s(ij1.b.this, ui1Var);
-                    return s;
-                }
-            });
-        }
-
-        @Override // defpackage.im1
-        public void i(final ui1 ui1Var, final boolean z) {
-            v11.e(ui1Var, "popUpTo");
-            this.h.b.h0(this, ui1Var, z, new jr0() { // from class: kj1
-                @Override // defpackage.jr0
-                public final Object b() {
-                    qu2 t;
-                    t = ij1.b.t(ij1.b.this, ui1Var, z);
-                    return t;
-                }
-            });
-        }
-
-        @Override // defpackage.im1
-        public void j(ui1 ui1Var, boolean z) {
-            v11.e(ui1Var, "popUpTo");
-            super.j(ui1Var, z);
-        }
-
-        @Override // defpackage.im1
-        public void k(ui1 ui1Var) {
-            v11.e(ui1Var, "entry");
-            super.k(ui1Var);
-            this.h.b.v0(ui1Var);
-        }
-
-        @Override // defpackage.im1
-        public void l(ui1 ui1Var) {
-            v11.e(ui1Var, "backStackEntry");
-            this.h.b.w0(this, ui1Var);
-        }
-
-        public final void q(ui1 ui1Var) {
-            v11.e(ui1Var, "backStackEntry");
-            super.l(ui1Var);
-        }
-
-        public final fm1 r() {
-            return this.g;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface c {
-        void a(ij1 ij1Var, sk1 sk1Var, Bundle bundle);
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class d extends bq1 {
-        d() {
-            super(false);
-        }
-
-        @Override // defpackage.bq1
-        public void d() {
-            ij1.this.Q();
-        }
-    }
-
-    public ij1(Context context) {
-        Object obj;
-        v11.e(context, "context");
-        this.a = context;
-        this.b = new xj1(this, new jr0() { // from class: cj1
-            @Override // defpackage.jr0
-            public final Object b() {
-                qu2 H;
-                H = ij1.H(ij1.this);
-                return H;
+        public b(ij1 ij1Var, na0 na0Var, float f, float f2) {
+            k61.e(na0Var, "cubic");
+            this.e = ij1Var;
+            this.a = na0Var;
+            if (f2 < f) {
+                throw new IllegalArgumentException("endOutlineProgress is expected to be equal or greater than startOutlineProgress");
             }
-        });
-        this.c = new bj1(context);
-        Iterator it = wb2.d(context, new lr0() { // from class: dj1
-            @Override // defpackage.lr0
-            public final Object g(Object obj2) {
-                Context h;
-                h = ij1.h((Context) obj2);
-                return h;
-            }
-        }).iterator();
-        while (true) {
-            if (!it.hasNext()) {
-                obj = null;
-                break;
-            } else {
-                obj = it.next();
-                if (((Context) obj) instanceof Activity) {
-                    break;
-                }
-            }
+            this.b = ij1Var.m.b(na0Var);
+            this.c = f;
+            this.d = f2;
         }
-        this.d = (Activity) obj;
-        this.g = new d();
-        this.h = true;
-        this.b.T().b(new dl1(this.b.T()));
-        this.b.T().b(new e3(this.a));
-        this.i = w51.a(new jr0() { // from class: ej1
-            @Override // defpackage.jr0
-            public final Object b() {
-                il1 I;
-                I = ij1.I(ij1.this);
-                return I;
+
+        public static /* synthetic */ void f(b bVar, float f, float f2, int i, Object obj) {
+            if ((i & 1) != 0) {
+                f = bVar.c;
             }
-        });
+            if ((i & 2) != 0) {
+                f2 = bVar.d;
+            }
+            bVar.e(f, f2);
+        }
+
+        public final i12 a(float f) {
+            String unused;
+            float e = jc2.e(f, this.c, this.d);
+            float f2 = this.d;
+            float f3 = this.c;
+            float a = this.e.m.a(this.a, ((e - f3) / (f2 - f3)) * this.b);
+            if (0.0f > a || a > 1.0f) {
+                throw new IllegalArgumentException("Cubic cut point is expected to be between 0 and 1");
+            }
+            unused = d32.a;
+            i12 m = this.a.m(a);
+            return f53.a(new b(this.e, (na0) m.a(), this.c, e), new b(this.e, (na0) m.b(), e, this.d));
+        }
+
+        public final na0 b() {
+            return this.a;
+        }
+
+        public final float c() {
+            return this.d;
+        }
+
+        public final float d() {
+            return this.c;
+        }
+
+        public final void e(float f, float f2) {
+            if (f2 < f) {
+                throw new IllegalArgumentException("endOutlineProgress is expected to be equal or greater than startOutlineProgress");
+            }
+            this.c = f;
+            this.d = f2;
+        }
+
+        public String toString() {
+            return "MeasuredCubic(outlineProgress=[" + this.c + " .. " + this.d + "], size=" + this.b + ", cubic=" + this.a + ')';
+        }
     }
 
-    private final boolean D(int[] iArr, Bundle[] bundleArr, boolean z) {
-        sk1 K;
-        zk1 zk1Var;
-        int i = 0;
-        if (z) {
-            if (!this.b.I().isEmpty()) {
-                zk1 S = this.b.S();
-                v11.b(S);
-                V(this, S.s(), true, false, 4, null);
-            }
-            while (i < iArr.length) {
-                int i2 = iArr[i];
-                int i3 = i + 1;
-                Bundle bundle = bundleArr[i];
-                final sk1 o = o(this, i2, null, 2, null);
-                if (o == null) {
-                    throw new IllegalStateException("Deep Linking failed: destination " + sk1.r.d(this.c, i2) + " cannot be found from the current destination " + v());
-                }
-                O(o, bundle, ll1.a(new lr0() { // from class: fj1
-                    @Override // defpackage.lr0
-                    public final Object g(Object obj) {
-                        qu2 E;
-                        E = ij1.E(sk1.this, this, (kl1) obj);
-                        return E;
-                    }
-                }), null);
-                i = i3;
-            }
-            this.f = true;
-            return true;
-        }
-        zk1 S2 = this.b.S();
-        int length = iArr.length;
-        for (int i4 = 0; i4 < length; i4++) {
-            int i5 = iArr[i4];
-            Bundle bundle2 = bundleArr[i4];
-            if (i4 == 0) {
-                K = this.b.S();
-            } else {
-                v11.b(S2);
-                K = S2.K(i5);
-            }
-            if (K == null) {
-                throw new IllegalStateException("Deep Linking failed: destination " + sk1.r.d(this.c, i5) + " cannot be found in graph " + S2);
-            }
-            if (i4 == iArr.length - 1) {
-                jl1.a aVar = new jl1.a();
-                zk1 S3 = this.b.S();
-                v11.b(S3);
-                O(K, bundle2, jl1.a.l(aVar, S3.s(), true, false, 4, null).b(0).c(0).a(), null);
-            } else if (K instanceof zk1) {
-                while (true) {
-                    zk1Var = (zk1) K;
-                    v11.b(zk1Var);
-                    if (!(zk1Var.K(zk1Var.R()) instanceof zk1)) {
-                        break;
-                    }
-                    K = zk1Var.K(zk1Var.R());
-                }
-                S2 = zk1Var;
-            }
-        }
-        this.f = true;
-        return true;
+    public /* synthetic */ ij1(jj1 jj1Var, List list, List list2, dr0 dr0Var, qc0 qc0Var) {
+        this(jj1Var, list, list2, dr0Var);
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final qu2 E(sk1 sk1Var, ij1 ij1Var, kl1 kl1Var) {
-        v11.e(kl1Var, "$this$navOptions");
-        kl1Var.a(new lr0() { // from class: gj1
-            @Override // defpackage.lr0
-            public final Object g(Object obj) {
-                qu2 F;
-                F = ij1.F((e5) obj);
-                return F;
-            }
-        });
-        if (sk1Var instanceof zk1) {
-            Iterator it = sk1.r.e(sk1Var).iterator();
-            while (true) {
-                if (it.hasNext()) {
-                    sk1 sk1Var2 = (sk1) it.next();
-                    sk1 v = ij1Var.v();
-                    if (v11.a(sk1Var2, v != null ? v.v() : null)) {
-                        break;
-                    }
-                } else if (k) {
-                    kl1Var.c(zk1.u.d(ij1Var.x()).s(), new lr0() { // from class: hj1
-                        @Override // defpackage.lr0
-                        public final Object g(Object obj) {
-                            qu2 G;
-                            G = ij1.G((iv1) obj);
-                            return G;
-                        }
-                    });
-                }
-            }
-        }
-        return qu2.a;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final qu2 F(e5 e5Var) {
-        v11.e(e5Var, "$this$anim");
-        e5Var.e(0);
-        e5Var.f(0);
-        return qu2.a;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final qu2 G(iv1 iv1Var) {
-        v11.e(iv1Var, "$this$popUpTo");
-        iv1Var.c(true);
-        return qu2.a;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final qu2 H(ij1 ij1Var) {
-        ij1Var.h0();
-        return qu2.a;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final il1 I(ij1 ij1Var) {
-        il1 il1Var = ij1Var.e;
-        return il1Var == null ? new il1(ij1Var.a, ij1Var.b.T()) : il1Var;
-    }
-
-    private final void O(sk1 sk1Var, Bundle bundle, jl1 jl1Var, fm1.a aVar) {
-        this.b.d0(sk1Var, bundle, jl1Var, aVar);
-    }
-
-    public static /* synthetic */ boolean T(ij1 ij1Var, String str, boolean z, boolean z2, int i, Object obj) {
-        if (obj != null) {
-            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: popBackStack");
-        }
-        if ((i & 4) != 0) {
-            z2 = false;
-        }
-        return ij1Var.S(str, z, z2);
-    }
-
-    private final boolean U(int i, boolean z, boolean z2) {
-        return this.b.o0(i, z, z2);
-    }
-
-    static /* synthetic */ boolean V(ij1 ij1Var, int i, boolean z, boolean z2, int i2, Object obj) {
-        if (obj != null) {
-            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: popBackStackInternal");
-        }
-        if ((i2 & 4) != 0) {
-            z2 = false;
-        }
-        return ij1Var.U(i, z, z2);
-    }
-
-    private final boolean f0() {
-        it1[] it1VarArr;
-        int i = 0;
-        if (!this.f) {
-            return false;
-        }
-        Activity activity = this.d;
-        v11.b(activity);
-        Intent intent = activity.getIntent();
-        Bundle extras = intent.getExtras();
-        v11.b(extras);
-        int[] intArray = extras.getIntArray("android-support-nav:controller:deepLinkIds");
-        v11.b(intArray);
-        List b0 = i8.b0(intArray);
-        ArrayList parcelableArrayList = extras.getParcelableArrayList("android-support-nav:controller:deepLinkArgs");
-        if (b0.size() < 2) {
-            return false;
-        }
-        int intValue = ((Number) j10.A(b0)).intValue();
-        if (parcelableArrayList != null) {
-        }
-        sk1 q = q(this, x(), intValue, false, null, 4, null);
-        if (q instanceof zk1) {
-            intValue = zk1.u.d((zk1) q).s();
-        }
-        sk1 v = v();
-        if (v == null || intValue != v.s()) {
-            return false;
-        }
-        pk1 l = l();
-        Map h = dc1.h();
-        if (h.isEmpty()) {
-            it1VarArr = new it1[0];
-        } else {
-            ArrayList arrayList = new ArrayList(h.size());
-            for (Map.Entry entry : h.entrySet()) {
-                arrayList.add(ms2.a((String) entry.getKey(), entry.getValue()));
-            }
-            it1VarArr = (it1[]) arrayList.toArray(new it1[0]);
-        }
-        Bundle a2 = th.a((it1[]) Arrays.copyOf(it1VarArr, it1VarArr.length));
-        Bundle a3 = w82.a(a2);
-        v11.b(intent);
-        w82.l(a3, "android-support-nav:controller:deepLinkIntent", intent);
-        Bundle bundle = extras.getBundle("android-support-nav:controller:deepLinkExtras");
-        if (bundle != null) {
-            w82.b(a3, bundle);
-        }
-        l.i(a2);
-        for (Object obj : b0) {
-            int i2 = i + 1;
-            if (i < 0) {
-                j10.p();
-            }
-            l.e(((Number) obj).intValue(), parcelableArrayList != null ? (Bundle) parcelableArrayList.get(i) : null);
-            i = i2;
-        }
-        l.f().o();
-        Activity activity2 = this.d;
-        if (activity2 == null) {
-            return true;
-        }
-        activity2.finish();
-        return true;
-    }
-
-    private final boolean g0() {
-        it1[] it1VarArr;
-        Bundle i;
-        sk1 v = v();
-        v11.b(v);
-        int s = v.s();
-        for (zk1 v2 = v.v(); v2 != null; v2 = v2.v()) {
-            if (v2.R() != s) {
-                Map h = dc1.h();
-                if (h.isEmpty()) {
-                    it1VarArr = new it1[0];
-                } else {
-                    ArrayList arrayList = new ArrayList(h.size());
-                    for (Map.Entry entry : h.entrySet()) {
-                        arrayList.add(ms2.a((String) entry.getKey(), entry.getValue()));
-                    }
-                    it1VarArr = (it1[]) arrayList.toArray(new it1[0]);
-                }
-                Bundle a2 = th.a((it1[]) Arrays.copyOf(it1VarArr, it1VarArr.length));
-                Bundle a3 = w82.a(a2);
-                Activity activity = this.d;
-                if (activity != null) {
-                    v11.b(activity);
-                    if (activity.getIntent() != null) {
-                        Activity activity2 = this.d;
-                        v11.b(activity2);
-                        if (activity2.getIntent().getData() != null) {
-                            Activity activity3 = this.d;
-                            v11.b(activity3);
-                            Intent intent = activity3.getIntent();
-                            v11.d(intent, "getIntent(...)");
-                            w82.l(a3, "android-support-nav:controller:deepLinkIntent", intent);
-                            zk1 Q = this.b.Q();
-                            Activity activity4 = this.d;
-                            v11.b(activity4);
-                            Intent intent2 = activity4.getIntent();
-                            v11.d(intent2, "getIntent(...)");
-                            sk1.b U = Q.U(yj1.a(intent2), true, true, Q);
-                            if ((U != null ? U.c() : null) != null && (i = U.b().i(U.c())) != null) {
-                                w82.b(a3, i);
-                            }
-                        }
-                    }
-                }
-                pk1.k(new pk1(this), v2.s(), null, 2, null).i(a2).f().o();
-                Activity activity5 = this.d;
-                if (activity5 != null) {
-                    activity5.finish();
-                }
-                return true;
-            }
-            s = v2.s();
+    @Override // defpackage.e, java.util.Collection
+    public final /* bridge */ boolean contains(Object obj) {
+        if (obj instanceof b) {
+            return i((b) obj);
         }
         return false;
     }
 
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final Context h(Context context) {
-        v11.e(context, "it");
-        if (context instanceof ContextWrapper) {
-            return ((ContextWrapper) context).getBaseContext();
-        }
-        return null;
+    @Override // defpackage.e
+    public int getSize() {
+        return this.n.size();
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:4:0x000b, code lost:
-    
-        if (w() > 1) goto L8;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    private final void h0() {
-        /*
-            r3 = this;
-            bq1 r0 = r3.g
-            boolean r1 = r3.h
-            if (r1 == 0) goto Le
-            int r1 = r3.w()
-            r2 = 1
-            if (r1 <= r2) goto Le
-            goto Lf
-        Le:
-            r2 = 0
-        Lf:
-            r0.j(r2)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.ij1.h0():void");
+    public /* bridge */ boolean i(b bVar) {
+        return super.contains(bVar);
     }
 
-    public static /* synthetic */ sk1 o(ij1 ij1Var, int i, sk1 sk1Var, int i2, Object obj) {
-        if (obj != null) {
-            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: findDestination");
+    @Override // defpackage.l, java.util.List
+    public final /* bridge */ int indexOf(Object obj) {
+        if (obj instanceof b) {
+            return o((b) obj);
         }
-        if ((i2 & 2) != 0) {
-            sk1Var = null;
-        }
-        return ij1Var.n(i, sk1Var);
+        return -1;
     }
 
-    public static /* synthetic */ sk1 q(ij1 ij1Var, sk1 sk1Var, int i, boolean z, sk1 sk1Var2, int i2, Object obj) {
-        if (obj != null) {
-            throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: findDestinationComprehensive");
+    public final ij1 k(float f) {
+        String unused;
+        if (0.0f > f || f > 1.0f) {
+            throw new IllegalArgumentException("Cutting point is expected to be between 0 and 1");
         }
-        if ((i2 & 4) != 0) {
-            sk1Var2 = null;
+        if (f < 1.0E-4f) {
+            return this;
         }
-        return ij1Var.p(sk1Var, i, z, sk1Var2);
-    }
-
-    private final String r(int[] iArr) {
-        return this.b.G(iArr);
-    }
-
-    private final int w() {
-        y7 I = this.b.I();
+        Iterator it = this.n.iterator();
         int i = 0;
-        if (cq1.a(I) && I.isEmpty()) {
-            return 0;
-        }
-        Iterator<E> it = I.iterator();
-        while (it.hasNext()) {
-            if (!(((ui1) it.next()).e() instanceof zk1) && (i = i + 1) < 0) {
-                j10.o();
+        while (true) {
+            if (!it.hasNext()) {
+                i = -1;
+                break;
             }
-        }
-        return i;
-    }
-
-    public hm1 A() {
-        return this.b.P();
-    }
-
-    public final oh2 B() {
-        return this.b.R();
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:12:0x003e  */
-    /* JADX WARN: Removed duplicated region for block: B:15:0x0088  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0092  */
-    /* JADX WARN: Removed duplicated region for block: B:68:0x00c1  */
-    /* JADX WARN: Removed duplicated region for block: B:70:0x008f  */
-    /* JADX WARN: Removed duplicated region for block: B:71:0x0041  */
-    /* JADX WARN: Removed duplicated region for block: B:77:0x0033  */
-    /* JADX WARN: Removed duplicated region for block: B:9:0x002c  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public boolean C(android.content.Intent r13) {
-        /*
-            Method dump skipped, instructions count: 422
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.ij1.C(android.content.Intent):boolean");
-    }
-
-    public void J(int i) {
-        K(i, null);
-    }
-
-    public void K(int i, Bundle bundle) {
-        L(i, bundle, null);
-    }
-
-    public void L(int i, Bundle bundle, jl1 jl1Var) {
-        M(i, bundle, jl1Var, null);
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:16:0x009a  */
-    /* JADX WARN: Removed duplicated region for block: B:52:0x015b  */
-    /* JADX WARN: Removed duplicated region for block: B:62:0x01be  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public void M(int r11, android.os.Bundle r12, defpackage.jl1 r13, fm1.a r14) {
-        /*
-            Method dump skipped, instructions count: 483
-            To view this dump change 'Code comments level' option to 'DEBUG'
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.ij1.M(int, android.os.Bundle, jl1, fm1$a):void");
-    }
-
-    public void N(qk1 qk1Var, jl1 jl1Var) {
-        v11.e(qk1Var, "request");
-        this.b.b0(qk1Var, jl1Var);
-    }
-
-    public boolean P() {
-        Intent intent;
-        if (w() != 1) {
-            return Q();
-        }
-        Activity activity = this.d;
-        Bundle extras = (activity == null || (intent = activity.getIntent()) == null) ? null : intent.getExtras();
-        return (extras != null ? extras.getIntArray("android-support-nav:controller:deepLinkIds") : null) != null ? f0() : g0();
-    }
-
-    public boolean Q() {
-        return this.b.i0();
-    }
-
-    public boolean R(int i, boolean z) {
-        return this.b.j0(i, z);
-    }
-
-    public final boolean S(String str, boolean z, boolean z2) {
-        v11.e(str, "route");
-        return this.b.l0(str, z, z2);
-    }
-
-    public void W(c cVar) {
-        v11.e(cVar, "listener");
-        this.b.x0(cVar);
-    }
-
-    public void X(Bundle bundle) {
-        if (bundle != null) {
-            bundle.setClassLoader(this.a.getClassLoader());
-        }
-        this.b.y0(bundle);
-        if (bundle != null) {
-            Boolean g = l82.g(l82.a(bundle), "android-support-nav:controller:deepLinkHandled");
-            this.f = g != null ? g.booleanValue() : false;
-        }
-    }
-
-    public Bundle Y() {
-        it1[] it1VarArr;
-        Bundle B0 = this.b.B0();
-        if (this.f) {
-            if (B0 == null) {
-                Map h = dc1.h();
-                if (h.isEmpty()) {
-                    it1VarArr = new it1[0];
-                } else {
-                    ArrayList arrayList = new ArrayList(h.size());
-                    for (Map.Entry entry : h.entrySet()) {
-                        arrayList.add(ms2.a((String) entry.getKey(), entry.getValue()));
-                    }
-                    it1VarArr = (it1[]) arrayList.toArray(new it1[0]);
-                }
-                B0 = th.a((it1[]) Arrays.copyOf(it1VarArr, it1VarArr.length));
-                w82.a(B0);
+            b bVar = (b) it.next();
+            float d = bVar.d();
+            if (f <= bVar.c() && d <= f) {
+                break;
             }
-            w82.c(w82.a(B0), "android-support-nav:controller:deepLinkHandled", this.f);
+            i++;
         }
-        return B0;
-    }
-
-    public void Z(int i) {
-        this.b.D0(z().b(i), null);
-    }
-
-    public void a0(int i, Bundle bundle) {
-        this.b.D0(z().b(i), bundle);
-    }
-
-    public void b0(zk1 zk1Var) {
-        v11.e(zk1Var, "graph");
-        this.b.C0(zk1Var);
-    }
-
-    public void c0(zk1 zk1Var, Bundle bundle) {
-        v11.e(zk1Var, "graph");
-        this.b.D0(zk1Var, bundle);
-    }
-
-    public void d0(p61 p61Var) {
-        v11.e(p61Var, "owner");
-        this.b.E0(p61Var);
-    }
-
-    public void e0(fy2 fy2Var) {
-        v11.e(fy2Var, "viewModelStore");
-        this.b.F0(fy2Var);
-    }
-
-    public void i(c cVar) {
-        v11.e(cVar, "listener");
-        this.b.o(cVar);
-    }
-
-    public final void i0(qk1 qk1Var, Bundle bundle) {
-        v11.e(qk1Var, "request");
-        v11.e(bundle, "args");
-        Intent intent = new Intent();
-        intent.setDataAndType(qk1Var.c(), qk1Var.b());
-        intent.setAction(qk1Var.a());
-        w82.l(w82.a(bundle), "android-support-nav:controller:deepLinkIntent", intent);
-    }
-
-    public final boolean j() {
-        Activity activity;
-        if (this.f || (activity = this.d) == null) {
-            return false;
+        i12 a2 = ((b) this.n.get(i)).a(f);
+        b bVar2 = (b) a2.a();
+        b bVar3 = (b) a2.b();
+        unused = d32.a;
+        List o = j20.o(bVar3.b());
+        int size = this.n.size();
+        for (int i2 = 1; i2 < size; i2++) {
+            List list = this.n;
+            o.add(((b) list.get((i2 + i) % list.size())).b());
         }
-        v11.b(activity);
-        return C(activity.getIntent());
+        o.add(bVar2.b());
+        fo1 fo1Var = new fo1(this.n.size() + 2);
+        int size2 = this.n.size() + 2;
+        int i3 = 0;
+        while (i3 < size2) {
+            fo1Var.h(i3 == 0 ? 0.0f : i3 == this.n.size() + 1 ? 1.0f : da3.j(((b) this.n.get(((i + i3) - 1) % this.n.size())).c() - f, 1.0f));
+            i3++;
+        }
+        List c = j20.c();
+        int size3 = this.o.size();
+        for (int i4 = 0; i4 < size3; i4++) {
+            c.add(new b72(da3.j(((b72) this.o.get(i4)).b() - f, 1.0f), ((b72) this.o.get(i4)).a()));
+        }
+        return new ij1(this.m, j20.a(c), o, fo1Var);
     }
 
-    public final boolean k(int i) {
-        return this.b.p(i);
+    @Override // defpackage.l, java.util.List
+    public final /* bridge */ int lastIndexOf(Object obj) {
+        if (obj instanceof b) {
+            return p((b) obj);
+        }
+        return -1;
     }
 
-    public pk1 l() {
-        return new pk1(this);
+    @Override // defpackage.l, java.util.List
+    /* renamed from: m, reason: merged with bridge method [inline-methods] */
+    public b get(int i) {
+        return (b) this.n.get(i);
     }
 
-    public final b m(fm1 fm1Var) {
-        v11.e(fm1Var, "navigator");
-        return new b(this, fm1Var);
+    public final List n() {
+        return this.o;
     }
 
-    public final sk1 n(int i, sk1 sk1Var) {
-        return this.b.C(i, sk1Var);
+    public /* bridge */ int o(b bVar) {
+        return super.indexOf(bVar);
     }
 
-    public final sk1 p(sk1 sk1Var, int i, boolean z, sk1 sk1Var2) {
-        v11.e(sk1Var, "<this>");
-        return this.b.E(sk1Var, i, z, sk1Var2);
+    public /* bridge */ int p(b bVar) {
+        return super.lastIndexOf(bVar);
     }
 
-    public ui1 s(int i) {
-        return this.b.J(i);
-    }
-
-    public final Context t() {
-        return this.a;
-    }
-
-    public ui1 u() {
-        return this.b.K();
-    }
-
-    public sk1 v() {
-        return this.b.L();
-    }
-
-    public zk1 x() {
-        return this.b.M();
-    }
-
-    public final bj1 y() {
-        return this.c;
-    }
-
-    public il1 z() {
-        return (il1) this.i.getValue();
+    private ij1(jj1 jj1Var, List list, List list2, dr0 dr0Var) {
+        if (dr0Var.c() != list2.size() + 1) {
+            throw new IllegalArgumentException("Outline progress size is expected to be the cubics size + 1");
+        }
+        if (dr0Var.a() != 0.0f) {
+            throw new IllegalArgumentException("First outline progress value is expected to be zero");
+        }
+        if (dr0Var.g() != 1.0f) {
+            throw new IllegalArgumentException("Last outline progress value is expected to be one");
+        }
+        this.m = jj1Var;
+        this.o = list;
+        ArrayList arrayList = new ArrayList();
+        int size = list2.size();
+        int i = 0;
+        float f = 0.0f;
+        while (i < size) {
+            int i2 = i + 1;
+            if (dr0Var.b(i2) - dr0Var.b(i) > 1.0E-4f) {
+                arrayList.add(new b(this, (na0) list2.get(i), f, dr0Var.b(i2)));
+                f = dr0Var.b(i2);
+            }
+            i = i2;
+        }
+        b.f((b) arrayList.get(j20.l(arrayList)), 0.0f, 1.0f, 1, null);
+        this.n = arrayList;
     }
 }

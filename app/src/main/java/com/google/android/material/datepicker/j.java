@@ -5,34 +5,34 @@ import android.view.ContextThemeWrapper;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.wq1;
+import defpackage.xy1;
 import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class j<S> extends m {
     private int q0;
     private DateSelector r0;
     private CalendarConstraints s0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends wq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends xy1 {
         a() {
         }
 
-        @Override // defpackage.wq1
+        @Override // defpackage.xy1
         public void a() {
             Iterator it = j.this.p0.iterator();
             while (it.hasNext()) {
-                ((wq1) it.next()).a();
+                ((xy1) it.next()).a();
             }
         }
 
-        @Override // defpackage.wq1
+        @Override // defpackage.xy1
         public void b(Object obj) {
             Iterator it = j.this.p0.iterator();
             while (it.hasNext()) {
-                ((wq1) it.next()).b(obj);
+                ((xy1) it.next()).b(obj);
             }
         }
     }
@@ -60,7 +60,7 @@ public final class j<S> extends m {
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        return this.r0.s(layoutInflater.cloneInContext(new ContextThemeWrapper(N(), this.q0)), viewGroup, bundle, this.s0, new a());
+        return this.r0.x(layoutInflater.cloneInContext(new ContextThemeWrapper(N(), this.q0)), viewGroup, bundle, this.s0, new a());
     }
 
     @Override // androidx.fragment.app.Fragment

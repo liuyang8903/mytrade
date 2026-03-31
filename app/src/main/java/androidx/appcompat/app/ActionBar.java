@@ -6,10 +6,10 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.KeyEvent;
 import android.view.ViewGroup;
-import defpackage.m2;
-import defpackage.v22;
+import defpackage.f2;
+import defpackage.fc2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ActionBar {
     public boolean f() {
@@ -46,17 +46,17 @@ public abstract class ActionBar {
 
     public abstract void s(CharSequence charSequence);
 
-    public abstract m2 t(m2.a aVar);
+    public abstract f2 t(f2.a aVar);
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
         public int a;
 
         public LayoutParams(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
             this.a = 0;
-            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, v22.t);
-            this.a = obtainStyledAttributes.getInt(v22.u, 0);
+            TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, fc2.t);
+            this.a = obtainStyledAttributes.getInt(fc2.u, 0);
             obtainStyledAttributes.recycle();
         }
 

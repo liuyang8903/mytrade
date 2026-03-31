@@ -16,11 +16,11 @@ import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.e62;
+import defpackage.jg2;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import net.metaquotes.channels.e1;
+import net.metaquotes.channels.f1;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.tools.MQString;
@@ -28,22 +28,22 @@ import net.metaquotes.metatrader4.types.SymbolRecord;
 import net.metaquotes.metatrader4.types.SymbolsGroupRecord;
 import net.metaquotes.metatrader4.ui.symbols.SymbolsFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c implements AdapterView.OnItemClickListener {
     private c J0;
-    e62 M0;
-    e1 N0;
+    jg2 M0;
+    f1 N0;
     private a K0 = new a();
     private b L0 = null;
-    private final e1.a O0 = new e1.a() { // from class: zk2
-        @Override // net.metaquotes.channels.e1.a
+    private final f1.a O0 = new f1.a() { // from class: bx2
+        @Override // net.metaquotes.channels.f1.a
         public final void a(String str) {
-            SymbolsFragment.this.N2(str);
+            SymbolsFragment.this.O2(str);
         }
     };
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends AsyncTask {
         private SymbolsGroupRecord a;
 
@@ -74,7 +74,7 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
                         SymbolsFragment.this.J0.add((SymbolRecord) it.next());
                     }
                     SymbolsFragment symbolsFragment = SymbolsFragment.this;
-                    symbolsFragment.Q2(symbolsFragment.J0, this.a.n);
+                    symbolsFragment.R2(symbolsFragment.J0, this.a.n);
                 } catch (WindowManager.BadTokenException unused) {
                 }
             }
@@ -82,14 +82,14 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
 
         @Override // android.os.AsyncTask
         protected void onPreExecute() {
-            SymbolsFragment.this.Q2(null, null);
+            SymbolsFragment.this.R2(null, null);
         }
 
         private a() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends AsyncTask {
         private MQString a;
 
@@ -120,7 +120,7 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
                     SymbolsFragment.this.J0.add((SymbolRecord) it.next());
                 }
                 SymbolsFragment symbolsFragment = SymbolsFragment.this;
-                symbolsFragment.P2(symbolsFragment.J0, SymbolsFragment.this.o0(R.string.search_result_for) + " " + this.a.toString());
+                symbolsFragment.Q2(symbolsFragment.J0, SymbolsFragment.this.o0(R.string.search_result_for) + " " + this.a.toString());
             }
             this.a.e();
             SymbolsFragment.this.L0 = null;
@@ -128,14 +128,14 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
 
         @Override // android.os.AsyncTask
         protected void onPreExecute() {
-            SymbolsFragment.this.Q2(null, null);
+            SymbolsFragment.this.R2(null, null);
         }
 
         private b() {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class c extends ArrayAdapter {
         public c(Context context) {
             super(context, R.layout.record_symbol, R.id.symbol_name);
@@ -156,13 +156,13 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void N2(String str) {
+    public /* synthetic */ void O2(String str) {
         Bundle bundle = new Bundle();
         bundle.putString("SELECTED_FILTER", str);
         this.M0.d(R.id.content, R.id.nav_symbols, bundle);
     }
 
-    private void O2(SymbolsGroupRecord symbolsGroupRecord) {
+    private void P2(SymbolsGroupRecord symbolsGroupRecord) {
         AsyncTask.Status status = this.K0.getStatus();
         if (status == AsyncTask.Status.RUNNING) {
             this.K0.cancel(true);
@@ -171,27 +171,6 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
             this.K0 = new a();
         }
         this.K0.execute(symbolsGroupRecord);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public void P2(ListAdapter listAdapter, String str) {
-        View s0 = s0();
-        if (s0 == null) {
-            return;
-        }
-        ListView listView = (ListView) s0.findViewById(R.id.symbols_list);
-        View findViewById = s0.findViewById(R.id.empty_content_mark);
-        View findViewById2 = s0.findViewById(R.id.search_progress);
-        if (findViewById != null && findViewById.isShown()) {
-            findViewById.setVisibility(4);
-        }
-        if (listView != null) {
-            listView.setAdapter(listAdapter);
-        }
-        if (findViewById2 != null) {
-            findViewById2.setVisibility(8);
-        }
-        y2(str);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -210,12 +189,33 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
             listView.setAdapter(listAdapter);
         }
         if (findViewById2 != null) {
-            findViewById2.setVisibility(listAdapter == null ? 0 : 8);
+            findViewById2.setVisibility(8);
         }
-        y2(str);
+        z2(str);
     }
 
-    public void M2(String str) {
+    /* JADX INFO: Access modifiers changed from: private */
+    public void R2(ListAdapter listAdapter, String str) {
+        View s0 = s0();
+        if (s0 == null) {
+            return;
+        }
+        ListView listView = (ListView) s0.findViewById(R.id.symbols_list);
+        View findViewById = s0.findViewById(R.id.empty_content_mark);
+        View findViewById2 = s0.findViewById(R.id.search_progress);
+        if (findViewById != null && findViewById.isShown()) {
+            findViewById.setVisibility(4);
+        }
+        if (listView != null) {
+            listView.setAdapter(listAdapter);
+        }
+        if (findViewById2 != null) {
+            findViewById2.setVisibility(listAdapter == null ? 0 : 8);
+        }
+        z2(str);
+    }
+
+    public void N2(String str) {
         if (this.L0 != null) {
             return;
         }
@@ -242,13 +242,13 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         SymbolsGroupRecord symbolsGroupRecord;
         String str;
         super.l1();
-        z2(R.string.add_symbol);
-        C2();
+        A2(R.string.add_symbol);
+        D2();
         Bundle L = L();
         if (L != null) {
             symbolsGroupRecord = (SymbolsGroupRecord) L.getParcelable("SELECTED_FOLDER");
@@ -259,15 +259,15 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
         }
         if (str == null) {
             if (symbolsGroupRecord != null) {
-                O2(symbolsGroupRecord);
+                P2(symbolsGroupRecord);
             }
         } else {
-            y2(o0(R.string.search_result_for) + " " + str);
-            M2(str);
+            z2(o0(R.string.search_result_for) + " " + str);
+            N2(str);
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         this.N0.a(this.O0);
@@ -275,6 +275,7 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
         ListView listView = (ListView) view.findViewById(R.id.symbols_list);
         if (listView != null) {
             listView.setOnItemClickListener(this);
+            net.metaquotes.metatrader4.ui.a.l(listView).c().a();
         }
     }
 
@@ -292,8 +293,8 @@ public class SymbolsFragment extends net.metaquotes.metatrader4.ui.symbols.c imp
         }
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         MenuItem add = menu.add(0, R.id.menu_symbols_find, 1, R.string.search_symbols);
         add.setIcon(R.drawable.ic_menu_search);
         add.setShowAsAction(6);

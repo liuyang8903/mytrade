@@ -2,7 +2,7 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <solid android:color="@color/underline_gray"/>
+            <solid android:color="?attr/channelsColorBorder"/>
             <size android:height="2px"/>
         </shape>
     </item>
@@ -12,7 +12,7 @@
         android:right="0dp"
         android:bottom="1dp">
         <shape android:shape="rectangle">
-            <solid android:color="@color/underline_background"/>
+            <solid android:color="?attr/channelsColorBackground"/>
         </shape>
     </item>
 </layer-list>

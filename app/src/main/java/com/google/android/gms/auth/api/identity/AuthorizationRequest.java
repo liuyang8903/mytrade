@@ -6,12 +6,12 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AuthorizationRequest extends AbstractSafeParcelable implements ReflectedParcelable {
     public static final Parcelable.Creator<AuthorizationRequest> CREATOR = new a();
@@ -31,7 +31,7 @@ public class AuthorizationRequest extends AbstractSafeParcelable implements Refl
         if (list != null && !list.isEmpty()) {
             z5 = true;
         }
-        kw1.b(z5, "requestedScopes cannot be null or empty");
+        x42.b(z5, "requestedScopes cannot be null or empty");
         this.m = list;
         this.n = str;
         this.o = z;
@@ -42,14 +42,6 @@ public class AuthorizationRequest extends AbstractSafeParcelable implements Refl
         this.t = z3;
         this.u = bundle;
         this.v = z4;
-    }
-
-    public Account c0() {
-        return this.q;
-    }
-
-    public String d0() {
-        return this.r;
     }
 
     public boolean equals(Object obj) {
@@ -75,12 +67,12 @@ public class AuthorizationRequest extends AbstractSafeParcelable implements Refl
                         return false;
                     }
                     for (String str : bundle2.keySet()) {
-                        if (!sp1.a(bundle2.getString(str), bundle.getString(str))) {
+                        if (!rx1.a(bundle2.getString(str), bundle.getString(str))) {
                             return false;
                         }
                     }
                 }
-                if (this.o == authorizationRequest.o && this.t == authorizationRequest.t && this.p == authorizationRequest.p && this.v == authorizationRequest.v && sp1.a(this.n, authorizationRequest.n) && sp1.a(this.q, authorizationRequest.q) && sp1.a(this.r, authorizationRequest.r) && sp1.a(this.s, authorizationRequest.s)) {
+                if (this.o == authorizationRequest.o && this.t == authorizationRequest.t && this.p == authorizationRequest.p && this.v == authorizationRequest.v && rx1.a(this.n, authorizationRequest.n) && rx1.a(this.q, authorizationRequest.q) && rx1.a(this.r, authorizationRequest.r) && rx1.a(this.s, authorizationRequest.s)) {
                     return true;
                 }
             }
@@ -89,47 +81,55 @@ public class AuthorizationRequest extends AbstractSafeParcelable implements Refl
         return false;
     }
 
-    public boolean g0() {
+    public int hashCode() {
+        return rx1.b(this.m, this.n, Boolean.valueOf(this.o), Boolean.valueOf(this.t), Boolean.valueOf(this.p), this.q, this.r, this.s, this.u, Boolean.valueOf(this.v));
+    }
+
+    public Account m0() {
+        return this.q;
+    }
+
+    public String n0() {
+        return this.r;
+    }
+
+    public boolean o0() {
         return this.v;
     }
 
-    public List h0() {
+    public List p0() {
         return this.m;
     }
 
-    public int hashCode() {
-        return sp1.b(this.m, this.n, Boolean.valueOf(this.o), Boolean.valueOf(this.t), Boolean.valueOf(this.p), this.q, this.r, this.s, this.u, Boolean.valueOf(this.v));
-    }
-
-    public Bundle i0() {
+    public Bundle q0() {
         return this.u;
     }
 
-    public String j0() {
+    public String r0() {
         return this.n;
     }
 
-    public boolean k0() {
+    public boolean s0() {
         return this.t;
     }
 
-    public boolean l0() {
+    public boolean t0() {
         return this.o;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.x(parcel, 1, h0(), false);
-        z72.t(parcel, 2, j0(), false);
-        z72.c(parcel, 3, l0());
-        z72.c(parcel, 4, this.p);
-        z72.r(parcel, 5, c0(), i, false);
-        z72.t(parcel, 6, d0(), false);
-        z72.t(parcel, 7, this.s, false);
-        z72.c(parcel, 8, k0());
-        z72.e(parcel, 9, i0(), false);
-        z72.c(parcel, 10, g0());
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.x(parcel, 1, p0(), false);
+        pi2.t(parcel, 2, r0(), false);
+        pi2.c(parcel, 3, t0());
+        pi2.c(parcel, 4, this.p);
+        pi2.r(parcel, 5, m0(), i, false);
+        pi2.t(parcel, 6, n0(), false);
+        pi2.t(parcel, 7, this.s, false);
+        pi2.c(parcel, 8, s0());
+        pi2.e(parcel, 9, q0(), false);
+        pi2.c(parcel, 10, o0());
+        pi2.b(parcel, a);
     }
 }

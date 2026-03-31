@@ -1,19 +1,19 @@
 package net.metaquotes.channels;
 
 import android.app.job.JobService;
-import defpackage.dz1;
-import defpackage.nd2;
-import defpackage.xs0;
-import defpackage.xu2;
+import defpackage.l83;
+import defpackage.o82;
+import defpackage.po2;
+import defpackage.zw0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class Hilt_PushJobService extends JobService implements xs0 {
-    private volatile nd2 m;
+public abstract class Hilt_PushJobService extends JobService implements zw0 {
+    private volatile po2 m;
     private final Object n = new Object();
     private boolean o = false;
 
-    public final nd2 a() {
+    public final po2 a() {
         if (this.m == null) {
             synchronized (this.n) {
                 try {
@@ -27,8 +27,8 @@ public abstract class Hilt_PushJobService extends JobService implements xs0 {
         return this.m;
     }
 
-    protected nd2 b() {
-        return new nd2(this);
+    protected po2 b() {
+        return new po2(this);
     }
 
     protected void c() {
@@ -36,10 +36,10 @@ public abstract class Hilt_PushJobService extends JobService implements xs0 {
             return;
         }
         this.o = true;
-        ((dz1) e()).a((PushJobService) xu2.a(this));
+        ((o82) e()).a((PushJobService) l83.a(this));
     }
 
-    @Override // defpackage.ws0
+    @Override // defpackage.yw0
     public final Object e() {
         return a().e();
     }

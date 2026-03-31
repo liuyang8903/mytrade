@@ -1,25 +1,25 @@
 package androidx.lifecycle;
 
-import defpackage.gi1;
-import defpackage.w72;
-import defpackage.yp1;
+import defpackage.ho1;
+import defpackage.mi2;
+import defpackage.zx1;
 import java.util.Iterator;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class r extends gi1 {
-    private w72 l;
+public class r extends ho1 {
+    private mi2 l;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a implements yp1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a implements zx1 {
         final q m;
-        final yp1 n;
+        final zx1 n;
         int o = -1;
 
-        a(q qVar, yp1 yp1Var) {
+        a(q qVar, zx1 zx1Var) {
             this.m = qVar;
-            this.n = yp1Var;
+            this.n = zx1Var;
         }
 
         void a() {
@@ -30,7 +30,7 @@ public class r extends gi1 {
             this.m.o(this);
         }
 
-        @Override // defpackage.yp1
+        @Override // defpackage.zx1
         public void d(Object obj) {
             if (this.o != this.m.g()) {
                 this.o = this.m.g();
@@ -40,7 +40,7 @@ public class r extends gi1 {
     }
 
     public r() {
-        this.l = new w72();
+        this.l = new mi2();
     }
 
     @Override // androidx.lifecycle.q
@@ -59,13 +59,13 @@ public class r extends gi1 {
         }
     }
 
-    public void r(q qVar, yp1 yp1Var) {
+    public void r(q qVar, zx1 zx1Var) {
         if (qVar == null) {
             throw new NullPointerException("source cannot be null");
         }
-        a aVar = new a(qVar, yp1Var);
-        a aVar2 = (a) this.l.l(qVar, aVar);
-        if (aVar2 != null && aVar2.n != yp1Var) {
+        a aVar = new a(qVar, zx1Var);
+        a aVar2 = (a) this.l.k(qVar, aVar);
+        if (aVar2 != null && aVar2.n != zx1Var) {
             throw new IllegalArgumentException("This source was already added with the different observer");
         }
         if (aVar2 == null && h()) {
@@ -75,6 +75,6 @@ public class r extends gi1 {
 
     public r(Object obj) {
         super(obj);
-        this.l = new w72();
+        this.l = new mi2();
     }
 }

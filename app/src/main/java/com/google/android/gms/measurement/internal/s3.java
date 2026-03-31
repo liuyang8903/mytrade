@@ -2,12 +2,12 @@ package com.google.android.gms.measurement.internal;
 
 import android.content.SharedPreferences;
 import android.os.Bundle;
-import defpackage.kw1;
+import defpackage.x42;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class s3 {
     private final String a;
@@ -17,7 +17,7 @@ public final class s3 {
 
     public s3(x3 x3Var, String str, Bundle bundle) {
         this.d = x3Var;
-        kw1.f("default_event_parameters");
+        x42.f("default_event_parameters");
         this.a = "default_event_parameters";
         this.b = new Bundle();
     }

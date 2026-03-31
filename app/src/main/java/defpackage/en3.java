@@ -1,129 +1,146 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
+import android.os.SystemClock;
+import com.google.android.gms.common.ConnectionResult;
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.common.internal.ConnectionTelemetryConfiguration;
+import com.google.android.gms.common.internal.MethodInvocation;
+import com.google.android.gms.common.internal.RootTelemetryConfiguration;
+import com.google.android.gms.common.internal.b;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class en3 {
-    public static double a(double d) {
-        if (Double.isNaN(d)) {
-            return 0.0d;
-        }
-        if (Double.isInfinite(d) || d == 0.0d || d == 0.0d) {
-            return d;
-        }
-        return (d > 0.0d ? 1 : -1) * Math.floor(Math.abs(d));
+final class en3 implements jy1 {
+    private final zx0 a;
+    private final int b;
+    private final d6 c;
+    private final long d;
+    private final long e;
+
+    en3(zx0 zx0Var, int i, d6 d6Var, long j, long j2, String str, String str2) {
+        this.a = zx0Var;
+        this.b = i;
+        this.c = d6Var;
+        this.d = j;
+        this.e = j2;
     }
 
-    public static int b(double d) {
-        if (Double.isNaN(d) || Double.isInfinite(d) || d == 0.0d) {
-            return 0;
-        }
-        return (int) (((d > 0.0d ? 1 : -1) * Math.floor(Math.abs(d))) % 4.294967296E9d);
-    }
-
-    public static int c(rl3 rl3Var) {
-        int b = b(rl3Var.d("runtime.counter").e().doubleValue() + 1.0d);
-        if (b > 1000000) {
-            throw new IllegalStateException("Instructions allowed exceeded");
-        }
-        rl3Var.g("runtime.counter", new oc3(Double.valueOf(b)));
-        return b;
-    }
-
-    public static long d(double d) {
-        return b(d) & 4294967295L;
-    }
-
-    public static yf3 e(String str) {
-        yf3 yf3Var = null;
-        if (str != null && !str.isEmpty()) {
-            yf3Var = yf3.a(Integer.parseInt(str));
-        }
-        if (yf3Var != null) {
-            return yf3Var;
-        }
-        throw new IllegalArgumentException(String.format("Unsupported commandId %s", str));
-    }
-
-    public static Object f(nd3 nd3Var) {
-        if (nd3.f.equals(nd3Var)) {
+    static en3 b(zx0 zx0Var, int i, d6 d6Var) {
+        boolean z;
+        if (!zx0Var.e()) {
             return null;
         }
-        if (nd3.e.equals(nd3Var)) {
-            return "";
-        }
-        if (nd3Var instanceof fd3) {
-            return g((fd3) nd3Var);
-        }
-        if (!(nd3Var instanceof bc3)) {
-            return !nd3Var.e().isNaN() ? nd3Var.e() : nd3Var.f();
-        }
-        ArrayList arrayList = new ArrayList();
-        Iterator it = ((bc3) nd3Var).iterator();
-        while (it.hasNext()) {
-            Object f = f((nd3) it.next());
-            if (f != null) {
-                arrayList.add(f);
+        RootTelemetryConfiguration a = zf2.b().a();
+        if (a == null) {
+            z = true;
+        } else {
+            if (!a.o0()) {
+                return null;
+            }
+            z = a.p0();
+            rm3 t = zx0Var.t(d6Var);
+            if (t != null) {
+                if (!(t.v() instanceof b)) {
+                    return null;
+                }
+                b bVar = (b) t.v();
+                if (bVar.I() && !bVar.e()) {
+                    ConnectionTelemetryConfiguration c = c(t, bVar, i);
+                    if (c == null) {
+                        return null;
+                    }
+                    t.G();
+                    z = c.q0();
+                }
             }
         }
-        return arrayList;
+        return new en3(zx0Var, i, d6Var, z ? System.currentTimeMillis() : 0L, z ? SystemClock.elapsedRealtime() : 0L, null, null);
     }
 
-    public static Map g(fd3 fd3Var) {
-        HashMap hashMap = new HashMap();
-        for (String str : fd3Var.a()) {
-            Object f = f(fd3Var.o(str));
-            if (f != null) {
-                hashMap.put(str, f);
+    private static ConnectionTelemetryConfiguration c(rm3 rm3Var, b bVar, int i) {
+        int[] n0;
+        int[] o0;
+        ConnectionTelemetryConfiguration G = bVar.G();
+        if (G == null || !G.p0() || ((n0 = G.n0()) != null ? !e8.b(n0, i) : !((o0 = G.o0()) == null || !e8.b(o0, i))) || rm3Var.t() >= G.m0()) {
+            return null;
+        }
+        return G;
+    }
+
+    @Override // defpackage.jy1
+    public final void a(gz2 gz2Var) {
+        rm3 t;
+        int i;
+        int i2;
+        int i3;
+        int m0;
+        long j;
+        long j2;
+        if (this.a.e()) {
+            RootTelemetryConfiguration a = zf2.b().a();
+            if ((a == null || a.o0()) && (t = this.a.t(this.c)) != null && (t.v() instanceof b)) {
+                b bVar = (b) t.v();
+                int i4 = 0;
+                boolean z = this.d > 0;
+                int y = bVar.y();
+                int i5 = 100;
+                if (a != null) {
+                    z &= a.p0();
+                    int m02 = a.m0();
+                    int n0 = a.n0();
+                    i = a.q0();
+                    if (bVar.I() && !bVar.e()) {
+                        ConnectionTelemetryConfiguration c = c(t, bVar, this.b);
+                        if (c == null) {
+                            return;
+                        }
+                        boolean z2 = c.q0() && this.d > 0;
+                        n0 = c.m0();
+                        z = z2;
+                    }
+                    i3 = m02;
+                    i2 = n0;
+                } else {
+                    i = 0;
+                    i2 = 100;
+                    i3 = 5000;
+                }
+                zx0 zx0Var = this.a;
+                int i6 = -1;
+                if (gz2Var.m()) {
+                    m0 = 0;
+                } else {
+                    if (!gz2Var.k()) {
+                        Exception h = gz2Var.h();
+                        if (h instanceof a6) {
+                            Status a2 = ((a6) h).a();
+                            i5 = a2.n0();
+                            ConnectionResult m03 = a2.m0();
+                            if (m03 != null) {
+                                m0 = m03.m0();
+                                i4 = i5;
+                            }
+                        } else {
+                            i4 = 101;
+                            m0 = -1;
+                        }
+                    }
+                    i4 = i5;
+                    m0 = -1;
+                }
+                if (z) {
+                    long j3 = this.d;
+                    long j4 = this.e;
+                    long currentTimeMillis = System.currentTimeMillis();
+                    i6 = (int) (SystemClock.elapsedRealtime() - j4);
+                    j2 = currentTimeMillis;
+                    j = j3;
+                } else {
+                    j = 0;
+                    j2 = 0;
+                }
+                zx0Var.C(new MethodInvocation(this.b, i4, m0, j, j2, null, null, y, i6), i, i3, i2);
             }
         }
-        return hashMap;
-    }
-
-    public static void h(String str, int i, List list) {
-        if (list.size() != i) {
-            throw new IllegalArgumentException(String.format("%s operation requires %s parameters found %s", str, Integer.valueOf(i), Integer.valueOf(list.size())));
-        }
-    }
-
-    public static void i(String str, int i, List list) {
-        if (list.size() < i) {
-            throw new IllegalArgumentException(String.format("%s operation requires at least %s parameters found %s", str, Integer.valueOf(i), Integer.valueOf(list.size())));
-        }
-    }
-
-    public static void j(String str, int i, List list) {
-        if (list.size() > i) {
-            throw new IllegalArgumentException(String.format("%s operation requires at most %s parameters found %s", str, Integer.valueOf(i), Integer.valueOf(list.size())));
-        }
-    }
-
-    public static boolean k(nd3 nd3Var) {
-        if (nd3Var == null) {
-            return false;
-        }
-        Double e = nd3Var.e();
-        return !e.isNaN() && e.doubleValue() >= 0.0d && e.equals(Double.valueOf(Math.floor(e.doubleValue())));
-    }
-
-    public static boolean l(nd3 nd3Var, nd3 nd3Var2) {
-        if (!nd3Var.getClass().equals(nd3Var2.getClass())) {
-            return false;
-        }
-        if ((nd3Var instanceof yd3) || (nd3Var instanceof id3)) {
-            return true;
-        }
-        if (!(nd3Var instanceof oc3)) {
-            return nd3Var instanceof wd3 ? nd3Var.f().equals(nd3Var2.f()) : nd3Var instanceof gc3 ? nd3Var.h().equals(nd3Var2.h()) : nd3Var == nd3Var2;
-        }
-        if (Double.isNaN(nd3Var.e().doubleValue()) || Double.isNaN(nd3Var2.e().doubleValue())) {
-            return false;
-        }
-        return nd3Var.e().equals(nd3Var2.e());
     }
 }

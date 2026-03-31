@@ -1,25 +1,22 @@
 package defpackage;
 
-import android.os.Bundle;
+import android.os.Build;
+import android.util.Log;
+import com.google.android.gms.cloudmessaging.zzd;
+import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ww3 extends yw3 {
-    ww3(int i, int i2, Bundle bundle) {
-        super(i, i2, bundle);
-    }
-
-    @Override // defpackage.yw3
-    final void a(Bundle bundle) {
-        if (bundle.getBoolean("ack", false)) {
-            d(null);
-        } else {
-            c(new ex3(4, "Invalid response to one way request", null));
+public final class ww3 extends ClassLoader {
+    @Override // java.lang.ClassLoader
+    protected final Class loadClass(String str, boolean z) {
+        if (!Objects.equals(str, "com.google.android.gms.iid.MessengerCompat")) {
+            return super.loadClass(str, z);
         }
-    }
-
-    @Override // defpackage.yw3
-    final boolean b() {
-        return true;
+        if (!Log.isLoggable("CloudMessengerCompat", 3) && (Build.VERSION.SDK_INT != 23 || !Log.isLoggable("CloudMessengerCompat", 3))) {
+            return zzd.class;
+        }
+        Log.d("CloudMessengerCompat", "Using renamed FirebaseIidMessengerCompat class");
+        return zzd.class;
     }
 }

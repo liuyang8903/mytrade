@@ -1,28 +1,24 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class eo1 implements ke0, vz {
-    public static final eo1 m = new eo1();
-
-    private eo1() {
+public final class eo1 extends na0 {
+    public eo1() {
+        super(null, 1, null);
     }
 
-    @Override // defpackage.vz
-    public boolean d(Throwable th) {
-        return false;
+    private final void r(b32 b32Var, int i) {
+        int i2 = i + 1;
+        long a = b32Var.a(j()[i], j()[i2]);
+        j()[i] = Float.intBitsToFloat((int) (a >> 32));
+        j()[i2] = Float.intBitsToFloat((int) (a & 4294967295L));
     }
 
-    @Override // defpackage.vz
-    public t21 getParent() {
-        return null;
-    }
-
-    public String toString() {
-        return "NonDisposableHandle";
-    }
-
-    @Override // defpackage.ke0
-    public void h() {
+    public final void q(b32 b32Var) {
+        k61.e(b32Var, "f");
+        r(b32Var, 0);
+        r(b32Var, 2);
+        r(b32Var, 4);
+        r(b32Var, 6);
     }
 }

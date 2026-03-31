@@ -7,7 +7,7 @@ import android.os.Looper;
 import android.view.Choreographer;
 import androidx.profileinstaller.ProfileInstallerInitializer;
 import androidx.profileinstaller.f;
-import defpackage.o01;
+import defpackage.y41;
 import java.util.Collections;
 import java.util.List;
 import java.util.Random;
@@ -15,11 +15,11 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ProfileInstallerInitializer implements o01 {
+public class ProfileInstallerInitializer implements y41 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a {
         public static Handler a(Looper looper) {
             Handler createAsync;
@@ -28,13 +28,13 @@ public class ProfileInstallerInitializer implements o01 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static void h(final Context context) {
-        new ThreadPoolExecutor(0, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue()).execute(new Runnable() { // from class: vx1
+        new ThreadPoolExecutor(0, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue()).execute(new Runnable() { // from class: z62
             @Override // java.lang.Runnable
             public final void run() {
                 f.h(context);
@@ -42,19 +42,19 @@ public class ProfileInstallerInitializer implements o01 {
         });
     }
 
-    @Override // defpackage.o01
+    @Override // defpackage.y41
     public List a() {
         return Collections.EMPTY_LIST;
     }
 
-    @Override // defpackage.o01
+    @Override // defpackage.y41
     /* renamed from: f, reason: merged with bridge method [inline-methods] */
     public b b(Context context) {
         if (Build.VERSION.SDK_INT < 24) {
             return new b();
         }
         final Context applicationContext = context.getApplicationContext();
-        Choreographer.getInstance().postFrameCallback(new Choreographer.FrameCallback() { // from class: tx1
+        Choreographer.getInstance().postFrameCallback(new Choreographer.FrameCallback() { // from class: x62
             @Override // android.view.Choreographer.FrameCallback
             public final void doFrame(long j) {
                 ProfileInstallerInitializer.this.g(applicationContext);
@@ -65,7 +65,7 @@ public class ProfileInstallerInitializer implements o01 {
 
     /* JADX INFO: Access modifiers changed from: package-private */
     public void g(final Context context) {
-        (Build.VERSION.SDK_INT >= 28 ? a.a(Looper.getMainLooper()) : new Handler(Looper.getMainLooper())).postDelayed(new Runnable() { // from class: ux1
+        (Build.VERSION.SDK_INT >= 28 ? a.a(Looper.getMainLooper()) : new Handler(Looper.getMainLooper())).postDelayed(new Runnable() { // from class: y62
             @Override // java.lang.Runnable
             public final void run() {
                 ProfileInstallerInitializer.h(context);

@@ -2,26 +2,26 @@ package androidx.recyclerview.widget;
 
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.m;
-import defpackage.dv1;
-import defpackage.fv1;
+import defpackage.o32;
+import defpackage.q32;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class a implements m.a {
-    private dv1 a;
+    private o32 a;
     final ArrayList b;
     final ArrayList c;
-    final InterfaceC0034a d;
+    final InterfaceC0033a d;
     Runnable e;
     final boolean f;
     final m g;
     private int h;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.recyclerview.widget.a$a, reason: collision with other inner class name */
-    interface InterfaceC0034a {
+    interface InterfaceC0033a {
         void a(int i, int i2);
 
         void b(b bVar);
@@ -39,7 +39,7 @@ final class a implements m.a {
         void h(int i, int i2);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class b {
         int a;
         int b;
@@ -96,8 +96,8 @@ final class a implements m.a {
         }
     }
 
-    a(InterfaceC0034a interfaceC0034a) {
-        this(interfaceC0034a, false);
+    a(InterfaceC0033a interfaceC0033a) {
+        this(interfaceC0033a, false);
     }
 
     private void c(b bVar) {
@@ -158,37 +158,37 @@ final class a implements m.a {
     private void g(b bVar) {
         int i = bVar.b;
         int i2 = bVar.d + i;
-        int i3 = i;
-        char c = 65535;
-        int i4 = 0;
+        int i3 = 0;
+        boolean z = -1;
+        int i4 = i;
         while (i < i2) {
             if (this.d.e(i) != null || h(i)) {
-                if (c == 0) {
-                    k(b(4, i3, i4, bVar.c));
-                    i3 = i;
-                    i4 = 0;
+                if (!z) {
+                    k(b(4, i4, i3, bVar.c));
+                    i4 = i;
+                    i3 = 0;
                 }
-                c = 1;
+                z = true;
             } else {
-                if (c == 1) {
-                    v(b(4, i3, i4, bVar.c));
-                    i3 = i;
-                    i4 = 0;
+                if (z) {
+                    v(b(4, i4, i3, bVar.c));
+                    i4 = i;
+                    i3 = 0;
                 }
-                c = 0;
+                z = false;
             }
-            i4++;
+            i3++;
             i++;
         }
-        if (i4 != bVar.d) {
+        if (i3 != bVar.d) {
             Object obj = bVar.c;
             a(bVar);
-            bVar = b(4, i3, i4, obj);
+            bVar = b(4, i4, i3, obj);
         }
-        if (c == 0) {
-            k(bVar);
-        } else {
+        if (z) {
             v(bVar);
+        } else {
+            k(bVar);
         }
     }
 
@@ -245,8 +245,8 @@ final class a implements m.a {
                 if (bVar.a == 4) {
                     i3 += i5;
                 }
-                z = z2;
                 i5 = 1;
+                z = z2;
             } else {
                 i5++;
             }
@@ -591,12 +591,12 @@ final class a implements m.a {
         this.h = 0;
     }
 
-    a(InterfaceC0034a interfaceC0034a, boolean z) {
-        this.a = new fv1(30);
+    a(InterfaceC0033a interfaceC0033a, boolean z) {
+        this.a = new q32(30);
         this.b = new ArrayList();
         this.c = new ArrayList();
         this.h = 0;
-        this.d = interfaceC0034a;
+        this.d = interfaceC0033a;
         this.f = z;
         this.g = new m(this);
     }

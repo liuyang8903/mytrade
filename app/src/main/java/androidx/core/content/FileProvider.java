@@ -13,8 +13,8 @@ import android.os.Environment;
 import android.os.ParcelFileDescriptor;
 import android.text.TextUtils;
 import android.webkit.MimeTypeMap;
-import defpackage.c70;
-import defpackage.tp1;
+import defpackage.i80;
+import defpackage.sx1;
 import java.io.File;
 import java.io.IOException;
 import java.util.HashMap;
@@ -22,32 +22,32 @@ import java.util.Map;
 import net.metaquotes.channels.ChatMessage;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class FileProvider extends ContentProvider {
     private static final String[] q = {"_display_name", "_size"};
     private static final File r = new File("/");
     private static final HashMap s = new HashMap();
     private final Object m;
-    private String n;
-    private b o;
-    private final int p;
+    private final int n;
+    private String o;
+    private b p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static File[] a(Context context) {
             return context.getExternalMediaDirs();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface b {
         File a(Uri uri);
 
         Uri b(File file);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c implements b {
         private final String a;
         private final HashMap b = new HashMap();
@@ -57,21 +57,16 @@ public class FileProvider extends ContentProvider {
         }
 
         private boolean d(String str, String str2) {
-            String k = FileProvider.k(str);
-            String k2 = FileProvider.k(str2);
-            if (k.equals(k2)) {
-                return true;
-            }
-            StringBuilder sb = new StringBuilder();
-            sb.append(k2);
-            sb.append('/');
-            return k.startsWith(sb.toString());
+            return FileProvider.k(str).startsWith(FileProvider.k(str2) + '/');
         }
 
         @Override // androidx.core.content.FileProvider.b
         public File a(Uri uri) {
             String encodedPath = uri.getEncodedPath();
             int indexOf = encodedPath.indexOf(47, 1);
+            if (indexOf == -1) {
+                throw new IllegalArgumentException("Unable to find path from root: " + uri);
+            }
             String decode = Uri.decode(encodedPath.substring(1, indexOf));
             String decode2 = Uri.decode(encodedPath.substring(indexOf + 1));
             File file = (File) this.b.get(decode);
@@ -168,11 +163,11 @@ public class FileProvider extends ContentProvider {
         b bVar;
         synchronized (this.m) {
             try {
-                tp1.d(this.n, "mAuthority is null. Did you override attachInfo and did not call super.attachInfo()?");
-                if (this.o == null) {
-                    this.o = g(getContext(), this.n, this.p);
+                sx1.d(this.o, "mAuthority is null. Did you override attachInfo and did not call super.attachInfo()?");
+                if (this.p == null) {
+                    this.p = g(getContext(), this.o, this.n);
                 }
-                bVar = this.o;
+                bVar = this.p;
             } catch (Throwable th) {
                 throw th;
             }
@@ -250,12 +245,12 @@ public class FileProvider extends ContentProvider {
                 } else if ("external-path".equals(name)) {
                     file = Environment.getExternalStorageDirectory();
                 } else if ("external-files-path".equals(name)) {
-                    File[] g = c70.g(context, null);
+                    File[] g = i80.g(context, null);
                     if (g.length > 0) {
                         file = g[0];
                     }
                 } else if ("external-cache-path".equals(name)) {
-                    File[] f = c70.f(context);
+                    File[] f = i80.f(context);
                     if (f.length > 0) {
                         file = f[0];
                     }
@@ -286,13 +281,17 @@ public class FileProvider extends ContentProvider {
         if (!providerInfo.grantUriPermissions) {
             throw new SecurityException("Provider must grant uri permissions");
         }
-        String str = providerInfo.authority.split(";")[0];
+        String str = providerInfo.authority;
+        if (str == null || str.trim().isEmpty()) {
+            throw new SecurityException("Provider must have a non-empty authority");
+        }
+        String str2 = providerInfo.authority.split(";")[0];
         synchronized (this.m) {
-            this.n = str;
+            this.o = str2;
         }
         HashMap hashMap = s;
         synchronized (hashMap) {
-            hashMap.remove(str);
+            hashMap.remove(str2);
         }
     }
 
@@ -369,6 +368,6 @@ public class FileProvider extends ContentProvider {
 
     protected FileProvider(int i) {
         this.m = new Object();
-        this.p = i;
+        this.n = i;
     }
 }

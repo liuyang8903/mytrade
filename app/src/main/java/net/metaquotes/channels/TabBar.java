@@ -8,10 +8,10 @@ import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.view.View;
 import android.widget.LinearLayout;
-import defpackage.j02;
-import defpackage.pf1;
+import defpackage.nl1;
+import defpackage.t92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TabBar extends LinearLayout implements View.OnClickListener {
     private static float r = -1.0f;
@@ -51,7 +51,7 @@ public class TabBar extends LinearLayout implements View.OnClickListener {
         if (getChildAt(i) != null) {
             paint.setColor(this.o);
             float measuredHeight = getMeasuredHeight();
-            canvas.drawRect(i3, measuredHeight - pf1.b(2.0f), r0.getWidth() + i3, measuredHeight, paint);
+            canvas.drawRect(i3, measuredHeight - nl1.b(2.0f), r0.getWidth() + i3, measuredHeight, paint);
         }
     }
 
@@ -63,9 +63,9 @@ public class TabBar extends LinearLayout implements View.OnClickListener {
             return;
         }
         r = displayMetrics.density;
-        this.o = resources.getColor(j02.D);
-        this.q = resources.getColor(j02.E);
-        this.p = resources.getColor(j02.F);
+        this.o = resources.getColor(t92.C);
+        this.q = resources.getColor(t92.D);
+        this.p = resources.getColor(t92.E);
         setSelected(0);
     }
 

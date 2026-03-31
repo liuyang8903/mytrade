@@ -7,11 +7,11 @@ import android.animation.ValueAnimator;
 import android.view.View;
 import android.view.ViewPropertyAnimator;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.ix2;
+import defpackage.ab3;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class d extends r {
     private static TimeInterpolator s;
@@ -27,7 +27,7 @@ public class d extends r {
     ArrayList q = new ArrayList();
     ArrayList r = new ArrayList();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         final /* synthetic */ ArrayList m;
 
@@ -51,7 +51,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         final /* synthetic */ ArrayList m;
 
@@ -74,7 +74,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Runnable {
         final /* synthetic */ ArrayList m;
 
@@ -97,14 +97,14 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.recyclerview.widget.d$d, reason: collision with other inner class name */
-    class C0035d extends AnimatorListenerAdapter {
+    class C0034d extends AnimatorListenerAdapter {
         final /* synthetic */ RecyclerView.d0 a;
         final /* synthetic */ ViewPropertyAnimator b;
         final /* synthetic */ View c;
 
-        C0035d(RecyclerView.d0 d0Var, ViewPropertyAnimator viewPropertyAnimator, View view) {
+        C0034d(RecyclerView.d0 d0Var, ViewPropertyAnimator viewPropertyAnimator, View view) {
             this.a = d0Var;
             this.b = viewPropertyAnimator;
             this.c = view;
@@ -125,7 +125,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends AnimatorListenerAdapter {
         final /* synthetic */ RecyclerView.d0 a;
         final /* synthetic */ View b;
@@ -156,7 +156,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends AnimatorListenerAdapter {
         final /* synthetic */ RecyclerView.d0 a;
         final /* synthetic */ int b;
@@ -196,7 +196,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g extends AnimatorListenerAdapter {
         final /* synthetic */ i a;
         final /* synthetic */ ViewPropertyAnimator b;
@@ -225,7 +225,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class h extends AnimatorListenerAdapter {
         final /* synthetic */ i a;
         final /* synthetic */ ViewPropertyAnimator b;
@@ -254,7 +254,7 @@ public class d extends r {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class j {
         public RecyclerView.d0 a;
         public int b;
@@ -275,7 +275,7 @@ public class d extends r {
         View view = d0Var.a;
         ViewPropertyAnimator animate = view.animate();
         this.q.add(d0Var);
-        animate.setDuration(o()).alpha(0.0f).setListener(new C0035d(d0Var, animate, view)).start();
+        animate.setDuration(o()).alpha(0.0f).setListener(new C0034d(d0Var, animate, view)).start();
     }
 
     private void Y(List list, RecyclerView.d0 d0Var) {
@@ -570,7 +570,7 @@ public class d extends r {
             if (isEmpty) {
                 aVar.run();
             } else {
-                ix2.j0(((j) arrayList2.get(0)).a.a, aVar, o());
+                ab3.c0(((j) arrayList2.get(0)).a.a, aVar, o());
             }
         }
         if (!isEmpty3) {
@@ -582,7 +582,7 @@ public class d extends r {
             if (isEmpty) {
                 bVar.run();
             } else {
-                ix2.j0(((i) arrayList3.get(0)).a.a, bVar, o());
+                ab3.c0(((i) arrayList3.get(0)).a.a, bVar, o());
             }
         }
         if (isEmpty4) {
@@ -596,7 +596,7 @@ public class d extends r {
         if (isEmpty && isEmpty2 && isEmpty3) {
             cVar.run();
         } else {
-            ix2.j0(((RecyclerView.d0) arrayList4.get(0)).a, cVar, (!isEmpty ? o() : 0L) + Math.max(!isEmpty2 ? n() : 0L, isEmpty3 ? 0L : m()));
+            ab3.c0(((RecyclerView.d0) arrayList4.get(0)).a, cVar, (!isEmpty ? o() : 0L) + Math.max(!isEmpty2 ? n() : 0L, isEmpty3 ? 0L : m()));
         }
     }
 
@@ -654,7 +654,7 @@ public class d extends r {
         return true;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class i {
         public RecyclerView.d0 a;
         public RecyclerView.d0 b;

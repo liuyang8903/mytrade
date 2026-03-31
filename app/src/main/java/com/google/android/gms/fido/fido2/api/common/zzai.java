@@ -3,28 +3,28 @@ package com.google.android.gms.fido.fido2.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.sp1;
-import defpackage.vc3;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.rx1;
+import defpackage.x42;
+import defpackage.zs3;
 import java.util.Arrays;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class zzai extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<zzai> CREATOR = new vc3();
+    public static final Parcelable.Creator<zzai> CREATOR = new zs3();
     private final byte[][] m;
 
     public zzai(byte[][] bArr) {
-        kw1.a(bArr != null);
-        kw1.a(1 == ((bArr.length & 1) ^ 1));
+        x42.a(bArr != null);
+        x42.a(1 == ((bArr.length & 1) ^ 1));
         int i = 0;
         while (i < bArr.length) {
-            kw1.a(i == 0 || bArr[i] != null);
+            x42.a(i == 0 || bArr[i] != null);
             int i2 = i + 1;
-            kw1.a(bArr[i2] != null);
+            x42.a(bArr[i2] != null);
             int length = bArr[i2].length;
-            kw1.a(length == 32 || length == 64);
+            x42.a(length == 32 || length == 64);
             i += 2;
         }
         this.m = bArr;
@@ -40,15 +40,15 @@ public final class zzai extends AbstractSafeParcelable {
     public final int hashCode() {
         int i = 0;
         for (byte[] bArr : this.m) {
-            i ^= sp1.b(bArr);
+            i ^= rx1.b(bArr);
         }
         return i;
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.g(parcel, 1, this.m, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.g(parcel, 1, this.m, false);
+        pi2.b(parcel, a);
     }
 }

@@ -8,10 +8,10 @@ import android.os.Parcelable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.TabHost;
-import defpackage.g03;
+import defpackage.he3;
 import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class FragmentTabHost extends TabHost implements TabHost.OnTabChangeListener {
@@ -21,12 +21,12 @@ public class FragmentTabHost extends TabHost implements TabHost.OnTabChangeListe
     private TabHost.OnTabChangeListener p;
     private boolean q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         String m;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -64,7 +64,7 @@ public class FragmentTabHost extends TabHost implements TabHost.OnTabChangeListe
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class a {
     }
 
@@ -84,7 +84,7 @@ public class FragmentTabHost extends TabHost implements TabHost.OnTabChangeListe
         if (this.m.size() <= 0) {
             return null;
         }
-        g03.a(this.m.get(0));
+        he3.a(this.m.get(0));
         throw null;
     }
 
@@ -100,7 +100,7 @@ public class FragmentTabHost extends TabHost implements TabHost.OnTabChangeListe
         super.onAttachedToWindow();
         String currentTabTag = getCurrentTabTag();
         if (this.m.size() > 0) {
-            g03.a(this.m.get(0));
+            he3.a(this.m.get(0));
             throw null;
         }
         this.q = true;

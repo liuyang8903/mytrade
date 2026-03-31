@@ -1,408 +1,347 @@
 package defpackage;
 
-import net.metaquotes.metatrader4.R;
+import java.lang.reflect.Field;
+import java.lang.reflect.InvocationTargetException;
+import java.util.Arrays;
+import java.util.Map;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class o22 {
-    public static final int A = 8;
-    public static final int A0 = 82;
-    public static final int A1 = 26;
-    public static final int A2 = 78;
-    public static final int A4 = 54;
-    public static final int A5 = 2;
-    public static final int A6 = 9;
-    public static final int B = 13;
-    public static final int B0 = 83;
-    public static final int B1 = 27;
-    public static final int B2 = 79;
-    public static final int B4 = 55;
-    public static final int B5 = 3;
-    public static final int B6 = 10;
-    public static final int C = 14;
-    public static final int C0 = 84;
-    public static final int C1 = 28;
-    public static final int C2 = 80;
-    public static final int C4 = 56;
-    public static final int C5 = 4;
-    public static final int D = 15;
-    public static final int D0 = 85;
-    public static final int D1 = 29;
-    public static final int D2 = 81;
-    public static final int D4 = 57;
-    public static final int D5 = 5;
-    public static final int D6 = 0;
-    public static final int E = 16;
-    public static final int E0 = 86;
-    public static final int E1 = 30;
-    public static final int E2 = 82;
-    public static final int E4 = 58;
-    public static final int E5 = 6;
-    public static final int E6 = 1;
-    public static final int F = 17;
-    public static final int F0 = 87;
-    public static final int F1 = 31;
-    public static final int F2 = 83;
-    public static final int F4 = 59;
-    public static final int F5 = 7;
-    public static final int F6 = 2;
-    public static final int G = 18;
-    public static final int G0 = 88;
-    public static final int G1 = 32;
-    public static final int G2 = 84;
-    public static final int G3 = 0;
-    public static final int G4 = 60;
-    public static final int G5 = 8;
-    public static final int G6 = 3;
-    public static final int H = 19;
-    public static final int H0 = 89;
-    public static final int H1 = 33;
-    public static final int H2 = 85;
-    public static final int H3 = 1;
-    public static final int H4 = 61;
-    public static final int H5 = 9;
-    public static final int H6 = 4;
-    public static final int I = 20;
-    public static final int I0 = 90;
-    public static final int I1 = 34;
-    public static final int I2 = 86;
-    public static final int I3 = 2;
-    public static final int I4 = 62;
-    public static final int I5 = 10;
-    public static final int J = 21;
-    public static final int J0 = 91;
-    public static final int J1 = 35;
-    public static final int J2 = 87;
-    public static final int J3 = 3;
-    public static final int J5 = 11;
-    public static final int K = 22;
-    public static final int K0 = 92;
-    public static final int K1 = 36;
-    public static final int K2 = 88;
-    public static final int K3 = 4;
-    public static final int L = 23;
-    public static final int L0 = 93;
-    public static final int L1 = 37;
-    public static final int L2 = 89;
-    public static final int L3 = 5;
-    public static final int M = 24;
-    public static final int M0 = 94;
-    public static final int M1 = 38;
-    public static final int M3 = 6;
-    public static final int N = 25;
-    public static final int N0 = 95;
-    public static final int N1 = 39;
-    public static final int N2 = 0;
-    public static final int N3 = 7;
-    public static final int N5 = 0;
-    public static final int O = 26;
-    public static final int O0 = 96;
-    public static final int O1 = 40;
-    public static final int O2 = 1;
-    public static final int O3 = 8;
-    public static final int O5 = 1;
-    public static final int P = 27;
-    public static final int P0 = 97;
-    public static final int P1 = 41;
-    public static final int P3 = 9;
-    public static final int P5 = 3;
-    public static final int Q = 28;
-    public static final int Q0 = 98;
-    public static final int Q1 = 42;
-    public static final int Q2 = 15;
-    public static final int Q3 = 10;
-    public static final int Q4 = 0;
-    public static final int Q5 = 4;
-    public static final int R = 29;
-    public static final int R0 = 99;
-    public static final int R1 = 43;
-    public static final int R2 = 16;
-    public static final int R3 = 11;
-    public static final int R4 = 1;
-    public static final int S = 30;
-    public static final int S0 = 100;
-    public static final int S1 = 44;
-    public static final int S2 = 17;
-    public static final int S3 = 12;
-    public static final int S4 = 2;
-    public static final int T = 31;
-    public static final int T0 = 101;
-    public static final int T1 = 45;
-    public static final int T2 = 18;
-    public static final int T3 = 13;
-    public static final int T4 = 3;
-    public static final int U = 32;
-    public static final int U0 = 102;
-    public static final int U1 = 46;
-    public static final int U2 = 19;
-    public static final int U3 = 16;
-    public static final int U4 = 4;
-    public static final int V = 33;
-    public static final int V0 = 103;
-    public static final int V1 = 47;
-    public static final int V2 = 20;
-    public static final int V3 = 17;
-    public static final int V4 = 5;
-    public static final int V5 = 0;
-    public static final int W = 52;
-    public static final int W0 = 104;
-    public static final int W1 = 48;
-    public static final int W2 = 21;
-    public static final int W3 = 18;
-    public static final int W5 = 1;
-    public static final int X = 53;
-    public static final int X0 = 106;
-    public static final int X1 = 49;
-    public static final int X2 = 22;
-    public static final int X3 = 19;
-    public static final int X4 = 0;
-    public static final int Y = 54;
-    public static final int Y0 = 107;
-    public static final int Y1 = 50;
-    public static final int Y2 = 23;
-    public static final int Y3 = 20;
-    public static final int Y4 = 1;
-    public static final int Z = 55;
-    public static final int Z0 = 108;
-    public static final int Z1 = 51;
-    public static final int Z2 = 24;
-    public static final int Z3 = 21;
-    public static final int Z4 = 2;
-    public static final int a0 = 56;
-    public static final int a2 = 52;
-    public static final int a3 = 27;
-    public static final int a4 = 22;
-    public static final int a5 = 3;
-    public static final int a6 = 0;
-    public static final int b0 = 57;
-    public static final int b1 = 0;
-    public static final int b2 = 53;
-    public static final int b3 = 28;
-    public static final int b4 = 23;
-    public static final int b5 = 4;
-    public static final int c0 = 58;
-    public static final int c1 = 1;
-    public static final int c2 = 54;
-    public static final int c4 = 24;
-    public static final int c5 = 5;
-    public static final int d0 = 59;
-    public static final int d1 = 2;
-    public static final int d2 = 55;
-    public static final int d3 = 0;
-    public static final int d4 = 25;
-    public static final int e0 = 60;
-    public static final int e1 = 3;
-    public static final int e2 = 56;
-    public static final int e3 = 1;
-    public static final int e4 = 26;
-    public static final int e5 = 0;
-    public static final int f0 = 61;
-    public static final int f1 = 4;
-    public static final int f2 = 57;
-    public static final int f3 = 2;
-    public static final int f4 = 27;
-    public static final int f5 = 1;
-    public static final int f6 = 0;
-    public static final int g0 = 62;
-    public static final int g1 = 5;
-    public static final int g2 = 58;
-    public static final int g3 = 3;
-    public static final int g4 = 28;
-    public static final int g6 = 1;
-    public static final int h0 = 63;
-    public static final int h1 = 6;
-    public static final int h2 = 59;
-    public static final int h3 = 4;
-    public static final int h4 = 29;
-    public static final int h5 = 0;
-    public static final int h6 = 2;
-    public static final int i0 = 64;
-    public static final int i1 = 7;
-    public static final int i2 = 60;
-    public static final int i3 = 5;
-    public static final int i4 = 33;
-    public static final int i5 = 1;
-    public static final int i6 = 3;
-    public static final int j0 = 65;
-    public static final int j1 = 8;
-    public static final int j2 = 61;
-    public static final int j3 = 6;
-    public static final int j4 = 34;
-    public static final int j5 = 2;
-    public static final int j6 = 4;
-    public static final int k0 = 66;
-    public static final int k1 = 9;
-    public static final int k2 = 62;
-    public static final int k3 = 7;
-    public static final int k4 = 35;
-    public static final int k5 = 3;
-    public static final int k6 = 5;
-    public static final int l0 = 67;
-    public static final int l1 = 10;
-    public static final int l2 = 63;
-    public static final int l3 = 8;
-    public static final int l4 = 36;
-    public static final int l5 = 4;
-    public static final int l6 = 6;
-    public static final int m0 = 68;
-    public static final int m1 = 11;
-    public static final int m2 = 64;
-    public static final int m4 = 37;
-    public static final int m5 = 5;
-    public static final int m6 = 7;
-    public static final int n0 = 69;
-    public static final int n1 = 12;
-    public static final int n2 = 65;
-    public static final int n4 = 38;
-    public static final int n6 = 8;
-    public static final int o0 = 70;
-    public static final int o1 = 13;
-    public static final int o2 = 66;
-    public static final int o4 = 39;
-    public static final int o5 = 0;
-    public static final int o6 = 9;
-    public static final int p0 = 71;
-    public static final int p1 = 14;
-    public static final int p2 = 67;
-    public static final int p4 = 40;
-    public static final int p5 = 1;
-    public static final int p6 = 10;
-    public static final int q0 = 72;
-    public static final int q1 = 15;
-    public static final int q2 = 68;
-    public static final int q4 = 41;
-    public static final int r0 = 73;
-    public static final int r1 = 16;
-    public static final int r2 = 69;
-    public static final int r4 = 42;
-    public static final int r5 = 0;
-    public static final int r6 = 0;
-    public static final int s = 0;
-    public static final int s0 = 74;
-    public static final int s1 = 18;
-    public static final int s2 = 70;
-    public static final int s3 = 0;
-    public static final int s4 = 43;
-    public static final int s5 = 1;
-    public static final int s6 = 1;
-    public static final int t = 1;
-    public static final int t0 = 75;
-    public static final int t1 = 19;
-    public static final int t2 = 71;
-    public static final int t3 = 2;
-    public static final int t4 = 44;
-    public static final int t5 = 2;
-    public static final int t6 = 2;
-    public static final int u = 2;
-    public static final int u0 = 76;
-    public static final int u1 = 20;
-    public static final int u2 = 72;
-    public static final int u3 = 3;
-    public static final int u4 = 45;
-    public static final int u6 = 3;
-    public static final int v = 3;
-    public static final int v0 = 77;
-    public static final int v1 = 21;
-    public static final int v2 = 73;
-    public static final int v3 = 4;
-    public static final int v4 = 46;
-    public static final int v5 = 0;
-    public static final int v6 = 4;
-    public static final int w = 4;
-    public static final int w0 = 78;
-    public static final int w1 = 22;
-    public static final int w2 = 74;
-    public static final int w3 = 5;
-    public static final int w4 = 47;
-    public static final int w5 = 1;
-    public static final int w6 = 5;
-    public static final int x = 5;
-    public static final int x0 = 79;
-    public static final int x1 = 23;
-    public static final int x2 = 75;
-    public static final int x3 = 6;
-    public static final int x4 = 48;
-    public static final int x6 = 6;
-    public static final int y = 6;
-    public static final int y0 = 80;
-    public static final int y1 = 24;
-    public static final int y2 = 76;
-    public static final int y3 = 7;
-    public static final int y4 = 49;
-    public static final int y5 = 0;
-    public static final int y6 = 7;
-    public static final int z = 7;
-    public static final int z0 = 81;
-    public static final int z1 = 25;
-    public static final int z2 = 77;
-    public static final int z3 = 8;
-    public static final int z4 = 50;
-    public static final int z5 = 1;
-    public static final int z6 = 8;
-    public static final int[] a = {R.attr.background, R.attr.backgroundSplit, R.attr.backgroundStacked, R.attr.contentInsetEnd, R.attr.contentInsetEndWithActions, R.attr.contentInsetLeft, R.attr.contentInsetRight, R.attr.contentInsetStart, R.attr.contentInsetStartWithNavigation, R.attr.customNavigationLayout, R.attr.displayOptions, R.attr.divider, R.attr.elevation, R.attr.height, R.attr.hideOnContentScroll, R.attr.homeAsUpIndicator, R.attr.homeLayout, R.attr.icon, R.attr.indeterminateProgressStyle, R.attr.itemPadding, R.attr.logo, R.attr.navigationMode, R.attr.popupTheme, R.attr.progressBarPadding, R.attr.progressBarStyle, R.attr.subtitle, R.attr.subtitleTextStyle, R.attr.title, R.attr.titleTextStyle};
-    public static final int[] b = {android.R.attr.layout_gravity};
-    public static final int[] c = {android.R.attr.minWidth};
-    public static final int[] d = {R.attr.background, R.attr.backgroundSplit, R.attr.closeItemLayout, R.attr.height, R.attr.subtitleTextStyle, R.attr.titleTextStyle};
-    public static final int[] e = {R.attr.expandActivityOverflowButtonDrawable, R.attr.initialActivityCount};
-    public static final int[] f = {android.R.attr.layout, R.attr.buttonIconDimen, R.attr.buttonPanelSideLayout, R.attr.listItemLayout, R.attr.listLayout, R.attr.multiChoiceItemLayout, R.attr.showTitle, R.attr.singleChoiceItemLayout};
-    public static final int[] g = {android.R.attr.dither, android.R.attr.visible, android.R.attr.variablePadding, android.R.attr.constantSize, android.R.attr.enterFadeDuration, android.R.attr.exitFadeDuration};
-    public static final int[] h = {android.R.attr.id, android.R.attr.drawable};
-    public static final int[] i = {android.R.attr.drawable, android.R.attr.toId, android.R.attr.fromId, android.R.attr.reversible};
-    public static final int[] j = {android.R.attr.src, R.attr.srcCompat, R.attr.tint, R.attr.tintMode};
-    public static final int[] k = {android.R.attr.thumb, R.attr.tickMark, R.attr.tickMarkTint, R.attr.tickMarkTintMode};
-    public static final int[] l = {android.R.attr.textAppearance, android.R.attr.drawableTop, android.R.attr.drawableBottom, android.R.attr.drawableLeft, android.R.attr.drawableRight, android.R.attr.drawableStart, android.R.attr.drawableEnd};
-    public static final int[] m = {android.R.attr.textAppearance, R.attr.autoSizeMaxTextSize, R.attr.autoSizeMinTextSize, R.attr.autoSizePresetSizes, R.attr.autoSizeStepGranularity, R.attr.autoSizeTextType, R.attr.drawableBottomCompat, R.attr.drawableEndCompat, R.attr.drawableLeftCompat, R.attr.drawableRightCompat, R.attr.drawableStartCompat, R.attr.drawableTint, R.attr.drawableTintMode, R.attr.drawableTopCompat, R.attr.emojiCompatEnabled, R.attr.firstBaselineToTopHeight, R.attr.fontFamily, R.attr.fontVariationSettings, R.attr.lastBaselineToBottomHeight, R.attr.lineHeight, R.attr.textAllCaps, R.attr.textLocale};
-    public static final int[] n = {android.R.attr.windowIsFloating, android.R.attr.windowAnimationStyle, R.attr.actionBarDivider, R.attr.actionBarItemBackground, R.attr.actionBarPopupTheme, R.attr.actionBarSize, R.attr.actionBarSplitStyle, R.attr.actionBarStyle, R.attr.actionBarTabBarStyle, R.attr.actionBarTabStyle, R.attr.actionBarTabTextStyle, R.attr.actionBarTheme, R.attr.actionBarWidgetTheme, R.attr.actionButtonStyle, R.attr.actionDropDownStyle, R.attr.actionMenuTextAppearance, R.attr.actionMenuTextColor, R.attr.actionModeBackground, R.attr.actionModeCloseButtonStyle, R.attr.actionModeCloseContentDescription, R.attr.actionModeCloseDrawable, R.attr.actionModeCopyDrawable, R.attr.actionModeCutDrawable, R.attr.actionModeFindDrawable, R.attr.actionModePasteDrawable, R.attr.actionModePopupWindowStyle, R.attr.actionModeSelectAllDrawable, R.attr.actionModeShareDrawable, R.attr.actionModeSplitBackground, R.attr.actionModeStyle, R.attr.actionModeTheme, R.attr.actionModeWebSearchDrawable, R.attr.actionOverflowButtonStyle, R.attr.actionOverflowMenuStyle, R.attr.activityChooserViewStyle, R.attr.alertDialogButtonGroupStyle, R.attr.alertDialogCenterButtons, R.attr.alertDialogStyle, R.attr.alertDialogTheme, R.attr.autoCompleteTextViewStyle, R.attr.borderlessButtonStyle, R.attr.buttonBarButtonStyle, R.attr.buttonBarNegativeButtonStyle, R.attr.buttonBarNeutralButtonStyle, R.attr.buttonBarPositiveButtonStyle, R.attr.buttonBarStyle, R.attr.buttonStyle, R.attr.buttonStyleSmall, R.attr.checkboxStyle, R.attr.checkedTextViewStyle, R.attr.colorAccent, R.attr.colorBackgroundFloating, R.attr.colorButtonNormal, R.attr.colorControlActivated, R.attr.colorControlHighlight, R.attr.colorControlNormal, R.attr.colorError, R.attr.colorPrimary, R.attr.colorPrimaryDark, R.attr.colorSwitchThumbNormal, R.attr.controlBackground, R.attr.dialogCornerRadius, R.attr.dialogPreferredPadding, R.attr.dialogTheme, R.attr.dividerHorizontal, R.attr.dividerVertical, R.attr.dropDownListViewStyle, R.attr.dropdownListPreferredItemHeight, R.attr.editTextBackground, R.attr.editTextColor, R.attr.editTextStyle, R.attr.homeAsUpIndicator, R.attr.imageButtonStyle, R.attr.listChoiceBackgroundIndicator, R.attr.listChoiceIndicatorMultipleAnimated, R.attr.listChoiceIndicatorSingleAnimated, R.attr.listDividerAlertDialog, R.attr.listMenuViewStyle, R.attr.listPopupWindowStyle, R.attr.listPreferredItemHeight, R.attr.listPreferredItemHeightLarge, R.attr.listPreferredItemHeightSmall, R.attr.listPreferredItemPaddingEnd, R.attr.listPreferredItemPaddingLeft, R.attr.listPreferredItemPaddingRight, R.attr.listPreferredItemPaddingStart, R.attr.panelBackground, R.attr.panelMenuListTheme, R.attr.panelMenuListWidth, R.attr.popupMenuStyle, R.attr.popupWindowStyle, R.attr.radioButtonStyle, R.attr.ratingBarStyle, R.attr.ratingBarStyleIndicator, R.attr.ratingBarStyleSmall, R.attr.searchViewStyle, R.attr.seekBarStyle, R.attr.selectableItemBackground, R.attr.selectableItemBackgroundBorderless, R.attr.spinnerDropDownItemStyle, R.attr.spinnerStyle, R.attr.switchStyle, R.attr.textAppearanceLargePopupMenu, R.attr.textAppearanceListItem, R.attr.textAppearanceListItemSecondary, R.attr.textAppearanceListItemSmall, R.attr.textAppearancePopupMenuHeader, R.attr.textAppearanceSearchResultSubtitle, R.attr.textAppearanceSearchResultTitle, R.attr.textAppearanceSmallPopupMenu, R.attr.textColorAlertDialogListItem, R.attr.textColorSearchUrl, R.attr.toolbarNavigationButtonStyle, R.attr.toolbarStyle, R.attr.tooltipForegroundColor, R.attr.tooltipFrameBackground, R.attr.viewInflaterClass, R.attr.windowActionBar, R.attr.windowActionBarOverlay, R.attr.windowActionModeOverlay, R.attr.windowFixedHeightMajor, R.attr.windowFixedHeightMinor, R.attr.windowFixedWidthMajor, R.attr.windowFixedWidthMinor, R.attr.windowMinWidthMajor, R.attr.windowMinWidthMinor, R.attr.windowNoTitle};
-    public static final int[] o = {R.attr.allowStacking};
-    public static final int[] p = {android.R.attr.color, android.R.attr.alpha, android.R.attr.lStar, R.attr.alpha, R.attr.lStar};
-    public static final int[] q = {android.R.attr.button, R.attr.buttonCompat, R.attr.buttonTint, R.attr.buttonTintMode};
-    public static final int[] r = {android.R.attr.orientation, android.R.attr.id, android.R.attr.visibility, android.R.attr.layout_width, android.R.attr.layout_height, android.R.attr.layout_marginLeft, android.R.attr.layout_marginTop, android.R.attr.layout_marginRight, android.R.attr.layout_marginBottom, android.R.attr.maxWidth, android.R.attr.maxHeight, android.R.attr.minWidth, android.R.attr.minHeight, android.R.attr.alpha, android.R.attr.transformPivotX, android.R.attr.transformPivotY, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.layout_marginStart, android.R.attr.layout_marginEnd, android.R.attr.translationZ, android.R.attr.elevation, R.attr.animate_relativeTo, R.attr.barrierAllowsGoneWidgets, R.attr.barrierDirection, R.attr.barrierMargin, R.attr.chainUseRtl, R.attr.constraint_referenced_ids, R.attr.drawPath, R.attr.flow_firstHorizontalBias, R.attr.flow_firstHorizontalStyle, R.attr.flow_firstVerticalBias, R.attr.flow_firstVerticalStyle, R.attr.flow_horizontalAlign, R.attr.flow_horizontalBias, R.attr.flow_horizontalGap, R.attr.flow_horizontalStyle, R.attr.flow_lastHorizontalBias, R.attr.flow_lastHorizontalStyle, R.attr.flow_lastVerticalBias, R.attr.flow_lastVerticalStyle, R.attr.flow_maxElementsWrap, R.attr.flow_verticalAlign, R.attr.flow_verticalBias, R.attr.flow_verticalGap, R.attr.flow_verticalStyle, R.attr.flow_wrapMode, R.attr.layout_constrainedHeight, R.attr.layout_constrainedWidth, R.attr.layout_constraintBaseline_creator, R.attr.layout_constraintBaseline_toBaselineOf, R.attr.layout_constraintBottom_creator, R.attr.layout_constraintBottom_toBottomOf, R.attr.layout_constraintBottom_toTopOf, R.attr.layout_constraintCircle, R.attr.layout_constraintCircleAngle, R.attr.layout_constraintCircleRadius, R.attr.layout_constraintDimensionRatio, R.attr.layout_constraintEnd_toEndOf, R.attr.layout_constraintEnd_toStartOf, R.attr.layout_constraintGuide_begin, R.attr.layout_constraintGuide_end, R.attr.layout_constraintGuide_percent, R.attr.layout_constraintHeight_default, R.attr.layout_constraintHeight_max, R.attr.layout_constraintHeight_min, R.attr.layout_constraintHeight_percent, R.attr.layout_constraintHorizontal_bias, R.attr.layout_constraintHorizontal_chainStyle, R.attr.layout_constraintHorizontal_weight, R.attr.layout_constraintLeft_creator, R.attr.layout_constraintLeft_toLeftOf, R.attr.layout_constraintLeft_toRightOf, R.attr.layout_constraintRight_creator, R.attr.layout_constraintRight_toLeftOf, R.attr.layout_constraintRight_toRightOf, R.attr.layout_constraintStart_toEndOf, R.attr.layout_constraintStart_toStartOf, R.attr.layout_constraintTag, R.attr.layout_constraintTop_creator, R.attr.layout_constraintTop_toBottomOf, R.attr.layout_constraintTop_toTopOf, R.attr.layout_constraintVertical_bias, R.attr.layout_constraintVertical_chainStyle, R.attr.layout_constraintVertical_weight, R.attr.layout_constraintWidth_default, R.attr.layout_constraintWidth_max, R.attr.layout_constraintWidth_min, R.attr.layout_constraintWidth_percent, R.attr.layout_editor_absoluteX, R.attr.layout_editor_absoluteY, R.attr.layout_goneMarginBottom, R.attr.layout_goneMarginEnd, R.attr.layout_goneMarginLeft, R.attr.layout_goneMarginRight, R.attr.layout_goneMarginStart, R.attr.layout_goneMarginTop, R.attr.motionProgress, R.attr.motionStagger, R.attr.pathMotionArc, R.attr.pivotAnchor, R.attr.transitionEasing, R.attr.transitionPathRotate, R.attr.visibilityMode};
-    public static final int[] a1 = {android.R.attr.orientation, android.R.attr.padding, android.R.attr.paddingLeft, android.R.attr.paddingTop, android.R.attr.paddingRight, android.R.attr.paddingBottom, android.R.attr.visibility, android.R.attr.maxWidth, android.R.attr.maxHeight, android.R.attr.minWidth, android.R.attr.minHeight, android.R.attr.paddingStart, android.R.attr.paddingEnd, android.R.attr.elevation, R.attr.barrierAllowsGoneWidgets, R.attr.barrierDirection, R.attr.barrierMargin, R.attr.chainUseRtl, R.attr.constraintSet, R.attr.constraint_referenced_ids, R.attr.flow_firstHorizontalBias, R.attr.flow_firstHorizontalStyle, R.attr.flow_firstVerticalBias, R.attr.flow_firstVerticalStyle, R.attr.flow_horizontalAlign, R.attr.flow_horizontalBias, R.attr.flow_horizontalGap, R.attr.flow_horizontalStyle, R.attr.flow_lastHorizontalBias, R.attr.flow_lastHorizontalStyle, R.attr.flow_lastVerticalBias, R.attr.flow_lastVerticalStyle, R.attr.flow_maxElementsWrap, R.attr.flow_verticalAlign, R.attr.flow_verticalBias, R.attr.flow_verticalGap, R.attr.flow_verticalStyle, R.attr.flow_wrapMode, R.attr.layoutDescription, R.attr.layout_constrainedHeight, R.attr.layout_constrainedWidth, R.attr.layout_constraintBaseline_creator, R.attr.layout_constraintBaseline_toBaselineOf, R.attr.layout_constraintBottom_creator, R.attr.layout_constraintBottom_toBottomOf, R.attr.layout_constraintBottom_toTopOf, R.attr.layout_constraintCircle, R.attr.layout_constraintCircleAngle, R.attr.layout_constraintCircleRadius, R.attr.layout_constraintDimensionRatio, R.attr.layout_constraintEnd_toEndOf, R.attr.layout_constraintEnd_toStartOf, R.attr.layout_constraintGuide_begin, R.attr.layout_constraintGuide_end, R.attr.layout_constraintGuide_percent, R.attr.layout_constraintHeight_default, R.attr.layout_constraintHeight_max, R.attr.layout_constraintHeight_min, R.attr.layout_constraintHeight_percent, R.attr.layout_constraintHorizontal_bias, R.attr.layout_constraintHorizontal_chainStyle, R.attr.layout_constraintHorizontal_weight, R.attr.layout_constraintLeft_creator, R.attr.layout_constraintLeft_toLeftOf, R.attr.layout_constraintLeft_toRightOf, R.attr.layout_constraintRight_creator, R.attr.layout_constraintRight_toLeftOf, R.attr.layout_constraintRight_toRightOf, R.attr.layout_constraintStart_toEndOf, R.attr.layout_constraintStart_toStartOf, R.attr.layout_constraintTag, R.attr.layout_constraintTop_creator, R.attr.layout_constraintTop_toBottomOf, R.attr.layout_constraintTop_toTopOf, R.attr.layout_constraintVertical_bias, R.attr.layout_constraintVertical_chainStyle, R.attr.layout_constraintVertical_weight, R.attr.layout_constraintWidth_default, R.attr.layout_constraintWidth_max, R.attr.layout_constraintWidth_min, R.attr.layout_constraintWidth_percent, R.attr.layout_editor_absoluteX, R.attr.layout_editor_absoluteY, R.attr.layout_goneMarginBottom, R.attr.layout_goneMarginEnd, R.attr.layout_goneMarginLeft, R.attr.layout_goneMarginRight, R.attr.layout_goneMarginStart, R.attr.layout_goneMarginTop, R.attr.layout_optimizationLevel};
-    public static final int[] M2 = {R.attr.content, R.attr.placeholder_emptyVisibility};
-    public static final int[] P2 = {android.R.attr.orientation, android.R.attr.id, android.R.attr.visibility, android.R.attr.layout_width, android.R.attr.layout_height, android.R.attr.layout_marginLeft, android.R.attr.layout_marginTop, android.R.attr.layout_marginRight, android.R.attr.layout_marginBottom, android.R.attr.maxWidth, android.R.attr.maxHeight, android.R.attr.minWidth, android.R.attr.minHeight, android.R.attr.pivotX, android.R.attr.pivotY, android.R.attr.alpha, android.R.attr.transformPivotX, android.R.attr.transformPivotY, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.layout_marginStart, android.R.attr.layout_marginEnd, android.R.attr.translationZ, android.R.attr.elevation, R.attr.animate_relativeTo, R.attr.barrierAllowsGoneWidgets, R.attr.barrierDirection, R.attr.barrierMargin, R.attr.chainUseRtl, R.attr.constraint_referenced_ids, R.attr.deriveConstraintsFrom, R.attr.drawPath, R.attr.flow_firstHorizontalBias, R.attr.flow_firstHorizontalStyle, R.attr.flow_firstVerticalBias, R.attr.flow_firstVerticalStyle, R.attr.flow_horizontalAlign, R.attr.flow_horizontalBias, R.attr.flow_horizontalGap, R.attr.flow_horizontalStyle, R.attr.flow_lastHorizontalBias, R.attr.flow_lastHorizontalStyle, R.attr.flow_lastVerticalBias, R.attr.flow_lastVerticalStyle, R.attr.flow_maxElementsWrap, R.attr.flow_verticalAlign, R.attr.flow_verticalBias, R.attr.flow_verticalGap, R.attr.flow_verticalStyle, R.attr.flow_wrapMode, R.attr.layout_constrainedHeight, R.attr.layout_constrainedWidth, R.attr.layout_constraintBaseline_creator, R.attr.layout_constraintBaseline_toBaselineOf, R.attr.layout_constraintBottom_creator, R.attr.layout_constraintBottom_toBottomOf, R.attr.layout_constraintBottom_toTopOf, R.attr.layout_constraintCircle, R.attr.layout_constraintCircleAngle, R.attr.layout_constraintCircleRadius, R.attr.layout_constraintDimensionRatio, R.attr.layout_constraintEnd_toEndOf, R.attr.layout_constraintEnd_toStartOf, R.attr.layout_constraintGuide_begin, R.attr.layout_constraintGuide_end, R.attr.layout_constraintGuide_percent, R.attr.layout_constraintHeight_default, R.attr.layout_constraintHeight_max, R.attr.layout_constraintHeight_min, R.attr.layout_constraintHeight_percent, R.attr.layout_constraintHorizontal_bias, R.attr.layout_constraintHorizontal_chainStyle, R.attr.layout_constraintHorizontal_weight, R.attr.layout_constraintLeft_creator, R.attr.layout_constraintLeft_toLeftOf, R.attr.layout_constraintLeft_toRightOf, R.attr.layout_constraintRight_creator, R.attr.layout_constraintRight_toLeftOf, R.attr.layout_constraintRight_toRightOf, R.attr.layout_constraintStart_toEndOf, R.attr.layout_constraintStart_toStartOf, R.attr.layout_constraintTag, R.attr.layout_constraintTop_creator, R.attr.layout_constraintTop_toBottomOf, R.attr.layout_constraintTop_toTopOf, R.attr.layout_constraintVertical_bias, R.attr.layout_constraintVertical_chainStyle, R.attr.layout_constraintVertical_weight, R.attr.layout_constraintWidth_default, R.attr.layout_constraintWidth_max, R.attr.layout_constraintWidth_min, R.attr.layout_constraintWidth_percent, R.attr.layout_editor_absoluteX, R.attr.layout_editor_absoluteY, R.attr.layout_goneMarginBottom, R.attr.layout_goneMarginEnd, R.attr.layout_goneMarginLeft, R.attr.layout_goneMarginRight, R.attr.layout_goneMarginStart, R.attr.layout_goneMarginTop, R.attr.motionProgress, R.attr.motionStagger, R.attr.pathMotionArc, R.attr.pivotAnchor, R.attr.transitionEasing, R.attr.transitionPathRotate};
-    public static final int[] c3 = {R.attr.attributeName, R.attr.customBoolean, R.attr.customColorDrawableValue, R.attr.customColorValue, R.attr.customDimension, R.attr.customFloatValue, R.attr.customIntegerValue, R.attr.customPixelDimension, R.attr.customStringValue};
-    public static final int[] m3 = {R.attr.arrowHeadLength, R.attr.arrowShaftLength, R.attr.barLength, R.attr.color, R.attr.drawableSize, R.attr.gapBetweenBars, R.attr.spinBars, R.attr.thickness};
-    public static final int[] n3 = {R.attr.fontProviderAuthority, R.attr.fontProviderCerts, R.attr.fontProviderFetchStrategy, R.attr.fontProviderFetchTimeout, R.attr.fontProviderPackage, R.attr.fontProviderQuery, R.attr.fontProviderSystemFontFamily};
-    public static final int[] o3 = {android.R.attr.font, android.R.attr.fontWeight, android.R.attr.fontStyle, android.R.attr.ttcIndex, android.R.attr.fontVariationSettings, R.attr.font, R.attr.fontStyle, R.attr.fontVariationSettings, R.attr.fontWeight, R.attr.ttcIndex};
-    public static final int[] p3 = {android.R.attr.startColor, android.R.attr.endColor, android.R.attr.type, android.R.attr.centerX, android.R.attr.centerY, android.R.attr.gradientRadius, android.R.attr.tileMode, android.R.attr.centerColor, android.R.attr.startX, android.R.attr.startY, android.R.attr.endX, android.R.attr.endY};
-    public static final int[] q3 = {android.R.attr.color, android.R.attr.offset};
-    public static final int[] r3 = {R.attr.altSrc, R.attr.brightness, R.attr.contrast, R.attr.crossfade, R.attr.overlay, R.attr.round, R.attr.roundPercent, R.attr.saturation, R.attr.warmth};
-    public static final int[] A3 = {android.R.attr.alpha, android.R.attr.transformPivotX, android.R.attr.transformPivotY, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.translationZ, android.R.attr.elevation, R.attr.curveFit, R.attr.framePosition, R.attr.motionProgress, R.attr.motionTarget, R.attr.transitionEasing, R.attr.transitionPathRotate};
-    public static final int[] B3 = {android.R.attr.alpha, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.translationZ, android.R.attr.elevation, R.attr.curveFit, R.attr.framePosition, R.attr.motionProgress, R.attr.motionTarget, R.attr.transitionEasing, R.attr.transitionPathRotate, R.attr.waveOffset, R.attr.wavePeriod, R.attr.waveShape, R.attr.waveVariesBy};
-    public static final int[] C3 = {R.attr.curveFit, R.attr.drawPath, R.attr.framePosition, R.attr.keyPositionType, R.attr.motionTarget, R.attr.pathMotionArc, R.attr.percentHeight, R.attr.percentWidth, R.attr.percentX, R.attr.percentY, R.attr.sizePercent, R.attr.transitionEasing};
-    public static final int[] D3 = {android.R.attr.alpha, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.translationZ, android.R.attr.elevation, R.attr.curveFit, R.attr.framePosition, R.attr.motionProgress, R.attr.motionTarget, R.attr.transitionEasing, R.attr.transitionPathRotate, R.attr.waveDecay, R.attr.waveOffset, R.attr.wavePeriod, R.attr.waveShape};
-    public static final int[] E3 = {R.attr.framePosition, R.attr.motionTarget, R.attr.motion_postLayoutCollision, R.attr.motion_triggerOnCollision, R.attr.onCross, R.attr.onNegativeCross, R.attr.onPositiveCross, R.attr.triggerId, R.attr.triggerReceiver, R.attr.triggerSlack};
-    public static final int[] F3 = {android.R.attr.orientation, android.R.attr.layout_width, android.R.attr.layout_height, android.R.attr.layout_marginLeft, android.R.attr.layout_marginTop, android.R.attr.layout_marginRight, android.R.attr.layout_marginBottom, android.R.attr.layout_marginStart, android.R.attr.layout_marginEnd, R.attr.barrierAllowsGoneWidgets, R.attr.barrierDirection, R.attr.barrierMargin, R.attr.chainUseRtl, R.attr.constraint_referenced_ids, R.attr.layout_constrainedHeight, R.attr.layout_constrainedWidth, R.attr.layout_constraintBaseline_creator, R.attr.layout_constraintBaseline_toBaselineOf, R.attr.layout_constraintBottom_creator, R.attr.layout_constraintBottom_toBottomOf, R.attr.layout_constraintBottom_toTopOf, R.attr.layout_constraintCircle, R.attr.layout_constraintCircleAngle, R.attr.layout_constraintCircleRadius, R.attr.layout_constraintDimensionRatio, R.attr.layout_constraintEnd_toEndOf, R.attr.layout_constraintEnd_toStartOf, R.attr.layout_constraintGuide_begin, R.attr.layout_constraintGuide_end, R.attr.layout_constraintGuide_percent, R.attr.layout_constraintHeight_default, R.attr.layout_constraintHeight_max, R.attr.layout_constraintHeight_min, R.attr.layout_constraintHeight_percent, R.attr.layout_constraintHorizontal_bias, R.attr.layout_constraintHorizontal_chainStyle, R.attr.layout_constraintHorizontal_weight, R.attr.layout_constraintLeft_creator, R.attr.layout_constraintLeft_toLeftOf, R.attr.layout_constraintLeft_toRightOf, R.attr.layout_constraintRight_creator, R.attr.layout_constraintRight_toLeftOf, R.attr.layout_constraintRight_toRightOf, R.attr.layout_constraintStart_toEndOf, R.attr.layout_constraintStart_toStartOf, R.attr.layout_constraintTop_creator, R.attr.layout_constraintTop_toBottomOf, R.attr.layout_constraintTop_toTopOf, R.attr.layout_constraintVertical_bias, R.attr.layout_constraintVertical_chainStyle, R.attr.layout_constraintVertical_weight, R.attr.layout_constraintWidth_default, R.attr.layout_constraintWidth_max, R.attr.layout_constraintWidth_min, R.attr.layout_constraintWidth_percent, R.attr.layout_editor_absoluteX, R.attr.layout_editor_absoluteY, R.attr.layout_goneMarginBottom, R.attr.layout_goneMarginEnd, R.attr.layout_goneMarginLeft, R.attr.layout_goneMarginRight, R.attr.layout_goneMarginStart, R.attr.layout_goneMarginTop, R.attr.maxHeight, R.attr.maxWidth, R.attr.minHeight, R.attr.minWidth};
-    public static final int[] J4 = {android.R.attr.gravity, android.R.attr.orientation, android.R.attr.baselineAligned, android.R.attr.baselineAlignedChildIndex, android.R.attr.weightSum, R.attr.divider, R.attr.dividerPadding, R.attr.measureWithLargestChild, R.attr.showDividers};
-    public static final int[] K4 = {android.R.attr.layout_gravity, android.R.attr.layout_width, android.R.attr.layout_height, android.R.attr.layout_weight};
-    public static final int[] L4 = {android.R.attr.dropDownHorizontalOffset, android.R.attr.dropDownVerticalOffset};
-    public static final int[] M4 = {android.R.attr.enabled, android.R.attr.id, android.R.attr.visible, android.R.attr.menuCategory, android.R.attr.orderInCategory, android.R.attr.checkableBehavior};
-    public static final int[] N4 = {android.R.attr.icon, android.R.attr.enabled, android.R.attr.id, android.R.attr.checked, android.R.attr.visible, android.R.attr.menuCategory, android.R.attr.orderInCategory, android.R.attr.title, android.R.attr.titleCondensed, android.R.attr.alphabeticShortcut, android.R.attr.numericShortcut, android.R.attr.checkable, android.R.attr.onClick, R.attr.actionLayout, R.attr.actionProviderClass, R.attr.actionViewClass, R.attr.alphabeticModifiers, R.attr.contentDescription, R.attr.iconTint, R.attr.iconTintMode, R.attr.numericModifiers, R.attr.showAsAction, R.attr.tooltipText};
-    public static final int[] O4 = {android.R.attr.windowAnimationStyle, android.R.attr.itemTextAppearance, android.R.attr.horizontalDivider, android.R.attr.verticalDivider, android.R.attr.headerBackground, android.R.attr.itemBackground, android.R.attr.itemIconDisabledAlpha, R.attr.preserveIconSpacing, R.attr.subMenuArrow};
-    public static final int[] P4 = {R.attr.mock_diagonalsColor, R.attr.mock_label, R.attr.mock_labelBackgroundColor, R.attr.mock_labelColor, R.attr.mock_showDiagonals, R.attr.mock_showLabel};
-    public static final int[] W4 = {R.attr.animate_relativeTo, R.attr.drawPath, R.attr.motionPathRotate, R.attr.motionStagger, R.attr.pathMotionArc, R.attr.transitionEasing};
-    public static final int[] d5 = {R.attr.onHide, R.attr.onShow};
-    public static final int[] g5 = {R.attr.applyMotionScene, R.attr.currentState, R.attr.layoutDescription, R.attr.motionDebug, R.attr.motionProgress, R.attr.showPaths};
-    public static final int[] n5 = {R.attr.defaultDuration, R.attr.layoutDuringTransition};
-    public static final int[] q5 = {R.attr.telltales_tailColor, R.attr.telltales_tailScale, R.attr.telltales_velocityMode};
-    public static final int[] u5 = {R.attr.clickAction, R.attr.targetId};
-    public static final int[] x5 = {R.attr.dragDirection, R.attr.dragScale, R.attr.dragThreshold, R.attr.limitBoundsTo, R.attr.maxAcceleration, R.attr.maxVelocity, R.attr.moveWhenScrollAtTop, R.attr.nestedScrollFlags, R.attr.onTouchUp, R.attr.touchAnchorId, R.attr.touchAnchorSide, R.attr.touchRegionId};
-    public static final int[] K5 = {android.R.attr.popupBackground, android.R.attr.popupAnimationStyle, R.attr.overlapAnchor};
-    public static final int[] L5 = {R.attr.state_above_anchor};
-    public static final int[] M5 = {android.R.attr.visibility, android.R.attr.alpha, R.attr.layout_constraintTag, R.attr.motionProgress, R.attr.visibilityMode};
-    public static final int[] R5 = {R.attr.paddingBottomNoButtons, R.attr.paddingTopNoTitle};
-    public static final int[] S5 = {android.R.attr.textAppearance, android.R.attr.focusable, android.R.attr.maxWidth, android.R.attr.text, android.R.attr.hint, android.R.attr.inputType, android.R.attr.imeOptions, R.attr.animateMenuItems, R.attr.animateNavigationIcon, R.attr.autoShowKeyboard, R.attr.backHandlingEnabled, R.attr.backgroundTint, R.attr.closeIcon, R.attr.commitIcon, R.attr.defaultQueryHint, R.attr.goIcon, R.attr.headerLayout, R.attr.hideNavigationIcon, R.attr.iconifiedByDefault, R.attr.layout, R.attr.queryBackground, R.attr.queryHint, R.attr.searchHintIcon, R.attr.searchIcon, R.attr.searchPrefixText, R.attr.submitBackground, R.attr.suggestionRowLayout, R.attr.useDrawerArrowDrawable, R.attr.voiceIcon};
-    public static final int[] T5 = {android.R.attr.entries, android.R.attr.popupBackground, android.R.attr.prompt, android.R.attr.dropDownWidth, R.attr.popupTheme};
-    public static final int[] U5 = {android.R.attr.id, R.attr.constraints};
-    public static final int[] X5 = {android.R.attr.dither, android.R.attr.visible, android.R.attr.variablePadding, android.R.attr.constantSize, android.R.attr.enterFadeDuration, android.R.attr.exitFadeDuration};
-    public static final int[] Y5 = {android.R.attr.drawable};
-    public static final int[] Z5 = {R.attr.defaultState};
-    public static final int[] b6 = {android.R.attr.textOn, android.R.attr.textOff, android.R.attr.thumb, R.attr.showText, R.attr.splitTrack, R.attr.switchMinWidth, R.attr.switchPadding, R.attr.switchTextAppearance, R.attr.thumbTextPadding, R.attr.thumbTint, R.attr.thumbTintMode, R.attr.track, R.attr.trackTint, R.attr.trackTintMode};
-    public static final int[] c6 = {android.R.attr.textSize, android.R.attr.typeface, android.R.attr.textStyle, android.R.attr.textColor, android.R.attr.textColorHint, android.R.attr.textColorLink, android.R.attr.shadowColor, android.R.attr.shadowDx, android.R.attr.shadowDy, android.R.attr.shadowRadius, android.R.attr.fontFamily, android.R.attr.textFontWeight, R.attr.fontFamily, R.attr.fontVariationSettings, R.attr.textAllCaps, R.attr.textLocale};
-    public static final int[] d6 = {android.R.attr.gravity, android.R.attr.minHeight, R.attr.buttonGravity, R.attr.collapseContentDescription, R.attr.collapseIcon, R.attr.contentInsetEnd, R.attr.contentInsetEndWithActions, R.attr.contentInsetLeft, R.attr.contentInsetRight, R.attr.contentInsetStart, R.attr.contentInsetStartWithNavigation, R.attr.logo, R.attr.logoDescription, R.attr.maxButtonHeight, R.attr.menu, R.attr.navigationContentDescription, R.attr.navigationIcon, R.attr.popupTheme, R.attr.subtitle, R.attr.subtitleTextAppearance, R.attr.subtitleTextColor, R.attr.title, R.attr.titleMargin, R.attr.titleMarginBottom, R.attr.titleMarginEnd, R.attr.titleMarginStart, R.attr.titleMarginTop, R.attr.titleMargins, R.attr.titleTextAppearance, R.attr.titleTextColor};
-    public static final int[] e6 = {android.R.attr.transformPivotX, android.R.attr.transformPivotY, android.R.attr.translationX, android.R.attr.translationY, android.R.attr.scaleX, android.R.attr.scaleY, android.R.attr.rotation, android.R.attr.rotationX, android.R.attr.rotationY, android.R.attr.translationZ, android.R.attr.elevation};
-    public static final int[] q6 = {android.R.attr.id, R.attr.autoTransition, R.attr.constraintSetEnd, R.attr.constraintSetStart, R.attr.duration, R.attr.layoutDuringTransition, R.attr.motionInterpolator, R.attr.pathMotionArc, R.attr.staggered, R.attr.transitionDisable, R.attr.transitionFlags};
-    public static final int[] C6 = {R.attr.constraints, R.attr.region_heightLessThan, R.attr.region_heightMoreThan, R.attr.region_widthLessThan, R.attr.region_widthMoreThan};
-    public static final int[] I6 = {android.R.attr.theme, android.R.attr.focusable, R.attr.paddingEnd, R.attr.paddingStart, R.attr.theme};
-    public static final int[] J6 = {android.R.attr.background, R.attr.backgroundTint, R.attr.backgroundTintMode};
-    public static final int[] K6 = {android.R.attr.id, android.R.attr.layout, android.R.attr.inflatedId};
+    private static final Object a(Class cls, String str) {
+        try {
+            Field declaredField = cls.getDeclaredField(str);
+            declaredField.setAccessible(true);
+            return declaredField.get(null);
+        } catch (Throwable unused) {
+            return null;
+        }
+    }
+
+    public static final j91 b(w81 w81Var) {
+        k61.e(w81Var, "<this>");
+        return c(w81Var, new j91[0]);
+    }
+
+    public static final j91 c(w81 w81Var, j91... j91VarArr) {
+        k61.e(w81Var, "<this>");
+        k61.e(j91VarArr, "args");
+        return d(t81.a(w81Var), (j91[]) Arrays.copyOf(j91VarArr, j91VarArr.length));
+    }
+
+    public static final j91 d(Class cls, j91... j91VarArr) {
+        k61.e(cls, "<this>");
+        k61.e(j91VarArr, "args");
+        if (cls.isEnum() && l(cls)) {
+            return e(cls);
+        }
+        j91 k = k(cls, (j91[]) Arrays.copyOf(j91VarArr, j91VarArr.length));
+        if (k != null) {
+            return k;
+        }
+        j91 h = h(cls);
+        if (h != null) {
+            return h;
+        }
+        j91 f = f(cls, (j91[]) Arrays.copyOf(j91VarArr, j91VarArr.length));
+        if (f != null) {
+            return f;
+        }
+        if (m(cls)) {
+            return new i32(t81.c(cls));
+        }
+        return null;
+    }
+
+    private static final j91 e(Class cls) {
+        Object[] enumConstants = cls.getEnumConstants();
+        String canonicalName = cls.getCanonicalName();
+        k61.d(canonicalName, "getCanonicalName(...)");
+        k61.c(enumConstants, "null cannot be cast to non-null type kotlin.Array<out kotlin.Enum<*>>");
+        return new pl0(canonicalName, (Enum[]) enumConstants);
+    }
+
+    private static final j91 f(Class cls, j91... j91VarArr) {
+        Field field;
+        j91 j;
+        Object g = g(cls);
+        if (g != null && (j = j(g, (j91[]) Arrays.copyOf(j91VarArr, j91VarArr.length))) != null) {
+            return j;
+        }
+        try {
+            Class<?>[] declaredClasses = cls.getDeclaredClasses();
+            k61.d(declaredClasses, "getDeclaredClasses(...)");
+            int length = declaredClasses.length;
+            int i = 0;
+            Class<?> cls2 = null;
+            boolean z = false;
+            while (true) {
+                if (i < length) {
+                    Class<?> cls3 = declaredClasses[i];
+                    if (k61.a(cls3.getSimpleName(), "$serializer")) {
+                        if (z) {
+                            break;
+                        }
+                        z = true;
+                        cls2 = cls3;
+                    }
+                    i++;
+                } else if (!z) {
+                }
+            }
+            cls2 = null;
+            Object obj = (cls2 == null || (field = cls2.getField("INSTANCE")) == null) ? null : field.get(null);
+            if (obj instanceof j91) {
+                return (j91) obj;
+            }
+        } catch (NoSuchFieldException unused) {
+        }
+        return null;
+    }
+
+    private static final Object g(Class cls) {
+        Class<?> cls2;
+        Class<?>[] declaredClasses = cls.getDeclaredClasses();
+        k61.d(declaredClasses, "getDeclaredClasses(...)");
+        int length = declaredClasses.length;
+        int i = 0;
+        while (true) {
+            if (i >= length) {
+                cls2 = null;
+                break;
+            }
+            cls2 = declaredClasses[i];
+            if (cls2.getAnnotation(uo1.class) != null) {
+                break;
+            }
+            i++;
+        }
+        if (cls2 == null) {
+            return null;
+        }
+        String simpleName = cls2.getSimpleName();
+        k61.d(simpleName, "getSimpleName(...)");
+        return a(cls, simpleName);
+    }
+
+    /* JADX WARN: Code restructure failed: missing block: B:49:0x009d, code lost:
+    
+        if (r4 == false) goto L35;
+     */
+    /* JADX WARN: Code restructure failed: missing block: B:54:0x0056, code lost:
+    
+        if (r5 == false) goto L19;
+     */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    private static final defpackage.j91 h(java.lang.Class r11) {
+        /*
+            java.lang.String r0 = r11.getCanonicalName()
+            r1 = 0
+            if (r0 == 0) goto Lae
+            java.lang.String r2 = "java."
+            r3 = 0
+            r4 = 2
+            boolean r2 = defpackage.vu2.H(r0, r2, r3, r4, r1)
+            if (r2 != 0) goto Lae
+            java.lang.String r2 = "kotlin."
+            boolean r0 = defpackage.vu2.H(r0, r2, r3, r4, r1)
+            if (r0 == 0) goto L1b
+            goto Lae
+        L1b:
+            java.lang.reflect.Field[] r0 = r11.getDeclaredFields()
+            java.lang.String r2 = "getDeclaredFields(...)"
+            defpackage.k61.d(r0, r2)
+            int r2 = r0.length
+            r6 = r1
+            r4 = r3
+            r5 = r4
+        L28:
+            r7 = 1
+            if (r4 >= r2) goto L56
+            r8 = r0[r4]
+            java.lang.String r9 = r8.getName()
+            java.lang.String r10 = "INSTANCE"
+            boolean r9 = defpackage.k61.a(r9, r10)
+            if (r9 == 0) goto L53
+            java.lang.Class r9 = r8.getType()
+            boolean r9 = defpackage.k61.a(r9, r11)
+            if (r9 == 0) goto L53
+            int r9 = r8.getModifiers()
+            boolean r9 = java.lang.reflect.Modifier.isStatic(r9)
+            if (r9 == 0) goto L53
+            if (r5 == 0) goto L51
+        L4f:
+            r6 = r1
+            goto L59
+        L51:
+            r5 = r7
+            r6 = r8
+        L53:
+            int r4 = r4 + 1
+            goto L28
+        L56:
+            if (r5 != 0) goto L59
+            goto L4f
+        L59:
+            if (r6 != 0) goto L5c
+            return r1
+        L5c:
+            java.lang.Object r0 = r6.get(r1)
+            java.lang.reflect.Method[] r11 = r11.getMethods()
+            java.lang.String r2 = "getMethods(...)"
+            defpackage.k61.d(r11, r2)
+            int r2 = r11.length
+            r5 = r1
+            r4 = r3
+        L6c:
+            if (r3 >= r2) goto L9d
+            r6 = r11[r3]
+            java.lang.String r8 = r6.getName()
+            java.lang.String r9 = "serializer"
+            boolean r8 = defpackage.k61.a(r8, r9)
+            if (r8 == 0) goto L9a
+            java.lang.Class[] r8 = r6.getParameterTypes()
+            java.lang.String r9 = "getParameterTypes(...)"
+            defpackage.k61.d(r8, r9)
+            int r8 = r8.length
+            if (r8 != 0) goto L9a
+            java.lang.Class r8 = r6.getReturnType()
+            java.lang.Class<j91> r9 = defpackage.j91.class
+            boolean r8 = defpackage.k61.a(r8, r9)
+            if (r8 == 0) goto L9a
+            if (r4 == 0) goto L98
+        L96:
+            r5 = r1
+            goto La0
+        L98:
+            r5 = r6
+            r4 = r7
+        L9a:
+            int r3 = r3 + 1
+            goto L6c
+        L9d:
+            if (r4 != 0) goto La0
+            goto L96
+        La0:
+            if (r5 != 0) goto La3
+            return r1
+        La3:
+            java.lang.Object r11 = r5.invoke(r0, r1)
+            boolean r0 = r11 instanceof defpackage.j91
+            if (r0 == 0) goto Lae
+            j91 r11 = (defpackage.j91) r11
+            return r11
+        Lae:
+            return r1
+        */
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.o22.h(java.lang.Class):j91");
+    }
+
+    public static final Map i() {
+        Map c = lh1.c();
+        c.put(kd2.b(String.class), di.w(nu2.a));
+        c.put(kd2.b(Character.TYPE), di.p(ml.a));
+        c.put(kd2.b(char[].class), di.c());
+        c.put(kd2.b(Double.TYPE), di.q(yg0.a));
+        c.put(kd2.b(double[].class), di.d());
+        c.put(kd2.b(Float.TYPE), di.s(zq0.a));
+        c.put(kd2.b(float[].class), di.e());
+        c.put(kd2.b(Long.TYPE), di.u(ue1.a));
+        c.put(kd2.b(long[].class), di.g());
+        c.put(kd2.b(x63.class), di.z(x63.m));
+        c.put(kd2.b(Integer.TYPE), di.t(y51.a));
+        c.put(kd2.b(int[].class), di.f());
+        c.put(kd2.b(t63.class), di.y(t63.m));
+        c.put(kd2.b(Short.TYPE), di.v(kq2.a));
+        c.put(kd2.b(short[].class), di.i());
+        c.put(kd2.b(c73.class), di.A(c73.m));
+        c.put(kd2.b(Byte.TYPE), di.o(ji.a));
+        c.put(kd2.b(byte[].class), di.b());
+        c.put(kd2.b(o63.class), di.x(o63.m));
+        c.put(kd2.b(Boolean.TYPE), di.n(yf.a));
+        c.put(kd2.b(boolean[].class), di.a());
+        c.put(kd2.b(b83.class), di.B(b83.a));
+        c.put(kd2.b(Void.class), di.h());
+        try {
+            c.put(kd2.b(li0.class), di.r(li0.m));
+        } catch (ClassNotFoundException | NoClassDefFoundError unused) {
+        }
+        try {
+            c.put(kd2.b(y63.class), di.l());
+        } catch (ClassNotFoundException | NoClassDefFoundError unused2) {
+        }
+        try {
+            c.put(kd2.b(u63.class), di.k());
+        } catch (ClassNotFoundException | NoClassDefFoundError unused3) {
+        }
+        try {
+            c.put(kd2.b(d73.class), di.m());
+        } catch (ClassNotFoundException | NoClassDefFoundError unused4) {
+        }
+        try {
+            c.put(kd2.b(p63.class), di.j());
+        } catch (ClassNotFoundException | NoClassDefFoundError unused5) {
+        }
+        try {
+            c.put(kd2.b(ha3.class), di.C(ha3.o));
+        } catch (ClassNotFoundException | NoClassDefFoundError unused6) {
+        }
+        return lh1.b(c);
+    }
+
+    private static final j91 j(Object obj, j91... j91VarArr) {
+        Class[] clsArr;
+        try {
+            if (j91VarArr.length == 0) {
+                clsArr = new Class[0];
+            } else {
+                int length = j91VarArr.length;
+                Class[] clsArr2 = new Class[length];
+                for (int i = 0; i < length; i++) {
+                    clsArr2[i] = j91.class;
+                }
+                clsArr = clsArr2;
+            }
+            Object invoke = obj.getClass().getDeclaredMethod("serializer", (Class[]) Arrays.copyOf(clsArr, clsArr.length)).invoke(obj, Arrays.copyOf(j91VarArr, j91VarArr.length));
+            if (invoke instanceof j91) {
+                return (j91) invoke;
+            }
+            return null;
+        } catch (NoSuchMethodException unused) {
+            return null;
+        } catch (InvocationTargetException e) {
+            Throwable cause = e.getCause();
+            if (cause == null) {
+                throw e;
+            }
+            String message = cause.getMessage();
+            if (message == null) {
+                message = e.getMessage();
+            }
+            throw new InvocationTargetException(cause, message);
+        }
+    }
+
+    private static final j91 k(Class cls, j91... j91VarArr) {
+        Object a = a(cls, "Companion");
+        if (a == null) {
+            return null;
+        }
+        return j(a, (j91[]) Arrays.copyOf(j91VarArr, j91VarArr.length));
+    }
+
+    private static final boolean l(Class cls) {
+        return cls.getAnnotation(rn2.class) == null && cls.getAnnotation(e32.class) == null;
+    }
+
+    private static final boolean m(Class cls) {
+        if (cls.getAnnotation(e32.class) != null) {
+            return true;
+        }
+        rn2 rn2Var = (rn2) cls.getAnnotation(rn2.class);
+        return rn2Var != null && k61.a(kd2.b(rn2Var.with()), kd2.b(i32.class));
+    }
 }

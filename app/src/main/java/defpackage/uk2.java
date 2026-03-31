@@ -1,9 +1,41 @@
 package defpackage;
 
-import net.metaquotes.metatrader4.ui.symbols.SymbolInfoFragment;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface uk2 {
-    void t0(SymbolInfoFragment symbolInfoFragment);
+public final class uk2 extends f30 {
+    private final String f;
+    private final int g;
+
+    public uk2(String str, int i) {
+        k61.e(str, "keyword");
+        this.f = str;
+        this.g = i;
+    }
+
+    public final String a() {
+        return this.f;
+    }
+
+    public final int b() {
+        return this.g;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof uk2)) {
+            return false;
+        }
+        uk2 uk2Var = (uk2) obj;
+        return k61.a(this.f, uk2Var.f) && this.g == uk2Var.g;
+    }
+
+    public int hashCode() {
+        return (this.f.hashCode() * 31) + this.g;
+    }
+
+    public String toString() {
+        return "SearchChannelsCommand(keyword=" + this.f + ", viewId=" + this.g + ")";
+    }
 }

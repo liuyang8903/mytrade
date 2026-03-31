@@ -1,29 +1,23 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ki3 extends ni3 {
-    final /* synthetic */ String q;
-    final /* synthetic */ ng3 r;
-    final /* synthetic */ gj3 s;
+public final class ki3 {
+    private final String a;
+    private final String b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    ki3(gj3 gj3Var, String str, ng3 ng3Var) {
-        super(gj3Var, true);
-        this.s = gj3Var;
-        this.q = str;
-        this.r = ng3Var;
+    public ki3(String str, String str2) {
+        k61.e(str, "name");
+        k61.e(str2, "workSpecId");
+        this.a = str;
+        this.b = str2;
     }
 
-    @Override // defpackage.ni3
-    final void a() {
-        eh3 eh3Var;
-        eh3Var = this.s.i;
-        ((eh3) kw1.l(eh3Var)).getMaxUserProperties(this.q, this.r);
+    public final String a() {
+        return this.a;
     }
 
-    @Override // defpackage.ni3
-    protected final void b() {
-        this.r.a(null);
+    public final String b() {
+        return this.b;
     }
 }

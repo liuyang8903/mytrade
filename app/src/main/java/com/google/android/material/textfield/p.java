@@ -6,6 +6,7 @@ import android.animation.TimeInterpolator;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
+import android.os.SystemClock;
 import android.text.Editable;
 import android.view.MotionEvent;
 import android.view.View;
@@ -14,26 +15,23 @@ import android.view.accessibility.AccessibilityManager;
 import android.widget.AutoCompleteTextView;
 import android.widget.EditText;
 import android.widget.Spinner;
-import defpackage.c02;
-import defpackage.d0;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.p5;
-import defpackage.qg1;
-import defpackage.t02;
-import defpackage.w12;
+import defpackage.c1;
+import defpackage.da2;
+import defpackage.gb2;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class p extends s {
-    private static final boolean s = true;
     private final int e;
     private final int f;
     private final TimeInterpolator g;
     private AutoCompleteTextView h;
     private final View.OnClickListener i;
     private final View.OnFocusChangeListener j;
-    private final d0.a k;
+    private final AccessibilityManager.TouchExplorationStateChangeListener k;
     private boolean l;
     private boolean m;
     private boolean n;
@@ -42,7 +40,7 @@ class p extends s {
     private ValueAnimator q;
     private ValueAnimator r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -68,18 +66,18 @@ class p extends s {
                 p.y(p.this, view, z);
             }
         };
-        this.k = new d0.a() { // from class: com.google.android.material.textfield.n
-            @Override // d0.a
+        this.k = new AccessibilityManager.TouchExplorationStateChangeListener() { // from class: com.google.android.material.textfield.n
+            @Override // android.view.accessibility.AccessibilityManager.TouchExplorationStateChangeListener
             public final void onTouchExplorationStateChanged(boolean z) {
                 p.w(p.this, z);
             }
         };
         this.o = Long.MAX_VALUE;
         Context context = rVar.getContext();
-        int i = c02.b0;
-        this.f = qg1.f(context, i, 67);
-        this.e = qg1.f(rVar.getContext(), i, 50);
-        this.g = qg1.g(rVar.getContext(), c02.g0, p5.a);
+        int i = m92.b0;
+        this.f = rm1.f(context, i, 67);
+        this.e = rm1.f(rVar.getContext(), i, 50);
+        this.g = rm1.g(rVar.getContext(), m92.g0, q5.a);
     }
 
     public static /* synthetic */ void A(p pVar) {
@@ -115,8 +113,8 @@ class p extends s {
     }
 
     private boolean G() {
-        long currentTimeMillis = System.currentTimeMillis() - this.o;
-        return currentTimeMillis < 0 || currentTimeMillis > 300;
+        long uptimeMillis = SystemClock.uptimeMillis() - this.o;
+        return uptimeMillis < 0 || uptimeMillis > 300;
     }
 
     private void H(boolean z) {
@@ -134,14 +132,12 @@ class p extends s {
                 return p.z(p.this, view, motionEvent);
             }
         });
-        if (s) {
-            this.h.setOnDismissListener(new AutoCompleteTextView.OnDismissListener() { // from class: com.google.android.material.textfield.k
-                @Override // android.widget.AutoCompleteTextView.OnDismissListener
-                public final void onDismiss() {
-                    p.A(p.this);
-                }
-            });
-        }
+        this.h.setOnDismissListener(new AutoCompleteTextView.OnDismissListener() { // from class: com.google.android.material.textfield.k
+            @Override // android.widget.AutoCompleteTextView.OnDismissListener
+            public final void onDismiss() {
+                p.A(p.this);
+            }
+        });
         this.h.setThreshold(0);
     }
 
@@ -157,12 +153,7 @@ class p extends s {
             this.m = false;
             return;
         }
-        if (s) {
-            H(!this.n);
-        } else {
-            this.n = !this.n;
-            r();
-        }
+        H(!this.n);
         if (!this.n) {
             this.h.dismissDropDown();
         } else {
@@ -173,7 +164,7 @@ class p extends s {
 
     private void K() {
         this.m = true;
-        this.o = System.currentTimeMillis();
+        this.o = SystemClock.uptimeMillis();
     }
 
     public static /* synthetic */ void v(p pVar) {
@@ -187,7 +178,7 @@ class p extends s {
         if (autoCompleteTextView == null || q.a(autoCompleteTextView)) {
             return;
         }
-        ix2.A0(pVar.d, z ? 2 : 1);
+        pVar.d.setImportantForAccessibility(z ? 2 : 1);
     }
 
     public static /* synthetic */ void x(p pVar, ValueAnimator valueAnimator) {
@@ -232,12 +223,12 @@ class p extends s {
 
     @Override // com.google.android.material.textfield.s
     int c() {
-        return w12.j;
+        return gb2.i;
     }
 
     @Override // com.google.android.material.textfield.s
     int d() {
-        return s ? t02.j : t02.k;
+        return da2.j;
     }
 
     @Override // com.google.android.material.textfield.s
@@ -251,7 +242,7 @@ class p extends s {
     }
 
     @Override // com.google.android.material.textfield.s
-    public d0.a h() {
+    public AccessibilityManager.TouchExplorationStateChangeListener h() {
         return this.k;
     }
 
@@ -286,18 +277,18 @@ class p extends s {
         I();
         this.a.setErrorIconDrawable((Drawable) null);
         if (!q.a(editText) && this.p.isTouchExplorationEnabled()) {
-            ix2.A0(this.d, 2);
+            this.d.setImportantForAccessibility(2);
         }
         this.a.setEndIconVisible(true);
     }
 
     @Override // com.google.android.material.textfield.s
-    public void o(View view, j1 j1Var) {
+    public void o(View view, c1 c1Var) {
         if (!q.a(this.h)) {
-            j1Var.o0(Spinner.class.getName());
+            c1Var.u0(Spinner.class.getName());
         }
-        if (j1Var.X()) {
-            j1Var.z0(null);
+        if (c1Var.d0()) {
+            c1Var.F0(null);
         }
     }
 
@@ -329,9 +320,7 @@ class p extends s {
         AutoCompleteTextView autoCompleteTextView = this.h;
         if (autoCompleteTextView != null) {
             autoCompleteTextView.setOnTouchListener(null);
-            if (s) {
-                this.h.setOnDismissListener(null);
-            }
+            this.h.setOnDismissListener(null);
         }
     }
 }

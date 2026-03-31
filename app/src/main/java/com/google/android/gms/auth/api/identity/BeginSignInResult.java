@@ -4,29 +4,29 @@ import android.app.PendingIntent;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.ba3;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.fq3;
+import defpackage.pi2;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public final class BeginSignInResult extends AbstractSafeParcelable {
-    public static final Parcelable.Creator<BeginSignInResult> CREATOR = new ba3();
+    public static final Parcelable.Creator<BeginSignInResult> CREATOR = new fq3();
     private final PendingIntent m;
 
     public BeginSignInResult(PendingIntent pendingIntent) {
-        this.m = (PendingIntent) kw1.l(pendingIntent);
+        this.m = (PendingIntent) x42.l(pendingIntent);
     }
 
-    public PendingIntent c0() {
+    public PendingIntent m0() {
         return this.m;
     }
 
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a = z72.a(parcel);
-        z72.r(parcel, 1, c0(), i, false);
-        z72.b(parcel, a);
+        int a = pi2.a(parcel);
+        pi2.r(parcel, 1, m0(), i, false);
+        pi2.b(parcel, a);
     }
 }

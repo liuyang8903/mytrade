@@ -6,7 +6,6 @@
     android:layout_height="match_parent">
     <FrameLayout
         android:id="@+id/container"
-        android:fitsSystemWindows="true"
         android:layout_width="match_parent"
         android:layout_height="match_parent">
         <LinearLayout
@@ -111,7 +110,6 @@
         android:layout_gravity="start"
         android:orientation="vertical"
         android:id="@+id/drawer"
-        android:fitsSystemWindows="true"
         android:layout_width="wrap_content"
         android:layout_height="match_parent"
         android:maxWidth="280dp">

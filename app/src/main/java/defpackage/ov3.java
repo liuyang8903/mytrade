@@ -1,23 +1,61 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public final class ov3 implements nv3 {
-    public static final qo3 a;
-    public static final qo3 b;
-    public static final qo3 c;
-    public static final qo3 d;
+import android.content.Context;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Looper;
+import android.text.TextUtils;
+import com.google.android.gms.common.d;
+import com.google.android.gms.common.internal.c;
 
-    static {
-        go3 a2 = new go3(yn3.a("com.google.android.gms.measurement")).a();
-        a = a2.d("measurement.id.lifecycle.app_in_background_parameter", 0L);
-        b = a2.f("measurement.lifecycle.app_backgrounded_tracking", true);
-        c = a2.f("measurement.lifecycle.app_in_background_parameter", false);
-        d = a2.d("measurement.id.lifecycle.app_backgrounded_tracking", 0L);
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public final class ov3 extends c {
+    private final Bundle I;
+
+    public ov3(Context context, Looper looper, f10 f10Var, k9 k9Var, z50 z50Var, ly1 ly1Var) {
+        super(context, looper, 16, f10Var, z50Var, ly1Var);
+        this.I = new Bundle();
     }
 
-    @Override // defpackage.nv3
-    public final boolean a() {
-        return ((Boolean) c.b()).booleanValue();
+    @Override // com.google.android.gms.common.internal.b
+    protected final String D() {
+        return "com.google.android.gms.auth.api.internal.IAuthService";
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    protected final String E() {
+        return "com.google.android.gms.auth.service.START";
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    public final boolean R() {
+        return true;
+    }
+
+    @Override // com.google.android.gms.common.internal.b, v5.f
+    public final int k() {
+        return d.a;
+    }
+
+    @Override // com.google.android.gms.common.internal.b, v5.f
+    public final boolean n() {
+        f10 i0 = i0();
+        return (TextUtils.isEmpty(i0.b()) || i0.e(j9.a).isEmpty()) ? false : true;
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    protected final /* synthetic */ IInterface r(IBinder iBinder) {
+        if (iBinder == null) {
+            return null;
+        }
+        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.auth.api.internal.IAuthService");
+        return queryLocalInterface instanceof vv3 ? (vv3) queryLocalInterface : new vv3(iBinder);
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    protected final Bundle z() {
+        return this.I;
     }
 }

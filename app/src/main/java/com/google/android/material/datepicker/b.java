@@ -4,12 +4,12 @@ import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.TypedArray;
 import android.graphics.Paint;
-import defpackage.c02;
-import defpackage.j22;
-import defpackage.md1;
-import defpackage.tc1;
+import defpackage.ai1;
+import defpackage.m92;
+import defpackage.tb2;
+import defpackage.xi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class b {
     final a a;
@@ -22,15 +22,15 @@ final class b {
     final Paint h;
 
     b(Context context) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(tc1.d(context, c02.M, h.class.getCanonicalName()), j22.k5);
-        this.a = a.a(context, obtainStyledAttributes.getResourceId(j22.o5, 0));
-        this.g = a.a(context, obtainStyledAttributes.getResourceId(j22.m5, 0));
-        this.b = a.a(context, obtainStyledAttributes.getResourceId(j22.n5, 0));
-        this.c = a.a(context, obtainStyledAttributes.getResourceId(j22.p5, 0));
-        ColorStateList a = md1.a(context, obtainStyledAttributes, j22.q5);
-        this.d = a.a(context, obtainStyledAttributes.getResourceId(j22.s5, 0));
-        this.e = a.a(context, obtainStyledAttributes.getResourceId(j22.r5, 0));
-        this.f = a.a(context, obtainStyledAttributes.getResourceId(j22.t5, 0));
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(ai1.f(context, m92.J, h.class.getCanonicalName()), tb2.h5);
+        this.a = a.a(context, obtainStyledAttributes.getResourceId(tb2.l5, 0));
+        this.g = a.a(context, obtainStyledAttributes.getResourceId(tb2.j5, 0));
+        this.b = a.a(context, obtainStyledAttributes.getResourceId(tb2.k5, 0));
+        this.c = a.a(context, obtainStyledAttributes.getResourceId(tb2.m5, 0));
+        ColorStateList a = xi1.a(context, obtainStyledAttributes, tb2.n5);
+        this.d = a.a(context, obtainStyledAttributes.getResourceId(tb2.p5, 0));
+        this.e = a.a(context, obtainStyledAttributes.getResourceId(tb2.o5, 0));
+        this.f = a.a(context, obtainStyledAttributes.getResourceId(tb2.q5, 0));
         Paint paint = new Paint();
         this.h = paint;
         paint.setColor(a.getDefaultColor());

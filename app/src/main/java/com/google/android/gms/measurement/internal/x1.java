@@ -1,11 +1,11 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.Bundle;
-import defpackage.kw1;
+import defpackage.x42;
 import java.util.Iterator;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class x1 extends x2 {
     private final Map b;
@@ -14,13 +14,13 @@ public final class x1 extends x2 {
 
     public x1(n4 n4Var) {
         super(n4Var);
-        this.c = new defpackage.c8();
-        this.b = new defpackage.c8();
+        this.c = new defpackage.z7();
+        this.b = new defpackage.z7();
     }
 
     static /* synthetic */ void i(x1 x1Var, String str, long j) {
         x1Var.h();
-        kw1.f(str);
+        x42.f(str);
         if (x1Var.c.isEmpty()) {
             x1Var.d = j;
         }
@@ -37,7 +37,7 @@ public final class x1 extends x2 {
 
     static /* synthetic */ void j(x1 x1Var, String str, long j) {
         x1Var.h();
-        kw1.f(str);
+        x42.f(str);
         Integer num = (Integer) x1Var.c.get(str);
         if (num == null) {
             x1Var.a.b().r().b("Call to endAdUnitExposure for unknown ad unit id", str);

@@ -1,11 +1,22 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class p8 {
-    public final StackTraceElement a() {
-        StackTraceElement b;
-        b = b80.b(new Exception(), l53.class.getSimpleName());
-        return b;
+public abstract class p8 {
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Object c(k22 k22Var, int i) {
+        if (i >= 0 && i < k22Var.d()) {
+            int b = i - k22Var.b();
+            if (b < 0 || b >= k22Var.a()) {
+                return null;
+            }
+            return k22Var.getItem(b);
+        }
+        throw new IndexOutOfBoundsException("Index: " + i + ", Size: " + k22Var.d());
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Object d(k22 k22Var, int i) {
+        return c(k22Var, i);
     }
 }

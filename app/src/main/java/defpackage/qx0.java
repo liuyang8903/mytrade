@@ -1,38 +1,35 @@
 package defpackage;
 
-import android.os.Binder;
-import android.os.IBinder;
-import android.os.IInterface;
+import android.accounts.Account;
+import android.accounts.AccountManager;
+import android.content.Context;
+import android.content.Intent;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface qx0 extends IInterface {
-    public static final String a = "androidx$core$app$unusedapprestrictions$IUnusedAppRestrictionsBackportCallback".replace('$', '.');
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static abstract class a extends Binder implements qx0 {
-
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        /* renamed from: qx0$a$a, reason: collision with other inner class name */
-        private static class C0174a implements qx0 {
-            private IBinder e;
-
-            C0174a(IBinder iBinder) {
-                this.e = iBinder;
-            }
-
-            @Override // android.os.IInterface
-            public IBinder asBinder() {
-                return this.e;
-            }
+public class qx0 {
+    public void a(Context context, m3 m3Var, af2 af2Var) {
+        Intent newChooseAccountIntent = AccountManager.newChooseAccountIntent(null, null, new String[]{"com.google"}, null, null, null, null);
+        if (newChooseAccountIntent != null) {
+            m3Var.a(newChooseAccountIntent);
+        } else {
+            b(context, af2Var);
         }
+    }
 
-        public static qx0 e(IBinder iBinder) {
-            if (iBinder == null) {
-                return null;
+    public void b(Context context, af2 af2Var) {
+        try {
+            Account[] accountsByType = AccountManager.get(context).getAccountsByType("com.google");
+            ArrayList arrayList = new ArrayList();
+            if (accountsByType != null) {
+                for (Account account : accountsByType) {
+                    arrayList.add(account.name);
+                }
             }
-            IInterface queryLocalInterface = iBinder.queryLocalInterface(qx0.a);
-            return (queryLocalInterface == null || !(queryLocalInterface instanceof qx0)) ? new C0174a(iBinder) : (qx0) queryLocalInterface;
+            af2Var.a(arrayList);
+        } catch (Exception e) {
+            af2Var.b(e);
         }
     }
 }

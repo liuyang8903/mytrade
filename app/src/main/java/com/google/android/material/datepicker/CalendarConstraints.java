@@ -3,11 +3,11 @@ package com.google.android.material.datepicker;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.tp1;
+import defpackage.sx1;
 import java.util.Arrays;
 import java.util.Objects;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class CalendarConstraints implements Parcelable {
     public static final Parcelable.Creator<CalendarConstraints> CREATOR = new a();
@@ -19,12 +19,12 @@ public final class CalendarConstraints implements Parcelable {
     private final int r;
     private final int s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface DateValidator extends Parcelable {
-        boolean M(long j);
+        boolean T(long j);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Parcelable.Creator {
         a() {
         }
@@ -42,10 +42,10 @@ public final class CalendarConstraints implements Parcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b {
-        static final long f = p.a(Month.b(1900, 0).r);
-        static final long g = p.a(Month.b(2100, 11).r);
+        static final long f = p.a(Month.e(1900, 0).r);
+        static final long g = p.a(Month.e(2100, 11).r);
         private long a;
         private long b;
         private Long c;
@@ -66,11 +66,11 @@ public final class CalendarConstraints implements Parcelable {
         public CalendarConstraints a() {
             Bundle bundle = new Bundle();
             bundle.putParcelable("DEEP_COPY_VALIDATOR_KEY", this.e);
-            Month c = Month.c(this.a);
-            Month c2 = Month.c(this.b);
+            Month f2 = Month.f(this.a);
+            Month f3 = Month.f(this.b);
             DateValidator dateValidator = (DateValidator) bundle.getParcelable("DEEP_COPY_VALIDATOR_KEY");
             Long l = this.c;
-            return new CalendarConstraints(c, c2, dateValidator, l == null ? null : Month.c(l.longValue()), this.d, null);
+            return new CalendarConstraints(f2, f3, dateValidator, l == null ? null : Month.f(l.longValue()), this.d, null);
         }
 
         public b b(long j) {
@@ -96,51 +96,51 @@ public final class CalendarConstraints implements Parcelable {
             return false;
         }
         CalendarConstraints calendarConstraints = (CalendarConstraints) obj;
-        return this.m.equals(calendarConstraints.m) && this.n.equals(calendarConstraints.n) && tp1.a(this.p, calendarConstraints.p) && this.q == calendarConstraints.q && this.o.equals(calendarConstraints.o);
+        return this.m.equals(calendarConstraints.m) && this.n.equals(calendarConstraints.n) && sx1.a(this.p, calendarConstraints.p) && this.q == calendarConstraints.q && this.o.equals(calendarConstraints.o);
     }
 
-    Month g(Month month) {
+    Month f(Month month) {
         return month.compareTo(this.m) < 0 ? this.m : month.compareTo(this.n) > 0 ? this.n : month;
     }
 
-    public DateValidator h() {
+    public DateValidator g() {
         return this.o;
+    }
+
+    Month h() {
+        return this.n;
     }
 
     public int hashCode() {
         return Arrays.hashCode(new Object[]{this.m, this.n, this.p, Integer.valueOf(this.q), this.o});
     }
 
-    Month i() {
-        return this.n;
-    }
-
-    int j() {
+    int i() {
         return this.q;
     }
 
-    int k() {
+    int j() {
         return this.s;
     }
 
-    Month l() {
+    Month k() {
         return this.p;
     }
 
-    Month m() {
+    Month l() {
         return this.m;
     }
 
-    int n() {
+    int m() {
         return this.r;
     }
 
-    boolean o(long j) {
-        if (this.m.g(1) > j) {
+    boolean n(long j) {
+        if (this.m.j(1) > j) {
             return false;
         }
         Month month = this.n;
-        return j <= month.g(month.q);
+        return j <= month.j(month.q);
     }
 
     @Override // android.os.Parcelable
@@ -170,7 +170,7 @@ public final class CalendarConstraints implements Parcelable {
         if (i < 0 || i > p.r().getMaximum(7)) {
             throw new IllegalArgumentException("firstDayOfWeek is not valid");
         }
-        this.s = month.l(month2) + 1;
+        this.s = month.o(month2) + 1;
         this.r = (month2.o - month.o) + 1;
     }
 }

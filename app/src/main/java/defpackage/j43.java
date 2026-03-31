@@ -1,14 +1,46 @@
 package defpackage;
 
-import java.util.List;
-import java.util.Set;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface j43 {
-    void a(h43 h43Var);
+public final class j43 implements um2 {
+    private final um2 a;
+    private final nv0 b;
 
-    List b(String str);
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a implements Iterator, b91 {
+        private final Iterator m;
 
-    void c(String str, Set set);
+        a() {
+            this.m = j43.this.a.iterator();
+        }
+
+        @Override // java.util.Iterator
+        public boolean hasNext() {
+            return this.m.hasNext();
+        }
+
+        @Override // java.util.Iterator
+        public Object next() {
+            return j43.this.b.invoke(this.m.next());
+        }
+
+        @Override // java.util.Iterator
+        public void remove() {
+            throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        }
+    }
+
+    public j43(um2 um2Var, nv0 nv0Var) {
+        k61.e(um2Var, "sequence");
+        k61.e(nv0Var, "transformer");
+        this.a = um2Var;
+        this.b = nv0Var;
+    }
+
+    @Override // defpackage.um2
+    public Iterator iterator() {
+        return new a();
+    }
 }

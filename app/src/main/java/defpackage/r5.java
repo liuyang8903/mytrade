@@ -1,12 +1,13 @@
 package defpackage;
 
-import android.content.ContentResolver;
-import android.provider.Settings;
+import android.content.Context;
+import android.view.animation.AnimationUtils;
+import android.view.animation.Interpolator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class r5 {
-    public float a(ContentResolver contentResolver) {
-        return Settings.Global.getFloat(contentResolver, "animator_duration_scale", 1.0f);
+public abstract class r5 {
+    public static Interpolator a(Context context, int i) {
+        return AnimationUtils.loadInterpolator(context, i);
     }
 }

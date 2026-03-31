@@ -7,12 +7,12 @@ import android.os.Parcelable;
 import android.util.Log;
 import com.google.android.gms.common.annotation.KeepName;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.z72;
+import defpackage.pi2;
 import java.io.Closeable;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @KeepName
 /* loaded from: classes.dex */
 public final class DataHolder extends AbstractSafeParcelable implements Closeable {
@@ -29,7 +29,7 @@ public final class DataHolder extends AbstractSafeParcelable implements Closeabl
     boolean u = false;
     private boolean v = true;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a {
         private final String[] a;
         private final ArrayList b = new ArrayList();
@@ -42,10 +42,6 @@ public final class DataHolder extends AbstractSafeParcelable implements Closeabl
         this.p = cursorWindowArr;
         this.q = i2;
         this.r = bundle;
-    }
-
-    public Bundle c0() {
-        return this.r;
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
@@ -70,10 +66,6 @@ public final class DataHolder extends AbstractSafeParcelable implements Closeabl
         }
     }
 
-    public int d0() {
-        return this.q;
-    }
-
     protected final void finalize() {
         try {
             if (this.v && this.p.length > 0 && !isClosed()) {
@@ -85,7 +77,23 @@ public final class DataHolder extends AbstractSafeParcelable implements Closeabl
         }
     }
 
-    public final void g0() {
+    public boolean isClosed() {
+        boolean z;
+        synchronized (this) {
+            z = this.u;
+        }
+        return z;
+    }
+
+    public Bundle m0() {
+        return this.r;
+    }
+
+    public int n0() {
+        return this.q;
+    }
+
+    public final void o0() {
         this.o = new Bundle();
         int i = 0;
         int i2 = 0;
@@ -111,24 +119,16 @@ public final class DataHolder extends AbstractSafeParcelable implements Closeabl
         }
     }
 
-    public boolean isClosed() {
-        boolean z;
-        synchronized (this) {
-            z = this.u;
-        }
-        return z;
-    }
-
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         String[] strArr = this.n;
-        int a2 = z72.a(parcel);
-        z72.u(parcel, 1, strArr, false);
-        z72.w(parcel, 2, this.p, i, false);
-        z72.l(parcel, 3, d0());
-        z72.e(parcel, 4, c0(), false);
-        z72.l(parcel, 1000, this.m);
-        z72.b(parcel, a2);
+        int a2 = pi2.a(parcel);
+        pi2.u(parcel, 1, strArr, false);
+        pi2.w(parcel, 2, this.p, i, false);
+        pi2.l(parcel, 3, n0());
+        pi2.e(parcel, 4, m0(), false);
+        pi2.l(parcel, 1000, this.m);
+        pi2.b(parcel, a2);
         if ((i & 1) != 0) {
             close();
         }

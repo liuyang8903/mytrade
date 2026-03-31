@@ -1,19 +1,30 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public enum rd0 implements Executor {
-    INSTANCE;
+public final class rd0 implements dn1 {
+    private static final a a = new a(null);
 
-    @Override // java.util.concurrent.Executor
-    public void execute(Runnable runnable) {
-        runnable.run();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
     }
 
-    @Override // java.lang.Enum
-    public String toString() {
-        return "DirectExecutor";
+    @Override // defpackage.dn1
+    public void a(cn1 cn1Var) {
+        k61.e(cn1Var, "builder");
+        if (TextUtils.isEmpty(cn1Var.d())) {
+            cn1Var.b("utm_campaign", "mt4android");
+        }
+        if (TextUtils.isEmpty(cn1Var.i())) {
+            cn1Var.b("utm_source", "metaquotes.mt4.android");
+        }
     }
 }

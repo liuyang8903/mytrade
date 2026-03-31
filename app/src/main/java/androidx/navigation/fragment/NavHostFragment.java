@@ -14,34 +14,34 @@ import androidx.fragment.app.FragmentContainerView;
 import androidx.fragment.app.FragmentManager;
 import androidx.fragment.app.f;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e22;
-import defpackage.el1;
-import defpackage.fm1;
-import defpackage.fy2;
-import defpackage.hm1;
-import defpackage.id0;
-import defpackage.ij1;
-import defpackage.jr0;
-import defpackage.ms2;
-import defpackage.p82;
-import defpackage.qu2;
-import defpackage.sa0;
-import defpackage.t22;
-import defpackage.t51;
-import defpackage.th;
-import defpackage.ul1;
-import defpackage.v11;
-import defpackage.w51;
-import defpackage.x02;
+import defpackage.b83;
+import defpackage.cs1;
+import defpackage.dc2;
+import defpackage.f53;
+import defpackage.fj2;
+import defpackage.ha2;
+import defpackage.hi;
+import defpackage.k61;
+import defpackage.kf0;
+import defpackage.lv0;
+import defpackage.mr1;
+import defpackage.ob2;
+import defpackage.qc0;
+import defpackage.qp1;
+import defpackage.ra1;
+import defpackage.rs1;
+import defpackage.ts1;
+import defpackage.va1;
+import defpackage.xb3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class NavHostFragment extends Fragment {
     public static final a t0 = new a(null);
-    private final t51 p0 = w51.a(new jr0() { // from class: fl1
-        @Override // defpackage.jr0
-        public final Object b() {
-            el1 s2;
+    private final ra1 p0 = va1.a(new lv0() { // from class: nr1
+        @Override // defpackage.lv0
+        public final Object invoke() {
+            mr1 s2;
             s2 = NavHostFragment.s2(NavHostFragment.this);
             return s2;
         }
@@ -50,16 +50,16 @@ public class NavHostFragment extends Fragment {
     private int r0;
     private boolean s0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
-        public final ij1 a(Fragment fragment) {
+        public final qp1 a(Fragment fragment) {
             Dialog q2;
             Window window;
-            v11.e(fragment, "fragment");
+            k61.e(fragment, "fragment");
             for (Fragment fragment2 = fragment; fragment2 != null; fragment2 = fragment2.b0()) {
                 if (fragment2 instanceof NavHostFragment) {
                     return ((NavHostFragment) fragment2).r2();
@@ -71,7 +71,7 @@ public class NavHostFragment extends Fragment {
             }
             View s0 = fragment.s0();
             if (s0 != null) {
-                return ul1.c(s0);
+                return cs1.c(s0);
             }
             View view = null;
             f fVar = fragment instanceof f ? (f) fragment : null;
@@ -79,7 +79,7 @@ public class NavHostFragment extends Fragment {
                 view = window.getDecorView();
             }
             if (view != null) {
-                return ul1.c(view);
+                return cs1.c(view);
             }
             throw new IllegalStateException("Fragment " + fragment + " does not have a NavController set");
         }
@@ -88,36 +88,36 @@ public class NavHostFragment extends Fragment {
         }
     }
 
-    public static final ij1 o2(Fragment fragment) {
+    public static final qp1 o2(Fragment fragment) {
         return t0.a(fragment);
     }
 
     private final int p2() {
         int W = W();
-        return (W == 0 || W == -1) ? x02.a : W;
+        return (W == 0 || W == -1) ? ha2.a : W;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final el1 s2(final NavHostFragment navHostFragment) {
+    public static final mr1 s2(final NavHostFragment navHostFragment) {
         Context N = navHostFragment.N();
         if (N == null) {
             throw new IllegalStateException("NavController cannot be created before the fragment is attached");
         }
-        final el1 el1Var = new el1(N);
-        el1Var.d0(navHostFragment);
-        fy2 r = navHostFragment.r();
-        v11.d(r, "<get-viewModelStore>(...)");
-        el1Var.e0(r);
-        navHostFragment.w2(el1Var);
+        final mr1 mr1Var = new mr1(N);
+        mr1Var.d0(navHostFragment);
+        xb3 r = navHostFragment.r();
+        k61.d(r, "<get-viewModelStore>(...)");
+        mr1Var.e0(r);
+        navHostFragment.w2(mr1Var);
         Bundle a2 = navHostFragment.u().a("android-support-nav:fragment:navControllerState");
         if (a2 != null) {
-            el1Var.X(a2);
+            mr1Var.X(a2);
         }
-        navHostFragment.u().c("android-support-nav:fragment:navControllerState", new p82.b() { // from class: gl1
-            @Override // p82.b
+        navHostFragment.u().c("android-support-nav:fragment:navControllerState", new fj2.b() { // from class: or1
+            @Override // fj2.b
             public final Bundle a() {
                 Bundle t2;
-                t2 = NavHostFragment.t2(el1.this);
+                t2 = NavHostFragment.t2(mr1.this);
                 return t2;
             }
         });
@@ -125,8 +125,8 @@ public class NavHostFragment extends Fragment {
         if (a3 != null) {
             navHostFragment.r0 = a3.getInt("android-support-nav:fragment:graphId");
         }
-        navHostFragment.u().c("android-support-nav:fragment:graphId", new p82.b() { // from class: hl1
-            @Override // p82.b
+        navHostFragment.u().c("android-support-nav:fragment:graphId", new fj2.b() { // from class: pr1
+            @Override // fj2.b
             public final Bundle a() {
                 Bundle u2;
                 u2 = NavHostFragment.u2(NavHostFragment.this);
@@ -135,26 +135,26 @@ public class NavHostFragment extends Fragment {
         });
         int i = navHostFragment.r0;
         if (i != 0) {
-            el1Var.Z(i);
-            return el1Var;
+            mr1Var.Z(i);
+            return mr1Var;
         }
         Bundle L = navHostFragment.L();
         int i2 = L != null ? L.getInt("android-support-nav:fragment:graphId") : 0;
         Bundle bundle = L != null ? L.getBundle("android-support-nav:fragment:startDestinationArgs") : null;
         if (i2 != 0) {
-            el1Var.a0(i2, bundle);
+            mr1Var.a0(i2, bundle);
         }
-        return el1Var;
+        return mr1Var;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final Bundle t2(el1 el1Var) {
-        Bundle Y = el1Var.Y();
+    public static final Bundle t2(mr1 mr1Var) {
+        Bundle Y = mr1Var.Y();
         if (Y != null) {
             return Y;
         }
         Bundle bundle = Bundle.EMPTY;
-        v11.d(bundle, "EMPTY");
+        k61.d(bundle, "EMPTY");
         return bundle;
     }
 
@@ -162,16 +162,16 @@ public class NavHostFragment extends Fragment {
     public static final Bundle u2(NavHostFragment navHostFragment) {
         int i = navHostFragment.r0;
         if (i != 0) {
-            return th.a(ms2.a("android-support-nav:fragment:graphId", Integer.valueOf(i)));
+            return hi.a(f53.a("android-support-nav:fragment:graphId", Integer.valueOf(i)));
         }
         Bundle bundle = Bundle.EMPTY;
-        v11.b(bundle);
+        k61.b(bundle);
         return bundle;
     }
 
     @Override // androidx.fragment.app.Fragment
     public void L0(Context context) {
-        v11.e(context, "context");
+        k61.e(context, "context");
         super.L0(context);
         if (this.s0) {
             c0().n().q(this).g();
@@ -190,9 +190,9 @@ public class NavHostFragment extends Fragment {
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        v11.e(layoutInflater, "inflater");
+        k61.e(layoutInflater, "inflater");
         Context context = layoutInflater.getContext();
-        v11.d(context, "getContext(...)");
+        k61.d(context, "getContext(...)");
         FragmentContainerView fragmentContainerView = new FragmentContainerView(context);
         fragmentContainerView.setId(p2());
         return fragmentContainerView;
@@ -202,28 +202,28 @@ public class NavHostFragment extends Fragment {
     public void V0() {
         super.V0();
         View view = this.q0;
-        if (view != null && ul1.c(view) == r2()) {
-            ul1.h(view, null);
+        if (view != null && cs1.c(view) == r2()) {
+            cs1.h(view, null);
         }
         this.q0 = null;
     }
 
     @Override // androidx.fragment.app.Fragment
     public void a1(Context context, AttributeSet attributeSet, Bundle bundle) {
-        v11.e(context, "context");
-        v11.e(attributeSet, "attrs");
+        k61.e(context, "context");
+        k61.e(attributeSet, "attrs");
         super.a1(context, attributeSet, bundle);
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, t22.g);
-        v11.d(obtainStyledAttributes, "obtainStyledAttributes(...)");
-        int resourceId = obtainStyledAttributes.getResourceId(t22.h, 0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, dc2.g);
+        k61.d(obtainStyledAttributes, "obtainStyledAttributes(...)");
+        int resourceId = obtainStyledAttributes.getResourceId(dc2.h, 0);
         if (resourceId != 0) {
             this.r0 = resourceId;
         }
-        qu2 qu2Var = qu2.a;
+        b83 b83Var = b83.a;
         obtainStyledAttributes.recycle();
-        TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, e22.e);
-        v11.d(obtainStyledAttributes2, "obtainStyledAttributes(...)");
-        if (obtainStyledAttributes2.getBoolean(e22.f, false)) {
+        TypedArray obtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, ob2.e);
+        k61.d(obtainStyledAttributes2, "obtainStyledAttributes(...)");
+        if (obtainStyledAttributes2.getBoolean(ob2.f, false)) {
             this.s0 = true;
         }
         obtainStyledAttributes2.recycle();
@@ -231,7 +231,7 @@ public class NavHostFragment extends Fragment {
 
     @Override // androidx.fragment.app.Fragment
     public void k1(Bundle bundle) {
-        v11.e(bundle, "outState");
+        k61.e(bundle, "outState");
         super.k1(bundle);
         if (this.s0) {
             bundle.putBoolean("android-support-nav:fragment:defaultHost", true);
@@ -240,56 +240,56 @@ public class NavHostFragment extends Fragment {
 
     @Override // androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
-        v11.e(view, "view");
+        k61.e(view, "view");
         super.n1(view, bundle);
         if (!(view instanceof ViewGroup)) {
             throw new IllegalStateException(("created host view " + view + " is not a ViewGroup").toString());
         }
-        ul1.h(view, r2());
+        cs1.h(view, r2());
         ViewGroup viewGroup = (ViewGroup) view;
         if (viewGroup.getParent() != null) {
             Object parent = viewGroup.getParent();
-            v11.c(parent, "null cannot be cast to non-null type android.view.View");
+            k61.c(parent, "null cannot be cast to non-null type android.view.View");
             View view2 = (View) parent;
             this.q0 = view2;
-            v11.b(view2);
+            k61.b(view2);
             if (view2.getId() == W()) {
                 View view3 = this.q0;
-                v11.b(view3);
-                ul1.h(view3, r2());
+                k61.b(view3);
+                cs1.h(view3, r2());
             }
         }
     }
 
-    protected fm1 n2() {
+    protected rs1 n2() {
         Context R1 = R1();
-        v11.d(R1, "requireContext(...)");
+        k61.d(R1, "requireContext(...)");
         FragmentManager M = M();
-        v11.d(M, "getChildFragmentManager(...)");
-        return new androidx.navigation.fragment.a(R1, M, p2());
+        k61.d(M, "getChildFragmentManager(...)");
+        return new b(R1, M, p2());
     }
 
-    public final ij1 q2() {
+    public final qp1 q2() {
         return r2();
     }
 
-    public final el1 r2() {
-        return (el1) this.p0.getValue();
+    public final mr1 r2() {
+        return (mr1) this.p0.getValue();
     }
 
-    protected void v2(ij1 ij1Var) {
-        v11.e(ij1Var, "navController");
-        hm1 A = ij1Var.A();
+    protected void v2(qp1 qp1Var) {
+        k61.e(qp1Var, "navController");
+        ts1 A = qp1Var.A();
         Context R1 = R1();
-        v11.d(R1, "requireContext(...)");
+        k61.d(R1, "requireContext(...)");
         FragmentManager M = M();
-        v11.d(M, "getChildFragmentManager(...)");
-        A.b(new id0(R1, M));
-        ij1Var.A().b(n2());
+        k61.d(M, "getChildFragmentManager(...)");
+        A.b(new kf0(R1, M));
+        qp1Var.A().b(n2());
     }
 
-    protected void w2(el1 el1Var) {
-        v11.e(el1Var, "navHostController");
-        v2(el1Var);
+    protected void w2(mr1 mr1Var) {
+        k61.e(mr1Var, "navHostController");
+        v2(mr1Var);
     }
 }

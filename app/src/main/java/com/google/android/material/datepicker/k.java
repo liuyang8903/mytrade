@@ -3,11 +3,11 @@ package com.google.android.material.datepicker;
 import android.content.Context;
 import android.widget.BaseAdapter;
 import android.widget.TextView;
-import defpackage.jt1;
+import defpackage.j12;
 import java.util.Collection;
 import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class k extends BaseAdapter {
     static final int s = p.r().getMaximum(4);
@@ -24,7 +24,7 @@ class k extends BaseAdapter {
         this.n = dateSelector;
         this.q = calendarConstraints;
         this.r = dayViewDecorator;
-        this.o = dateSelector.V();
+        this.o = dateSelector.b0();
     }
 
     private String d(Context context, long j) {
@@ -38,7 +38,7 @@ class k extends BaseAdapter {
     }
 
     private boolean l(long j) {
-        Iterator it = this.n.V().iterator();
+        Iterator it = this.n.b0().iterator();
         while (it.hasNext()) {
             if (p.a(j) == p.a(((Long) it.next()).longValue())) {
                 return true;
@@ -52,26 +52,26 @@ class k extends BaseAdapter {
     }
 
     private void q(TextView textView, long j, int i) {
-        a aVar;
         boolean z;
+        a aVar;
         if (textView == null) {
             return;
         }
         Context context = textView.getContext();
         String d = d(context, j);
         textView.setContentDescription(d);
-        boolean M = this.q.h().M(j);
-        if (M) {
+        boolean T = this.q.g().T(j);
+        if (T) {
             textView.setEnabled(true);
-            boolean l = l(j);
-            textView.setSelected(l);
-            aVar = l ? this.p.b : n(j) ? this.p.c : this.p.a;
-            z = l;
+            z = l(j);
+            textView.setSelected(z);
+            aVar = z ? this.p.b : n(j) ? this.p.c : this.p.a;
         } else {
+            z = false;
             textView.setEnabled(false);
             aVar = this.p.g;
-            z = false;
         }
+        boolean z2 = z;
         DayViewDecorator dayViewDecorator = this.r;
         if (dayViewDecorator == null || i == -1) {
             aVar.d(textView);
@@ -80,15 +80,15 @@ class k extends BaseAdapter {
         Month month = this.m;
         int i2 = month.o;
         int i3 = month.n;
-        aVar.e(textView, dayViewDecorator.a(context, i2, i3, i, M, z), this.r.h(context, i2, i3, i, M, z));
-        textView.setCompoundDrawables(this.r.c(context, i2, i3, i, M, z), this.r.f(context, i2, i3, i, M, z), this.r.e(context, i2, i3, i, M, z), this.r.b(context, i2, i3, i, M, z));
-        textView.setContentDescription(this.r.g(context, i2, i3, i, M, z, d));
+        aVar.e(textView, dayViewDecorator.a(context, i2, i3, i, T, z2), this.r.g(context, i2, i3, i, T, z2));
+        textView.setCompoundDrawables(this.r.c(context, i2, i3, i, T, z2), this.r.e(context, i2, i3, i, T, z2), this.r.d(context, i2, i3, i, T, z2), this.r.b(context, i2, i3, i, T, z2));
+        textView.setContentDescription(this.r.f(context, i2, i3, i, T, z2, d));
     }
 
     private void r(MaterialCalendarGridView materialCalendarGridView, long j) {
-        if (Month.c(j).equals(this.m)) {
-            int h = this.m.h(j);
-            q((TextView) materialCalendarGridView.getChildAt(materialCalendarGridView.getAdapter().a(h) - materialCalendarGridView.getFirstVisiblePosition()), j, h);
+        if (Month.f(j).equals(this.m)) {
+            int k = this.m.k(j);
+            q((TextView) materialCalendarGridView.getChildAt(materialCalendarGridView.getAdapter().a(k) - materialCalendarGridView.getFirstVisiblePosition()), j, k);
         }
     }
 
@@ -97,7 +97,7 @@ class k extends BaseAdapter {
     }
 
     int c() {
-        return this.m.f(this.q.j());
+        return this.m.i(this.q.i());
     }
 
     @Override // android.widget.Adapter
@@ -106,7 +106,7 @@ class k extends BaseAdapter {
         if (i < c() || i > o()) {
             return null;
         }
-        return Long.valueOf(this.m.g(p(i)));
+        return Long.valueOf(this.m.j(p(i)));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:11:0x0063 A[RETURN] */
@@ -128,7 +128,7 @@ class k extends BaseAdapter {
             if (r7 != 0) goto L1e
             android.content.Context r7 = r8.getContext()
             android.view.LayoutInflater r7 = android.view.LayoutInflater.from(r7)
-            int r0 = defpackage.o12.t
+            int r0 = defpackage.ya2.v
             android.view.View r7 = r7.inflate(r0, r8, r1)
             r0 = r7
             android.widget.TextView r0 = (android.widget.TextView) r0
@@ -189,9 +189,9 @@ class k extends BaseAdapter {
     }
 
     boolean i(long j) {
-        Iterator it = this.n.r().iterator();
+        Iterator it = this.n.w().iterator();
         while (it.hasNext()) {
-            Object obj = ((jt1) it.next()).b;
+            Object obj = ((j12) it.next()).b;
             if (obj != null && ((Long) obj).longValue() == j) {
                 return true;
             }
@@ -208,9 +208,9 @@ class k extends BaseAdapter {
     }
 
     boolean m(long j) {
-        Iterator it = this.n.r().iterator();
+        Iterator it = this.n.w().iterator();
         while (it.hasNext()) {
-            Object obj = ((jt1) it.next()).a;
+            Object obj = ((j12) it.next()).a;
             if (obj != null && ((Long) obj).longValue() == j) {
                 return true;
             }
@@ -233,11 +233,11 @@ class k extends BaseAdapter {
         }
         DateSelector dateSelector = this.n;
         if (dateSelector != null) {
-            Iterator it2 = dateSelector.V().iterator();
+            Iterator it2 = dateSelector.b0().iterator();
             while (it2.hasNext()) {
                 r(materialCalendarGridView, ((Long) it2.next()).longValue());
             }
-            this.o = this.n.V();
+            this.o = this.n.b0();
         }
     }
 

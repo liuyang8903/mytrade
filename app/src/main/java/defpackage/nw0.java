@@ -1,133 +1,53 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Canvas;
-import android.text.TextPaint;
-import net.metaquotes.metatrader4.types.TradeRecord;
-import net.metaquotes.metatrader4.ui.trade.TradeRecordView;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class nw0 extends TradeRecordView {
-    public nw0(Context context) {
-        super(context);
+public abstract class nw0 extends vi implements mw0, a91 {
+    private final int t;
+    private final int u;
+
+    public nw0(int i, Object obj, Class cls, String str, String str2, int i2) {
+        super(obj, cls, str, str2, (i2 & 1) == 1);
+        this.t = i;
+        this.u = i2 >> 1;
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView
-    protected void b(Canvas canvas) {
-        byte b;
-        double d;
-        double d2;
-        double d3;
-        canvas.drawColor(TradeRecordView.M.getColorForState(getDrawableState(), TradeRecordView.M.getDefaultColor()));
-        TradeRecord tradeRecord = (TradeRecord) getTag();
-        if (tradeRecord == null || (b = tradeRecord.b) < 0 || b > 5) {
-            return;
-        }
-        double pow = Math.pow(10.0d, -b);
-        int i = tradeRecord.e;
-        if (i == 0) {
-            double d4 = tradeRecord.g;
-            double d5 = d4 > 0.0d ? tradeRecord.n - d4 : 1000.0d;
-            double d6 = tradeRecord.h;
-            r5 = d6 > 0.0d ? d6 - tradeRecord.n : 1000.0d;
-            d = d5;
-        } else if (i != 1) {
-            if (i != 2) {
-                if (i == 3 || i == 4) {
-                    d2 = tradeRecord.m;
-                    d3 = tradeRecord.n;
-                    r5 = d2 - d3;
-                    d = 1000.0d;
-                } else if (i != 5) {
-                    d = 1000.0d;
-                }
-            }
-            d2 = tradeRecord.n;
-            d3 = tradeRecord.m;
-            r5 = d2 - d3;
-            d = 1000.0d;
-        } else {
-            double d7 = tradeRecord.g;
-            d = d7 > 0.0d ? d7 - tradeRecord.n : 1000.0d;
-            double d8 = tradeRecord.h;
-            if (d8 > 0.0d) {
-                r5 = tradeRecord.n - d8;
-            }
-        }
-        if (r5 <= pow) {
-            if (tradeRecord.d()) {
-                TradeRecordView.x.setColor(TradeRecordView.I);
-            } else {
-                TradeRecordView.x.setColor(TradeRecordView.G);
-            }
-        } else if (d > pow) {
-            TradeRecordView.x.setColor(TradeRecordView.M.getDefaultColor());
-        } else if (tradeRecord.d()) {
-            TradeRecordView.x.setColor(TradeRecordView.H);
-        } else {
-            TradeRecordView.x.setColor(TradeRecordView.F);
-        }
-        canvas.drawRect(0.0f, 0.0f, TradeRecordView.v * 4.0f, canvas.getHeight(), TradeRecordView.x);
+    @Override // defpackage.vi
+    protected v81 c() {
+        return kd2.a(this);
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView
-    protected void h(String str, int i, Canvas canvas) {
-        if (str == null || canvas == null) {
-            return;
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
         }
-        TextPaint textPaint = TradeRecordView.x;
-        textPaint.setColor(i);
-        textPaint.setTypeface(ro0.a(3, getContext()));
-        textPaint.setTextSize(TradeRecordView.v * 13.0f);
-        canvas.drawText(str, getMeasuredWidth() - (textPaint.measureText(str) + TradeRecordView.y), TradeRecordView.u - TradeRecordView.A, textPaint);
+        if (obj instanceof nw0) {
+            nw0 nw0Var = (nw0) obj;
+            return f().equals(nw0Var.f()) && j().equals(nw0Var.j()) && this.u == nw0Var.u && this.t == nw0Var.t && k61.a(e(), nw0Var.e()) && k61.a(g(), nw0Var.g());
+        }
+        if (obj instanceof a91) {
+            return obj.equals(a());
+        }
+        return false;
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView
-    protected void i(String str, Canvas canvas) {
-        TradeRecord tradeRecord = (TradeRecord) getTag();
-        if (tradeRecord == null || tradeRecord.e < 6) {
-            super.i(str, canvas);
-        }
+    @Override // defpackage.mw0
+    public int getArity() {
+        return this.t;
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView
-    protected void j(String str, int i, Canvas canvas) {
-        int i2;
-        TradeRecord tradeRecord = (TradeRecord) getTag();
-        if (tradeRecord == null || (i2 = tradeRecord.e) <= 1 || i2 >= 6) {
-            TextPaint textPaint = TradeRecordView.x;
-            textPaint.setColor(i);
-            textPaint.setTextSize(TradeRecordView.v * 18.0f);
-            textPaint.setTypeface(ro0.a(3, getContext()));
-            canvas.drawText(str, (getMeasuredWidth() - textPaint.measureText(str)) - TradeRecordView.y, ((TradeRecordView.u - (textPaint.descent() - textPaint.ascent())) / 2.0f) - textPaint.ascent(), textPaint);
-        }
+    public int hashCode() {
+        return (((g() == null ? 0 : g().hashCode() * 31) + f().hashCode()) * 31) + j().hashCode();
     }
 
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView
-    protected float k(String str, Canvas canvas) {
-        TradeRecord tradeRecord = (TradeRecord) getTag();
-        return (tradeRecord == null || tradeRecord.e <= 5) ? super.k(str, canvas) : super.k(tradeRecord.b(), canvas);
-    }
-
-    @Override // net.metaquotes.metatrader4.ui.trade.TradeRecordView, android.view.View
-    protected void onDraw(Canvas canvas) {
-        super.onDraw(canvas);
-        TradeRecord tradeRecord = (TradeRecord) getTag();
-        if (tradeRecord == null) {
-            return;
+    public String toString() {
+        v81 a = a();
+        if (a != this) {
+            return a.toString();
         }
-        p(yn2.d(tradeRecord.j), canvas);
-    }
-
-    protected void p(String str, Canvas canvas) {
-        if (str == null || canvas == null) {
-            return;
+        if ("<init>".equals(f())) {
+            return "constructor (Kotlin reflection is not available)";
         }
-        TextPaint textPaint = TradeRecordView.x;
-        textPaint.setColor(TradeRecordView.K);
-        textPaint.setTypeface(ro0.a(2, getContext()));
-        textPaint.setTextSize(TradeRecordView.v * 13.0f);
-        canvas.drawText(str, getMeasuredWidth() - (TradeRecordView.y + textPaint.measureText(str)), this.m, textPaint);
+        return "function " + f() + " (Kotlin reflection is not available)";
     }
 }

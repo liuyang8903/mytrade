@@ -1,9 +1,22 @@
 package defpackage;
 
-import net.metaquotes.metatrader4.ui.eula.EULAFragment;
+import android.content.Context;
+import android.net.Uri;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface tg0 {
-    void s0(EULAFragment eULAFragment);
+public abstract class tg0 {
+    private final tg0 a;
+
+    tg0(tg0 tg0Var) {
+        this.a = tg0Var;
+    }
+
+    public static tg0 a(Context context, Uri uri) {
+        return new gr2(null, context, uri);
+    }
+
+    public abstract String b();
+
+    public abstract String c();
 }

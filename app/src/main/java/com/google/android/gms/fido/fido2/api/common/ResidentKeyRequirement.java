@@ -4,7 +4,7 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.fido.fido2.api.common.ResidentKeyRequirement;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public enum ResidentKeyRequirement implements Parcelable {
     RESIDENT_KEY_DISCOURAGED("discouraged"),
@@ -19,7 +19,7 @@ public enum ResidentKeyRequirement implements Parcelable {
                 readString = "";
             }
             try {
-                return ResidentKeyRequirement.a(readString);
+                return ResidentKeyRequirement.d(readString);
             } catch (ResidentKeyRequirement.a e) {
                 throw new RuntimeException(e);
             }
@@ -32,7 +32,7 @@ public enum ResidentKeyRequirement implements Parcelable {
     };
     private final String m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(String str) {
             super(String.format("Resident key requirement %s not supported", str));
@@ -43,7 +43,7 @@ public enum ResidentKeyRequirement implements Parcelable {
         this.m = str;
     }
 
-    public static ResidentKeyRequirement a(String str) {
+    public static ResidentKeyRequirement d(String str) {
         for (ResidentKeyRequirement residentKeyRequirement : values()) {
             if (str.equals(residentKeyRequirement.m)) {
                 return residentKeyRequirement;

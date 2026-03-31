@@ -1,194 +1,220 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReferenceArray;
+import java.util.ArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class bk extends ua2 {
-    private final kh q;
-    private final AtomicReferenceArray r;
+public class bk extends zd3 {
+    ArrayList k;
+    private int l;
 
-    public bk(long j, bk bkVar, kh khVar, int i) {
-        super(j, bkVar, i);
-        this.q = khVar;
-        this.r = new AtomicReferenceArray(lh.b * 2);
+    public bk(v60 v60Var, int i) {
+        super(v60Var);
+        this.k = new ArrayList();
+        this.f = i;
+        q();
     }
 
-    private final void z(int i, Object obj) {
-        this.r.lazySet(i * 2, obj);
+    private void q() {
+        v60 v60Var;
+        v60 v60Var2 = this.b;
+        v60 M = v60Var2.M(this.f);
+        while (true) {
+            v60 v60Var3 = M;
+            v60Var = v60Var2;
+            v60Var2 = v60Var3;
+            if (v60Var2 == null) {
+                break;
+            } else {
+                M = v60Var2.M(this.f);
+            }
+        }
+        this.b = v60Var;
+        this.k.add(v60Var.O(this.f));
+        v60 K = v60Var.K(this.f);
+        while (K != null) {
+            this.k.add(K.O(this.f));
+            K = K.K(this.f);
+        }
+        ArrayList arrayList = this.k;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            zd3 zd3Var = (zd3) obj;
+            int i2 = this.f;
+            if (i2 == 0) {
+                zd3Var.b.c = this;
+            } else if (i2 == 1) {
+                zd3Var.b.d = this;
+            }
+        }
+        if (this.f == 0 && ((w60) this.b.L()).K1() && this.k.size() > 1) {
+            ArrayList arrayList2 = this.k;
+            this.b = ((zd3) arrayList2.get(arrayList2.size() - 1)).b;
+        }
+        this.l = this.f == 0 ? this.b.A() : this.b.Q();
     }
 
-    public final void A(int i, Object obj) {
-        this.r.set((i * 2) + 1, obj);
+    private v60 r() {
+        for (int i = 0; i < this.k.size(); i++) {
+            zd3 zd3Var = (zd3) this.k.get(i);
+            if (zd3Var.b.T() != 8) {
+                return zd3Var.b;
+            }
+        }
+        return null;
     }
 
-    public final void B(int i, Object obj) {
-        z(i, obj);
+    private v60 s() {
+        for (int size = this.k.size() - 1; size >= 0; size--) {
+            zd3 zd3Var = (zd3) this.k.get(size);
+            if (zd3Var.b.T() != 8) {
+                return zd3Var.b;
+            }
+        }
+        return null;
     }
 
-    @Override // defpackage.ua2
-    public int n() {
-        return lh.b;
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:54:0x0062, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:290:0x03f6, code lost:
     
-        s(r4);
+        r1 = r1 - r9;
      */
-    /* JADX WARN: Code restructure failed: missing block: B:55:0x0065, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:71:0x00d4, code lost:
     
-        if (r0 == false) goto L64;
+        if (r3.j != false) goto L56;
      */
-    /* JADX WARN: Code restructure failed: missing block: B:56:0x0067, code lost:
-    
-        r4 = u().n;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:57:0x006d, code lost:
-    
-        if (r4 == null) goto L65;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:58:0x006f, code lost:
-    
-        defpackage.zq1.b(r4, r5, r6);
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:59:0x0072, code lost:
-    
-        return;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:60:?, code lost:
-    
-        return;
-     */
-    /* JADX WARN: Code restructure failed: missing block: B:61:?, code lost:
-    
-        return;
-     */
-    @Override // defpackage.ua2
+    @Override // defpackage.zd3, defpackage.je0
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    public void o(int r4, java.lang.Throwable r5, defpackage.z70 r6) {
+    public void a(defpackage.je0 r27) {
         /*
-            r3 = this;
-            int r5 = defpackage.lh.b
-            if (r4 < r5) goto L6
-            r0 = 1
-            goto L7
-        L6:
-            r0 = 0
-        L7:
-            if (r0 == 0) goto La
-            int r4 = r4 - r5
-        La:
-            java.lang.Object r5 = r3.v(r4)
-        Le:
-            java.lang.Object r1 = r3.w(r4)
-            boolean r2 = r1 instanceof defpackage.sz2
-            if (r2 != 0) goto L73
-            boolean r2 = r1 instanceof defpackage.tz2
-            if (r2 == 0) goto L1b
-            goto L73
-        L1b:
-            qk2 r2 = defpackage.lh.j()
-            if (r1 == r2) goto L62
-            qk2 r2 = defpackage.lh.i()
-            if (r1 != r2) goto L28
-            goto L62
-        L28:
-            qk2 r2 = defpackage.lh.p()
-            if (r1 == r2) goto Le
-            qk2 r2 = defpackage.lh.q()
-            if (r1 != r2) goto L35
-            goto Le
-        L35:
-            qk2 r4 = defpackage.lh.f()
-            if (r1 == r4) goto L99
-            qk2 r4 = defpackage.lh.d
-            if (r1 != r4) goto L40
-            goto L99
-        L40:
-            qk2 r4 = defpackage.lh.z()
-            if (r1 != r4) goto L47
-            goto L99
-        L47:
-            java.lang.IllegalStateException r4 = new java.lang.IllegalStateException
-            java.lang.StringBuilder r5 = new java.lang.StringBuilder
-            r5.<init>()
-            java.lang.String r6 = "unexpected state: "
-            r5.append(r6)
-            r5.append(r1)
-            java.lang.String r5 = r5.toString()
-            java.lang.String r5 = r5.toString()
-            r4.<init>(r5)
-            throw r4
-        L62:
-            r3.s(r4)
-            if (r0 == 0) goto L99
-            kh r4 = r3.u()
-            lr0 r4 = r4.n
-            if (r4 == 0) goto L99
-            defpackage.zq1.b(r4, r5, r6)
-            return
-        L73:
-            if (r0 == 0) goto L7a
-            qk2 r2 = defpackage.lh.j()
-            goto L7e
-        L7a:
-            qk2 r2 = defpackage.lh.i()
-        L7e:
-            boolean r1 = r3.r(r4, r1, r2)
-            if (r1 == 0) goto Le
-            r3.s(r4)
-            r1 = r0 ^ 1
-            r3.x(r4, r1)
-            if (r0 == 0) goto L99
-            kh r4 = r3.u()
-            lr0 r4 = r4.n
-            if (r4 == 0) goto L99
-            defpackage.zq1.b(r4, r5, r6)
-        L99:
-            return
+            Method dump skipped, instructions count: 1054
+            To view this dump change 'Code comments level' option to 'DEBUG'
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.bk.o(int, java.lang.Throwable, z70):void");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.bk.a(je0):void");
     }
 
-    public final boolean r(int i, Object obj, Object obj2) {
-        return ak.a(this.r, (i * 2) + 1, obj, obj2);
-    }
-
-    public final void s(int i) {
-        z(i, null);
-    }
-
-    public final Object t(int i, Object obj) {
-        return this.r.getAndSet((i * 2) + 1, obj);
-    }
-
-    public final kh u() {
-        kh khVar = this.q;
-        v11.b(khVar);
-        return khVar;
-    }
-
-    public final Object v(int i) {
-        return this.r.get(i * 2);
-    }
-
-    public final Object w(int i) {
-        return this.r.get((i * 2) + 1);
-    }
-
-    public final void x(int i, boolean z) {
-        if (z) {
-            u().J0((this.o * lh.b) + i);
+    @Override // defpackage.zd3
+    void d() {
+        ArrayList arrayList = this.k;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((zd3) obj).d();
         }
-        p();
+        int size2 = this.k.size();
+        if (size2 < 1) {
+            return;
+        }
+        v60 v60Var = ((zd3) this.k.get(0)).b;
+        v60 v60Var2 = ((zd3) this.k.get(size2 - 1)).b;
+        if (this.f == 0) {
+            o60 o60Var = v60Var.P;
+            o60 o60Var2 = v60Var2.R;
+            te0 i2 = i(o60Var, 0);
+            int f = o60Var.f();
+            v60 r = r();
+            if (r != null) {
+                f = r.P.f();
+            }
+            if (i2 != null) {
+                b(this.h, i2, f);
+            }
+            te0 i3 = i(o60Var2, 0);
+            int f2 = o60Var2.f();
+            v60 s = s();
+            if (s != null) {
+                f2 = s.R.f();
+            }
+            if (i3 != null) {
+                b(this.i, i3, -f2);
+            }
+        } else {
+            o60 o60Var3 = v60Var.Q;
+            o60 o60Var4 = v60Var2.S;
+            te0 i4 = i(o60Var3, 1);
+            int f3 = o60Var3.f();
+            v60 r2 = r();
+            if (r2 != null) {
+                f3 = r2.Q.f();
+            }
+            if (i4 != null) {
+                b(this.h, i4, f3);
+            }
+            te0 i5 = i(o60Var4, 1);
+            int f4 = o60Var4.f();
+            v60 s2 = s();
+            if (s2 != null) {
+                f4 = s2.S.f();
+            }
+            if (i5 != null) {
+                b(this.i, i5, -f4);
+            }
+        }
+        this.h.a = this;
+        this.i.a = this;
     }
 
-    public final Object y(int i) {
-        Object v = v(i);
-        s(i);
-        return v;
+    @Override // defpackage.zd3
+    public void e() {
+        for (int i = 0; i < this.k.size(); i++) {
+            ((zd3) this.k.get(i)).e();
+        }
+    }
+
+    @Override // defpackage.zd3
+    void f() {
+        this.c = null;
+        ArrayList arrayList = this.k;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            ((zd3) obj).f();
+        }
+    }
+
+    @Override // defpackage.zd3
+    public long j() {
+        int size = this.k.size();
+        long j = 0;
+        for (int i = 0; i < size; i++) {
+            j = j + r4.h.f + ((zd3) this.k.get(i)).j() + r4.i.f;
+        }
+        return j;
+    }
+
+    @Override // defpackage.zd3
+    boolean m() {
+        int size = this.k.size();
+        for (int i = 0; i < size; i++) {
+            if (!((zd3) this.k.get(i)).m()) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder("ChainRun ");
+        sb.append(this.f == 0 ? "horizontal : " : "vertical : ");
+        ArrayList arrayList = this.k;
+        int size = arrayList.size();
+        int i = 0;
+        while (i < size) {
+            Object obj = arrayList.get(i);
+            i++;
+            sb.append("<");
+            sb.append((zd3) obj);
+            sb.append("> ");
+        }
+        return sb.toString();
     }
 }

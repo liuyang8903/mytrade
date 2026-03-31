@@ -16,7 +16,7 @@ import java.util.Arrays;
 import java.util.BitSet;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class StaggeredGridLayoutManager extends RecyclerView.p implements RecyclerView.z.b {
     private BitSet B;
@@ -44,7 +44,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
     private boolean N = true;
     private final Runnable P = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends RecyclerView.LayoutParams {
         c e;
         boolean f;
@@ -70,7 +70,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     @SuppressLint({"BanParcelableUsage"})
     public static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
@@ -85,7 +85,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         boolean u;
         boolean v;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.Creator {
             a() {
             }
@@ -181,7 +181,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -192,7 +192,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b {
         int a;
         int b;
@@ -241,7 +241,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c {
         ArrayList a = new ArrayList();
         int b = Integer.MIN_VALUE;
@@ -765,86 +765,40 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:13:0x0037  */
-    /* JADX WARN: Removed duplicated region for block: B:22:0x004e  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    private void U2(int r5, androidx.recyclerview.widget.RecyclerView.a0 r6) {
-        /*
-            r4 = this;
-            androidx.recyclerview.widget.k r0 = r4.y
-            r1 = 0
-            r0.b = r1
-            r0.c = r5
-            boolean r0 = r4.C0()
-            r2 = 1
-            if (r0 == 0) goto L2f
-            int r6 = r6.c()
-            r0 = -1
-            if (r6 == r0) goto L2f
-            boolean r0 = r4.A
-            if (r6 >= r5) goto L1b
-            r5 = 1
-            goto L1c
-        L1b:
-            r5 = 0
-        L1c:
-            if (r0 != r5) goto L26
-            androidx.recyclerview.widget.n r5 = r4.u
-            int r5 = r5.n()
-        L24:
-            r6 = 0
-            goto L31
-        L26:
-            androidx.recyclerview.widget.n r5 = r4.u
-            int r5 = r5.n()
-            r6 = r5
-            r5 = 0
-            goto L31
-        L2f:
-            r5 = 0
-            goto L24
-        L31:
-            boolean r0 = r4.S()
-            if (r0 == 0) goto L4e
-            androidx.recyclerview.widget.k r0 = r4.y
-            androidx.recyclerview.widget.n r3 = r4.u
-            int r3 = r3.m()
-            int r3 = r3 - r6
-            r0.f = r3
-            androidx.recyclerview.widget.k r6 = r4.y
-            androidx.recyclerview.widget.n r0 = r4.u
-            int r0 = r0.i()
-            int r0 = r0 + r5
-            r6.g = r0
-            goto L5e
-        L4e:
-            androidx.recyclerview.widget.k r0 = r4.y
-            androidx.recyclerview.widget.n r3 = r4.u
-            int r3 = r3.h()
-            int r3 = r3 + r5
-            r0.g = r3
-            androidx.recyclerview.widget.k r5 = r4.y
-            int r6 = -r6
-            r5.f = r6
-        L5e:
-            androidx.recyclerview.widget.k r5 = r4.y
-            r5.h = r1
-            r5.a = r2
-            androidx.recyclerview.widget.n r6 = r4.u
-            int r6 = r6.k()
-            if (r6 != 0) goto L75
-            androidx.recyclerview.widget.n r6 = r4.u
-            int r6 = r6.h()
-            if (r6 != 0) goto L75
-            r1 = 1
-        L75:
-            r5.i = r1
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: androidx.recyclerview.widget.StaggeredGridLayoutManager.U2(int, androidx.recyclerview.widget.RecyclerView$a0):void");
+    private void U2(int i, RecyclerView.a0 a0Var) {
+        int i2;
+        int i3;
+        int c2;
+        k kVar = this.y;
+        boolean z = false;
+        kVar.b = 0;
+        kVar.c = i;
+        if (!C0() || (c2 = a0Var.c()) == -1) {
+            i2 = 0;
+            i3 = 0;
+        } else {
+            if (this.A == (c2 < i)) {
+                i2 = this.u.n();
+                i3 = 0;
+            } else {
+                i3 = this.u.n();
+                i2 = 0;
+            }
+        }
+        if (S()) {
+            this.y.f = this.u.m() - i3;
+            this.y.g = this.u.i() + i2;
+        } else {
+            this.y.g = this.u.h() + i2;
+            this.y.f = -i3;
+        }
+        k kVar2 = this.y;
+        kVar2.h = false;
+        kVar2.a = true;
+        if (this.u.k() == 0 && this.u.h() == 0) {
+            z = true;
+        }
+        kVar2.i = z;
     }
 
     private void W1(View view, LayoutParams layoutParams, k kVar) {
@@ -956,7 +910,6 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
     /* JADX WARN: Type inference failed for: r8v1, types: [boolean, int] */
     /* JADX WARN: Type inference failed for: r8v5 */
     private int h2(RecyclerView.v vVar, k kVar, RecyclerView.a0 a0Var) {
-        int i;
         c cVar;
         int u2;
         int e;
@@ -966,11 +919,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         StaggeredGridLayoutManager staggeredGridLayoutManager2 = this;
         ?? r8 = 0;
         staggeredGridLayoutManager2.B.set(0, staggeredGridLayoutManager2.s, true);
-        if (staggeredGridLayoutManager2.y.i) {
-            i = kVar.e == 1 ? Integer.MAX_VALUE : Integer.MIN_VALUE;
-        } else {
-            i = kVar.e == 1 ? kVar.g + kVar.b : kVar.f - kVar.b;
-        }
+        int i = staggeredGridLayoutManager2.y.i ? kVar.e == 1 ? Integer.MAX_VALUE : Integer.MIN_VALUE : kVar.e == 1 ? kVar.g + kVar.b : kVar.f - kVar.b;
         staggeredGridLayoutManager2.Q2(kVar.e, i);
         int i2 = staggeredGridLayoutManager2.A ? staggeredGridLayoutManager2.u.i() : staggeredGridLayoutManager2.u.m();
         boolean z = false;
@@ -980,7 +929,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
             LayoutParams layoutParams = (LayoutParams) b2.getLayoutParams();
             int a2 = layoutParams.a();
             int g = staggeredGridLayoutManager3.E.g(a2);
-            boolean z2 = g == -1;
+            boolean z2 = g == -1 ? true : r8;
             if (z2) {
                 cVar = layoutParams.f ? staggeredGridLayoutManager3.t[r8] : staggeredGridLayoutManager3.v2(kVar);
                 staggeredGridLayoutManager3.E.n(a2, cVar);
@@ -1977,20 +1926,20 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
             if (r3 != r5) goto L21
             boolean r3 = r12.z2()
             if (r3 == 0) goto L21
-            r3 = 1
+            r3 = r5
             goto L22
         L21:
-            r3 = -1
+            r3 = r6
         L22:
             boolean r7 = r12.A
             if (r7 == 0) goto L28
-            r0 = -1
+            r0 = r6
             goto L29
         L28:
-            r1 = 0
+            r1 = r4
         L29:
             if (r1 >= r0) goto L2c
-            r6 = 1
+            r6 = r5
         L2c:
             if (r1 == r0) goto La4
             android.view.View r7 = r12.O(r1)
@@ -2045,16 +1994,16 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
             int r9 = r9.e
             int r8 = r8 - r9
             if (r8 >= 0) goto L99
-            r8 = 1
+            r8 = r5
             goto L9a
         L99:
-            r8 = 0
+            r8 = r4
         L9a:
             if (r3 >= 0) goto L9e
-            r9 = 1
+            r9 = r5
             goto L9f
         L9e:
-            r9 = 0
+            r9 = r4
         L9f:
             if (r8 == r9) goto La2
         La1:
@@ -2088,7 +2037,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
         return e0() == 1;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class LazySpanLookup {
         int[] a;
         List b;
@@ -2307,7 +2256,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
             return length;
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         @SuppressLint({"BanParcelableUsage"})
         static class FullSpanItem implements Parcelable {
             public static final Parcelable.Creator<FullSpanItem> CREATOR = new a();
@@ -2316,7 +2265,7 @@ public class StaggeredGridLayoutManager extends RecyclerView.p implements Recycl
             int[] o;
             boolean p;
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             class a implements Parcelable.Creator {
                 a() {
                 }

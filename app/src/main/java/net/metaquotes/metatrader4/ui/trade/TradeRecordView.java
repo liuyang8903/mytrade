@@ -11,14 +11,14 @@ import android.text.TextUtils;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.cr2;
-import defpackage.ir2;
-import defpackage.ro0;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.ms0;
+import defpackage.o33;
+import defpackage.u33;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.TradeRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TradeRecordView extends View implements Runnable {
     protected static float A;
@@ -49,61 +49,61 @@ public class TradeRecordView extends View implements Runnable {
     private String q;
     private a[] r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     protected static class a {
-        private C0162a a;
-        private C0162a b;
+        private C0154a a;
+        private C0154a b;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.metatrader4.ui.trade.TradeRecordView$a$a, reason: collision with other inner class name */
-        private class C0162a {
+        private class C0154a {
             final String a;
             final String b;
 
-            public C0162a(String str, String str2) {
+            public C0154a(String str, String str2) {
                 this.a = str;
                 this.b = str2;
             }
         }
 
         public String a() {
-            C0162a c0162a = this.a;
-            if (c0162a != null) {
-                return c0162a.a;
+            C0154a c0154a = this.a;
+            if (c0154a != null) {
+                return c0154a.a;
             }
             return null;
         }
 
         public String b() {
-            C0162a c0162a = this.a;
-            if (c0162a != null) {
-                return c0162a.b;
+            C0154a c0154a = this.a;
+            if (c0154a != null) {
+                return c0154a.b;
             }
             return null;
         }
 
         public String c() {
-            C0162a c0162a = this.b;
-            if (c0162a != null) {
-                return c0162a.a;
+            C0154a c0154a = this.b;
+            if (c0154a != null) {
+                return c0154a.a;
             }
             return null;
         }
 
         public String d() {
-            C0162a c0162a = this.b;
-            if (c0162a != null) {
-                return c0162a.b;
+            C0154a c0154a = this.b;
+            if (c0154a != null) {
+                return c0154a.b;
             }
             return null;
         }
 
         public void e(String str, String str2) {
-            this.a = new C0162a(str, str2);
+            this.a = new C0154a(str, str2);
         }
 
         public void f(String str, String str2) {
-            this.b = new C0162a(str, str2);
+            this.b = new C0154a(str, str2);
         }
     }
 
@@ -125,7 +125,7 @@ public class TradeRecordView extends View implements Runnable {
     private float getHeightCompact() {
         TextPaint textPaint = x;
         textPaint.setTextSize(v * 13.0f);
-        textPaint.setTypeface(ro0.a(0, getContext()));
+        textPaint.setTypeface(ms0.a(0, getContext()));
         return (C - textPaint.ascent()) + (((C + textPaint.descent()) - textPaint.ascent()) * (getInfoLinesCount() - 2)) + C;
     }
 
@@ -162,7 +162,7 @@ public class TradeRecordView extends View implements Runnable {
         }
         TextPaint textPaint = x;
         textPaint.setColor(i);
-        textPaint.setTypeface(ro0.a(2, getContext()));
+        textPaint.setTypeface(ms0.a(2, getContext()));
         textPaint.setTextSize(v * 16.0f);
         canvas.drawText(str, y + f, this.m, textPaint);
         return textPaint.measureText(str);
@@ -187,7 +187,7 @@ public class TradeRecordView extends View implements Runnable {
             this.r[0].e(getInfoFirstLine(), "");
         }
         TextPaint textPaint = x;
-        textPaint.setTypeface(ro0.a(0, getContext()));
+        textPaint.setTypeface(ms0.a(0, getContext()));
         textPaint.setColor(K);
         textPaint.setTextSize(v * 13.0f);
         float ascent = u - textPaint.ascent();
@@ -228,10 +228,10 @@ public class TradeRecordView extends View implements Runnable {
         if (i <= 5) {
             a(sb.toString(), k, i2, canvas);
         }
-        j(yn2.i(tradeRecord.n, tradeRecord.b), getTextColor(), canvas);
-        String i3 = yn2.i(tradeRecord.m, tradeRecord.b);
+        j(c03.i(tradeRecord.n, tradeRecord.b), getTextColor(), canvas);
+        String i3 = c03.i(tradeRecord.m, tradeRecord.b);
         sb.setLength(0);
-        yn2.u(sb, tradeRecord.f, true);
+        c03.u(sb, tradeRecord.f, true);
         sb.append(" at ");
         sb.append(i3);
         i(sb.toString(), canvas);
@@ -246,8 +246,8 @@ public class TradeRecordView extends View implements Runnable {
         invalidate();
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:14:0x003e  */
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0055  */
+    /* JADX WARN: Removed duplicated region for block: B:14:0x003d  */
+    /* JADX WARN: Removed duplicated region for block: B:17:0x0054  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
@@ -287,19 +287,19 @@ public class TradeRecordView extends View implements Runnable {
             double r5 = r13.m
             goto L24
         L2b:
-            double r5 = defpackage.ir2.a(r0)
+            double r5 = defpackage.u33.a(r0)
             double r1 = r1 * r5
             r13 = 0
-            double r0 = defpackage.ir2.d(r1, r13)
+            double r0 = defpackage.u33.d(r1, r13)
             r5 = 0
-            r13 = 1082130432(0x40800000, float:4.0)
-            int r2 = (r0 > r5 ? 1 : (r0 == r5 ? 0 : -1))
-            if (r2 > 0) goto L55
+            int r13 = (r0 > r5 ? 1 : (r0 == r5 ? 0 : -1))
+            r2 = 1082130432(0x40800000, float:4.0)
+            if (r13 > 0) goto L54
             android.text.TextPaint r10 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.x
-            int r0 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.H
-            r10.setColor(r0)
-            float r0 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.v
-            float r8 = r0 * r13
+            int r13 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.H
+            r10.setColor(r13)
+            float r13 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.v
+            float r8 = r13 * r2
             int r13 = r12.getHeight()
             float r9 = (float) r13
             r6 = 0
@@ -307,22 +307,22 @@ public class TradeRecordView extends View implements Runnable {
             r5 = r12
             r5.drawRect(r6, r7, r8, r9, r10)
             return
-        L55:
+        L54:
             r5 = r12
             int r12 = (r0 > r3 ? 1 : (r0 == r3 ? 0 : -1))
-            if (r12 > 0) goto L70
+            if (r12 > 0) goto L6f
             r0 = r5
             android.text.TextPaint r5 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.x
             int r12 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.I
             r5.setColor(r12)
             float r12 = net.metaquotes.metatrader4.ui.trade.TradeRecordView.v
-            float r3 = r12 * r13
+            float r3 = r12 * r2
             int r12 = r0.getHeight()
             float r4 = (float) r12
             r1 = 0
             r2 = 0
             r0.drawRect(r1, r2, r3, r4, r5)
-        L70:
+        L6f:
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: net.metaquotes.metatrader4.ui.trade.TradeRecordView.e(android.graphics.Canvas, net.metaquotes.metatrader4.types.TradeRecord):void");
@@ -336,16 +336,16 @@ public class TradeRecordView extends View implements Runnable {
         sb.setLength(0);
         sb.append(tradeRecord.b());
         sb.append(" ");
-        yn2.u(sb, tradeRecord.f, true);
+        c03.u(sb, tradeRecord.f, true);
         int i = tradeRecord.e;
         int i2 = (i == 1 || i == 3 || i == 5) ? E : (i == 0 || i == 2 || i == 4) ? D : K;
         if (i <= 5) {
             a(sb.toString(), k, i2, canvas);
         }
         double d = tradeRecord.l;
-        h(yn2.h(d), d >= 0.0d ? D : E, canvas);
-        String n = yn2.n(tradeRecord.m, tradeRecord.b, 0);
-        String n2 = yn2.n(tradeRecord.n, tradeRecord.b, 0);
+        h(c03.h(d), d >= 0.0d ? D : E, canvas);
+        String n = c03.n(tradeRecord.m, tradeRecord.b, 0);
+        String n2 = c03.n(tradeRecord.n, tradeRecord.b, 0);
         sb.setLength(0);
         sb.append(n);
         sb.append(" ");
@@ -362,8 +362,8 @@ public class TradeRecordView extends View implements Runnable {
         int i;
         byte b = tradeRecord.b;
         double d = (b == 5 || b == 3) ? 100.0d : 10.0d;
-        double a2 = cr2.a(tradeRecord);
-        double b2 = cr2.b(tradeRecord);
+        double a2 = o33.a(tradeRecord);
+        double b2 = o33.b(tradeRecord);
         if (a2 > 0.0d || b2 > 0.0d) {
             if (a2 <= d && b2 <= d) {
                 i = a2 < b2 ? F : G;
@@ -385,7 +385,7 @@ public class TradeRecordView extends View implements Runnable {
     protected String getInfoFirstLine() {
         TradeRecord tradeRecord = (TradeRecord) getTag();
         if (TextUtils.isEmpty(this.q)) {
-            StringBuilder sb = new StringBuilder(yn2.d(tradeRecord.i));
+            StringBuilder sb = new StringBuilder(c03.d(tradeRecord.i));
             if (!TextUtils.isEmpty(tradeRecord.d)) {
                 sb.append(", ");
                 sb.append(tradeRecord.d);
@@ -414,7 +414,7 @@ public class TradeRecordView extends View implements Runnable {
         TextPaint textPaint = x;
         textPaint.setColor(i);
         textPaint.setTextSize(v * 16.0f);
-        textPaint.setTypeface(ro0.a(3, getContext()));
+        textPaint.setTypeface(ms0.a(3, getContext()));
         canvas.drawText(str, (getMeasuredWidth() - textPaint.measureText(str)) - y, ((u - (textPaint.descent() - textPaint.ascent())) / 2.0f) - textPaint.ascent(), textPaint);
     }
 
@@ -424,7 +424,7 @@ public class TradeRecordView extends View implements Runnable {
         }
         TextPaint textPaint = x;
         textPaint.setColor(K);
-        textPaint.setTypeface(ro0.a(3, getContext()));
+        textPaint.setTypeface(ms0.a(3, getContext()));
         textPaint.setTextSize(v * 16.0f);
         canvas.drawText(str, w, u - A, textPaint);
     }
@@ -433,7 +433,7 @@ public class TradeRecordView extends View implements Runnable {
         TextPaint textPaint = x;
         textPaint.setColor(i);
         textPaint.setTextSize(v * 16.0f);
-        textPaint.setTypeface(ro0.a(3, getContext()));
+        textPaint.setTypeface(ms0.a(3, getContext()));
         canvas.drawText(str, (getMeasuredWidth() - textPaint.measureText(str)) - y, ((u - (textPaint.descent() - textPaint.ascent())) / 2.0f) - textPaint.ascent(), textPaint);
     }
 
@@ -443,7 +443,7 @@ public class TradeRecordView extends View implements Runnable {
         }
         TextPaint textPaint = x;
         textPaint.setColor(J);
-        textPaint.setTypeface(ro0.a(3, getContext()));
+        textPaint.setTypeface(ms0.a(3, getContext()));
         textPaint.setTextSize(v * 16.0f);
         this.m = z - textPaint.ascent();
         canvas.drawText(str.substring(0, 1).toUpperCase() + str.substring(1), y, this.m, textPaint);
@@ -558,26 +558,26 @@ public class TradeRecordView extends View implements Runnable {
             this.r = aVarArr;
             aVarArr[0] = new a();
             this.r[1] = new a();
-            this.r[1].e("S/L:", ir2.d(tradeRecord.g, tradeRecord.b) == 0.0d ? s : yn2.n(tradeRecord.g, tradeRecord.b, 0));
+            this.r[1].e("S/L:", u33.d(tradeRecord.g, tradeRecord.b) == 0.0d ? s : c03.n(tradeRecord.g, tradeRecord.b, 0));
             this.r[2] = new a();
-            this.r[2].e("T/P:", ir2.d(tradeRecord.h, tradeRecord.b) == 0.0d ? s : yn2.n(tradeRecord.h, tradeRecord.b, 0));
+            this.r[2].e("T/P:", u33.d(tradeRecord.h, tradeRecord.b) == 0.0d ? s : c03.n(tradeRecord.h, tradeRecord.b, 0));
             this.r[3] = new a();
             this.r[3].e("ID:", String.valueOf(tradeRecord.c));
             int i = tradeRecord.e;
             if (i <= 1 || i >= 6) {
-                this.r[1].f(getContext().getString(R.string.swap), yn2.n(tradeRecord.p, 2, 0));
-                this.r[2].f(getContext().getString(R.string.taxes), yn2.n(tradeRecord.q, 2, 0));
-                this.r[3].f(getContext().getString(R.string.commission), yn2.n(tradeRecord.o, 2, 0));
+                this.r[1].f(getContext().getString(R.string.swap), c03.n(tradeRecord.p, 2, 0));
+                this.r[2].f(getContext().getString(R.string.taxes), c03.n(tradeRecord.q, 2, 0));
+                this.r[3].f(getContext().getString(R.string.commission), c03.n(tradeRecord.o, 2, 0));
             } else {
-                this.r[1].f(getContext().getString(R.string.price), yn2.i(tradeRecord.m, tradeRecord.b));
+                this.r[1].f(getContext().getString(R.string.price), c03.i(tradeRecord.m, tradeRecord.b));
                 a aVar = this.r[2];
                 String string = getContext().getString(R.string.date);
                 long j = tradeRecord.k;
-                aVar.f(string, j == 0 ? s : yn2.c(j));
+                aVar.f(string, j == 0 ? s : c03.c(j));
                 a aVar2 = this.r[3];
                 String string2 = getContext().getString(R.string.time);
                 long j2 = tradeRecord.k;
-                aVar2.f(string2, j2 == 0 ? s : yn2.q(j2, true));
+                aVar2.f(string2, j2 == 0 ? s : c03.q(j2, true));
             }
         }
         super.setTag(obj);

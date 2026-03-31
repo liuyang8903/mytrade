@@ -1,32 +1,15 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class gn3 implements rw3 {
-    private final Executor a;
-    private final Object b = new Object();
-    private gq1 c;
+public final class gn3 {
+    public final ho3 a;
+    public final int b;
+    public final sx0 c;
 
-    public gn3(Executor executor, gq1 gq1Var) {
-        this.a = executor;
-        this.c = gq1Var;
-    }
-
-    @Override // defpackage.rw3
-    public final void b(bn2 bn2Var) {
-        if (bn2Var.k()) {
-            synchronized (this.b) {
-                try {
-                    if (this.c == null) {
-                        return;
-                    }
-                    this.a.execute(new ul3(this));
-                } catch (Throwable th) {
-                    throw th;
-                }
-            }
-        }
+    public gn3(ho3 ho3Var, int i, sx0 sx0Var) {
+        this.a = ho3Var;
+        this.b = i;
+        this.c = sx0Var;
     }
 }

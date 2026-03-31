@@ -1,56 +1,56 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.bl3;
-import defpackage.cl3;
-import defpackage.cm3;
-import defpackage.cx3;
-import defpackage.dl3;
-import defpackage.dm3;
-import defpackage.em3;
-import defpackage.fl3;
-import defpackage.fm3;
-import defpackage.su3;
+import defpackage.f14;
+import defpackage.fd4;
+import defpackage.g14;
+import defpackage.g24;
+import defpackage.h14;
+import defpackage.h24;
+import defpackage.i24;
+import defpackage.j14;
+import defpackage.j24;
+import defpackage.va4;
 import java.util.ArrayList;
 import java.util.BitSet;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class r9 {
     private String a;
     private boolean b;
-    private dm3 c;
+    private h24 c;
     private BitSet d;
     private BitSet e;
     private Map f;
     private Map g;
     final /* synthetic */ b h;
 
-    /* synthetic */ r9(b bVar, String str, cx3 cx3Var) {
+    /* synthetic */ r9(b bVar, String str, fd4 fd4Var) {
         this.h = bVar;
         this.a = str;
         this.b = true;
         this.d = new BitSet();
         this.e = new BitSet();
-        this.f = new defpackage.c8();
-        this.g = new defpackage.c8();
+        this.f = new defpackage.z7();
+        this.g = new defpackage.z7();
     }
 
-    final cl3 a(int i) {
+    final g14 a(int i) {
         ArrayList arrayList;
         List list;
-        bl3 A = cl3.A();
-        A.t(i);
-        A.v(this.b);
-        dm3 dm3Var = this.c;
-        if (dm3Var != null) {
-            A.w(dm3Var);
+        f14 A = g14.A();
+        A.u(i);
+        A.w(this.b);
+        h24 h24Var = this.c;
+        if (h24Var != null) {
+            A.x(h24Var);
         }
-        cm3 E = dm3.E();
-        E.u(g9.H(this.d));
-        E.w(g9.H(this.e));
+        g24 E = h24.E();
+        E.v(g9.H(this.d));
+        E.x(g9.H(this.e));
         Map map = this.f;
         if (map == null) {
             arrayList = null;
@@ -60,16 +60,16 @@ final class r9 {
                 int intValue = num.intValue();
                 Long l = (Long) this.f.get(num);
                 if (l != null) {
-                    dl3 B = fl3.B();
-                    B.u(intValue);
-                    B.t(l.longValue());
-                    arrayList2.add((fl3) B.q());
+                    h14 B = j14.B();
+                    B.v(intValue);
+                    B.u(l.longValue());
+                    arrayList2.add((j14) B.r());
                 }
             }
             arrayList = arrayList2;
         }
         if (arrayList != null) {
-            E.t(arrayList);
+            E.u(arrayList);
         }
         Map map2 = this.g;
         if (map2 == null) {
@@ -77,20 +77,20 @@ final class r9 {
         } else {
             ArrayList arrayList3 = new ArrayList(map2.size());
             for (Integer num2 : this.g.keySet()) {
-                em3 C = fm3.C();
-                C.u(num2.intValue());
+                i24 C = j24.C();
+                C.v(num2.intValue());
                 List list2 = (List) this.g.get(num2);
                 if (list2 != null) {
                     Collections.sort(list2);
-                    C.t(list2);
+                    C.u(list2);
                 }
-                arrayList3.add((fm3) C.q());
+                arrayList3.add((j24) C.r());
             }
             list = arrayList3;
         }
-        E.v(list);
-        A.u(E);
-        return (cl3) A.q();
+        E.w(list);
+        A.v(E);
+        return (g14) A.r();
     }
 
     final void c(u9 u9Var) {
@@ -123,14 +123,14 @@ final class r9 {
             if (u9Var.c()) {
                 list.clear();
             }
-            su3.c();
+            va4.c();
             g z = this.h.a.z();
             String str = this.a;
             y2 y2Var = z2.Y;
             if (z.B(str, y2Var) && u9Var.b()) {
                 list.clear();
             }
-            su3.c();
+            va4.c();
             if (!this.h.a.z().B(this.a, y2Var)) {
                 list.add(Long.valueOf(u9Var.f.longValue() / 1000));
                 return;
@@ -143,19 +143,19 @@ final class r9 {
         }
     }
 
-    /* synthetic */ r9(b bVar, String str, dm3 dm3Var, BitSet bitSet, BitSet bitSet2, Map map, Map map2, cx3 cx3Var) {
+    /* synthetic */ r9(b bVar, String str, h24 h24Var, BitSet bitSet, BitSet bitSet2, Map map, Map map2, fd4 fd4Var) {
         this.h = bVar;
         this.a = str;
         this.d = bitSet;
         this.e = bitSet2;
         this.f = map;
-        this.g = new defpackage.c8();
+        this.g = new defpackage.z7();
         for (Integer num : map2.keySet()) {
             ArrayList arrayList = new ArrayList();
             arrayList.add((Long) map2.get(num));
             this.g.put(num, arrayList);
         }
         this.b = false;
-        this.c = dm3Var;
+        this.c = h24Var;
     }
 }

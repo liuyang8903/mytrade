@@ -1,7 +1,28 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.NoSuchElementException;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface eu3 {
-    boolean a();
+final class eu3 extends qu3 {
+    boolean m;
+    final /* synthetic */ Object n;
+
+    eu3(Object obj) {
+        this.n = obj;
+    }
+
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        return !this.m;
+    }
+
+    @Override // java.util.Iterator
+    public final Object next() {
+        if (this.m) {
+            throw new NoSuchElementException();
+        }
+        this.m = true;
+        return this.n;
+    }
 }

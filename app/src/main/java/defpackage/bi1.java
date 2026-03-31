@@ -1,86 +1,58 @@
 package defpackage;
 
-import android.animation.ValueAnimator;
+import android.animation.TimeInterpolator;
+import android.content.Context;
+import android.util.Log;
 import android.view.View;
+import android.view.animation.PathInterpolator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class bi1 implements ValueAnimator.AnimatorUpdateListener {
-    private final a a;
-    private final View[] b;
+public abstract class bi1 {
+    private final TimeInterpolator a = new PathInterpolator(0.1f, 0.1f, 0.0f, 1.0f);
+    protected final View b;
+    protected final int c;
+    protected final int d;
+    protected final int e;
+    private kb f;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    interface a {
-        void a(ValueAnimator valueAnimator, View view);
+    public bi1(View view) {
+        this.b = view;
+        Context context = view.getContext();
+        this.c = rm1.f(context, m92.X, 300);
+        this.d = rm1.f(context, m92.b0, 150);
+        this.e = rm1.f(context, m92.a0, 100);
     }
 
-    public bi1(a aVar, View... viewArr) {
-        this.a = aVar;
-        this.b = viewArr;
+    public float a(float f) {
+        return this.a.getInterpolation(f);
     }
 
-    public static bi1 e(View... viewArr) {
-        return new bi1(new a() { // from class: ai1
-            @Override // bi1.a
-            public final void a(ValueAnimator valueAnimator, View view) {
-                bi1.g(valueAnimator, view);
-            }
-        }, viewArr);
-    }
-
-    public static bi1 f(View... viewArr) {
-        return new bi1(new a() { // from class: zh1
-            @Override // bi1.a
-            public final void a(ValueAnimator valueAnimator, View view) {
-                bi1.h(valueAnimator, view);
-            }
-        }, viewArr);
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static void g(ValueAnimator valueAnimator, View view) {
-        view.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static void h(ValueAnimator valueAnimator, View view) {
-        Float f = (Float) valueAnimator.getAnimatedValue();
-        view.setScaleX(f.floatValue());
-        view.setScaleY(f.floatValue());
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static void i(ValueAnimator valueAnimator, View view) {
-        view.setTranslationX(((Float) valueAnimator.getAnimatedValue()).floatValue());
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static void j(ValueAnimator valueAnimator, View view) {
-        view.setTranslationY(((Float) valueAnimator.getAnimatedValue()).floatValue());
-    }
-
-    public static bi1 k(View... viewArr) {
-        return new bi1(new a() { // from class: xh1
-            @Override // bi1.a
-            public final void a(ValueAnimator valueAnimator, View view) {
-                bi1.i(valueAnimator, view);
-            }
-        }, viewArr);
-    }
-
-    public static bi1 l(View... viewArr) {
-        return new bi1(new a() { // from class: yh1
-            @Override // bi1.a
-            public final void a(ValueAnimator valueAnimator, View view) {
-                bi1.j(valueAnimator, view);
-            }
-        }, viewArr);
-    }
-
-    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
-    public void onAnimationUpdate(ValueAnimator valueAnimator) {
-        for (View view : this.b) {
-            this.a.a(valueAnimator, view);
+    protected kb b() {
+        if (this.f == null) {
+            Log.w("MaterialBackHelper", "Must call startBackProgress() and updateBackProgress() before cancelBackProgress()");
         }
+        kb kbVar = this.f;
+        this.f = null;
+        return kbVar;
+    }
+
+    public kb c() {
+        kb kbVar = this.f;
+        this.f = null;
+        return kbVar;
+    }
+
+    protected void d(kb kbVar) {
+        this.f = kbVar;
+    }
+
+    protected kb e(kb kbVar) {
+        if (this.f == null) {
+            Log.w("MaterialBackHelper", "Must call startBackProgress() before updateBackProgress()");
+        }
+        kb kbVar2 = this.f;
+        this.f = kbVar;
+        return kbVar2;
     }
 }

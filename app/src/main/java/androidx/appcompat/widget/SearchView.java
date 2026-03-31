@@ -39,23 +39,23 @@ import android.widget.AutoCompleteTextView;
 import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.customview.view.AbsSavedState;
-import defpackage.b90;
-import defpackage.d02;
-import defpackage.d12;
-import defpackage.ix2;
-import defpackage.nq2;
-import defpackage.q02;
-import defpackage.q12;
-import defpackage.v22;
-import defpackage.y12;
-import defpackage.z00;
+import defpackage.aa2;
+import defpackage.ab2;
+import defpackage.ab3;
+import defpackage.fc2;
+import defpackage.ib2;
+import defpackage.n92;
+import defpackage.na2;
+import defpackage.pa0;
+import defpackage.y10;
+import defpackage.z23;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SearchView extends LinearLayoutCompat implements z00 {
+public class SearchView extends LinearLayoutCompat implements y10 {
     static final o z0;
     final SearchAutoComplete B;
     private final View C;
@@ -82,7 +82,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
     private View.OnClickListener a0;
     private boolean b0;
     private boolean c0;
-    b90 d0;
+    pa0 d0;
     private boolean e0;
     private CharSequence f0;
     private boolean g0;
@@ -105,12 +105,12 @@ public class SearchView extends LinearLayoutCompat implements z00 {
     private final AdapterView.OnItemSelectedListener x0;
     private TextWatcher y0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         boolean o;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -154,14 +154,14 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class SearchAutoComplete extends AppCompatAutoCompleteTextView {
         private int q;
         private SearchView r;
         private boolean s;
         final Runnable t;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Runnable {
             a() {
             }
@@ -173,7 +173,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
 
         public SearchAutoComplete(Context context, AttributeSet attributeSet) {
-            this(context, attributeSet, d02.m);
+            this(context, attributeSet, n92.m);
         }
 
         private int getSearchViewTextMinWidthDp() {
@@ -316,7 +316,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         b() {
         }
@@ -327,21 +327,21 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Runnable {
         c() {
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            b90 b90Var = SearchView.this.d0;
-            if (b90Var instanceof z) {
-                b90Var.a(null);
+            pa0 pa0Var = SearchView.this.d0;
+            if (pa0Var instanceof z) {
+                pa0Var.a(null);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements View.OnFocusChangeListener {
         d() {
         }
@@ -356,7 +356,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements View.OnLayoutChangeListener {
         e() {
         }
@@ -367,7 +367,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f implements View.OnClickListener {
         f() {
         }
@@ -393,7 +393,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g implements View.OnKeyListener {
         g() {
         }
@@ -417,7 +417,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class h implements TextView.OnEditorActionListener {
         h() {
         }
@@ -429,7 +429,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class i implements AdapterView.OnItemClickListener {
         i() {
         }
@@ -440,7 +440,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class k {
         static void a(AutoCompleteTextView autoCompleteTextView) {
             autoCompleteTextView.refreshAutoCompleteResults();
@@ -451,19 +451,19 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface l {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface m {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface n {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class o {
         private Method a;
         private Method b;
@@ -534,7 +534,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class p extends TouchDelegate {
         private final View a;
         private final Rect b;
@@ -613,7 +613,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
     }
 
     public SearchView(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, d02.H);
+        this(context, attributeSet, n92.I);
     }
 
     private Intent A(String str, Uri uri, String str2, String str3, int i2, String str4) {
@@ -822,9 +822,9 @@ public class SearchView extends LinearLayoutCompat implements z00 {
             }
         }
         this.B.setInputType(inputType);
-        b90 b90Var = this.d0;
-        if (b90Var != null) {
-            b90Var.a(null);
+        pa0 pa0Var = this.d0;
+        if (pa0Var != null) {
+            pa0Var.a(null);
         }
         if (this.o0.getSuggestAuthority() != null) {
             z zVar = new z(getContext(), this, this.o0, this.s0);
@@ -839,11 +839,11 @@ public class SearchView extends LinearLayoutCompat implements z00 {
     }
 
     private int getPreferredHeight() {
-        return getContext().getResources().getDimensionPixelSize(q02.e);
+        return getContext().getResources().getDimensionPixelSize(aa2.e);
     }
 
     private int getPreferredWidth() {
-        return getContext().getResources().getDimensionPixelSize(q02.f);
+        return getContext().getResources().getDimensionPixelSize(aa2.f);
     }
 
     private void h0(boolean z) {
@@ -1071,11 +1071,11 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         return this.R;
     }
 
-    public b90 getSuggestionsAdapter() {
+    public pa0 getSuggestionsAdapter() {
         return this.d0;
     }
 
-    @Override // defpackage.z00
+    @Override // defpackage.y10
     public void onActionViewCollapsed() {
         b0("", false);
         clearFocus();
@@ -1084,7 +1084,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         this.m0 = false;
     }
 
-    @Override // defpackage.z00
+    @Override // defpackage.y10
     public void onActionViewExpanded() {
         if (this.m0) {
             return;
@@ -1242,9 +1242,9 @@ public class SearchView extends LinearLayoutCompat implements z00 {
 
     public void setQueryRefinementEnabled(boolean z) {
         this.g0 = z;
-        b90 b90Var = this.d0;
-        if (b90Var instanceof z) {
-            ((z) b90Var).y(z ? 2 : 1);
+        pa0 pa0Var = this.d0;
+        if (pa0Var instanceof z) {
+            ((z) pa0Var).y(z ? 2 : 1);
         }
     }
 
@@ -1267,9 +1267,9 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         i0(J());
     }
 
-    public void setSuggestionsAdapter(b90 b90Var) {
-        this.d0 = b90Var;
-        this.B.setAdapter(b90Var);
+    public void setSuggestionsAdapter(pa0 pa0Var) {
+        this.d0 = pa0Var;
+        this.B.setAdapter(pa0Var);
     }
 
     void z() {
@@ -1278,7 +1278,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
             int paddingLeft = this.D.getPaddingLeft();
             Rect rect = new Rect();
             boolean b2 = h0.b(this);
-            int dimensionPixelSize = this.b0 ? resources.getDimensionPixelSize(q02.c) + resources.getDimensionPixelSize(q02.d) : 0;
+            int dimensionPixelSize = this.b0 ? resources.getDimensionPixelSize(aa2.c) + resources.getDimensionPixelSize(aa2.d) : 0;
             this.B.getDropDownBackground().getPadding(rect);
             this.B.setDropDownHorizontalOffset(b2 ? -rect.left : paddingLeft - (rect.left + dimensionPixelSize));
             this.B.setDropDownWidth((((this.J.getWidth() + rect.left) + rect.right) + dimensionPixelSize) - paddingLeft);
@@ -1304,40 +1304,40 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         j jVar = new j();
         this.x0 = jVar;
         this.y0 = new a();
-        int[] iArr = v22.p2;
+        int[] iArr = fc2.p2;
         e0 v = e0.v(context, attributeSet, iArr, i2, 0);
-        ix2.o0(this, context, iArr, attributeSet, v.r(), i2, 0);
-        LayoutInflater.from(context).inflate(v.n(v22.z2, q12.t), (ViewGroup) this, true);
-        SearchAutoComplete searchAutoComplete = (SearchAutoComplete) findViewById(d12.J);
+        ab3.h0(this, context, iArr, attributeSet, v.r(), i2, 0);
+        LayoutInflater.from(context).inflate(v.n(fc2.z2, ab2.t), (ViewGroup) this, true);
+        SearchAutoComplete searchAutoComplete = (SearchAutoComplete) findViewById(na2.J);
         this.B = searchAutoComplete;
         searchAutoComplete.setSearchView(this);
-        this.C = findViewById(d12.F);
-        View findViewById = findViewById(d12.I);
+        this.C = findViewById(na2.F);
+        View findViewById = findViewById(na2.I);
         this.D = findViewById;
-        View findViewById2 = findViewById(d12.P);
+        View findViewById2 = findViewById(na2.P);
         this.E = findViewById2;
-        ImageView imageView = (ImageView) findViewById(d12.D);
+        ImageView imageView = (ImageView) findViewById(na2.D);
         this.F = imageView;
-        ImageView imageView2 = (ImageView) findViewById(d12.G);
+        ImageView imageView2 = (ImageView) findViewById(na2.G);
         this.G = imageView2;
-        ImageView imageView3 = (ImageView) findViewById(d12.E);
+        ImageView imageView3 = (ImageView) findViewById(na2.E);
         this.H = imageView3;
-        ImageView imageView4 = (ImageView) findViewById(d12.K);
+        ImageView imageView4 = (ImageView) findViewById(na2.K);
         this.I = imageView4;
-        ImageView imageView5 = (ImageView) findViewById(d12.H);
+        ImageView imageView5 = (ImageView) findViewById(na2.H);
         this.P = imageView5;
-        ix2.u0(findViewById, v.g(v22.A2));
-        ix2.u0(findViewById2, v.g(v22.E2));
-        int i3 = v22.D2;
+        ab3.m0(findViewById, v.g(fc2.A2));
+        ab3.m0(findViewById2, v.g(fc2.E2));
+        int i3 = fc2.D2;
         imageView.setImageDrawable(v.g(i3));
-        imageView2.setImageDrawable(v.g(v22.x2));
-        imageView3.setImageDrawable(v.g(v22.u2));
-        imageView4.setImageDrawable(v.g(v22.G2));
+        imageView2.setImageDrawable(v.g(fc2.x2));
+        imageView3.setImageDrawable(v.g(fc2.u2));
+        imageView4.setImageDrawable(v.g(fc2.G2));
         imageView5.setImageDrawable(v.g(i3));
-        this.Q = v.g(v22.C2);
-        nq2.a(imageView, getResources().getString(y12.o));
-        this.R = v.n(v22.F2, q12.s);
-        this.S = v.n(v22.v2, 0);
+        this.Q = v.g(fc2.C2);
+        z23.a(imageView, getResources().getString(ib2.o));
+        this.R = v.n(fc2.F2, ab2.s);
+        this.S = v.n(fc2.v2, 0);
         imageView.setOnClickListener(fVar);
         imageView3.setOnClickListener(fVar);
         imageView2.setOnClickListener(fVar);
@@ -1349,22 +1349,22 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         searchAutoComplete.setOnItemSelectedListener(jVar);
         searchAutoComplete.setOnKeyListener(this.u0);
         searchAutoComplete.setOnFocusChangeListener(new d());
-        setIconifiedByDefault(v.a(v22.y2, true));
-        int f2 = v.f(v22.r2, -1);
+        setIconifiedByDefault(v.a(fc2.y2, true));
+        int f2 = v.f(fc2.r2, -1);
         if (f2 != -1) {
             setMaxWidth(f2);
         }
-        this.V = v.p(v22.w2);
-        this.f0 = v.p(v22.B2);
-        int k2 = v.k(v22.t2, -1);
+        this.V = v.p(fc2.w2);
+        this.f0 = v.p(fc2.B2);
+        int k2 = v.k(fc2.t2, -1);
         if (k2 != -1) {
             setImeOptions(k2);
         }
-        int k3 = v.k(v22.s2, -1);
+        int k3 = v.k(fc2.s2, -1);
         if (k3 != -1) {
             setInputType(k3);
         }
-        setFocusable(v.a(v22.q2, true));
+        setFocusable(v.a(fc2.q2, true));
         v.x();
         Intent intent = new Intent("android.speech.action.WEB_SEARCH");
         this.T = intent;
@@ -1382,7 +1382,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         e0();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements TextWatcher {
         a() {
         }
@@ -1401,7 +1401,7 @@ public class SearchView extends LinearLayoutCompat implements z00 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class j implements AdapterView.OnItemSelectedListener {
         j() {
         }

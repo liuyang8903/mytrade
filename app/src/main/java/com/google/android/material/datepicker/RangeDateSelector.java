@@ -12,24 +12,25 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import com.google.android.material.textfield.TextInputLayout;
-import defpackage.b12;
-import defpackage.c02;
-import defpackage.ea0;
-import defpackage.jt1;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.tc1;
-import defpackage.vb1;
-import defpackage.w12;
-import defpackage.wq1;
+import defpackage.ai1;
+import defpackage.cc0;
+import defpackage.gb2;
+import defpackage.j12;
+import defpackage.la2;
+import defpackage.m92;
+import defpackage.pi1;
+import defpackage.xy1;
+import defpackage.y92;
+import defpackage.ya2;
+import defpackage.yg1;
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Collection;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class RangeDateSelector implements DateSelector<jt1> {
+public class RangeDateSelector implements DateSelector<j12> {
     public static final Parcelable.Creator<RangeDateSelector> CREATOR = new c();
     private CharSequence m;
     private String n;
@@ -40,61 +41,61 @@ public class RangeDateSelector implements DateSelector<jt1> {
     private Long s = null;
     private SimpleDateFormat t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends e {
         final /* synthetic */ TextInputLayout u;
         final /* synthetic */ TextInputLayout v;
-        final /* synthetic */ wq1 w;
+        final /* synthetic */ xy1 w;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, TextInputLayout textInputLayout2, TextInputLayout textInputLayout3, wq1 wq1Var) {
+        a(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, TextInputLayout textInputLayout2, TextInputLayout textInputLayout3, xy1 xy1Var) {
             super(str, dateFormat, textInputLayout, calendarConstraints);
             this.u = textInputLayout2;
             this.v = textInputLayout3;
-            this.w = wq1Var;
+            this.w = xy1Var;
         }
 
         @Override // com.google.android.material.datepicker.e
         void d() {
             RangeDateSelector.this.r = null;
-            RangeDateSelector.this.l(this.u, this.v, this.w);
+            RangeDateSelector.this.k(this.u, this.v, this.w);
         }
 
         @Override // com.google.android.material.datepicker.e
         void e(Long l) {
             RangeDateSelector.this.r = l;
-            RangeDateSelector.this.l(this.u, this.v, this.w);
+            RangeDateSelector.this.k(this.u, this.v, this.w);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends e {
         final /* synthetic */ TextInputLayout u;
         final /* synthetic */ TextInputLayout v;
-        final /* synthetic */ wq1 w;
+        final /* synthetic */ xy1 w;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        b(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, TextInputLayout textInputLayout2, TextInputLayout textInputLayout3, wq1 wq1Var) {
+        b(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, TextInputLayout textInputLayout2, TextInputLayout textInputLayout3, xy1 xy1Var) {
             super(str, dateFormat, textInputLayout, calendarConstraints);
             this.u = textInputLayout2;
             this.v = textInputLayout3;
-            this.w = wq1Var;
+            this.w = xy1Var;
         }
 
         @Override // com.google.android.material.datepicker.e
         void d() {
             RangeDateSelector.this.s = null;
-            RangeDateSelector.this.l(this.u, this.v, this.w);
+            RangeDateSelector.this.k(this.u, this.v, this.w);
         }
 
         @Override // com.google.android.material.datepicker.e
         void e(Long l) {
             RangeDateSelector.this.s = l;
-            RangeDateSelector.this.l(this.u, this.v, this.w);
+            RangeDateSelector.this.k(this.u, this.v, this.w);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Parcelable.Creator {
         c() {
         }
@@ -115,7 +116,7 @@ public class RangeDateSelector implements DateSelector<jt1> {
         }
     }
 
-    private void g(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
+    private void f(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
         if (textInputLayout.getError() != null && this.n.contentEquals(textInputLayout.getError())) {
             textInputLayout.setError(null);
         }
@@ -125,16 +126,16 @@ public class RangeDateSelector implements DateSelector<jt1> {
         textInputLayout2.setError(null);
     }
 
-    private boolean i(long j, long j2) {
+    private boolean h(long j, long j2) {
         return j <= j2;
     }
 
-    private void j(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
+    private void i(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
         textInputLayout.setError(this.n);
         textInputLayout2.setError(" ");
     }
 
-    private void k(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
+    private void j(TextInputLayout textInputLayout, TextInputLayout textInputLayout2) {
         if (!TextUtils.isEmpty(textInputLayout.getError())) {
             this.m = textInputLayout.getError();
         } else if (TextUtils.isEmpty(textInputLayout2.getError())) {
@@ -145,47 +146,47 @@ public class RangeDateSelector implements DateSelector<jt1> {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void l(TextInputLayout textInputLayout, TextInputLayout textInputLayout2, wq1 wq1Var) {
+    public void k(TextInputLayout textInputLayout, TextInputLayout textInputLayout2, xy1 xy1Var) {
         Long l = this.r;
         if (l == null || this.s == null) {
-            g(textInputLayout, textInputLayout2);
-            wq1Var.a();
-        } else if (i(l.longValue(), this.s.longValue())) {
+            f(textInputLayout, textInputLayout2);
+            xy1Var.a();
+        } else if (h(l.longValue(), this.s.longValue())) {
             this.p = this.r;
             this.q = this.s;
-            wq1Var.b(X());
+            xy1Var.b(d0());
         } else {
-            j(textInputLayout, textInputLayout2);
-            wq1Var.a();
+            i(textInputLayout, textInputLayout2);
+            xy1Var.a();
         }
-        k(textInputLayout, textInputLayout2);
+        j(textInputLayout, textInputLayout2);
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public String I(Context context) {
+    public String R(Context context) {
         Resources resources = context.getResources();
-        jt1 a2 = f.a(this.p, this.q);
+        j12 a2 = f.a(this.p, this.q);
         Object obj = a2.a;
-        String string = obj == null ? resources.getString(w12.y) : (String) obj;
+        String string = obj == null ? resources.getString(gb2.z) : (String) obj;
         Object obj2 = a2.b;
-        return resources.getString(w12.w, string, obj2 == null ? resources.getString(w12.y) : (String) obj2);
+        return resources.getString(gb2.x, string, obj2 == null ? resources.getString(gb2.z) : (String) obj2);
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public int L(Context context) {
+    public int S(Context context) {
         Resources resources = context.getResources();
         DisplayMetrics displayMetrics = resources.getDisplayMetrics();
-        return tc1.d(context, Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) > resources.getDimensionPixelSize(o02.v0) ? c02.N : c02.L, i.class.getCanonicalName());
+        return ai1.f(context, Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) > resources.getDimensionPixelSize(y92.D0) ? m92.K : m92.I, i.class.getCanonicalName());
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public boolean P() {
+    public boolean V() {
         Long l = this.p;
-        return (l == null || this.q == null || !i(l.longValue(), this.q.longValue())) ? false : true;
+        return (l == null || this.q == null || !h(l.longValue(), this.q.longValue())) ? false : true;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public Collection V() {
+    public Collection b0() {
         ArrayList arrayList = new ArrayList();
         Long l = this.p;
         if (l != null) {
@@ -198,12 +199,23 @@ public class RangeDateSelector implements DateSelector<jt1> {
         return arrayList;
     }
 
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
     @Override // com.google.android.material.datepicker.DateSelector
-    public void b0(long j) {
+    /* renamed from: g, reason: merged with bridge method [inline-methods] */
+    public j12 d0() {
+        return new j12(this.p, this.q);
+    }
+
+    @Override // com.google.android.material.datepicker.DateSelector
+    public void h0(long j) {
         Long l = this.p;
         if (l == null) {
             this.p = Long.valueOf(j);
-        } else if (this.q == null && i(l.longValue(), j)) {
+        } else if (this.q == null && h(l.longValue(), j)) {
             this.q = Long.valueOf(j);
         } else {
             this.q = null;
@@ -212,53 +224,53 @@ public class RangeDateSelector implements DateSelector<jt1> {
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public String d(Context context) {
+    public String t(Context context) {
         Resources resources = context.getResources();
         Long l = this.p;
         if (l == null && this.q == null) {
-            return resources.getString(w12.N);
+            return resources.getString(gb2.O);
         }
         Long l2 = this.q;
         if (l2 == null) {
-            return resources.getString(w12.L, f.c(l.longValue()));
+            return resources.getString(gb2.M, f.c(l.longValue()));
         }
         if (l == null) {
-            return resources.getString(w12.K, f.c(l2.longValue()));
+            return resources.getString(gb2.L, f.c(l2.longValue()));
         }
-        jt1 a2 = f.a(l, l2);
-        return resources.getString(w12.M, a2.a, a2.b);
-    }
-
-    @Override // android.os.Parcelable
-    public int describeContents() {
-        return 0;
+        j12 a2 = f.a(l, l2);
+        return resources.getString(gb2.N, a2.a, a2.b);
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    /* renamed from: h, reason: merged with bridge method [inline-methods] */
-    public jt1 X() {
-        return new jt1(this.p, this.q);
-    }
-
-    @Override // com.google.android.material.datepicker.DateSelector
-    public Collection r() {
+    public Collection w() {
         ArrayList arrayList = new ArrayList();
-        arrayList.add(new jt1(this.p, this.q));
+        arrayList.add(new j12(this.p, this.q));
         return arrayList;
     }
 
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        parcel.writeValue(this.p);
+        parcel.writeValue(this.q);
+    }
+
     @Override // com.google.android.material.datepicker.DateSelector
-    public View s(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle, CalendarConstraints calendarConstraints, wq1 wq1Var) {
-        View inflate = layoutInflater.inflate(o12.D, viewGroup, false);
-        TextInputLayout textInputLayout = (TextInputLayout) inflate.findViewById(b12.L);
-        TextInputLayout textInputLayout2 = (TextInputLayout) inflate.findViewById(b12.K);
+    public View x(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle, CalendarConstraints calendarConstraints, xy1 xy1Var) {
+        View inflate = layoutInflater.inflate(ya2.F, viewGroup, false);
+        TextInputLayout textInputLayout = (TextInputLayout) inflate.findViewById(la2.K);
+        TextInputLayout textInputLayout2 = (TextInputLayout) inflate.findViewById(la2.J);
         EditText editText = textInputLayout.getEditText();
         EditText editText2 = textInputLayout2.getEditText();
-        if (vb1.b()) {
+        Integer f = pi1.f(inflate.getContext(), m92.n);
+        if (f != null) {
+            editText.setHintTextColor(f.intValue());
+            editText2.setHintTextColor(f.intValue());
+        }
+        if (yg1.b()) {
             editText.setInputType(17);
             editText2.setInputType(17);
         }
-        this.n = inflate.getResources().getString(w12.G);
+        this.n = inflate.getResources().getString(gb2.H);
         SimpleDateFormat simpleDateFormat = this.t;
         boolean z = simpleDateFormat != null;
         if (!z) {
@@ -278,15 +290,11 @@ public class RangeDateSelector implements DateSelector<jt1> {
         String pattern = z ? simpleDateFormat2.toPattern() : p.h(inflate.getResources(), simpleDateFormat2);
         textInputLayout.setPlaceholderText(pattern);
         textInputLayout2.setPlaceholderText(pattern);
-        editText.addTextChangedListener(new a(pattern, simpleDateFormat2, textInputLayout, calendarConstraints, textInputLayout, textInputLayout2, wq1Var));
-        editText2.addTextChangedListener(new b(pattern, simpleDateFormat2, textInputLayout2, calendarConstraints, textInputLayout, textInputLayout2, wq1Var));
-        ea0.c(editText, editText2);
+        editText.addTextChangedListener(new a(pattern, simpleDateFormat2, textInputLayout, calendarConstraints, textInputLayout, textInputLayout2, xy1Var));
+        editText2.addTextChangedListener(new b(pattern, simpleDateFormat2, textInputLayout2, calendarConstraints, textInputLayout, textInputLayout2, xy1Var));
+        if (!cc0.a(inflate.getContext())) {
+            cc0.d(editText, editText2);
+        }
         return inflate;
-    }
-
-    @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i) {
-        parcel.writeValue(this.p);
-        parcel.writeValue(this.q);
     }
 }

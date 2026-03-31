@@ -1,14 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class z52 extends x70 {
-    float a = -1.0f;
+public final class z52 extends ic1 {
+    private final String c;
 
-    @Override // defpackage.x70
-    public void a(je2 je2Var, float f, float f2, float f3) {
-        je2Var.o(0.0f, f3 * f2, 180.0f, 180.0f - f);
-        float f4 = f3 * 2.0f * f2;
-        je2Var.a(0.0f, 0.0f, f4, f4, 180.0f, f);
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public z52(gn2 gn2Var) {
+        super(gn2Var, null);
+        k61.e(gn2Var, "primitive");
+        this.c = gn2Var.a() + "Array";
+    }
+
+    @Override // defpackage.gn2
+    public String a() {
+        return this.c;
     }
 }

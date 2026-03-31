@@ -1,27 +1,35 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.content.Context;
+import java.util.Iterator;
+import java.util.Set;
+import java.util.concurrent.CopyOnWriteArraySet;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class g80 {
-    public static final void a(z70 z70Var, Throwable th) {
-        try {
-            d80 d80Var = (d80) z70Var.b(d80.c);
-            if (d80Var != null) {
-                d80Var.q(z70Var, th);
-            } else {
-                f80.a(z70Var, th);
-            }
-        } catch (Throwable th2) {
-            f80.a(z70Var, b(th, th2));
+public final class g80 {
+    private final Set a = new CopyOnWriteArraySet();
+    private volatile Context b;
+
+    public final void a(ny1 ny1Var) {
+        k61.e(ny1Var, "listener");
+        Context context = this.b;
+        if (context != null) {
+            ny1Var.a(context);
         }
+        this.a.add(ny1Var);
     }
 
-    public static final Throwable b(Throwable th, Throwable th2) {
-        if (th == th2) {
-            return th;
+    public final void b() {
+        this.b = null;
+    }
+
+    public final void c(Context context) {
+        k61.e(context, "context");
+        this.b = context;
+        Iterator it = this.a.iterator();
+        while (it.hasNext()) {
+            ((ny1) it.next()).a(context);
         }
-        RuntimeException runtimeException = new RuntimeException("Exception while trying to handle coroutine exception", th2);
-        ak0.a(runtimeException, th);
-        return runtimeException;
     }
 }

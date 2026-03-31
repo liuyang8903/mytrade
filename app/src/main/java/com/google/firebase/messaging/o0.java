@@ -7,11 +7,11 @@ import android.content.ServiceConnection;
 import android.os.IBinder;
 import android.util.Log;
 import com.google.firebase.messaging.o0;
-import defpackage.bn2;
-import defpackage.dn2;
-import defpackage.e50;
-import defpackage.iq1;
-import defpackage.oi1;
+import defpackage.gz2;
+import defpackage.iz2;
+import defpackage.jy1;
+import defpackage.k60;
+import defpackage.wo1;
 import java.util.ArrayDeque;
 import java.util.Queue;
 import java.util.concurrent.ScheduledExecutorService;
@@ -19,7 +19,7 @@ import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class o0 implements ServiceConnection {
     private final Context a;
@@ -29,10 +29,10 @@ class o0 implements ServiceConnection {
     private l0 e;
     private boolean f;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         final Intent a;
-        private final dn2 b = new dn2();
+        private final iz2 b = new iz2();
 
         a(Intent intent) {
             this.a = intent;
@@ -51,9 +51,9 @@ class o0 implements ServiceConnection {
                     o0.a.b(o0.a.this);
                 }
             }, 20L, TimeUnit.SECONDS);
-            e().c(scheduledExecutorService, new iq1() { // from class: com.google.firebase.messaging.n0
-                @Override // defpackage.iq1
-                public final void a(bn2 bn2Var) {
+            e().c(scheduledExecutorService, new jy1() { // from class: com.google.firebase.messaging.n0
+                @Override // defpackage.jy1
+                public final void a(gz2 gz2Var) {
                     schedule.cancel(false);
                 }
             });
@@ -64,7 +64,7 @@ class o0 implements ServiceConnection {
             this.b.e(null);
         }
 
-        bn2 e() {
+        gz2 e() {
             return this.b.a();
         }
     }
@@ -74,7 +74,7 @@ class o0 implements ServiceConnection {
     }
 
     private static ScheduledThreadPoolExecutor a() {
-        ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = new ScheduledThreadPoolExecutor(1, new oi1("Firebase-FirebaseInstanceIdServiceConnection"));
+        ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = new ScheduledThreadPoolExecutor(1, new wo1("Firebase-FirebaseInstanceIdServiceConnection"));
         scheduledThreadPoolExecutor.setKeepAliveTime(40L, TimeUnit.SECONDS);
         scheduledThreadPoolExecutor.allowCoreThreadTimeOut(true);
         return scheduledThreadPoolExecutor;
@@ -125,7 +125,7 @@ class o0 implements ServiceConnection {
         } catch (SecurityException e) {
             Log.e("FirebaseMessaging", "Exception while binding the service", e);
         }
-        if (e50.b().a(this.a, this.b, this, 65)) {
+        if (k60.b().a(this.a, this.b, this, 65)) {
             return;
         }
         Log.e("FirebaseMessaging", "binding to the service failed");
@@ -133,7 +133,7 @@ class o0 implements ServiceConnection {
         b();
     }
 
-    synchronized bn2 d(Intent intent) {
+    synchronized gz2 d(Intent intent) {
         a aVar;
         try {
             if (Log.isLoggable("FirebaseMessaging", 3)) {

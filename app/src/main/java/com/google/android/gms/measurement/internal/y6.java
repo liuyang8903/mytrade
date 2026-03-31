@@ -2,12 +2,12 @@ package com.google.android.gms.measurement.internal;
 
 import android.app.Activity;
 import android.os.Bundle;
-import defpackage.ep3;
-import defpackage.kw1;
+import defpackage.h54;
+import defpackage.x42;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class y6 extends u3 {
     private volatile r6 c;
@@ -28,7 +28,7 @@ public final class y6 extends u3 {
     }
 
     private final r6 F(Activity activity) {
-        kw1.l(activity);
+        x42.l(activity);
         r6 r6Var = (r6) this.f.get(activity);
         if (r6Var == null) {
             r6 r6Var2 = new r6(null, t(activity.getClass(), "Activity"), this.a.N().r0());
@@ -56,7 +56,7 @@ public final class y6 extends u3 {
         long j2;
         h();
         boolean z2 = false;
-        boolean z3 = (r6Var2 != null && r6Var2.c == r6Var.c && ep3.a(r6Var2.b, r6Var.b) && ep3.a(r6Var2.a, r6Var.a)) ? false : true;
+        boolean z3 = (r6Var2 != null && r6Var2.c == r6Var.c && h54.a(r6Var2.b, r6Var.b) && h54.a(r6Var2.a, r6Var.a)) ? false : true;
         if (z && this.e != null) {
             z2 = true;
         }
@@ -226,9 +226,9 @@ public final class y6 extends u3 {
             java.lang.String r6 = r3.t(r6, r1)
         L54:
             java.lang.String r1 = r0.b
-            boolean r1 = defpackage.ep3.a(r1, r6)
+            boolean r1 = defpackage.h54.a(r1, r6)
             java.lang.String r0 = r0.a
-            boolean r0 = defpackage.ep3.a(r0, r5)
+            boolean r0 = defpackage.h54.a(r0, r5)
             if (r1 == 0) goto L75
             if (r0 != 0) goto L65
             goto L75

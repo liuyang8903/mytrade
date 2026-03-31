@@ -4,10 +4,10 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
-import defpackage.mh2;
-import defpackage.o01;
-import defpackage.t12;
-import defpackage.uq2;
+import defpackage.db2;
+import defpackage.g33;
+import defpackage.it2;
+import defpackage.y41;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
@@ -16,7 +16,7 @@ import java.util.Map;
 import java.util.Set;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class a {
     private static volatile a d;
@@ -31,11 +31,11 @@ public final class a {
 
     private Object d(Class cls, Set set) {
         Object obj;
-        if (uq2.h()) {
+        if (g33.h()) {
             try {
-                uq2.c(cls.getSimpleName());
+                g33.c(cls.getSimpleName());
             } catch (Throwable th) {
-                uq2.f();
+                g33.f();
                 throw th;
             }
         }
@@ -47,8 +47,8 @@ public final class a {
         } else {
             set.add(cls);
             try {
-                o01 o01Var = (o01) cls.getDeclaredConstructor(null).newInstance(null);
-                List<Class> a = o01Var.a();
+                y41 y41Var = (y41) cls.getDeclaredConstructor(null).newInstance(null);
+                List<Class> a = y41Var.a();
                 if (!a.isEmpty()) {
                     for (Class cls2 : a) {
                         if (!this.a.containsKey(cls2)) {
@@ -56,14 +56,14 @@ public final class a {
                         }
                     }
                 }
-                obj = o01Var.b(this.c);
+                obj = y41Var.b(this.c);
                 set.remove(cls);
                 this.a.put(cls, obj);
             } catch (Throwable th2) {
-                throw new mh2(th2);
+                throw new it2(th2);
             }
         }
-        uq2.f();
+        g33.f();
         return obj;
     }
 
@@ -84,25 +84,25 @@ public final class a {
     void a() {
         try {
             try {
-                uq2.c("Startup");
+                g33.c("Startup");
                 b(this.c.getPackageManager().getProviderInfo(new ComponentName(this.c.getPackageName(), InitializationProvider.class.getName()), ChatMessage.IS_IMAGE).metaData);
             } catch (PackageManager.NameNotFoundException e2) {
-                throw new mh2(e2);
+                throw new it2(e2);
             }
         } finally {
-            uq2.f();
+            g33.f();
         }
     }
 
     void b(Bundle bundle) {
-        String string = this.c.getString(t12.a);
+        String string = this.c.getString(db2.a);
         if (bundle != null) {
             try {
                 HashSet hashSet = new HashSet();
                 for (String str : bundle.keySet()) {
                     if (string.equals(bundle.getString(str, null))) {
                         Class<?> cls = Class.forName(str);
-                        if (o01.class.isAssignableFrom(cls)) {
+                        if (y41.class.isAssignableFrom(cls)) {
                             this.b.add(cls);
                         }
                     }
@@ -112,7 +112,7 @@ public final class a {
                     d((Class) it.next(), hashSet);
                 }
             } catch (ClassNotFoundException e2) {
-                throw new mh2(e2);
+                throw new it2(e2);
             }
         }
     }

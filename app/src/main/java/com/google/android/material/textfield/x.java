@@ -3,10 +3,10 @@ package com.google.android.material.textfield;
 import android.text.method.PasswordTransformationMethod;
 import android.view.View;
 import android.widget.EditText;
-import defpackage.t02;
-import defpackage.w12;
+import defpackage.da2;
+import defpackage.gb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class x extends s {
     private int e;
@@ -15,7 +15,7 @@ class x extends s {
 
     x(r rVar, int i) {
         super(rVar);
-        this.e = t02.a;
+        this.e = da2.a;
         this.g = new View.OnClickListener() { // from class: com.google.android.material.textfield.w
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
@@ -63,7 +63,7 @@ class x extends s {
 
     @Override // com.google.android.material.textfield.s
     int c() {
-        return w12.X;
+        return gb2.a0;
     }
 
     @Override // com.google.android.material.textfield.s

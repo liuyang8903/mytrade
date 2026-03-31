@@ -1,34 +1,30 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.fido.fido2.api.common.zzad;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ds3 implements ks3 {
-    private final ks3[] a;
-
-    ds3(ks3... ks3VarArr) {
-        this.a = ks3VarArr;
-    }
-
-    @Override // defpackage.ks3
-    public final js3 a(Class cls) {
-        ks3[] ks3VarArr = this.a;
-        for (int i = 0; i < 2; i++) {
-            ks3 ks3Var = ks3VarArr[i];
-            if (ks3Var.b(cls)) {
-                return ks3Var.a(cls);
+public final class ds3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        boolean z = false;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            if (oi2.v(C) != 1) {
+                oi2.K(parcel, C);
+            } else {
+                z = oi2.w(parcel, C);
             }
         }
-        throw new UnsupportedOperationException("No factory is available for message type: ".concat(cls.getName()));
+        oi2.u(parcel, L);
+        return new zzad(z);
     }
 
-    @Override // defpackage.ks3
-    public final boolean b(Class cls) {
-        ks3[] ks3VarArr = this.a;
-        for (int i = 0; i < 2; i++) {
-            if (ks3VarArr[i].b(cls)) {
-                return true;
-            }
-        }
-        return false;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new zzad[i];
     }
 }

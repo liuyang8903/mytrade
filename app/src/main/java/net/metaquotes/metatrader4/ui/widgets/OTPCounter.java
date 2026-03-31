@@ -7,16 +7,15 @@ import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.of1;
-import defpackage.ro0;
-import defpackage.u10;
+import defpackage.ml1;
+import defpackage.ms0;
+import defpackage.u20;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.terminal.a;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class OTPCounter extends View {
-    private static int A;
     private static float s;
     private static float t;
     private static float u;
@@ -43,27 +42,25 @@ public class OTPCounter extends View {
 
     private void b() {
         try {
-            w = getResources().getColor(R.color.otp_background);
-            A = getResources().getColor(R.color.otp_progress_border);
-            z = getResources().getColor(R.color.otp_progress_los);
-            y = getResources().getColor(R.color.otp_progress);
-            x = getResources().getColor(R.color.otp_text);
+            z = getResources().getColor(R.color.otp_progress_border);
+            y = getResources().getColor(R.color.otp_progress_los);
+            x = getResources().getColor(R.color.otp_progress);
+            w = getResources().getColor(R.color.otp_text);
             float f = getResources().getDisplayMetrics().scaledDensity;
-            if (of1.j()) {
+            if (ml1.j()) {
                 s = f * 28.0f;
             } else {
                 s = f * 35.0f;
             }
-            this.r = new u10(getContext()).c(R.drawable.ic_otp_logo, R.color.otp_progress);
-            t = of1.a() * 8.0f;
-            v = of1.a() * 6.0f;
-            u = of1.a() * 2.0f;
+            this.r = new u20(getContext()).c(R.drawable.ic_otp_logo, R.color.otp_progress);
+            t = ml1.a() * 8.0f;
+            v = ml1.a() * 6.0f;
+            u = ml1.a() * 2.0f;
         } catch (NullPointerException unused) {
-            w = -1;
-            A = -1;
             z = -1;
-            y = -16777216;
-            x = -1;
+            y = -1;
+            x = -16777216;
+            w = -1;
             s = 35.0f;
             t = 8.0f;
             v = 7.0f;
@@ -98,8 +95,6 @@ public class OTPCounter extends View {
             return;
         }
         this.m.setAntiAlias(true);
-        this.m.setColor(w);
-        canvas.drawRect(0.0f, 0.0f, canvas.getWidth(), canvas.getHeight(), this.m);
         this.m.setStyle(Paint.Style.STROKE);
         this.m.setStrokeJoin(Paint.Join.ROUND);
         this.m.setStrokeCap(Paint.Cap.ROUND);
@@ -111,26 +106,26 @@ public class OTPCounter extends View {
         RectF rectF2 = this.n;
         rectF2.top = f / 2.0f;
         rectF2.bottom = canvas.getHeight() - (t / 2.0f);
-        this.m.setColor(A);
+        this.m.setColor(z);
         this.m.setStrokeWidth(t);
         canvas.drawArc(this.n, 135.0f, 270.0f, false, this.m);
-        this.m.setColor(z);
+        this.m.setColor(y);
         this.m.setStrokeWidth(v);
         canvas.drawArc(this.n, 135.0f, 270.0f, false, this.m);
-        this.m.setColor(y);
+        this.m.setColor(x);
         this.m.setStrokeWidth(u);
         canvas.drawArc(this.n, 135.0f, (this.p / 1000.0f) * 270.0f, false, this.m);
         String str = this.o;
         if (str != null && !str.isEmpty()) {
-            this.m.setColor(x);
+            this.m.setColor(w);
             this.m.setTextSize(s);
             this.m.setStyle(Paint.Style.FILL);
-            this.m.setTypeface(ro0.a(1, getContext()));
+            this.m.setTypeface(ms0.a(1, getContext()));
             canvas.drawText(this.o, (canvas.getWidth() / 2) - (this.m.measureText(this.o) / 2.0f), (canvas.getHeight() / 2) + this.m.descent(), this.m);
         }
         if (this.r != null) {
             float width2 = (float) ((this.n.width() / 2.0f) + ((this.n.width() / 2.0f) * Math.sin(45.0d)));
-            float a = of1.a() * 6.0f;
+            float a = ml1.a() * 6.0f;
             this.r.setBounds((int) (((canvas.getWidth() / 2.0f) - (this.r.getIntrinsicWidth() / 2.0f)) + a), (int) ((width2 - (this.r.getIntrinsicHeight() / 2.0f)) + a), (int) (((canvas.getWidth() / 2.0f) + (this.r.getIntrinsicWidth() / 2.0f)) - a), (int) ((width2 + (this.r.getIntrinsicHeight() / 2.0f)) - a));
             this.r.draw(canvas);
         }

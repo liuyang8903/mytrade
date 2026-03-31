@@ -1,51 +1,22 @@
 package defpackage;
 
-import android.app.Notification;
+import android.content.Context;
+import android.net.Uri;
+import android.os.Build;
+import androidx.core.content.FileProvider;
+import java.io.File;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class gp0 {
-    private final int a;
-    private final int b;
-    private final Notification c;
-
-    public gp0(int i, Notification notification, int i2) {
-        this.a = i;
-        this.c = notification;
-        this.b = i2;
-    }
-
-    public int a() {
-        return this.b;
-    }
-
-    public Notification b() {
-        return this.c;
-    }
-
-    public int c() {
-        return this.a;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public abstract class gp0 {
+    public static Uri a(Context context, String str, File file) {
+        if (!"Huawei".equalsIgnoreCase(Build.MANUFACTURER) || Build.VERSION.SDK_INT >= 24) {
+            return FileProvider.h(context, str, file);
         }
-        if (obj == null || gp0.class != obj.getClass()) {
-            return false;
+        try {
+            return FileProvider.h(context, str, file);
+        } catch (IllegalArgumentException unused) {
+            return Uri.fromFile(file);
         }
-        gp0 gp0Var = (gp0) obj;
-        if (this.a == gp0Var.a && this.b == gp0Var.b) {
-            return this.c.equals(gp0Var.c);
-        }
-        return false;
-    }
-
-    public int hashCode() {
-        return (((this.a * 31) + this.b) * 31) + this.c.hashCode();
-    }
-
-    public String toString() {
-        return "ForegroundInfo{mNotificationId=" + this.a + ", mForegroundServiceType=" + this.b + ", mNotification=" + this.c + '}';
     }
 }

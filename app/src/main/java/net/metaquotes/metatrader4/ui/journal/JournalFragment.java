@@ -19,15 +19,15 @@ import android.widget.ListView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.e62;
-import defpackage.f53;
-import defpackage.mb2;
-import defpackage.of1;
-import defpackage.s31;
-import defpackage.u10;
-import defpackage.w81;
-import defpackage.yj0;
-import defpackage.z81;
+import defpackage.be1;
+import defpackage.hl3;
+import defpackage.jg2;
+import defpackage.lm0;
+import defpackage.lm2;
+import defpackage.m81;
+import defpackage.ml1;
+import defpackage.u20;
+import defpackage.yd1;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -40,20 +40,20 @@ import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.ui.journal.JournalFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
     private TextView J0;
     private byte[] K0;
-    private s31 L0;
+    private m81 L0;
     private d M0;
     private FileObserver N0;
     private String O0;
     private String P0;
-    e62 Q0;
+    jg2 Q0;
     private final ArrayList R0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends FileObserver {
         final /* synthetic */ Activity a;
 
@@ -65,7 +65,7 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ void b() {
-            JournalFragment.this.T2();
+            JournalFragment.this.U2();
         }
 
         @Override // android.os.FileObserver
@@ -83,7 +83,7 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends FileObserver {
         b(String str) {
             super(str);
@@ -91,7 +91,7 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
 
         /* JADX INFO: Access modifiers changed from: private */
         public /* synthetic */ void b() {
-            JournalFragment.this.U2();
+            JournalFragment.this.V2();
         }
 
         @Override // android.os.FileObserver
@@ -109,26 +109,26 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements f53.a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c implements hl3.a {
         c() {
         }
 
-        @Override // f53.a
+        @Override // hl3.a
         public void a(int i) {
-            w81 w81Var;
-            if (i < 0 || i >= JournalFragment.this.R0.size() || (w81Var = (w81) JournalFragment.this.R0.get(i)) == null) {
+            yd1 yd1Var;
+            if (i < 0 || i >= JournalFragment.this.R0.size() || (yd1Var = (yd1) JournalFragment.this.R0.get(i)) == null) {
                 return;
             }
             if (JournalFragment.this.M0 != null) {
                 JournalFragment.this.M0.a(i);
             }
-            JournalFragment.this.Q2(w81Var.c());
-            JournalFragment.this.S2(w81Var);
+            JournalFragment.this.R2(yd1Var.c());
+            JournalFragment.this.T2(yd1Var);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class d extends BaseAdapter {
         private final WeakReference m;
         private final Calendar n;
@@ -166,19 +166,19 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
 
         @Override // android.widget.Adapter
         public View getView(int i, View view, ViewGroup viewGroup) {
-            w81 w81Var;
+            yd1 yd1Var;
             if (view == null) {
                 view = ((LayoutInflater) ((Context) this.m.get()).getSystemService("layout_inflater")).inflate(R.layout.record_sorting_field, viewGroup, false);
             }
-            if (view == null || (w81Var = (w81) getItem(i)) == null) {
+            if (view == null || (yd1Var = (yd1) getItem(i)) == null) {
                 return null;
             }
             TextView textView = (TextView) view.findViewById(R.id.title);
             if (textView != null) {
-                if (this.n.equals(w81Var.a())) {
+                if (this.n.equals(yd1Var.a())) {
                     textView.setText(R.string.today);
                 } else {
-                    textView.setText(w81Var.b());
+                    textView.setText(yd1Var.b());
                 }
             }
             ImageView imageView = (ImageView) view.findViewById(R.id.check);
@@ -200,23 +200,23 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
         this.R0 = new ArrayList();
     }
 
-    private w81 N2() {
+    private yd1 O2() {
         int size = this.R0.size();
         while (true) {
             int i = size - 1;
             if (size <= 0) {
-                return (w81) this.R0.get(0);
+                return (yd1) this.R0.get(0);
             }
-            w81 w81Var = (w81) this.R0.get(i);
-            if (w81Var != null && DateUtils.isToday(w81Var.a().getTime().getTime())) {
-                return w81Var;
+            yd1 yd1Var = (yd1) this.R0.get(i);
+            if (yd1Var != null && DateUtils.isToday(yd1Var.a().getTime().getTime())) {
+                return yd1Var;
             }
             size = i;
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void O2(ScrollView scrollView) {
+    public /* synthetic */ void P2(ScrollView scrollView) {
         TextView textView;
         if (scrollView == null || (textView = this.J0) == null) {
             return;
@@ -224,7 +224,7 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
         scrollView.scrollTo(0, textView.getHeight() - scrollView.getHeight());
     }
 
-    private String P2(String str) {
+    private String Q2(String str) {
         View s0 = s0();
         if (str != null && s0 != null) {
             View findViewById = s0.findViewById(R.id.log_is_cut);
@@ -273,7 +273,7 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void Q2(String str) {
+    public void R2(String str) {
         FileObserver fileObserver = this.N0;
         if (fileObserver != null) {
             fileObserver.stopWatching();
@@ -285,46 +285,46 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
             this.N0 = bVar;
             bVar.startWatching();
         }
-        U2();
+        V2();
     }
 
-    private void R2() {
-        this.Q0.d(of1.j() ? R.id.content_dialog : R.id.content, R.id.nav_send_description, new mb2(this.O0, p0(R.string.log_describe_problem, 20), 20).b());
+    private void S2() {
+        this.Q0.d(ml1.j() ? R.id.content_dialog : R.id.content, R.id.nav_send_description, new lm2(this.O0, p0(R.string.log_describe_problem, 20), 20).b());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void S2(w81 w81Var) {
+    public void T2(yd1 yd1Var) {
         GregorianCalendar gregorianCalendar = new GregorianCalendar();
         GregorianCalendar gregorianCalendar2 = new GregorianCalendar(gregorianCalendar.get(1), gregorianCalendar.get(2), gregorianCalendar.get(5));
         FragmentActivity H = H();
         Resources resources = H == null ? null : H.getResources();
-        if (w81Var == null) {
+        if (yd1Var == null) {
             this.P0 = null;
-        } else if (!gregorianCalendar2.equals(w81Var.a()) || resources == null) {
-            this.P0 = w81Var.b();
+        } else if (!gregorianCalendar2.equals(yd1Var.a()) || resources == null) {
+            this.P0 = yd1Var.b();
         } else {
             this.P0 = resources.getString(R.string.today);
         }
-        y2(this.P0);
+        z2(this.P0);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void U2() {
+    public void V2() {
         ScrollView scrollView;
         TextView textView;
-        String P2 = P2(this.O0);
-        if (of1.j()) {
-            s31 s31Var = this.L0;
-            if (s31Var != null) {
-                s31Var.a(P2);
+        String Q2 = Q2(this.O0);
+        if (ml1.j()) {
+            m81 m81Var = this.L0;
+            if (m81Var != null) {
+                m81Var.a(Q2);
                 return;
             }
             return;
         }
         TextView textView2 = this.J0;
         if (textView2 != null) {
-            if (P2 != null) {
-                textView2.setText(P2.replace('\t', ' '));
+            if (Q2 != null) {
+                textView2.setText(Q2.replace('\t', ' '));
             } else {
                 textView2.setText("file is unavailable");
             }
@@ -336,10 +336,10 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
         scrollView.scrollTo(0, textView.getHeight() - scrollView.getHeight());
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void O0(Bundle bundle) {
         super.O0(bundle);
-        B2();
+        C2();
         FragmentActivity H = H();
         new a(Journal.getLogPath(), H).startWatching();
         if (H != null) {
@@ -349,20 +349,20 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
 
     @Override // androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        return of1.j() ? layoutInflater.inflate(R.layout.fragment_journal_wide, viewGroup, false) : layoutInflater.inflate(R.layout.fragment_journal, viewGroup, false);
+        return ml1.j() ? layoutInflater.inflate(R.layout.fragment_journal_wide, viewGroup, false) : layoutInflater.inflate(R.layout.fragment_journal, viewGroup, false);
     }
 
-    public void T2() {
+    public void U2() {
         this.R0.clear();
-        this.R0.addAll(new z81().c());
+        this.R0.addAll(new be1().c());
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void V0() {
         super.V0();
-        Toolbar s2 = s2();
-        if (s2 != null) {
-            s2.setMenuLayout(null);
+        Toolbar t2 = t2();
+        if (t2 != null) {
+            t2.setMenuLayout(null);
         }
     }
 
@@ -373,22 +373,22 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
             return false;
         }
         switch (menuItem.getItemId()) {
-            case R.id.send_log /* 2131362944 */:
-                R2();
+            case R.id.send_log /* 2131362986 */:
+                S2();
                 break;
-            case R.id.show_logs_list /* 2131362985 */:
+            case R.id.show_logs_list /* 2131363029 */:
                 View findViewById = H.findViewById(R.id.show_logs_list);
-                f53 f53Var = new f53(H);
+                hl3 hl3Var = new hl3(H);
                 d dVar = this.M0;
                 if (dVar != null) {
-                    f53Var.a(dVar);
+                    hl3Var.a(dVar);
                 }
-                f53Var.b(new c());
-                E2(f53Var, findViewById);
+                hl3Var.b(new c());
+                F2(hl3Var, findViewById);
                 return true;
-            case R.id.show_logs_reload /* 2131362986 */:
+            case R.id.show_logs_reload /* 2131363030 */:
                 Journal.flush();
-                U2();
+                V2();
                 return true;
         }
         return super.c1(menuItem);
@@ -402,66 +402,74 @@ public class JournalFragment extends net.metaquotes.metatrader4.ui.journal.a {
             return;
         }
         final ScrollView scrollView = (ScrollView) s0.findViewById(R.id.scroll);
-        s0.post(new Runnable() { // from class: o31
+        s0.post(new Runnable() { // from class: i81
             @Override // java.lang.Runnable
             public final void run() {
-                JournalFragment.this.O2(scrollView);
+                JournalFragment.this.P2(scrollView);
             }
         });
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        A2(i0().getString(R.string.menu_journal));
-        y2(this.P0);
-        B2();
+        B2(i0().getString(R.string.menu_journal));
+        z2(this.P0);
+        C2();
         Journal.flush();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
-        if (of1.j()) {
+        if (ml1.j()) {
             ListView listView = (ListView) view.findViewById(R.id.log_view);
-            s31 s31Var = new s31(R1());
-            this.L0 = s31Var;
-            listView.setAdapter((ListAdapter) s31Var);
-            Toolbar s2 = s2();
-            if (s2 != null) {
-                s2.setVisibility(8);
-                s2.setMenuLayout((ViewGroup) Q1().findViewById(R.id.bottom_menu));
+            m81 m81Var = new m81(R1());
+            this.L0 = m81Var;
+            listView.setAdapter((ListAdapter) m81Var);
+            net.metaquotes.metatrader4.ui.a.l(listView).c().a();
+            Toolbar t2 = t2();
+            if (t2 != null) {
+                t2.setVisibility(8);
+                t2.setMenuLayout((ViewGroup) Q1().findViewById(R.id.bottom_menu));
             }
         } else {
-            this.J0 = (TextView) view.findViewById(R.id.log_view);
-        }
-        T2();
-        if (!this.R0.isEmpty()) {
-            w81 N2 = N2();
-            if (this.M0 != null) {
-                this.M0.a(N2 != null ? this.R0.indexOf(N2) : 0);
-            }
-            if (N2 != null) {
-                S2(N2);
-                Q2(N2.c());
-            }
+            TextView textView = (TextView) view.findViewById(R.id.log_view);
+            this.J0 = textView;
+            net.metaquotes.metatrader4.ui.a.l(textView).c().a();
         }
         U2();
-        yj0.b.JOURNAL.b();
+        if (!this.R0.isEmpty()) {
+            yd1 O2 = O2();
+            if (this.M0 != null) {
+                this.M0.a(O2 != null ? this.R0.indexOf(O2) : 0);
+            }
+            if (O2 != null) {
+                T2(O2);
+                R2(O2.c());
+            }
+        }
+        V2();
+        lm0.b.JOURNAL.e();
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        u10 u10Var = new u10(q2());
-        int i = of1.j() ? R.color.gray_6 : R.color.toolbar_icon_selector;
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        u20 u20Var = new u20(r2());
+        int i = ml1.j() ? R.color.gray_6 : R.color.toolbar_icon_selector;
         MenuItem add = menu.add(0, R.id.send_log, 0, R.string.send_log);
-        add.setIcon(u10Var.c(R.drawable.ic_send_mail, i));
+        add.setIcon(u20Var.c(R.drawable.ic_send_mail, i));
         add.setShowAsAction(2);
         MenuItem add2 = menu.add(0, R.id.show_logs_list, 0, R.string.show_log_list);
-        add2.setIcon(u10Var.c(R.drawable.ic_menu_period_day, i));
+        add2.setIcon(u20Var.c(R.drawable.ic_menu_period_day, i));
         add2.setShowAsAction(2);
         MenuItem add3 = menu.add(0, R.id.show_logs_reload, 0, R.string.refresh);
-        add3.setIcon(u10Var.c(R.drawable.ic_update, i));
+        add3.setIcon(u20Var.c(R.drawable.ic_update, i));
         add3.setShowAsAction(2);
     }
 }

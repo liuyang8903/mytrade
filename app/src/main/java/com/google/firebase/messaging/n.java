@@ -8,25 +8,25 @@ import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.text.TextUtils;
 import android.util.Log;
-import defpackage.as2;
-import defpackage.gi0;
-import defpackage.gj0;
-import defpackage.km0;
-import defpackage.mn2;
-import defpackage.qx1;
-import defpackage.re1;
-import defpackage.rr2;
-import defpackage.s4;
-import defpackage.se1;
+import defpackage.i43;
+import defpackage.m4;
+import defpackage.pk1;
+import defpackage.pz2;
+import defpackage.q43;
+import defpackage.qk1;
+import defpackage.tk0;
+import defpackage.tl0;
+import defpackage.u62;
+import defpackage.vp0;
 import java.util.concurrent.ExecutionException;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class n {
     static void A(String str, Bundle bundle) {
         try {
-            km0.k();
+            vp0.k();
             if (bundle == null) {
                 bundle = new Bundle();
             }
@@ -74,9 +74,9 @@ public abstract class n {
             if (Log.isLoggable("FirebaseMessaging", 3)) {
                 Log.d("FirebaseMessaging", "Logging to scion event=" + str + " scionPayload=" + bundle2);
             }
-            s4 s4Var = (s4) km0.k().i(s4.class);
-            if (s4Var != null) {
-                s4Var.a("fcm", str, bundle2);
+            m4 m4Var = (m4) vp0.k().i(m4.class);
+            if (m4Var != null) {
+                m4Var.a("fcm", str, bundle2);
             } else {
                 Log.w("FirebaseMessaging", "Unable to log event: analytics library is missing");
             }
@@ -96,21 +96,21 @@ public abstract class n {
             }
             return;
         }
-        s4 s4Var = (s4) km0.k().i(s4.class);
+        m4 m4Var = (m4) vp0.k().i(m4.class);
         if (Log.isLoggable("FirebaseMessaging", 3)) {
             Log.d("FirebaseMessaging", "Received event with track-conversion=true. Setting user property and reengagement event");
         }
-        if (s4Var == null) {
+        if (m4Var == null) {
             Log.w("FirebaseMessaging", "Unable to set user property for conversion tracking:  analytics library is missing");
             return;
         }
         String string = bundle.getString("google.c.a.c_id");
-        s4Var.b("fcm", "_ln", string);
+        m4Var.b("fcm", "_ln", string);
         Bundle bundle2 = new Bundle();
         bundle2.putString("source", "Firebase");
         bundle2.putString("medium", "notification");
         bundle2.putString("campaign", string);
-        s4Var.a("fcm", "_cmp", bundle2);
+        m4Var.a("fcm", "_cmp", bundle2);
     }
 
     public static boolean C(Intent intent) {
@@ -138,8 +138,8 @@ public abstract class n {
         ApplicationInfo applicationInfo;
         Bundle bundle;
         try {
-            km0.k();
-            Context j = km0.k().j();
+            vp0.k();
+            Context j = vp0.k().j();
             SharedPreferences sharedPreferences = j.getSharedPreferences("com.google.firebase.messaging", 0);
             if (sharedPreferences.contains("export_to_big_query")) {
                 return sharedPreferences.getBoolean("export_to_big_query", false);
@@ -158,7 +158,7 @@ public abstract class n {
         }
     }
 
-    static re1 b(re1.b bVar, Intent intent) {
+    static pk1 b(pk1.b bVar, Intent intent) {
         if (intent == null) {
             return null;
         }
@@ -166,7 +166,7 @@ public abstract class n {
         if (extras == null) {
             extras = Bundle.EMPTY;
         }
-        re1.a j = re1.p().n(s(extras)).e(bVar).f(f(extras)).i(o()).l(re1.d.ANDROID).h(m(extras)).j(k(extras));
+        pk1.a j = pk1.p().n(s(extras)).e(bVar).f(f(extras)).i(o()).l(pk1.d.ANDROID).h(m(extras)).j(k(extras));
         String h = h(extras);
         if (h != null) {
             j.g(h);
@@ -212,7 +212,7 @@ public abstract class n {
             return string;
         }
         try {
-            return (String) mn2.a(com.google.firebase.installations.c.q(km0.k()).getId());
+            return (String) pz2.a(com.google.firebase.installations.c.q(vp0.k()).getId());
         } catch (InterruptedException | ExecutionException e) {
             throw new RuntimeException(e);
         }
@@ -250,8 +250,8 @@ public abstract class n {
         return bundle.getString("google.c.a.ts");
     }
 
-    static re1.c m(Bundle bundle) {
-        return (bundle == null || !p.t(bundle)) ? re1.c.DATA_MESSAGE : re1.c.DISPLAY_NOTIFICATION;
+    static pk1.c m(Bundle bundle) {
+        return (bundle == null || !p.t(bundle)) ? pk1.c.DATA_MESSAGE : pk1.c.DISPLAY_NOTIFICATION;
     }
 
     static String n(Bundle bundle) {
@@ -259,7 +259,7 @@ public abstract class n {
     }
 
     static String o() {
-        return km0.k().j().getPackageName();
+        return vp0.k().j().getPackageName();
     }
 
     static int p(Bundle bundle) {
@@ -281,7 +281,7 @@ public abstract class n {
                 Log.w("FirebaseMessaging", "error parsing project number", e);
             }
         }
-        km0 k = km0.k();
+        vp0 k = vp0.k();
         String d = k.m().d();
         if (d != null) {
             try {
@@ -368,26 +368,26 @@ public abstract class n {
             A("_nr", intent.getExtras());
         }
         if (C(intent)) {
-            z(re1.b.MESSAGE_DELIVERED, intent, FirebaseMessaging.p());
+            z(pk1.b.MESSAGE_DELIVERED, intent, FirebaseMessaging.p());
         }
     }
 
-    private static void z(re1.b bVar, Intent intent, as2 as2Var) {
-        if (as2Var == null) {
+    private static void z(pk1.b bVar, Intent intent, q43 q43Var) {
+        if (q43Var == null) {
             Log.e("FirebaseMessaging", "TransportFactory is null. Skip exporting message delivery metrics to Big Query");
             return;
         }
-        re1 b = b(bVar, intent);
+        pk1 b = b(bVar, intent);
         if (b == null) {
             return;
         }
         try {
-            as2Var.a("FCM_CLIENT_EVENT_LOGGING", se1.class, gi0.b("proto"), new rr2() { // from class: qe1
-                @Override // defpackage.rr2
+            q43Var.a("FCM_CLIENT_EVENT_LOGGING", qk1.class, tk0.b("proto"), new i43() { // from class: ok1
+                @Override // defpackage.i43
                 public final Object apply(Object obj) {
-                    return ((se1) obj).c();
+                    return ((qk1) obj).c();
                 }
-            }).a(gj0.e(se1.b().b(b).a(), qx1.b(Integer.valueOf(intent.getIntExtra("google.product_id", 111881503)))));
+            }).a(tl0.e(qk1.b().b(b).a(), u62.b(Integer.valueOf(intent.getIntExtra("google.product_id", 111881503)))));
         } catch (RuntimeException e) {
             Log.w("FirebaseMessaging", "Failed to send big query analytics payload.", e);
         }

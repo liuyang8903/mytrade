@@ -1,31 +1,34 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.moduleinstall.ModuleAvailabilityResponse;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ul3 implements Runnable {
-    final /* synthetic */ gn3 m;
-
-    ul3(gn3 gn3Var) {
-        this.m = gn3Var;
-    }
-
-    @Override // java.lang.Runnable
-    public final void run() {
-        Object obj;
-        gq1 gq1Var;
-        gq1 gq1Var2;
-        obj = this.m.b;
-        synchronized (obj) {
-            try {
-                gn3 gn3Var = this.m;
-                gq1Var = gn3Var.c;
-                if (gq1Var != null) {
-                    gq1Var2 = gn3Var.c;
-                    gq1Var2.c();
-                }
-            } catch (Throwable th) {
-                throw th;
+public final class ul3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        boolean z = false;
+        int i = 0;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                z = oi2.w(parcel, C);
+            } else if (v != 2) {
+                oi2.K(parcel, C);
+            } else {
+                i = oi2.E(parcel, C);
             }
         }
+        oi2.u(parcel, L);
+        return new ModuleAvailabilityResponse(z, i);
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new ModuleAvailabilityResponse[i];
     }
 }

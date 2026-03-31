@@ -3,10 +3,10 @@ package com.google.android.gms.fido.u2f.api.common;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.google.android.gms.common.internal.safeparcel.AbstractSafeParcelable;
-import defpackage.kw1;
-import defpackage.z72;
+import defpackage.pi2;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Deprecated
 /* loaded from: classes.dex */
 public class ChannelIdValue extends AbstractSafeParcelable {
@@ -18,7 +18,7 @@ public class ChannelIdValue extends AbstractSafeParcelable {
     private final String n;
     private final String o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public enum ChannelIdValueType implements Parcelable {
         ABSENT(0),
         STRING(1),
@@ -42,7 +42,7 @@ public class ChannelIdValue extends AbstractSafeParcelable {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(int i) {
             super(String.format("ChannelIdValueType %s not supported", Integer.valueOf(i)));
@@ -55,21 +55,13 @@ public class ChannelIdValue extends AbstractSafeParcelable {
         this.n = null;
     }
 
-    public static ChannelIdValueType h0(int i) {
+    public static ChannelIdValueType p0(int i) {
         for (ChannelIdValueType channelIdValueType : ChannelIdValueType.values()) {
             if (i == channelIdValueType.m) {
                 return channelIdValueType;
             }
         }
         throw new a(i);
-    }
-
-    public String c0() {
-        return this.o;
-    }
-
-    public String d0() {
-        return this.n;
     }
 
     public boolean equals(Object obj) {
@@ -96,10 +88,6 @@ public class ChannelIdValue extends AbstractSafeParcelable {
         return this.o.equals(channelIdValue.o);
     }
 
-    public int g0() {
-        return this.m.m;
-    }
-
     public int hashCode() {
         int i;
         int hashCode;
@@ -118,18 +106,30 @@ public class ChannelIdValue extends AbstractSafeParcelable {
         return i + hashCode;
     }
 
+    public String m0() {
+        return this.o;
+    }
+
+    public String n0() {
+        return this.n;
+    }
+
+    public int o0() {
+        return this.m.m;
+    }
+
     @Override // android.os.Parcelable
     public void writeToParcel(Parcel parcel, int i) {
-        int a2 = z72.a(parcel);
-        z72.l(parcel, 2, g0());
-        z72.t(parcel, 3, d0(), false);
-        z72.t(parcel, 4, c0(), false);
-        z72.b(parcel, a2);
+        int a2 = pi2.a(parcel);
+        pi2.l(parcel, 2, o0());
+        pi2.t(parcel, 3, n0(), false);
+        pi2.t(parcel, 4, m0(), false);
+        pi2.b(parcel, a2);
     }
 
     ChannelIdValue(int i, String str, String str2) {
         try {
-            this.m = h0(i);
+            this.m = p0(i);
             this.n = str;
             this.o = str2;
         } catch (a e) {
@@ -138,7 +138,7 @@ public class ChannelIdValue extends AbstractSafeParcelable {
     }
 
     private ChannelIdValue(String str) {
-        this.n = (String) kw1.l(str);
+        this.n = (String) x42.l(str);
         this.m = ChannelIdValueType.STRING;
         this.o = null;
     }

@@ -1,58 +1,84 @@
 package defpackage;
 
-import java.util.NoSuchElementException;
+import android.content.Context;
+import android.graphics.drawable.BitmapDrawable;
+import android.util.LruCache;
+import defpackage.kj1;
+import java.lang.ref.SoftReference;
+import java.util.Collections;
+import java.util.HashSet;
+import java.util.Set;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class ld3 extends bf3 {
-    private final int m;
-    private int n;
+public class ld3 {
+    private LruCache a;
+    private Set b;
 
-    protected ld3(int i, int i2) {
-        ed3.b(i2, i, "index");
-        this.m = i;
-        this.n = i2;
-    }
-
-    protected abstract Object b(int i);
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final boolean hasNext() {
-        return this.n < this.m;
-    }
-
-    @Override // java.util.ListIterator
-    public final boolean hasPrevious() {
-        return this.n > 0;
-    }
-
-    @Override // java.util.Iterator, java.util.ListIterator
-    public final Object next() {
-        if (!hasNext()) {
-            throw new NoSuchElementException();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends LruCache {
+        a(int i) {
+            super(i);
         }
-        int i = this.n;
-        this.n = i + 1;
-        return b(i);
-    }
 
-    @Override // java.util.ListIterator
-    public final int nextIndex() {
-        return this.n;
-    }
-
-    @Override // java.util.ListIterator
-    public final Object previous() {
-        if (!hasPrevious()) {
-            throw new NoSuchElementException();
+        /* JADX INFO: Access modifiers changed from: protected */
+        @Override // android.util.LruCache
+        /* renamed from: a, reason: merged with bridge method [inline-methods] */
+        public void entryRemoved(boolean z, String str, BitmapDrawable bitmapDrawable, BitmapDrawable bitmapDrawable2) {
+            ld3.this.b.add(new SoftReference(bitmapDrawable.getBitmap()));
         }
-        int i = this.n - 1;
-        this.n = i;
-        return b(i);
+
+        /* JADX INFO: Access modifiers changed from: protected */
+        @Override // android.util.LruCache
+        /* renamed from: b, reason: merged with bridge method [inline-methods] */
+        public int sizeOf(String str, BitmapDrawable bitmapDrawable) {
+            int e = ld3.e(bitmapDrawable) / Segment.SHARE_MINIMUM;
+            if (e == 0) {
+                return 1;
+            }
+            return e;
+        }
     }
 
-    @Override // java.util.ListIterator
-    public final int previousIndex() {
-        return this.n - 1;
+    public ld3(Context context) {
+        f(context);
+    }
+
+    public static int e(BitmapDrawable bitmapDrawable) {
+        return bitmapDrawable.getBitmap().getAllocationByteCount();
+    }
+
+    private void f(Context context) {
+        this.b = Collections.synchronizedSet(new HashSet());
+        kj1 a2 = new kj1.a(context).a();
+        int a3 = a2.a();
+        if (a3 <= 0) {
+            a3 = a2.c();
+        }
+        this.a = new a(a3);
+    }
+
+    public void b(String str, BitmapDrawable bitmapDrawable) {
+        LruCache lruCache;
+        if (str == null || bitmapDrawable == null || (lruCache = this.a) == null) {
+            return;
+        }
+        lruCache.put(str, bitmapDrawable);
+    }
+
+    public void c() {
+        LruCache lruCache = this.a;
+        if (lruCache != null) {
+            lruCache.evictAll();
+        }
+    }
+
+    public BitmapDrawable d(String str) {
+        LruCache lruCache = this.a;
+        if (lruCache != null) {
+            return (BitmapDrawable) lruCache.get(str);
+        }
+        return null;
     }
 }

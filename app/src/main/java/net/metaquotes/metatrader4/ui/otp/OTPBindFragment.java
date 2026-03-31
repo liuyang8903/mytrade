@@ -15,20 +15,20 @@ import android.widget.TextView;
 import android.widget.Toast;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.jc;
-import defpackage.ji2;
-import defpackage.n00;
-import defpackage.qj0;
-import defpackage.sy1;
-import defpackage.tx0;
+import defpackage.d82;
+import defpackage.dm0;
+import defpackage.eu2;
+import defpackage.f21;
+import defpackage.g10;
+import defpackage.oc;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.terminal.Publisher;
 import net.metaquotes.metatrader4.types.ServerRecord;
 import net.metaquotes.metatrader4.ui.otp.OTPBindFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class OTPBindFragment extends jc implements View.OnClickListener {
+public class OTPBindFragment extends oc implements View.OnClickListener {
     private ServerRecord G0;
     private boolean H0;
     private CheckBox I0;
@@ -36,15 +36,15 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
     private TextView K0;
     private final c L0 = new c();
     private final View.OnClickListener M0 = new a();
-    private final View.OnClickListener N0 = new View.OnClickListener() { // from class: qo1
+    private final View.OnClickListener N0 = new View.OnClickListener() { // from class: ow1
         @Override // android.view.View.OnClickListener
         public final void onClick(View view) {
-            OTPBindFragment.this.T2(view);
+            OTPBindFragment.this.U2(view);
         }
     };
-    private final sy1 O0 = new b();
+    private final d82 O0 = new b();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         a() {
         }
@@ -60,62 +60,62 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
                 if (H != null) {
                     H.invalidateOptionsMenu();
                 }
-                OTPBindFragment.this.Z2(true);
+                OTPBindFragment.this.a3(true);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b implements d82 {
         b() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (OTPBindFragment.this.H0) {
                 if (i == 0) {
                     boolean isChecked = OTPBindFragment.this.I0 != null ? OTPBindFragment.this.I0.isChecked() : true;
-                    OTPBindFragment.this.L0.M2(String.format(OTPBindFragment.this.o0(isChecked ? R.string.otp_bind_success : R.string.otp_unbind_success), Long.valueOf(OTPBindFragment.this.J0 != null ? Long.parseLong(OTPBindFragment.this.J0.getText().toString()) : 0L)), OTPBindFragment.this.o0(R.string.ok), OTPBindFragment.this.N0);
+                    OTPBindFragment.this.L0.L2(String.format(OTPBindFragment.this.o0(isChecked ? R.string.otp_bind_success : R.string.otp_unbind_success), Long.valueOf(OTPBindFragment.this.J0 != null ? Long.parseLong(OTPBindFragment.this.J0.getText().toString()) : 0L)), OTPBindFragment.this.o0(R.string.ok), OTPBindFragment.this.N0);
                     if (isChecked) {
-                        qj0.m();
+                        dm0.m();
                     } else {
-                        qj0.n();
+                        dm0.n();
                     }
                     NavHostFragment.o2(OTPBindFragment.this).P();
                 } else {
-                    int a = n00.a(i);
+                    int a = g10.a(i);
                     String o0 = a > 0 ? OTPBindFragment.this.o0(a) : String.valueOf(i);
-                    OTPBindFragment.this.L0.K2(OTPBindFragment.this.o0(R.string.otp_operation_failed), "(" + o0 + ")", OTPBindFragment.this.o0(R.string.ok), OTPBindFragment.this.N0);
+                    OTPBindFragment.this.L0.J2(OTPBindFragment.this.o0(R.string.otp_operation_failed), "(" + o0 + ")", OTPBindFragment.this.o0(R.string.ok), OTPBindFragment.this.N0);
                 }
             }
             OTPBindFragment.this.H0 = false;
-            OTPBindFragment.this.Z2(true);
-            OTPBindFragment.this.u2();
+            OTPBindFragment.this.a3(true);
+            OTPBindFragment.this.v2();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static class c extends tx0 {
-        public void K2(String str, String str2, String str3, View.OnClickListener onClickListener) {
-            C2();
-            G2(str).E2(str2).F2(R.drawable.dialog_error).H2(str3, onClickListener);
-            J2();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class c extends f21 {
+        public void J2(String str, String str2, String str3, View.OnClickListener onClickListener) {
+            B2();
+            F2(str).D2(str2).E2(R.drawable.dialog_error).G2(str3, onClickListener);
+            I2();
+        }
+
+        public void K2(String str, String str2, View.OnClickListener onClickListener) {
+            B2();
+            F2(str).H2().G2(str2, onClickListener);
+            I2();
         }
 
         public void L2(String str, String str2, View.OnClickListener onClickListener) {
-            C2();
-            G2(str).I2().H2(str2, onClickListener);
-            J2();
-        }
-
-        public void M2(String str, String str2, View.OnClickListener onClickListener) {
-            C2();
-            G2(str).F2(R.drawable.dialog_ok).H2(str2, onClickListener);
-            J2();
+            B2();
+            F2(str).E2(R.drawable.dialog_ok).G2(str2, onClickListener);
+            I2();
         }
     }
 
-    private void S2(Bundle bundle) {
+    private void T2(Bundle bundle) {
         View s0 = s0();
         if (bundle == null || s0 == null) {
             return;
@@ -143,17 +143,17 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void T2(View view) {
+    public /* synthetic */ void U2(View view) {
         this.L0.n2();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void U2(View view) {
-        W2(this.J0);
+    public /* synthetic */ void V2(View view) {
+        X2(this.J0);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void V2(Bundle bundle, View view, boolean z) {
+    public /* synthetic */ void W2(Bundle bundle, View view, boolean z) {
         long j;
         if (z || view == null) {
             return;
@@ -167,22 +167,22 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         } catch (NullPointerException | NumberFormatException unused) {
             j = 0;
         }
-        X2(z2, j, this.G0);
+        Y2(z2, j, this.G0);
     }
 
-    private void W2(TextView textView) {
-        u2();
+    private void X2(TextView textView) {
+        v2();
         try {
             long parseLong = Long.parseLong(textView.getText().toString());
             CheckBox checkBox = this.I0;
             if (checkBox != null) {
-                X2(checkBox.isChecked(), parseLong, this.G0);
+                Y2(checkBox.isChecked(), parseLong, this.G0);
             }
         } catch (NullPointerException | NumberFormatException unused) {
         }
     }
 
-    private void X2(boolean z, long j, ServerRecord serverRecord) {
+    private void Y2(boolean z, long j, ServerRecord serverRecord) {
         View findViewById;
         View s0 = s0();
         if (s0 == null || (findViewById = s0.findViewById(R.id.otp_description_box)) == null) {
@@ -199,7 +199,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         }
     }
 
-    private void Y2(ServerRecord serverRecord) {
+    private void Z2(ServerRecord serverRecord) {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -231,10 +231,10 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         findViewById.setVisibility(8);
         textView.setText(this.G0.m);
         textView2.setText(this.G0.n);
-        StringBuilder j = ji2.j();
-        if (j != null) {
-            j.append(serverRecord.o);
-            Bitmap decodeFile = BitmapFactory.decodeFile(j.toString());
+        StringBuilder i = eu2.i();
+        if (i != null) {
+            i.append(serverRecord.o);
+            Bitmap decodeFile = BitmapFactory.decodeFile(i.toString());
             if (decodeFile != null) {
                 imageView.setImageBitmap(decodeFile);
                 imageView.setVisibility(0);
@@ -247,7 +247,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void Z2(boolean z) {
+    public void a3(boolean z) {
         FragmentActivity H = H();
         if (H != null) {
             View findViewById = H.findViewById(R.id.choose_server);
@@ -269,7 +269,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         }
     }
 
-    private void a3() {
+    private void b3() {
         String str;
         long j;
         View s0 = s0();
@@ -298,10 +298,10 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         if (j > 0) {
             this.J0.setText(Long.toString(j));
         }
-        s0.findViewById(R.id.login).setOnFocusChangeListener(new View.OnFocusChangeListener() { // from class: so1
+        s0.findViewById(R.id.login).setOnFocusChangeListener(new View.OnFocusChangeListener() { // from class: qw1
             @Override // android.view.View.OnFocusChangeListener
             public final void onFocusChange(View view, boolean z2) {
-                OTPBindFragment.this.V2(L, view, z2);
+                OTPBindFragment.this.W2(L, view, z2);
             }
         });
         if (str == null || str.isEmpty()) {
@@ -310,8 +310,8 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
             ((TextView) s0.findViewById(R.id.password)).setText(str);
         }
         this.I0.setChecked(z);
-        Y2(this.G0);
-        X2(z, j, this.G0);
+        Z2(this.G0);
+        Y2(z, j, this.G0);
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -332,8 +332,8 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
                 return false;
             }
             this.H0 = true;
-            u2();
-            Z2(false);
+            v2();
+            a3(false);
             net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
             if (r0 == null) {
                 return false;
@@ -342,11 +342,11 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
             if (!r0.accountsOTPBind(isChecked, parseLong, charSequence, bArr)) {
                 Publisher.unsubscribe(7001, this.O0);
                 this.H0 = false;
-                u2();
-                Z2(true);
+                v2();
+                a3(true);
             }
-            this.L0.B2(c0(), null);
-            this.L0.L2(o0(R.string.otp_processing), o0(R.string.cancel), this.M0);
+            this.L0.A2(c0(), null);
+            this.L0.K2(o0(R.string.otp_processing), o0(R.string.cancel), this.M0);
             return true;
         } catch (NumberFormatException unused) {
             Toast.makeText(R1(), R.string.otp_invalid_parameters, 1).show();
@@ -354,11 +354,11 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.otp_title);
-        y2(i0().getString(R.string.otp_account_bind));
+        A2(R.string.otp_title);
+        z2(i0().getString(R.string.otp_account_bind));
         View s0 = s0();
         if (s0 != null) {
             TextView textView = (TextView) s0.findViewById(R.id.login);
@@ -370,7 +370,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
                 textView2.setText("");
             }
         }
-        a3();
+        b3();
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -379,7 +379,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         Publisher.unsubscribe(7001, this.O0);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         view.findViewById(R.id.choose_server).setOnClickListener(this);
@@ -388,10 +388,10 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         this.K0 = (TextView) view.findViewById(R.id.password);
         CheckBox checkBox = (CheckBox) view.findViewById(R.id.check);
         this.I0 = checkBox;
-        checkBox.setOnClickListener(new View.OnClickListener() { // from class: ro1
+        checkBox.setOnClickListener(new View.OnClickListener() { // from class: pw1
             @Override // android.view.View.OnClickListener
             public final void onClick(View view2) {
-                OTPBindFragment.this.U2(view2);
+                OTPBindFragment.this.V2(view2);
             }
         });
     }
@@ -402,7 +402,7 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         if (id != R.id.bind_check) {
             if (id == R.id.choose_server) {
                 Bundle bundle = new Bundle();
-                S2(bundle);
+                T2(bundle);
                 NavHostFragment.o2(this).K(R.id.nav_server_list, bundle);
                 return;
             }
@@ -412,20 +412,20 @@ public class OTPBindFragment extends jc implements View.OnClickListener {
         if (checkBox != null) {
             checkBox.setChecked(!checkBox.isChecked());
         }
-        u2();
+        v2();
         try {
             long parseLong = Long.parseLong(((TextView) s0().findViewById(R.id.login)).getText().toString());
             CheckBox checkBox2 = this.I0;
             if (checkBox2 != null) {
-                X2(checkBox2.isChecked(), parseLong, this.G0);
+                Y2(checkBox2.isChecked(), parseLong, this.G0);
             }
         } catch (NullPointerException | NumberFormatException unused) {
         }
     }
 
-    @Override // defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
-        super.w2(menu, menuInflater);
+    @Override // defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
+        super.x2(menu, menuInflater);
         CheckBox checkBox = this.I0;
         MenuItem add = menu.add(0, R.id.menu_account_delete, 0, checkBox != null ? checkBox.isChecked() : true ? R.string.otp_bind_menu : R.string.otp_unbind);
         add.setShowAsAction(6);

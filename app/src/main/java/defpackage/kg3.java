@@ -1,8 +1,11 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.view.DisplayCutout;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class kg3 implements ig3 {
-    /* synthetic */ kg3(jg3 jg3Var) {
+public abstract /* synthetic */ class kg3 {
+    public static /* bridge */ /* synthetic */ boolean a(Object obj) {
+        return obj instanceof DisplayCutout;
     }
 }

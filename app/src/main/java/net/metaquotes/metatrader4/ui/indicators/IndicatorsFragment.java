@@ -11,9 +11,9 @@ import android.widget.TextView;
 import android.widget.Toast;
 import androidx.fragment.app.FragmentActivity;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.m01;
-import defpackage.wz0;
+import defpackage.f41;
+import defpackage.jg2;
+import defpackage.v41;
 import java.util.ArrayList;
 import java.util.IllegalFormatException;
 import java.util.Iterator;
@@ -21,13 +21,13 @@ import java.util.List;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.IndicatorDescription;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class IndicatorsFragment extends c implements ExpandableListView.OnChildClickListener, ExpandableListView.OnGroupClickListener {
     private a J0;
-    e62 K0;
+    jg2 K0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class a extends BaseExpandableListAdapter {
         private final LayoutInflater a;
         private final Object[] b = new Object[4];
@@ -136,7 +136,7 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
         super(2);
     }
 
-    public boolean H2(int i, IndicatorDescription indicatorDescription) {
+    public boolean I2(int i, IndicatorDescription indicatorDescription) {
         FragmentActivity H;
         String format;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
@@ -149,7 +149,7 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
                 Toast.makeText(H(), "Not supported", 0).show();
                 return false;
             }
-            NavHostFragment.o2(this).K(R.id.nav_indicator_params, new wz0(indicatorDescription.a, i).b());
+            NavHostFragment.o2(this).K(R.id.nav_indicator_params, new f41(indicatorDescription.a, i).b());
             return true;
         }
         try {
@@ -176,14 +176,14 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
         return layoutInflater.inflate(R.layout.fragment_indicators_list, viewGroup, false);
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        z2(R.string.indicators);
-        C2();
+        A2(R.string.indicators);
+        D2();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         ExpandableListView expandableListView;
         super.n1(view, bundle);
@@ -195,6 +195,7 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
         if (!r0.historyIndicatorsGet(arrayList) || arrayList.size() == 0 || (expandableListView = (ExpandableListView) view.findViewById(R.id.list)) == null) {
             return;
         }
+        net.metaquotes.metatrader4.ui.a.l(expandableListView).c().a();
         a aVar = new a(view.getContext(), arrayList);
         this.J0 = aVar;
         expandableListView.setAdapter(aVar);
@@ -207,7 +208,7 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
 
     @Override // android.widget.ExpandableListView.OnChildClickListener
     public boolean onChildClick(ExpandableListView expandableListView, View view, int i, int i2, long j) {
-        return H2(new m01(L()).k(), (IndicatorDescription) this.J0.getChild(i, i2));
+        return I2(new v41(L()).k(), (IndicatorDescription) this.J0.getChild(i, i2));
     }
 
     @Override // android.widget.ExpandableListView.OnGroupClickListener
@@ -217,5 +218,10 @@ public class IndicatorsFragment extends c implements ExpandableListView.OnChildC
         }
         expandableListView.expandGroup(i);
         return true;
+    }
+
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
     }
 }

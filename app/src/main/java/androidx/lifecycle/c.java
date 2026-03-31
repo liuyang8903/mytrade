@@ -1,18 +1,18 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.i;
-import defpackage.bo1;
-import defpackage.cb0;
-import defpackage.p61;
-import defpackage.v11;
+import defpackage.ad0;
+import defpackage.k61;
+import defpackage.ob1;
+import defpackage.yv1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class c implements l {
-    private final cb0 m;
+    private final ad0 m;
     private final l n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public /* synthetic */ class a {
         public static final /* synthetic */ int[] a;
 
@@ -50,43 +50,43 @@ public final class c implements l {
         }
     }
 
-    public c(cb0 cb0Var, l lVar) {
-        v11.e(cb0Var, "defaultLifecycleObserver");
-        this.m = cb0Var;
+    public c(ad0 ad0Var, l lVar) {
+        k61.e(ad0Var, "defaultLifecycleObserver");
+        this.m = ad0Var;
         this.n = lVar;
     }
 
     @Override // androidx.lifecycle.l
-    public void b(p61 p61Var, i.a aVar) {
-        v11.e(p61Var, "source");
-        v11.e(aVar, "event");
+    public void b(ob1 ob1Var, i.a aVar) {
+        k61.e(ob1Var, "source");
+        k61.e(aVar, "event");
         switch (a.a[aVar.ordinal()]) {
             case 1:
-                this.m.n(p61Var);
+                this.m.q(ob1Var);
                 break;
             case 2:
-                this.m.d(p61Var);
+                this.m.e(ob1Var);
                 break;
             case 3:
-                this.m.j(p61Var);
+                this.m.l(ob1Var);
                 break;
             case 4:
-                this.m.e(p61Var);
+                this.m.g(ob1Var);
                 break;
             case 5:
-                this.m.c(p61Var);
+                this.m.c(ob1Var);
                 break;
             case 6:
-                this.m.g(p61Var);
+                this.m.j(ob1Var);
                 break;
             case 7:
                 throw new IllegalArgumentException("ON_ANY must not been send by anybody");
             default:
-                throw new bo1();
+                throw new yv1();
         }
         l lVar = this.n;
         if (lVar != null) {
-            lVar.b(p61Var, aVar);
+            lVar.b(ob1Var, aVar);
         }
     }
 }

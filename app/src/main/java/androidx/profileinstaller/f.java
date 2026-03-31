@@ -7,7 +7,7 @@ import android.content.pm.PackageManager;
 import android.content.res.AssetManager;
 import android.util.Log;
 import androidx.profileinstaller.f;
-import defpackage.rx1;
+import defpackage.v62;
 import java.io.DataInputStream;
 import java.io.DataOutputStream;
 import java.io.File;
@@ -16,13 +16,13 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class f {
     private static final c a = new a();
     static final c b = new b();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements c {
         b() {
         }
@@ -79,7 +79,7 @@ public abstract class f {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         void a(int i, Object obj);
 
@@ -130,7 +130,7 @@ public abstract class f {
     }
 
     static void f(Executor executor, final c cVar, final int i, final Object obj) {
-        executor.execute(new Runnable() { // from class: sx1
+        executor.execute(new Runnable() { // from class: w62
             @Override // java.lang.Runnable
             public final void run() {
                 f.c.this.b(i, obj);
@@ -151,7 +151,7 @@ public abstract class f {
     }
 
     public static void h(Context context) {
-        i(context, new rx1(), a);
+        i(context, new v62(), a);
     }
 
     public static void i(Context context, Executor executor, c cVar) {
@@ -193,7 +193,7 @@ public abstract class f {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements c {
         a() {
         }

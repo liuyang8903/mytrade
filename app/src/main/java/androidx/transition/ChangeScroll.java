@@ -7,7 +7,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangeScroll extends Transition {
     private static final String[] Z = {"android:changeScroll:x", "android:changeScroll:y"};
@@ -16,28 +16,28 @@ public class ChangeScroll extends Transition {
         super(context, attributeSet);
     }
 
-    private void o0(y yVar) {
+    private void t0(y yVar) {
         yVar.a.put("android:changeScroll:x", Integer.valueOf(yVar.b.getScrollX()));
         yVar.a.put("android:changeScroll:y", Integer.valueOf(yVar.b.getScrollY()));
     }
 
     @Override // androidx.transition.Transition
-    public String[] K() {
+    public String[] P() {
         return Z;
     }
 
     @Override // androidx.transition.Transition
-    public void l(y yVar) {
-        o0(yVar);
+    public void m(y yVar) {
+        t0(yVar);
     }
 
     @Override // androidx.transition.Transition
-    public void o(y yVar) {
-        o0(yVar);
+    public void p(y yVar) {
+        t0(yVar);
     }
 
     @Override // androidx.transition.Transition
-    public Animator s(ViewGroup viewGroup, y yVar, y yVar2) {
+    public Animator t(ViewGroup viewGroup, y yVar, y yVar2) {
         ObjectAnimator objectAnimator;
         ObjectAnimator objectAnimator2 = null;
         if (yVar == null || yVar2 == null) {

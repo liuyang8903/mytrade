@@ -1,112 +1,16 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract /* synthetic */ class ko0 {
-    private static final int a = gm2.b("kotlinx.coroutines.flow.defaultConcurrency", 16, 1, Integer.MAX_VALUE);
+public class ko0 extends af1 {
+    private static final float[] c = {0.0f, 1.0E-4f, 2.0E-4f, 5.0E-4f, 8.0E-4f, 0.0013f, 0.0018f, 0.0024f, 0.0032f, 0.004f, 0.0049f, 0.0059f, 0.0069f, 0.0081f, 0.0093f, 0.0106f, 0.012f, 0.0135f, 0.0151f, 0.0167f, 0.0184f, 0.0201f, 0.022f, 0.0239f, 0.0259f, 0.0279f, 0.03f, 0.0322f, 0.0345f, 0.0368f, 0.0391f, 0.0416f, 0.0441f, 0.0466f, 0.0492f, 0.0519f, 0.0547f, 0.0574f, 0.0603f, 0.0632f, 0.0662f, 0.0692f, 0.0722f, 0.0754f, 0.0785f, 0.0817f, 0.085f, 0.0884f, 0.0917f, 0.0952f, 0.0986f, 0.1021f, 0.1057f, 0.1093f, 0.113f, 0.1167f, 0.1205f, 0.1243f, 0.1281f, 0.132f, 0.1359f, 0.1399f, 0.1439f, 0.148f, 0.1521f, 0.1562f, 0.1604f, 0.1647f, 0.1689f, 0.1732f, 0.1776f, 0.182f, 0.1864f, 0.1909f, 0.1954f, 0.1999f, 0.2045f, 0.2091f, 0.2138f, 0.2184f, 0.2232f, 0.2279f, 0.2327f, 0.2376f, 0.2424f, 0.2473f, 0.2523f, 0.2572f, 0.2622f, 0.2673f, 0.2723f, 0.2774f, 0.2826f, 0.2877f, 0.2929f, 0.2982f, 0.3034f, 0.3087f, 0.3141f, 0.3194f, 0.3248f, 0.3302f, 0.3357f, 0.3412f, 0.3467f, 0.3522f, 0.3578f, 0.3634f, 0.369f, 0.3747f, 0.3804f, 0.3861f, 0.3918f, 0.3976f, 0.4034f, 0.4092f, 0.4151f, 0.421f, 0.4269f, 0.4329f, 0.4388f, 0.4448f, 0.4508f, 0.4569f, 0.463f, 0.4691f, 0.4752f, 0.4814f, 0.4876f, 0.4938f, 0.5f, 0.5063f, 0.5126f, 0.5189f, 0.5252f, 0.5316f, 0.538f, 0.5444f, 0.5508f, 0.5573f, 0.5638f, 0.5703f, 0.5768f, 0.5834f, 0.59f, 0.5966f, 0.6033f, 0.6099f, 0.6166f, 0.6233f, 0.6301f, 0.6369f, 0.6436f, 0.6505f, 0.6573f, 0.6642f, 0.671f, 0.678f, 0.6849f, 0.6919f, 0.6988f, 0.7059f, 0.7129f, 0.7199f, 0.727f, 0.7341f, 0.7413f, 0.7484f, 0.7556f, 0.7628f, 0.77f, 0.7773f, 0.7846f, 0.7919f, 0.7992f, 0.8066f, 0.814f, 0.8214f, 0.8288f, 0.8363f, 0.8437f, 0.8513f, 0.8588f, 0.8664f, 0.874f, 0.8816f, 0.8892f, 0.8969f, 0.9046f, 0.9124f, 0.9201f, 0.928f, 0.9358f, 0.9437f, 0.9516f, 0.9595f, 0.9675f, 0.9755f, 0.9836f, 0.9918f, 1.0f};
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class a extends mk2 implements bs0 {
-        int q;
-        private /* synthetic */ Object r;
-        /* synthetic */ Object s;
-        final /* synthetic */ zr0 t;
-
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(zr0 zr0Var, n70 n70Var) {
-            super(3, n70Var);
-            this.t = zr0Var;
-        }
-
-        @Override // defpackage.bs0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object f(wn0 wn0Var, Object obj, n70 n70Var) {
-            a aVar = new a(this.t, n70Var);
-            aVar.r = wn0Var;
-            aVar.s = obj;
-            return aVar.x(qu2.a);
-        }
-
-        /* JADX WARN: Code restructure failed: missing block: B:13:0x0042, code lost:
-        
-            if (r1.a(r6, r5) == r0) goto L15;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:14:0x0044, code lost:
-        
-            return r0;
-         */
-        /* JADX WARN: Code restructure failed: missing block: B:16:0x0036, code lost:
-        
-            if (r6 == r0) goto L15;
-         */
-        @Override // defpackage.cc
-        /*
-            Code decompiled incorrectly, please refer to instructions dump.
-            To view partially-correct code enable 'Show inconsistent code' option in preferences
-        */
-        public final java.lang.Object x(java.lang.Object r6) {
-            /*
-                r5 = this;
-                java.lang.Object r0 = defpackage.w11.c()
-                int r1 = r5.q
-                r2 = 2
-                r3 = 1
-                if (r1 == 0) goto L22
-                if (r1 == r3) goto L1a
-                if (r1 != r2) goto L12
-                defpackage.g52.b(r6)
-                goto L45
-            L12:
-                java.lang.IllegalStateException r6 = new java.lang.IllegalStateException
-                java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
-                r6.<init>(r0)
-                throw r6
-            L1a:
-                java.lang.Object r1 = r5.r
-                wn0 r1 = (defpackage.wn0) r1
-                defpackage.g52.b(r6)
-                goto L39
-            L22:
-                defpackage.g52.b(r6)
-                java.lang.Object r6 = r5.r
-                r1 = r6
-                wn0 r1 = (defpackage.wn0) r1
-                java.lang.Object r6 = r5.s
-                zr0 r4 = r5.t
-                r5.r = r1
-                r5.q = r3
-                java.lang.Object r6 = r4.r(r6, r5)
-                if (r6 != r0) goto L39
-                goto L44
-            L39:
-                r3 = 0
-                r5.r = r3
-                r5.q = r2
-                java.lang.Object r6 = r1.a(r6, r5)
-                if (r6 != r0) goto L45
-            L44:
-                return r0
-            L45:
-                qu2 r6 = defpackage.qu2.a
-                return r6
-            */
-            throw new UnsupportedOperationException("Method not decompiled: ko0.a.x(java.lang.Object):java.lang.Object");
-        }
+    public ko0() {
+        super(c);
     }
 
-    public static final vn0 a(vn0 vn0Var, zr0 zr0Var) {
-        return bo0.I(vn0Var, new a(zr0Var, null));
-    }
-
-    public static final vn0 b(Iterable iterable) {
-        return new yj(iterable, null, 0, null, 14, null);
-    }
-
-    public static final vn0 c(vn0... vn0VarArr) {
-        return bo0.z(i8.y(vn0VarArr));
-    }
-
-    public static final vn0 d(vn0 vn0Var, bs0 bs0Var) {
-        return new vj(bs0Var, vn0Var, null, 0, null, 28, null);
+    @Override // defpackage.af1, android.animation.TimeInterpolator
+    public /* bridge */ /* synthetic */ float getInterpolation(float f) {
+        return super.getInterpolation(f);
     }
 }

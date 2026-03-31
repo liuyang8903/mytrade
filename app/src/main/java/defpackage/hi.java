@@ -1,193 +1,91 @@
 package defpackage;
 
-import java.lang.ref.WeakReference;
-import java.util.concurrent.Executor;
-import java.util.concurrent.TimeUnit;
+import android.os.Bundle;
+import android.os.IBinder;
+import android.os.Parcelable;
+import android.util.Size;
+import android.util.SizeF;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class hi {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
-        Object a;
-        d b;
-        private q42 c = q42.s();
-        private boolean d;
-
-        a() {
-        }
-
-        private void e() {
-            this.a = null;
-            this.b = null;
-            this.c = null;
-        }
-
-        public void a(Runnable runnable, Executor executor) {
-            q42 q42Var = this.c;
-            if (q42Var != null) {
-                q42Var.a(runnable, executor);
-            }
-        }
-
-        void b() {
-            this.a = null;
-            this.b = null;
-            this.c.o(null);
-        }
-
-        public boolean c(Object obj) {
-            this.d = true;
-            d dVar = this.b;
-            boolean z = dVar != null && dVar.c(obj);
-            if (z) {
-                e();
-            }
-            return z;
-        }
-
-        public boolean d() {
-            this.d = true;
-            d dVar = this.b;
-            boolean z = dVar != null && dVar.b(true);
-            if (z) {
-                e();
-            }
-            return z;
-        }
-
-        public boolean f(Throwable th) {
-            this.d = true;
-            d dVar = this.b;
-            boolean z = dVar != null && dVar.d(th);
-            if (z) {
-                e();
-            }
-            return z;
-        }
-
-        protected void finalize() {
-            q42 q42Var;
-            d dVar = this.b;
-            if (dVar != null && !dVar.isDone()) {
-                dVar.d(new b("The completer object was garbage collected - this future would otherwise never complete. The tag was: " + this.a));
-            }
-            if (this.d || (q42Var = this.c) == null) {
-                return;
-            }
-            q42Var.o(null);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends Throwable {
-        b(String str) {
-            super(str);
-        }
-
-        @Override // java.lang.Throwable
-        public synchronized Throwable fillInStackTrace() {
-            return this;
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public interface c {
-        Object a(a aVar);
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class d implements j71 {
-        final WeakReference m;
-        private final t n = new a();
-
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a extends t {
-            a() {
-            }
-
-            @Override // defpackage.t
-            protected String l() {
-                a aVar = (a) d.this.m.get();
-                if (aVar == null) {
-                    return "Completer object has been garbage collected, future will fail soon";
+    public static final Bundle a(i12... i12VarArr) {
+        Bundle bundle = new Bundle(i12VarArr.length);
+        for (i12 i12Var : i12VarArr) {
+            String str = (String) i12Var.a();
+            Object b = i12Var.b();
+            if (b == null) {
+                bundle.putString(str, null);
+            } else if (b instanceof Boolean) {
+                bundle.putBoolean(str, ((Boolean) b).booleanValue());
+            } else if (b instanceof Byte) {
+                bundle.putByte(str, ((Number) b).byteValue());
+            } else if (b instanceof Character) {
+                bundle.putChar(str, ((Character) b).charValue());
+            } else if (b instanceof Double) {
+                bundle.putDouble(str, ((Number) b).doubleValue());
+            } else if (b instanceof Float) {
+                bundle.putFloat(str, ((Number) b).floatValue());
+            } else if (b instanceof Integer) {
+                bundle.putInt(str, ((Number) b).intValue());
+            } else if (b instanceof Long) {
+                bundle.putLong(str, ((Number) b).longValue());
+            } else if (b instanceof Short) {
+                bundle.putShort(str, ((Number) b).shortValue());
+            } else if (b instanceof Bundle) {
+                bundle.putBundle(str, (Bundle) b);
+            } else if (b instanceof CharSequence) {
+                bundle.putCharSequence(str, (CharSequence) b);
+            } else if (b instanceof Parcelable) {
+                bundle.putParcelable(str, (Parcelable) b);
+            } else if (b instanceof boolean[]) {
+                bundle.putBooleanArray(str, (boolean[]) b);
+            } else if (b instanceof byte[]) {
+                bundle.putByteArray(str, (byte[]) b);
+            } else if (b instanceof char[]) {
+                bundle.putCharArray(str, (char[]) b);
+            } else if (b instanceof double[]) {
+                bundle.putDoubleArray(str, (double[]) b);
+            } else if (b instanceof float[]) {
+                bundle.putFloatArray(str, (float[]) b);
+            } else if (b instanceof int[]) {
+                bundle.putIntArray(str, (int[]) b);
+            } else if (b instanceof long[]) {
+                bundle.putLongArray(str, (long[]) b);
+            } else if (b instanceof short[]) {
+                bundle.putShortArray(str, (short[]) b);
+            } else if (b instanceof Object[]) {
+                Class<?> componentType = b.getClass().getComponentType();
+                k61.b(componentType);
+                if (Parcelable.class.isAssignableFrom(componentType)) {
+                    k61.c(b, "null cannot be cast to non-null type kotlin.Array<android.os.Parcelable>");
+                    bundle.putParcelableArray(str, (Parcelable[]) b);
+                } else if (String.class.isAssignableFrom(componentType)) {
+                    k61.c(b, "null cannot be cast to non-null type kotlin.Array<kotlin.String>");
+                    bundle.putStringArray(str, (String[]) b);
+                } else if (CharSequence.class.isAssignableFrom(componentType)) {
+                    k61.c(b, "null cannot be cast to non-null type kotlin.Array<kotlin.CharSequence>");
+                    bundle.putCharSequenceArray(str, (CharSequence[]) b);
+                } else {
+                    if (!Serializable.class.isAssignableFrom(componentType)) {
+                        throw new IllegalArgumentException("Illegal value array type " + componentType.getCanonicalName() + " for key \"" + str + '\"');
+                    }
+                    bundle.putSerializable(str, (Serializable) b);
                 }
-                return "tag=[" + aVar.a + "]";
+            } else if (b instanceof Serializable) {
+                bundle.putSerializable(str, (Serializable) b);
+            } else if (b instanceof IBinder) {
+                bundle.putBinder(str, (IBinder) b);
+            } else if (b instanceof Size) {
+                ei.a(bundle, str, (Size) b);
+            } else {
+                if (!(b instanceof SizeF)) {
+                    throw new IllegalArgumentException("Illegal value type " + b.getClass().getCanonicalName() + " for key \"" + str + '\"');
+                }
+                ei.b(bundle, str, (SizeF) b);
             }
         }
-
-        d(a aVar) {
-            this.m = new WeakReference(aVar);
-        }
-
-        @Override // defpackage.j71
-        public void a(Runnable runnable, Executor executor) {
-            this.n.a(runnable, executor);
-        }
-
-        boolean b(boolean z) {
-            return this.n.cancel(z);
-        }
-
-        boolean c(Object obj) {
-            return this.n.o(obj);
-        }
-
-        @Override // java.util.concurrent.Future
-        public boolean cancel(boolean z) {
-            a aVar = (a) this.m.get();
-            boolean cancel = this.n.cancel(z);
-            if (cancel && aVar != null) {
-                aVar.b();
-            }
-            return cancel;
-        }
-
-        boolean d(Throwable th) {
-            return this.n.p(th);
-        }
-
-        @Override // java.util.concurrent.Future
-        public Object get() {
-            return this.n.get();
-        }
-
-        @Override // java.util.concurrent.Future
-        public boolean isCancelled() {
-            return this.n.isCancelled();
-        }
-
-        @Override // java.util.concurrent.Future
-        public boolean isDone() {
-            return this.n.isDone();
-        }
-
-        public String toString() {
-            return this.n.toString();
-        }
-
-        @Override // java.util.concurrent.Future
-        public Object get(long j, TimeUnit timeUnit) {
-            return this.n.get(j, timeUnit);
-        }
-    }
-
-    public static j71 a(c cVar) {
-        a aVar = new a();
-        d dVar = new d(aVar);
-        aVar.b = dVar;
-        aVar.a = cVar.getClass();
-        try {
-            Object a2 = cVar.a(aVar);
-            if (a2 == null) {
-                return dVar;
-            }
-            aVar.a = a2;
-            return dVar;
-        } catch (Exception e) {
-            dVar.d(e);
-            return dVar;
-        }
+        return bundle;
     }
 }

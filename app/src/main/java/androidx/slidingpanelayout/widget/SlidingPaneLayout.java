@@ -21,36 +21,36 @@ import androidx.customview.view.AbsSavedState;
 import androidx.slidingpanelayout.widget.a;
 import androidx.transition.ChangeBounds;
 import androidx.transition.w;
-import defpackage.b0;
-import defpackage.c11;
-import defpackage.c70;
-import defpackage.g03;
-import defpackage.h03;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.mt1;
-import defpackage.po0;
-import defpackage.qr1;
-import defpackage.qx2;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.bf3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.hb3;
+import defpackage.he3;
+import defpackage.i80;
+import defpackage.ie3;
+import defpackage.ks0;
+import defpackage.n51;
+import defpackage.o12;
+import defpackage.qz1;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class SlidingPaneLayout extends ViewGroup implements qr1 {
+public class SlidingPaneLayout extends ViewGroup implements qz1 {
     private static boolean J;
-    final qx2 A;
+    final hb3 A;
     boolean B;
     private boolean C;
     private final Rect D;
     final ArrayList E;
     private int F;
-    po0 G;
-    private a.InterfaceC0044a H;
+    ks0 G;
+    private a.InterfaceC0043a H;
     private androidx.slidingpanelayout.widget.a I;
     private int m;
     private int n;
@@ -67,13 +67,13 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     private float y;
     private final List z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
         boolean o;
         int p;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements Parcelable.ClassLoaderCreator {
             a() {
             }
@@ -115,77 +115,77 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements a.InterfaceC0044a {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements a.InterfaceC0043a {
         a() {
         }
 
-        @Override // androidx.slidingpanelayout.widget.a.InterfaceC0044a
-        public void a(po0 po0Var) {
-            SlidingPaneLayout.this.G = po0Var;
+        @Override // androidx.slidingpanelayout.widget.a.InterfaceC0043a
+        public void a(ks0 ks0Var) {
+            SlidingPaneLayout.this.G = ks0Var;
             ChangeBounds changeBounds = new ChangeBounds();
-            changeBounds.f0(300L);
-            changeBounds.h0(mt1.a(0.2f, 0.0f, 0.0f, 1.0f));
+            changeBounds.k0(300L);
+            changeBounds.m0(o12.a(0.2f, 0.0f, 0.0f, 1.0f));
             w.a(SlidingPaneLayout.this, changeBounds);
             SlidingPaneLayout.this.requestLayout();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends e0 {
         private final Rect d = new Rect();
 
         b() {
         }
 
-        private void n(j1 j1Var, j1 j1Var2) {
+        private void n(c1 c1Var, c1 c1Var2) {
             Rect rect = this.d;
-            j1Var2.n(rect);
-            j1Var.k0(rect);
-            j1Var.T0(j1Var2.Z());
-            j1Var.E0(j1Var2.z());
-            j1Var.o0(j1Var2.q());
-            j1Var.s0(j1Var2.t());
-            j1Var.u0(j1Var2.O());
-            j1Var.p0(j1Var2.M());
-            j1Var.w0(j1Var2.P());
-            j1Var.x0(j1Var2.Q());
-            j1Var.h0(j1Var2.J());
-            j1Var.M0(j1Var2.W());
-            j1Var.B0(j1Var2.T());
-            j1Var.a(j1Var2.k());
-            j1Var.D0(j1Var2.x());
+            c1Var2.n(rect);
+            c1Var.q0(rect);
+            c1Var.Z0(c1Var2.f0());
+            c1Var.K0(c1Var2.D());
+            c1Var.u0(c1Var2.s());
+            c1Var.y0(c1Var2.v());
+            c1Var.A0(c1Var2.T());
+            c1Var.v0(c1Var2.R());
+            c1Var.C0(c1Var2.V());
+            c1Var.D0(c1Var2.W());
+            c1Var.n0(c1Var2.O());
+            c1Var.S0(c1Var2.c0());
+            c1Var.H0(c1Var2.Z());
+            c1Var.a(c1Var2.k());
+            c1Var.J0(c1Var2.B());
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public void f(View view, AccessibilityEvent accessibilityEvent) {
             super.f(view, accessibilityEvent);
             accessibilityEvent.setClassName("androidx.slidingpanelayout.widget.SlidingPaneLayout");
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            j1 b0 = j1.b0(j1Var);
-            super.g(view, b0);
-            n(j1Var, b0);
-            b0.e0();
-            j1Var.o0("androidx.slidingpanelayout.widget.SlidingPaneLayout");
-            j1Var.O0(view);
-            Object I = ix2.I(view);
-            if (I instanceof View) {
-                j1Var.G0((View) I);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            c1 h0 = c1.h0(c1Var);
+            super.g(view, h0);
+            n(c1Var, h0);
+            h0.k0();
+            c1Var.u0("androidx.slidingpanelayout.widget.SlidingPaneLayout");
+            c1Var.U0(view);
+            Object D = ab3.D(view);
+            if (D instanceof View) {
+                c1Var.M0((View) D);
             }
             int childCount = SlidingPaneLayout.this.getChildCount();
             for (int i = 0; i < childCount; i++) {
                 View childAt = SlidingPaneLayout.this.getChildAt(i);
                 if (!o(childAt) && childAt.getVisibility() == 0) {
-                    ix2.A0(childAt, 1);
-                    j1Var.c(childAt);
+                    ab3.q0(childAt, 1);
+                    c1Var.c(childAt);
                 }
             }
         }
 
-        @Override // defpackage.b0
+        @Override // defpackage.e0
         public boolean i(ViewGroup viewGroup, View view, AccessibilityEvent accessibilityEvent) {
             if (o(view)) {
                 return false;
@@ -198,8 +198,8 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class c extends qx2.c {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private class c extends hb3.c {
         c() {
         }
 
@@ -214,7 +214,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             return SlidingPaneLayout.this.isOpen() || SlidingPaneLayout.this.getLockMode() != 2;
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int a(View view, int i, int i2) {
             LayoutParams layoutParams = (LayoutParams) SlidingPaneLayout.this.r.getLayoutParams();
             if (SlidingPaneLayout.this.l()) {
@@ -225,17 +225,17 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             return Math.min(Math.max(i, paddingLeft), SlidingPaneLayout.this.u + paddingLeft);
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int b(View view, int i, int i2) {
             return view.getTop();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public int d(View view) {
             return SlidingPaneLayout.this.u;
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void f(int i, int i2) {
             if (n()) {
                 SlidingPaneLayout slidingPaneLayout = SlidingPaneLayout.this;
@@ -243,7 +243,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void h(int i, int i2) {
             if (n()) {
                 SlidingPaneLayout slidingPaneLayout = SlidingPaneLayout.this;
@@ -251,12 +251,12 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void i(View view, int i) {
             SlidingPaneLayout.this.s();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void j(int i) {
             if (SlidingPaneLayout.this.A.B() == 0) {
                 SlidingPaneLayout slidingPaneLayout = SlidingPaneLayout.this;
@@ -272,13 +272,13 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             }
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void k(View view, int i, int i2, int i3, int i4) {
             SlidingPaneLayout.this.o(i);
             SlidingPaneLayout.this.invalidate();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public void l(View view, float f, float f2) {
             int paddingLeft;
             LayoutParams layoutParams = (LayoutParams) view.getLayoutParams();
@@ -298,7 +298,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
             SlidingPaneLayout.this.invalidate();
         }
 
-        @Override // qx2.c
+        @Override // hb3.c
         public boolean m(View view, int i) {
             if (n()) {
                 return ((LayoutParams) view.getLayoutParams()).b;
@@ -307,11 +307,11 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class e extends FrameLayout {
         e(View view) {
             super(view.getContext());
@@ -348,12 +348,12 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         return true;
     }
 
-    private c11 getSystemGestureInsets() {
-        z03 J2;
-        if (!J || (J2 = ix2.J(this)) == null) {
+    private n51 getSystemGestureInsets() {
+        bf3 E;
+        if (!J || (E = ab3.E(this)) == null) {
             return null;
         }
-        return J2.h();
+        return E.i();
     }
 
     private static Activity h(Context context) {
@@ -366,12 +366,12 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         return null;
     }
 
-    private static Rect i(po0 po0Var, View view) {
+    private static Rect i(ks0 ks0Var, View view) {
         int[] iArr = new int[2];
         view.getLocationInWindow(iArr);
         int i = iArr[0];
         Rect rect = new Rect(i, iArr[1], view.getWidth() + i, iArr[1] + view.getWidth());
-        Rect rect2 = new Rect(po0Var.getBounds());
+        Rect rect2 = new Rect(ks0Var.getBounds());
         boolean intersect = rect2.intersect(rect);
         if ((rect2.width() == 0 && rect2.height() == 0) || !intersect) {
             return null;
@@ -381,7 +381,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     }
 
     private static int j(View view) {
-        return view instanceof e ? ix2.E(((e) view).getChildAt(0)) : ix2.E(view);
+        return view instanceof e ? ab3.B(((e) view).getChildAt(0)) : ab3.B(view);
     }
 
     private static int n(View view, int i, int i2) {
@@ -425,8 +425,8 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
 
     private ArrayList u() {
         Rect i;
-        po0 po0Var = this.G;
-        if (po0Var == null || !po0Var.a() || this.G.getBounds().left == 0 || this.G.getBounds().top != 0 || (i = i(this.G, this)) == null) {
+        ks0 ks0Var = this.G;
+        if (ks0Var == null || !ks0Var.a() || this.G.getBounds().left == 0 || this.G.getBounds().top != 0 || (i = i(this.G, this)) == null) {
             return null;
         }
         Rect rect = new Rect(getPaddingLeft(), getPaddingTop(), Math.max(getPaddingLeft(), i.left), getHeight() - getPaddingBottom());
@@ -438,7 +438,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         return view.isOpaque();
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public void a() {
         p();
     }
@@ -465,7 +465,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         return (layoutParams instanceof LayoutParams) && super.checkLayoutParams(layoutParams);
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public void close() {
         c();
     }
@@ -474,7 +474,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     public void computeScroll() {
         if (this.A.n(true)) {
             if (this.q) {
-                ix2.h0(this);
+                ab3.a0(this);
             } else {
                 this.A.a();
             }
@@ -511,17 +511,17 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     protected boolean drawChild(Canvas canvas, View view, long j) {
         if (l() ^ isOpen()) {
             this.A.N(1);
-            c11 systemGestureInsets = getSystemGestureInsets();
+            n51 systemGestureInsets = getSystemGestureInsets();
             if (systemGestureInsets != null) {
-                qx2 qx2Var = this.A;
-                qx2Var.M(Math.max(qx2Var.x(), systemGestureInsets.a));
+                hb3 hb3Var = this.A;
+                hb3Var.M(Math.max(hb3Var.x(), systemGestureInsets.a));
             }
         } else {
             this.A.N(2);
-            c11 systemGestureInsets2 = getSystemGestureInsets();
+            n51 systemGestureInsets2 = getSystemGestureInsets();
             if (systemGestureInsets2 != null) {
-                qx2 qx2Var2 = this.A;
-                qx2Var2.M(Math.max(qx2Var2.x(), systemGestureInsets2.c));
+                hb3 hb3Var2 = this.A;
+                hb3Var2.M(Math.max(hb3Var2.x(), systemGestureInsets2.c));
             }
         }
         LayoutParams layoutParams = (LayoutParams) view.getLayoutParams();
@@ -545,7 +545,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     void e(View view) {
         Iterator it = this.z.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
         sendAccessibilityEvent(32);
@@ -554,7 +554,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     void f(View view) {
         Iterator it = this.z.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
         sendAccessibilityEvent(32);
@@ -563,7 +563,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     void g(View view) {
         Iterator it = this.z.iterator();
         if (it.hasNext()) {
-            g03.a(it.next());
+            he3.a(it.next());
             throw null;
         }
     }
@@ -596,7 +596,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         return this.m;
     }
 
-    @Override // defpackage.qr1
+    @Override // defpackage.qz1
     public boolean isOpen() {
         return !this.q || this.s == 0.0f;
     }
@@ -609,7 +609,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     }
 
     boolean l() {
-        return ix2.C(this) == 1;
+        return ab3.z(this) == 1;
     }
 
     public boolean m() {
@@ -657,7 +657,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         if (this.E.size() <= 0) {
             this.E.clear();
         } else {
-            g03.a(this.E.get(0));
+            he3.a(this.E.get(0));
             throw null;
         }
     }
@@ -704,8 +704,8 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:33:0x00aa  */
-    /* JADX WARN: Removed duplicated region for block: B:44:0x00b0  */
+    /* JADX WARN: Removed duplicated region for block: B:33:0x00a8  */
+    /* JADX WARN: Removed duplicated region for block: B:44:0x00ae  */
     @Override // android.view.ViewGroup, android.view.View
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -713,15 +713,15 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     */
     protected void onLayout(boolean r19, int r20, int r21, int r22, int r23) {
         /*
-            Method dump skipped, instructions count: 260
+            Method dump skipped, instructions count: 258
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.slidingpanelayout.widget.SlidingPaneLayout.onLayout(boolean, int, int, int, int):void");
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:20:0x0086, code lost:
+    /* JADX WARN: Code restructure failed: missing block: B:21:0x0085, code lost:
     
-        if (((android.view.ViewGroup.MarginLayoutParams) r7).width == 0) goto L17;
+        if (((android.view.ViewGroup.MarginLayoutParams) r7).width == 0) goto L18;
      */
     @Override // android.view.View
     /*
@@ -730,7 +730,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     */
     protected void onMeasure(int r20, int r21) {
         /*
-            Method dump skipped, instructions count: 547
+            Method dump skipped, instructions count: 545
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.slidingpanelayout.widget.SlidingPaneLayout.onMeasure(int, int):void");
@@ -868,11 +868,11 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
     }
 
     public void setShadowResourceLeft(int i) {
-        setShadowDrawableLeft(c70.e(getContext(), i));
+        setShadowDrawableLeft(i80.e(getContext(), i));
     }
 
     public void setShadowResourceRight(int i) {
-        setShadowDrawableRight(c70.e(getContext(), i));
+        setShadowDrawableRight(i80.e(getContext(), i));
     }
 
     @Deprecated
@@ -892,13 +892,13 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         } else {
             paddingLeft = (int) (getPaddingLeft() + ((ViewGroup.MarginLayoutParams) layoutParams).leftMargin + (f * this.u));
         }
-        qx2 qx2Var = this.A;
+        hb3 hb3Var = this.A;
         View view = this.r;
-        if (!qx2Var.R(view, paddingLeft, view.getTop())) {
+        if (!hb3Var.R(view, paddingLeft, view.getTop())) {
             return false;
         }
         s();
-        ix2.h0(this);
+        ab3.a0(this);
         return true;
     }
 
@@ -941,7 +941,7 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class LayoutParams extends ViewGroup.MarginLayoutParams {
         private static final int[] d = {R.attr.layout_weight};
         public float a;
@@ -983,12 +983,12 @@ public class SlidingPaneLayout extends ViewGroup implements qr1 {
         this.H = new a();
         float f = context.getResources().getDisplayMetrics().density;
         setWillNotDraw(false);
-        ix2.q0(this, new b());
-        ix2.A0(this, 1);
-        qx2 o = qx2.o(this, 0.5f, new c());
+        ab3.j0(this, new b());
+        ab3.q0(this, 1);
+        hb3 o = hb3.o(this, 0.5f, new c());
         this.A = o;
         o.O(f * 400.0f);
-        setFoldingFeatureObserver(new androidx.slidingpanelayout.widget.a(h03.a(context), c70.h(context)));
+        setFoldingFeatureObserver(new androidx.slidingpanelayout.widget.a(ie3.a(context), i80.h(context)));
     }
 
     @Override // android.view.ViewGroup

@@ -2,7 +2,7 @@ package androidx.databinding;
 
 import androidx.databinding.e;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a implements e {
     private transient j m;
@@ -18,25 +18,25 @@ public abstract class a implements e {
                 throw th;
             }
         }
-        this.m.b(aVar);
+        this.m.a(aVar);
     }
 
     @Override // androidx.databinding.e
-    public void e(e.a aVar) {
+    public void d(e.a aVar) {
         synchronized (this) {
             try {
                 j jVar = this.m;
                 if (jVar == null) {
                     return;
                 }
-                jVar.m(aVar);
+                jVar.n(aVar);
             } catch (Throwable th) {
                 throw th;
             }
         }
     }
 
-    public void f(int i) {
+    public void e(int i) {
         synchronized (this) {
             try {
                 j jVar = this.m;

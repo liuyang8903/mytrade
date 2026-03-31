@@ -1,27 +1,35 @@
 package defpackage;
 
-import android.os.Looper;
-import java.util.List;
+import android.content.Context;
+import android.content.pm.PackageInfo;
+import android.content.pm.Signature;
+import java.security.MessageDigest;
+import java.security.NoSuchAlgorithmException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class x4 implements kb1 {
-    @Override // defpackage.kb1
-    public String a() {
-        return "For tests Dispatchers.setMain from kotlinx-coroutines-test module can be used";
-    }
-
-    @Override // defpackage.kb1
-    public jb1 b(List list) {
-        Looper mainLooper = Looper.getMainLooper();
-        if (mainLooper != null) {
-            return new su0(uu0.a(mainLooper, true), null, 2, null);
+public abstract class x4 {
+    public static byte[] a(Context context, String str) {
+        MessageDigest b;
+        PackageInfo e = il3.a(context).e(str, 64);
+        Signature[] signatureArr = e.signatures;
+        if (signatureArr == null || signatureArr.length != 1 || (b = b("SHA1")) == null) {
+            return null;
         }
-        throw new IllegalStateException("The main looper is not available");
+        return b.digest(e.signatures[0].toByteArray());
     }
 
-    @Override // defpackage.kb1
-    public int c() {
-        return 1073741823;
+    public static MessageDigest b(String str) {
+        MessageDigest messageDigest;
+        for (int i = 0; i < 2; i++) {
+            try {
+                messageDigest = MessageDigest.getInstance(str);
+            } catch (NoSuchAlgorithmException unused) {
+            }
+            if (messageDigest != null) {
+                return messageDigest;
+            }
+        }
+        return null;
     }
 }

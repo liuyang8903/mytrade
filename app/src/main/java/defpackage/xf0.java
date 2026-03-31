@@ -1,257 +1,179 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.res.ColorStateList;
-import android.content.res.Resources;
-import android.content.res.XmlResourceParser;
-import android.graphics.Outline;
-import android.graphics.Path;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffColorFilter;
-import android.graphics.drawable.ColorDrawable;
-import android.graphics.drawable.Drawable;
-import android.graphics.drawable.LayerDrawable;
-import android.graphics.drawable.RippleDrawable;
-import android.os.Build;
-import android.text.TextUtils;
-import android.util.AttributeSet;
-import android.util.Xml;
-import java.io.IOException;
-import java.lang.reflect.InvocationTargetException;
-import java.util.Arrays;
-import org.xmlpull.v1.XmlPullParserException;
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class xf0 {
+public final class xf0 extends ag0 implements z90, s80 {
+    private static final /* synthetic */ AtomicReferenceFieldUpdater t = AtomicReferenceFieldUpdater.newUpdater(xf0.class, Object.class, "_reusableCancellableContinuation$volatile");
+    private volatile /* synthetic */ Object _reusableCancellableContinuation$volatile;
+    public final m90 p;
+    public final s80 q;
+    public Object r;
+    public final Object s;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a {
-        static void a(Outline outline, Path path) {
-            outline.setConvexPath(path);
+    public xf0(m90 m90Var, s80 s80Var) {
+        super(-1);
+        sw2 sw2Var;
+        this.p = m90Var;
+        this.q = s80Var;
+        sw2Var = yf0.a;
+        this.r = sw2Var;
+        this.s = g13.g(getContext());
+    }
+
+    private final oj o() {
+        Object obj = t.get(this);
+        if (obj instanceof oj) {
+            return (oj) obj;
+        }
+        return null;
+    }
+
+    @Override // defpackage.z90
+    public z90 getCallerFrame() {
+        s80 s80Var = this.q;
+        if (s80Var instanceof z90) {
+            return (z90) s80Var;
+        }
+        return null;
+    }
+
+    @Override // defpackage.s80
+    public f90 getContext() {
+        return this.q.getContext();
+    }
+
+    @Override // defpackage.ag0
+    public Object h() {
+        sw2 sw2Var;
+        Object obj = this.r;
+        sw2Var = yf0.a;
+        this.r = sw2Var;
+        return obj;
+    }
+
+    public final void j() {
+        while (t.get(this) == yf0.b) {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class b {
-        static void a(Outline outline, Path path) {
-            outline.setPath(path);
-        }
-    }
-
-    public static Drawable a(Drawable drawable, Drawable drawable2) {
-        return b(drawable, drawable2, -1, -1);
-    }
-
-    public static Drawable b(Drawable drawable, Drawable drawable2, int i, int i2) {
-        Drawable drawable3 = drawable2;
-        int i3 = i;
-        int i4 = i2;
-        if (drawable == null) {
-            return drawable3;
-        }
-        if (drawable3 == null) {
-            return drawable;
-        }
-        boolean z = (i3 == -1 || i4 == -1) ? false : true;
-        if (i3 == -1) {
-            i3 = i(drawable, drawable2);
-        }
-        if (i4 == -1) {
-            i4 = h(drawable, drawable2);
-        }
-        if (i3 > drawable.getIntrinsicWidth() || i4 > drawable.getIntrinsicHeight()) {
-            float f = i3 / i4;
-            if (f >= drawable.getIntrinsicWidth() / drawable.getIntrinsicHeight()) {
-                int intrinsicWidth = drawable.getIntrinsicWidth();
-                i4 = (int) (intrinsicWidth / f);
-                i3 = intrinsicWidth;
-            } else {
-                i4 = drawable.getIntrinsicHeight();
-                i3 = (int) (f * i4);
+    public final oj l() {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = t;
+        while (true) {
+            Object obj = atomicReferenceFieldUpdater.get(this);
+            if (obj == null) {
+                t.set(this, yf0.b);
+                return null;
             }
-        }
-        if (Build.VERSION.SDK_INT >= 23) {
-            LayerDrawable layerDrawable = new LayerDrawable(new Drawable[]{drawable, drawable3});
-            layerDrawable.setLayerSize(1, i3, i4);
-            layerDrawable.setLayerGravity(1, 17);
-            return layerDrawable;
-        }
-        if (z) {
-            drawable3 = new z82(drawable3, i3, i4);
-        }
-        LayerDrawable layerDrawable2 = new LayerDrawable(new Drawable[]{drawable, drawable3});
-        int max = Math.max((drawable.getIntrinsicWidth() - i3) / 2, 0);
-        int max2 = Math.max((drawable.getIntrinsicHeight() - i4) / 2, 0);
-        layerDrawable2.setLayerInset(1, max, max2, max, max2);
-        return layerDrawable2;
-    }
-
-    public static Drawable c(Drawable drawable, ColorStateList colorStateList, PorterDuff.Mode mode) {
-        return e(drawable, colorStateList, mode, false);
-    }
-
-    public static Drawable d(Drawable drawable, ColorStateList colorStateList, PorterDuff.Mode mode) {
-        return e(drawable, colorStateList, mode, Build.VERSION.SDK_INT < 23);
-    }
-
-    private static Drawable e(Drawable drawable, ColorStateList colorStateList, PorterDuff.Mode mode, boolean z) {
-        if (drawable == null) {
-            return null;
-        }
-        if (colorStateList == null) {
-            if (z) {
-                drawable.mutate();
-            }
-            return drawable;
-        }
-        Drawable mutate = lf0.r(drawable).mutate();
-        if (mode != null) {
-            lf0.p(mutate, mode);
-        }
-        return mutate;
-    }
-
-    public static int[] f(int[] iArr) {
-        for (int i = 0; i < iArr.length; i++) {
-            int i2 = iArr[i];
-            if (i2 == 16842912) {
-                return iArr;
-            }
-            if (i2 == 0) {
-                int[] iArr2 = (int[]) iArr.clone();
-                iArr2[i] = 16842912;
-                return iArr2;
-            }
-        }
-        int[] copyOf = Arrays.copyOf(iArr, iArr.length + 1);
-        copyOf[iArr.length] = 16842912;
-        return copyOf;
-    }
-
-    public static ColorStateList g(Drawable drawable) {
-        ColorStateList colorStateList;
-        if (drawable instanceof ColorDrawable) {
-            return ColorStateList.valueOf(((ColorDrawable) drawable).getColor());
-        }
-        if (Build.VERSION.SDK_INT < 29 || !rf0.a(drawable)) {
-            return null;
-        }
-        colorStateList = tf0.a(drawable).getColorStateList();
-        return colorStateList;
-    }
-
-    private static int h(Drawable drawable, Drawable drawable2) {
-        int intrinsicHeight = drawable2.getIntrinsicHeight();
-        return intrinsicHeight != -1 ? intrinsicHeight : drawable.getIntrinsicHeight();
-    }
-
-    private static int i(Drawable drawable, Drawable drawable2) {
-        int intrinsicWidth = drawable2.getIntrinsicWidth();
-        return intrinsicWidth != -1 ? intrinsicWidth : drawable.getIntrinsicWidth();
-    }
-
-    public static int[] j(int[] iArr) {
-        int[] iArr2 = new int[iArr.length];
-        int i = 0;
-        for (int i2 : iArr) {
-            if (i2 != 16842912) {
-                iArr2[i] = i2;
-                i++;
-            }
-        }
-        return iArr2;
-    }
-
-    public static AttributeSet k(Context context, int i, CharSequence charSequence) {
-        int next;
-        try {
-            XmlResourceParser xml = context.getResources().getXml(i);
-            do {
-                next = xml.next();
-                if (next == 2) {
-                    break;
+            if (obj instanceof oj) {
+                if (x.a(t, this, obj, yf0.b)) {
+                    return (oj) obj;
                 }
-            } while (next != 1);
-            if (next != 2) {
-                throw new XmlPullParserException("No start tag found");
+            } else if (obj != yf0.b && !(obj instanceof Throwable)) {
+                throw new IllegalStateException(("Inconsistent state " + obj).toString());
             }
-            if (TextUtils.equals(xml.getName(), charSequence)) {
-                return Xml.asAttributeSet(xml);
-            }
-            throw new XmlPullParserException("Must have a <" + ((Object) charSequence) + "> start tag");
-        } catch (IOException e) {
-            e = e;
-            Resources.NotFoundException notFoundException = new Resources.NotFoundException("Can't load badge resource ID #0x" + Integer.toHexString(i));
-            notFoundException.initCause(e);
-            throw notFoundException;
-        } catch (XmlPullParserException e2) {
-            e = e2;
-            Resources.NotFoundException notFoundException2 = new Resources.NotFoundException("Can't load badge resource ID #0x" + Integer.toHexString(i));
-            notFoundException2.initCause(e);
-            throw notFoundException2;
         }
     }
 
-    public static void l(Outline outline, Path path) {
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 30) {
-            b.a(outline, path);
-            return;
-        }
-        if (i >= 29) {
-            try {
-                a.a(outline, path);
-            } catch (IllegalArgumentException unused) {
-            }
-        } else if (path.isConvex()) {
-            a.a(outline, path);
-        }
+    public final void m(f90 f90Var, Object obj) {
+        this.r = obj;
+        this.o = 1;
+        this.p.n0(f90Var, this);
     }
 
-    public static void m(RippleDrawable rippleDrawable, int i) {
-        if (Build.VERSION.SDK_INT >= 23) {
-            rippleDrawable.setRadius(i);
+    public final boolean r() {
+        return t.get(this) != null;
+    }
+
+    @Override // defpackage.s80
+    public void resumeWith(Object obj) {
+        Object b = h40.b(obj);
+        if (this.p.o0(getContext())) {
+            this.r = b;
+            this.o = 0;
+            this.p.m0(getContext(), this);
             return;
         }
+        yl0 b2 = i13.a.b();
+        if (b2.z0()) {
+            this.r = b;
+            this.o = 0;
+            b2.v0(this);
+            return;
+        }
+        b2.x0(true);
         try {
+            f90 context = getContext();
+            Object i = g13.i(context, this.s);
             try {
-                RippleDrawable.class.getDeclaredMethod("setMaxRadius", Integer.TYPE).invoke(rippleDrawable, Integer.valueOf(i));
-            } catch (IllegalAccessException e) {
-                e = e;
-                throw new IllegalStateException("Couldn't set RippleDrawable radius", e);
-            } catch (InvocationTargetException e2) {
-                e = e2;
-                throw new IllegalStateException("Couldn't set RippleDrawable radius", e);
+                this.q.resumeWith(obj);
+                b83 b83Var = b83.a;
+                while (b2.C0()) {
+                }
+            } finally {
+                g13.f(context, i);
             }
-        } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException e3) {
-            e = e3;
-            throw new IllegalStateException("Couldn't set RippleDrawable radius", e);
+        } finally {
+            try {
+            } finally {
+            }
         }
     }
 
-    public static void n(Drawable drawable, int i) {
-        boolean z = i != 0;
-        if (Build.VERSION.SDK_INT == 21) {
-            if (z) {
-                drawable.setColorFilter(i, PorterDuff.Mode.SRC_IN);
-                return;
+    public final boolean s(Throwable th) {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = t;
+        while (true) {
+            Object obj = atomicReferenceFieldUpdater.get(this);
+            sw2 sw2Var = yf0.b;
+            if (k61.a(obj, sw2Var)) {
+                if (x.a(t, this, sw2Var, th)) {
+                    return true;
+                }
             } else {
-                drawable.setColorFilter(null);
-                return;
+                if (obj instanceof Throwable) {
+                    return true;
+                }
+                if (x.a(t, this, obj, null)) {
+                    return false;
+                }
             }
-        }
-        if (z) {
-            lf0.n(drawable, i);
-        } else {
-            lf0.o(drawable, null);
         }
     }
 
-    public static PorterDuffColorFilter o(Drawable drawable, ColorStateList colorStateList, PorterDuff.Mode mode) {
-        if (colorStateList == null || mode == null) {
-            return null;
+    public final void t() {
+        j();
+        oj o = o();
+        if (o != null) {
+            o.s();
         }
-        return new PorterDuffColorFilter(colorStateList.getColorForState(drawable.getState(), 0), mode);
+    }
+
+    public String toString() {
+        return "DispatchedContinuation[" + this.p + ", " + kc0.c(this.q) + ']';
+    }
+
+    public final Throwable u(mj mjVar) {
+        sw2 sw2Var;
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = t;
+        do {
+            Object obj = atomicReferenceFieldUpdater.get(this);
+            sw2Var = yf0.b;
+            if (obj != sw2Var) {
+                if (obj instanceof Throwable) {
+                    if (x.a(t, this, obj, null)) {
+                        return (Throwable) obj;
+                    }
+                    throw new IllegalArgumentException("Failed requirement.");
+                }
+                throw new IllegalStateException(("Inconsistent state " + obj).toString());
+            }
+        } while (!x.a(t, this, sw2Var, mjVar));
+        return null;
+    }
+
+    @Override // defpackage.ag0
+    public s80 c() {
+        return this;
     }
 }

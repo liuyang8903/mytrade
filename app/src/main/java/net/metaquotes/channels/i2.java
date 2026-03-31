@@ -1,67 +1,32 @@
 package net.metaquotes.channels;
 
-import defpackage.cf0;
-import defpackage.gm1;
-import defpackage.if2;
-import defpackage.lr1;
-import defpackage.nz1;
-import defpackage.pr1;
-import defpackage.pz2;
-import defpackage.tt1;
-import defpackage.yz2;
+import android.text.TextUtils;
+import defpackage.m12;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class i2 {
-    public static void a(PushMessagesFragment pushMessagesFragment, DownloadDispatcher downloadDispatcher) {
-        pushMessagesFragment.t1 = downloadDispatcher;
+public class i2 {
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public class a {
+        public boolean a;
+        public m12 b;
+
+        public a() {
+        }
     }
 
-    public static void b(PushMessagesFragment pushMessagesFragment, cf0 cf0Var) {
-        pushMessagesFragment.r1 = cf0Var;
+    public m12 a(String str) {
+        return TextUtils.isEmpty(str) ? m12.ERR_EMPTY : m12.VALID;
     }
 
-    public static void c(PushMessagesFragment pushMessagesFragment, e1 e1Var) {
-        pushMessagesFragment.y1 = e1Var;
-    }
-
-    public static void d(PushMessagesFragment pushMessagesFragment, d2 d2Var) {
-        pushMessagesFragment.p1 = d2Var;
-    }
-
-    public static void e(PushMessagesFragment pushMessagesFragment, gm1 gm1Var) {
-        pushMessagesFragment.v1 = gm1Var;
-    }
-
-    public static void f(PushMessagesFragment pushMessagesFragment, NotificationsBase notificationsBase) {
-        pushMessagesFragment.o1 = notificationsBase;
-    }
-
-    public static void g(PushMessagesFragment pushMessagesFragment, lr1 lr1Var) {
-        pushMessagesFragment.s1 = lr1Var;
-    }
-
-    public static void h(PushMessagesFragment pushMessagesFragment, pr1 pr1Var) {
-        pushMessagesFragment.w1 = pr1Var;
-    }
-
-    public static void i(PushMessagesFragment pushMessagesFragment, tt1 tt1Var) {
-        pushMessagesFragment.m1 = tt1Var;
-    }
-
-    public static void j(PushMessagesFragment pushMessagesFragment, nz1 nz1Var) {
-        pushMessagesFragment.u1 = nz1Var;
-    }
-
-    public static void k(PushMessagesFragment pushMessagesFragment, if2 if2Var) {
-        pushMessagesFragment.n1 = if2Var;
-    }
-
-    public static void l(PushMessagesFragment pushMessagesFragment, pz2 pz2Var) {
-        pushMessagesFragment.q1 = pz2Var;
-    }
-
-    public static void m(PushMessagesFragment pushMessagesFragment, yz2 yz2Var) {
-        pushMessagesFragment.x1 = yz2Var;
+    public a b(String str) {
+        a aVar = new a();
+        m12 a2 = a(str);
+        aVar.b = a2;
+        if (a2 == m12.VALID) {
+            aVar.a = true;
+        }
+        return aVar;
     }
 }

@@ -1,140 +1,236 @@
 package defpackage;
 
-import android.app.ActivityManager;
-import android.content.Context;
-import android.os.Build;
-import android.text.format.Formatter;
-import android.util.DisplayMetrics;
-import android.util.Log;
+import java.util.concurrent.atomic.AtomicLongFieldUpdater;
+import java.util.concurrent.atomic.AtomicReferenceArray;
+import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class ud1 {
+    public static final a e = new a(null);
+    private static final /* synthetic */ AtomicReferenceFieldUpdater f = AtomicReferenceFieldUpdater.newUpdater(ud1.class, Object.class, "_next$volatile");
+    private static final /* synthetic */ AtomicLongFieldUpdater g = AtomicLongFieldUpdater.newUpdater(ud1.class, "_state$volatile");
+    public static final sw2 h = new sw2("REMOVE_FROZEN");
+    private volatile /* synthetic */ Object _next$volatile;
+    private volatile /* synthetic */ long _state$volatile;
     private final int a;
-    private final int b;
-    private final Context c;
-    private final int d;
+    private final boolean b;
+    private final int c;
+    private final /* synthetic */ AtomicReferenceArray d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        static final int i;
-        final Context a;
-        ActivityManager b;
-        c c;
-        float e;
-        float d = 2.0f;
-        float f = 0.4f;
-        float g = 0.33f;
-        int h = 4194304;
-
-        static {
-            i = Build.VERSION.SDK_INT < 26 ? 4 : 1;
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
         }
 
-        public a(Context context) {
-            this.e = i;
-            this.a = context;
-            this.b = (ActivityManager) context.getSystemService("activity");
-            this.c = new b(context.getResources().getDisplayMetrics());
-            if (Build.VERSION.SDK_INT < 26 || !ud1.d(this.b)) {
-                return;
+        public final int a(long j) {
+            return (j & 2305843009213693952L) != 0 ? 2 : 1;
+        }
+
+        public final long b(long j, int i) {
+            return d(j, 1073741823L) | i;
+        }
+
+        public final long c(long j, int i) {
+            return d(j, 1152921503533105152L) | (i << 30);
+        }
+
+        public final long d(long j, long j2) {
+            return j & (~j2);
+        }
+
+        private a() {
+        }
+    }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b {
+        public final int a;
+
+        public b(int i) {
+            this.a = i;
+        }
+    }
+
+    public ud1(int i, boolean z) {
+        this.a = i;
+        this.b = z;
+        int i2 = i - 1;
+        this.c = i2;
+        this.d = new AtomicReferenceArray(i);
+        if (i2 > 1073741823) {
+            throw new IllegalStateException("Check failed.");
+        }
+        if ((i & i2) != 0) {
+            throw new IllegalStateException("Check failed.");
+        }
+    }
+
+    private final ud1 b(long j) {
+        ud1 ud1Var = new ud1(this.a * 2, this.b);
+        int i = (int) (1073741823 & j);
+        int i2 = (int) ((1152921503533105152L & j) >> 30);
+        while (true) {
+            int i3 = this.c;
+            if ((i & i3) == (i3 & i2)) {
+                g.set(ud1Var, e.d(j, 1152921504606846976L));
+                return ud1Var;
             }
-            this.e = 0.0f;
-        }
-
-        public ud1 a() {
-            return new ud1(this);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class b implements c {
-        private final DisplayMetrics a;
-
-        b(DisplayMetrics displayMetrics) {
-            this.a = displayMetrics;
-        }
-
-        @Override // ud1.c
-        public int a() {
-            return this.a.heightPixels;
-        }
-
-        @Override // ud1.c
-        public int b() {
-            return this.a.widthPixels;
+            Object obj = f().get(this.c & i);
+            if (obj == null) {
+                obj = new b(i);
+            }
+            ud1Var.f().set(ud1Var.c & i, obj);
+            i++;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    interface c {
-        int a();
-
-        int b();
-    }
-
-    ud1(a aVar) {
-        this.c = aVar.a;
-        int i = d(aVar.b) ? aVar.h / 2 : aVar.h;
-        this.d = i;
-        int b2 = b(aVar.b, aVar.f, aVar.g);
-        float b3 = aVar.c.b() * aVar.c.a() * 4;
-        int round = Math.round(aVar.e * b3);
-        int round2 = Math.round(b3 * aVar.d);
-        int i2 = b2 - i;
-        int i3 = round2 + round;
-        if (i3 <= i2) {
-            this.b = round2;
-            this.a = round;
-        } else {
-            float f = i2;
-            float f2 = aVar.e;
-            float f3 = aVar.d;
-            float f4 = f / (f2 + f3);
-            this.b = Math.round(f3 * f4);
-            this.a = Math.round(f4 * aVar.e);
-        }
-        if (Log.isLoggable("MemorySizeCalculator", 3)) {
-            StringBuilder sb = new StringBuilder();
-            sb.append("Calculation complete, Calculated memory cache size: ");
-            sb.append(e(this.b));
-            sb.append(", pool size: ");
-            sb.append(e(this.a));
-            sb.append(", byte array size: ");
-            sb.append(e(i));
-            sb.append(", memory class limited? ");
-            sb.append(i3 > b2);
-            sb.append(", max size: ");
-            sb.append(e(b2));
-            sb.append(", memoryClass: ");
-            sb.append(aVar.b.getMemoryClass());
-            sb.append(", isLowMemoryDevice: ");
-            sb.append(d(aVar.b));
-            Log.d("MemorySizeCalculator", sb.toString());
+    private final ud1 c(long j) {
+        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f;
+        while (true) {
+            ud1 ud1Var = (ud1) atomicReferenceFieldUpdater.get(this);
+            if (ud1Var != null) {
+                return ud1Var;
+            }
+            x.a(f, this, null, b(j));
         }
     }
 
-    private static int b(ActivityManager activityManager, float f, float f2) {
-        float memoryClass = activityManager.getMemoryClass() * 1048576;
-        if (d(activityManager)) {
-            f = f2;
+    private final ud1 e(int i, Object obj) {
+        Object obj2 = f().get(this.c & i);
+        if (!(obj2 instanceof b) || ((b) obj2).a != i) {
+            return null;
         }
-        return Math.round(memoryClass * f);
+        f().set(i & this.c, obj);
+        return this;
     }
 
-    static boolean d(ActivityManager activityManager) {
-        return activityManager.isLowRamDevice();
+    private final /* synthetic */ AtomicReferenceArray f() {
+        return this.d;
     }
 
-    private String e(int i) {
-        return Formatter.formatFileSize(this.c, i);
+    private final long k() {
+        long j;
+        long j2;
+        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
+        do {
+            j = atomicLongFieldUpdater.get(this);
+            if ((j & 1152921504606846976L) != 0) {
+                return j;
+            }
+            j2 = 1152921504606846976L | j;
+        } while (!atomicLongFieldUpdater.compareAndSet(this, j, j2));
+        return j2;
     }
 
-    public int a() {
-        return this.a;
+    private final ud1 n(int i, int i2) {
+        long j;
+        int i3;
+        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
+        do {
+            j = atomicLongFieldUpdater.get(this);
+            i3 = (int) (1073741823 & j);
+            if ((1152921504606846976L & j) != 0) {
+                return l();
+            }
+        } while (!g.compareAndSet(this, j, e.b(j, i2)));
+        f().set(this.c & i3, null);
+        return null;
     }
 
-    public int c() {
-        return this.b;
+    public final int a(Object obj) {
+        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
+        while (true) {
+            long j = atomicLongFieldUpdater.get(this);
+            if ((3458764513820540928L & j) != 0) {
+                return e.a(j);
+            }
+            int i = (int) (1073741823 & j);
+            int i2 = (int) ((1152921503533105152L & j) >> 30);
+            int i3 = this.c;
+            if (((i2 + 2) & i3) == (i & i3)) {
+                return 1;
+            }
+            if (!this.b && f().get(i2 & i3) != null) {
+                int i4 = this.a;
+                if (i4 < 1024 || ((i2 - i) & 1073741823) > (i4 >> 1)) {
+                    break;
+                }
+            } else if (g.compareAndSet(this, j, e.c(j, (i2 + 1) & 1073741823))) {
+                f().set(i2 & i3, obj);
+                ud1 ud1Var = this;
+                while ((g.get(ud1Var) & 1152921504606846976L) != 0 && (ud1Var = ud1Var.l().e(i2, obj)) != null) {
+                }
+                return 0;
+            }
+        }
+        return 1;
+    }
+
+    public final boolean d() {
+        long j;
+        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
+        do {
+            j = atomicLongFieldUpdater.get(this);
+            if ((j & 2305843009213693952L) != 0) {
+                return true;
+            }
+            if ((1152921504606846976L & j) != 0) {
+                return false;
+            }
+        } while (!atomicLongFieldUpdater.compareAndSet(this, j, 2305843009213693952L | j));
+        return true;
+    }
+
+    public final int g() {
+        long j = g.get(this);
+        return (((int) ((j & 1152921503533105152L) >> 30)) - ((int) (1073741823 & j))) & 1073741823;
+    }
+
+    public final boolean j() {
+        long j = g.get(this);
+        return ((int) (1073741823 & j)) == ((int) ((j & 1152921503533105152L) >> 30));
+    }
+
+    public final ud1 l() {
+        return c(k());
+    }
+
+    public final Object m() {
+        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
+        while (true) {
+            long j = atomicLongFieldUpdater.get(this);
+            if ((1152921504606846976L & j) != 0) {
+                return h;
+            }
+            int i = (int) (1073741823 & j);
+            int i2 = this.c;
+            if ((((int) ((1152921503533105152L & j) >> 30)) & i2) == (i2 & i)) {
+                return null;
+            }
+            Object obj = f().get(this.c & i);
+            if (obj == null) {
+                if (this.b) {
+                    return null;
+                }
+            } else {
+                if (obj instanceof b) {
+                    return null;
+                }
+                int i3 = (i + 1) & 1073741823;
+                if (g.compareAndSet(this, j, e.b(j, i3))) {
+                    f().set(this.c & i, null);
+                    return obj;
+                }
+                if (this.b) {
+                    ud1 ud1Var = this;
+                    do {
+                        ud1Var = ud1Var.n(i, i3);
+                    } while (ud1Var != null);
+                    return obj;
+                }
+            }
+        }
     }
 }

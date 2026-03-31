@@ -1,49 +1,37 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.List;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.Feature;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class xw3 extends sc3 {
-    final boolean o;
-    final boolean p;
-    final /* synthetic */ bx3 q;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public xw3(bx3 bx3Var, boolean z, boolean z2) {
-        super("log");
-        this.q = bx3Var;
-        this.o = z;
-        this.p = z2;
+public final class xw3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        long j = -1;
+        int i = 0;
+        String str = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                str = oi2.p(parcel, C);
+            } else if (v == 2) {
+                i = oi2.E(parcel, C);
+            } else if (v != 3) {
+                oi2.K(parcel, C);
+            } else {
+                j = oi2.G(parcel, C);
+            }
+        }
+        oi2.u(parcel, L);
+        return new Feature(str, i, j);
     }
 
-    @Override // defpackage.sc3
-    public final nd3 a(rl3 rl3Var, List list) {
-        uw3 uw3Var;
-        uw3 uw3Var2;
-        uw3 uw3Var3;
-        en3.i("log", 1, list);
-        if (list.size() == 1) {
-            uw3Var3 = this.q.o;
-            uw3Var3.a(3, rl3Var.b((nd3) list.get(0)).f(), Collections.EMPTY_LIST, this.o, this.p);
-            return nd3.e;
-        }
-        int b = en3.b(rl3Var.b((nd3) list.get(0)).e().doubleValue());
-        int i = b != 2 ? b != 3 ? b != 5 ? b != 6 ? 3 : 2 : 5 : 1 : 4;
-        String f = rl3Var.b((nd3) list.get(1)).f();
-        if (list.size() == 2) {
-            uw3Var2 = this.q.o;
-            uw3Var2.a(i, f, Collections.EMPTY_LIST, this.o, this.p);
-            return nd3.e;
-        }
-        ArrayList arrayList = new ArrayList();
-        for (int i2 = 2; i2 < Math.min(list.size(), 5); i2++) {
-            arrayList.add(rl3Var.b((nd3) list.get(i2)).f());
-        }
-        uw3Var = this.q.o;
-        uw3Var.a(i, f, arrayList, this.o, this.p);
-        return nd3.e;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new Feature[i];
     }
 }

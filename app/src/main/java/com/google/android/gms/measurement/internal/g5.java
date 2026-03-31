@@ -1,16 +1,16 @@
 package com.google.android.gms.measurement.internal;
 
 import android.content.Context;
-import defpackage.kw1;
-import defpackage.q00;
+import defpackage.j10;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class g5 implements i5 {
     protected final n4 a;
 
     g5(n4 n4Var) {
-        kw1.l(n4Var);
+        x42.l(n4Var);
         this.a = n4Var;
     }
 
@@ -25,7 +25,7 @@ abstract class g5 implements i5 {
     }
 
     @Override // com.google.android.gms.measurement.internal.i5
-    public final q00 c() {
+    public final j10 c() {
         throw null;
     }
 

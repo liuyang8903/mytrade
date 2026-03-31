@@ -1,41 +1,118 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-public final class y92 extends f20 {
-    private final String f;
-    private final int g;
-
-    public y92(String str, int i) {
-        v11.e(str, "keyword");
-        this.f = str;
-        this.g = i;
-    }
-
-    public final String a() {
-        return this.f;
-    }
-
-    public final int b() {
-        return this.g;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof y92)) {
-            return false;
-        }
-        y92 y92Var = (y92) obj;
-        return v11.a(this.f, y92Var.f) && this.g == y92Var.g;
-    }
-
-    public int hashCode() {
-        return (this.f.hashCode() * 31) + this.g;
-    }
-
-    public String toString() {
-        return "SearchChannelsCommand(keyword=" + this.f + ", viewId=" + this.g + ")";
-    }
+public abstract class y92 {
+    public static final int A = 2131165411;
+    public static final int A0 = 2131166088;
+    public static final int B = 2131165413;
+    public static final int B0 = 2131166089;
+    public static final int C = 2131165429;
+    public static final int C0 = 2131166090;
+    public static final int D = 2131165464;
+    public static final int D0 = 2131166101;
+    public static final int E = 2131165466;
+    public static final int E0 = 2131166102;
+    public static final int F = 2131165468;
+    public static final int F0 = 2131166103;
+    public static final int G = 2131165469;
+    public static final int G0 = 2131166104;
+    public static final int H = 2131165675;
+    public static final int H0 = 2131166105;
+    public static final int I = 2131165854;
+    public static final int I0 = 2131166106;
+    public static final int J = 2131165855;
+    public static final int J0 = 2131166127;
+    public static final int K = 2131165857;
+    public static final int K0 = 2131166129;
+    public static final int L = 2131165862;
+    public static final int L0 = 2131166147;
+    public static final int M = 2131165864;
+    public static final int M0 = 2131166158;
+    public static final int N = 2131165867;
+    public static final int N0 = 2131166159;
+    public static final int O = 2131165878;
+    public static final int O0 = 2131166160;
+    public static final int P = 2131165888;
+    public static final int P0 = 2131166171;
+    public static final int Q = 2131165890;
+    public static final int Q0 = 2131166173;
+    public static final int R = 2131165892;
+    public static final int R0 = 2131166178;
+    public static final int S = 2131165893;
+    public static final int S0 = 2131166183;
+    public static final int T = 2131165904;
+    public static final int T0 = 2131166189;
+    public static final int U = 2131165905;
+    public static final int U0 = 2131166192;
+    public static final int V = 2131165911;
+    public static final int V0 = 2131166194;
+    public static final int W = 2131165920;
+    public static final int W0 = 2131166198;
+    public static final int X = 2131166001;
+    public static final int X0 = 2131166199;
+    public static final int Y = 2131166002;
+    public static final int Y0 = 2131166200;
+    public static final int Z = 2131166003;
+    public static final int Z0 = 2131166201;
+    public static final int a = 2131165316;
+    public static final int a0 = 2131166009;
+    public static final int a1 = 2131166202;
+    public static final int b = 2131165317;
+    public static final int b0 = 2131166012;
+    public static final int b1 = 2131166203;
+    public static final int c = 2131165318;
+    public static final int c0 = 2131166017;
+    public static final int c1 = 2131166205;
+    public static final int d = 2131165319;
+    public static final int d0 = 2131166018;
+    public static final int d1 = 2131166211;
+    public static final int e = 2131165320;
+    public static final int e0 = 2131166019;
+    public static final int e1 = 2131166218;
+    public static final int f = 2131165325;
+    public static final int f0 = 2131166020;
+    public static final int f1 = 2131166219;
+    public static final int g = 2131165326;
+    public static final int g0 = 2131166021;
+    public static final int g1 = 2131166220;
+    public static final int h = 2131165328;
+    public static final int h0 = 2131166022;
+    public static final int h1 = 2131166221;
+    public static final int i = 2131165333;
+    public static final int i0 = 2131166023;
+    public static final int i1 = 2131166226;
+    public static final int j = 2131165337;
+    public static final int j0 = 2131166024;
+    public static final int k = 2131165338;
+    public static final int k0 = 2131166025;
+    public static final int l = 2131165343;
+    public static final int l0 = 2131166026;
+    public static final int m = 2131165349;
+    public static final int m0 = 2131166031;
+    public static final int n = 2131165358;
+    public static final int n0 = 2131166032;
+    public static final int o = 2131165359;
+    public static final int o0 = 2131166035;
+    public static final int p = 2131165362;
+    public static final int p0 = 2131166036;
+    public static final int q = 2131165364;
+    public static final int q0 = 2131166037;
+    public static final int r = 2131165365;
+    public static final int r0 = 2131166038;
+    public static final int s = 2131165398;
+    public static final int s0 = 2131166040;
+    public static final int t = 2131165399;
+    public static final int t0 = 2131166041;
+    public static final int u = 2131165400;
+    public static final int u0 = 2131166043;
+    public static final int v = 2131165401;
+    public static final int v0 = 2131166048;
+    public static final int w = 2131165402;
+    public static final int w0 = 2131166049;
+    public static final int x = 2131165403;
+    public static final int x0 = 2131166081;
+    public static final int y = 2131165404;
+    public static final int y0 = 2131166082;
+    public static final int z = 2131165407;
+    public static final int z0 = 2131166084;
 }

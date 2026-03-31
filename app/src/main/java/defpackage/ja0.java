@@ -1,22 +1,21 @@
 package defpackage;
 
-import java.lang.annotation.Retention;
-import java.lang.annotation.RetentionPolicy;
+import android.content.Context;
 
-/* JADX WARN: Method from annotation default annotation not found: i */
-/* JADX WARN: Method from annotation default annotation not found: n */
-/* JADX WARN: Method from annotation default annotation not found: s */
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-@Retention(RetentionPolicy.RUNTIME)
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public @interface ja0 {
-    String c() default "";
+class ja0 {
+    private final Context a;
+    private final i10 b;
+    private final i10 c;
 
-    String f() default "";
+    ja0(Context context, i10 i10Var, i10 i10Var2) {
+        this.a = context;
+        this.b = i10Var;
+        this.c = i10Var2;
+    }
 
-    int[] l() default {};
-
-    String m() default "";
-
-    int v() default 1;
+    ia0 a(String str) {
+        return ia0.a(this.a, this.b, this.c, str);
+    }
 }

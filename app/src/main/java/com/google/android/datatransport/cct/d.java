@@ -7,27 +7,27 @@ import android.net.NetworkInfo;
 import android.os.Build;
 import android.telephony.TelephonyManager;
 import com.google.android.datatransport.cct.d;
-import defpackage.a91;
-import defpackage.b91;
-import defpackage.di0;
-import defpackage.gi0;
-import defpackage.h91;
-import defpackage.hi0;
-import defpackage.jb;
-import defpackage.k00;
-import defpackage.kb;
-import defpackage.kj0;
-import defpackage.l52;
-import defpackage.m52;
-import defpackage.p00;
-import defpackage.rz1;
-import defpackage.sc;
-import defpackage.sm1;
-import defpackage.u81;
-import defpackage.v4;
-import defpackage.vr0;
-import defpackage.yr2;
-import defpackage.z90;
+import defpackage.ad;
+import defpackage.b92;
+import defpackage.ce1;
+import defpackage.ct1;
+import defpackage.d10;
+import defpackage.de1;
+import defpackage.gf2;
+import defpackage.hf2;
+import defpackage.i10;
+import defpackage.je1;
+import defpackage.nb;
+import defpackage.o43;
+import defpackage.ob;
+import defpackage.q4;
+import defpackage.qb0;
+import defpackage.qk0;
+import defpackage.tk0;
+import defpackage.uk0;
+import defpackage.wd1;
+import defpackage.xl0;
+import defpackage.xv0;
 import java.io.BufferedReader;
 import java.io.BufferedWriter;
 import java.io.IOException;
@@ -51,26 +51,26 @@ import java.util.TimeZone;
 import java.util.zip.GZIPInputStream;
 import java.util.zip.GZIPOutputStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class d implements yr2 {
-    private final z90 a;
+final class d implements o43 {
+    private final qb0 a;
     private final ConnectivityManager b;
     private final Context c;
     final URL d;
-    private final p00 e;
-    private final p00 f;
+    private final i10 e;
+    private final i10 f;
     private final int g;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class a {
         final URL a;
-        final sc b;
+        final ad b;
         final String c;
 
-        a(URL url, sc scVar, String str) {
+        a(URL url, ad adVar, String str) {
             this.a = url;
-            this.b = scVar;
+            this.b = adVar;
             this.c = str;
         }
 
@@ -79,7 +79,7 @@ final class d implements yr2 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static final class b {
         final int a;
         final URL b;
@@ -92,13 +92,13 @@ final class d implements yr2 {
         }
     }
 
-    d(Context context, p00 p00Var, p00 p00Var2, int i) {
-        this.a = sc.b();
+    d(Context context, i10 i10Var, i10 i10Var2, int i) {
+        this.a = ad.b();
         this.c = context;
         this.b = (ConnectivityManager) context.getSystemService("connectivity");
         this.d = m(com.google.android.datatransport.cct.a.c);
-        this.e = p00Var2;
-        this.f = p00Var;
+        this.e = i10Var2;
+        this.f = i10Var;
         this.g = i;
     }
 
@@ -107,13 +107,13 @@ final class d implements yr2 {
         if (url == null) {
             return null;
         }
-        h91.b("CctTransportBackend", "Following redirect to: %s", url);
+        je1.b("CctTransportBackend", "Following redirect to: %s", url);
         return aVar.a(bVar.b);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public b e(a aVar) {
-        h91.f("CctTransportBackend", "Making request to: %s", aVar.a);
+        je1.f("CctTransportBackend", "Making request to: %s", aVar.a);
         HttpURLConnection httpURLConnection = (HttpURLConnection) aVar.a.openConnection();
         httpURLConnection.setConnectTimeout(30000);
         httpURLConnection.setReadTimeout(this.g);
@@ -139,9 +139,9 @@ final class d implements yr2 {
                         outputStream.close();
                     }
                     int responseCode = httpURLConnection.getResponseCode();
-                    h91.f("CctTransportBackend", "Status Code: %d", Integer.valueOf(responseCode));
-                    h91.b("CctTransportBackend", "Content-Type: %s", httpURLConnection.getHeaderField("Content-Type"));
-                    h91.b("CctTransportBackend", "Content-Encoding: %s", httpURLConnection.getHeaderField("Content-Encoding"));
+                    je1.f("CctTransportBackend", "Status Code: %d", Integer.valueOf(responseCode));
+                    je1.b("CctTransportBackend", "Content-Type: %s", httpURLConnection.getHeaderField("Content-Type"));
+                    je1.b("CctTransportBackend", "Content-Encoding: %s", httpURLConnection.getHeaderField("Content-Encoding"));
                     if (responseCode == 302 || responseCode == 301 || responseCode == 307) {
                         return new b(responseCode, new URL(httpURLConnection.getHeaderField("Location")), 0L);
                     }
@@ -152,7 +152,7 @@ final class d implements yr2 {
                     try {
                         InputStream l = l(inputStream, httpURLConnection.getHeaderField("Content-Encoding"));
                         try {
-                            b bVar = new b(responseCode, null, b91.b(new BufferedReader(new InputStreamReader(l))).c());
+                            b bVar = new b(responseCode, null, de1.b(new BufferedReader(new InputStreamReader(l))).c());
                             if (l != null) {
                                 l.close();
                             }
@@ -184,95 +184,95 @@ final class d implements yr2 {
                 }
                 throw th3;
             }
-        } catch (hi0 e) {
+        } catch (ConnectException e) {
             e = e;
-            h91.d("CctTransportBackend", "Couldn't encode request, returning with 400", e);
-            return new b(400, null, 0L);
-        } catch (ConnectException e2) {
+            je1.d("CctTransportBackend", "Couldn't open connection, returning with 500", e);
+            return new b(500, null, 0L);
+        } catch (UnknownHostException e2) {
             e = e2;
-            h91.d("CctTransportBackend", "Couldn't open connection, returning with 500", e);
+            je1.d("CctTransportBackend", "Couldn't open connection, returning with 500", e);
             return new b(500, null, 0L);
-        } catch (UnknownHostException e3) {
+        } catch (IOException e3) {
             e = e3;
-            h91.d("CctTransportBackend", "Couldn't open connection, returning with 500", e);
-            return new b(500, null, 0L);
-        } catch (IOException e4) {
+            je1.d("CctTransportBackend", "Couldn't encode request, returning with 400", e);
+            return new b(400, null, 0L);
+        } catch (uk0 e4) {
             e = e4;
-            h91.d("CctTransportBackend", "Couldn't encode request, returning with 400", e);
+            je1.d("CctTransportBackend", "Couldn't encode request, returning with 400", e);
             return new b(400, null, 0L);
         }
     }
 
     private static int f(NetworkInfo networkInfo) {
         if (networkInfo == null) {
-            return sm1.b.UNKNOWN_MOBILE_SUBTYPE.b();
+            return ct1.b.UNKNOWN_MOBILE_SUBTYPE.e();
         }
         int subtype = networkInfo.getSubtype();
         if (subtype == -1) {
-            return sm1.b.COMBINED.b();
+            return ct1.b.COMBINED.e();
         }
-        if (sm1.b.a(subtype) != null) {
+        if (ct1.b.d(subtype) != null) {
             return subtype;
         }
         return 0;
     }
 
     private static int g(NetworkInfo networkInfo) {
-        return networkInfo == null ? sm1.c.NONE.b() : networkInfo.getType();
+        return networkInfo == null ? ct1.c.NONE.e() : networkInfo.getType();
     }
 
     private static int h(Context context) {
         try {
             return context.getPackageManager().getPackageInfo(context.getPackageName(), 0).versionCode;
         } catch (PackageManager.NameNotFoundException e) {
-            h91.d("CctTransportBackend", "Unable to find version code for package", e);
+            je1.d("CctTransportBackend", "Unable to find version code for package", e);
             return -1;
         }
     }
 
-    private sc i(jb jbVar) {
-        u81.a j;
+    private ad i(nb nbVar) {
+        wd1.a j;
         HashMap hashMap = new HashMap();
-        for (kj0 kj0Var : jbVar.b()) {
-            String j2 = kj0Var.j();
+        for (xl0 xl0Var : nbVar.b()) {
+            String j2 = xl0Var.j();
             if (hashMap.containsKey(j2)) {
-                ((List) hashMap.get(j2)).add(kj0Var);
+                ((List) hashMap.get(j2)).add(xl0Var);
             } else {
                 ArrayList arrayList = new ArrayList();
-                arrayList.add(kj0Var);
+                arrayList.add(xl0Var);
                 hashMap.put(j2, arrayList);
             }
         }
         ArrayList arrayList2 = new ArrayList();
         for (Map.Entry entry : hashMap.entrySet()) {
-            kj0 kj0Var2 = (kj0) ((List) entry.getValue()).get(0);
-            a91.a b2 = a91.a().f(rz1.DEFAULT).g(this.f.a()).h(this.e.a()).b(k00.a().c(k00.b.ANDROID_FIREBASE).b(v4.a().m(Integer.valueOf(kj0Var2.g("sdk-version"))).j(kj0Var2.b("model")).f(kj0Var2.b("hardware")).d(kj0Var2.b("device")).l(kj0Var2.b("product")).k(kj0Var2.b("os-uild")).h(kj0Var2.b("manufacturer")).e(kj0Var2.b("fingerprint")).c(kj0Var2.b("country")).g(kj0Var2.b("locale")).i(kj0Var2.b("mcc_mnc")).b(kj0Var2.b("application_build")).a()).a());
+            xl0 xl0Var2 = (xl0) ((List) entry.getValue()).get(0);
+            ce1.a b2 = ce1.a().f(b92.DEFAULT).g(this.f.a()).h(this.e.a()).b(d10.a().c(d10.b.ANDROID_FIREBASE).b(q4.a().m(Integer.valueOf(xl0Var2.g("sdk-version"))).j(xl0Var2.b("model")).f(xl0Var2.b("hardware")).d(xl0Var2.b("device")).l(xl0Var2.b("product")).k(xl0Var2.b("os-uild")).h(xl0Var2.b("manufacturer")).e(xl0Var2.b("fingerprint")).c(xl0Var2.b("country")).g(xl0Var2.b("locale")).i(xl0Var2.b("mcc_mnc")).b(xl0Var2.b("application_build")).a()).a());
             try {
                 b2.i(Integer.parseInt((String) entry.getKey()));
             } catch (NumberFormatException unused) {
                 b2.j((String) entry.getKey());
             }
             ArrayList arrayList3 = new ArrayList();
-            for (kj0 kj0Var3 : (List) entry.getValue()) {
-                di0 e = kj0Var3.e();
-                gi0 b3 = e.b();
-                if (b3.equals(gi0.b("proto"))) {
-                    j = u81.j(e.a());
-                } else if (b3.equals(gi0.b("json"))) {
-                    j = u81.i(new String(e.a(), Charset.forName("UTF-8")));
+            for (xl0 xl0Var3 : (List) entry.getValue()) {
+                qk0 e = xl0Var3.e();
+                tk0 b3 = e.b();
+                if (b3.equals(tk0.b("proto"))) {
+                    j = wd1.j(e.a());
+                } else if (b3.equals(tk0.b("json"))) {
+                    j = wd1.i(new String(e.a(), Charset.forName("UTF-8")));
                 } else {
-                    h91.g("CctTransportBackend", "Received event of unsupported encoding %s. Skipping...", b3);
+                    je1.g("CctTransportBackend", "Received event of unsupported encoding %s. Skipping...", b3);
                 }
-                j.c(kj0Var3.f()).d(kj0Var3.k()).h(kj0Var3.h("tz-offset")).e(sm1.a().c(sm1.c.a(kj0Var3.g("net-type"))).b(sm1.b.a(kj0Var3.g("mobile-subtype"))).a());
-                if (kj0Var3.d() != null) {
-                    j.b(kj0Var3.d());
+                j.c(xl0Var3.f()).d(xl0Var3.k()).h(xl0Var3.h("tz-offset")).e(ct1.a().c(ct1.c.d(xl0Var3.g("net-type"))).b(ct1.b.d(xl0Var3.g("mobile-subtype"))).a());
+                if (xl0Var3.d() != null) {
+                    j.b(xl0Var3.d());
                 }
                 arrayList3.add(j.a());
             }
             b2.c(arrayList3);
             arrayList2.add(b2.a());
         }
-        return sc.a(arrayList2);
+        return ad.a(arrayList2);
     }
 
     private static TelephonyManager j(Context context) {
@@ -296,56 +296,56 @@ final class d implements yr2 {
         }
     }
 
-    @Override // defpackage.yr2
-    public kb a(jb jbVar) {
-        sc i = i(jbVar);
+    @Override // defpackage.o43
+    public ob a(nb nbVar) {
+        ad i = i(nbVar);
         URL url = this.d;
-        if (jbVar.c() != null) {
+        if (nbVar.c() != null) {
             try {
-                com.google.android.datatransport.cct.a c = com.google.android.datatransport.cct.a.c(jbVar.c());
+                com.google.android.datatransport.cct.a c = com.google.android.datatransport.cct.a.c(nbVar.c());
                 r3 = c.d() != null ? c.d() : null;
                 if (c.e() != null) {
                     url = m(c.e());
                 }
             } catch (IllegalArgumentException unused) {
-                return kb.a();
+                return ob.a();
             }
         }
         try {
-            b bVar = (b) l52.a(5, new a(url, i, r3), new vr0() { // from class: com.google.android.datatransport.cct.b
-                @Override // defpackage.vr0
+            b bVar = (b) gf2.a(5, new a(url, i, r3), new xv0() { // from class: com.google.android.datatransport.cct.b
+                @Override // defpackage.xv0
                 public final Object apply(Object obj) {
                     d.b e;
                     e = d.this.e((d.a) obj);
                     return e;
                 }
-            }, new m52() { // from class: com.google.android.datatransport.cct.c
-                @Override // defpackage.m52
+            }, new hf2() { // from class: com.google.android.datatransport.cct.c
+                @Override // defpackage.hf2
                 public final Object a(Object obj, Object obj2) {
                     return d.d((d.a) obj, (d.b) obj2);
                 }
             });
             int i2 = bVar.a;
             if (i2 == 200) {
-                return kb.e(bVar.c);
+                return ob.e(bVar.c);
             }
             if (i2 < 500 && i2 != 404) {
-                return i2 == 400 ? kb.d() : kb.a();
+                return i2 == 400 ? ob.d() : ob.a();
             }
-            return kb.f();
+            return ob.f();
         } catch (IOException e) {
-            h91.d("CctTransportBackend", "Could not make request to the backend", e);
-            return kb.f();
+            je1.d("CctTransportBackend", "Could not make request to the backend", e);
+            return ob.f();
         }
     }
 
-    @Override // defpackage.yr2
-    public kj0 b(kj0 kj0Var) {
+    @Override // defpackage.o43
+    public xl0 b(xl0 xl0Var) {
         NetworkInfo activeNetworkInfo = this.b.getActiveNetworkInfo();
-        return kj0Var.l().a("sdk-version", Build.VERSION.SDK_INT).c("model", Build.MODEL).c("hardware", Build.HARDWARE).c("device", Build.DEVICE).c("product", Build.PRODUCT).c("os-uild", Build.ID).c("manufacturer", Build.MANUFACTURER).c("fingerprint", Build.FINGERPRINT).b("tz-offset", k()).a("net-type", g(activeNetworkInfo)).a("mobile-subtype", f(activeNetworkInfo)).c("country", Locale.getDefault().getCountry()).c("locale", Locale.getDefault().getLanguage()).c("mcc_mnc", j(this.c).getSimOperator()).c("application_build", Integer.toString(h(this.c))).d();
+        return xl0Var.l().a("sdk-version", Build.VERSION.SDK_INT).c("model", Build.MODEL).c("hardware", Build.HARDWARE).c("device", Build.DEVICE).c("product", Build.PRODUCT).c("os-uild", Build.ID).c("manufacturer", Build.MANUFACTURER).c("fingerprint", Build.FINGERPRINT).b("tz-offset", k()).a("net-type", g(activeNetworkInfo)).a("mobile-subtype", f(activeNetworkInfo)).c("country", Locale.getDefault().getCountry()).c("locale", Locale.getDefault().getLanguage()).c("mcc_mnc", j(this.c).getSimOperator()).c("application_build", Integer.toString(h(this.c))).d();
     }
 
-    d(Context context, p00 p00Var, p00 p00Var2) {
-        this(context, p00Var, p00Var2, 130000);
+    d(Context context, i10 i10Var, i10 i10Var2) {
+        this(context, i10Var, i10Var2, 130000);
     }
 }

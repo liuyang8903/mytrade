@@ -2,14 +2,14 @@ package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
 import android.text.TextUtils;
-import defpackage.ji2;
-import defpackage.qj0;
+import defpackage.dm0;
+import defpackage.eu2;
 import java.util.List;
 import net.metaquotes.metatrader4.tools.Journal;
 import net.metaquotes.metatrader4.tools.MQString;
 import net.metaquotes.metatrader4.types.AccountRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalAccounts extends TerminalServers {
     protected TerminalAccounts(Context context) {
@@ -48,7 +48,7 @@ public abstract class TerminalAccounts extends TerminalServers {
         }
         boolean accountsDelete = accountsDelete(j);
         if (accountsDelete) {
-            qj0.g();
+            dm0.g();
         }
         return accountsDelete;
     }
@@ -111,12 +111,12 @@ public abstract class TerminalAccounts extends TerminalServers {
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalServers
     public boolean z(Context context) {
-        StringBuilder p;
-        if (!super.z(context) || (p = ji2.p(context)) == null) {
+        StringBuilder o;
+        if (!super.z(context) || (o = eu2.o(context)) == null) {
             return false;
         }
-        boolean accountsBaseInitialize = accountsBaseInitialize(p.toString() + "accounts.dat");
-        p.append("data.dat");
-        return accountsBaseInitialize && accountsOTPInitialize(p.toString());
+        boolean accountsBaseInitialize = accountsBaseInitialize(o.toString() + "accounts.dat");
+        o.append("data.dat");
+        return accountsBaseInitialize && accountsOTPInitialize(o.toString());
     }
 }

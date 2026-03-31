@@ -1,17 +1,17 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.kw1;
-import defpackage.q00;
+import defpackage.j10;
+import defpackage.x42;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class p8 {
-    private final q00 a;
+    private final j10 a;
     private long b;
 
-    public p8(q00 q00Var) {
-        kw1.l(q00Var);
-        this.a = q00Var;
+    public p8(j10 j10Var) {
+        x42.l(j10Var);
+        this.a = j10Var;
     }
 
     public final void a() {

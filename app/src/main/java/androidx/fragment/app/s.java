@@ -6,15 +6,15 @@ import android.transition.TransitionManager;
 import android.transition.TransitionSet;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.bj;
+import defpackage.sj;
 import java.util.ArrayList;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class s extends t {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends Transition.EpicenterCallback {
         final /* synthetic */ Rect a;
 
@@ -28,7 +28,7 @@ class s extends t {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends Transition.EpicenterCallback {
         final /* synthetic */ Rect a;
 
@@ -167,7 +167,7 @@ class s extends t {
     }
 
     @Override // androidx.fragment.app.t
-    public void q(Fragment fragment, Object obj, bj bjVar, Runnable runnable) {
+    public void q(Fragment fragment, Object obj, sj sjVar, Runnable runnable) {
         ((Transition) obj).addListener(new d(runnable));
     }
 
@@ -231,7 +231,7 @@ class s extends t {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Transition.TransitionListener {
         final /* synthetic */ View a;
         final /* synthetic */ ArrayList b;
@@ -270,7 +270,7 @@ class s extends t {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c implements Transition.TransitionListener {
         final /* synthetic */ Object a;
         final /* synthetic */ ArrayList b;
@@ -322,7 +322,7 @@ class s extends t {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d implements Transition.TransitionListener {
         final /* synthetic */ Runnable a;
 

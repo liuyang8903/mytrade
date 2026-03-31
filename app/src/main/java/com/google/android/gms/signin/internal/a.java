@@ -11,35 +11,35 @@ import android.util.Log;
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.internal.b;
 import com.google.android.gms.common.internal.zat;
-import defpackage.ki2;
-import defpackage.kw1;
-import defpackage.m00;
-import defpackage.r73;
-import defpackage.s73;
-import defpackage.ut0;
+import defpackage.du2;
+import defpackage.f10;
+import defpackage.vn3;
+import defpackage.wn3;
+import defpackage.x42;
+import defpackage.yx0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class a extends com.google.android.gms.common.internal.c implements r73 {
+public class a extends com.google.android.gms.common.internal.c implements vn3 {
     public static final /* synthetic */ int M = 0;
     private final boolean I;
-    private final m00 J;
+    private final f10 J;
     private final Bundle K;
     private final Integer L;
 
-    public a(Context context, Looper looper, boolean z, m00 m00Var, Bundle bundle, ut0.a aVar, ut0.b bVar) {
-        super(context, looper, 44, m00Var, aVar, bVar);
+    public a(Context context, Looper looper, boolean z, f10 f10Var, Bundle bundle, yx0.a aVar, yx0.b bVar) {
+        super(context, looper, 44, f10Var, aVar, bVar);
         this.I = true;
-        this.J = m00Var;
+        this.J = f10Var;
         this.K = bundle;
-        this.L = m00Var.i();
+        this.L = f10Var.i();
     }
 
-    public static Bundle l0(m00 m00Var) {
-        m00Var.h();
-        Integer i = m00Var.i();
+    public static Bundle l0(f10 f10Var) {
+        f10Var.h();
+        Integer i = f10Var.i();
         Bundle bundle = new Bundle();
-        bundle.putParcelable("com.google.android.gms.signin.internal.clientRequestedAccount", m00Var.a());
+        bundle.putParcelable("com.google.android.gms.signin.internal.clientRequestedAccount", f10Var.a());
         if (i != null) {
             bundle.putInt("com.google.android.gms.common.internal.ClientSettings.sessionId", i.intValue());
         }
@@ -64,33 +64,33 @@ public class a extends com.google.android.gms.common.internal.c implements r73 {
         return "com.google.android.gms.signin.service.START";
     }
 
-    @Override // defpackage.r73
-    public final void c(s73 s73Var) {
-        kw1.m(s73Var, "Expecting a valid ISignInCallbacks");
+    @Override // defpackage.vn3
+    public final void c(wn3 wn3Var) {
+        x42.m(wn3Var, "Expecting a valid ISignInCallbacks");
         try {
             Account c = this.J.c();
-            ((c) C()).W(new zai(1, new zat(c, ((Integer) kw1.l(this.L)).intValue(), "<<default account>>".equals(c.name) ? ki2.b(x()).c() : null)), s73Var);
+            ((c) C()).W(new zai(1, new zat(c, ((Integer) x42.l(this.L)).intValue(), "<<default account>>".equals(c.name) ? du2.b(x()).c() : null)), wn3Var);
         } catch (RemoteException e) {
             Log.w("SignInClientImpl", "Remote service probably died when signIn is called");
             try {
-                s73Var.w(new zak(1, new ConnectionResult(8, null), null));
+                wn3Var.w(new zak(1, new ConnectionResult(8, null), null));
             } catch (RemoteException unused) {
                 Log.wtf("SignInClientImpl", "ISignInCallbacks#onSignInComplete should be executed from the same process, unexpected RemoteException.", e);
             }
         }
     }
 
-    @Override // com.google.android.gms.common.internal.b
+    @Override // com.google.android.gms.common.internal.b, v5.f
     public final int k() {
         return com.google.android.gms.common.d.a;
     }
 
-    @Override // com.google.android.gms.common.internal.b, u5.f
+    @Override // com.google.android.gms.common.internal.b, v5.f
     public final boolean n() {
         return this.I;
     }
 
-    @Override // defpackage.r73
+    @Override // defpackage.vn3
     public final void o() {
         g(new b.d());
     }

@@ -1,7 +1,7 @@
 package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
-import defpackage.ji2;
+import defpackage.eu2;
 import java.io.File;
 import java.util.List;
 import net.metaquotes.metatrader4.tools.MQString;
@@ -9,7 +9,7 @@ import net.metaquotes.metatrader4.types.SymbolInfo;
 import net.metaquotes.metatrader4.types.SymbolRecord;
 import net.metaquotes.metatrader4.types.SymbolsGroupRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalSymbols extends TerminalAccounts {
     protected TerminalSymbols(Context context) {
@@ -25,18 +25,18 @@ public abstract class TerminalSymbols extends TerminalAccounts {
         if (!super.D(str, j)) {
             return false;
         }
-        StringBuilder q = ji2.q(str, j);
-        if (q == null) {
+        StringBuilder p = eu2.p(str, j);
+        if (p == null) {
             return true;
         }
-        ji2.b(new File(q.toString()));
+        eu2.b(new File(p.toString()));
         return true;
     }
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalNetwork
     public boolean s(String str, long j) {
-        StringBuilder q = ji2.q(str, j);
-        return q != null && loadBase(q.toString());
+        StringBuilder p = eu2.p(str, j);
+        return p != null && loadBase(p.toString());
     }
 
     public final native boolean symbolsGet(int i, List<SymbolRecord> list, boolean z);

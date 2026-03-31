@@ -3,10 +3,10 @@ package com.google.android.gms.measurement.internal;
 import android.app.ActivityManager;
 import android.os.Bundle;
 import android.text.TextUtils;
-import defpackage.pu3;
-import defpackage.yv3;
+import defpackage.bc4;
+import defpackage.sa4;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class n8 {
     final /* synthetic */ o8 a;
@@ -33,7 +33,7 @@ final class n8 {
         this.a.s();
         if (this.a.a.F().v(j)) {
             this.a.a.F().l.a(true);
-            yv3.c();
+            bc4.c();
             if (this.a.a.z().B(null, z2.u0)) {
                 this.a.a.B().v();
             }
@@ -58,7 +58,7 @@ final class n8 {
                 bundle.putLong("_aib", 1L);
             }
             this.a.a.I().v("auto", "_s", j, bundle);
-            pu3.c();
+            sa4.c();
             if (this.a.a.z().B(null, z2.e0)) {
                 String a = this.a.a.F().t.a();
                 if (TextUtils.isEmpty(a)) {

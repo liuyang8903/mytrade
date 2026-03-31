@@ -1,71 +1,34 @@
 package defpackage;
 
-import android.content.Context;
-import java.util.List;
-import net.metaquotes.metatrader4.R;
-import net.metaquotes.metatrader4.types.IndicatorInfo;
+import java.lang.reflect.Array;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class qy0 extends xy0 {
-    private final IndicatorInfo.GraphInfo b;
-
-    public qy0(Context context) {
-        super(context);
-        this.b = new IndicatorInfo.GraphInfo();
-    }
-
-    @Override // d01.c
-    public int a(int i) {
-        return 0;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public int b(IndicatorInfo indicatorInfo) {
-        return 2;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public void c(int i, IndicatorInfo indicatorInfo, IndicatorInfo.GraphInfo graphInfo) {
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list != null) {
-            IndicatorInfo.GraphInfo graphInfo2 = list.get(0);
-            if (i == 1) {
-                int[] iArr = graphInfo.colors;
-                iArr[1] = iArr[0];
-                iArr[0] = graphInfo2.colors[0];
-            } else {
-                graphInfo.colors[1] = graphInfo2.colors[1];
-            }
-            graphInfo2.a(graphInfo);
+abstract class qy0 {
+    public static int[] a(int[] iArr, int i, int i2) {
+        if (i + 1 > iArr.length) {
+            int[] iArr2 = new int[c(i)];
+            System.arraycopy(iArr, 0, iArr2, 0, i);
+            iArr = iArr2;
         }
+        iArr[i] = i2;
+        return iArr;
     }
 
-    @Override // d01.c
-    public int getCount() {
-        return 0;
-    }
-
-    @Override // d01.c
-    public int getType(int i) {
-        return 0;
-    }
-
-    @Override // defpackage.xy0, d01.c
-    public IndicatorInfo.GraphInfo h(int i, IndicatorInfo indicatorInfo) {
-        List<IndicatorInfo.GraphInfo> list = indicatorInfo.graph;
-        if (list != null) {
-            this.b.a(list.get(0));
+    public static Object[] b(Object[] objArr, int i, Object obj) {
+        if (i + 1 > objArr.length) {
+            Object[] objArr2 = (Object[]) Array.newInstance(objArr.getClass().getComponentType(), c(i));
+            System.arraycopy(objArr, 0, objArr2, 0, i);
+            objArr = objArr2;
         }
-        if (i == 1) {
-            int[] iArr = this.b.colors;
-            iArr[0] = iArr[1];
-        }
-        return this.b;
+        objArr[i] = obj;
+        return objArr;
     }
 
-    @Override // defpackage.xy0, d01.c
-    public String j(Context context, int i) {
-        return i == 1 ? context.getString(R.string.value_down) : context.getString(R.string.value_up);
+    public static int c(int i) {
+        if (i <= 4) {
+            return 8;
+        }
+        return i * 2;
     }
 }

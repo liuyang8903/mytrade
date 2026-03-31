@@ -1,66 +1,54 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.drawable.Drawable;
-import android.view.Menu;
-import android.view.Window;
-import androidx.appcompat.view.menu.j;
-import androidx.appcompat.widget.y;
+import android.database.Cursor;
+import android.widget.Filter;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface qa0 {
-    void a(Menu menu, j.a aVar);
+class qa0 extends Filter {
+    a a;
 
-    boolean b();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    interface a {
+        void a(Cursor cursor);
 
-    void c();
+        Cursor c();
 
-    void collapseActionView();
+        CharSequence convertToString(Cursor cursor);
 
-    boolean d();
+        Cursor d(CharSequence charSequence);
+    }
 
-    Context e();
+    qa0(a aVar) {
+        this.a = aVar;
+    }
 
-    boolean f();
+    @Override // android.widget.Filter
+    public CharSequence convertResultToString(Object obj) {
+        return this.a.convertToString((Cursor) obj);
+    }
 
-    boolean g();
+    @Override // android.widget.Filter
+    protected Filter.FilterResults performFiltering(CharSequence charSequence) {
+        Cursor d = this.a.d(charSequence);
+        Filter.FilterResults filterResults = new Filter.FilterResults();
+        if (d != null) {
+            filterResults.count = d.getCount();
+            filterResults.values = d;
+            return filterResults;
+        }
+        filterResults.count = 0;
+        filterResults.values = null;
+        return filterResults;
+    }
 
-    CharSequence getTitle();
-
-    boolean h();
-
-    void i();
-
-    void j(y yVar);
-
-    boolean k();
-
-    void l(int i);
-
-    void m(int i);
-
-    int n();
-
-    my2 o(int i, long j);
-
-    void p(boolean z);
-
-    int q();
-
-    void r();
-
-    void s();
-
-    void setIcon(int i);
-
-    void setIcon(Drawable drawable);
-
-    void setVisibility(int i);
-
-    void setWindowCallback(Window.Callback callback);
-
-    void setWindowTitle(CharSequence charSequence);
-
-    void t(boolean z);
+    @Override // android.widget.Filter
+    protected void publishResults(CharSequence charSequence, Filter.FilterResults filterResults) {
+        Cursor c = this.a.c();
+        Object obj = filterResults.values;
+        if (obj == null || obj == c) {
+            return;
+        }
+        this.a.a((Cursor) obj);
+    }
 }

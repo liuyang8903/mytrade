@@ -7,9 +7,9 @@ import android.view.ViewGroup;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
-import defpackage.kp2;
-import defpackage.ug1;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.t13;
+import defpackage.vm1;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -21,7 +21,7 @@ import net.metaquotes.metatrader4.types.AccountRecord;
 import net.metaquotes.metatrader4.types.ServerRecord;
 import net.metaquotes.metatrader4.ui.accounts.s;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickListener {
     private static final Comparator r = new a();
@@ -31,7 +31,7 @@ class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickLis
     private final Context p;
     private s.b q;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Comparator {
         a() {
         }
@@ -43,7 +43,7 @@ class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickLis
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b {
         void k(AccountRecord accountRecord);
 
@@ -73,7 +73,7 @@ class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickLis
     }
 
     public void c() {
-        kp2.a();
+        t13.a();
         ArrayList arrayList = new ArrayList();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         this.n.clear();
@@ -148,7 +148,7 @@ class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickLis
             });
             boolean z = true;
             if (accountRecord.p > 0) {
-                textView3.setText(yn2.i(accountRecord.x, accountRecord.v));
+                textView3.setText(c03.i(accountRecord.x, accountRecord.v));
                 try {
                     textView4.setText(this.p.getResources().getString(R.string.last_balance, accountRecord.u));
                 } catch (NullPointerException | IllegalFormatException unused) {
@@ -158,7 +158,7 @@ class e extends BaseAdapter implements View.OnClickListener, View.OnLongClickLis
                 textView3.setText("");
                 textView4.setText(accountRecord.u);
             }
-            ug1.E((ImageView) view.findViewById(R.id.icon), (ServerRecord) this.o.get(i), true);
+            vm1.F((ImageView) view.findViewById(R.id.icon), (ServerRecord) this.o.get(i), true);
             View findViewById = view.findViewById(R.id.info);
             if (findViewById != null) {
                 if (accountRecord.p == 0) {

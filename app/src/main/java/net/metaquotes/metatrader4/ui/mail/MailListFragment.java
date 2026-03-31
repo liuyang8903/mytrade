@@ -25,14 +25,14 @@ import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.TextView;
 import android.widget.ViewFlipper;
-import defpackage.e62;
-import defpackage.fb;
-import defpackage.nc;
-import defpackage.of1;
-import defpackage.sy1;
-import defpackage.u10;
-import defpackage.ug1;
-import defpackage.yj0;
+import defpackage.d82;
+import defpackage.jb;
+import defpackage.jg2;
+import defpackage.lm0;
+import defpackage.ml1;
+import defpackage.sc;
+import defpackage.u20;
+import defpackage.vm1;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Iterator;
@@ -43,7 +43,7 @@ import net.metaquotes.metatrader4.types.ServerRecord;
 import net.metaquotes.metatrader4.ui.common.EmptyDataStub;
 import net.metaquotes.metatrader4.ui.mail.MailListFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b implements AdapterView.OnItemClickListener {
     private static final SimpleDateFormat T0 = new SimpleDateFormat("HH:mm");
@@ -51,26 +51,26 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
     private c N0;
     private final Handler O0;
     private int P0;
-    e62 Q0;
+    jg2 Q0;
     private ListView R0;
-    private final sy1 S0;
+    private final d82 S0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(int i, int i2, Object obj) {
             if (MailListFragment.this.N0 != null) {
                 MailListFragment.this.N0.notifyDataSetChanged();
             }
-            MailListFragment.this.W2();
-            MailListFragment.this.u2();
+            MailListFragment.this.X2();
+            MailListFragment.this.v2();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class b extends Drawable {
         private static final Rect e = new Rect();
         private static final Rect f = new Rect();
@@ -88,7 +88,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
                 this.b = bitmap.getWidth();
                 this.c = bitmap.getHeight();
             } else {
-                int b = (int) of1.b(48.0f);
+                int b = (int) ml1.b(48.0f);
                 this.b = b;
                 this.c = b;
             }
@@ -136,7 +136,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public class c extends BaseAdapter {
         private LayoutInflater m;
         private long n = -1;
@@ -160,7 +160,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
                 return;
             }
             textView.setText(System.currentTimeMillis() - j < 86400000 ? MailListFragment.T0.format(new Date(j)) : MailListFragment.U0.format(new Date(j)));
-            if (MailListFragment.this.I2()) {
+            if (MailListFragment.this.J2()) {
                 textView.setVisibility(8);
             } else {
                 textView.setVisibility(0);
@@ -223,11 +223,11 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
                 if (imageView != null) {
                     ServerRecord serverRecord = this.p;
                     if (serverRecord != null && (TextUtils.equals(serverRecord.n, mailMessage.c) || TextUtils.equals(this.p.m, mailMessage.c))) {
-                        Bitmap D = ug1.D(this.p, true);
-                        if (D == null) {
-                            D = BitmapFactory.decodeResource(MailListFragment.this.i0(), R.drawable.ic_server_default);
+                        Bitmap E = vm1.E(this.p, true);
+                        if (E == null) {
+                            E = BitmapFactory.decodeResource(MailListFragment.this.i0(), R.drawable.ic_server_default);
                         }
-                        imageView.setImageDrawable(new b(D));
+                        imageView.setImageDrawable(new b(E));
                     } else if (mailMessage.a()) {
                         imageView.setImageDrawable(new b(BitmapFactory.decodeResource(MailListFragment.this.i0(), R.drawable.ic_logo_small_version)));
                     } else {
@@ -235,18 +235,18 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
                         if (str2 != null && str2.length() >= 1) {
                             str2 = str2.substring(0, 1);
                         }
-                        imageView.setImageDrawable(new fb(view.getContext(), str2, mailMessage.c));
+                        imageView.setImageDrawable(new jb(view.getContext(), str2, mailMessage.c));
                     }
                 }
                 d(textView3, mailMessage.g);
                 CheckBox checkBox = (CheckBox) view.findViewById(R.id.delete_checkbox);
                 if (checkBox != null) {
-                    if (!MailListFragment.this.I2()) {
+                    if (!MailListFragment.this.J2()) {
                         checkBox.setVisibility(8);
                         return view;
                     }
                     checkBox.setVisibility(0);
-                    checkBox.setChecked(((nc) MailListFragment.this).G0.contains(Long.valueOf(mailMessage.a)));
+                    checkBox.setChecked(((sc) MailListFragment.this).G0.contains(Long.valueOf(mailMessage.a)));
                 }
             }
             return view;
@@ -276,7 +276,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         U0.setTimeZone(timeZone);
     }
 
-    private void V2(int i) {
+    private void W2(int i) {
         MailMessage mailMessage;
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || (mailMessage = (MailMessage) this.N0.getItem(i)) == null) {
@@ -288,30 +288,30 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
             return;
         }
         r0.setReaded(j);
-        if (of1.j()) {
+        if (ml1.j()) {
             this.N0.c(mailMessage.a);
         }
         Bundle bundle = new Bundle();
         bundle.putLong("MailId", mailMessage.a);
         bundle.putInt("ListPosition", i);
-        this.Q0.d(of1.j() ? R.id.content_right : R.id.content, R.id.nav_view_mail, bundle);
-        this.O0.postDelayed(new Runnable() { // from class: cb1
+        this.Q0.d(ml1.j() ? R.id.content_right : R.id.content, R.id.nav_view_mail, bundle);
+        this.O0.postDelayed(new Runnable() { // from class: eg1
             @Override // java.lang.Runnable
             public final void run() {
-                MailListFragment.this.U2();
+                MailListFragment.this.V2();
             }
         }, 500L);
     }
 
-    @Override // defpackage.nc
-    public void H2() {
+    @Override // defpackage.sc
+    public void I2() {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null || this.N0 == null) {
             return;
         }
         if (this.G0.size() == this.N0.getCount()) {
             r0.mailDeleteAll();
-            if (of1.j()) {
+            if (ml1.j()) {
                 this.Q0.d(R.id.content_right, R.id.nav_chart, null);
             }
         } else {
@@ -321,26 +321,26 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
             }
         }
         if (this.G0.contains(Long.valueOf(this.N0.a()))) {
-            V2(0);
+            W2(0);
         }
         this.G0.clear();
-        U2();
-        W2();
-        N2(false);
+        V2();
+        X2();
+        O2(false);
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         return this.N0.getCount() != this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         c cVar = this.N0;
         if (cVar == null || cVar.getCount() == 0) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             for (int i = 0; i < this.N0.getCount(); i++) {
                 this.G0.add(Long.valueOf(this.N0.getItemId(i)));
             }
@@ -350,9 +350,9 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         this.N0.notifyDataSetChanged();
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (!super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (!super.O2(z)) {
             return false;
         }
         this.G0.clear();
@@ -369,14 +369,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         return layoutInflater.inflate(R.layout.fragment_mails_list, viewGroup, false);
     }
 
-    public final void U2() {
-        c cVar = this.N0;
-        if (cVar != null) {
-            cVar.notifyDataSetChanged();
-        }
-    }
-
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void V0() {
         super.V0();
         ListView listView = this.R0;
@@ -385,7 +378,14 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
     }
 
-    public void W2() {
+    public final void V2() {
+        c cVar = this.N0;
+        if (cVar != null) {
+            cVar.notifyDataSetChanged();
+        }
+    }
+
+    public void X2() {
         View s0 = s0();
         if (s0 == null) {
             return;
@@ -407,7 +407,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public boolean c1(MenuItem menuItem) {
         if (menuItem == null || this.N0 == null) {
             return super.c1(menuItem);
@@ -417,25 +417,25 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
         this.N0.c(-1L);
         this.N0.notifyDataSetChanged();
-        this.Q0.d(of1.j() ? R.id.content_right : R.id.content, R.id.nav_send_mail, null);
+        this.Q0.d(ml1.j() ? R.id.content_right : R.id.content, R.id.nav_send_mail, null);
         return true;
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        B2();
-        z2(R.string.menu_mail);
+        C2();
+        A2(R.string.menu_mail);
         c cVar = this.N0;
         if (cVar != null) {
             cVar.notifyDataSetChanged();
-            W2();
+            X2();
         }
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 != null) {
             r0.e((short) 11, this.S0);
         }
-        if (of1.j()) {
+        if (ml1.j()) {
             c cVar2 = this.N0;
             MailMessage mailMessage = (cVar2 == null || cVar2.getCount() <= 0) ? null : (MailMessage) this.N0.getItem(this.P0);
             Bundle bundle = new Bundle();
@@ -445,7 +445,7 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
         c cVar = this.N0;
@@ -458,20 +458,21 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         ListView listView = (ListView) view.findViewById(R.id.content_list);
         this.R0 = listView;
         if (listView != null) {
+            net.metaquotes.metatrader4.ui.a.l(listView).c().a();
             c cVar = new c(N());
             this.N0 = cVar;
             this.R0.setAdapter((ListAdapter) cVar);
             O1(this.R0);
             this.R0.setOnItemClickListener(this);
         }
-        W2();
-        yj0.b.MAIL.b();
+        X2();
+        lm0.b.MAIL.e();
     }
 
     @Override // android.widget.AdapterView.OnItemClickListener
@@ -480,25 +481,30 @@ public class MailListFragment extends net.metaquotes.metatrader4.ui.mail.b imple
         if (net.metaquotes.metatrader4.terminal.a.r0() == null || (mailMessage = (MailMessage) this.N0.getItem(i)) == null) {
             return;
         }
-        if (I2()) {
-            super.K2(mailMessage.a);
+        if (J2()) {
+            super.L2(mailMessage.a);
             this.N0.notifyDataSetChanged();
         } else {
             this.P0 = i;
-            V2(i);
+            W2(i);
         }
     }
 
-    @Override // defpackage.nc, defpackage.jc
-    public void w2(Menu menu, MenuInflater menuInflater) {
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
+    }
+
+    @Override // defpackage.sc, defpackage.oc
+    public void x2(Menu menu, MenuInflater menuInflater) {
         c cVar = this.N0;
         if (cVar != null && cVar.getCount() != 0) {
-            super.w2(menu, menuInflater);
+            super.x2(menu, menuInflater);
         }
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         boolean z = false;
         MenuItem add = menu.add(0, R.id.menu_mail_add, 0, R.string.mail_create);
-        add.setIcon(new u10(N()).d(R.drawable.ic_create_mail));
+        add.setIcon(new u20(N()).d(R.drawable.ic_create_mail));
         if (r0 != null && r0.mailIsMailEnabled()) {
             z = true;
         }

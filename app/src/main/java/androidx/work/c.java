@@ -1,13 +1,13 @@
 package androidx.work;
 
 import android.content.Context;
-import defpackage.j71;
-import defpackage.p43;
+import defpackage.mc1;
+import defpackage.tk3;
 import java.util.UUID;
 import java.util.concurrent.Executor;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class c {
     private Context a;
@@ -15,15 +15,15 @@ public abstract class c {
     private final AtomicInteger c = new AtomicInteger(-256);
     private boolean d;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static abstract class a {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.work.c$a$a, reason: collision with other inner class name */
-        public static final class C0056a extends a {
+        public static final class C0055a extends a {
             private final androidx.work.b a;
 
-            public C0056a() {
+            public C0055a() {
                 this(androidx.work.b.c);
             }
 
@@ -35,26 +35,26 @@ public abstract class c {
                 if (this == obj) {
                     return true;
                 }
-                if (obj == null || C0056a.class != obj.getClass()) {
+                if (obj == null || C0055a.class != obj.getClass()) {
                     return false;
                 }
-                return this.a.equals(((C0056a) obj).a);
+                return this.a.equals(((C0055a) obj).a);
             }
 
             public int hashCode() {
-                return (C0056a.class.getName().hashCode() * 31) + this.a.hashCode();
+                return (C0055a.class.getName().hashCode() * 31) + this.a.hashCode();
             }
 
             public String toString() {
                 return "Failure {mOutputData=" + this.a + '}';
             }
 
-            public C0056a(androidx.work.b bVar) {
+            public C0055a(androidx.work.b bVar) {
                 this.a = bVar;
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static final class b extends a {
             public boolean equals(Object obj) {
                 if (this == obj) {
@@ -72,12 +72,12 @@ public abstract class c {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.work.c$a$c, reason: collision with other inner class name */
-        public static final class C0057c extends a {
+        public static final class C0056c extends a {
             private final androidx.work.b a;
 
-            public C0057c() {
+            public C0056c() {
                 this(androidx.work.b.c);
             }
 
@@ -89,21 +89,21 @@ public abstract class c {
                 if (this == obj) {
                     return true;
                 }
-                if (obj == null || C0057c.class != obj.getClass()) {
+                if (obj == null || C0056c.class != obj.getClass()) {
                     return false;
                 }
-                return this.a.equals(((C0057c) obj).a);
+                return this.a.equals(((C0056c) obj).a);
             }
 
             public int hashCode() {
-                return (C0057c.class.getName().hashCode() * 31) + this.a.hashCode();
+                return (C0056c.class.getName().hashCode() * 31) + this.a.hashCode();
             }
 
             public String toString() {
                 return "Success {mOutputData=" + this.a + '}';
             }
 
-            public C0057c(androidx.work.b bVar) {
+            public C0056c(androidx.work.b bVar) {
                 this.a = bVar;
             }
         }
@@ -112,7 +112,7 @@ public abstract class c {
         }
 
         public static a a() {
-            return new C0056a();
+            return new C0055a();
         }
 
         public static a b() {
@@ -120,11 +120,11 @@ public abstract class c {
         }
 
         public static a c() {
-            return new C0057c();
+            return new C0056c();
         }
 
         public static a d(androidx.work.b bVar) {
-            return new C0057c(bVar);
+            return new C0056c(bVar);
         }
     }
 
@@ -147,7 +147,7 @@ public abstract class c {
         return this.b.a();
     }
 
-    public abstract j71 c();
+    public abstract mc1 c();
 
     public final UUID d() {
         return this.b.c();
@@ -165,7 +165,7 @@ public abstract class c {
         return this.c.get();
     }
 
-    public p43 h() {
+    public tk3 h() {
         return this.b.h();
     }
 
@@ -181,7 +181,7 @@ public abstract class c {
         this.d = true;
     }
 
-    public abstract j71 m();
+    public abstract mc1 m();
 
     public final void n(int i) {
         if (this.c.compareAndSet(-256, i)) {

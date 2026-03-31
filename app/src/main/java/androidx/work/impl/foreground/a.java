@@ -5,106 +5,106 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
 import android.text.TextUtils;
-import defpackage.a43;
-import defpackage.ck0;
-import defpackage.e91;
-import defpackage.g43;
-import defpackage.gp0;
-import defpackage.hn2;
-import defpackage.l23;
-import defpackage.l33;
-import defpackage.lq1;
-import defpackage.m23;
-import defpackage.s50;
-import defpackage.t21;
-import defpackage.x23;
+import defpackage.aj3;
+import defpackage.dt0;
+import defpackage.ge1;
+import defpackage.hi3;
+import defpackage.hk3;
+import defpackage.kz2;
+import defpackage.my1;
+import defpackage.p71;
+import defpackage.qm0;
+import defpackage.rg3;
+import defpackage.sg3;
+import defpackage.uh3;
+import defpackage.z60;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.UUID;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class a implements lq1, ck0 {
-    static final String w = e91.i("SystemFgDispatcher");
+public class a implements my1, qm0 {
+    static final String w = ge1.i("SystemFgDispatcher");
     private Context m;
-    private l33 n;
-    private final hn2 o;
+    private hi3 n;
+    private final kz2 o;
     final Object p = new Object();
-    x23 q;
+    uh3 q;
     final Map r;
     final Map s;
     final Map t;
-    final l23 u;
+    final rg3 u;
     private b v;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.work.impl.foreground.a$a, reason: collision with other inner class name */
-    class RunnableC0058a implements Runnable {
+    class RunnableC0057a implements Runnable {
         final /* synthetic */ String m;
 
-        RunnableC0058a(String str) {
+        RunnableC0057a(String str) {
             this.m = str;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            a43 g = a.this.n.o().g(this.m);
-            if (g == null || !g.l()) {
+            aj3 g = a.this.n.o().g(this.m);
+            if (g == null || !g.m()) {
                 return;
             }
             synchronized (a.this.p) {
-                a.this.s.put(g43.a(g), g);
+                a.this.s.put(hk3.a(g), g);
                 a aVar = a.this;
-                a.this.t.put(g43.a(g), m23.c(aVar.u, g, aVar.o.a(), a.this));
+                a.this.t.put(hk3.a(g), sg3.c(aVar.u, g, aVar.o.a(), a.this));
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface b {
+        void a(int i);
+
         void c(int i, int i2, Notification notification);
 
         void d(int i, Notification notification);
 
         void e(int i);
-
-        void stop();
     }
 
     a(Context context) {
         this.m = context;
-        l33 m = l33.m(context);
+        hi3 m = hi3.m(context);
         this.n = m;
         this.o = m.s();
         this.q = null;
         this.r = new LinkedHashMap();
         this.t = new HashMap();
         this.s = new HashMap();
-        this.u = new l23(this.n.q());
+        this.u = new rg3(this.n.q());
         this.n.o().e(this);
     }
 
-    public static Intent e(Context context, x23 x23Var, gp0 gp0Var) {
+    public static Intent e(Context context, uh3 uh3Var, dt0 dt0Var) {
         Intent intent = new Intent(context, (Class<?>) SystemForegroundService.class);
         intent.setAction("ACTION_NOTIFY");
-        intent.putExtra("KEY_NOTIFICATION_ID", gp0Var.c());
-        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", gp0Var.a());
-        intent.putExtra("KEY_NOTIFICATION", gp0Var.b());
-        intent.putExtra("KEY_WORKSPEC_ID", x23Var.b());
-        intent.putExtra("KEY_GENERATION", x23Var.a());
+        intent.putExtra("KEY_NOTIFICATION_ID", dt0Var.c());
+        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", dt0Var.a());
+        intent.putExtra("KEY_NOTIFICATION", dt0Var.b());
+        intent.putExtra("KEY_WORKSPEC_ID", uh3Var.b());
+        intent.putExtra("KEY_GENERATION", uh3Var.a());
         return intent;
     }
 
-    public static Intent f(Context context, x23 x23Var, gp0 gp0Var) {
+    public static Intent f(Context context, uh3 uh3Var, dt0 dt0Var) {
         Intent intent = new Intent(context, (Class<?>) SystemForegroundService.class);
         intent.setAction("ACTION_START_FOREGROUND");
-        intent.putExtra("KEY_WORKSPEC_ID", x23Var.b());
-        intent.putExtra("KEY_GENERATION", x23Var.a());
-        intent.putExtra("KEY_NOTIFICATION_ID", gp0Var.c());
-        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", gp0Var.a());
-        intent.putExtra("KEY_NOTIFICATION", gp0Var.b());
+        intent.putExtra("KEY_WORKSPEC_ID", uh3Var.b());
+        intent.putExtra("KEY_GENERATION", uh3Var.a());
+        intent.putExtra("KEY_NOTIFICATION_ID", dt0Var.c());
+        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", dt0Var.a());
+        intent.putExtra("KEY_NOTIFICATION", dt0Var.b());
         return intent;
     }
 
@@ -115,7 +115,7 @@ public class a implements lq1, ck0 {
     }
 
     private void h(Intent intent) {
-        e91.e().f(w, "Stopping foreground work for " + intent);
+        ge1.e().f(w, "Stopping foreground work for " + intent);
         String stringExtra = intent.getStringExtra("KEY_WORKSPEC_ID");
         if (stringExtra == null || TextUtils.isEmpty(stringExtra)) {
             return;
@@ -131,61 +131,61 @@ public class a implements lq1, ck0 {
         int intExtra = intent.getIntExtra("KEY_NOTIFICATION_ID", 0);
         int intExtra2 = intent.getIntExtra("KEY_FOREGROUND_SERVICE_TYPE", 0);
         String stringExtra = intent.getStringExtra("KEY_WORKSPEC_ID");
-        x23 x23Var = new x23(stringExtra, intent.getIntExtra("KEY_GENERATION", 0));
+        uh3 uh3Var = new uh3(stringExtra, intent.getIntExtra("KEY_GENERATION", 0));
         Notification notification = (Notification) intent.getParcelableExtra("KEY_NOTIFICATION");
-        e91.e().a(w, "Notifying with (id:" + intExtra + ", workSpecId: " + stringExtra + ", notificationType :" + intExtra2 + ")");
+        ge1.e().a(w, "Notifying with (id:" + intExtra + ", workSpecId: " + stringExtra + ", notificationType :" + intExtra2 + ")");
         if (notification == null) {
             throw new IllegalArgumentException("Notification passed in the intent was null.");
         }
-        gp0 gp0Var = new gp0(intExtra, notification, intExtra2);
-        this.r.put(x23Var, gp0Var);
-        gp0 gp0Var2 = (gp0) this.r.get(this.q);
-        if (gp0Var2 == null) {
-            this.q = x23Var;
+        dt0 dt0Var = new dt0(intExtra, notification, intExtra2);
+        this.r.put(uh3Var, dt0Var);
+        dt0 dt0Var2 = (dt0) this.r.get(this.q);
+        if (dt0Var2 == null) {
+            this.q = uh3Var;
         } else {
             this.v.d(intExtra, notification);
             if (Build.VERSION.SDK_INT >= 29) {
                 Iterator it = this.r.entrySet().iterator();
                 while (it.hasNext()) {
-                    i |= ((gp0) ((Map.Entry) it.next()).getValue()).a();
+                    i |= ((dt0) ((Map.Entry) it.next()).getValue()).a();
                 }
-                gp0Var = new gp0(gp0Var2.c(), gp0Var2.b(), i);
+                dt0Var = new dt0(dt0Var2.c(), dt0Var2.b(), i);
             } else {
-                gp0Var = gp0Var2;
+                dt0Var = dt0Var2;
             }
         }
-        this.v.c(gp0Var.c(), gp0Var.a(), gp0Var.b());
+        this.v.c(dt0Var.c(), dt0Var.a(), dt0Var.b());
     }
 
     private void j(Intent intent) {
-        e91.e().f(w, "Started foreground service " + intent);
-        this.o.d(new RunnableC0058a(intent.getStringExtra("KEY_WORKSPEC_ID")));
+        ge1.e().f(w, "Started foreground service " + intent);
+        this.o.d(new RunnableC0057a(intent.getStringExtra("KEY_WORKSPEC_ID")));
     }
 
-    @Override // defpackage.lq1
-    public void a(a43 a43Var, s50 s50Var) {
-        if (s50Var instanceof s50.b) {
-            String str = a43Var.a;
-            e91.e().a(w, "Constraints unmet for WorkSpec " + str);
-            this.n.w(g43.a(a43Var), ((s50.b) s50Var).a());
+    @Override // defpackage.my1
+    public void a(aj3 aj3Var, z60 z60Var) {
+        if (z60Var instanceof z60.b) {
+            String str = aj3Var.a;
+            ge1.e().a(w, "Constraints unmet for WorkSpec " + str);
+            this.n.w(hk3.a(aj3Var), ((z60.b) z60Var).a());
         }
     }
 
-    @Override // defpackage.ck0
-    public void b(x23 x23Var, boolean z) {
+    @Override // defpackage.qm0
+    public void b(uh3 uh3Var, boolean z) {
         Map.Entry entry;
         synchronized (this.p) {
             try {
-                t21 t21Var = ((a43) this.s.remove(x23Var)) != null ? (t21) this.t.remove(x23Var) : null;
-                if (t21Var != null) {
-                    t21Var.c(null);
+                p71 p71Var = ((aj3) this.s.remove(uh3Var)) != null ? (p71) this.t.remove(uh3Var) : null;
+                if (p71Var != null) {
+                    p71Var.e(null);
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        gp0 gp0Var = (gp0) this.r.remove(x23Var);
-        if (x23Var.equals(this.q)) {
+        dt0 dt0Var = (dt0) this.r.remove(uh3Var);
+        if (uh3Var.equals(this.q)) {
             if (this.r.size() > 0) {
                 Iterator it = this.r.entrySet().iterator();
                 Object next = it.next();
@@ -197,29 +197,29 @@ public class a implements lq1, ck0 {
                         next = it.next();
                     }
                 }
-                this.q = (x23) entry.getKey();
+                this.q = (uh3) entry.getKey();
                 if (this.v != null) {
-                    gp0 gp0Var2 = (gp0) entry.getValue();
-                    this.v.c(gp0Var2.c(), gp0Var2.a(), gp0Var2.b());
-                    this.v.e(gp0Var2.c());
+                    dt0 dt0Var2 = (dt0) entry.getValue();
+                    this.v.c(dt0Var2.c(), dt0Var2.a(), dt0Var2.b());
+                    this.v.e(dt0Var2.c());
                 }
             } else {
                 this.q = null;
             }
         }
         b bVar = this.v;
-        if (gp0Var == null || bVar == null) {
+        if (dt0Var == null || bVar == null) {
             return;
         }
-        e91.e().a(w, "Removing Notification (id: " + gp0Var.c() + ", workSpecId: " + x23Var + ", notificationType: " + gp0Var.a());
-        bVar.e(gp0Var.c());
+        ge1.e().a(w, "Removing Notification (id: " + dt0Var.c() + ", workSpecId: " + uh3Var + ", notificationType: " + dt0Var.a());
+        bVar.e(dt0Var.c());
     }
 
-    void k(Intent intent) {
-        e91.e().f(w, "Stopping foreground service");
+    void k(Intent intent, int i) {
+        ge1.e().f(w, "Stopping foreground service");
         b bVar = this.v;
         if (bVar != null) {
-            bVar.stop();
+            bVar.a(i);
         }
     }
 
@@ -229,7 +229,7 @@ public class a implements lq1, ck0 {
             try {
                 Iterator it = this.t.values().iterator();
                 while (it.hasNext()) {
-                    ((t21) it.next()).c(null);
+                    ((p71) it.next()).e(null);
                 }
             } catch (Throwable th) {
                 throw th;
@@ -238,7 +238,7 @@ public class a implements lq1, ck0 {
         this.n.o().m(this);
     }
 
-    void m(Intent intent) {
+    void m(Intent intent, int i) {
         String action = intent.getAction();
         if ("ACTION_START_FOREGROUND".equals(action)) {
             j(intent);
@@ -248,26 +248,26 @@ public class a implements lq1, ck0 {
         } else if ("ACTION_CANCEL_WORK".equals(action)) {
             h(intent);
         } else if ("ACTION_STOP_FOREGROUND".equals(action)) {
-            k(intent);
+            k(intent, i);
         }
     }
 
     void n(int i, int i2) {
-        e91.e().f(w, "Foreground service timed out, FGS type: " + i2);
+        ge1.e().f(w, "Foreground service timed out, FGS type: " + i2);
         for (Map.Entry entry : this.r.entrySet()) {
-            if (((gp0) entry.getValue()).a() == i2) {
-                this.n.w((x23) entry.getKey(), -128);
+            if (((dt0) entry.getValue()).a() == i2) {
+                this.n.w((uh3) entry.getKey(), -128);
             }
         }
         b bVar = this.v;
         if (bVar != null) {
-            bVar.stop();
+            bVar.a(i);
         }
     }
 
     void o(b bVar) {
         if (this.v != null) {
-            e91.e().c(w, "A callback already exists.");
+            ge1.e().c(w, "A callback already exists.");
         } else {
             this.v = bVar;
         }

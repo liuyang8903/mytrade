@@ -10,7 +10,7 @@ import android.widget.ListAdapter;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.TradeRecord;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CloseByList extends LinearLayout implements View.OnClickListener {
     private ListAdapter m;
@@ -20,7 +20,7 @@ public class CloseByList extends LinearLayout implements View.OnClickListener {
     private c q;
     private DataSetObserver r;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends DataSetObserver {
         a() {
         }
@@ -36,7 +36,7 @@ public class CloseByList extends LinearLayout implements View.OnClickListener {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b extends FrameLayout {
         public b(Context context) {
             super(context);
@@ -82,7 +82,7 @@ public class CloseByList extends LinearLayout implements View.OnClickListener {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         void p(int i);
     }

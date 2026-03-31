@@ -8,16 +8,16 @@ import java.lang.reflect.Array;
 import java.util.Arrays;
 import java.util.Comparator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class a {
     private static final ViewGroup.MarginLayoutParams b;
     private LinearLayoutManager a;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.viewpager2.widget.a$a, reason: collision with other inner class name */
-    class C0053a implements Comparator {
-        C0053a() {
+    class C0052a implements Comparator {
+        C0052a() {
         }
 
         @Override // java.util.Comparator
@@ -74,7 +74,7 @@ final class a {
             }
             iArr3[1] = bottom + i2;
         }
-        Arrays.sort(iArr, new C0053a());
+        Arrays.sort(iArr, new C0052a());
         for (int i4 = 1; i4 < P; i4++) {
             if (iArr[i4 - 1][1] != iArr[i4][0]) {
                 return false;

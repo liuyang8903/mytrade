@@ -1,27 +1,20 @@
 package defpackage;
 
-import net.metaquotes.channels.NotificationsBase;
-import net.metaquotes.channels.PushDialogItem;
-import net.metaquotes.channels.d2;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class wu2 {
-    private final d2 a;
-    private final NotificationsBase b;
-
-    public wu2(d2 d2Var, NotificationsBase notificationsBase) {
-        this.a = d2Var;
-        this.b = notificationsBase;
-    }
-
-    public final int a() {
-        int k1 = (int) this.a.k1((short) 0);
-        for (PushDialogItem pushDialogItem : this.b.getAllGroups()) {
-            if (pushDialogItem != null && this.b.getUnreadCount(pushDialogItem.getGroup()) > 0) {
-                k1++;
-            }
+abstract class wu2 {
+    public static void a(Appendable appendable, Object obj, nv0 nv0Var) {
+        k61.e(appendable, "<this>");
+        if (nv0Var != null) {
+            appendable.append((CharSequence) nv0Var.invoke(obj));
+            return;
         }
-        return k1;
+        if (obj == null ? true : obj instanceof CharSequence) {
+            appendable.append((CharSequence) obj);
+        } else if (obj instanceof Character) {
+            appendable.append(((Character) obj).charValue());
+        } else {
+            appendable.append(obj.toString());
+        }
     }
 }

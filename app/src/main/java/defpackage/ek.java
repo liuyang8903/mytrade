@@ -1,20 +1,20 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ek {
-    private static final String[] a = {"Run Start", "Open Tradays", "Open Platform 5", "Chats Updated", "Chat Channel Message Read", "Chat Group Message Sent", "Chat Channel Message Sent", "Chat Group Message Read", "Chat Message Sent", "Chat Message Read"};
+public interface ek extends jm2, ad2 {
+    public static final a a = a.a;
 
-    public static fk a(String str) {
-        return b(str, a) ? new pk(str) : new ik(str);
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        static final /* synthetic */ a a = new a();
+        private static final int b = ly2.b("kotlinx.coroutines.channels.defaultBuffer", 64, 1, 2147483646);
 
-    private static boolean b(String str, String[] strArr) {
-        for (String str2 : strArr) {
-            if (str2.equals(str)) {
-                return true;
-            }
+        private a() {
         }
-        return false;
+
+        public final int a() {
+            return b;
+        }
     }
 }

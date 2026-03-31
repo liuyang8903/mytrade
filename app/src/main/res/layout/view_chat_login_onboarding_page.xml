@@ -5,7 +5,8 @@
     android:paddingLeft="@dimen/onboarding_page_padding"
     android:paddingRight="@dimen/onboarding_page_padding"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:paddingHorizontal="@dimen/onboarding_page_padding">
     <ImageView
         android:id="@+id/image"
         android:layout_width="match_parent"

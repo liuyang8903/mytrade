@@ -1,47 +1,47 @@
 package androidx.lifecycle;
 
 import androidx.lifecycle.f0;
-import defpackage.c41;
-import defpackage.fy2;
-import defpackage.jr0;
-import defpackage.t51;
-import defpackage.tx2;
-import defpackage.v11;
-import defpackage.z80;
+import defpackage.k61;
+import defpackage.la0;
+import defpackage.lb3;
+import defpackage.lv0;
+import defpackage.ra1;
+import defpackage.w81;
+import defpackage.xb3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class e0 implements t51 {
-    private final c41 m;
-    private final jr0 n;
-    private final jr0 o;
-    private final jr0 p;
-    private tx2 q;
+public final class e0 implements ra1 {
+    private final w81 m;
+    private final lv0 n;
+    private final lv0 o;
+    private final lv0 p;
+    private lb3 q;
 
-    public e0(c41 c41Var, jr0 jr0Var, jr0 jr0Var2, jr0 jr0Var3) {
-        v11.e(c41Var, "viewModelClass");
-        v11.e(jr0Var, "storeProducer");
-        v11.e(jr0Var2, "factoryProducer");
-        v11.e(jr0Var3, "extrasProducer");
-        this.m = c41Var;
-        this.n = jr0Var;
-        this.o = jr0Var2;
-        this.p = jr0Var3;
+    public e0(w81 w81Var, lv0 lv0Var, lv0 lv0Var2, lv0 lv0Var3) {
+        k61.e(w81Var, "viewModelClass");
+        k61.e(lv0Var, "storeProducer");
+        k61.e(lv0Var2, "factoryProducer");
+        k61.e(lv0Var3, "extrasProducer");
+        this.m = w81Var;
+        this.n = lv0Var;
+        this.o = lv0Var2;
+        this.p = lv0Var3;
     }
 
-    @Override // defpackage.t51
+    @Override // defpackage.ra1
     public boolean a() {
         return this.q != null;
     }
 
-    @Override // defpackage.t51
+    @Override // defpackage.ra1
     /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public tx2 getValue() {
-        tx2 tx2Var = this.q;
-        if (tx2Var != null) {
-            return tx2Var;
+    public lb3 getValue() {
+        lb3 lb3Var = this.q;
+        if (lb3Var != null) {
+            return lb3Var;
         }
-        tx2 a = f0.b.a((fy2) this.n.b(), (f0.c) this.o.b(), (z80) this.p.b()).a(this.m);
+        lb3 a = f0.b.a((xb3) this.n.invoke(), (f0.c) this.o.invoke(), (la0) this.p.invoke()).a(this.m);
         this.q = a;
         return a;
     }

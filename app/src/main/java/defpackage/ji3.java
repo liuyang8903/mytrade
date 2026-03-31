@@ -1,20 +1,24 @@
 package defpackage;
 
-import java.util.concurrent.Executors;
-import java.util.concurrent.ThreadFactory;
+import android.content.Context;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ji3 implements ThreadFactory {
-    private final ThreadFactory a = Executors.defaultThreadFactory();
+public final class ji3 extends pl1 {
+    private final Context c;
 
-    ji3(gj3 gj3Var) {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public ji3(Context context) {
+        super(9, 10);
+        k61.e(context, "context");
+        this.c = context;
     }
 
-    @Override // java.util.concurrent.ThreadFactory
-    public final Thread newThread(Runnable runnable) {
-        Thread newThread = this.a.newThread(runnable);
-        newThread.setName("ScionFrontendApi");
-        return newThread;
+    @Override // defpackage.pl1
+    public void b(fw2 fw2Var) {
+        k61.e(fw2Var, "db");
+        fw2Var.r("CREATE TABLE IF NOT EXISTS `Preference` (`key` TEXT NOT NULL, `long_value` INTEGER, PRIMARY KEY(`key`))");
+        m52.c(this.c, fw2Var);
+        i21.c(this.c, fw2Var);
     }
 }

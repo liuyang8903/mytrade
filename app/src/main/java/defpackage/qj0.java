@@ -1,185 +1,65 @@
 package defpackage;
 
-import android.text.TextUtils;
-import java.net.URLEncoder;
-import java.util.HashMap;
-import java.util.LinkedList;
+import android.content.Context;
+import java.io.InputStream;
+import java.io.InputStreamReader;
 import java.util.List;
-import java.util.Map;
-import net.metaquotes.finteza.FintezaConnect;
-import net.metaquotes.metatrader4.MT4Application;
-import net.metaquotes.metatrader4.terminal.a;
-import net.metaquotes.metatrader4.tools.Settings;
-import net.metaquotes.metatrader4.types.AccountRecord;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class qj0 {
-    private static volatile boolean a = false;
+public final class qj0 {
+    public static final a c = new a(null);
+    private final Context a;
+    private final Set b;
 
-    private static Map a(String str) {
-        if (TextUtils.isEmpty(str)) {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
+        }
+
+        private a() {
+        }
+    }
+
+    public qj0(Context context, h81 h81Var) {
+        Set d;
+        k61.e(context, "context");
+        k61.e(h81Var, "journal");
+        this.a = context;
+        try {
+            InputStream open = context.getAssets().open("lists/bad_domains.txt");
+            try {
+                List f = s03.f(new InputStreamReader(open));
+                q10.a(open, null);
+                d = j20.A0(f);
+            } finally {
+            }
+        } catch (Exception unused) {
+            h81Var.a("EmailBlackList", "Can't load email black list.");
+            d = uo2.d();
+        }
+        this.b = d;
+    }
+
+    public final boolean a(String str) {
+        k61.e(str, "email");
+        String b = b(str);
+        if (b == null) {
+            return false;
+        }
+        return this.b.contains(b);
+    }
+
+    public final String b(String str) {
+        k61.e(str, "email");
+        int U = vu2.U(str, "@", 0, false, 6, null);
+        if (U == -1) {
             return null;
         }
-        HashMap hashMap = new HashMap();
-        hashMap.put("value", str);
-        hashMap.put("unit", "srv");
-        return hashMap;
-    }
-
-    private static String b() {
-        AccountRecord accountRecord;
-        AccountRecord accountsGet;
-        a r0 = a.r0();
-        if (r0 != null) {
-            long d = Settings.d("Main.LastAccount", 0L);
-            if (d > 0 && (accountsGet = r0.accountsGet(d)) != null && !TextUtils.isEmpty(accountsGet.o)) {
-                return accountsGet.o;
-            }
-            LinkedList linkedList = new LinkedList();
-            r0.accountsGet(linkedList);
-            if (!linkedList.isEmpty() && (accountRecord = linkedList.get(0)) != null && !TextUtils.isEmpty(accountRecord.o)) {
-                return accountRecord.o;
-            }
-        }
-        List<String> d2 = uw1.d();
-        if (d2 == null || d2.isEmpty()) {
-            return "MetaQuotes-Demo";
-        }
-        for (String str : d2) {
-            if (!TextUtils.isEmpty(str)) {
-                return str;
-            }
-        }
-        return "MetaQuotes-Demo";
-    }
-
-    public static void c(String str) {
-        if (TextUtils.isEmpty(str)) {
-            return;
-        }
-        HashMap hashMap = new HashMap();
-        hashMap.put("unit", "name");
-        hashMap.put("value", str);
-        FintezaConnect.pushEventOur("Indicator Add", hashMap);
-    }
-
-    public static void d(String str) {
-        if (TextUtils.isEmpty(str)) {
-            return;
-        }
-        HashMap hashMap = new HashMap();
-        hashMap.put("unit", "name");
-        hashMap.put("value", str);
-        FintezaConnect.pushEventOur("Indicator Delete", hashMap);
-    }
-
-    public static void e(String str, String str2) {
-        f(str, str2, null);
-    }
-
-    public static void g() {
-        FintezaConnect.pushEventOur("Account Delete");
-    }
-
-    public static void h() {
-        FintezaConnect.pushEventOur("Account Demo");
-    }
-
-    public static void i() {
-        FintezaConnect.pushEventOur("Community Click");
-    }
-
-    public static void j(String str, String str2, List list) {
-        synchronized (ug1.class) {
-            if (a) {
-                return;
-            }
-            boolean z = true;
-            a = true;
-            StringBuilder sb = new StringBuilder();
-            if (list != null) {
-                for (int i = 0; i < list.size(); i++) {
-                    String str3 = (String) list.get(i);
-                    if (str3 != null) {
-                        if (sb.length() != 0) {
-                            sb.append(",");
-                        }
-                        sb.append(URLEncoder.encode(str3));
-                    }
-                }
-            }
-            HashMap hashMap = new HashMap();
-            hashMap.put("servers", sb.toString());
-            if (sb.length() <= 0 && TextUtils.isEmpty(str) && TextUtils.isEmpty(str2)) {
-                z = false;
-            }
-            boolean isUniqConfirmed = FintezaConnect.isUniqConfirmed();
-            if (z && isUniqConfirmed) {
-                FintezaConnect.pushEventOur("Confirm", hashMap);
-            } else {
-                FintezaConnect.pushEventOur("Confirm Fail");
-            }
-            if (isUniqConfirmed) {
-                return;
-            }
-            ou2.f(MT4Application.d());
-        }
-    }
-
-    public static void k() {
-        FintezaConnect.pushEventOur("Install Tradays");
-    }
-
-    public static void l() {
-        FintezaConnect.pushEventOur("Open Tradays");
-    }
-
-    public static void m() {
-        FintezaConnect.pushEventOur("OTP Link");
-    }
-
-    public static void n() {
-        FintezaConnect.pushEventOur("OTP Unlink");
-    }
-
-    public static void o(long j, int i, long j2) {
-        FintezaConnect.pushEventOur("Review Techsupport", "&usage=" + j + "&sessions=" + i + "&update=" + j2);
-    }
-
-    public static void p(long j, int i, long j2) {
-        FintezaConnect.pushEventOur("Review AppStore", "&usage=" + j + "&sessions=" + i + "&update=" + j2);
-    }
-
-    public static void q(long j, int i, long j2) {
-        FintezaConnect.pushEventOur("Review Ignore", "&usage=" + j + "&sessions=" + i + "&update=" + j2);
-    }
-
-    public static void r(long j, int i, long j2) {
-        FintezaConnect.pushEventOur("Review Reject", "&usage=" + j + "&sessions=" + i + "&update=" + j2);
-    }
-
-    public static void s() {
-        FintezaConnect.pushEventOur("Run MT5");
-    }
-
-    public static void t(String str) {
-        if (TextUtils.isEmpty(str)) {
-            str = b();
-        }
-        long d = Settings.d("Preferential.DaySession", 0L);
-        long currentTimeMillis = System.currentTimeMillis() / 86400000;
-        if (currentTimeMillis != d) {
-            Map a2 = a(str);
-            if (x52.f()) {
-                FintezaConnect.pushEventOur("Run Start Root", (Map<String, String>) a2);
-            } else {
-                FintezaConnect.pushEventOur("Run Start", (Map<String, String>) a2);
-            }
-            Settings.p("Preferential.DaySession", currentTimeMillis);
-        }
-    }
-
-    public static void f(String str, String str2, String str3) {
+        String substring = str.substring(U + 1);
+        k61.d(substring, "substring(...)");
+        return substring;
     }
 }

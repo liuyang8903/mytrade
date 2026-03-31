@@ -1,20 +1,9 @@
 package defpackage;
 
-import org.json.JSONObject;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class zy1 {
-    public yy1 a(String str) {
-        try {
-            JSONObject jSONObject = new JSONObject(str);
-            String optString = jSONObject.optString("PageUrl");
-            String optString2 = jSONObject.optString("SiteName");
-            String optString3 = jSONObject.optString("Description");
-            return new yy1(optString, jSONObject.optString("HostName"), optString2, jSONObject.optString("Title"), optString3, jSONObject.optString("Author"), jSONObject.optString("ImageUrl"), jSONObject.optInt("ImageWidth"), jSONObject.optInt("ImageHeight"));
-        } catch (Exception e) {
-            e.printStackTrace();
-            return null;
-        }
-    }
+public interface zy1 {
+    void m(a70 a70Var);
+
+    void o(a70 a70Var);
 }

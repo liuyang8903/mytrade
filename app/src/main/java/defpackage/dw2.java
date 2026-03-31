@@ -1,58 +1,34 @@
 package defpackage;
 
-import android.text.TextUtils;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class dw2 {
-    private final wd2 a;
+public final class dw2 implements c60 {
+    private final gw2 m;
 
-    public dw2(wd2 wd2Var) {
-        this.a = wd2Var;
+    public dw2(gw2 gw2Var) {
+        k61.e(gw2Var, "supportDriver");
+        this.m = gw2Var;
     }
 
-    private String a(String str) {
-        if (str == null) {
-            return null;
+    private final iw2 b() {
+        String databaseName = this.m.b().getDatabaseName();
+        if (databaseName == null) {
+            databaseName = ":memory:";
         }
-        StringBuilder sb = new StringBuilder("+");
-        for (int i = 0; i < str.length(); i++) {
-            char charAt = str.charAt(i);
-            if (Character.isDigit(charAt)) {
-                sb.append(charAt);
-            }
-        }
-        return sb.toString();
+        return new iw2(this.m.a(databaseName));
     }
 
-    public void b(cw2 cw2Var) {
-        if (cw2Var == null) {
-            return;
-        }
-        this.a.b("Chat.UserInfoData", cw2Var);
-        if (!TextUtils.isEmpty(cw2Var.t)) {
-            this.a.putString("full_name", cw2Var.t);
-            String[] split = cw2Var.t.split(" ");
-            if (split.length == 2) {
-                this.a.putString("name", split[0]);
-                this.a.putString("middle_name", null);
-                this.a.putString("last_name", split[1]);
-            } else if (split.length == 3) {
-                this.a.putString("name", split[0]);
-                this.a.putString("middle_name", split[1]);
-                this.a.putString("last_name", split[2]);
-            } else {
-                this.a.putString("name", cw2Var.t);
-                this.a.putString("middle_name", null);
-                this.a.putString("last_name", null);
-            }
-        }
-        if (!TextUtils.isEmpty(cw2Var.v)) {
-            this.a.putString("phone", a(cw2Var.v));
-        }
-        if (TextUtils.isEmpty(cw2Var.u)) {
-            return;
-        }
-        this.a.putString("email", cw2Var.u);
+    @Override // defpackage.c60
+    public Object N(boolean z, bw0 bw0Var, s80 s80Var) {
+        return bw0Var.invoke(b(), s80Var);
+    }
+
+    public final gw2 c() {
+        return this.m;
+    }
+
+    @Override // defpackage.c60, java.lang.AutoCloseable
+    public void close() {
+        this.m.b().close();
     }
 }

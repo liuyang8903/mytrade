@@ -1,22 +1,6 @@
 package defpackage;
 
-import defpackage.mj0;
-import java.util.concurrent.locks.LockSupport;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class nj0 extends lj0 {
-    protected abstract Thread s0();
-
-    protected void t0(long j, mj0.b bVar) {
-        ta0.u.E0(j, bVar);
-    }
-
-    protected final void u0() {
-        Thread s0 = s0();
-        if (Thread.currentThread() != s0) {
-            z.a();
-            LockSupport.unpark(s0);
-        }
-    }
+public abstract /* synthetic */ class nj0 {
 }

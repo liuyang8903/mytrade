@@ -12,25 +12,25 @@ import android.widget.CheckBox;
 import android.widget.ExpandableListView;
 import android.widget.TextView;
 import androidx.navigation.fragment.NavHostFragment;
-import defpackage.e62;
-import defpackage.m01;
-import defpackage.nc;
-import defpackage.qj0;
-import defpackage.wz0;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.dm0;
+import defpackage.f41;
+import defpackage.jg2;
+import defpackage.sc;
+import defpackage.v41;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.types.ChartWindowInfo;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChartWindowsFragment extends d implements ExpandableListView.OnChildClickListener, View.OnClickListener, ExpandableListView.OnGroupClickListener {
     private List N0;
     private a O0;
-    e62 P0;
+    jg2 P0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends BaseExpandableListAdapter {
         private final LayoutInflater a;
         private final List b;
@@ -73,9 +73,9 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
             long childId = getChildId(i, i2);
             CheckBox checkBox = (CheckBox) view.findViewById(R.id.delete_checkbox);
             if (checkBox != null) {
-                if (ChartWindowsFragment.this.I2()) {
+                if (ChartWindowsFragment.this.J2()) {
                     checkBox.setVisibility(0);
-                    checkBox.setChecked(((nc) ChartWindowsFragment.this).G0.contains(Long.valueOf(childId)));
+                    checkBox.setChecked(((sc) ChartWindowsFragment.this).G0.contains(Long.valueOf(childId)));
                 } else {
                     checkBox.setVisibility(8);
                 }
@@ -155,17 +155,17 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         super(2);
     }
 
-    private void Q2(int i) {
-        NavHostFragment.o2(this).K(R.id.nav_indicators, new m01(i).b());
+    private void R2(int i) {
+        NavHostFragment.o2(this).K(R.id.nav_indicators, new v41(i).b());
     }
 
-    private void R2(int i, int i2) {
+    private void S2(int i, int i2) {
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (r0 == null) {
             return;
         }
         r0.historyIndicatorDelete(i, i2);
-        T2(r0);
+        U2(r0);
         if (!this.N0.isEmpty()) {
             if (this.N0.size() != 1) {
                 return;
@@ -177,12 +177,12 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         this.P0.g(this);
     }
 
-    private void S2(String str, int i, int i2) {
-        NavHostFragment.o2(this).K(R.id.nav_indicator_params, new wz0(str, i, i2).b());
+    private void T2(String str, int i, int i2) {
+        NavHostFragment.o2(this).K(R.id.nav_indicator_params, new f41(str, i, i2).b());
     }
 
-    @Override // defpackage.nc
-    public void H2() {
+    @Override // defpackage.sc
+    public void I2() {
         a aVar = this.O0;
         if (aVar == null) {
             return;
@@ -192,12 +192,12 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
                 if (this.G0.contains(Long.valueOf(this.O0.getChildId(groupCount, childrenCount)))) {
                     Object child = this.O0.getChild(groupCount, childrenCount);
                     if (child != null) {
-                        qj0.d(child.toString());
+                        dm0.d(child.toString());
                     }
                     if (groupCount == 0) {
-                        R2(groupCount, childrenCount + 1);
+                        S2(groupCount, childrenCount + 1);
                     } else {
-                        R2(groupCount, childrenCount);
+                        S2(groupCount, childrenCount);
                     }
                 }
             }
@@ -209,8 +209,8 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         }
     }
 
-    @Override // defpackage.nc
-    protected boolean J2() {
+    @Override // defpackage.sc
+    protected boolean K2() {
         if (this.O0 == null) {
             return true;
         }
@@ -221,12 +221,12 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         return i != this.G0.size();
     }
 
-    @Override // defpackage.nc
-    protected void L2() {
+    @Override // defpackage.sc
+    protected void M2() {
         if (this.O0 == null) {
             return;
         }
-        if (J2()) {
+        if (K2()) {
             for (int groupCount = this.O0.getGroupCount() - 1; groupCount >= 0; groupCount--) {
                 for (int childrenCount = this.O0.getChildrenCount(groupCount) - 1; childrenCount >= 0; childrenCount--) {
                     this.G0.add(Long.valueOf(this.O0.getChildId(groupCount, childrenCount)));
@@ -255,7 +255,7 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
             if (packedPositionGroup == 0) {
                 packedPositionChild++;
             }
-            R2(packedPositionGroup, packedPositionChild);
+            S2(packedPositionGroup, packedPositionChild);
             return true;
         }
         Object child = this.O0.getChild(packedPositionGroup, packedPositionChild);
@@ -264,14 +264,14 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
             if (packedPositionGroup == 0) {
                 packedPositionChild++;
             }
-            S2(obj, packedPositionGroup, packedPositionChild);
+            T2(obj, packedPositionGroup, packedPositionChild);
         }
         return true;
     }
 
-    @Override // defpackage.nc
-    protected boolean N2(boolean z) {
-        if (s0() == null || !super.N2(z)) {
+    @Override // defpackage.sc
+    protected boolean O2(boolean z) {
+        if (s0() == null || !super.O2(z)) {
             return false;
         }
         this.G0.clear();
@@ -288,7 +288,7 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         return layoutInflater.inflate(R.layout.fragment_chart_windows, viewGroup, false);
     }
 
-    public void T2(net.metaquotes.metatrader4.terminal.a aVar) {
+    public void U2(net.metaquotes.metatrader4.terminal.a aVar) {
         ArrayList arrayList = new ArrayList();
         View s0 = s0();
         if (aVar == null || s0 == null) {
@@ -307,7 +307,7 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         View s0;
         ExpandableListView expandableListView;
@@ -317,10 +317,10 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         if (r0 != null && (Y = r0.Y()) != null) {
             StringBuilder sb = new StringBuilder(Y);
             sb.append(", ");
-            yn2.m(sb, r0.W());
-            A2(p0(R.string.indicators_on, sb.toString()));
+            c03.m(sb, r0.W());
+            B2(p0(R.string.indicators_on, sb.toString()));
         }
-        C2();
+        D2();
         if (this.N0 == null || (s0 = s0()) == null || (expandableListView = (ExpandableListView) s0.findViewById(R.id.chart_windows)) == null) {
             return;
         }
@@ -330,12 +330,12 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         }
     }
 
-    @Override // defpackage.nc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, androidx.fragment.app.Fragment
     public void m1() {
         super.m1();
     }
 
-    @Override // defpackage.nc, defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.sc, defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
@@ -348,10 +348,10 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         this.N0.clear();
         if (r0.historyChartWindows(this.N0)) {
             ExpandableListView expandableListView = (ExpandableListView) view.findViewById(R.id.chart_windows);
-            a aVar = new a(R1(), this.N0);
-            this.O0 = aVar;
+            this.O0 = new a(R1(), this.N0);
             if (expandableListView != null) {
-                expandableListView.setAdapter(aVar);
+                net.metaquotes.metatrader4.ui.a.l(expandableListView).c().a();
+                expandableListView.setAdapter(this.O0);
                 expandableListView.setOnGroupClickListener(this);
                 expandableListView.setOnChildClickListener(this);
                 expandableListView.setOnCreateContextMenuListener(this);
@@ -364,8 +364,8 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         if (this.O0 == null) {
             return false;
         }
-        if (I2()) {
-            K2(this.O0.getChildId(i, i2));
+        if (J2()) {
+            L2(this.O0.getChildId(i, i2));
             this.O0.notifyDataSetChanged();
             return true;
         }
@@ -377,7 +377,7 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         if (i == 0) {
             i2++;
         }
-        S2(obj, i, i2);
+        T2(obj, i, i2);
         return true;
     }
 
@@ -387,7 +387,7 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         if (num == null) {
             return;
         }
-        Q2(num.intValue());
+        R2(num.intValue());
     }
 
     @Override // androidx.fragment.app.Fragment, android.view.View.OnCreateContextMenuListener
@@ -414,5 +414,10 @@ public class ChartWindowsFragment extends d implements ExpandableListView.OnChil
         }
         expandableListView.expandGroup(i);
         return true;
+    }
+
+    @Override // defpackage.oc
+    protected boolean p2() {
+        return false;
     }
 }

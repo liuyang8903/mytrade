@@ -11,7 +11,7 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.TreeMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class g {
     static final byte[] a = {112, 114, 111, 0};
@@ -241,7 +241,7 @@ abstract class g {
         d.q(outputStream, arrayList.size());
         for (int i = 0; i < arrayList.size(); i++) {
             j jVar = (j) arrayList.get(i);
-            d.q(outputStream, jVar.a.b());
+            d.q(outputStream, jVar.a.e());
             d.q(outputStream, length2);
             if (jVar.d) {
                 byte[] bArr = jVar.c;
@@ -662,11 +662,10 @@ abstract class g {
         for (int i2 = 0; i2 < i; i2++) {
             int h = d.h(inputStream);
             int h2 = d.h(inputStream);
-            long i3 = d.i(inputStream);
-            cVarArr[i2] = new c(str, d.f(inputStream, h), d.i(inputStream), 0L, h2, (int) i3, (int) d.i(inputStream), new int[h2], new TreeMap());
+            cVarArr[i2] = new c(str, d.f(inputStream, h), d.i(inputStream), 0L, h2, (int) d.i(inputStream), (int) d.i(inputStream), new int[h2], new TreeMap());
         }
-        for (int i4 = 0; i4 < i; i4++) {
-            c cVar = cVarArr[i4];
+        for (int i3 = 0; i3 < i; i3++) {
+            c cVar = cVarArr[i3];
             q(inputStream, cVar);
             cVar.h = n(inputStream, cVar.e);
             w(inputStream, cVar);

@@ -1,6 +1,19 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class hc1 extends gc1 {
+public abstract class hc1 {
+    public static Object a(List list, Class cls) {
+        Object obj = null;
+        if (list != null) {
+            for (Object obj2 : list) {
+                if (cls.isInstance(obj2)) {
+                    obj = obj2;
+                }
+            }
+        }
+        return obj;
+    }
 }

@@ -14,15 +14,15 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.os.RemoteException;
 import android.text.TextUtils;
-import defpackage.fs3;
-import defpackage.g53;
-import defpackage.hh3;
-import defpackage.i10;
-import defpackage.kw1;
-import defpackage.qm3;
-import defpackage.sm3;
-import defpackage.um3;
-import defpackage.wm3;
+import defpackage.a34;
+import defpackage.i20;
+import defpackage.i84;
+import defpackage.il3;
+import defpackage.lx3;
+import defpackage.u24;
+import defpackage.w24;
+import defpackage.x42;
+import defpackage.y24;
 import java.io.ByteArrayInputStream;
 import java.math.BigInteger;
 import java.net.MalformedURLException;
@@ -43,7 +43,7 @@ import java.util.concurrent.atomic.AtomicLong;
 import javax.security.auth.x500.X500Principal;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class k9 extends h5 {
     private static final String[] g = {"firebase_", "google_", "ga_"};
@@ -64,13 +64,13 @@ public final class k9 extends h5 {
     }
 
     static boolean X(String str) {
-        kw1.f(str);
+        x42.f(str);
         return str.charAt(0) != '_' || str.equals("_ep");
     }
 
     static boolean Y(Context context) {
         ActivityInfo receiverInfo;
-        kw1.l(context);
+        x42.l(context);
         try {
             PackageManager packageManager = context.getPackageManager();
             if (packageManager != null && (receiverInfo = packageManager.getReceiverInfo(new ComponentName(context, "com.google.android.gms.measurement.AppMeasurementReceiver"), 0)) != null) {
@@ -84,7 +84,7 @@ public final class k9 extends h5 {
     }
 
     static boolean Z(Context context, boolean z) {
-        kw1.l(context);
+        x42.l(context);
         return Build.VERSION.SDK_INT >= 24 ? i0(context, "com.google.android.gms.measurement.AppMeasurementJobService") : i0(context, "com.google.android.gms.measurement.AppMeasurementService");
     }
 
@@ -101,7 +101,7 @@ public final class k9 extends h5 {
     }
 
     static final boolean e0(String str) {
-        kw1.l(str);
+        x42.l(str);
         return str.matches("^(1:\\d+:android:[a-f0-9]+|ca-app-pub-.*)$");
     }
 
@@ -166,9 +166,9 @@ public final class k9 extends h5 {
     }
 
     private static boolean h0(String str, String[] strArr) {
-        kw1.l(strArr);
+        x42.l(strArr);
         for (String str2 : strArr) {
-            if (fs3.a(str, str2)) {
+            if (i84.a(str, str2)) {
                 return true;
             }
         }
@@ -190,10 +190,10 @@ public final class k9 extends h5 {
     }
 
     static long q0(byte[] bArr) {
-        kw1.l(bArr);
+        x42.l(bArr);
         int length = bArr.length;
         int i = 0;
-        kw1.p(length > 0);
+        x42.p(length > 0);
         long j = 0;
         for (int i2 = length - 1; i2 >= 0 && i2 >= bArr.length - 8; i2--) {
             j += (bArr[i2] & 255) << i;
@@ -229,7 +229,7 @@ public final class k9 extends h5 {
             bundle.putString("origin", zzacVar.n);
             bundle.putLong("creation_timestamp", zzacVar.p);
             bundle.putString("name", zzacVar.o.n);
-            qm3.b(bundle, kw1.l(zzacVar.o.c0()));
+            u24.b(bundle, x42.l(zzacVar.o.m0()));
             bundle.putBoolean("active", zzacVar.q);
             String str = zzacVar.r;
             if (str != null) {
@@ -240,7 +240,7 @@ public final class k9 extends h5 {
                 bundle.putString("timed_out_event_name", zzawVar.m);
                 zzau zzauVar = zzawVar.n;
                 if (zzauVar != null) {
-                    bundle.putBundle("timed_out_event_params", zzauVar.g0());
+                    bundle.putBundle("timed_out_event_params", zzauVar.o0());
                 }
             }
             bundle.putLong("trigger_timeout", zzacVar.t);
@@ -249,7 +249,7 @@ public final class k9 extends h5 {
                 bundle.putString("triggered_event_name", zzawVar2.m);
                 zzau zzauVar2 = zzawVar2.n;
                 if (zzauVar2 != null) {
-                    bundle.putBundle("triggered_event_params", zzauVar2.g0());
+                    bundle.putBundle("triggered_event_params", zzauVar2.o0());
                 }
             }
             bundle.putLong("triggered_timestamp", zzacVar.o.o);
@@ -259,7 +259,7 @@ public final class k9 extends h5 {
                 bundle.putString("expired_event_name", zzawVar3.m);
                 zzau zzauVar3 = zzawVar3.n;
                 if (zzauVar3 != null) {
-                    bundle.putBundle("expired_event_params", zzauVar3.g0());
+                    bundle.putBundle("expired_event_params", zzauVar3.o0());
                 }
             }
             arrayList.add(bundle);
@@ -338,69 +338,69 @@ public final class k9 extends h5 {
         }
     }
 
-    public final void D(hh3 hh3Var, boolean z) {
+    public final void D(lx3 lx3Var, boolean z) {
         Bundle bundle = new Bundle();
         bundle.putBoolean("r", z);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning boolean value to wrapper", e);
         }
     }
 
-    public final void E(hh3 hh3Var, ArrayList arrayList) {
+    public final void E(lx3 lx3Var, ArrayList arrayList) {
         Bundle bundle = new Bundle();
         bundle.putParcelableArrayList("r", arrayList);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning bundle list to wrapper", e);
         }
     }
 
-    public final void F(hh3 hh3Var, Bundle bundle) {
+    public final void F(lx3 lx3Var, Bundle bundle) {
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning bundle value to wrapper", e);
         }
     }
 
-    public final void G(hh3 hh3Var, byte[] bArr) {
+    public final void G(lx3 lx3Var, byte[] bArr) {
         Bundle bundle = new Bundle();
         bundle.putByteArray("r", bArr);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning byte array to wrapper", e);
         }
     }
 
-    public final void H(hh3 hh3Var, int i) {
+    public final void H(lx3 lx3Var, int i) {
         Bundle bundle = new Bundle();
         bundle.putInt("r", i);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning int value to wrapper", e);
         }
     }
 
-    public final void I(hh3 hh3Var, long j) {
+    public final void I(lx3 lx3Var, long j) {
         Bundle bundle = new Bundle();
         bundle.putLong("r", j);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning long value to wrapper", e);
         }
     }
 
-    public final void J(hh3 hh3Var, String str) {
+    public final void J(lx3 lx3Var, String str) {
         Bundle bundle = new Bundle();
         bundle.putString("r", str);
         try {
-            hh3Var.a(bundle);
+            lx3Var.a(bundle);
         } catch (RemoteException e) {
             this.a.b().w().b("Error returning string value to wrapper", e);
         }
@@ -441,7 +441,7 @@ public final class k9 extends h5 {
                 if (i2 != 0 && !"_ev".equals(str4)) {
                     x(bundle2, i2, str4, str4, bundle2.get(str4));
                     bundle2.remove(str4);
-                } else if (X(str4) && !h0(str4, um3.d) && (i3 = i3 + 1) > 0) {
+                } else if (X(str4) && !h0(str4, y24.d) && (i3 = i3 + 1) > 0) {
                     this.a.b().s().c("Item cannot contain custom parameters", this.a.D().d(str2), this.a.D().b(bundle2));
                     d0(bundle2, 23);
                     bundle2.remove(str4);
@@ -491,7 +491,7 @@ public final class k9 extends h5 {
             this.a.b().s().b("Name is required and can't be null. Type", str);
             return false;
         }
-        kw1.l(str2);
+        x42.l(str2);
         String[] strArr3 = g;
         for (int i = 0; i < 3; i++) {
             if (str2.startsWith(strArr3[i])) {
@@ -595,7 +595,7 @@ public final class k9 extends h5 {
 
     final boolean S(String str) {
         h();
-        if (g53.a(this.a.f()).a(str) == 0) {
+        if (il3.a(this.a.f()).a(str) == 0) {
             return true;
         }
         this.a.b().q().b("Permission not granted", str);
@@ -619,7 +619,7 @@ public final class k9 extends h5 {
         Signature[] signatureArr;
         X500Principal x500Principal = new X500Principal("CN=Android Debug,O=Android,C=US");
         try {
-            PackageInfo e = g53.a(context).e(str, 64);
+            PackageInfo e = il3.a(context).e(str, 64);
             if (e == null || (signatureArr = e.signatures) == null || signatureArr.length <= 0) {
                 return true;
             }
@@ -637,7 +637,7 @@ public final class k9 extends h5 {
         boolean isEmpty = TextUtils.isEmpty(str);
         boolean isEmpty2 = TextUtils.isEmpty(str2);
         if (!isEmpty && !isEmpty2) {
-            kw1.l(str);
+            x42.l(str);
             return !str.equals(str2);
         }
         if (isEmpty && isEmpty2) {
@@ -692,7 +692,7 @@ public final class k9 extends h5 {
         if (!Q("event", str)) {
             return 2;
         }
-        if (!N("event", sm3.a, sm3.b, str)) {
+        if (!N("event", w24.a, w24.b, str)) {
             return 13;
         }
         this.a.z();
@@ -725,7 +725,7 @@ public final class k9 extends h5 {
         if (!Q("user property", str)) {
             return 6;
         }
-        if (!N("user property", wm3.a, null, str)) {
+        if (!N("user property", a34.a, null, str)) {
             return 15;
         }
         this.a.z();
@@ -803,8 +803,8 @@ public final class k9 extends h5 {
 
     public final URL s(long j, String str, String str2, long j2) {
         try {
-            kw1.f(str2);
-            kw1.f(str);
+            x42.f(str2);
+            x42.f(str);
             String format = String.format("https://www.googleadservices.com/pagead/conversion/app/deeplink?id_type=adid&sdk_version=%s&rdid=%s&bundleid=%s&retry=%s", String.format("v%s.%s", 73000L, Integer.valueOf(o0())), str2, str, Long.valueOf(j2));
             if (str.equals(this.a.z().v())) {
                 format = format.concat("&ddl_test=1");
@@ -944,7 +944,7 @@ public final class k9 extends h5 {
         int m0;
         String str3 = str2;
         List list2 = list;
-        boolean h0 = h0(str3, sm3.d);
+        boolean h0 = h0(str3, w24.d);
         if (bundle == null) {
             return null;
         }
@@ -1006,11 +1006,11 @@ public final class k9 extends h5 {
         }
         Bundle bundle2 = bundle != null ? new Bundle(bundle) : new Bundle();
         bundle2.putString("_o", str3);
-        Bundle v0 = v0(str, str2, bundle2, i10.a("_o"), true);
+        Bundle v0 = v0(str, str2, bundle2, i20.a("_o"), true);
         if (z) {
             v0 = u0(v0);
         }
-        kw1.l(v0);
+        x42.l(v0);
         return new zzaw(str2, new zzau(v0), str3, j);
     }
 
@@ -1019,7 +1019,7 @@ public final class k9 extends h5 {
             this.a.z();
             bundle.putString("_ev", r(str, 40, true));
             if (obj != null) {
-                kw1.l(bundle);
+                x42.l(bundle);
                 if ((obj instanceof String) || (obj instanceof CharSequence)) {
                     bundle.putLong("_el", obj.toString().length());
                 }

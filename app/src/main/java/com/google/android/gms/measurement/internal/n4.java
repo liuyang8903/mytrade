@@ -12,15 +12,15 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import android.util.Pair;
 import com.google.android.gms.internal.measurement.zzcl;
-import defpackage.g53;
-import defpackage.kw1;
-import defpackage.ll3;
-import defpackage.pc3;
-import defpackage.pu3;
-import defpackage.q00;
-import defpackage.qo3;
-import defpackage.ra0;
-import defpackage.tc3;
+import defpackage.il3;
+import defpackage.j10;
+import defpackage.p14;
+import defpackage.pc0;
+import defpackage.sa4;
+import defpackage.t44;
+import defpackage.ts3;
+import defpackage.x42;
+import defpackage.xs3;
 import java.net.URL;
 import java.util.List;
 import java.util.Map;
@@ -29,7 +29,7 @@ import java.util.concurrent.atomic.AtomicReference;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class n4 implements i5 {
     private static volatile n4 H;
@@ -52,7 +52,7 @@ public final class n4 implements i5 {
     private final o8 k;
     private final k9 l;
     private final e3 m;
-    private final q00 n;
+    private final j10 n;
     private final y6 o;
     private final m6 p;
     private final x1 q;
@@ -69,7 +69,7 @@ public final class n4 implements i5 {
 
     n4(l5 l5Var) {
         Bundle bundle;
-        kw1.l(l5Var);
+        x42.l(l5Var);
         Context context = l5Var.a;
         c cVar = new c(context);
         this.f = cVar;
@@ -93,8 +93,8 @@ public final class n4 implements i5 {
                 this.C = (Boolean) obj2;
             }
         }
-        qo3.e(context);
-        q00 d = ra0.d();
+        t44.e(context);
+        j10 d = pc0.d();
         this.n = d;
         Long l = l5Var.i;
         this.G = l != null ? l.longValue() : d.a();
@@ -151,8 +151,8 @@ public final class n4 implements i5 {
         if (zzclVar != null && (zzclVar.q == null || zzclVar.r == null)) {
             zzclVar = new zzcl(zzclVar.m, zzclVar.n, zzclVar.o, zzclVar.p, null, null, zzclVar.s, null);
         }
-        kw1.l(context);
-        kw1.l(context.getApplicationContext());
+        x42.l(context);
+        x42.l(context.getApplicationContext());
         if (H == null) {
             synchronized (n4.class) {
                 try {
@@ -163,10 +163,10 @@ public final class n4 implements i5 {
                 }
             }
         } else if (zzclVar != null && (bundle = zzclVar.s) != null && bundle.containsKey("dataCollectionDefaultEnabled")) {
-            kw1.l(H);
+            x42.l(H);
             H.A = Boolean.valueOf(zzclVar.s.getBoolean("dataCollectionDefaultEnabled"));
         }
-        kw1.l(H);
+        x42.l(H);
         return H;
     }
 
@@ -330,7 +330,7 @@ public final class n4 implements i5 {
     }
 
     @Override // com.google.android.gms.measurement.internal.i5
-    public final q00 c() {
+    public final j10 c() {
         return this.n;
     }
 
@@ -438,12 +438,12 @@ public final class n4 implements i5 {
         URL s2 = N.s(73000L, s, (String) p.first, F().s.a() - 1);
         if (s2 != null) {
             p6 J2 = J();
-            ll3 ll3Var = new ll3(this);
+            p14 p14Var = new p14(this);
             J2.h();
             J2.k();
-            kw1.l(s2);
-            kw1.l(ll3Var);
-            J2.a.a().y(new o6(J2, s, s2, null, null, ll3Var, null));
+            x42.l(s2);
+            x42.l(p14Var);
+            J2.a.a().y(new o6(J2, s, s2, null, null, p14Var, null));
         }
     }
 
@@ -457,9 +457,9 @@ public final class n4 implements i5 {
     }
 
     protected final void m(zzcl zzclVar) {
-        tc3 tc3Var;
+        xs3 xs3Var;
         a().h();
-        tc3 q = F().q();
+        xs3 q = F().q();
         x3 F = F();
         n4 n4Var = F.a;
         F.h();
@@ -472,22 +472,22 @@ public final class n4 implements i5 {
         n4 n4Var3 = gVar2.a;
         Boolean t2 = gVar2.t("google_analytics_default_allow_analytics_storage");
         if (!(t == null && t2 == null) && F().w(-10)) {
-            tc3Var = new tc3(t, t2);
+            xs3Var = new xs3(t, t2);
             i = -10;
         } else {
             if (!TextUtils.isEmpty(B().t()) && (i2 == 0 || i2 == 30 || i2 == 10 || i2 == 30 || i2 == 30 || i2 == 40)) {
-                I().G(tc3.b, -10, this.G);
+                I().G(xs3.b, -10, this.G);
             } else if (TextUtils.isEmpty(B().t()) && zzclVar != null && zzclVar.s != null && F().w(30)) {
-                tc3Var = tc3.a(zzclVar.s);
-                if (!tc3Var.equals(tc3.b)) {
+                xs3Var = xs3.a(zzclVar.s);
+                if (!xs3Var.equals(xs3.b)) {
                     i = 30;
                 }
             }
-            tc3Var = null;
+            xs3Var = null;
         }
-        if (tc3Var != null) {
-            I().G(tc3Var, i, this.G);
-            q = tc3Var;
+        if (xs3Var != null) {
+            I().G(xs3Var, i, this.G);
+            q = xs3Var;
         }
         I().J(q);
         if (F().e.a() == 0) {
@@ -535,11 +535,11 @@ public final class n4 implements i5 {
                 edit3.putString("admob_app_id", r3);
                 edit3.apply();
             }
-            if (!F().q().i(pc3.ANALYTICS_STORAGE)) {
+            if (!F().q().i(ts3.ANALYTICS_STORAGE)) {
                 F().g.b(null);
             }
             I().C(F().g.a());
-            pu3.c();
+            sa4.c();
             if (this.g.B(null, z2.e0)) {
                 try {
                     N().a.a.getClassLoader().loadClass("com.google.firebase.remoteconfig.FirebaseRemoteConfig");
@@ -569,7 +569,7 @@ public final class n4 implements i5 {
             if (!N().S("android.permission.ACCESS_NETWORK_STATE")) {
                 b().r().a("App is missing ACCESS_NETWORK_STATE permission");
             }
-            if (!g53.a(this.a).f() && !this.g.G()) {
+            if (!il3.a(this.a).f() && !this.g.G()) {
                 if (!k9.Y(this.a)) {
                     b().r().a("AppMeasurementReceiver not registered/enabled");
                 }
@@ -608,7 +608,7 @@ public final class n4 implements i5 {
         if (bool == null || this.z == 0 || (!bool.booleanValue() && Math.abs(this.n.b() - this.z) > 1000)) {
             this.z = this.n.b();
             boolean z = true;
-            Boolean valueOf = Boolean.valueOf(N().S("android.permission.INTERNET") && N().S("android.permission.ACCESS_NETWORK_STATE") && (g53.a(this.a).f() || this.g.G() || (k9.Y(this.a) && k9.Z(this.a, false))));
+            Boolean valueOf = Boolean.valueOf(N().S("android.permission.INTERNET") && N().S("android.permission.ACCESS_NETWORK_STATE") && (il3.a(this.a).f() || this.g.G() || (k9.Y(this.a) && k9.Z(this.a, false))));
             this.y = valueOf;
             if (valueOf.booleanValue()) {
                 if (!N().L(B().t(), B().r()) && TextUtils.isEmpty(B().r())) {

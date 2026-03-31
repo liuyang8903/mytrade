@@ -1,229 +1,192 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import android.util.SparseArray;
+import defpackage.za;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract /* synthetic */ class ct1 {
+public abstract class ct1 {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a implements vn0 {
-        final /* synthetic */ vn0 m;
-        final /* synthetic */ Executor n;
-        final /* synthetic */ lr0 o;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a {
+        public abstract ct1 a();
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        /* renamed from: ct1$a$a, reason: collision with other inner class name */
-        public static final class C0088a implements wn0 {
-            final /* synthetic */ wn0 m;
-            final /* synthetic */ Executor n;
-            final /* synthetic */ lr0 o;
+        public abstract a b(b bVar);
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-            /* renamed from: ct1$a$a$a, reason: collision with other inner class name */
-            public static final class C0089a extends p70 {
-                /* synthetic */ Object p;
-                int q;
-                Object r;
+        public abstract a c(c cVar);
+    }
 
-                public C0089a(n70 n70Var) {
-                    super(n70Var);
-                }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum b {
+        UNKNOWN_MOBILE_SUBTYPE(0),
+        GPRS(1),
+        EDGE(2),
+        UMTS(3),
+        CDMA(4),
+        EVDO_0(5),
+        EVDO_A(6),
+        RTT(7),
+        HSDPA(8),
+        HSUPA(9),
+        HSPA(10),
+        IDEN(11),
+        EVDO_B(12),
+        LTE(13),
+        EHRPD(14),
+        HSPAP(15),
+        GSM(16),
+        TD_SCDMA(17),
+        IWLAN(18),
+        LTE_CA(19),
+        COMBINED(100);
 
-                @Override // defpackage.cc
-                public final Object x(Object obj) {
-                    this.p = obj;
-                    this.q |= Integer.MIN_VALUE;
-                    return C0088a.this.a(null, this);
-                }
-            }
+        private static final SparseArray I;
+        private final int m;
 
-            public C0088a(wn0 wn0Var, Executor executor, lr0 lr0Var) {
-                this.m = wn0Var;
-                this.n = executor;
-                this.o = lr0Var;
-            }
-
-            /* JADX WARN: Code restructure failed: missing block: B:18:0x0067, code lost:
-            
-                if (r10.a(r11, r0) != r1) goto L23;
-             */
-            /* JADX WARN: Removed duplicated region for block: B:20:0x003d  */
-            /* JADX WARN: Removed duplicated region for block: B:8:0x0025  */
-            @Override // defpackage.wn0
-            /*
-                Code decompiled incorrectly, please refer to instructions dump.
-                To view partially-correct code enable 'Show inconsistent code' option in preferences
-            */
-            public final java.lang.Object a(java.lang.Object r10, defpackage.n70 r11) {
-                /*
-                    r9 = this;
-                    boolean r0 = r11 instanceof ct1.a.C0088a.C0089a
-                    if (r0 == 0) goto L13
-                    r0 = r11
-                    ct1$a$a$a r0 = (ct1.a.C0088a.C0089a) r0
-                    int r1 = r0.q
-                    r2 = -2147483648(0xffffffff80000000, float:-0.0)
-                    r3 = r1 & r2
-                    if (r3 == 0) goto L13
-                    int r1 = r1 - r2
-                    r0.q = r1
-                    goto L18
-                L13:
-                    ct1$a$a$a r0 = new ct1$a$a$a
-                    r0.<init>(r11)
-                L18:
-                    java.lang.Object r11 = r0.p
-                    java.lang.Object r1 = defpackage.w11.c()
-                    int r2 = r0.q
-                    r3 = 0
-                    r4 = 2
-                    r5 = 1
-                    if (r2 == 0) goto L3d
-                    if (r2 == r5) goto L35
-                    if (r2 != r4) goto L2d
-                    defpackage.g52.b(r11)
-                    goto L6a
-                L2d:
-                    java.lang.IllegalStateException r10 = new java.lang.IllegalStateException
-                    java.lang.String r11 = "call to 'resume' before 'invoke' with coroutine"
-                    r10.<init>(r11)
-                    throw r10
-                L35:
-                    java.lang.Object r10 = r0.r
-                    wn0 r10 = (defpackage.wn0) r10
-                    defpackage.g52.b(r11)
-                    goto L5f
-                L3d:
-                    defpackage.g52.b(r11)
-                    wn0 r11 = r9.m
-                    ps1 r10 = (defpackage.ps1) r10
-                    java.util.concurrent.Executor r2 = r9.n
-                    c80 r2 = defpackage.jk0.b(r2)
-                    ct1$b r6 = new ct1$b
-                    lr0 r7 = r9.o
-                    r6.<init>(r10, r7, r3)
-                    r0.r = r11
-                    r0.q = r5
-                    java.lang.Object r10 = defpackage.nh.c(r2, r6, r0)
-                    if (r10 != r1) goto L5c
-                    goto L69
-                L5c:
-                    r8 = r11
-                    r11 = r10
-                    r10 = r8
-                L5f:
-                    r0.r = r3
-                    r0.q = r4
-                    java.lang.Object r10 = r10.a(r11, r0)
-                    if (r10 != r1) goto L6a
-                L69:
-                    return r1
-                L6a:
-                    qu2 r10 = defpackage.qu2.a
-                    return r10
-                */
-                throw new UnsupportedOperationException("Method not decompiled: ct1.a.C0088a.a(java.lang.Object, n70):java.lang.Object");
-            }
+        static {
+            b bVar = UNKNOWN_MOBILE_SUBTYPE;
+            b bVar2 = GPRS;
+            b bVar3 = EDGE;
+            b bVar4 = UMTS;
+            b bVar5 = CDMA;
+            b bVar6 = EVDO_0;
+            b bVar7 = EVDO_A;
+            b bVar8 = RTT;
+            b bVar9 = HSDPA;
+            b bVar10 = HSUPA;
+            b bVar11 = HSPA;
+            b bVar12 = IDEN;
+            b bVar13 = EVDO_B;
+            b bVar14 = LTE;
+            b bVar15 = EHRPD;
+            b bVar16 = HSPAP;
+            b bVar17 = GSM;
+            b bVar18 = TD_SCDMA;
+            b bVar19 = IWLAN;
+            b bVar20 = LTE_CA;
+            SparseArray sparseArray = new SparseArray();
+            I = sparseArray;
+            sparseArray.put(0, bVar);
+            sparseArray.put(1, bVar2);
+            sparseArray.put(2, bVar3);
+            sparseArray.put(3, bVar4);
+            sparseArray.put(4, bVar5);
+            sparseArray.put(5, bVar6);
+            sparseArray.put(6, bVar7);
+            sparseArray.put(7, bVar8);
+            sparseArray.put(8, bVar9);
+            sparseArray.put(9, bVar10);
+            sparseArray.put(10, bVar11);
+            sparseArray.put(11, bVar12);
+            sparseArray.put(12, bVar13);
+            sparseArray.put(13, bVar14);
+            sparseArray.put(14, bVar15);
+            sparseArray.put(15, bVar16);
+            sparseArray.put(16, bVar17);
+            sparseArray.put(17, bVar18);
+            sparseArray.put(18, bVar19);
+            sparseArray.put(19, bVar20);
         }
 
-        public a(vn0 vn0Var, Executor executor, lr0 lr0Var) {
-            this.m = vn0Var;
-            this.n = executor;
-            this.o = lr0Var;
+        b(int i) {
+            this.m = i;
         }
 
-        @Override // defpackage.vn0
-        public Object b(wn0 wn0Var, n70 n70Var) {
-            Object b = this.m.b(new C0088a(wn0Var, this.n, this.o), n70Var);
-            return b == w11.c() ? b : qu2.a;
+        public static b d(int i) {
+            return (b) I.get(i);
+        }
+
+        public int e() {
+            return this.m;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends mk2 implements zr0 {
-        int q;
-        final /* synthetic */ ps1 r;
-        final /* synthetic */ lr0 s;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public enum c {
+        MOBILE(0),
+        WIFI(1),
+        MOBILE_MMS(2),
+        MOBILE_SUPL(3),
+        MOBILE_DUN(4),
+        MOBILE_HIPRI(5),
+        WIMAX(6),
+        BLUETOOTH(7),
+        DUMMY(8),
+        ETHERNET(9),
+        MOBILE_FOTA(10),
+        MOBILE_IMS(11),
+        MOBILE_CBS(12),
+        WIFI_P2P(13),
+        MOBILE_IA(14),
+        MOBILE_EMERGENCY(15),
+        PROXY(16),
+        VPN(17),
+        NONE(-1);
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        static final class a extends mk2 implements zr0 {
-            int q;
-            /* synthetic */ Object r;
-            final /* synthetic */ lr0 s;
+        private static final SparseArray G;
+        private final int m;
 
-            /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-            a(lr0 lr0Var, n70 n70Var) {
-                super(2, n70Var);
-                this.s = lr0Var;
-            }
-
-            @Override // defpackage.zr0
-            /* renamed from: B, reason: merged with bridge method [inline-methods] */
-            public final Object r(Object obj, n70 n70Var) {
-                return ((a) s(obj, n70Var)).x(qu2.a);
-            }
-
-            @Override // defpackage.cc
-            public final n70 s(Object obj, n70 n70Var) {
-                a aVar = new a(this.s, n70Var);
-                aVar.r = obj;
-                return aVar;
-            }
-
-            @Override // defpackage.cc
-            public final Object x(Object obj) {
-                w11.c();
-                if (this.q != 0) {
-                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-                }
-                g52.b(obj);
-                return this.s.g(this.r);
-            }
+        static {
+            c cVar = MOBILE;
+            c cVar2 = WIFI;
+            c cVar3 = MOBILE_MMS;
+            c cVar4 = MOBILE_SUPL;
+            c cVar5 = MOBILE_DUN;
+            c cVar6 = MOBILE_HIPRI;
+            c cVar7 = WIMAX;
+            c cVar8 = BLUETOOTH;
+            c cVar9 = DUMMY;
+            c cVar10 = ETHERNET;
+            c cVar11 = MOBILE_FOTA;
+            c cVar12 = MOBILE_IMS;
+            c cVar13 = MOBILE_CBS;
+            c cVar14 = WIFI_P2P;
+            c cVar15 = MOBILE_IA;
+            c cVar16 = MOBILE_EMERGENCY;
+            c cVar17 = PROXY;
+            c cVar18 = VPN;
+            c cVar19 = NONE;
+            SparseArray sparseArray = new SparseArray();
+            G = sparseArray;
+            sparseArray.put(0, cVar);
+            sparseArray.put(1, cVar2);
+            sparseArray.put(2, cVar3);
+            sparseArray.put(3, cVar4);
+            sparseArray.put(4, cVar5);
+            sparseArray.put(5, cVar6);
+            sparseArray.put(6, cVar7);
+            sparseArray.put(7, cVar8);
+            sparseArray.put(8, cVar9);
+            sparseArray.put(9, cVar10);
+            sparseArray.put(10, cVar11);
+            sparseArray.put(11, cVar12);
+            sparseArray.put(12, cVar13);
+            sparseArray.put(13, cVar14);
+            sparseArray.put(14, cVar15);
+            sparseArray.put(15, cVar16);
+            sparseArray.put(16, cVar17);
+            sparseArray.put(17, cVar18);
+            sparseArray.put(-1, cVar19);
         }
 
-        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        b(ps1 ps1Var, lr0 lr0Var, n70 n70Var) {
-            super(2, n70Var);
-            this.r = ps1Var;
-            this.s = lr0Var;
+        c(int i) {
+            this.m = i;
         }
 
-        @Override // defpackage.zr0
-        /* renamed from: B, reason: merged with bridge method [inline-methods] */
-        public final Object r(l80 l80Var, n70 n70Var) {
-            return ((b) s(l80Var, n70Var)).x(qu2.a);
+        public static c d(int i) {
+            return (c) G.get(i);
         }
 
-        @Override // defpackage.cc
-        public final n70 s(Object obj, n70 n70Var) {
-            return new b(this.r, this.s, n70Var);
-        }
-
-        @Override // defpackage.cc
-        public final Object x(Object obj) {
-            Object c = w11.c();
-            int i = this.q;
-            if (i != 0) {
-                if (i != 1) {
-                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-                }
-                g52.b(obj);
-                return obj;
-            }
-            g52.b(obj);
-            ps1 ps1Var = this.r;
-            a aVar = new a(this.s, null);
-            this.q = 1;
-            Object a2 = ps1Var.a(aVar, this);
-            return a2 == c ? c : a2;
+        public int e() {
+            return this.m;
         }
     }
 
-    public static final xs1 a(xs1 xs1Var, Executor executor, lr0 lr0Var) {
-        v11.e(xs1Var, "<this>");
-        v11.e(executor, "executor");
-        v11.e(lr0Var, "transform");
-        return new xs1(new a(xs1Var.b(), executor, lr0Var), xs1Var.d(), xs1Var.c(), null, 8, null);
+    public static a a() {
+        return new za.b();
     }
+
+    public abstract b b();
+
+    public abstract c c();
 }

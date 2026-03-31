@@ -1,27 +1,45 @@
 package defpackage;
 
-import java.util.concurrent.Executor;
+import android.app.Activity;
+import android.app.Application;
+import android.os.Bundle;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class ek0 implements jl0 {
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        private static final ek0 a = new ek0();
+public abstract class ek0 implements Application.ActivityLifecycleCallbacks {
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityCreated(Activity activity, Bundle bundle) {
+        k61.e(activity, "activity");
     }
 
-    public static ek0 a() {
-        return a.a;
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityDestroyed(Activity activity) {
+        k61.e(activity, "activity");
     }
 
-    public static Executor b() {
-        return (Executor) jw1.c(dk0.a(), "Cannot return null from a non-@Nullable @Provides method");
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityPaused(Activity activity) {
+        k61.e(activity, "activity");
     }
 
-    @Override // defpackage.ny1
-    /* renamed from: c, reason: merged with bridge method [inline-methods] */
-    public Executor get() {
-        return b();
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityResumed(Activity activity) {
+        k61.e(activity, "activity");
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
+        k61.e(activity, "activity");
+        k61.e(bundle, "outState");
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStarted(Activity activity) {
+        k61.e(activity, "activity");
+    }
+
+    @Override // android.app.Application.ActivityLifecycleCallbacks
+    public void onActivityStopped(Activity activity) {
+        k61.e(activity, "activity");
     }
 }

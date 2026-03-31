@@ -11,16 +11,16 @@ import android.util.Property;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.transition.Transition;
-import defpackage.a12;
-import defpackage.rs2;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.k53;
+import defpackage.ka2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Fade extends Visibility {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a extends AnimatorListenerAdapter implements Transition.g {
         private final View a;
         private boolean b = false;
 
@@ -28,19 +28,19 @@ public class Fade extends Visibility {
             this.a = view;
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
-            this.a.setTag(a12.h, Float.valueOf(this.a.getVisibility() == 0 ? c0.b(this.a) : 0.0f));
+            this.a.setTag(ka2.h, Float.valueOf(this.a.getVisibility() == 0 ? c0.b(this.a) : 0.0f));
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void c(Transition transition, boolean z) {
-            tr2.a(this, transition, z);
+            k43.a(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
-            this.a.setTag(a12.h, null);
+            this.a.setTag(ka2.h, null);
         }
 
         @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
@@ -73,28 +73,28 @@ public class Fade extends Visibility {
             c0.a(this.a);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void f(Transition transition, boolean z) {
         }
     }
 
     public Fade(int i) {
-        v0(i);
+        A0(i);
     }
 
-    private Animator w0(View view, float f, float f2) {
+    private Animator B0(View view, float f, float f2) {
         if (f == f2) {
             return null;
         }
@@ -102,19 +102,19 @@ public class Fade extends Visibility {
         ObjectAnimator ofFloat = ObjectAnimator.ofFloat(view, (Property<View, Float>) c0.b, f2);
         a aVar = new a(view);
         ofFloat.addListener(aVar);
-        D().b(aVar);
+        I().a(aVar);
         return ofFloat;
     }
 
-    private static float x0(y yVar, float f) {
+    private static float C0(y yVar, float f) {
         Float f2;
         return (yVar == null || (f2 = (Float) yVar.a.get("android:fade:transitionAlpha")) == null) ? f : f2.floatValue();
     }
 
     @Override // androidx.transition.Visibility, androidx.transition.Transition
-    public void o(y yVar) {
-        super.o(yVar);
-        Float f = (Float) yVar.b.getTag(a12.h);
+    public void p(y yVar) {
+        super.p(yVar);
+        Float f = (Float) yVar.b.getTag(ka2.h);
         if (f == null) {
             f = yVar.b.getVisibility() == 0 ? Float.valueOf(c0.b(yVar.b)) : Float.valueOf(0.0f);
         }
@@ -122,19 +122,19 @@ public class Fade extends Visibility {
     }
 
     @Override // androidx.transition.Visibility
-    public Animator r0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator w0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         c0.c(view);
-        return w0(view, x0(yVar, 0.0f), 1.0f);
+        return B0(view, C0(yVar, 0.0f), 1.0f);
     }
 
     @Override // androidx.transition.Visibility
-    public Animator t0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+    public Animator y0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
         c0.c(view);
-        Animator w0 = w0(view, x0(yVar, 1.0f), 0.0f);
-        if (w0 == null) {
-            c0.f(view, x0(yVar2, 1.0f));
+        Animator B0 = B0(view, C0(yVar, 1.0f), 0.0f);
+        if (B0 == null) {
+            c0.f(view, C0(yVar2, 1.0f));
         }
-        return w0;
+        return B0;
     }
 
     public Fade() {
@@ -143,7 +143,7 @@ public class Fade extends Visibility {
     public Fade(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.f);
-        v0(rs2.g(obtainStyledAttributes, (XmlResourceParser) attributeSet, "fadingMode", 0, p0()));
+        A0(k53.g(obtainStyledAttributes, (XmlResourceParser) attributeSet, "fadingMode", 0, u0()));
         obtainStyledAttributes.recycle();
     }
 }

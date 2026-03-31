@@ -1,71 +1,17 @@
 package defpackage;
 
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.os.Build;
-import com.google.android.gms.common.d;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ad0 {
-    private static Boolean a;
-    private static Boolean b;
-    private static Boolean c;
-    private static Boolean d;
+public interface ad0 extends nb1 {
+    void c(ob1 ob1Var);
 
-    public static boolean a(Context context) {
-        PackageManager packageManager = context.getPackageManager();
-        if (d == null) {
-            boolean z = false;
-            if (lu1.e() && packageManager.hasSystemFeature("android.hardware.type.automotive")) {
-                z = true;
-            }
-            d = Boolean.valueOf(z);
-        }
-        return d.booleanValue();
-    }
+    void e(ob1 ob1Var);
 
-    public static boolean b() {
-        int i = d.a;
-        return "user".equals(Build.TYPE);
-    }
+    void g(ob1 ob1Var);
 
-    public static boolean c(Context context) {
-        return g(context.getPackageManager());
-    }
+    void j(ob1 ob1Var);
 
-    public static boolean d(Context context) {
-        if (c(context) && !lu1.d()) {
-            return true;
-        }
-        if (e(context)) {
-            return !lu1.e() || lu1.h();
-        }
-        return false;
-    }
+    void l(ob1 ob1Var);
 
-    public static boolean e(Context context) {
-        if (b == null) {
-            b = Boolean.valueOf(context.getPackageManager().hasSystemFeature("cn.google"));
-        }
-        return b.booleanValue();
-    }
-
-    public static boolean f(Context context) {
-        if (c == null) {
-            boolean z = true;
-            if (!context.getPackageManager().hasSystemFeature("android.hardware.type.iot") && !context.getPackageManager().hasSystemFeature("android.hardware.type.embedded")) {
-                z = false;
-            }
-            c = Boolean.valueOf(z);
-        }
-        return c.booleanValue();
-    }
-
-    public static boolean g(PackageManager packageManager) {
-        if (a == null) {
-            a = Boolean.valueOf(packageManager.hasSystemFeature("android.hardware.type.watch"));
-        }
-        return a.booleanValue();
-    }
+    void q(ob1 ob1Var);
 }

@@ -16,39 +16,39 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.window.OnBackInvokedDispatcher;
 import androidx.appcompat.app.b;
-import defpackage.d81;
-import defpackage.e8;
+import defpackage.b8;
+import defpackage.g7;
+import defpackage.gd1;
 import defpackage.i6;
-import defpackage.j7;
 import java.lang.ref.WeakReference;
 import java.util.ArrayDeque;
 import java.util.Iterator;
 import java.util.Queue;
 import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class b {
     static c m = new c(new d());
     private static int n = -100;
-    private static d81 o = null;
-    private static d81 p = null;
+    private static gd1 o = null;
+    private static gd1 p = null;
     private static Boolean q = null;
     private static boolean r = false;
-    private static final e8 s = new e8();
+    private static final b8 s = new b8();
     private static final Object t = new Object();
     private static final Object u = new Object();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static LocaleList a(String str) {
             return LocaleList.forLanguageTags(str);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.appcompat.app.b$b, reason: collision with other inner class name */
-    static class C0007b {
+    static class C0008b {
         static LocaleList a(Object obj) {
             return ((LocaleManager) obj).getApplicationLocales();
         }
@@ -58,7 +58,7 @@ public abstract class b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c implements Executor {
         private final Object m = new Object();
         final Queue n = new ArrayDeque();
@@ -112,7 +112,7 @@ public abstract class b {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d implements Executor {
         d() {
         }
@@ -162,10 +162,10 @@ public abstract class b {
             ComponentName componentName = new ComponentName(context, "androidx.appcompat.app.AppLocalesMetadataHolderService");
             if (context.getPackageManager().getComponentEnabledSetting(componentName) != 1) {
                 if (m().f()) {
-                    String b = j7.b(context);
+                    String b = g7.b(context);
                     Object systemService = context.getSystemService("locale");
                     if (systemService != null) {
-                        C0007b.b(systemService, a.a(b));
+                        C0008b.b(systemService, a.a(b));
                     }
                 }
                 context.getPackageManager().setComponentEnabledSetting(componentName, 1, 1);
@@ -189,19 +189,19 @@ public abstract class b {
             }
             synchronized (u) {
                 try {
-                    d81 d81Var = o;
-                    if (d81Var == null) {
+                    gd1 gd1Var = o;
+                    if (gd1Var == null) {
                         if (p == null) {
-                            p = d81.c(j7.b(context));
+                            p = gd1.c(g7.b(context));
                         }
                         if (p.f()) {
                         } else {
                             o = p;
                         }
-                    } else if (!d81Var.equals(p)) {
-                        d81 d81Var2 = o;
-                        p = d81Var2;
-                        j7.a(context, d81Var2.h());
+                    } else if (!gd1Var.equals(p)) {
+                        gd1 gd1Var2 = o;
+                        p = gd1Var2;
+                        g7.a(context, gd1Var2.h());
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -246,19 +246,19 @@ public abstract class b {
         return new AppCompatDelegateImpl(dialog, i6Var);
     }
 
-    public static d81 m() {
+    public static gd1 m() {
         if (Build.VERSION.SDK_INT >= 33) {
             Object q2 = q();
             if (q2 != null) {
-                return d81.j(C0007b.a(q2));
+                return gd1.i(C0008b.a(q2));
             }
         } else {
-            d81 d81Var = o;
-            if (d81Var != null) {
-                return d81Var;
+            gd1 gd1Var = o;
+            if (gd1Var != null) {
+                return gd1Var;
             }
         }
-        return d81.e();
+        return gd1.e();
     }
 
     public static int o() {
@@ -277,7 +277,7 @@ public abstract class b {
         return null;
     }
 
-    static d81 s() {
+    static gd1 s() {
         return o;
     }
 

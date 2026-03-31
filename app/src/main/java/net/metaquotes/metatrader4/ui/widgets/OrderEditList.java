@@ -14,7 +14,7 @@ import android.widget.ImageView;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class OrderEditList extends ListView {
     private int A;
@@ -34,7 +34,7 @@ public class OrderEditList extends ListView {
     private int y;
     private int z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a implements b {
         final b m;
 
@@ -117,7 +117,7 @@ public class OrderEditList extends ListView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b extends ListAdapter {
         void b(int i, int i2);
 
@@ -350,7 +350,7 @@ public class OrderEditList extends ListView {
             r8 = -4
             goto L8d
         L8c:
-            r8 = 0
+            r8 = r2
         L8d:
             if (r8 == 0) goto Lcf
             int r0 = r7.w

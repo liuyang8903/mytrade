@@ -1,79 +1,136 @@
 package defpackage;
 
-import defpackage.sm1;
+import defpackage.s51;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class ua extends sm1 {
-    private final sm1.c a;
-    private final sm1.b b;
+final class ua extends s51 {
+    private final String a;
+    private final String b;
+    private final String c;
+    private final n23 d;
+    private final s51.b e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static final class b extends sm1.a {
-        private sm1.c a;
-        private sm1.b b;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class b extends s51.a {
+        private String a;
+        private String b;
+        private String c;
+        private n23 d;
+        private s51.b e;
 
         b() {
         }
 
-        @Override // sm1.a
-        public sm1 a() {
-            return new ua(this.a, this.b);
+        @Override // s51.a
+        public s51 a() {
+            return new ua(this.a, this.b, this.c, this.d, this.e);
         }
 
-        @Override // sm1.a
-        public sm1.a b(sm1.b bVar) {
-            this.b = bVar;
+        @Override // s51.a
+        public s51.a b(n23 n23Var) {
+            this.d = n23Var;
             return this;
         }
 
-        @Override // sm1.a
-        public sm1.a c(sm1.c cVar) {
-            this.a = cVar;
+        @Override // s51.a
+        public s51.a c(String str) {
+            this.b = str;
+            return this;
+        }
+
+        @Override // s51.a
+        public s51.a d(String str) {
+            this.c = str;
+            return this;
+        }
+
+        @Override // s51.a
+        public s51.a e(s51.b bVar) {
+            this.e = bVar;
+            return this;
+        }
+
+        @Override // s51.a
+        public s51.a f(String str) {
+            this.a = str;
             return this;
         }
     }
 
-    @Override // defpackage.sm1
-    public sm1.b b() {
+    @Override // defpackage.s51
+    public n23 b() {
+        return this.d;
+    }
+
+    @Override // defpackage.s51
+    public String c() {
         return this.b;
     }
 
-    @Override // defpackage.sm1
-    public sm1.c c() {
-        return this.a;
+    @Override // defpackage.s51
+    public String d() {
+        return this.c;
+    }
+
+    @Override // defpackage.s51
+    public s51.b e() {
+        return this.e;
     }
 
     public boolean equals(Object obj) {
         if (obj == this) {
             return true;
         }
-        if (obj instanceof sm1) {
-            sm1 sm1Var = (sm1) obj;
-            sm1.c cVar = this.a;
-            if (cVar != null ? cVar.equals(sm1Var.c()) : sm1Var.c() == null) {
-                sm1.b bVar = this.b;
-                if (bVar != null ? bVar.equals(sm1Var.b()) : sm1Var.b() == null) {
-                    return true;
+        if (obj instanceof s51) {
+            s51 s51Var = (s51) obj;
+            String str = this.a;
+            if (str != null ? str.equals(s51Var.f()) : s51Var.f() == null) {
+                String str2 = this.b;
+                if (str2 != null ? str2.equals(s51Var.c()) : s51Var.c() == null) {
+                    String str3 = this.c;
+                    if (str3 != null ? str3.equals(s51Var.d()) : s51Var.d() == null) {
+                        n23 n23Var = this.d;
+                        if (n23Var != null ? n23Var.equals(s51Var.b()) : s51Var.b() == null) {
+                            s51.b bVar = this.e;
+                            if (bVar != null ? bVar.equals(s51Var.e()) : s51Var.e() == null) {
+                                return true;
+                            }
+                        }
+                    }
                 }
             }
         }
         return false;
     }
 
+    @Override // defpackage.s51
+    public String f() {
+        return this.a;
+    }
+
     public int hashCode() {
-        sm1.c cVar = this.a;
-        int hashCode = ((cVar == null ? 0 : cVar.hashCode()) ^ 1000003) * 1000003;
-        sm1.b bVar = this.b;
-        return hashCode ^ (bVar != null ? bVar.hashCode() : 0);
+        String str = this.a;
+        int hashCode = ((str == null ? 0 : str.hashCode()) ^ 1000003) * 1000003;
+        String str2 = this.b;
+        int hashCode2 = (hashCode ^ (str2 == null ? 0 : str2.hashCode())) * 1000003;
+        String str3 = this.c;
+        int hashCode3 = (hashCode2 ^ (str3 == null ? 0 : str3.hashCode())) * 1000003;
+        n23 n23Var = this.d;
+        int hashCode4 = (hashCode3 ^ (n23Var == null ? 0 : n23Var.hashCode())) * 1000003;
+        s51.b bVar = this.e;
+        return hashCode4 ^ (bVar != null ? bVar.hashCode() : 0);
     }
 
     public String toString() {
-        return "NetworkConnectionInfo{networkType=" + this.a + ", mobileSubtype=" + this.b + "}";
+        return "InstallationResponse{uri=" + this.a + ", fid=" + this.b + ", refreshToken=" + this.c + ", authToken=" + this.d + ", responseCode=" + this.e + "}";
     }
 
-    private ua(sm1.c cVar, sm1.b bVar) {
-        this.a = cVar;
-        this.b = bVar;
+    private ua(String str, String str2, String str3, n23 n23Var, s51.b bVar) {
+        this.a = str;
+        this.b = str2;
+        this.c = str3;
+        this.d = n23Var;
+        this.e = bVar;
     }
 }

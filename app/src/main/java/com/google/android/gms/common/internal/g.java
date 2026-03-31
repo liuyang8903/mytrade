@@ -2,18 +2,18 @@ package com.google.android.gms.common.internal;
 
 import com.google.android.gms.common.ConnectionResult;
 import com.google.android.gms.common.internal.b;
-import defpackage.kq1;
+import defpackage.ly1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class g implements b.InterfaceC0070b {
-    final /* synthetic */ kq1 a;
+final class g implements b.InterfaceC0064b {
+    final /* synthetic */ ly1 a;
 
-    g(kq1 kq1Var) {
-        this.a = kq1Var;
+    g(ly1 ly1Var) {
+        this.a = ly1Var;
     }
 
-    @Override // com.google.android.gms.common.internal.b.InterfaceC0070b
+    @Override // com.google.android.gms.common.internal.b.InterfaceC0064b
     public final void g(ConnectionResult connectionResult) {
         this.a.g(connectionResult);
     }

@@ -10,20 +10,21 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.EditText;
 import com.google.android.material.textfield.TextInputLayout;
-import defpackage.b12;
-import defpackage.c02;
-import defpackage.ea0;
-import defpackage.o12;
-import defpackage.tc1;
-import defpackage.vb1;
-import defpackage.w12;
-import defpackage.wq1;
+import defpackage.ai1;
+import defpackage.cc0;
+import defpackage.gb2;
+import defpackage.la2;
+import defpackage.m92;
+import defpackage.pi1;
+import defpackage.xy1;
+import defpackage.ya2;
+import defpackage.yg1;
 import java.text.DateFormat;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Collection;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SingleDateSelector implements DateSelector<Long> {
     public static final Parcelable.Creator<SingleDateSelector> CREATOR = new b();
@@ -31,15 +32,15 @@ public class SingleDateSelector implements DateSelector<Long> {
     private Long n;
     private SimpleDateFormat o;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends e {
-        final /* synthetic */ wq1 u;
+        final /* synthetic */ xy1 u;
         final /* synthetic */ TextInputLayout v;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        a(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, wq1 wq1Var, TextInputLayout textInputLayout2) {
+        a(String str, DateFormat dateFormat, TextInputLayout textInputLayout, CalendarConstraints calendarConstraints, xy1 xy1Var, TextInputLayout textInputLayout2) {
             super(str, dateFormat, textInputLayout, calendarConstraints);
-            this.u = wq1Var;
+            this.u = xy1Var;
             this.v = textInputLayout2;
         }
 
@@ -52,16 +53,16 @@ public class SingleDateSelector implements DateSelector<Long> {
         @Override // com.google.android.material.datepicker.e
         void e(Long l) {
             if (l == null) {
-                SingleDateSelector.this.e();
+                SingleDateSelector.this.d();
             } else {
-                SingleDateSelector.this.b0(l.longValue());
+                SingleDateSelector.this.h0(l.longValue());
             }
             SingleDateSelector.this.m = null;
-            this.u.b(SingleDateSelector.this.X());
+            this.u.b(SingleDateSelector.this.d0());
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Parcelable.Creator {
         b() {
         }
@@ -82,29 +83,29 @@ public class SingleDateSelector implements DateSelector<Long> {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void e() {
+    public void d() {
         this.n = null;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public String I(Context context) {
+    public String R(Context context) {
         Resources resources = context.getResources();
         Long l = this.n;
-        return resources.getString(w12.x, l == null ? resources.getString(w12.y) : f.m(l.longValue()));
+        return resources.getString(gb2.y, l == null ? resources.getString(gb2.z) : f.m(l.longValue()));
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public int L(Context context) {
-        return tc1.d(context, c02.N, i.class.getCanonicalName());
+    public int S(Context context) {
+        return ai1.f(context, m92.K, i.class.getCanonicalName());
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public boolean P() {
+    public boolean V() {
         return this.n != null;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public Collection V() {
+    public Collection b0() {
         ArrayList arrayList = new ArrayList();
         Long l = this.n;
         if (l != null) {
@@ -113,43 +114,52 @@ public class SingleDateSelector implements DateSelector<Long> {
         return arrayList;
     }
 
-    @Override // com.google.android.material.datepicker.DateSelector
-    public void b0(long j) {
-        this.n = Long.valueOf(j);
-    }
-
-    @Override // com.google.android.material.datepicker.DateSelector
-    public String d(Context context) {
-        Resources resources = context.getResources();
-        Long l = this.n;
-        if (l == null) {
-            return resources.getString(w12.A);
-        }
-        return resources.getString(w12.z, f.m(l.longValue()));
-    }
-
     @Override // android.os.Parcelable
     public int describeContents() {
         return 0;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    /* renamed from: f, reason: merged with bridge method [inline-methods] */
-    public Long X() {
+    /* renamed from: e, reason: merged with bridge method [inline-methods] */
+    public Long d0() {
         return this.n;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public Collection r() {
-        return new ArrayList();
+    public void h0(long j) {
+        this.n = Long.valueOf(j);
     }
 
     @Override // com.google.android.material.datepicker.DateSelector
-    public View s(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle, CalendarConstraints calendarConstraints, wq1 wq1Var) {
-        View inflate = layoutInflater.inflate(o12.C, viewGroup, false);
-        TextInputLayout textInputLayout = (TextInputLayout) inflate.findViewById(b12.J);
+    public String t(Context context) {
+        Resources resources = context.getResources();
+        Long l = this.n;
+        if (l == null) {
+            return resources.getString(gb2.B);
+        }
+        return resources.getString(gb2.A, f.m(l.longValue()));
+    }
+
+    @Override // com.google.android.material.datepicker.DateSelector
+    public Collection w() {
+        return new ArrayList();
+    }
+
+    @Override // android.os.Parcelable
+    public void writeToParcel(Parcel parcel, int i) {
+        parcel.writeValue(this.n);
+    }
+
+    @Override // com.google.android.material.datepicker.DateSelector
+    public View x(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle, CalendarConstraints calendarConstraints, xy1 xy1Var) {
+        View inflate = layoutInflater.inflate(ya2.E, viewGroup, false);
+        TextInputLayout textInputLayout = (TextInputLayout) inflate.findViewById(la2.I);
         EditText editText = textInputLayout.getEditText();
-        if (vb1.b()) {
+        Integer f = pi1.f(inflate.getContext(), m92.n);
+        if (f != null) {
+            editText.setHintTextColor(f.intValue());
+        }
+        if (yg1.b()) {
             editText.setInputType(17);
         }
         SimpleDateFormat simpleDateFormat = this.o;
@@ -164,13 +174,10 @@ public class SingleDateSelector implements DateSelector<Long> {
         if (l != null) {
             editText.setText(simpleDateFormat2.format(l));
         }
-        editText.addTextChangedListener(new a(pattern, simpleDateFormat2, textInputLayout, calendarConstraints, wq1Var, textInputLayout));
-        ea0.c(editText);
+        editText.addTextChangedListener(new a(pattern, simpleDateFormat2, textInputLayout, calendarConstraints, xy1Var, textInputLayout));
+        if (!cc0.a(inflate.getContext())) {
+            cc0.d(editText);
+        }
         return inflate;
-    }
-
-    @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i) {
-        parcel.writeValue(this.n);
     }
 }

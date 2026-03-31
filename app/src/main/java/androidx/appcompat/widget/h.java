@@ -7,18 +7,18 @@ import android.util.AttributeSet;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.EditText;
-import defpackage.hh0;
-import defpackage.v22;
+import defpackage.fc2;
+import defpackage.uj0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class h {
     private final EditText a;
-    private final hh0 b;
+    private final uj0 b;
 
     h(EditText editText) {
         this.a = editText;
-        this.b = new hh0(editText, false);
+        this.b = new uj0(editText, false);
     }
 
     KeyListener a(KeyListener keyListener) {
@@ -30,9 +30,9 @@ class h {
     }
 
     void c(AttributeSet attributeSet, int i) {
-        TypedArray obtainStyledAttributes = this.a.getContext().obtainStyledAttributes(attributeSet, v22.i0, i, 0);
+        TypedArray obtainStyledAttributes = this.a.getContext().obtainStyledAttributes(attributeSet, fc2.i0, i, 0);
         try {
-            int i2 = v22.w0;
+            int i2 = fc2.w0;
             boolean z = obtainStyledAttributes.hasValue(i2) ? obtainStyledAttributes.getBoolean(i2, true) : true;
             obtainStyledAttributes.recycle();
             e(z);

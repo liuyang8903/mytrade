@@ -16,25 +16,25 @@ import android.widget.TextView;
 import androidx.fragment.app.FragmentActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.fr;
-import defpackage.gm1;
-import defpackage.p12;
-import defpackage.t92;
-import defpackage.tt1;
-import defpackage.ty1;
-import defpackage.u02;
-import defpackage.v10;
-import defpackage.x12;
-import defpackage.y92;
+import defpackage.b22;
+import defpackage.e82;
+import defpackage.ea2;
+import defpackage.hb2;
+import defpackage.ma2;
+import defpackage.pk2;
+import defpackage.ss1;
+import defpackage.uk2;
+import defpackage.v20;
+import defpackage.xr;
+import defpackage.za2;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.channels.ChatSearchFragment;
-import net.metaquotes.channels.e1;
+import net.metaquotes.channels.f1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1, AdapterView.OnItemClickListener {
+public class ChatSearchFragment extends v1 implements View.OnClickListener, e82, AdapterView.OnItemClickListener {
     private static int s2;
     private a b2;
     private RecyclerView c2;
@@ -44,29 +44,29 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
     private View g2;
     private b h2;
     private TabBar j2;
-    tt1 l2;
+    b22 l2;
     NotificationsBase m2;
-    d2 n2;
-    gm1 o2;
-    t92 p2;
-    e1 q2;
+    e2 n2;
+    ss1 o2;
+    pk2 p2;
+    f1 q2;
     private View[] i2 = new View[2];
     private boolean k2 = false;
-    private final e1.a r2 = new e1.a() { // from class: py
-        @Override // net.metaquotes.channels.e1.a
+    private final f1.a r2 = new f1.a() { // from class: hz
+        @Override // net.metaquotes.channels.f1.a
         public final void a(String str) {
-            ChatSearchFragment.this.m4(str);
+            ChatSearchFragment.this.o4(str);
         }
     };
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a extends q0 {
         private int w;
         private int x;
         private String y;
 
-        public a(tt1 tt1Var) {
-            super(null, null, ChatSearchFragment.this.H(), tt1Var, null, ChatSearchFragment.this.n2, ChatSearchFragment.this.D1, ChatSearchFragment.this.E1, ChatSearchFragment.this.F1, ChatSearchFragment.this.G1, ChatSearchFragment.this.L1, ChatSearchFragment.this.M1);
+        public a(b22 b22Var) {
+            super(null, null, ChatSearchFragment.this.H(), b22Var, null, ChatSearchFragment.this.n2, ChatSearchFragment.this.D1, ChatSearchFragment.this.E1, ChatSearchFragment.this.F1, ChatSearchFragment.this.G1, ChatSearchFragment.this.L1, ChatSearchFragment.this.M1);
             this.w = 0;
             this.x = 0;
         }
@@ -78,7 +78,7 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
 
         @Override // net.metaquotes.channels.q0
         protected boolean U() {
-            return ChatSearchFragment.this.S2();
+            return ChatSearchFragment.this.U2();
         }
 
         @Override // net.metaquotes.channels.q0, androidx.recyclerview.widget.RecyclerView.h
@@ -99,7 +99,7 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b extends BaseAdapter {
         private static int r = 0;
         private static int s = 1;
@@ -107,12 +107,12 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         private final Context m;
         private List n;
         private List o;
-        private final d2 p;
+        private final e2 p;
         private final NotificationsBase q;
 
-        public b(Context context, d2 d2Var, NotificationsBase notificationsBase) {
+        public b(Context context, e2 e2Var, NotificationsBase notificationsBase) {
             this.m = context;
-            this.p = d2Var;
+            this.p = e2Var;
             this.q = notificationsBase;
             f(null);
             d(null);
@@ -143,11 +143,11 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
 
         private View c(View view, ViewGroup viewGroup) {
             if (view == null) {
-                view = ((LayoutInflater) this.m.getSystemService("layout_inflater")).inflate(p12.X, viewGroup, false);
+                view = ((LayoutInflater) this.m.getSystemService("layout_inflater")).inflate(za2.W, viewGroup, false);
             }
-            TextView textView = (TextView) view.findViewById(c12.k4);
+            TextView textView = (TextView) view.findViewById(ma2.e4);
             if (textView != null) {
-                textView.setText(x12.X0);
+                textView.setText(hb2.X0);
             }
             return view;
         }
@@ -209,14 +209,14 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
                 return c(view, viewGroup);
             }
             ChatDialog chatDialog = (ChatDialog) getItem(i);
-            fr frVar = view instanceof fr ? (fr) view : new fr(this.m, this.p, this.q);
-            frVar.setUnreadMarkEnable(false);
-            frVar.setData(chatDialog);
-            frVar.h((itemViewType == r && i + 1 == this.o.size()) ? false : true);
+            xr xrVar = view instanceof xr ? (xr) view : new xr(this.m, this.p, this.q);
+            xrVar.setUnreadMarkEnable(false);
+            xrVar.setData(chatDialog);
+            xrVar.h((itemViewType == r && i + 1 == this.o.size()) ? false : true);
             if (itemViewType == s) {
-                frVar.setSubtitle(chatDialog.description);
+                xrVar.setSubtitle(chatDialog.description);
             }
-            return frVar;
+            return xrVar;
         }
 
         @Override // android.widget.BaseAdapter, android.widget.Adapter
@@ -225,7 +225,7 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         }
     }
 
-    private void k4() {
+    private void m4() {
         boolean z;
         TabBar tabBar = this.j2;
         int selected = tabBar == null ? 0 : tabBar.getSelected();
@@ -247,27 +247,27 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void m4(String str) {
+    public /* synthetic */ void o4(String str) {
         this.e2 = str;
         Bundle bundle = new Bundle();
         bundle.putString("MESSAGES_FILTER", str);
         bundle.putInt("PAGE", this.j2.getSelected() == 0 ? 0 : 1);
-        this.o2.d(c12.v0, c12.N2, bundle);
-        n4(str);
+        this.o2.d(ma2.s0, ma2.I2, bundle);
+        p4(str);
     }
 
-    private void n4(String str) {
+    private void p4(String str) {
         if (y0()) {
             this.m2.filter(str);
             this.n2.T(str);
-            F2(o0(x12.N1) + " " + this.e2);
+            G2(o0(hb2.N1) + " " + this.e2);
             this.b2.d0();
             this.b2.n();
-            k4();
+            m4();
         }
     }
 
-    private void o4(int i) {
+    private void q4(int i) {
         s2 = i;
         if (this.c2 == null || this.d2 == null) {
             return;
@@ -286,29 +286,29 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         }
         if (i == 1) {
             this.k2 = false;
-            this.n2.r(new y92(this.e2, this.d2.getId()));
+            this.n2.r(new uk2(this.e2, this.d2.getId()));
         }
-        k4();
+        m4();
     }
 
     @Override // net.metaquotes.channels.ChatFragmentOld, net.metaquotes.channels.p, net.metaquotes.channels.n
-    public void D2(Menu menu, MenuInflater menuInflater) {
-        MenuItem add = menu.add(0, c12.t2, 1, (CharSequence) null);
-        add.setIcon(new v10(N()).c(u02.M));
+    public void E2(Menu menu, MenuInflater menuInflater) {
+        MenuItem add = menu.add(0, ma2.o2, 1, (CharSequence) null);
+        add.setIcon(new v20(N()).c(ea2.L));
         add.setShowAsAction(2);
     }
 
     @Override // net.metaquotes.channels.l, androidx.fragment.app.Fragment
     public View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        return layoutInflater.inflate(p12.w, viewGroup, false);
+        return layoutInflater.inflate(za2.w, viewGroup, false);
     }
 
-    @Override // defpackage.ty1
+    @Override // defpackage.e82
     public void a(int i, int i2, Object obj) {
         if (H() == null) {
             return;
         }
-        l4();
+        n4();
         if (i == 0) {
             this.h2.notifyDataSetChanged();
             return;
@@ -316,13 +316,13 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         if (i == 22) {
             this.k2 = true;
             this.h2.d((List) obj);
-            k4();
+            m4();
         } else if (i == 29) {
             this.h2.f((List) obj);
-            k4();
+            m4();
         } else if (i == 4 || i == 5) {
             this.b2.n();
-            v3();
+            x3();
         }
     }
 
@@ -332,7 +332,7 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         if (H == null) {
             return super.c1(menuItem);
         }
-        if (menuItem.getItemId() != c12.t2) {
+        if (menuItem.getItemId() != ma2.o2) {
             return super.c1(menuItem);
         }
         H.startSearch(null, false, null, false);
@@ -342,27 +342,12 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
     @Override // net.metaquotes.channels.ChatFragmentOld, net.metaquotes.channels.l, net.metaquotes.channels.n, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        H();
-        G2(x12.G1);
-        l4();
-        n4(this.e2);
+        H2(hb2.G1);
+        n4();
+        p4(this.e2);
         Publisher.subscribe(1020, this);
         TabBar tabBar = this.j2;
-        o4(tabBar == null ? 0 : tabBar.getSelected());
-    }
-
-    public void l4() {
-        if (this.j2 == null) {
-            return;
-        }
-        if (this.n2.K0() == 2) {
-            this.j2.setVisibility(8);
-            this.j2.setSelected(0);
-        } else if (this.p2.a()) {
-            this.j2.setVisibility(8);
-        } else {
-            this.j2.setVisibility(0);
-        }
+        q4(tabBar == null ? 0 : tabBar.getSelected());
     }
 
     @Override // net.metaquotes.channels.ChatFragmentOld, net.metaquotes.channels.l, net.metaquotes.channels.p, androidx.fragment.app.Fragment
@@ -382,13 +367,13 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         super.n1(view, bundle);
         this.h2 = new b(H(), this.n2, this.m2);
         this.b2 = new a(this.l2);
-        this.c2 = (RecyclerView) view.findViewById(c12.G3);
-        this.d2 = (ListView) view.findViewById(c12.S);
-        this.f2 = view.findViewById(c12.d1);
-        this.g2 = view.findViewById(c12.b2);
-        this.i2[0] = view.findViewById(c12.a4);
+        this.c2 = (RecyclerView) view.findViewById(ma2.A3);
+        this.d2 = (ListView) view.findViewById(ma2.P);
+        this.f2 = view.findViewById(ma2.Y0);
+        this.g2 = view.findViewById(ma2.W1);
+        this.i2[0] = view.findViewById(ma2.U3);
         this.i2[1] = this.d2;
-        this.j2 = (TabBar) view.findViewById(c12.d4);
+        this.j2 = (TabBar) view.findViewById(ma2.X3);
         ListView listView = this.d2;
         if (listView != null) {
             listView.setAdapter((ListAdapter) this.h2);
@@ -406,13 +391,27 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
         }
     }
 
+    public void n4() {
+        if (this.j2 == null) {
+            return;
+        }
+        if (this.n2.K0() == 2) {
+            this.j2.setVisibility(8);
+            this.j2.setSelected(0);
+        } else if (this.p2.a()) {
+            this.j2.setVisibility(8);
+        } else {
+            this.j2.setVisibility(0);
+        }
+    }
+
     @Override // net.metaquotes.channels.ChatFragmentOld, android.view.View.OnClickListener
     public void onClick(View view) {
         int id = view.getId();
-        if (id == c12.c4) {
-            o4(0);
-        } else if (id == c12.b4) {
-            o4(1);
+        if (id == ma2.W3) {
+            q4(0);
+        } else if (id == ma2.V3) {
+            q4(1);
         }
     }
 
@@ -426,7 +425,7 @@ public class ChatSearchFragment extends u1 implements View.OnClickListener, ty1,
             if (this.n2.J(chatDialog.id) != null) {
                 Bundle bundle = new Bundle();
                 bundle.putLong("chat_id", chatDialog.id);
-                this.o2.d(this.p2.a() ? c12.z0 : c12.v0, c12.M2, bundle);
+                this.o2.d(this.p2.a() ? ma2.w0 : ma2.s0, ma2.H2, bundle);
             }
         }
     }

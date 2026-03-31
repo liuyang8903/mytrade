@@ -8,16 +8,16 @@ import android.animation.TimeInterpolator;
 import android.util.Property;
 import android.view.View;
 import androidx.transition.Transition;
-import defpackage.a12;
-import defpackage.tr2;
+import defpackage.k43;
+import defpackage.ka2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class a0 {
     static Animator a(View view, y yVar, int i, int i2, float f, float f2, float f3, float f4, TimeInterpolator timeInterpolator, Transition transition) {
         float translationX = view.getTranslationX();
         float translationY = view.getTranslationY();
-        if (((int[]) yVar.b.getTag(a12.i)) != null) {
+        if (((int[]) yVar.b.getTag(ka2.i)) != null) {
             f = (r2[0] - i) + translationX;
             f2 = (r2[1] - i2) + translationY;
         }
@@ -28,14 +28,14 @@ abstract class a0 {
         }
         ObjectAnimator ofPropertyValuesHolder = ObjectAnimator.ofPropertyValuesHolder(view, PropertyValuesHolder.ofFloat((Property<?, Float>) View.TRANSLATION_X, f, f3), PropertyValuesHolder.ofFloat((Property<?, Float>) View.TRANSLATION_Y, f2, f4));
         a aVar = new a(view, yVar.b, translationX, translationY);
-        transition.b(aVar);
+        transition.a(aVar);
         ofPropertyValuesHolder.addListener(aVar);
         ofPropertyValuesHolder.setInterpolator(timeInterpolator);
         return ofPropertyValuesHolder;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a extends AnimatorListenerAdapter implements Transition.f {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a extends AnimatorListenerAdapter implements Transition.g {
         private final View a;
         private final View b;
         private int[] c;
@@ -50,7 +50,7 @@ abstract class a0 {
             this.a = view2;
             this.f = f;
             this.g = f2;
-            int i = a12.i;
+            int i = ka2.i;
             int[] iArr = (int[]) view2.getTag(i);
             this.c = iArr;
             if (iArr != null) {
@@ -63,10 +63,10 @@ abstract class a0 {
                 this.c = new int[2];
             }
             this.b.getLocationOnScreen(this.c);
-            this.a.setTag(a12.i, this.c);
+            this.a.setTag(ka2.i, this.c);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void b(Transition transition) {
             h();
             this.d = this.b.getTranslationX();
@@ -75,32 +75,32 @@ abstract class a0 {
             this.b.setTranslationY(this.g);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void c(Transition transition, boolean z) {
             if (this.h) {
                 return;
             }
-            this.a.setTag(a12.i, null);
+            this.a.setTag(ka2.i, null);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void d(Transition transition) {
             c(transition, false);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void e(Transition transition) {
             this.h = true;
             this.b.setTranslationX(this.f);
             this.b.setTranslationY(this.g);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public /* synthetic */ void f(Transition transition, boolean z) {
-            tr2.b(this, transition, z);
+            k43.b(this, transition, z);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void g(Transition transition) {
             this.b.setTranslationX(this.d);
             this.b.setTranslationY(this.e);
@@ -127,7 +127,7 @@ abstract class a0 {
             onAnimationEnd(animator, false);
         }
 
-        @Override // androidx.transition.Transition.f
+        @Override // androidx.transition.Transition.g
         public void a(Transition transition) {
         }
     }

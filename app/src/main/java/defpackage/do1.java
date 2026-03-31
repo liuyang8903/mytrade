@@ -1,66 +1,38 @@
 package defpackage;
 
-import java.util.concurrent.CancellationException;
+import defpackage.la0;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class do1 extends h implements t21 {
-    public static final do1 n = new do1();
-
-    private do1() {
-        super(t21.d);
+public final class do1 extends la0 {
+    public do1() {
+        this(null, 1, 0 == true ? 1 : 0);
     }
 
-    @Override // defpackage.t21
-    public boolean a() {
-        return true;
+    @Override // defpackage.la0
+    public Object a(la0.c cVar) {
+        k61.e(cVar, "key");
+        return b().get(cVar);
     }
 
-    @Override // defpackage.t21
-    public vz b0(xz xzVar) {
-        return eo1.m;
+    public final void c(la0.c cVar, Object obj) {
+        k61.e(cVar, "key");
+        b().put(cVar, obj);
     }
 
-    @Override // defpackage.t21
-    public ke0 c0(lr0 lr0Var) {
-        return eo1.m;
+    public do1(Map map) {
+        k61.e(map, "initialExtras");
+        b().putAll(map);
     }
 
-    @Override // defpackage.t21
-    public ke0 g(boolean z, boolean z2, lr0 lr0Var) {
-        return eo1.m;
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public do1(la0 la0Var) {
+        this(la0Var.b());
+        k61.e(la0Var, "initialExtras");
     }
 
-    @Override // defpackage.t21
-    public t21 getParent() {
-        return null;
-    }
-
-    @Override // defpackage.t21
-    public boolean isCancelled() {
-        return false;
-    }
-
-    @Override // defpackage.t21
-    public Object n(n70 n70Var) {
-        throw new UnsupportedOperationException("This job is always active");
-    }
-
-    @Override // defpackage.t21
-    public CancellationException r() {
-        throw new IllegalStateException("This job is always active");
-    }
-
-    @Override // defpackage.t21
-    public boolean start() {
-        return false;
-    }
-
-    public String toString() {
-        return "NonCancellable";
-    }
-
-    @Override // defpackage.t21
-    public void c(CancellationException cancellationException) {
+    public /* synthetic */ do1(la0 la0Var, int i, qc0 qc0Var) {
+        this((i & 1) != 0 ? la0.b.c : la0Var);
     }
 }

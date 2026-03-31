@@ -1,95 +1,126 @@
 package defpackage;
 
-import java.util.HashMap;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
+import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.text.SpannableString;
+import android.text.style.ForegroundColorSpan;
+import android.view.View;
+import android.view.Window;
+import android.view.inputmethod.InputMethodManager;
+import android.widget.EditText;
+import android.widget.TextView;
+import defpackage.bf3;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class sc3 implements nd3, cd3 {
-    protected final String m;
-    protected final Map n = new HashMap();
+public abstract class sc3 {
 
-    public sc3(String str) {
-        this.m = str;
-    }
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private static class a {
+        private static String[] b = {"ar", "fa"};
+        private String a;
 
-    public abstract nd3 a(rl3 rl3Var, List list);
-
-    public final String b() {
-        return this.m;
-    }
-
-    @Override // defpackage.nd3
-    public final Double e() {
-        return Double.valueOf(Double.NaN);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        public a(String str) {
+            this.a = str;
         }
-        if (!(obj instanceof sc3)) {
+
+        private boolean c(String str) {
+            for (String str2 : b) {
+                if (str.equals(str2)) {
+                    return true;
+                }
+            }
             return false;
         }
-        sc3 sc3Var = (sc3) obj;
-        String str = this.m;
-        if (str != null) {
-            return str.equals(sc3Var.m);
+
+        public String a(String str) {
+            if (c(this.a)) {
+                return "[" + str + "/]";
+            }
+            return "[/" + str + "]";
         }
-        return false;
-    }
 
-    @Override // defpackage.nd3
-    public final String f() {
-        return this.m;
-    }
-
-    @Override // defpackage.nd3
-    public final Boolean h() {
-        return Boolean.TRUE;
-    }
-
-    public final int hashCode() {
-        String str = this.m;
-        if (str != null) {
-            return str.hashCode();
-        }
-        return 0;
-    }
-
-    @Override // defpackage.nd3
-    public final Iterator i() {
-        return xc3.b(this.n);
-    }
-
-    @Override // defpackage.nd3
-    public final nd3 k(String str, rl3 rl3Var, List list) {
-        return "toString".equals(str) ? new wd3(this.m) : xc3.a(this, new wd3(str), rl3Var, list);
-    }
-
-    @Override // defpackage.cd3
-    public final boolean l(String str) {
-        return this.n.containsKey(str);
-    }
-
-    @Override // defpackage.cd3
-    public final void m(String str, nd3 nd3Var) {
-        if (nd3Var == null) {
-            this.n.remove(str);
-        } else {
-            this.n.put(str, nd3Var);
+        public String b(String str) {
+            return "[" + str + "]";
         }
     }
 
-    @Override // defpackage.cd3
-    public final nd3 o(String str) {
-        return this.n.containsKey(str) ? (nd3) this.n.get(str) : nd3.e;
+    public static SpannableString a(String str, int i, String str2, String str3) {
+        a aVar = new a(str3);
+        String b = aVar.b(str);
+        String a2 = aVar.a(str);
+        int indexOf = str2.indexOf(b);
+        int indexOf2 = str2.indexOf(a2) - b.length();
+        try {
+            SpannableString spannableString = new SpannableString(str2.replace(b, "").replace(a2, ""));
+            spannableString.setSpan(new ForegroundColorSpan(i), indexOf, indexOf2, 33);
+            return spannableString;
+        } catch (IndexOutOfBoundsException unused) {
+            return null;
+        }
     }
 
-    @Override // defpackage.nd3
-    public nd3 d() {
-        return this;
+    public static void b(Activity activity, View view) {
+        if (activity == null || view == null) {
+            return;
+        }
+        ((InputMethodManager) activity.getSystemService("input_method")).hideSoftInputFromWindow(view.getWindowToken(), 0);
+    }
+
+    public static void c(Window window, View view) {
+        if (d(view)) {
+            ge3.b(window, view).a(bf3.p.b());
+        }
+    }
+
+    public static boolean d(View view) {
+        bf3 E;
+        return (view == null || (E = ab3.E(view)) == null || !E.r(bf3.p.b())) ? false : true;
+    }
+
+    public static void e(Context context, Uri uri) {
+        if (context == null) {
+            return;
+        }
+        try {
+            Intent intent = new Intent();
+            intent.setAction("android.intent.action.VIEW");
+            intent.setData(uri);
+            context.startActivity(intent);
+        } catch (ActivityNotFoundException | SecurityException unused) {
+        }
+    }
+
+    public static void f(Context context, String str) {
+        if (!str.startsWith("http://") && !str.startsWith("https://")) {
+            str = "http://" + str;
+        }
+        e(context, Uri.parse(str));
+    }
+
+    public static void g(TextView textView, int i, String str, View.OnClickListener onClickListener, String str2) {
+        textView.setText(a("link", i, str, str2));
+        textView.setOnClickListener(onClickListener);
+    }
+
+    public static void h(Context context, EditText editText) {
+        if (context == null) {
+            return;
+        }
+        editText.requestFocus();
+        InputMethodManager inputMethodManager = (InputMethodManager) context.getSystemService("input_method");
+        if (inputMethodManager != null) {
+            inputMethodManager.showSoftInput(editText, 2);
+        }
+    }
+
+    public static void i(Window window, View view) {
+        if (d(view)) {
+            return;
+        }
+        ge3.b(window, view).e(bf3.p.b());
     }
 }

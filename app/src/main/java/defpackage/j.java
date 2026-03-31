@@ -1,165 +1,165 @@
 package defpackage;
 
-import defpackage.ei0;
+import defpackage.rk0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class j implements ei0, m40 {
+public abstract class j implements rk0, k50 {
     public abstract void A(Object obj);
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void a(double d) {
         A(Double.valueOf(d));
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void b(short s) {
         A(Short.valueOf(s));
     }
 
-    @Override // defpackage.m40
-    public final void c(fc2 fc2Var, int i, int i2) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void c(gn2 gn2Var, int i, int i2) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             q(i2);
         }
     }
 
-    @Override // defpackage.m40
-    public final void d(fc2 fc2Var, int i, long j) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void d(gn2 gn2Var, int i, long j) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             s(j);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void e(byte b) {
         A(Byte.valueOf(b));
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void f(boolean z) {
         A(Boolean.valueOf(z));
     }
 
-    @Override // defpackage.m40
-    public final void g(fc2 fc2Var, int i, boolean z) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void g(gn2 gn2Var, int i, boolean z) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             f(z);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void h(float f) {
         A(Float.valueOf(f));
     }
 
-    @Override // defpackage.m40
-    public void i(fc2 fc2Var) {
-        v11.e(fc2Var, "descriptor");
+    @Override // defpackage.k50
+    public void i(gn2 gn2Var) {
+        k61.e(gn2Var, "descriptor");
     }
 
-    @Override // defpackage.m40
-    public final void j(fc2 fc2Var, int i, double d) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void j(gn2 gn2Var, int i, double d) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             a(d);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void l(char c) {
         A(Character.valueOf(c));
     }
 
-    @Override // defpackage.ei0
-    public m40 m(fc2 fc2Var) {
-        v11.e(fc2Var, "descriptor");
+    @Override // defpackage.rk0
+    public k50 m(gn2 gn2Var) {
+        k61.e(gn2Var, "descriptor");
         return this;
     }
 
-    @Override // defpackage.ei0
-    public void n(fc2 fc2Var, int i) {
-        v11.e(fc2Var, "enumDescriptor");
+    @Override // defpackage.rk0
+    public void n(gn2 gn2Var, int i) {
+        k61.e(gn2Var, "enumDescriptor");
         A(Integer.valueOf(i));
     }
 
-    @Override // defpackage.m40
-    public final void o(fc2 fc2Var, int i, char c) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void o(gn2 gn2Var, int i, char c) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             l(c);
         }
     }
 
-    @Override // defpackage.m40
-    public final void p(fc2 fc2Var, int i, String str) {
-        v11.e(fc2Var, "descriptor");
-        v11.e(str, "value");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void p(gn2 gn2Var, int i, String str) {
+        k61.e(gn2Var, "descriptor");
+        k61.e(str, "value");
+        if (y(gn2Var, i)) {
             v(str);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void q(int i) {
         A(Integer.valueOf(i));
     }
 
-    @Override // defpackage.m40
-    public final void r(fc2 fc2Var, int i, short s) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void r(gn2 gn2Var, int i, short s) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             b(s);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void s(long j) {
         A(Long.valueOf(j));
     }
 
-    @Override // defpackage.m40
-    public void t(fc2 fc2Var, int i, sc2 sc2Var, Object obj) {
-        v11.e(fc2Var, "descriptor");
-        v11.e(sc2Var, "serializer");
-        if (y(fc2Var, i)) {
-            z(sc2Var, obj);
+    @Override // defpackage.k50
+    public void t(gn2 gn2Var, int i, tn2 tn2Var, Object obj) {
+        k61.e(gn2Var, "descriptor");
+        k61.e(tn2Var, "serializer");
+        if (y(gn2Var, i)) {
+            z(tn2Var, obj);
         }
     }
 
-    @Override // defpackage.m40
-    public final void u(fc2 fc2Var, int i, byte b) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void u(gn2 gn2Var, int i, byte b) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             e(b);
         }
     }
 
-    @Override // defpackage.ei0
+    @Override // defpackage.rk0
     public void v(String str) {
-        v11.e(str, "value");
+        k61.e(str, "value");
         A(str);
     }
 
-    @Override // defpackage.m40
-    public final void w(fc2 fc2Var, int i, float f) {
-        v11.e(fc2Var, "descriptor");
-        if (y(fc2Var, i)) {
+    @Override // defpackage.k50
+    public final void w(gn2 gn2Var, int i, float f) {
+        k61.e(gn2Var, "descriptor");
+        if (y(gn2Var, i)) {
             h(f);
         }
     }
 
-    @Override // defpackage.ei0
-    public m40 x(fc2 fc2Var, int i) {
-        return ei0.a.a(this, fc2Var, i);
+    @Override // defpackage.rk0
+    public k50 x(gn2 gn2Var, int i) {
+        return rk0.a.a(this, gn2Var, i);
     }
 
-    public abstract boolean y(fc2 fc2Var, int i);
+    public abstract boolean y(gn2 gn2Var, int i);
 
-    public void z(sc2 sc2Var, Object obj) {
-        ei0.a.b(this, sc2Var, obj);
+    public void z(tn2 tn2Var, Object obj) {
+        rk0.a.b(this, tn2Var, obj);
     }
 }

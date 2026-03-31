@@ -2,31 +2,31 @@ package com.google.android.gms.fido.u2f.api.common;
 
 import android.os.Parcel;
 import android.os.Parcelable;
-import defpackage.y72;
+import defpackage.oi2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class b implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         String str = null;
-        String str2 = null;
         int i = 0;
+        String str2 = null;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
             if (v == 2) {
-                i = y72.E(parcel, C);
+                i = oi2.E(parcel, C);
             } else if (v == 3) {
-                str = y72.p(parcel, C);
+                str = oi2.p(parcel, C);
             } else if (v != 4) {
-                y72.K(parcel, C);
+                oi2.K(parcel, C);
             } else {
-                str2 = y72.p(parcel, C);
+                str2 = oi2.p(parcel, C);
             }
         }
-        y72.u(parcel, L);
+        oi2.u(parcel, L);
         return new ChannelIdValue(i, str, str2);
     }
 

@@ -1,50 +1,57 @@
 package defpackage;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class v02 {
-    public static final int A = 2131230818;
-    public static final int B = 2131230819;
-    public static final int C = 2131230820;
-    public static final int D = 2131230821;
-    public static final int E = 2131230822;
-    public static final int F = 2131230823;
-    public static final int G = 2131230824;
-    public static final int H = 2131230825;
-    public static final int I = 2131230826;
-    public static final int J = 2131230827;
-    public static final int K = 2131230829;
-    public static final int L = 2131230830;
-    public static final int M = 2131230831;
-    public static final int N = 2131230832;
-    public static final int O = 2131230833;
-    public static final int P = 2131230834;
-    public static final int Q = 2131230835;
-    public static final int R = 2131230836;
-    public static final int S = 2131230837;
-    public static final int a = 2131230760;
-    public static final int b = 2131230762;
-    public static final int c = 2131230763;
-    public static final int d = 2131230764;
-    public static final int e = 2131230767;
-    public static final int f = 2131230768;
-    public static final int g = 2131230769;
-    public static final int h = 2131230770;
-    public static final int i = 2131230775;
-    public static final int j = 2131230776;
-    public static final int k = 2131230777;
-    public static final int l = 2131230779;
-    public static final int m = 2131230780;
-    public static final int n = 2131230781;
-    public static final int o = 2131230784;
-    public static final int p = 2131230786;
-    public static final int q = 2131230787;
-    public static final int r = 2131230789;
-    public static final int s = 2131230790;
-    public static final int t = 2131230791;
-    public static final int u = 2131230797;
-    public static final int v = 2131230808;
-    public static final int w = 2131230809;
-    public static final int x = 2131230810;
-    public static final int y = 2131230811;
-    public static final int z = 2131230812;
+public final class v02 {
+    private final nr0 a;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends nw2 implements nv0 {
+        int n;
+        final /* synthetic */ lv0 o;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        a(lv0 lv0Var, s80 s80Var) {
+            super(1, s80Var);
+            this.o = lv0Var;
+        }
+
+        @Override // defpackage.hc
+        public final s80 create(s80 s80Var) {
+            return new a(this.o, s80Var);
+        }
+
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            l61.e();
+            if (this.n != 0) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            bf2.b(obj);
+            return this.o.invoke();
+        }
+
+        @Override // defpackage.nv0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(s80 s80Var) {
+            return ((a) create(s80Var)).invokeSuspend(b83.a);
+        }
+    }
+
+    public v02(w02 w02Var, Object obj, wd2 wd2Var, lv0 lv0Var) {
+        k61.e(w02Var, "config");
+        k61.e(lv0Var, "pagingSourceFactory");
+        this.a = new q02(new a(lv0Var, null), obj, w02Var, wd2Var).i();
+    }
+
+    public final nr0 a() {
+        return this.a;
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public v02(w02 w02Var, Object obj, lv0 lv0Var) {
+        this(w02Var, obj, null, lv0Var);
+        k61.e(w02Var, "config");
+        k61.e(lv0Var, "pagingSourceFactory");
+    }
 }

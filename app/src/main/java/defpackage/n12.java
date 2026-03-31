@@ -1,8 +1,6 @@
 package defpackage;
 
-/* loaded from: classes.dex */
-public abstract class n12 {
-    public static final int a = 2131427330;
-    public static final int b = 2131427368;
-    public static final int c = 2131427380;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes2.dex */
+public abstract /* synthetic */ class n12 {
 }

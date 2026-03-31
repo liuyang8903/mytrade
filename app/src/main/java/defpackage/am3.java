@@ -1,15 +1,25 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class am3 implements er3 {
-    static final er3 a = new am3();
+import com.google.android.gms.common.api.Status;
+import com.google.android.gms.common.api.internal.BasePendingResult;
+import defpackage.x12;
+import java.util.Map;
 
-    private am3() {
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+final class am3 implements x12.a {
+    final /* synthetic */ BasePendingResult a;
+    final /* synthetic */ em3 b;
+
+    am3(em3 em3Var, BasePendingResult basePendingResult) {
+        this.b = em3Var;
+        this.a = basePendingResult;
     }
 
-    @Override // defpackage.er3
-    public final boolean a(int i) {
-        return i == 1 || i == 2;
+    @Override // x12.a
+    public final void a(Status status) {
+        Map map;
+        map = this.b.a;
+        map.remove(this.a);
     }
 }

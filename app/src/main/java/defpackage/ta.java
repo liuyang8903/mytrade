@@ -1,16 +1,31 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class ta extends b91 {
-    private final long a;
+import java.util.List;
 
-    ta(long j) {
-        this.a = j;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+final class ta extends vz0 {
+    private final String a;
+    private final List b;
+
+    ta(String str, List list) {
+        if (str == null) {
+            throw new NullPointerException("Null userAgent");
+        }
+        this.a = str;
+        if (list == null) {
+            throw new NullPointerException("Null usedDates");
+        }
+        this.b = list;
     }
 
-    @Override // defpackage.b91
-    public long c() {
+    @Override // defpackage.vz0
+    public List b() {
+        return this.b;
+    }
+
+    @Override // defpackage.vz0
+    public String c() {
         return this.a;
     }
 
@@ -18,15 +33,20 @@ final class ta extends b91 {
         if (obj == this) {
             return true;
         }
-        return (obj instanceof b91) && this.a == ((b91) obj).c();
+        if (obj instanceof vz0) {
+            vz0 vz0Var = (vz0) obj;
+            if (this.a.equals(vz0Var.c()) && this.b.equals(vz0Var.b())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     public int hashCode() {
-        long j = this.a;
-        return 1000003 ^ ((int) (j ^ (j >>> 32)));
+        return ((this.a.hashCode() ^ 1000003) * 1000003) ^ this.b.hashCode();
     }
 
     public String toString() {
-        return "LogResponse{nextRequestWaitMillis=" + this.a + "}";
+        return "HeartBeatResult{userAgent=" + this.a + ", usedDates=" + this.b + "}";
     }
 }

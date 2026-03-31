@@ -1,9 +1,19 @@
 package defpackage;
 
-import android.text.TextWatcher;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface px0 extends TextWatcher {
-    void q(String str);
+public final class px0 {
+    private final String a;
+    private final String b;
+
+    public px0(String str) {
+        this(str, null);
+    }
+
+    public px0(String str, String str2) {
+        x42.m(str, "log tag cannot be null");
+        x42.c(str.length() <= 23, "tag \"%s\" is longer than the %d character maximum", str, 23);
+        this.a = str;
+        this.b = (str2 == null || str2.length() <= 0) ? null : str2;
+    }
 }

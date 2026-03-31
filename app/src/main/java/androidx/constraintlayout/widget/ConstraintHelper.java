@@ -12,35 +12,36 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.constraintlayout.widget.c;
-import defpackage.e12;
-import defpackage.jv0;
-import defpackage.lv0;
-import defpackage.o22;
-import defpackage.o50;
-import defpackage.p50;
+import defpackage.oa2;
+import defpackage.v60;
+import defpackage.w60;
+import defpackage.wz0;
+import defpackage.yb2;
+import defpackage.yz0;
 import java.util.Arrays;
 import java.util.HashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class ConstraintHelper extends View {
     protected int[] m;
     protected int n;
     protected Context o;
-    protected jv0 p;
+    protected wz0 p;
     protected boolean q;
     protected String r;
-    private View[] s;
-    private HashMap t;
+    protected String s;
+    private View[] t;
+    protected HashMap u;
 
     public ConstraintHelper(Context context) {
         super(context);
         this.m = new int[32];
         this.q = false;
-        this.s = null;
-        this.t = new HashMap();
+        this.t = null;
+        this.u = new HashMap();
         this.o = context;
-        l(null);
+        n(null);
     }
 
     private void d(String str) {
@@ -50,10 +51,10 @@ public abstract class ConstraintHelper extends View {
         String trim = str.trim();
         if (getParent() instanceof ConstraintLayout) {
         }
-        int j = j(trim);
-        if (j != 0) {
-            this.t.put(Integer.valueOf(j), trim);
-            e(j);
+        int l = l(trim);
+        if (l != 0) {
+            this.u.put(Integer.valueOf(l), trim);
+            e(l);
             return;
         }
         Log.w("ConstraintHelper", "Could not find id of \"" + trim + "\"");
@@ -74,22 +75,46 @@ public abstract class ConstraintHelper extends View {
         this.n = i3 + 1;
     }
 
-    private int[] h(View view, String str) {
+    private void f(String str) {
+        if (str == null || str.length() == 0 || this.o == null) {
+            return;
+        }
+        String trim = str.trim();
+        ConstraintLayout constraintLayout = getParent() instanceof ConstraintLayout ? (ConstraintLayout) getParent() : null;
+        if (constraintLayout == null) {
+            Log.w("ConstraintHelper", "Parent not a ConstraintLayout");
+            return;
+        }
+        int childCount = constraintLayout.getChildCount();
+        for (int i = 0; i < childCount; i++) {
+            View childAt = constraintLayout.getChildAt(i);
+            ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
+            if ((layoutParams instanceof ConstraintLayout.LayoutParams) && trim.equals(((ConstraintLayout.LayoutParams) layoutParams).b0)) {
+                if (childAt.getId() == -1) {
+                    Log.w("ConstraintHelper", "to use ConstraintTag view " + childAt.getClass().getSimpleName() + " must have an ID");
+                } else {
+                    e(childAt.getId());
+                }
+            }
+        }
+    }
+
+    private int[] j(View view, String str) {
         String[] split = str.split(",");
         view.getContext();
         int[] iArr = new int[split.length];
         int i = 0;
         for (String str2 : split) {
-            int j = j(str2.trim());
-            if (j != 0) {
-                iArr[i] = j;
+            int l = l(str2.trim());
+            if (l != 0) {
+                iArr[i] = l;
                 i++;
             }
         }
         return i != split.length ? Arrays.copyOf(iArr, i) : iArr;
     }
 
-    private int i(ConstraintLayout constraintLayout, String str) {
+    private int k(ConstraintLayout constraintLayout, String str) {
         Resources resources;
         String str2;
         if (str == null || constraintLayout == null || (resources = this.o.getResources()) == null) {
@@ -112,7 +137,7 @@ public abstract class ConstraintHelper extends View {
         return 0;
     }
 
-    private int j(String str) {
+    private int l(String str) {
         ConstraintLayout constraintLayout = getParent() instanceof ConstraintLayout ? (ConstraintLayout) getParent() : null;
         int i = 0;
         if (isInEditMode() && constraintLayout != null) {
@@ -122,26 +147,30 @@ public abstract class ConstraintHelper extends View {
             }
         }
         if (i == 0 && constraintLayout != null) {
-            i = i(constraintLayout, str);
+            i = k(constraintLayout, str);
         }
         if (i == 0) {
             try {
-                i = e12.class.getField(str).getInt(null);
+                i = oa2.class.getField(str).getInt(null);
             } catch (Exception unused) {
             }
         }
         return i == 0 ? this.o.getResources().getIdentifier(str, "id", this.o.getPackageName()) : i;
     }
 
-    protected void f() {
+    protected void g() {
         ViewParent parent = getParent();
         if (parent == null || !(parent instanceof ConstraintLayout)) {
             return;
         }
-        g((ConstraintLayout) parent);
+        h((ConstraintLayout) parent);
     }
 
-    protected void g(ConstraintLayout constraintLayout) {
+    public int[] getReferencedIds() {
+        return Arrays.copyOf(this.m, this.n);
+    }
+
+    protected void h(ConstraintLayout constraintLayout) {
         int visibility = getVisibility();
         float elevation = getElevation();
         for (int i = 0; i < this.n; i++) {
@@ -155,61 +184,62 @@ public abstract class ConstraintHelper extends View {
         }
     }
 
-    public int[] getReferencedIds() {
-        return Arrays.copyOf(this.m, this.n);
-    }
-
-    protected View[] k(ConstraintLayout constraintLayout) {
-        View[] viewArr = this.s;
+    protected View[] m(ConstraintLayout constraintLayout) {
+        View[] viewArr = this.t;
         if (viewArr == null || viewArr.length != this.n) {
-            this.s = new View[this.n];
+            this.t = new View[this.n];
         }
         for (int i = 0; i < this.n; i++) {
-            this.s[i] = constraintLayout.i(this.m[i]);
+            this.t[i] = constraintLayout.i(this.m[i]);
         }
-        return this.s;
+        return this.t;
     }
 
-    protected void l(AttributeSet attributeSet) {
+    protected void n(AttributeSet attributeSet) {
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.a1);
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.w1);
             int indexCount = obtainStyledAttributes.getIndexCount();
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.t1) {
+                if (index == yb2.U1) {
                     String string = obtainStyledAttributes.getString(index);
                     this.r = string;
                     setIds(string);
+                } else if (index == yb2.V1) {
+                    String string2 = obtainStyledAttributes.getString(index);
+                    this.s = string2;
+                    setReferenceTags(string2);
                 }
             }
+            obtainStyledAttributes.recycle();
         }
     }
 
-    public void m(c.a aVar, lv0 lv0Var, ConstraintLayout.LayoutParams layoutParams, SparseArray sparseArray) {
-        c.b bVar = aVar.d;
-        int[] iArr = bVar.e0;
+    public void o(c.a aVar, yz0 yz0Var, ConstraintLayout.LayoutParams layoutParams, SparseArray sparseArray) {
+        c.b bVar = aVar.e;
+        int[] iArr = bVar.j0;
         if (iArr != null) {
             setReferencedIds(iArr);
         } else {
-            String str = bVar.f0;
+            String str = bVar.k0;
             if (str != null && str.length() > 0) {
-                c.b bVar2 = aVar.d;
-                bVar2.e0 = h(this, bVar2.f0);
+                c.b bVar2 = aVar.e;
+                bVar2.j0 = j(this, bVar2.k0);
             }
         }
-        lv0Var.b();
-        if (aVar.d.e0 == null) {
+        yz0Var.b();
+        if (aVar.e.j0 == null) {
             return;
         }
         int i = 0;
         while (true) {
-            int[] iArr2 = aVar.d.e0;
+            int[] iArr2 = aVar.e.j0;
             if (i >= iArr2.length) {
                 return;
             }
-            o50 o50Var = (o50) sparseArray.get(iArr2[i]);
-            if (o50Var != null) {
-                lv0Var.a(o50Var);
+            v60 v60Var = (v60) sparseArray.get(iArr2[i]);
+            if (v60Var != null) {
+                yz0Var.a(v60Var);
             }
             i++;
         }
@@ -222,6 +252,10 @@ public abstract class ConstraintHelper extends View {
         if (str != null) {
             setIds(str);
         }
+        String str2 = this.s;
+        if (str2 != null) {
+            setReferenceTags(str2);
+        }
     }
 
     @Override // android.view.View
@@ -231,39 +265,6 @@ public abstract class ConstraintHelper extends View {
         } else {
             setMeasuredDimension(0, 0);
         }
-    }
-
-    public void r(p50 p50Var, jv0 jv0Var, SparseArray sparseArray) {
-        jv0Var.b();
-        for (int i = 0; i < this.n; i++) {
-            jv0Var.a((o50) sparseArray.get(this.m[i]));
-        }
-    }
-
-    public void s(ConstraintLayout constraintLayout) {
-        String str;
-        int i;
-        if (isInEditMode()) {
-            setIds(this.r);
-        }
-        jv0 jv0Var = this.p;
-        if (jv0Var == null) {
-            return;
-        }
-        jv0Var.b();
-        for (int i2 = 0; i2 < this.n; i2++) {
-            int i3 = this.m[i2];
-            View i4 = constraintLayout.i(i3);
-            if (i4 == null && (i = i(constraintLayout, (str = (String) this.t.get(Integer.valueOf(i3))))) != 0) {
-                this.m[i2] = i;
-                this.t.put(Integer.valueOf(i), str);
-                i4 = constraintLayout.i(i);
-            }
-            if (i4 != null) {
-                this.p.a(constraintLayout.j(i4));
-            }
-        }
-        this.p.c(constraintLayout.o);
     }
 
     protected void setIds(String str) {
@@ -285,6 +286,25 @@ public abstract class ConstraintHelper extends View {
         }
     }
 
+    protected void setReferenceTags(String str) {
+        this.s = str;
+        if (str == null) {
+            return;
+        }
+        int i = 0;
+        this.n = 0;
+        while (true) {
+            int indexOf = str.indexOf(44, i);
+            if (indexOf == -1) {
+                f(str.substring(i));
+                return;
+            } else {
+                f(str.substring(i, indexOf));
+                i = indexOf + 1;
+            }
+        }
+    }
+
     public void setReferencedIds(int[] iArr) {
         this.r = null;
         this.n = 0;
@@ -293,13 +313,54 @@ public abstract class ConstraintHelper extends View {
         }
     }
 
-    public void t() {
+    @Override // android.view.View
+    public void setTag(int i, Object obj) {
+        super.setTag(i, obj);
+        if (obj == null && this.r == null) {
+            e(i);
+        }
+    }
+
+    public void t(w60 w60Var, wz0 wz0Var, SparseArray sparseArray) {
+        wz0Var.b();
+        for (int i = 0; i < this.n; i++) {
+            wz0Var.a((v60) sparseArray.get(this.m[i]));
+        }
+    }
+
+    public void u(ConstraintLayout constraintLayout) {
+        String str;
+        int k;
+        if (isInEditMode()) {
+            setIds(this.r);
+        }
+        wz0 wz0Var = this.p;
+        if (wz0Var == null) {
+            return;
+        }
+        wz0Var.b();
+        for (int i = 0; i < this.n; i++) {
+            int i2 = this.m[i];
+            View i3 = constraintLayout.i(i2);
+            if (i3 == null && (k = k(constraintLayout, (str = (String) this.u.get(Integer.valueOf(i2))))) != 0) {
+                this.m[i] = k;
+                this.u.put(Integer.valueOf(k), str);
+                i3 = constraintLayout.i(k);
+            }
+            if (i3 != null) {
+                this.p.a(constraintLayout.p(i3));
+            }
+        }
+        this.p.c(constraintLayout.o);
+    }
+
+    public void v() {
         if (this.p == null) {
             return;
         }
         ViewGroup.LayoutParams layoutParams = getLayoutParams();
         if (layoutParams instanceof ConstraintLayout.LayoutParams) {
-            ((ConstraintLayout.LayoutParams) layoutParams).n0 = (o50) this.p;
+            ((ConstraintLayout.LayoutParams) layoutParams).u0 = (v60) this.p;
         }
     }
 
@@ -307,35 +368,38 @@ public abstract class ConstraintHelper extends View {
         super(context, attributeSet);
         this.m = new int[32];
         this.q = false;
-        this.s = null;
-        this.t = new HashMap();
+        this.t = null;
+        this.u = new HashMap();
         this.o = context;
-        l(attributeSet);
+        n(attributeSet);
     }
 
     public ConstraintHelper(Context context, AttributeSet attributeSet, int i) {
         super(context, attributeSet, i);
         this.m = new int[32];
         this.q = false;
-        this.s = null;
-        this.t = new HashMap();
+        this.t = null;
+        this.u = new HashMap();
         this.o = context;
-        l(attributeSet);
+        n(attributeSet);
     }
 
-    public void o(ConstraintLayout constraintLayout) {
+    protected void i(ConstraintLayout constraintLayout) {
     }
 
     @Override // android.view.View
     public void onDraw(Canvas canvas) {
     }
 
-    public void p(ConstraintLayout constraintLayout) {
-    }
-
     public void q(ConstraintLayout constraintLayout) {
     }
 
-    public void n(o50 o50Var, boolean z) {
+    public void r(ConstraintLayout constraintLayout) {
+    }
+
+    public void s(ConstraintLayout constraintLayout) {
+    }
+
+    public void p(v60 v60Var, boolean z) {
     }
 }

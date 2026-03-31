@@ -3,49 +3,49 @@ package net.metaquotes.channels;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.LinearLayout;
-import defpackage.c12;
-import defpackage.ij1;
-import defpackage.qr1;
-import defpackage.sk1;
-import defpackage.tq2;
+import defpackage.ar1;
+import defpackage.f33;
+import defpackage.ma2;
+import defpackage.qp1;
+import defpackage.qz1;
 import net.metaquotes.channels.l2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class l2 {
     private final Toolbar a;
-    private final ij1 b;
+    private final qp1 b;
     private final b c;
-    private final ij1.c d;
+    private final qp1.c d;
     private a e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         boolean a();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b implements View.OnClickListener {
         boolean m = false;
-        private final ij1 n;
-        private final qr1 o;
+        private final qp1 n;
+        private final qz1 o;
 
-        b(ij1 ij1Var, qr1 qr1Var) {
-            this.n = ij1Var;
-            this.o = qr1Var;
+        b(qp1 qp1Var, qz1 qz1Var) {
+            this.n = qp1Var;
+            this.o = qz1Var;
         }
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            qr1 qr1Var;
-            if (!this.m || (qr1Var = this.o) == null) {
+            qz1 qz1Var;
+            if (!this.m || (qz1Var = this.o) == null) {
                 if (this.n.P() || l2.this.e == null) {
                     return;
                 }
                 l2.this.e.a();
                 return;
             }
-            if (qr1Var.isOpen()) {
+            if (qz1Var.isOpen()) {
                 this.o.close();
             } else {
                 this.o.a();
@@ -53,27 +53,27 @@ public class l2 {
         }
     }
 
-    public l2(Toolbar toolbar, final int i, ij1 ij1Var, qr1 qr1Var) {
+    public l2(Toolbar toolbar, final int i, qp1 qp1Var, qz1 qz1Var) {
         View findViewById;
         this.a = toolbar;
-        this.b = ij1Var;
-        this.c = new b(ij1Var, qr1Var);
-        ij1.c cVar = new ij1.c() { // from class: kq2
-            @Override // ij1.c
-            public final void a(ij1 ij1Var2, sk1 sk1Var, Bundle bundle) {
-                l2.this.d(i, ij1Var2, sk1Var, bundle);
+        this.b = qp1Var;
+        this.c = new b(qp1Var, qz1Var);
+        qp1.c cVar = new qp1.c() { // from class: w23
+            @Override // qp1.c
+            public final void a(qp1 qp1Var2, ar1 ar1Var, Bundle bundle) {
+                l2.this.d(i, qp1Var2, ar1Var, bundle);
             }
         };
         this.d = cVar;
-        if (toolbar != null && (findViewById = toolbar.findViewById(c12.g)) != null) {
+        if (toolbar != null && (findViewById = toolbar.findViewById(ma2.g)) != null) {
             findViewById.setLayoutParams(new LinearLayout.LayoutParams(-2, -1));
         }
-        ij1Var.i(cVar);
+        qp1Var.i(cVar);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void d(int i, ij1 ij1Var, sk1 sk1Var, Bundle bundle) {
-        f(i, sk1Var.s());
+    public /* synthetic */ void d(int i, qp1 qp1Var, ar1 ar1Var, Bundle bundle) {
+        f(i, ar1Var.r());
     }
 
     public void c(boolean z) {
@@ -90,15 +90,15 @@ public class l2 {
 
     public void e() {
         this.e = null;
-        ij1 ij1Var = this.b;
-        if (ij1Var != null) {
-            ij1Var.W(this.d);
+        qp1 qp1Var = this.b;
+        if (qp1Var != null) {
+            qp1Var.W(this.d);
         }
     }
 
     public void f(int i, int i2) {
         if (this.a != null) {
-            c(tq2.c(i, i2));
+            c(f33.c(i, i2));
         }
     }
 

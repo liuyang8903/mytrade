@@ -1,405 +1,354 @@
 package defpackage;
 
-import defpackage.d8;
-import java.util.Arrays;
+import java.util.Collection;
+import java.util.ConcurrentModificationException;
+import java.util.Iterator;
+import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class b8 implements d8.a {
-    private static float l = 0.001f;
-    private final d8 b;
-    protected final ai c;
-    int a = 0;
-    private int d = 8;
-    private pg2 e = null;
-    private int[] f = new int[8];
-    private int[] g = new int[8];
-    private float[] h = new float[8];
-    private int i = -1;
-    private int j = -1;
-    private boolean k = false;
+public final class b8 implements Collection, Set, c91 {
+    private int[] m;
+    private Object[] n;
+    private int o;
 
-    b8(d8 d8Var, ai aiVar) {
-        this.b = d8Var;
-        this.c = aiVar;
-    }
-
-    @Override // d8.a
-    public final float a(pg2 pg2Var) {
-        int i = this.i;
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            if (this.f[i] == pg2Var.c) {
-                return this.h[i];
-            }
-            i = this.g[i];
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    private final class a extends u21 {
+        public a() {
+            super(b8.this.k());
         }
-        return 0.0f;
+
+        @Override // defpackage.u21
+        protected Object c(int i) {
+            return b8.this.r(i);
+        }
+
+        @Override // defpackage.u21
+        protected void e(int i) {
+            b8.this.m(i);
+        }
     }
 
-    @Override // d8.a
-    public boolean b(pg2 pg2Var) {
-        int i = this.i;
-        if (i == -1) {
+    public b8() {
+        this(0, 1, null);
+    }
+
+    public final void a(int i) {
+        int k = k();
+        if (h().length < i) {
+            int[] h = h();
+            Object[] f = f();
+            d8.a(this, i);
+            if (k() > 0) {
+                f8.m(h, h(), 0, 0, k(), 6, null);
+                f8.n(f, f(), 0, 0, k(), 6, null);
+            }
+        }
+        if (k() != k) {
+            throw new ConcurrentModificationException();
+        }
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean add(Object obj) {
+        int i;
+        int c;
+        int k = k();
+        if (obj == null) {
+            c = d8.d(this);
+            i = 0;
+        } else {
+            int hashCode = obj.hashCode();
+            i = hashCode;
+            c = d8.c(this, obj, hashCode);
+        }
+        if (c >= 0) {
             return false;
         }
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            if (this.f[i] == pg2Var.c) {
-                return true;
+        int i2 = ~c;
+        if (k >= h().length) {
+            int i3 = 8;
+            if (k >= 8) {
+                i3 = (k >> 1) + k;
+            } else if (k < 4) {
+                i3 = 4;
             }
-            i = this.g[i];
+            int[] h = h();
+            Object[] f = f();
+            d8.a(this, i3);
+            if (k != k()) {
+                throw new ConcurrentModificationException();
+            }
+            if (!(h().length == 0)) {
+                f8.m(h, h(), 0, 0, h.length, 6, null);
+                f8.n(f, f(), 0, 0, f.length, 6, null);
+            }
         }
-        return false;
-    }
-
-    @Override // d8.a
-    public int c() {
-        return this.a;
-    }
-
-    @Override // d8.a
-    public final void clear() {
-        int i = this.i;
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            pg2 pg2Var = this.c.d[this.f[i]];
-            if (pg2Var != null) {
-                pg2Var.c(this.b);
-            }
-            i = this.g[i];
+        if (i2 < k) {
+            int i4 = i2 + 1;
+            f8.h(h(), h(), i4, i2, k);
+            f8.j(f(), f(), i4, i2, k);
         }
-        this.i = -1;
-        this.j = -1;
-        this.k = false;
-        this.a = 0;
-    }
-
-    @Override // d8.a
-    public pg2 d(int i) {
-        int i2 = this.i;
-        for (int i3 = 0; i2 != -1 && i3 < this.a; i3++) {
-            if (i3 == i) {
-                return this.c.d[this.f[i2]];
-            }
-            i2 = this.g[i2];
+        if (k != k() || i2 >= h().length) {
+            throw new ConcurrentModificationException();
         }
-        return null;
+        h()[i2] = i;
+        f()[i2] = obj;
+        p(k() + 1);
+        return true;
     }
 
-    @Override // d8.a
-    public void e(pg2 pg2Var, float f, boolean z) {
-        float f2 = l;
-        if (f <= (-f2) || f >= f2) {
-            int i = this.i;
-            if (i == -1) {
-                this.i = 0;
-                this.h[0] = f;
-                this.f[0] = pg2Var.c;
-                this.g[0] = -1;
-                pg2Var.m++;
-                pg2Var.a(this.b);
-                this.a++;
-                if (this.k) {
-                    return;
-                }
-                int i2 = this.j + 1;
-                this.j = i2;
-                int[] iArr = this.f;
-                if (i2 >= iArr.length) {
-                    this.k = true;
-                    this.j = iArr.length - 1;
-                    return;
-                }
-                return;
+    @Override // java.util.Collection, java.util.Set
+    public boolean addAll(Collection collection) {
+        k61.e(collection, "elements");
+        a(k() + collection.size());
+        Iterator it = collection.iterator();
+        boolean z = false;
+        while (it.hasNext()) {
+            z |= add(it.next());
+        }
+        return z;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public void clear() {
+        if (k() != 0) {
+            o(t70.a);
+            n(t70.c);
+            p(0);
+        }
+        if (k() != 0) {
+            throw new ConcurrentModificationException();
+        }
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean contains(Object obj) {
+        return indexOf(obj) >= 0;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean containsAll(Collection collection) {
+        k61.e(collection, "elements");
+        Iterator it = collection.iterator();
+        while (it.hasNext()) {
+            if (!contains(it.next())) {
+                return false;
             }
-            int i3 = -1;
-            for (int i4 = 0; i != -1 && i4 < this.a; i4++) {
-                int i5 = this.f[i];
-                int i6 = pg2Var.c;
-                if (i5 == i6) {
-                    float[] fArr = this.h;
-                    float f3 = fArr[i] + f;
-                    float f4 = l;
-                    if (f3 > (-f4) && f3 < f4) {
-                        f3 = 0.0f;
-                    }
-                    fArr[i] = f3;
-                    if (f3 == 0.0f) {
-                        if (i == this.i) {
-                            this.i = this.g[i];
-                        } else {
-                            int[] iArr2 = this.g;
-                            iArr2[i3] = iArr2[i];
-                        }
-                        if (z) {
-                            pg2Var.c(this.b);
-                        }
-                        if (this.k) {
-                            this.j = i;
-                        }
-                        pg2Var.m--;
-                        this.a--;
-                        return;
-                    }
-                    return;
-                }
-                if (i5 < i6) {
-                    i3 = i;
-                }
-                i = this.g[i];
-            }
-            int i7 = this.j;
-            int i8 = i7 + 1;
-            if (this.k) {
-                int[] iArr3 = this.f;
-                if (iArr3[i7] != -1) {
-                    i7 = iArr3.length;
-                }
-            } else {
-                i7 = i8;
-            }
-            int[] iArr4 = this.f;
-            if (i7 >= iArr4.length && this.a < iArr4.length) {
-                int i9 = 0;
-                while (true) {
-                    int[] iArr5 = this.f;
-                    if (i9 >= iArr5.length) {
-                        break;
-                    }
-                    if (iArr5[i9] == -1) {
-                        i7 = i9;
-                        break;
-                    }
-                    i9++;
+        }
+        return true;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof Set) || size() != ((Set) obj).size()) {
+            return false;
+        }
+        try {
+            int k = k();
+            for (int i = 0; i < k; i++) {
+                if (!((Set) obj).contains(r(i))) {
+                    return false;
                 }
             }
-            int[] iArr6 = this.f;
-            if (i7 >= iArr6.length) {
-                i7 = iArr6.length;
-                int i10 = this.d * 2;
-                this.d = i10;
-                this.k = false;
-                this.j = i7 - 1;
-                this.h = Arrays.copyOf(this.h, i10);
-                this.f = Arrays.copyOf(this.f, this.d);
-                this.g = Arrays.copyOf(this.g, this.d);
-            }
-            this.f[i7] = pg2Var.c;
-            this.h[i7] = f;
-            if (i3 != -1) {
-                int[] iArr7 = this.g;
-                iArr7[i7] = iArr7[i3];
-                iArr7[i3] = i7;
-            } else {
-                this.g[i7] = this.i;
-                this.i = i7;
-            }
-            pg2Var.m++;
-            pg2Var.a(this.b);
-            this.a++;
-            if (!this.k) {
-                this.j++;
-            }
-            int i11 = this.j;
-            int[] iArr8 = this.f;
-            if (i11 >= iArr8.length) {
-                this.k = true;
-                this.j = iArr8.length - 1;
-            }
+            return true;
+        } catch (ClassCastException | NullPointerException unused) {
+            return false;
         }
     }
 
-    @Override // d8.a
-    public void f() {
-        int i = this.i;
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            float[] fArr = this.h;
-            fArr[i] = fArr[i] * (-1.0f);
-            i = this.g[i];
-        }
+    public final Object[] f() {
+        return this.n;
     }
 
-    @Override // d8.a
-    public float g(int i) {
-        int i2 = this.i;
-        for (int i3 = 0; i2 != -1 && i3 < this.a; i3++) {
-            if (i3 == i) {
-                return this.h[i2];
-            }
-            i2 = this.g[i2];
-        }
-        return 0.0f;
+    public final int[] h() {
+        return this.m;
     }
 
-    @Override // d8.a
-    public final float h(pg2 pg2Var, boolean z) {
-        if (this.e == pg2Var) {
-            this.e = null;
+    @Override // java.util.Collection, java.util.Set
+    public int hashCode() {
+        int[] h = h();
+        int k = k();
+        int i = 0;
+        for (int i2 = 0; i2 < k; i2++) {
+            i += h[i2];
         }
-        int i = this.i;
-        if (i == -1) {
-            return 0.0f;
-        }
-        int i2 = 0;
-        int i3 = -1;
-        while (i != -1 && i2 < this.a) {
-            if (this.f[i] == pg2Var.c) {
-                if (i == this.i) {
-                    this.i = this.g[i];
-                } else {
-                    int[] iArr = this.g;
-                    iArr[i3] = iArr[i];
-                }
-                if (z) {
-                    pg2Var.c(this.b);
-                }
-                pg2Var.m--;
-                this.a--;
-                this.f[i] = -1;
-                if (this.k) {
-                    this.j = i;
-                }
-                return this.h[i];
-            }
-            i2++;
-            i3 = i;
-            i = this.g[i];
-        }
-        return 0.0f;
+        return i;
     }
 
-    @Override // d8.a
-    public float i(d8 d8Var, boolean z) {
-        float a = a(d8Var.a);
-        h(d8Var.a, z);
-        d8.a aVar = d8Var.e;
-        int c = aVar.c();
-        for (int i = 0; i < c; i++) {
-            pg2 d = aVar.d(i);
-            e(d, aVar.a(d) * a, z);
-        }
-        return a;
+    public int i() {
+        return this.o;
     }
 
-    @Override // d8.a
-    public void j(float f) {
-        int i = this.i;
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            float[] fArr = this.h;
-            fArr[i] = fArr[i] / f;
-            i = this.g[i];
-        }
+    public final int indexOf(Object obj) {
+        return obj == null ? d8.d(this) : d8.c(this, obj, obj.hashCode());
     }
 
-    @Override // d8.a
-    public final void k(pg2 pg2Var, float f) {
-        if (f == 0.0f) {
-            h(pg2Var, true);
-            return;
+    @Override // java.util.Collection, java.util.Set
+    public boolean isEmpty() {
+        return k() <= 0;
+    }
+
+    @Override // java.util.Collection, java.lang.Iterable, java.util.Set
+    public Iterator iterator() {
+        return new a();
+    }
+
+    public final int k() {
+        return this.o;
+    }
+
+    public final Object m(int i) {
+        int i2;
+        Object[] objArr;
+        int k = k();
+        Object obj = f()[i];
+        if (k <= 1) {
+            clear();
+            return obj;
         }
-        int i = this.i;
-        if (i == -1) {
-            this.i = 0;
-            this.h[0] = f;
-            this.f[0] = pg2Var.c;
-            this.g[0] = -1;
-            pg2Var.m++;
-            pg2Var.a(this.b);
-            this.a++;
-            if (this.k) {
-                return;
+        int i3 = k - 1;
+        if (h().length <= 8 || k() >= h().length / 3) {
+            if (i < i3) {
+                int i4 = i + 1;
+                f8.h(h(), h(), i, i4, k);
+                f8.j(f(), f(), i, i4, k);
             }
-            int i2 = this.j + 1;
-            this.j = i2;
-            int[] iArr = this.f;
-            if (i2 >= iArr.length) {
-                this.k = true;
-                this.j = iArr.length - 1;
-                return;
-            }
-            return;
-        }
-        int i3 = -1;
-        for (int i4 = 0; i != -1 && i4 < this.a; i4++) {
-            int i5 = this.f[i];
-            int i6 = pg2Var.c;
-            if (i5 == i6) {
-                this.h[i] = f;
-                return;
-            }
-            if (i5 < i6) {
-                i3 = i;
-            }
-            i = this.g[i];
-        }
-        int i7 = this.j;
-        int i8 = i7 + 1;
-        if (this.k) {
-            int[] iArr2 = this.f;
-            if (iArr2[i7] != -1) {
-                i7 = iArr2.length;
-            }
+            f()[i3] = null;
         } else {
-            i7 = i8;
-        }
-        int[] iArr3 = this.f;
-        if (i7 >= iArr3.length && this.a < iArr3.length) {
-            int i9 = 0;
-            while (true) {
-                int[] iArr4 = this.f;
-                if (i9 >= iArr4.length) {
-                    break;
-                }
-                if (iArr4[i9] == -1) {
-                    i7 = i9;
-                    break;
-                }
-                i9++;
+            int k2 = k() > 8 ? k() + (k() >> 1) : 8;
+            int[] h = h();
+            Object[] f = f();
+            d8.a(this, k2);
+            if (i > 0) {
+                f8.m(h, h(), 0, 0, i, 6, null);
+                objArr = f;
+                f8.n(objArr, f(), 0, 0, i, 6, null);
+                i2 = i;
+            } else {
+                i2 = i;
+                objArr = f;
+            }
+            if (i2 < i3) {
+                int i5 = i2 + 1;
+                f8.h(h, h(), i2, i5, k);
+                f8.j(objArr, f(), i2, i5, k);
             }
         }
-        int[] iArr5 = this.f;
-        if (i7 >= iArr5.length) {
-            i7 = iArr5.length;
-            int i10 = this.d * 2;
-            this.d = i10;
-            this.k = false;
-            this.j = i7 - 1;
-            this.h = Arrays.copyOf(this.h, i10);
-            this.f = Arrays.copyOf(this.f, this.d);
-            this.g = Arrays.copyOf(this.g, this.d);
+        if (k != k()) {
+            throw new ConcurrentModificationException();
         }
-        this.f[i7] = pg2Var.c;
-        this.h[i7] = f;
-        if (i3 != -1) {
-            int[] iArr6 = this.g;
-            iArr6[i7] = iArr6[i3];
-            iArr6[i3] = i7;
-        } else {
-            this.g[i7] = this.i;
-            this.i = i7;
+        p(i3);
+        return obj;
+    }
+
+    public final void n(Object[] objArr) {
+        k61.e(objArr, "<set-?>");
+        this.n = objArr;
+    }
+
+    public final void o(int[] iArr) {
+        k61.e(iArr, "<set-?>");
+        this.m = iArr;
+    }
+
+    public final void p(int i) {
+        this.o = i;
+    }
+
+    public final Object r(int i) {
+        return f()[i];
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean remove(Object obj) {
+        int indexOf = indexOf(obj);
+        if (indexOf < 0) {
+            return false;
         }
-        pg2Var.m++;
-        pg2Var.a(this.b);
-        int i11 = this.a + 1;
-        this.a = i11;
-        if (!this.k) {
-            this.j++;
+        m(indexOf);
+        return true;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean removeAll(Collection collection) {
+        k61.e(collection, "elements");
+        Iterator it = collection.iterator();
+        boolean z = false;
+        while (it.hasNext()) {
+            z |= remove(it.next());
         }
-        int[] iArr7 = this.f;
-        if (i11 >= iArr7.length) {
-            this.k = true;
+        return z;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public boolean retainAll(Collection collection) {
+        k61.e(collection, "elements");
+        boolean z = false;
+        for (int k = k() - 1; -1 < k; k--) {
+            if (!j20.Q(collection, f()[k])) {
+                m(k);
+                z = true;
+            }
         }
-        if (this.j >= iArr7.length) {
-            this.k = true;
-            this.j = iArr7.length - 1;
-        }
+        return z;
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final /* bridge */ int size() {
+        return i();
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final Object[] toArray() {
+        return f8.p(this.n, 0, this.o);
     }
 
     public String toString() {
-        int i = this.i;
-        String str = "";
-        for (int i2 = 0; i != -1 && i2 < this.a; i2++) {
-            str = ((str + " -> ") + this.h[i] + " : ") + this.c.d[this.f[i]];
-            i = this.g[i];
+        if (isEmpty()) {
+            return "{}";
         }
-        return str;
+        StringBuilder sb = new StringBuilder(k() * 14);
+        sb.append('{');
+        int k = k();
+        for (int i = 0; i < k; i++) {
+            if (i > 0) {
+                sb.append(", ");
+            }
+            Object r = r(i);
+            if (r != this) {
+                sb.append(r);
+            } else {
+                sb.append("(this Set)");
+            }
+        }
+        sb.append('}');
+        String sb2 = sb.toString();
+        k61.d(sb2, "StringBuilder(capacity).…builderAction).toString()");
+        return sb2;
+    }
+
+    public b8(int i) {
+        this.m = t70.a;
+        this.n = t70.c;
+        if (i > 0) {
+            d8.a(this, i);
+        }
+    }
+
+    @Override // java.util.Collection, java.util.Set
+    public final Object[] toArray(Object[] objArr) {
+        k61.e(objArr, "array");
+        Object[] a2 = c8.a(objArr, this.o);
+        f8.j(this.n, a2, 0, 0, this.o);
+        k61.d(a2, "result");
+        return a2;
+    }
+
+    public /* synthetic */ b8(int i, int i2, qc0 qc0Var) {
+        this((i2 & 1) != 0 ? 0 : i);
     }
 }

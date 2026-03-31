@@ -11,7 +11,7 @@ import androidx.viewpager.widget.ViewPager;
 import java.lang.reflect.Field;
 import net.metaquotes.channels.adapters.CustomViewPager;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class CustomViewPager extends ViewPager {
     private boolean A0;
@@ -26,7 +26,7 @@ public class CustomViewPager extends ViewPager {
     private boolean y0;
     private SparseIntArray z0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ViewPager.i {
         a() {
         }
@@ -64,11 +64,11 @@ public class CustomViewPager extends ViewPager {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface b extends ViewPager.i {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class c extends Scroller {
         private double a;
         private Integer b;
@@ -222,15 +222,15 @@ public class CustomViewPager extends ViewPager {
         this.A0 = z;
         if (z) {
             setOffscreenPageLimit(100);
-            b bVar = new b() { // from class: m90
+            b bVar = new b() { // from class: za0
                 @Override // androidx.viewpager.widget.ViewPager.i
                 public /* synthetic */ void a(int i, float f, int i2) {
-                    n90.b(this, i, f, i2);
+                    ab0.b(this, i, f, i2);
                 }
 
                 @Override // androidx.viewpager.widget.ViewPager.i
                 public /* synthetic */ void c(int i) {
-                    n90.a(this, i);
+                    ab0.a(this, i);
                 }
 
                 @Override // androidx.viewpager.widget.ViewPager.i

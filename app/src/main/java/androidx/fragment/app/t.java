@@ -4,18 +4,18 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.view.View;
 import android.view.ViewGroup;
-import defpackage.ar1;
-import defpackage.bj;
-import defpackage.ix2;
+import defpackage.ab3;
+import defpackage.bz1;
+import defpackage.sj;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class t {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         final /* synthetic */ int m;
         final /* synthetic */ ArrayList n;
@@ -34,8 +34,8 @@ public abstract class t {
         @Override // java.lang.Runnable
         public void run() {
             for (int i = 0; i < this.m; i++) {
-                ix2.K0((View) this.n.get(i), (String) this.o.get(i));
-                ix2.K0((View) this.p.get(i), (String) this.q.get(i));
+                ab3.y0((View) this.n.get(i), (String) this.o.get(i));
+                ab3.y0((View) this.p.get(i), (String) this.q.get(i));
             }
         }
     }
@@ -45,7 +45,7 @@ public abstract class t {
         if (g(list, view, size)) {
             return;
         }
-        if (ix2.L(view) != null) {
+        if (ab3.G(view) != null) {
             list.add(view);
         }
         for (int i = size; i < list.size(); i++) {
@@ -55,7 +55,7 @@ public abstract class t {
                 int childCount = viewGroup.getChildCount();
                 for (int i2 = 0; i2 < childCount; i2++) {
                     View childAt = viewGroup.getChildAt(i2);
-                    if (!g(list, childAt, size) && ix2.L(childAt) != null) {
+                    if (!g(list, childAt, size) && ab3.G(childAt) != null) {
                         list.add(childAt);
                     }
                 }
@@ -87,7 +87,7 @@ public abstract class t {
     public abstract Object f(Object obj);
 
     protected void h(View view, Rect rect) {
-        if (ix2.U(view)) {
+        if (ab3.O(view)) {
             RectF rectF = new RectF();
             rectF.set(0.0f, 0.0f, view.getWidth(), view.getHeight());
             view.getMatrix().mapRect(rectF);
@@ -115,8 +115,8 @@ public abstract class t {
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
             View view = (View) arrayList.get(i);
-            arrayList2.add(ix2.L(view));
-            ix2.K0(view, null);
+            arrayList2.add(ab3.G(view));
+            ab3.y0(view, null);
         }
         return arrayList2;
     }
@@ -129,32 +129,32 @@ public abstract class t {
 
     public abstract void p(Object obj, View view);
 
-    public abstract void q(Fragment fragment, Object obj, bj bjVar, Runnable runnable);
+    public abstract void q(Fragment fragment, Object obj, sj sjVar, Runnable runnable);
 
     void r(View view, ArrayList arrayList, ArrayList arrayList2, ArrayList arrayList3, Map map) {
         int size = arrayList2.size();
         ArrayList arrayList4 = new ArrayList();
         for (int i = 0; i < size; i++) {
             View view2 = (View) arrayList.get(i);
-            String L = ix2.L(view2);
-            arrayList4.add(L);
-            if (L != null) {
-                ix2.K0(view2, null);
-                String str = (String) map.get(L);
+            String G = ab3.G(view2);
+            arrayList4.add(G);
+            if (G != null) {
+                ab3.y0(view2, null);
+                String str = (String) map.get(G);
                 int i2 = 0;
                 while (true) {
                     if (i2 >= size) {
                         break;
                     }
                     if (str.equals(arrayList3.get(i2))) {
-                        ix2.K0((View) arrayList2.get(i2), L);
+                        ab3.y0((View) arrayList2.get(i2), G);
                         break;
                     }
                     i2++;
                 }
             }
         }
-        ar1.a(view, new a(size, arrayList2, arrayList3, arrayList, arrayList4));
+        bz1.a(view, new a(size, arrayList2, arrayList3, arrayList, arrayList4));
     }
 
     public abstract void s(Object obj, View view, ArrayList arrayList);

@@ -4,9 +4,9 @@ import android.content.Context;
 import android.util.AttributeSet;
 import android.view.MenuItem;
 import android.view.View;
-import defpackage.ow1;
+import defpackage.b52;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class h {
     private final j a;
@@ -16,7 +16,7 @@ public class h {
     }
 
     public static h b(j jVar) {
-        return new h((j) ow1.h(jVar, "callbacks == null"));
+        return new h((j) b52.h(jVar, "callbacks == null"));
     }
 
     public void a(Fragment fragment) {

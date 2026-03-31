@@ -1,25 +1,25 @@
 package androidx.lifecycle;
 
-import defpackage.bo1;
-import defpackage.c9;
-import defpackage.o61;
-import defpackage.sa0;
-import defpackage.v11;
-import defpackage.yi0;
-import defpackage.zi0;
+import defpackage.k61;
+import defpackage.ll0;
+import defpackage.ml0;
+import defpackage.nb1;
+import defpackage.qc0;
+import defpackage.yv1;
+import defpackage.z8;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class i {
-    private c9 a = new c9(null);
+    private z8 a = new z8(null);
 
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
     /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        private static final /* synthetic */ yi0 $ENTRIES;
+        private static final /* synthetic */ ll0 $ENTRIES;
         private static final /* synthetic */ a[] $VALUES;
-        public static final C0026a Companion;
+        public static final C0025a Companion;
         public static final a ON_CREATE = new a("ON_CREATE", 0);
         public static final a ON_START = new a("ON_START", 1);
         public static final a ON_RESUME = new a("ON_RESUME", 2);
@@ -28,13 +28,13 @@ public abstract class i {
         public static final a ON_DESTROY = new a("ON_DESTROY", 5);
         public static final a ON_ANY = new a("ON_ANY", 6);
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: androidx.lifecycle.i$a$a, reason: collision with other inner class name */
-        public static final class C0026a {
+        public static final class C0025a {
 
-            /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+            /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
             /* renamed from: androidx.lifecycle.i$a$a$a, reason: collision with other inner class name */
-            public /* synthetic */ class C0027a {
+            public /* synthetic */ class C0026a {
                 public static final /* synthetic */ int[] a;
 
                 static {
@@ -63,13 +63,13 @@ public abstract class i {
                 }
             }
 
-            public /* synthetic */ C0026a(sa0 sa0Var) {
+            public /* synthetic */ C0025a(qc0 qc0Var) {
                 this();
             }
 
             public final a a(b bVar) {
-                v11.e(bVar, "state");
-                int i = C0027a.a[bVar.ordinal()];
+                k61.e(bVar, "state");
+                int i = C0026a.a[bVar.ordinal()];
                 if (i == 1) {
                     return a.ON_DESTROY;
                 }
@@ -83,8 +83,8 @@ public abstract class i {
             }
 
             public final a b(b bVar) {
-                v11.e(bVar, "state");
-                int i = C0027a.a[bVar.ordinal()];
+                k61.e(bVar, "state");
+                int i = C0026a.a[bVar.ordinal()];
                 if (i == 1) {
                     return a.ON_START;
                 }
@@ -98,8 +98,8 @@ public abstract class i {
             }
 
             public final a c(b bVar) {
-                v11.e(bVar, "state");
-                int i = C0027a.a[bVar.ordinal()];
+                k61.e(bVar, "state");
+                int i = C0026a.a[bVar.ordinal()];
                 if (i == 1) {
                     return a.ON_CREATE;
                 }
@@ -112,11 +112,11 @@ public abstract class i {
                 return a.ON_RESUME;
             }
 
-            private C0026a() {
+            private C0025a() {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public /* synthetic */ class b {
             public static final /* synthetic */ int[] a;
 
@@ -155,16 +155,16 @@ public abstract class i {
         }
 
         static {
-            a[] a = a();
-            $VALUES = a;
-            $ENTRIES = zi0.a(a);
-            Companion = new C0026a(null);
+            a[] d = d();
+            $VALUES = d;
+            $ENTRIES = ml0.a(d);
+            Companion = new C0025a(null);
         }
 
         private a(String str, int i) {
         }
 
-        private static final /* synthetic */ a[] a() {
+        private static final /* synthetic */ a[] d() {
             return new a[]{ON_CREATE, ON_START, ON_RESUME, ON_PAUSE, ON_STOP, ON_DESTROY, ON_ANY};
         }
 
@@ -176,7 +176,7 @@ public abstract class i {
             return (a[]) $VALUES.clone();
         }
 
-        public final b b() {
+        public final b e() {
             switch (b.a[ordinal()]) {
                 case 1:
                 case 2:
@@ -191,14 +191,14 @@ public abstract class i {
                 case 7:
                     throw new IllegalArgumentException(this + " has no target state");
                 default:
-                    throw new bo1();
+                    throw new yv1();
             }
         }
     }
 
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
     /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b {
         public static final b m = new b("DESTROYED", 0);
         public static final b n = new b("INITIALIZED", 1);
@@ -206,18 +206,18 @@ public abstract class i {
         public static final b p = new b("STARTED", 3);
         public static final b q = new b("RESUMED", 4);
         private static final /* synthetic */ b[] r;
-        private static final /* synthetic */ yi0 s;
+        private static final /* synthetic */ ll0 s;
 
         static {
-            b[] a = a();
-            r = a;
-            s = zi0.a(a);
+            b[] d = d();
+            r = d;
+            s = ml0.a(d);
         }
 
         private b(String str, int i) {
         }
 
-        private static final /* synthetic */ b[] a() {
+        private static final /* synthetic */ b[] d() {
             return new b[]{m, n, o, p, q};
         }
 
@@ -229,19 +229,19 @@ public abstract class i {
             return (b[]) r.clone();
         }
 
-        public final boolean b(b bVar) {
-            v11.e(bVar, "state");
+        public final boolean e(b bVar) {
+            k61.e(bVar, "state");
             return compareTo(bVar) >= 0;
         }
     }
 
-    public abstract void a(o61 o61Var);
+    public abstract void a(nb1 nb1Var);
 
     public abstract b b();
 
-    public final c9 c() {
+    public final z8 c() {
         return this.a;
     }
 
-    public abstract void d(o61 o61Var);
+    public abstract void d(nb1 nb1Var);
 }

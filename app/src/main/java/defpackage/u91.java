@@ -1,56 +1,65 @@
 package defpackage;
 
-import android.os.Bundle;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class u91 extends ml1 {
-    public u91() {
-        super(false);
-    }
+public final class u91 implements Comparable {
+    public static final a q = new a(null);
+    public static final u91 r = v91.a();
+    private final int m;
+    private final int n;
+    private final int o;
+    private final int p;
 
-    @Override // defpackage.ml1
-    public String b() {
-        return "long";
-    }
-
-    @Override // defpackage.ml1
-    public /* bridge */ /* synthetic */ void h(Bundle bundle, String str, Object obj) {
-        m(bundle, str, ((Number) obj).longValue());
-    }
-
-    @Override // defpackage.ml1
-    /* renamed from: k, reason: merged with bridge method [inline-methods] */
-    public Long a(Bundle bundle, String str) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        return Long.valueOf(l82.l(l82.a(bundle), str));
-    }
-
-    @Override // defpackage.ml1
-    public Long l(String str) {
-        String str2;
-        long parseLong;
-        v11.e(str, "value");
-        if (yi2.q(str, "L", false, 2, null)) {
-            str2 = str.substring(0, str.length() - 1);
-            v11.d(str2, "substring(...)");
-        } else {
-            str2 = str;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
         }
-        if (yi2.B(str, "0x", false, 2, null)) {
-            String substring = str2.substring(2);
-            v11.d(substring, "substring(...)");
-            parseLong = Long.parseLong(substring, xk.a(16));
-        } else {
-            parseLong = Long.parseLong(str2);
+
+        private a() {
         }
-        return Long.valueOf(parseLong);
     }
 
-    public void m(Bundle bundle, String str, long j) {
-        v11.e(bundle, "bundle");
-        v11.e(str, "key");
-        w82.i(w82.a(bundle), str, j);
+    public u91(int i, int i2, int i3) {
+        this.m = i;
+        this.n = i2;
+        this.o = i3;
+        this.p = e(i, i2, i3);
+    }
+
+    private final int e(int i, int i2, int i3) {
+        if (i >= 0 && i < 256 && i2 >= 0 && i2 < 256 && i3 >= 0 && i3 < 256) {
+            return (i << 16) + (i2 << 8) + i3;
+        }
+        throw new IllegalArgumentException(("Version components are out of range: " + i + '.' + i2 + '.' + i3).toString());
+    }
+
+    @Override // java.lang.Comparable
+    /* renamed from: d, reason: merged with bridge method [inline-methods] */
+    public int compareTo(u91 u91Var) {
+        k61.e(u91Var, "other");
+        return this.p - u91Var.p;
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        u91 u91Var = obj instanceof u91 ? (u91) obj : null;
+        return u91Var != null && this.p == u91Var.p;
+    }
+
+    public int hashCode() {
+        return this.p;
+    }
+
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(this.m);
+        sb.append('.');
+        sb.append(this.n);
+        sb.append('.');
+        sb.append(this.o);
+        return sb.toString();
     }
 }

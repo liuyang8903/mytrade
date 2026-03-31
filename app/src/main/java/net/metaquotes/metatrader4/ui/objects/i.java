@@ -9,8 +9,8 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
-import defpackage.tl0;
-import defpackage.zo1;
+import defpackage.no0;
+import defpackage.yw1;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.metatrader4.R;
@@ -18,7 +18,7 @@ import net.metaquotes.metatrader4.types.ObjectInfo;
 import net.metaquotes.metatrader4.types.ObjectInfoLight;
 import net.metaquotes.metatrader4.ui.objects.i;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class i extends RecyclerView.h {
     private final int d = 0;
@@ -30,13 +30,13 @@ public class i extends RecyclerView.h {
     private e j;
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a extends RecyclerView.d0 {
         private e u;
 
         public a(View view) {
             super(view);
-            ArrayList b = tl0.b();
+            ArrayList b = no0.b();
             int[] iArr = {R.id.first_fav, R.id.second_fav, R.id.third_fav, R.id.fourth_fav, R.id.fifth_fav, R.id.six_fav};
             for (int i = 0; i < 6; i++) {
                 ImageView imageView = (ImageView) view.findViewById(iArr[i]);
@@ -46,7 +46,7 @@ public class i extends RecyclerView.h {
                     } else {
                         imageView.setVisibility(0);
                         imageView.setTag(b.get(i));
-                        imageView.setImageResource(zo1.a(((Integer) b.get(i)).intValue()));
+                        imageView.setImageResource(yw1.a(((Integer) b.get(i)).intValue()));
                     }
                     imageView.setOnClickListener(new View.OnClickListener() { // from class: net.metaquotes.metatrader4.ui.objects.h
                         @Override // android.view.View.OnClickListener
@@ -76,7 +76,7 @@ public class i extends RecyclerView.h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static class b extends e.b {
         private final List a;
         private final List b;
@@ -111,14 +111,14 @@ public class i extends RecyclerView.h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public enum c {
         NORMAL,
         DELETE
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d extends RecyclerView.d0 {
         private final ImageView u;
         private final TextView v;
@@ -143,7 +143,7 @@ public class i extends RecyclerView.h {
         }
 
         public void P(final int i, final ObjectInfoLight objectInfoLight, c cVar, boolean z) {
-            this.u.setImageResource(zo1.a(objectInfoLight.a));
+            this.u.setImageResource(yw1.a(objectInfoLight.a));
             this.v.setText(objectInfoLight.b);
             this.w.setText(ObjectInfo.c(this.a.getContext(), objectInfoLight.a));
             if (cVar == c.DELETE) {
@@ -165,12 +165,12 @@ public class i extends RecyclerView.h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface e {
         void a(int i);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface f {
         void a(int i, ObjectInfoLight objectInfoLight);
     }
@@ -208,7 +208,7 @@ public class i extends RecyclerView.h {
 
     public final void N(List list) {
         ArrayList arrayList = new ArrayList(list);
-        e.C0036e b2 = androidx.recyclerview.widget.e.b(new b(this.f, arrayList));
+        e.C0035e b2 = androidx.recyclerview.widget.e.b(new b(this.f, arrayList));
         this.f = arrayList;
         b2.d(this);
     }
@@ -257,7 +257,7 @@ public class i extends RecyclerView.h {
             ObjectInfoLight objectInfoLight = (ObjectInfoLight) this.f.get(i - 1);
             boolean contains = this.h.contains(objectInfoLight);
             d dVar = (d) d0Var;
-            dVar.R(new f() { // from class: mp1
+            dVar.R(new f() { // from class: lx1
                 @Override // net.metaquotes.metatrader4.ui.objects.i.f
                 public final void a(int i2, ObjectInfoLight objectInfoLight2) {
                     i.this.M(i2, objectInfoLight2);

@@ -5,25 +5,22 @@ import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.util.Pair;
-import android.view.Menu;
 import android.view.View;
 import android.widget.ImageView;
 import android.widget.TextView;
-import androidx.appcompat.view.menu.e;
 import androidx.appcompat.widget.Toolbar;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.ix2;
-import defpackage.lf0;
-import defpackage.mq2;
-import defpackage.nd1;
-import defpackage.od1;
-import defpackage.xf0;
+import defpackage.ai0;
+import defpackage.lb2;
+import defpackage.n92;
+import defpackage.rh0;
+import defpackage.y23;
+import defpackage.yi1;
+import defpackage.zi1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class MaterialToolbar extends Toolbar {
-    private static final int n0 = b22.S;
+    private static final int n0 = lb2.V;
     private static final ImageView.ScaleType[] o0 = {ImageView.ScaleType.MATRIX, ImageView.ScaleType.FIT_XY, ImageView.ScaleType.FIT_START, ImageView.ScaleType.FIT_CENTER, ImageView.ScaleType.FIT_END, ImageView.ScaleType.CENTER, ImageView.ScaleType.CENTER_CROP, ImageView.ScaleType.CENTER_INSIDE};
     private Integer i0;
     private boolean j0;
@@ -32,7 +29,7 @@ public class MaterialToolbar extends Toolbar {
     private Boolean m0;
 
     public MaterialToolbar(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.F0);
+        this(context, attributeSet, n92.P);
     }
 
     private Pair T(TextView textView, TextView textView2) {
@@ -56,13 +53,13 @@ public class MaterialToolbar extends Toolbar {
 
     private void U(Context context) {
         Drawable background = getBackground();
-        ColorStateList valueOf = background == null ? ColorStateList.valueOf(0) : xf0.g(background);
+        ColorStateList valueOf = background == null ? ColorStateList.valueOf(0) : ai0.g(background);
         if (valueOf != null) {
-            nd1 nd1Var = new nd1();
-            nd1Var.b0(valueOf);
-            nd1Var.Q(context);
-            nd1Var.a0(ix2.w(this));
-            ix2.u0(this, nd1Var);
+            yi1 yi1Var = new yi1();
+            yi1Var.i0(valueOf);
+            yi1Var.W(context);
+            yi1Var.h0(getElevation());
+            setBackground(yi1Var);
         }
     }
 
@@ -82,8 +79,8 @@ public class MaterialToolbar extends Toolbar {
 
     private void W() {
         if (this.j0 || this.k0) {
-            TextView g = mq2.g(this);
-            TextView e = mq2.e(this);
+            TextView g = y23.g(this);
+            TextView e = y23.e(this);
             if (g == null && e == null) {
                 return;
             }
@@ -102,13 +99,13 @@ public class MaterialToolbar extends Toolbar {
         if (drawable == null || this.i0 == null) {
             return drawable;
         }
-        Drawable r = lf0.r(drawable.mutate());
-        lf0.n(r, this.i0.intValue());
+        Drawable r = rh0.r(drawable.mutate());
+        r.setTint(this.i0.intValue());
         return r;
     }
 
     private void Y() {
-        ImageView c = mq2.c(this);
+        ImageView c = y23.c(this);
         if (c != null) {
             Boolean bool = this.m0;
             if (bool != null) {
@@ -132,7 +129,7 @@ public class MaterialToolbar extends Toolbar {
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
@@ -145,7 +142,7 @@ public class MaterialToolbar extends Toolbar {
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        od1.d(this, f);
+        zi1.d(this, f);
     }
 
     public void setLogoAdjustViewBounds(boolean z) {
@@ -190,19 +187,6 @@ public class MaterialToolbar extends Toolbar {
         }
     }
 
-    @Override // androidx.appcompat.widget.Toolbar
-    public void z(int i) {
-        Menu menu = getMenu();
-        boolean z = menu instanceof e;
-        if (z) {
-            ((e) menu).i0();
-        }
-        super.z(i);
-        if (z) {
-            ((e) menu).h0();
-        }
-    }
-
     /* JADX WARN: Illegal instructions before constructor call */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -212,29 +196,29 @@ public class MaterialToolbar extends Toolbar {
         /*
             r6 = this;
             int r4 = com.google.android.material.appbar.MaterialToolbar.n0
-            android.content.Context r7 = defpackage.qd1.c(r7, r8, r9, r4)
+            android.content.Context r7 = defpackage.ej1.d(r7, r8, r9, r4)
             r6.<init>(r7, r8, r9)
             android.content.Context r0 = r6.getContext()
-            int[] r2 = defpackage.j22.F6
+            int[] r2 = defpackage.tb2.H6
             r7 = 0
             int[] r5 = new int[r7]
             r1 = r8
             r3 = r9
-            android.content.res.TypedArray r8 = defpackage.xo2.i(r0, r1, r2, r3, r4, r5)
-            int r9 = defpackage.j22.I6
+            android.content.res.TypedArray r8 = defpackage.z03.i(r0, r1, r2, r3, r4, r5)
+            int r9 = defpackage.tb2.K6
             boolean r1 = r8.hasValue(r9)
             r2 = -1
             if (r1 == 0) goto L28
             int r9 = r8.getColor(r9, r2)
             r6.setNavigationIconTint(r9)
         L28:
-            int r9 = defpackage.j22.K6
+            int r9 = defpackage.tb2.M6
             boolean r9 = r8.getBoolean(r9, r7)
             r6.j0 = r9
-            int r9 = defpackage.j22.J6
+            int r9 = defpackage.tb2.L6
             boolean r9 = r8.getBoolean(r9, r7)
             r6.k0 = r9
-            int r9 = defpackage.j22.H6
+            int r9 = defpackage.tb2.J6
             int r9 = r8.getInt(r9, r2)
             if (r9 < 0) goto L49
             android.widget.ImageView$ScaleType[] r1 = com.google.android.material.appbar.MaterialToolbar.o0
@@ -243,7 +227,7 @@ public class MaterialToolbar extends Toolbar {
             r9 = r1[r9]
             r6.l0 = r9
         L49:
-            int r9 = defpackage.j22.G6
+            int r9 = defpackage.tb2.I6
             boolean r1 = r8.hasValue(r9)
             if (r1 == 0) goto L5b
             boolean r7 = r8.getBoolean(r9, r7)

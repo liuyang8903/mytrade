@@ -1,45 +1,58 @@
 package defpackage;
 
-import android.os.BadParcelableException;
-import android.os.IInterface;
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.text.TextUtils;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class t93 {
-    static {
-        t93.class.getClassLoader();
+public class t93 {
+    private final yo2 a;
+
+    public t93(yo2 yo2Var) {
+        this.a = yo2Var;
     }
 
-    public static Parcelable a(Parcel parcel, Parcelable.Creator creator) {
-        if (parcel.readInt() == 0) {
+    private String a(String str) {
+        if (str == null) {
             return null;
         }
-        return (Parcelable) creator.createFromParcel(parcel);
-    }
-
-    public static void b(Parcel parcel, Parcelable parcelable) {
-        if (parcelable == null) {
-            parcel.writeInt(0);
-        } else {
-            parcel.writeInt(1);
-            parcelable.writeToParcel(parcel, 0);
+        StringBuilder sb = new StringBuilder("+");
+        for (int i = 0; i < str.length(); i++) {
+            char charAt = str.charAt(i);
+            if (Character.isDigit(charAt)) {
+                sb.append(charAt);
+            }
         }
+        return sb.toString();
     }
 
-    public static void c(Parcel parcel, IInterface iInterface) {
-        parcel.writeStrongBinder(iInterface.asBinder());
-    }
-
-    public static void d(Parcel parcel) {
-        int dataAvail = parcel.dataAvail();
-        if (dataAvail <= 0) {
+    public void b(s93 s93Var) {
+        if (s93Var == null) {
             return;
         }
-        StringBuilder sb = new StringBuilder(String.valueOf(dataAvail).length() + 45);
-        sb.append("Parcel data not fully consumed, unread size: ");
-        sb.append(dataAvail);
-        throw new BadParcelableException(sb.toString());
+        this.a.b("Chat.UserInfoData", s93Var);
+        if (!TextUtils.isEmpty(s93Var.t)) {
+            this.a.putString("full_name", s93Var.t);
+            String[] split = s93Var.t.split(" ");
+            if (split.length == 2) {
+                this.a.putString("name", split[0]);
+                this.a.putString("middle_name", null);
+                this.a.putString("last_name", split[1]);
+            } else if (split.length == 3) {
+                this.a.putString("name", split[0]);
+                this.a.putString("middle_name", split[1]);
+                this.a.putString("last_name", split[2]);
+            } else {
+                this.a.putString("name", s93Var.t);
+                this.a.putString("middle_name", null);
+                this.a.putString("last_name", null);
+            }
+        }
+        if (!TextUtils.isEmpty(s93Var.v)) {
+            this.a.putString("phone", a(s93Var.v));
+        }
+        if (TextUtils.isEmpty(s93Var.u)) {
+            return;
+        }
+        this.a.putString("email", s93Var.u);
     }
 }

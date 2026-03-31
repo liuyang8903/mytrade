@@ -1,80 +1,65 @@
 package defpackage;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Map;
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.MethodInvocation;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class mo3 {
-    public static nd3 a(xm3 xm3Var) {
-        if (xm3Var == null) {
-            return nd3.e;
+public final class mo3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        int i = -1;
+        int i2 = 0;
+        int i3 = 0;
+        int i4 = 0;
+        int i5 = 0;
+        String str = null;
+        String str2 = null;
+        long j = 0;
+        long j2 = 0;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            switch (oi2.v(C)) {
+                case 1:
+                    i2 = oi2.E(parcel, C);
+                    break;
+                case 2:
+                    i3 = oi2.E(parcel, C);
+                    break;
+                case 3:
+                    i4 = oi2.E(parcel, C);
+                    break;
+                case 4:
+                    j = oi2.G(parcel, C);
+                    break;
+                case 5:
+                    j2 = oi2.G(parcel, C);
+                    break;
+                case 6:
+                    str = oi2.p(parcel, C);
+                    break;
+                case 7:
+                    str2 = oi2.p(parcel, C);
+                    break;
+                case 8:
+                    i5 = oi2.E(parcel, C);
+                    break;
+                case 9:
+                    i = oi2.E(parcel, C);
+                    break;
+                default:
+                    oi2.K(parcel, C);
+                    break;
+            }
         }
-        int I = xm3Var.I() - 1;
-        if (I == 1) {
-            return xm3Var.H() ? new wd3(xm3Var.C()) : nd3.l;
-        }
-        if (I == 2) {
-            return xm3Var.G() ? new oc3(Double.valueOf(xm3Var.z())) : new oc3(null);
-        }
-        if (I == 3) {
-            return xm3Var.F() ? new gc3(Boolean.valueOf(xm3Var.E())) : new gc3(null);
-        }
-        if (I != 4) {
-            throw new IllegalArgumentException("Unknown type found. Cannot convert entity");
-        }
-        List D = xm3Var.D();
-        ArrayList arrayList = new ArrayList();
-        Iterator it = D.iterator();
-        while (it.hasNext()) {
-            arrayList.add(a((xm3) it.next()));
-        }
-        return new pd3(xm3Var.B(), arrayList);
+        oi2.u(parcel, L);
+        return new MethodInvocation(i2, i3, i4, j, j2, str, str2, i5, i);
     }
 
-    public static nd3 b(Object obj) {
-        if (obj == null) {
-            return nd3.f;
-        }
-        if (obj instanceof String) {
-            return new wd3((String) obj);
-        }
-        if (obj instanceof Double) {
-            return new oc3((Double) obj);
-        }
-        if (obj instanceof Long) {
-            return new oc3(Double.valueOf(((Long) obj).doubleValue()));
-        }
-        if (obj instanceof Integer) {
-            return new oc3(Double.valueOf(((Integer) obj).doubleValue()));
-        }
-        if (obj instanceof Boolean) {
-            return new gc3((Boolean) obj);
-        }
-        if (!(obj instanceof Map)) {
-            if (!(obj instanceof List)) {
-                throw new IllegalArgumentException("Invalid value type");
-            }
-            bc3 bc3Var = new bc3();
-            Iterator it = ((List) obj).iterator();
-            while (it.hasNext()) {
-                bc3Var.A(bc3Var.r(), b(it.next()));
-            }
-            return bc3Var;
-        }
-        fd3 fd3Var = new fd3();
-        Map map = (Map) obj;
-        for (Object obj2 : map.keySet()) {
-            nd3 b = b(map.get(obj2));
-            if (obj2 != null) {
-                if (!(obj2 instanceof String)) {
-                    obj2 = obj2.toString();
-                }
-                fd3Var.m((String) obj2, b);
-            }
-        }
-        return fd3Var;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new MethodInvocation[i];
     }
 }

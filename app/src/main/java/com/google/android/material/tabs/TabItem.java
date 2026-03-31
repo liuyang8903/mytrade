@@ -5,9 +5,9 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
 import androidx.appcompat.widget.e0;
-import defpackage.j22;
+import defpackage.tb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TabItem extends View {
     public final CharSequence m;
@@ -16,10 +16,10 @@ public class TabItem extends View {
 
     public TabItem(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        e0 u = e0.u(context, attributeSet, j22.xa);
-        this.m = u.p(j22.Aa);
-        this.n = u.g(j22.ya);
-        this.o = u.n(j22.za, 0);
+        e0 u = e0.u(context, attributeSet, tb2.Ua);
+        this.m = u.p(tb2.Xa);
+        this.n = u.g(tb2.Va);
+        this.o = u.n(tb2.Wa, 0);
         u.x();
     }
 }

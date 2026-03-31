@@ -5,7 +5,7 @@ import android.os.Parcelable;
 import com.google.android.gms.fido.fido2.api.common.ErrorCode;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public enum ErrorCode implements Parcelable {
     NOT_SUPPORTED_ERR(9),
@@ -25,7 +25,7 @@ public enum ErrorCode implements Parcelable {
         @Override // android.os.Parcelable.Creator
         public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
             try {
-                return ErrorCode.b(parcel.readInt());
+                return ErrorCode.e(parcel.readInt());
             } catch (ErrorCode.a e) {
                 throw new IllegalArgumentException(e);
             }
@@ -38,7 +38,7 @@ public enum ErrorCode implements Parcelable {
     };
     private final int m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(int i) {
             super(String.format(Locale.US, "Error code %d is not supported", Integer.valueOf(i)));
@@ -49,7 +49,7 @@ public enum ErrorCode implements Parcelable {
         this.m = i;
     }
 
-    public static ErrorCode b(int i) {
+    public static ErrorCode e(int i) {
         for (ErrorCode errorCode : values()) {
             if (i == errorCode.m) {
                 return errorCode;
@@ -58,7 +58,7 @@ public enum ErrorCode implements Parcelable {
         throw new a(i);
     }
 
-    public int a() {
+    public int d() {
         return this.m;
     }
 

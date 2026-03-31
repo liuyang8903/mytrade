@@ -1,9 +1,32 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-public interface r4 {
-    void a(String str);
+import android.content.ClipData;
+import android.content.ClipboardManager;
+import android.content.Context;
+import android.text.TextUtils;
 
-    void b(u4 u4Var);
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public class r4 implements h10 {
+    private final Context a;
+
+    public r4(Context context) {
+        this.a = context;
+    }
+
+    @Override // defpackage.h10
+    public void a(String str) {
+        if (this.a == null || TextUtils.isEmpty(str)) {
+            return;
+        }
+        ClipboardManager clipboardManager = (ClipboardManager) this.a.getSystemService("clipboard");
+        ClipData newPlainText = ClipData.newPlainText("simple text", str);
+        if (newPlainText == null || clipboardManager == null) {
+            return;
+        }
+        try {
+            clipboardManager.setPrimaryClip(newPlainText);
+        } catch (NullPointerException unused) {
+        }
+    }
 }

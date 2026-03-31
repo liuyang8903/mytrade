@@ -1,14 +1,37 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.fido.fido2.api.common.PublicKeyCredentialRpEntity;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class st3 {
-    st3() {
+public final class st3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        String str = null;
+        String str2 = null;
+        String str3 = null;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 2) {
+                str = oi2.p(parcel, C);
+            } else if (v == 3) {
+                str2 = oi2.p(parcel, C);
+            } else if (v != 4) {
+                oi2.K(parcel, C);
+            } else {
+                str3 = oi2.p(parcel, C);
+            }
+        }
+        oi2.u(parcel, L);
+        return new PublicKeyCredentialRpEntity(str, str2, str3);
     }
 
-    abstract int a(int i, byte[] bArr, int i2, int i3);
-
-    final boolean b(byte[] bArr, int i, int i2) {
-        return a(0, bArr, i, i2) == 0;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new PublicKeyCredentialRpEntity[i];
     }
 }

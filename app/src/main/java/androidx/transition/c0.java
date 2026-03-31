@@ -6,14 +6,14 @@ import android.os.Build;
 import android.util.Property;
 import android.view.View;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class c0 {
     private static final d0 a;
     static final Property b;
     static final Property c;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends Property {
         a(Class cls, String str) {
             super(cls, str);
@@ -32,7 +32,7 @@ abstract class c0 {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends Property {
         b(Class cls, String str) {
             super(cls, str);
@@ -52,15 +52,10 @@ abstract class c0 {
     }
 
     static {
-        int i = Build.VERSION.SDK_INT;
-        if (i >= 29) {
+        if (Build.VERSION.SDK_INT >= 29) {
             a = new h0();
-        } else if (i >= 23) {
-            a = new g0();
-        } else if (i >= 22) {
-            a = new f0();
         } else {
-            a = new e0();
+            a = new g0();
         }
         b = new a(Float.class, "translationAlpha");
         c = new b(Rect.class, "clipBounds");
@@ -71,34 +66,34 @@ abstract class c0 {
     }
 
     static float b(View view) {
-        return a.c(view);
+        return a.b(view);
     }
 
     static void c(View view) {
-        a.d(view);
+        a.c(view);
     }
 
     static void d(View view, Matrix matrix) {
-        a.e(view, matrix);
+        a.d(view, matrix);
     }
 
     static void e(View view, int i, int i2, int i3, int i4) {
-        a.f(view, i, i2, i3, i4);
+        a.e(view, i, i2, i3, i4);
     }
 
     static void f(View view, float f) {
-        a.g(view, f);
+        a.f(view, f);
     }
 
     static void g(View view, int i) {
-        a.h(view, i);
+        a.g(view, i);
     }
 
     static void h(View view, Matrix matrix) {
-        a.i(view, matrix);
+        a.h(view, matrix);
     }
 
     static void i(View view, Matrix matrix) {
-        a.j(view, matrix);
+        a.i(view, matrix);
     }
 }

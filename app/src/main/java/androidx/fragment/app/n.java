@@ -2,79 +2,79 @@ package androidx.fragment.app;
 
 import android.util.Log;
 import androidx.lifecycle.f0;
-import defpackage.ay2;
-import defpackage.c41;
-import defpackage.fy2;
-import defpackage.tx2;
-import defpackage.z80;
+import defpackage.la0;
+import defpackage.lb3;
+import defpackage.sb3;
+import defpackage.w81;
+import defpackage.xb3;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class n extends tx2 {
-    private static final f0.c u = new a();
-    private final boolean q;
-    private final HashMap n = new HashMap();
-    private final HashMap o = new HashMap();
-    private final HashMap p = new HashMap();
-    private boolean r = false;
-    private boolean s = false;
-    private boolean t = false;
+final class n extends lb3 {
+    private static final f0.c i = new a();
+    private final boolean e;
+    private final HashMap b = new HashMap();
+    private final HashMap c = new HashMap();
+    private final HashMap d = new HashMap();
+    private boolean f = false;
+    private boolean g = false;
+    private boolean h = false;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements f0.c {
         a() {
         }
 
         @Override // androidx.lifecycle.f0.c
-        public tx2 a(Class cls) {
+        public lb3 a(Class cls) {
             return new n(true);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public /* synthetic */ tx2 b(Class cls, z80 z80Var) {
-            return ay2.c(this, cls, z80Var);
+        public /* synthetic */ lb3 b(Class cls, la0 la0Var) {
+            return sb3.c(this, cls, la0Var);
         }
 
         @Override // androidx.lifecycle.f0.c
-        public /* synthetic */ tx2 c(c41 c41Var, z80 z80Var) {
-            return ay2.a(this, c41Var, z80Var);
+        public /* synthetic */ lb3 c(w81 w81Var, la0 la0Var) {
+            return sb3.a(this, w81Var, la0Var);
         }
     }
 
     n(boolean z) {
-        this.q = z;
+        this.e = z;
     }
 
-    private void q(String str, boolean z) {
-        n nVar = (n) this.o.get(str);
+    private void j(String str, boolean z) {
+        n nVar = (n) this.c.get(str);
         if (nVar != null) {
             if (z) {
                 ArrayList arrayList = new ArrayList();
-                arrayList.addAll(nVar.o.keySet());
+                arrayList.addAll(nVar.c.keySet());
                 int size = arrayList.size();
-                int i = 0;
-                while (i < size) {
-                    Object obj = arrayList.get(i);
-                    i++;
-                    nVar.p((String) obj, true);
+                int i2 = 0;
+                while (i2 < size) {
+                    Object obj = arrayList.get(i2);
+                    i2++;
+                    nVar.i((String) obj, true);
                 }
             }
-            nVar.l();
-            this.o.remove(str);
+            nVar.f();
+            this.c.remove(str);
         }
-        fy2 fy2Var = (fy2) this.p.get(str);
-        if (fy2Var != null) {
-            fy2Var.a();
-            this.p.remove(str);
+        xb3 xb3Var = (xb3) this.d.get(str);
+        if (xb3Var != null) {
+            xb3Var.a();
+            this.d.remove(str);
         }
     }
 
-    static n t(fy2 fy2Var) {
-        return (n) new f0(fy2Var, u).b(n.class);
+    static n m(xb3 xb3Var) {
+        return (n) new f0(xb3Var, i).b(n.class);
     }
 
     public boolean equals(Object obj) {
@@ -83,74 +83,116 @@ final class n extends tx2 {
         }
         if (obj != null && n.class == obj.getClass()) {
             n nVar = (n) obj;
-            if (this.n.equals(nVar.n) && this.o.equals(nVar.o) && this.p.equals(nVar.p)) {
+            if (this.b.equals(nVar.b) && this.c.equals(nVar.c) && this.d.equals(nVar.d)) {
                 return true;
             }
         }
         return false;
     }
 
-    public int hashCode() {
-        return (((this.n.hashCode() * 31) + this.o.hashCode()) * 31) + this.p.hashCode();
-    }
-
-    @Override // defpackage.tx2
-    protected void l() {
+    @Override // defpackage.lb3
+    protected void f() {
         if (FragmentManager.J0(3)) {
             Log.d("FragmentManager", "onCleared called for " + this);
         }
-        this.r = true;
+        this.f = true;
     }
 
-    void m(Fragment fragment) {
-        if (this.t) {
+    void g(Fragment fragment) {
+        if (this.h) {
             if (FragmentManager.J0(2)) {
                 Log.v("FragmentManager", "Ignoring addRetainedFragment as the state is already saved");
             }
         } else {
-            if (this.n.containsKey(fragment.r)) {
+            if (this.b.containsKey(fragment.r)) {
                 return;
             }
-            this.n.put(fragment.r, fragment);
+            this.b.put(fragment.r, fragment);
             if (FragmentManager.J0(2)) {
                 Log.v("FragmentManager", "Updating retained Fragments: Added " + fragment);
             }
         }
     }
 
-    void o(Fragment fragment, boolean z) {
+    void h(Fragment fragment, boolean z) {
         if (FragmentManager.J0(3)) {
             Log.d("FragmentManager", "Clearing non-config state for " + fragment);
         }
-        q(fragment.r, z);
+        j(fragment.r, z);
     }
 
-    void p(String str, boolean z) {
+    public int hashCode() {
+        return (((this.b.hashCode() * 31) + this.c.hashCode()) * 31) + this.d.hashCode();
+    }
+
+    void i(String str, boolean z) {
         if (FragmentManager.J0(3)) {
             Log.d("FragmentManager", "Clearing non-config state for saved state of Fragment " + str);
         }
-        q(str, z);
+        j(str, z);
     }
 
-    Fragment r(String str) {
-        return (Fragment) this.n.get(str);
+    Fragment k(String str) {
+        return (Fragment) this.b.get(str);
     }
 
-    n s(Fragment fragment) {
-        n nVar = (n) this.o.get(fragment.r);
+    n l(Fragment fragment) {
+        n nVar = (n) this.c.get(fragment.r);
         if (nVar != null) {
             return nVar;
         }
-        n nVar2 = new n(this.q);
-        this.o.put(fragment.r, nVar2);
+        n nVar2 = new n(this.e);
+        this.c.put(fragment.r, nVar2);
         return nVar2;
+    }
+
+    Collection n() {
+        return new ArrayList(this.b.values());
+    }
+
+    xb3 o(Fragment fragment) {
+        xb3 xb3Var = (xb3) this.d.get(fragment.r);
+        if (xb3Var != null) {
+            return xb3Var;
+        }
+        xb3 xb3Var2 = new xb3();
+        this.d.put(fragment.r, xb3Var2);
+        return xb3Var2;
+    }
+
+    boolean p() {
+        return this.f;
+    }
+
+    void q(Fragment fragment) {
+        if (this.h) {
+            if (FragmentManager.J0(2)) {
+                Log.v("FragmentManager", "Ignoring removeRetainedFragment as the state is already saved");
+            }
+        } else {
+            if (this.b.remove(fragment.r) == null || !FragmentManager.J0(2)) {
+                return;
+            }
+            Log.v("FragmentManager", "Updating retained Fragments: Removed " + fragment);
+        }
+    }
+
+    void r(boolean z) {
+        this.h = z;
+    }
+
+    boolean s(Fragment fragment) {
+        if (this.b.containsKey(fragment.r)) {
+            return this.e ? this.f : !this.g;
+        }
+        return true;
     }
 
     public String toString() {
         StringBuilder sb = new StringBuilder("FragmentManagerViewModel{");
         sb.append(Integer.toHexString(System.identityHashCode(this)));
         sb.append("} Fragments (");
-        Iterator it = this.n.values().iterator();
+        Iterator it = this.b.values().iterator();
         while (it.hasNext()) {
             sb.append(it.next());
             if (it.hasNext()) {
@@ -158,7 +200,7 @@ final class n extends tx2 {
             }
         }
         sb.append(") Child Non Config (");
-        Iterator it2 = this.o.keySet().iterator();
+        Iterator it2 = this.c.keySet().iterator();
         while (it2.hasNext()) {
             sb.append((String) it2.next());
             if (it2.hasNext()) {
@@ -166,7 +208,7 @@ final class n extends tx2 {
             }
         }
         sb.append(") ViewModelStores (");
-        Iterator it3 = this.p.keySet().iterator();
+        Iterator it3 = this.d.keySet().iterator();
         while (it3.hasNext()) {
             sb.append((String) it3.next());
             if (it3.hasNext()) {
@@ -175,47 +217,5 @@ final class n extends tx2 {
         }
         sb.append(')');
         return sb.toString();
-    }
-
-    Collection u() {
-        return new ArrayList(this.n.values());
-    }
-
-    fy2 v(Fragment fragment) {
-        fy2 fy2Var = (fy2) this.p.get(fragment.r);
-        if (fy2Var != null) {
-            return fy2Var;
-        }
-        fy2 fy2Var2 = new fy2();
-        this.p.put(fragment.r, fy2Var2);
-        return fy2Var2;
-    }
-
-    boolean w() {
-        return this.r;
-    }
-
-    void x(Fragment fragment) {
-        if (this.t) {
-            if (FragmentManager.J0(2)) {
-                Log.v("FragmentManager", "Ignoring removeRetainedFragment as the state is already saved");
-            }
-        } else {
-            if (this.n.remove(fragment.r) == null || !FragmentManager.J0(2)) {
-                return;
-            }
-            Log.v("FragmentManager", "Updating retained Fragments: Removed " + fragment);
-        }
-    }
-
-    void y(boolean z) {
-        this.t = z;
-    }
-
-    boolean z(Fragment fragment) {
-        if (this.n.containsKey(fragment.r)) {
-            return this.q ? this.r : !this.s;
-        }
-        return true;
     }
 }

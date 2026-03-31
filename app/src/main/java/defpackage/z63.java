@@ -1,15 +1,23 @@
 package defpackage;
 
-import com.google.android.gms.common.Feature;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class z63 extends d83 {
-    public z63(int i) {
-        super(i);
+public final class z63 extends a62 implements j91 {
+    public static final z63 c = new z63();
+
+    private z63() {
+        super(di.z(x63.m));
     }
 
-    public abstract boolean f(n63 n63Var);
+    @Override // defpackage.f
+    public /* bridge */ /* synthetic */ int e(Object obj) {
+        he3.a(obj);
+        throw null;
+    }
 
-    public abstract Feature[] g(n63 n63Var);
+    @Override // defpackage.a62
+    public /* bridge */ /* synthetic */ void f(k50 k50Var, Object obj, int i) {
+        he3.a(obj);
+        throw null;
+    }
 }

@@ -1,16 +1,21 @@
 package defpackage;
 
-import android.os.Bundle;
-import android.os.IBinder;
-import android.os.IInterface;
-import com.google.android.gms.common.internal.zzk;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public interface fx0 extends IInterface {
-    void A(int i, Bundle bundle);
+public abstract class fx0 implements g30 {
+    @Override // defpackage.g30
+    public final void a(f30 f30Var) {
+        if (f30Var != null) {
+            d((f30) c().cast(f30Var));
+        }
+    }
 
-    void H(int i, IBinder iBinder, Bundle bundle);
+    @Override // defpackage.g30
+    public final Class b() {
+        return c();
+    }
 
-    void T(int i, IBinder iBinder, zzk zzkVar);
+    protected abstract Class c();
+
+    protected abstract void d(f30 f30Var);
 }

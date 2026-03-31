@@ -39,7 +39,7 @@
         android:layout_below="@+id/name"/>
     <View
         android:id="@+id/separator_profile"
-        android:background="@color/channels_profile_separator"
+        android:background="?attr/channelsColorProfileSeparator"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_marginTop="24dp"
@@ -53,7 +53,9 @@
         android:paddingBottom="16dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/separator_profile">
+        android:layout_below="@+id/separator_profile"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="16dp">
         <TextView
             android:textSize="18sp"
             android:textColor="@color/text"
@@ -71,7 +73,7 @@
     </RelativeLayout>
     <View
         android:id="@+id/separator_blocked_users"
-        android:background="@color/channels_profile_separator"
+        android:background="?attr/channelsColorProfileSeparator"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_below="@+id/profile"/>
@@ -84,7 +86,9 @@
         android:paddingBottom="16dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/separator_blocked_users">
+        android:layout_below="@+id/separator_blocked_users"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="16dp">
         <TextView
             android:textSize="18sp"
             android:textColor="#e63b29"
@@ -102,7 +106,7 @@
     </RelativeLayout>
     <View
         android:id="@+id/separator_remove_acc"
-        android:background="@color/channels_profile_separator"
+        android:background="?attr/channelsColorProfileSeparator"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_below="@+id/blocked_users"/>
@@ -115,7 +119,9 @@
         android:paddingBottom="16dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/separator_remove_acc">
+        android:layout_below="@+id/separator_remove_acc"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="16dp">
         <TextView
             android:textSize="18sp"
             android:textColor="#e63b29"
@@ -133,7 +139,7 @@
     </RelativeLayout>
     <View
         android:id="@+id/separator_logout"
-        android:background="@color/channels_profile_separator"
+        android:background="?attr/channelsColorProfileSeparator"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         android:layout_below="@+id/remove_acc"/>
@@ -146,7 +152,9 @@
         android:paddingBottom="16dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/separator_logout">
+        android:layout_below="@+id/separator_logout"
+        android:paddingHorizontal="4dp"
+        android:paddingVertical="16dp">
         <TextView
             android:textSize="18sp"
             android:textColor="#e63b29"

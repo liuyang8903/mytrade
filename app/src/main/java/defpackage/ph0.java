@@ -1,40 +1,26 @@
 package defpackage;
 
-import android.graphics.Rect;
-import android.text.method.TransformationMethod;
-import android.view.View;
-import androidx.emoji2.text.e;
+import android.graphics.drawable.Drawable;
+import android.util.Property;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class ph0 implements TransformationMethod {
-    private final TransformationMethod m;
+public class ph0 extends Property {
+    public static final Property a = new ph0();
 
-    ph0(TransformationMethod transformationMethod) {
-        this.m = transformationMethod;
+    private ph0() {
+        super(Integer.class, "drawableAlphaCompat");
     }
 
-    public TransformationMethod a() {
-        return this.m;
+    @Override // android.util.Property
+    /* renamed from: a, reason: merged with bridge method [inline-methods] */
+    public Integer get(Drawable drawable) {
+        return Integer.valueOf(drawable.getAlpha());
     }
 
-    @Override // android.text.method.TransformationMethod
-    public CharSequence getTransformation(CharSequence charSequence, View view) {
-        if (view.isInEditMode()) {
-            return charSequence;
-        }
-        TransformationMethod transformationMethod = this.m;
-        if (transformationMethod != null) {
-            charSequence = transformationMethod.getTransformation(charSequence, view);
-        }
-        return (charSequence == null || e.c().e() != 1) ? charSequence : e.c().p(charSequence);
-    }
-
-    @Override // android.text.method.TransformationMethod
-    public void onFocusChanged(View view, CharSequence charSequence, boolean z, int i, Rect rect) {
-        TransformationMethod transformationMethod = this.m;
-        if (transformationMethod != null) {
-            transformationMethod.onFocusChanged(view, charSequence, z, i, rect);
-        }
+    @Override // android.util.Property
+    /* renamed from: b, reason: merged with bridge method [inline-methods] */
+    public void set(Drawable drawable, Integer num) {
+        drawable.setAlpha(num.intValue());
     }
 }

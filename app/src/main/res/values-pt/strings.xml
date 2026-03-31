@@ -71,6 +71,7 @@
     <string name="auth_ban">Falha na autorização: acesso bloqueado</string>
     <string name="auth_failed">Falha na autorização</string>
     <string name="auth_invalid_password">Falha na autorização: senha inválida</string>
+    <string name="authorized_in">Authorized broker: %1$s</string>
     <string name="auto_demo_account_desc">Você receberá automaticamente uma conta anônima</string>
     <string name="auto_demo_account_title">Iniciar sem registro</string>
     <string name="auto_demo_wait_desc">Os servidores ainda estão carregando, uma conta será criada após o carregamento</string>
@@ -96,7 +97,7 @@
     <string name="call_notification_answer_video_action">Vídeo</string>
     <string name="call_notification_decline_action">Recusar</string>
     <string name="call_notification_hang_up_action">Desligar</string>
-    <string name="call_notification_incoming_text">Chamada recebida</string>
+    <string name="call_notification_incoming_text">Alguém está ligando</string>
     <string name="call_notification_ongoing_text">Chamada em andamento</string>
     <string name="call_notification_screening_text">Filtrando uma ligação recebida</string>
     <string name="cancel">Cancelado</string>
@@ -559,6 +560,7 @@
     <string name="no_messages_title">MetaQuotes ID é usado para receber notificações dos serviços MetaQuotes ao seu terminal móvel MetaTrader 5. \nElas serão entregues de imediato, não se perdem no caminho e caem diretamente no terminal móvel instalado no seu dispositivo.</string>
     <string name="no_positions">Não há ordens e posições abertas</string>
     <string name="no_tradable_symbols">Não há símbolos adicionados à Observação do Mercado que possam ser negociados.</string>
+    <string name="non_regulated">Non-regulated</string>
     <string name="not_registered">Não registrado</string>
     <string name="object_add_limit">Não é possível incluir mais de %1$d objetos na janela de gráfico</string>
     <string name="object_add_title">Adicionar objeto</string>
@@ -740,6 +742,8 @@
     <string name="register">Registrar-se</string>
     <string name="register_failed">Registro mal sucedido</string>
     <string name="registration_button">Registrar-se</string>
+    <string name="regulated_in">Regulation: %1$s</string>
+    <string name="regulation_status">Estado</string>
     <string name="regulator_info">Regulamento</string>
     <string name="reject">Rejeitar</string>
     <string name="remove">Remover</string>

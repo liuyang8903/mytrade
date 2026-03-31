@@ -1,113 +1,182 @@
 package defpackage;
 
-import android.os.Handler;
-import android.os.Process;
+import android.content.Context;
+import android.util.Log;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.nio.channels.Channels;
+import java.nio.channels.FileChannel;
+import java.nio.channels.ReadableByteChannel;
 import java.util.concurrent.Callable;
-import java.util.concurrent.ExecutionException;
-import java.util.concurrent.Executor;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.LinkedBlockingDeque;
-import java.util.concurrent.ThreadFactory;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
-import java.util.concurrent.TimeoutException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-abstract class i42 {
+public final class i42 implements hw2, ee0 {
+    private final Context m;
+    private final String n;
+    private final File o;
+    private final Callable p;
+    private final int q;
+    private final hw2 r;
+    private zb0 s;
+    private boolean t;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a implements ThreadFactory {
-        private String a;
-        private int b;
-
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        /* renamed from: i42$a$a, reason: collision with other inner class name */
-        private static class C0102a extends Thread {
-            private final int m;
-
-            C0102a(Runnable runnable, String str, int i) {
-                super(runnable, str);
-                this.m = i;
-            }
-
-            @Override // java.lang.Thread, java.lang.Runnable
-            public void run() {
-                Process.setThreadPriority(this.m);
-                super.run();
-            }
-        }
-
-        a(String str, int i) {
-            this.a = str;
-            this.b = i;
-        }
-
-        @Override // java.util.concurrent.ThreadFactory
-        public Thread newThread(Runnable runnable) {
-            return new C0102a(runnable, this.a, this.b);
-        }
+    public i42(Context context, String str, File file, Callable callable, int i, hw2 hw2Var) {
+        k61.e(context, "context");
+        k61.e(hw2Var, "delegate");
+        this.m = context;
+        this.n = str;
+        this.o = file;
+        this.p = callable;
+        this.q = i;
+        this.r = hw2Var;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class b implements Runnable {
-        private Callable m;
-        private t50 n;
-        private Handler o;
-
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-        class a implements Runnable {
-            final /* synthetic */ t50 m;
-            final /* synthetic */ Object n;
-
-            a(t50 t50Var, Object obj) {
-                this.m = t50Var;
-                this.n = obj;
+    private final void c(File file, boolean z) {
+        ReadableByteChannel newChannel;
+        if (this.n != null) {
+            newChannel = Channels.newChannel(this.m.getAssets().open(this.n));
+        } else if (this.o != null) {
+            newChannel = new FileInputStream(this.o).getChannel();
+        } else {
+            Callable callable = this.p;
+            if (callable == null) {
+                throw new IllegalStateException("copyFromAssetPath, copyFromFile and copyFromInputStream are all null!");
             }
-
-            @Override // java.lang.Runnable
-            public void run() {
-                this.m.accept(this.n);
-            }
-        }
-
-        b(Handler handler, Callable callable, t50 t50Var) {
-            this.m = callable;
-            this.n = t50Var;
-            this.o = handler;
-        }
-
-        @Override // java.lang.Runnable
-        public void run() {
-            Object obj;
             try {
-                obj = this.m.call();
-            } catch (Exception unused) {
-                obj = null;
+                newChannel = Channels.newChannel((InputStream) callable.call());
+            } catch (Exception e) {
+                throw new IOException("inputStreamCallable exception on call", e);
             }
-            this.o.post(new a(this.n, obj));
         }
+        File createTempFile = File.createTempFile("room-copy-helper", ".tmp", this.m.getCacheDir());
+        createTempFile.deleteOnExit();
+        FileChannel channel = new FileOutputStream(createTempFile).getChannel();
+        k61.b(channel);
+        hp0.a(newChannel, channel);
+        File parentFile = file.getParentFile();
+        if (parentFile != null && !parentFile.exists() && !parentFile.mkdirs()) {
+            throw new IOException("Failed to create directories for " + file.getAbsolutePath());
+        }
+        k61.b(createTempFile);
+        e(createTempFile, z);
+        if (createTempFile.renameTo(file)) {
+            return;
+        }
+        throw new IOException("Failed to move intermediate file (" + createTempFile.getAbsolutePath() + ") to destination (" + file.getAbsolutePath() + ").");
     }
 
-    static ThreadPoolExecutor a(String str, int i, int i2) {
-        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(0, 1, i2, TimeUnit.MILLISECONDS, new LinkedBlockingDeque(), new a(str, i));
-        threadPoolExecutor.allowCoreThreadTimeOut(true);
-        return threadPoolExecutor;
+    private final void e(File file, boolean z) {
+        zb0 zb0Var = this.s;
+        if (zb0Var == null) {
+            k61.r("databaseConfiguration");
+            zb0Var = null;
+        }
+        zb0Var.getClass();
     }
 
-    static void b(Executor executor, Callable callable, t50 t50Var) {
-        executor.execute(new b(ji.a(), callable, t50Var));
-    }
-
-    static Object c(ExecutorService executorService, Callable callable, int i) {
+    private final void j(boolean z) {
+        String databaseName = getDatabaseName();
+        if (databaseName == null) {
+            throw new IllegalStateException("Required value was null.");
+        }
+        File databasePath = this.m.getDatabasePath(databaseName);
+        zb0 zb0Var = this.s;
+        zb0 zb0Var2 = null;
+        if (zb0Var == null) {
+            k61.r("databaseConfiguration");
+            zb0Var = null;
+        }
+        i62 i62Var = new i62(databaseName, this.m.getFilesDir(), zb0Var.v);
         try {
-            return executorService.submit(callable).get(i, TimeUnit.MILLISECONDS);
-        } catch (InterruptedException e) {
-            throw e;
-        } catch (ExecutionException e2) {
-            throw new RuntimeException(e2);
-        } catch (TimeoutException unused) {
-            throw new InterruptedException("timeout");
+            i62.c(i62Var, false, 1, null);
+            if (!databasePath.exists()) {
+                try {
+                    k61.b(databasePath);
+                    c(databasePath, z);
+                    i62Var.d();
+                    return;
+                } catch (IOException e) {
+                    throw new RuntimeException("Unable to copy database file.", e);
+                }
+            }
+            try {
+                k61.b(databasePath);
+                int e2 = eb0.e(databasePath);
+                if (e2 == this.q) {
+                    i62Var.d();
+                    return;
+                }
+                zb0 zb0Var3 = this.s;
+                if (zb0Var3 == null) {
+                    k61.r("databaseConfiguration");
+                } else {
+                    zb0Var2 = zb0Var3;
+                }
+                if (zb0Var2.e(e2, this.q)) {
+                    i62Var.d();
+                    return;
+                }
+                if (this.m.deleteDatabase(databaseName)) {
+                    try {
+                        c(databasePath, z);
+                        b83 b83Var = b83.a;
+                    } catch (IOException e3) {
+                        Log.w("ROOM", "Unable to copy database file.", e3);
+                    }
+                } else {
+                    Log.w("ROOM", "Failed to delete database file (" + databaseName + ") for a copy destructive migration.");
+                }
+                i62Var.d();
+                return;
+            } catch (IOException e4) {
+                Log.w("ROOM", "Unable to read database version.", e4);
+                i62Var.d();
+                return;
+            }
+        } catch (Throwable th) {
+            i62Var.d();
+            throw th;
         }
+        i62Var.d();
+        throw th;
+    }
+
+    @Override // defpackage.hw2
+    public fw2 O() {
+        if (!this.t) {
+            j(true);
+            this.t = true;
+        }
+        return b().O();
+    }
+
+    @Override // defpackage.ee0
+    public hw2 b() {
+        return this.r;
+    }
+
+    @Override // defpackage.hw2, java.io.Closeable, java.lang.AutoCloseable
+    public synchronized void close() {
+        b().close();
+        this.t = false;
+    }
+
+    public final void g(zb0 zb0Var) {
+        k61.e(zb0Var, "databaseConfiguration");
+        this.s = zb0Var;
+    }
+
+    @Override // defpackage.hw2
+    public String getDatabaseName() {
+        return b().getDatabaseName();
+    }
+
+    @Override // defpackage.hw2
+    public void setWriteAheadLoggingEnabled(boolean z) {
+        b().setWriteAheadLoggingEnabled(z);
     }
 }

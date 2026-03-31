@@ -221,7 +221,6 @@
                     <LinearLayout
                         android:orientation="vertical"
                         android:id="@+id/modify_row"
-                        android:background="@color/hint_background"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content">
                         <View
@@ -240,7 +239,6 @@
                     <LinearLayout
                         android:orientation="vertical"
                         android:id="@+id/market_hint"
-                        android:background="@color/hint_background"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content">
                         <View

@@ -10,7 +10,7 @@ import android.graphics.Typeface;
 import android.opengl.GLES20;
 import android.opengl.GLSurfaceView;
 import android.util.DisplayMetrics;
-import defpackage.ir2;
+import defpackage.u33;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.IntBuffer;
@@ -19,7 +19,7 @@ import javax.microedition.khronos.opengles.GL10;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Journal;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChartRenderer implements GLSurfaceView.Renderer {
     private int f;
@@ -31,7 +31,7 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
     private a g = null;
     private volatile Context h = null;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class a {
         public final String a;
         public final ByteBuffer b;
@@ -90,8 +90,8 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
             Canvas canvas = new Canvas(createBitmap);
             canvas.drawARGB(0, 0, 0, 0);
             float ascent = d.ascent();
-            float f3 = 2.0f;
             int i2 = 0;
+            float f3 = 2.0f;
             while (i2 < 75) {
                 if (bArr[i2] + f3 > iArr[0]) {
                     ascent -= descent;
@@ -131,11 +131,11 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
     }
 
     private Bitmap c(int i, int i2) {
-        int b = 1 << (ir2.b(i2) + 1);
+        int b = 1 << (u33.b(i2) + 1);
         if (b > i2) {
             i2 = b;
         }
-        int b2 = 1 << (ir2.b(i) + 1);
+        int b2 = 1 << (u33.b(i) + 1);
         if (b2 > i) {
             i = b2;
         }
@@ -149,10 +149,12 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
     private native boolean drawFrame();
 
     private boolean e(float f, byte[] bArr, int[] iArr) {
+        boolean z;
         int i = this.d;
         if (i < 64) {
             return false;
         }
+        boolean z2 = true;
         int log = ((int) ((Math.log(i) - Math.log(64.0d)) / Math.log(2.0d))) + 1;
         float[] fArr = new float[log];
         float[] fArr2 = new float[log];
@@ -172,7 +174,14 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
             if (fArr2[i3] * f3 >= f2) {
                 float f4 = fArr2[i4] - 2.0f;
                 float f5 = f3 - f;
-                for (float f6 : bArr) {
+                int length = bArr.length;
+                int i5 = 0;
+                while (true) {
+                    z = z2;
+                    if (i5 >= length) {
+                        break;
+                    }
+                    float f6 = bArr[i5];
                     f4 -= f6;
                     if (f4 < 0.0f) {
                         f4 = (fArr2[i4] - f6) - 2.0f;
@@ -181,20 +190,25 @@ public class ChartRenderer implements GLSurfaceView.Renderer {
                             break;
                         }
                     }
+                    i5++;
+                    z2 = z ? 1 : 0;
                 }
                 if (f5 > 0.0f && f4 > 0.0f) {
                     iArr[0] = (int) fArr2[i4];
-                    iArr[1] = (int) fArr[i3];
-                    return true;
+                    iArr[z ? 1 : 0] = (int) fArr[i3];
+                    return z;
                 }
+            } else {
+                z = z2;
             }
             if (i4 < i3) {
                 i4++;
             } else {
                 i3++;
             }
+            z2 = z;
         }
-        iArr[1] = 0;
+        iArr[z2 ? 1 : 0] = 0;
         iArr[0] = 0;
         return false;
     }

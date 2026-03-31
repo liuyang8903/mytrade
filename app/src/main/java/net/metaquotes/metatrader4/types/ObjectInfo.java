@@ -2,25 +2,25 @@ package net.metaquotes.metatrader4.types;
 
 import android.content.Context;
 import android.content.res.Resources;
-import defpackage.np1;
+import defpackage.mx1;
 import java.io.Serializable;
 import java.util.List;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.MQString;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ObjectInfo implements Serializable {
     public int color;
     public List<Level> levels;
-    public np1 m;
+    public mx1 m;
     public String name;
     public int[] periods;
     public String symbol;
     public int type;
     public int width;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class Level implements Serializable {
         public int color;
         public double level;
@@ -48,7 +48,7 @@ public class ObjectInfo implements Serializable {
             mQString.e();
         }
         this.periods = iArr;
-        this.m = np1.k(i, bArr);
+        this.m = mx1.k(i, bArr);
     }
 
     public static String b(Context context, int i) {
@@ -152,11 +152,11 @@ public class ObjectInfo implements Serializable {
     }
 
     public byte[] a() {
-        np1 np1Var = this.m;
-        if (np1Var == null) {
+        mx1 mx1Var = this.m;
+        if (mx1Var == null) {
             return null;
         }
-        return np1Var.j();
+        return mx1Var.j();
     }
 
     public final boolean d() {

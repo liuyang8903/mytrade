@@ -1,43 +1,68 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
-import com.google.android.gms.common.moduleinstall.ModuleInstallStatusUpdate;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class q73 implements Parcelable.Creator {
-    @Override // android.os.Parcelable.Creator
-    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
-        int L = y72.L(parcel);
-        Long l = null;
-        Long l2 = null;
-        int i = 0;
-        int i2 = 0;
-        int i3 = 0;
-        while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            int v = y72.v(C);
-            if (v == 1) {
-                i = y72.E(parcel, C);
-            } else if (v == 2) {
-                i2 = y72.E(parcel, C);
-            } else if (v == 3) {
-                l = y72.H(parcel, C);
-            } else if (v == 4) {
-                l2 = y72.H(parcel, C);
-            } else if (v != 5) {
-                y72.K(parcel, C);
-            } else {
-                i3 = y72.E(parcel, C);
-            }
+final class q73 implements or0 {
+    private final f90 m;
+    private final Object n;
+    private final bw0 o;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a extends nw2 implements bw0 {
+        int n;
+        /* synthetic */ Object o;
+        final /* synthetic */ or0 p;
+
+        /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+        a(or0 or0Var, s80 s80Var) {
+            super(2, s80Var);
+            this.p = or0Var;
         }
-        y72.u(parcel, L);
-        return new ModuleInstallStatusUpdate(i, i2, l, l2, i3);
+
+        @Override // defpackage.hc
+        public final s80 create(Object obj, s80 s80Var) {
+            a aVar = new a(this.p, s80Var);
+            aVar.o = obj;
+            return aVar;
+        }
+
+        @Override // defpackage.hc
+        public final Object invokeSuspend(Object obj) {
+            Object e = l61.e();
+            int i = this.n;
+            if (i == 0) {
+                bf2.b(obj);
+                Object obj2 = this.o;
+                or0 or0Var = this.p;
+                this.n = 1;
+                if (or0Var.a(obj2, this) == e) {
+                    return e;
+                }
+            } else {
+                if (i != 1) {
+                    throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                }
+                bf2.b(obj);
+            }
+            return b83.a;
+        }
+
+        @Override // defpackage.bw0
+        /* renamed from: o, reason: merged with bridge method [inline-methods] */
+        public final Object invoke(Object obj, s80 s80Var) {
+            return ((a) create(obj, s80Var)).invokeSuspend(b83.a);
+        }
     }
 
-    @Override // android.os.Parcelable.Creator
-    public final /* synthetic */ Object[] newArray(int i) {
-        return new ModuleInstallStatusUpdate[i];
+    public q73(or0 or0Var, f90 f90Var) {
+        this.m = f90Var;
+        this.n = g13.g(f90Var);
+        this.o = new a(or0Var, null);
+    }
+
+    @Override // defpackage.or0
+    public Object a(Object obj, s80 s80Var) {
+        Object b = kk.b(this.m, obj, this.n, this.o, s80Var);
+        return b == l61.e() ? b : b83.a;
     }
 }

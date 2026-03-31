@@ -1,42 +1,18 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-public final class aa2 extends f20 {
-    private final String f;
-    private final f52 g;
-
-    public aa2(String str, f52 f52Var) {
-        v11.e(str, "keyword");
-        v11.e(f52Var, "callback");
-        this.f = str;
-        this.g = f52Var;
-    }
-
-    public final f52 a() {
-        return this.g;
-    }
-
-    public final String b() {
-        return this.f;
-    }
-
-    public boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof aa2)) {
-            return false;
-        }
-        aa2 aa2Var = (aa2) obj;
-        return v11.a(this.f, aa2Var.f) && v11.a(this.g, aa2Var.g);
-    }
-
-    public int hashCode() {
-        return (this.f.hashCode() * 31) + this.g.hashCode();
-    }
-
-    public String toString() {
-        return "SearchFriendsCommand(keyword=" + this.f + ", callback=" + this.g + ")";
-    }
+public abstract class aa2 {
+    public static final int a = 2131165206;
+    public static final int b = 2131165207;
+    public static final int c = 2131165225;
+    public static final int d = 2131165226;
+    public static final int e = 2131165238;
+    public static final int f = 2131165239;
+    public static final int g = 2131165243;
+    public static final int h = 2131165244;
+    public static final int i = 2131165245;
+    public static final int j = 2131166279;
+    public static final int k = 2131166280;
+    public static final int l = 2131166282;
+    public static final int m = 2131166283;
 }

@@ -1,26 +1,15 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.List;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class le0 extends oi {
-    private final ke0 m;
+public interface le0 {
+    List a(String str);
 
-    public le0(ke0 ke0Var) {
-        this.m = ke0Var;
-    }
+    boolean b(String str);
 
-    @Override // defpackage.pi
-    public void a(Throwable th) {
-        this.m.h();
-    }
+    void c(he0 he0Var);
 
-    @Override // defpackage.lr0
-    public /* bridge */ /* synthetic */ Object g(Object obj) {
-        a((Throwable) obj);
-        return qu2.a;
-    }
-
-    public String toString() {
-        return "DisposeOnCancel[" + this.m + ']';
-    }
+    boolean d(String str);
 }

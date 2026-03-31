@@ -1,12 +1,12 @@
 package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
-import defpackage.ji2;
+import defpackage.eu2;
 import java.util.List;
 import net.metaquotes.metatrader4.types.NewsCategory;
 import net.metaquotes.metatrader4.types.NewsMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TerminalNews extends TerminalHistory {
     public TerminalNews(Context context) {
@@ -59,13 +59,13 @@ public class TerminalNews extends TerminalHistory {
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalHistory, net.metaquotes.metatrader4.terminal.TerminalTrade, net.metaquotes.metatrader4.terminal.TerminalSelected, net.metaquotes.metatrader4.terminal.TerminalSymbols, net.metaquotes.metatrader4.terminal.TerminalNetwork
     public boolean s(String str, long j) {
-        StringBuilder n;
-        if (!super.s(str, j) || (n = ji2.n(str)) == null) {
+        StringBuilder m;
+        if (!super.s(str, j) || (m = eu2.m(str)) == null) {
             return false;
         }
-        n.append(j);
-        n.append(".dat");
-        return newsBaseInitialize(n.toString());
+        m.append(j);
+        m.append(".dat");
+        return newsBaseInitialize(m.toString());
     }
 
     public native void setReaded(long j);

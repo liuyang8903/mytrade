@@ -5,16 +5,16 @@ import android.os.Build;
 import android.os.StrictMode;
 import com.google.firebase.components.ComponentRegistrar;
 import com.google.firebase.concurrent.ExecutorsRegistrar;
-import defpackage.bu2;
-import defpackage.gf;
-import defpackage.lb;
-import defpackage.n30;
-import defpackage.oy1;
-import defpackage.s61;
-import defpackage.sz1;
-import defpackage.t30;
-import defpackage.u51;
-import defpackage.z30;
+import defpackage.c92;
+import defpackage.j73;
+import defpackage.l40;
+import defpackage.pb;
+import defpackage.pf;
+import defpackage.r40;
+import defpackage.rb1;
+import defpackage.sa1;
+import defpackage.x40;
+import defpackage.z72;
 import java.util.Arrays;
 import java.util.List;
 import java.util.concurrent.Executor;
@@ -23,36 +23,36 @@ import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ThreadFactory;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @SuppressLint({"ThreadPoolCreation"})
 /* loaded from: classes.dex */
 public class ExecutorsRegistrar implements ComponentRegistrar {
-    static final u51 a = new u51(new oy1() { // from class: mk0
-        @Override // defpackage.oy1
+    static final sa1 a = new sa1(new z72() { // from class: an0
+        @Override // defpackage.z72
         public final Object get() {
             ScheduledExecutorService m;
             m = ExecutorsRegistrar.m(Executors.newFixedThreadPool(4, ExecutorsRegistrar.k("Firebase Background", 10, ExecutorsRegistrar.i())));
             return m;
         }
     });
-    static final u51 b = new u51(new oy1() { // from class: nk0
-        @Override // defpackage.oy1
+    static final sa1 b = new sa1(new z72() { // from class: bn0
+        @Override // defpackage.z72
         public final Object get() {
             ScheduledExecutorService m;
             m = ExecutorsRegistrar.m(Executors.newFixedThreadPool(Math.max(2, Runtime.getRuntime().availableProcessors()), ExecutorsRegistrar.k("Firebase Lite", 0, ExecutorsRegistrar.l())));
             return m;
         }
     });
-    static final u51 c = new u51(new oy1() { // from class: ok0
-        @Override // defpackage.oy1
+    static final sa1 c = new sa1(new z72() { // from class: cn0
+        @Override // defpackage.z72
         public final Object get() {
             ScheduledExecutorService m;
             m = ExecutorsRegistrar.m(Executors.newCachedThreadPool(ExecutorsRegistrar.j("Firebase Blocking", 11)));
             return m;
         }
     });
-    static final u51 d = new u51(new oy1() { // from class: pk0
-        @Override // defpackage.oy1
+    static final sa1 d = new sa1(new z72() { // from class: dn0
+        @Override // defpackage.z72
         public final Object get() {
             ScheduledExecutorService newSingleThreadScheduledExecutor;
             newSingleThreadScheduledExecutor = Executors.newSingleThreadScheduledExecutor(ExecutorsRegistrar.j("Firebase Scheduler", 0));
@@ -60,26 +60,24 @@ public class ExecutorsRegistrar implements ComponentRegistrar {
         }
     });
 
-    public static /* synthetic */ ScheduledExecutorService a(t30 t30Var) {
+    public static /* synthetic */ ScheduledExecutorService a(r40 r40Var) {
         return (ScheduledExecutorService) b.get();
     }
 
-    public static /* synthetic */ ScheduledExecutorService e(t30 t30Var) {
+    public static /* synthetic */ ScheduledExecutorService e(r40 r40Var) {
         return (ScheduledExecutorService) c.get();
     }
 
-    public static /* synthetic */ ScheduledExecutorService g(t30 t30Var) {
+    public static /* synthetic */ ScheduledExecutorService g(r40 r40Var) {
         return (ScheduledExecutorService) a.get();
     }
 
     private static StrictMode.ThreadPolicy i() {
         StrictMode.ThreadPolicy.Builder detectNetwork = new StrictMode.ThreadPolicy.Builder().detectNetwork();
         int i = Build.VERSION.SDK_INT;
-        if (i >= 23) {
-            detectNetwork.detectResourceMismatches();
-            if (i >= 26) {
-                detectNetwork.detectUnbufferedIo();
-            }
+        detectNetwork.detectResourceMismatches();
+        if (i >= 26) {
+            detectNetwork.detectUnbufferedIo();
         }
         return detectNetwork.penaltyLog().build();
     }
@@ -103,26 +101,26 @@ public class ExecutorsRegistrar implements ComponentRegistrar {
 
     @Override // com.google.firebase.components.ComponentRegistrar
     public List getComponents() {
-        return Arrays.asList(n30.d(sz1.a(lb.class, ScheduledExecutorService.class), sz1.a(lb.class, ExecutorService.class), sz1.a(lb.class, Executor.class)).f(new z30() { // from class: qk0
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return ExecutorsRegistrar.g(t30Var);
+        return Arrays.asList(l40.d(c92.a(pb.class, ScheduledExecutorService.class), c92.a(pb.class, ExecutorService.class), c92.a(pb.class, Executor.class)).f(new x40() { // from class: en0
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return ExecutorsRegistrar.g(r40Var);
             }
-        }).d(), n30.d(sz1.a(gf.class, ScheduledExecutorService.class), sz1.a(gf.class, ExecutorService.class), sz1.a(gf.class, Executor.class)).f(new z30() { // from class: rk0
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return ExecutorsRegistrar.e(t30Var);
+        }).d(), l40.d(c92.a(pf.class, ScheduledExecutorService.class), c92.a(pf.class, ExecutorService.class), c92.a(pf.class, Executor.class)).f(new x40() { // from class: fn0
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return ExecutorsRegistrar.e(r40Var);
             }
-        }).d(), n30.d(sz1.a(s61.class, ScheduledExecutorService.class), sz1.a(s61.class, ExecutorService.class), sz1.a(s61.class, Executor.class)).f(new z30() { // from class: sk0
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                return ExecutorsRegistrar.a(t30Var);
+        }).d(), l40.d(c92.a(rb1.class, ScheduledExecutorService.class), c92.a(rb1.class, ExecutorService.class), c92.a(rb1.class, Executor.class)).f(new x40() { // from class: gn0
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                return ExecutorsRegistrar.a(r40Var);
             }
-        }).d(), n30.c(sz1.a(bu2.class, Executor.class)).f(new z30() { // from class: tk0
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
+        }).d(), l40.c(c92.a(j73.class, Executor.class)).f(new x40() { // from class: hn0
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
                 Executor executor;
-                executor = zt2.INSTANCE;
+                executor = h73.INSTANCE;
                 return executor;
             }
         }).d());

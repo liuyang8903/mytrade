@@ -1,7 +1,7 @@
 package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
-import defpackage.ji2;
+import defpackage.eu2;
 import java.io.File;
 import java.util.List;
 import net.metaquotes.metatrader4.tools.MQString;
@@ -12,7 +12,7 @@ import net.metaquotes.metatrader4.types.TradeInfoRecord;
 import net.metaquotes.metatrader4.types.TradeRecord;
 import net.metaquotes.metatrader4.types.TradeTransaction;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalTrade extends TerminalSelected {
     protected TerminalTrade(Context context) {
@@ -37,11 +37,11 @@ public abstract class TerminalTrade extends TerminalSelected {
         if (!super.D(str, j)) {
             return false;
         }
-        StringBuilder r = ji2.r(str, j);
-        if (r == null) {
+        StringBuilder q = eu2.q(str, j);
+        if (q == null) {
             return true;
         }
-        ji2.b(new File(r.toString()));
+        eu2.b(new File(q.toString()));
         return true;
     }
 
@@ -57,8 +57,8 @@ public abstract class TerminalTrade extends TerminalSelected {
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalSelected, net.metaquotes.metatrader4.terminal.TerminalSymbols, net.metaquotes.metatrader4.terminal.TerminalNetwork
     public boolean s(String str, long j) {
-        StringBuilder r;
-        return super.s(str, j) && (r = ji2.r(str, j)) != null && loadBase(r.toString());
+        StringBuilder q;
+        return super.s(str, j) && (q = eu2.q(str, j)) != null && loadBase(q.toString());
     }
 
     public final native boolean setCustomTradePeriod(long j, long j2, boolean z);

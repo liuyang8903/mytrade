@@ -8,10 +8,10 @@ import android.graphics.Color;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.View;
-import defpackage.v22;
-import defpackage.z10;
+import defpackage.fc2;
+import defpackage.z20;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a0 {
     private static final ThreadLocal a = new ThreadLocal();
@@ -26,9 +26,9 @@ public abstract class a0 {
     private static final int[] j = new int[1];
 
     public static void a(View view, Context context) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(v22.A0);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(fc2.A0);
         try {
-            if (!obtainStyledAttributes.hasValue(v22.F0)) {
+            if (!obtainStyledAttributes.hasValue(fc2.F0)) {
                 Log.e("ThemeUtils", "View " + view.getClass() + " is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).");
             }
         } finally {
@@ -58,7 +58,7 @@ public abstract class a0 {
     }
 
     static int d(Context context, int i2, float f2) {
-        return z10.k(c(context, i2), Math.round(Color.alpha(r0) * f2));
+        return z20.k(c(context, i2), Math.round(Color.alpha(r0) * f2));
     }
 
     public static ColorStateList e(Context context, int i2) {

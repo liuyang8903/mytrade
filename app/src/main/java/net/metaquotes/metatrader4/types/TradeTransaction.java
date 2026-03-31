@@ -7,13 +7,13 @@ import android.os.Parcelable;
 import android.text.SpannableStringBuilder;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.ImageSpan;
-import defpackage.rz2;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.md3;
 import net.metaquotes.channels.ChatMessage;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.MQString;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class TradeTransaction implements Parcelable {
     public static final Parcelable.Creator<TradeTransaction> CREATOR = new a();
@@ -32,7 +32,7 @@ public class TradeTransaction implements Parcelable {
     public double y;
     public double z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Parcelable.Creator {
         a() {
         }
@@ -110,13 +110,13 @@ public class TradeTransaction implements Parcelable {
                             spannableStringBuilder.setSpan(new ForegroundColorSpan(resources.getColor(R.color.sell_text)), length, spannableStringBuilder.length(), 33);
                         }
                     }
-                    spannableStringBuilder.append((CharSequence) " ").append((CharSequence) yn2.r(rz2.a(tradeRecord.f), true));
+                    spannableStringBuilder.append((CharSequence) " ").append((CharSequence) c03.r(md3.a(tradeRecord.f), true));
                     spannableStringBuilder.append((CharSequence) " ").append((CharSequence) tradeRecord.a).append((CharSequence) " at ");
-                    spannableStringBuilder.append((CharSequence) yn2.n(tradeRecord.m, tradeRecord.b, 0));
+                    spannableStringBuilder.append((CharSequence) c03.n(tradeRecord.m, tradeRecord.b, 0));
                     spannableStringBuilder.append((CharSequence) "\nsl: ");
-                    spannableStringBuilder.append((CharSequence) yn2.n(tradeRecord.g, tradeRecord.b, 0));
+                    spannableStringBuilder.append((CharSequence) c03.n(tradeRecord.g, tradeRecord.b, 0));
                     spannableStringBuilder.append((CharSequence) " tp: ");
-                    spannableStringBuilder.append((CharSequence) yn2.n(tradeRecord.h, tradeRecord.b, 0));
+                    spannableStringBuilder.append((CharSequence) c03.n(tradeRecord.h, tradeRecord.b, 0));
                     break;
                 }
             case 68:
@@ -137,12 +137,12 @@ public class TradeTransaction implements Parcelable {
                             spannableStringBuilder2.setSpan(new ForegroundColorSpan(resources.getColor(R.color.sell_text)), length2, spannableStringBuilder2.length(), 33);
                         }
                     }
-                    spannableStringBuilder2.append((CharSequence) " ").append((CharSequence) yn2.r(rz2.a(tradeRecord2.f), true));
+                    spannableStringBuilder2.append((CharSequence) " ").append((CharSequence) c03.r(md3.a(tradeRecord2.f), true));
                     spannableStringBuilder2.append((CharSequence) " ").append((CharSequence) tradeRecord2.a).append((CharSequence) "\nsl: ");
-                    spannableStringBuilder2.append((CharSequence) yn2.n(tradeRecord2.g, tradeRecord2.b, 0));
+                    spannableStringBuilder2.append((CharSequence) c03.n(tradeRecord2.g, tradeRecord2.b, 0));
                     spannableStringBuilder2.append((CharSequence) " tp: ");
-                    spannableStringBuilder2.append((CharSequence) yn2.n(tradeRecord2.h, tradeRecord2.b, 0));
-                    spannableStringBuilder2.append((CharSequence) "\n").append((CharSequence) context.getString(R.string.order_is_closed, yn2.n(tradeRecord2.n, tradeRecord2.b, 0)));
+                    spannableStringBuilder2.append((CharSequence) c03.n(tradeRecord2.h, tradeRecord2.b, 0));
+                    spannableStringBuilder2.append((CharSequence) "\n").append((CharSequence) context.getString(R.string.order_is_closed, c03.n(tradeRecord2.n, tradeRecord2.b, 0)));
                     break;
                 }
             case 71:
@@ -238,22 +238,17 @@ public class TradeTransaction implements Parcelable {
         return true;
     }
 
-    @Override // android.os.Parcelable
-    public int describeContents() {
-        return 0;
-    }
-
-    public SpannableStringBuilder e(Context context, TradeRecord tradeRecord) {
+    public SpannableStringBuilder d(Context context, TradeRecord tradeRecord) {
         switch (this.r) {
             case 64:
             case 65:
             case 66:
             case 67:
                 SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder(TradeRecord.c(this.s));
-                spannableStringBuilder.append((CharSequence) " ").append((CharSequence) yn2.r(rz2.a(this.q), true));
-                spannableStringBuilder.append((CharSequence) " ").append((CharSequence) this.o).append((CharSequence) " at ").append((CharSequence) yn2.n(this.v, this.p, 0));
-                spannableStringBuilder.append((CharSequence) "\nsl: ").append((CharSequence) yn2.n(this.t, this.p, 0));
-                spannableStringBuilder.append((CharSequence) " tp: ").append((CharSequence) yn2.n(this.u, this.p, 0));
+                spannableStringBuilder.append((CharSequence) " ").append((CharSequence) c03.r(md3.a(this.q), true));
+                spannableStringBuilder.append((CharSequence) " ").append((CharSequence) this.o).append((CharSequence) " at ").append((CharSequence) c03.n(this.v, this.p, 0));
+                spannableStringBuilder.append((CharSequence) "\nsl: ").append((CharSequence) c03.n(this.t, this.p, 0));
+                spannableStringBuilder.append((CharSequence) " tp: ").append((CharSequence) c03.n(this.u, this.p, 0));
                 return spannableStringBuilder;
             case 68:
             case 69:
@@ -264,10 +259,10 @@ public class TradeTransaction implements Parcelable {
                 }
                 SpannableStringBuilder spannableStringBuilder2 = new SpannableStringBuilder("#");
                 spannableStringBuilder2.append((CharSequence) String.valueOf(this.m)).append((CharSequence) "\n").append((CharSequence) TradeRecord.c(tradeRecord.e)).append((CharSequence) " ");
-                spannableStringBuilder2.append((CharSequence) yn2.r(rz2.a(this.q), true));
-                spannableStringBuilder2.append((CharSequence) " ").append((CharSequence) this.o).append((CharSequence) " at ").append((CharSequence) yn2.n(this.v, this.p, 0));
-                spannableStringBuilder2.append((CharSequence) "\nsl: ").append((CharSequence) yn2.n(tradeRecord.g, this.p, 0));
-                spannableStringBuilder2.append((CharSequence) " tp: ").append((CharSequence) yn2.n(tradeRecord.h, this.p, 0));
+                spannableStringBuilder2.append((CharSequence) c03.r(md3.a(this.q), true));
+                spannableStringBuilder2.append((CharSequence) " ").append((CharSequence) this.o).append((CharSequence) " at ").append((CharSequence) c03.n(this.v, this.p, 0));
+                spannableStringBuilder2.append((CharSequence) "\nsl: ").append((CharSequence) c03.n(tradeRecord.g, this.p, 0));
+                spannableStringBuilder2.append((CharSequence) " tp: ").append((CharSequence) c03.n(tradeRecord.h, this.p, 0));
                 return spannableStringBuilder2;
             case 71:
                 if (tradeRecord == null) {
@@ -275,24 +270,24 @@ public class TradeTransaction implements Parcelable {
                 }
                 SpannableStringBuilder spannableStringBuilder3 = new SpannableStringBuilder("#");
                 spannableStringBuilder3.append((CharSequence) String.valueOf(this.m)).append((CharSequence) "\n").append((CharSequence) TradeRecord.c(tradeRecord.e)).append((CharSequence) " ");
-                spannableStringBuilder3.append((CharSequence) yn2.r(rz2.a(tradeRecord.f), true));
+                spannableStringBuilder3.append((CharSequence) c03.r(md3.a(tradeRecord.f), true));
                 spannableStringBuilder3.append((CharSequence) " ").append((CharSequence) this.o);
                 if (tradeRecord.e <= 1) {
-                    spannableStringBuilder3.append((CharSequence) " at ").append((CharSequence) yn2.n(tradeRecord.m, this.p, 0));
+                    spannableStringBuilder3.append((CharSequence) " at ").append((CharSequence) c03.n(tradeRecord.m, this.p, 0));
                 } else {
-                    spannableStringBuilder3.append((CharSequence) "\nprice: ").append((CharSequence) yn2.n(tradeRecord.m, this.p, 0));
+                    spannableStringBuilder3.append((CharSequence) "\nprice: ").append((CharSequence) c03.n(tradeRecord.m, this.p, 0));
                     spannableStringBuilder3.append((CharSequence) " -> ");
                     spannableStringBuilder3.setSpan(new ImageSpan(context, R.drawable.ic_text_arrow, 1), spannableStringBuilder3.length() - 3, spannableStringBuilder3.length() - 1, 33);
-                    spannableStringBuilder3.append((CharSequence) yn2.n(this.v, this.p, 0));
+                    spannableStringBuilder3.append((CharSequence) c03.n(this.v, this.p, 0));
                 }
-                spannableStringBuilder3.append((CharSequence) "\nsl: ").append((CharSequence) yn2.n(tradeRecord.g, this.p, 0));
+                spannableStringBuilder3.append((CharSequence) "\nsl: ").append((CharSequence) c03.n(tradeRecord.g, this.p, 0));
                 spannableStringBuilder3.append((CharSequence) " -> ");
                 spannableStringBuilder3.setSpan(new ImageSpan(context, R.drawable.ic_text_arrow, 1), spannableStringBuilder3.length() - 3, spannableStringBuilder3.length() - 1, 33);
-                spannableStringBuilder3.append((CharSequence) yn2.n(this.t, this.p, 0));
-                spannableStringBuilder3.append((CharSequence) "\ntp: ").append((CharSequence) yn2.n(tradeRecord.h, this.p, 0));
+                spannableStringBuilder3.append((CharSequence) c03.n(this.t, this.p, 0));
+                spannableStringBuilder3.append((CharSequence) "\ntp: ").append((CharSequence) c03.n(tradeRecord.h, this.p, 0));
                 spannableStringBuilder3.append((CharSequence) " -> ");
                 spannableStringBuilder3.setSpan(new ImageSpan(context, R.drawable.ic_text_arrow, 1), spannableStringBuilder3.length() - 3, spannableStringBuilder3.length() - 1, 33);
-                spannableStringBuilder3.append((CharSequence) yn2.n(this.u, this.p, 0));
+                spannableStringBuilder3.append((CharSequence) c03.n(this.u, this.p, 0));
                 return spannableStringBuilder3;
             case 72:
             default:
@@ -304,6 +299,11 @@ public class TradeTransaction implements Parcelable {
         }
     }
 
+    @Override // android.os.Parcelable
+    public int describeContents() {
+        return 0;
+    }
+
     public String toString() {
         String str = this.o;
         if (str == null) {
@@ -313,7 +313,7 @@ public class TradeTransaction implements Parcelable {
         sb.append(", ");
         sb.append(TradeRecord.c(this.s));
         sb.append(" ");
-        yn2.u(sb, this.q, true);
+        c03.u(sb, this.q, true);
         return sb.toString();
     }
 

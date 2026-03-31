@@ -13,6 +13,7 @@
         android:layout_height="?android:attr/actionBarSize"
         android:src="@mipmap/ic_launcher"
         android:contentDescription="App icon"
+        android:paddingHorizontal="4dp"
         app:layout_constraintEnd_toStartOf="@+id/border"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"/>

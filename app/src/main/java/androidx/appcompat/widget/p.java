@@ -11,13 +11,13 @@ import android.os.LocaleList;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.TextView;
-import defpackage.bh0;
-import defpackage.u42;
-import defpackage.v22;
+import defpackage.fc2;
+import defpackage.oe2;
+import defpackage.oj0;
 import java.lang.ref.WeakReference;
 import java.util.Locale;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class p {
     private final TextView a;
@@ -34,7 +34,7 @@ class p {
     private Typeface l;
     private boolean m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         final /* synthetic */ TextView m;
         final /* synthetic */ Typeface n;
@@ -52,14 +52,14 @@ class p {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class c {
         static Locale a(String str) {
             return Locale.forLanguageTag(str);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class d {
         static LocaleList a(String str) {
             return LocaleList.forLanguageTags(str);
@@ -70,7 +70,7 @@ class p {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class e {
         static int a(TextView textView) {
             return textView.getAutoSizeStepGranularity();
@@ -89,7 +89,7 @@ class p {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class f {
         static Typeface a(Typeface typeface, int i, boolean z) {
             return Typeface.create(typeface, i, z);
@@ -107,18 +107,18 @@ class p {
 
     private void C(Context context, e0 e0Var) {
         String o;
-        this.j = e0Var.k(v22.f3, this.j);
+        this.j = e0Var.k(fc2.f3, this.j);
         int i = Build.VERSION.SDK_INT;
         if (i >= 28) {
-            int k = e0Var.k(v22.k3, -1);
+            int k = e0Var.k(fc2.o3, -1);
             this.k = k;
             if (k != -1) {
                 this.j &= 2;
             }
         }
-        int i2 = v22.j3;
-        if (!e0Var.s(i2) && !e0Var.s(v22.l3)) {
-            int i3 = v22.e3;
+        int i2 = fc2.n3;
+        if (!e0Var.s(i2) && !e0Var.s(fc2.p3)) {
+            int i3 = fc2.e3;
             if (e0Var.s(i3)) {
                 this.m = false;
                 int k2 = e0Var.k(i3, 1);
@@ -139,7 +139,7 @@ class p {
             return;
         }
         this.l = null;
-        int i4 = v22.l3;
+        int i4 = fc2.p3;
         if (e0Var.s(i4)) {
             i2 = i4;
         }
@@ -315,48 +315,43 @@ class p {
         return this.i.n();
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:101:0x020c  */
-    /* JADX WARN: Removed duplicated region for block: B:105:0x021d  */
-    /* JADX WARN: Removed duplicated region for block: B:111:0x0256  */
-    /* JADX WARN: Removed duplicated region for block: B:114:0x0264  */
-    /* JADX WARN: Removed duplicated region for block: B:117:0x0272  */
-    /* JADX WARN: Removed duplicated region for block: B:120:0x0280  */
-    /* JADX WARN: Removed duplicated region for block: B:123:0x028e  */
-    /* JADX WARN: Removed duplicated region for block: B:126:0x029c  */
-    /* JADX WARN: Removed duplicated region for block: B:129:0x02b9  */
-    /* JADX WARN: Removed duplicated region for block: B:132:0x02ca  */
-    /* JADX WARN: Removed duplicated region for block: B:135:0x02ef  */
-    /* JADX WARN: Removed duplicated region for block: B:142:0x031b  */
-    /* JADX WARN: Removed duplicated region for block: B:144:0x0322  */
-    /* JADX WARN: Removed duplicated region for block: B:147:0x032b  */
-    /* JADX WARN: Removed duplicated region for block: B:153:? A[RETURN, SYNTHETIC] */
-    /* JADX WARN: Removed duplicated region for block: B:155:0x0312  */
-    /* JADX WARN: Removed duplicated region for block: B:156:0x02da  */
-    /* JADX WARN: Removed duplicated region for block: B:157:0x02a9  */
-    /* JADX WARN: Removed duplicated region for block: B:158:0x0293  */
-    /* JADX WARN: Removed duplicated region for block: B:159:0x0285  */
-    /* JADX WARN: Removed duplicated region for block: B:160:0x0277  */
-    /* JADX WARN: Removed duplicated region for block: B:161:0x0269  */
-    /* JADX WARN: Removed duplicated region for block: B:162:0x025b  */
-    /* JADX WARN: Removed duplicated region for block: B:166:0x0103  */
-    /* JADX WARN: Removed duplicated region for block: B:170:0x00f3  */
-    /* JADX WARN: Removed duplicated region for block: B:28:0x00c8  */
-    /* JADX WARN: Removed duplicated region for block: B:39:0x00fe  */
-    /* JADX WARN: Removed duplicated region for block: B:41:0x0106  */
-    /* JADX WARN: Removed duplicated region for block: B:78:0x01a7  */
-    /* JADX WARN: Removed duplicated region for block: B:80:0x01ae  */
-    /* JADX WARN: Removed duplicated region for block: B:82:0x01b5  */
-    /* JADX WARN: Removed duplicated region for block: B:84:0x01bc A[ADDED_TO_REGION] */
-    /* JADX WARN: Removed duplicated region for block: B:88:0x01c5  */
-    /* JADX WARN: Removed duplicated region for block: B:93:0x01d9  */
-    /* JADX WARN: Removed duplicated region for block: B:95:0x01e0  */
+    /* JADX WARN: Removed duplicated region for block: B:100:0x0228  */
+    /* JADX WARN: Removed duplicated region for block: B:103:0x0239  */
+    /* JADX WARN: Removed duplicated region for block: B:106:0x025b  */
+    /* JADX WARN: Removed duplicated region for block: B:113:0x0281  */
+    /* JADX WARN: Removed duplicated region for block: B:115:0x0288  */
+    /* JADX WARN: Removed duplicated region for block: B:118:0x0291  */
+    /* JADX WARN: Removed duplicated region for block: B:124:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Removed duplicated region for block: B:126:0x027a  */
+    /* JADX WARN: Removed duplicated region for block: B:127:0x021c  */
+    /* JADX WARN: Removed duplicated region for block: B:128:0x020e  */
+    /* JADX WARN: Removed duplicated region for block: B:129:0x0200  */
+    /* JADX WARN: Removed duplicated region for block: B:130:0x01f2  */
+    /* JADX WARN: Removed duplicated region for block: B:131:0x01e4  */
+    /* JADX WARN: Removed duplicated region for block: B:132:0x01d6  */
+    /* JADX WARN: Removed duplicated region for block: B:135:0x00d1  */
+    /* JADX WARN: Removed duplicated region for block: B:28:0x00cc  */
+    /* JADX WARN: Removed duplicated region for block: B:30:0x00d4  */
+    /* JADX WARN: Removed duplicated region for block: B:41:0x010b  */
+    /* JADX WARN: Removed duplicated region for block: B:43:0x0111  */
+    /* JADX WARN: Removed duplicated region for block: B:48:0x0121  */
+    /* JADX WARN: Removed duplicated region for block: B:59:0x0146  */
+    /* JADX WARN: Removed duplicated region for block: B:64:0x0159  */
+    /* JADX WARN: Removed duplicated region for block: B:66:0x0160  */
+    /* JADX WARN: Removed duplicated region for block: B:76:0x019b  */
+    /* JADX WARN: Removed duplicated region for block: B:82:0x01d1  */
+    /* JADX WARN: Removed duplicated region for block: B:85:0x01df  */
+    /* JADX WARN: Removed duplicated region for block: B:88:0x01ed  */
+    /* JADX WARN: Removed duplicated region for block: B:91:0x01fb  */
+    /* JADX WARN: Removed duplicated region for block: B:94:0x0209  */
+    /* JADX WARN: Removed duplicated region for block: B:97:0x0217  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct code enable 'Show inconsistent code' option in preferences
     */
-    void m(android.util.AttributeSet r24, int r25) {
+    void m(android.util.AttributeSet r19, int r20) {
         /*
-            Method dump skipped, instructions count: 826
+            Method dump skipped, instructions count: 672
             To view this dump change 'Code comments level' option to 'DEBUG'
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.appcompat.widget.p.m(android.util.AttributeSet, int):void");
@@ -389,37 +384,20 @@ class p {
 
     void q(Context context, int i) {
         String o;
-        ColorStateList c2;
-        ColorStateList c3;
-        ColorStateList c4;
-        e0 t = e0.t(context, i, v22.c3);
-        int i2 = v22.n3;
+        e0 t = e0.t(context, i, fc2.c3);
+        int i2 = fc2.r3;
         if (t.s(i2)) {
             s(t.a(i2, false));
         }
         int i3 = Build.VERSION.SDK_INT;
-        if (i3 < 23) {
-            int i4 = v22.g3;
-            if (t.s(i4) && (c4 = t.c(i4)) != null) {
-                this.a.setTextColor(c4);
-            }
-            int i5 = v22.i3;
-            if (t.s(i5) && (c3 = t.c(i5)) != null) {
-                this.a.setLinkTextColor(c3);
-            }
-            int i6 = v22.h3;
-            if (t.s(i6) && (c2 = t.c(i6)) != null) {
-                this.a.setHintTextColor(c2);
-            }
-        }
-        int i7 = v22.d3;
-        if (t.s(i7) && t.f(i7, -1) == 0) {
+        int i4 = fc2.d3;
+        if (t.s(i4) && t.f(i4, -1) == 0) {
             this.a.setTextSize(0, 0.0f);
         }
         C(context, t);
         if (i3 >= 26) {
-            int i8 = v22.m3;
-            if (t.s(i8) && (o = t.o(i8)) != null) {
+            int i5 = fc2.q3;
+            if (t.s(i5) && (o = t.o(i5)) != null) {
                 e.d(this.a, o);
             }
         }
@@ -434,7 +412,7 @@ class p {
         if (Build.VERSION.SDK_INT >= 30 || inputConnection == null) {
             return;
         }
-        bh0.f(editorInfo, textView.getText());
+        oj0.f(editorInfo, textView.getText());
     }
 
     void s(boolean z) {
@@ -473,8 +451,8 @@ class p {
         z();
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a extends u42.e {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a extends oe2.e {
         final /* synthetic */ int a;
         final /* synthetic */ int b;
         final /* synthetic */ WeakReference c;
@@ -485,7 +463,7 @@ class p {
             this.c = weakReference;
         }
 
-        @Override // u42.e
+        @Override // oe2.e
         public void g(Typeface typeface) {
             int i;
             if (Build.VERSION.SDK_INT >= 28 && (i = this.a) != -1) {
@@ -494,7 +472,7 @@ class p {
             p.this.n(this.c, typeface);
         }
 
-        @Override // u42.e
+        @Override // oe2.e
         public void f(int i) {
         }
     }

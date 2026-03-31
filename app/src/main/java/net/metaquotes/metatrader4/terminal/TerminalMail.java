@@ -2,14 +2,14 @@ package net.metaquotes.metatrader4.terminal;
 
 import android.content.Context;
 import android.content.res.AssetManager;
-import defpackage.c81;
-import defpackage.ji2;
+import defpackage.eu2;
+import defpackage.fd1;
 import java.io.File;
 import net.metaquotes.metatrader4.tools.MQString;
 import net.metaquotes.metatrader4.types.MailAddress;
 import net.metaquotes.metatrader4.types.MailMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class TerminalMail extends TerminalObject {
     public TerminalMail(Context context) {
@@ -32,9 +32,9 @@ public abstract class TerminalMail extends TerminalObject {
         if (!super.D(str, j)) {
             return false;
         }
-        StringBuilder m = ji2.m(str, j);
-        if (m != null) {
-            ji2.b(new File(m.toString()));
+        StringBuilder l = eu2.l(str, j);
+        if (l != null) {
+            eu2.b(new File(l.toString()));
         }
         mailBaseShutdown();
         return true;
@@ -66,14 +66,14 @@ public abstract class TerminalMail extends TerminalObject {
 
     @Override // net.metaquotes.metatrader4.terminal.TerminalNews, net.metaquotes.metatrader4.terminal.TerminalHistory, net.metaquotes.metatrader4.terminal.TerminalTrade, net.metaquotes.metatrader4.terminal.TerminalSelected, net.metaquotes.metatrader4.terminal.TerminalSymbols, net.metaquotes.metatrader4.terminal.TerminalNetwork
     public boolean s(String str, long j) {
-        StringBuilder l;
-        if (!super.s(str, j) || (l = ji2.l(str)) == null) {
+        StringBuilder k;
+        if (!super.s(str, j) || (k = eu2.k(str)) == null) {
             return false;
         }
-        l.append(j);
-        l.append(".dat");
-        String sb = l.toString();
-        String i = c81.i();
+        k.append(j);
+        k.append(".dat");
+        String sb = k.toString();
+        String i = fd1.i();
         Context context = TerminalNative._sAppContext;
         return mailBaseInitialize(sb, j, i, context == null ? null : context.getAssets());
     }

@@ -1,9 +1,13 @@
 package defpackage;
 
-import net.metaquotes.metatrader4.ui.mail.SendMailFragment;
+import android.R;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
-public interface ob2 {
-    void G(SendMailFragment sendMailFragment);
+public abstract class ob2 {
+    public static final int b = 0;
+    public static final int d = 0;
+    public static final int f = 0;
+    public static final int[] a = {R.attr.name};
+    public static final int[] c = {R.attr.name};
+    public static final int[] e = {net.metaquotes.metatrader4.R.attr.defaultNavHost};
 }

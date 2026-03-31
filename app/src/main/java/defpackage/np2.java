@@ -1,64 +1,77 @@
 package defpackage;
 
-import android.content.Context;
-import android.graphics.Bitmap;
-import android.graphics.BitmapFactory;
 import android.graphics.Canvas;
-import android.graphics.Paint;
-import android.graphics.PorterDuff;
-import android.graphics.PorterDuffXfermode;
-import android.graphics.drawable.Drawable;
-import android.net.Uri;
-import java.io.IOException;
-import java.io.InputStream;
+import android.graphics.Path;
+import android.graphics.RectF;
+import android.os.Build;
+import android.view.View;
+import defpackage.uj;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class np2 {
-    public Bitmap a(String str, Context context) {
-        Bitmap bitmap = null;
-        try {
-            InputStream openInputStream = context.getContentResolver().openInputStream(Uri.parse(str));
-            try {
-                Bitmap decodeStream = BitmapFactory.decodeStream(openInputStream);
-                Bitmap b = decodeStream != null ? b(decodeStream, context) : null;
-                if (openInputStream != null) {
-                    openInputStream.close();
-                }
-                bitmap = b;
-            } finally {
-            }
-        } catch (IOException unused) {
-        }
-        return bitmap == null ? c(context) : bitmap;
+public abstract class np2 {
+    jp2 c;
+    boolean a = false;
+    boolean b = false;
+    RectF d = new RectF();
+    final Path e = new Path();
+
+    public static np2 a(View view) {
+        return Build.VERSION.SDK_INT >= 33 ? new pp2(view) : new op2(view);
     }
 
-    public Bitmap b(Bitmap bitmap, Context context) {
-        if (bitmap == null) {
-            return null;
-        }
-        Bitmap decodeResource = BitmapFactory.decodeResource(context.getResources(), u02.e);
-        Bitmap createBitmap = Bitmap.createBitmap(decodeResource.getWidth(), decodeResource.getHeight(), Bitmap.Config.ARGB_8888);
-        Canvas canvas = new Canvas(createBitmap);
-        Paint paint = new Paint(1);
-        paint.setXfermode(new PorterDuffXfermode(PorterDuff.Mode.DST_IN));
-        canvas.drawBitmap(Bitmap.createScaledBitmap(bitmap, decodeResource.getWidth(), decodeResource.getHeight(), true), 0.0f, 0.0f, (Paint) null);
-        canvas.drawBitmap(decodeResource, 0.0f, 0.0f, paint);
-        paint.setXfermode(null);
-        canvas.drawBitmap(createBitmap, 0.0f, 0.0f, new Paint());
-        return createBitmap;
+    private boolean d() {
+        RectF rectF = this.d;
+        return rectF.left <= rectF.right && rectF.top <= rectF.bottom;
     }
 
-    public Bitmap c(Context context) {
-        Drawable drawable = context.getDrawable(u02.i);
-        try {
-            Bitmap createBitmap = Bitmap.createBitmap(drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight(), Bitmap.Config.ARGB_8888);
-            Canvas canvas = new Canvas(createBitmap);
-            drawable.setBounds(0, 0, canvas.getWidth(), canvas.getHeight());
-            drawable.draw(canvas);
-            return createBitmap;
-        } catch (Exception unused) {
-            return null;
+    private void k() {
+        if (!d() || this.c == null) {
+            return;
+        }
+        kp2.l().e(this.c, 1.0f, this.d, this.e);
+    }
+
+    abstract void b(View view);
+
+    public boolean c() {
+        return this.a;
+    }
+
+    public void e(Canvas canvas, uj.a aVar) {
+        if (!j() || this.e.isEmpty()) {
+            aVar.a(canvas);
+            return;
+        }
+        canvas.save();
+        canvas.clipPath(this.e);
+        aVar.a(canvas);
+        canvas.restore();
+    }
+
+    public void f(View view, RectF rectF) {
+        this.d = rectF;
+        k();
+        b(view);
+    }
+
+    public void g(View view, jp2 jp2Var) {
+        this.c = jp2Var;
+        k();
+        b(view);
+    }
+
+    public void h(View view, boolean z) {
+        if (z != this.a) {
+            this.a = z;
+            b(view);
         }
     }
+
+    public void i(View view, boolean z) {
+        this.b = z;
+        b(view);
+    }
+
+    abstract boolean j();
 }

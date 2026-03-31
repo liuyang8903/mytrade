@@ -1,30 +1,59 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
 /* loaded from: classes.dex */
 public abstract class gb2 {
-    private static final int a;
-    private static final qk2 b;
-    private static final qk2 c;
-    private static final qk2 d;
-    private static final qk2 e;
-    private static final int f;
-
-    static {
-        int e2;
-        int e3;
-        e2 = im2.e("kotlinx.coroutines.semaphore.maxSpinCycles", 100, 0, 0, 12, null);
-        a = e2;
-        b = new qk2("PERMIT");
-        c = new qk2("TAKEN");
-        d = new qk2("BROKEN");
-        e = new qk2("CANCELLED");
-        e3 = im2.e("kotlinx.coroutines.semaphore.segmentSize", 16, 0, 0, 12, null);
-        f = e3;
-    }
-
-    /* JADX INFO: Access modifiers changed from: private */
-    public static final hb2 h(long j, hb2 hb2Var) {
-        return new hb2(j, hb2Var, 0);
-    }
+    public static final int A = 2131952255;
+    public static final int B = 2131952257;
+    public static final int C = 2131952258;
+    public static final int D = 2131952259;
+    public static final int E = 2131952260;
+    public static final int F = 2131952261;
+    public static final int G = 2131952262;
+    public static final int H = 2131952263;
+    public static final int I = 2131952264;
+    public static final int J = 2131952265;
+    public static final int K = 2131952266;
+    public static final int L = 2131952267;
+    public static final int M = 2131952268;
+    public static final int N = 2131952269;
+    public static final int O = 2131952271;
+    public static final int P = 2131952273;
+    public static final int Q = 2131952277;
+    public static final int R = 2131952278;
+    public static final int S = 2131952279;
+    public static final int T = 2131952280;
+    public static final int U = 2131952281;
+    public static final int V = 2131952282;
+    public static final int W = 2131952283;
+    public static final int X = 2131952284;
+    public static final int Y = 2131952285;
+    public static final int Z = 2131952286;
+    public static final int a = 2131951695;
+    public static final int a0 = 2131952461;
+    public static final int b = 2131951696;
+    public static final int b0 = 2131952619;
+    public static final int c = 2131951697;
+    public static final int d = 2131951743;
+    public static final int e = 2131951744;
+    public static final int f = 2131951745;
+    public static final int g = 2131951884;
+    public static final int h = 2131952012;
+    public static final int i = 2131952026;
+    public static final int j = 2131952082;
+    public static final int k = 2131952119;
+    public static final int l = 2131952170;
+    public static final int m = 2131952171;
+    public static final int n = 2131952172;
+    public static final int o = 2131952231;
+    public static final int p = 2131952232;
+    public static final int q = 2131952233;
+    public static final int r = 2131952242;
+    public static final int s = 2131952243;
+    public static final int t = 2131952244;
+    public static final int u = 2131952245;
+    public static final int v = 2131952246;
+    public static final int w = 2131952247;
+    public static final int x = 2131952250;
+    public static final int y = 2131952251;
+    public static final int z = 2131952252;
 }

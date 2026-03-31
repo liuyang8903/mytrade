@@ -1,76 +1,25 @@
 package defpackage;
 
-import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.Set;
+import java.util.HashMap;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class q21 {
-    private final String a = "DIALOG_CANCELABLE";
-    private final String b = "DIALOG_ASPECT_RATIO";
-    private final String c = "DIALOG_SCALE";
-    protected final Bundle d;
+public class q21 implements oh0 {
+    private final Map a = new HashMap();
 
-    public q21(Bundle bundle) {
-        if (bundle == null) {
-            this.d = new Bundle();
-        } else {
-            this.d = bundle;
-        }
+    @Override // defpackage.oh0
+    public lh0 a(long j) {
+        return (lh0) this.a.get(Long.valueOf(j));
     }
 
-    public Double a() {
-        if (this.d.containsKey("DIALOG_ASPECT_RATIO")) {
-            return Double.valueOf(this.d.getDouble("DIALOG_ASPECT_RATIO"));
-        }
-        return null;
+    @Override // defpackage.oh0
+    public void b(long j) {
+        this.a.remove(Long.valueOf(j));
     }
 
-    public Bundle b() {
-        return this.d;
-    }
-
-    public Integer c() {
-        if (this.d.containsKey("NAV_GRAPH")) {
-            return Integer.valueOf(this.d.getInt("NAV_GRAPH"));
-        }
-        return null;
-    }
-
-    public Integer d() {
-        if (this.d.containsKey("DIALOG_SCALE")) {
-            return Integer.valueOf(this.d.getInt("DIALOG_SCALE"));
-        }
-        return null;
-    }
-
-    public Set e() {
-        ArrayList<Integer> integerArrayList = this.d.getIntegerArrayList("NAV_TOP_LEVELS");
-        if (integerArrayList != null) {
-            return new HashSet(integerArrayList);
-        }
-        return null;
-    }
-
-    public boolean f() {
-        return this.d.getBoolean("DIALOG_CANCELABLE", true);
-    }
-
-    protected void g(double d) {
-        this.d.putDouble("DIALOG_ASPECT_RATIO", d);
-    }
-
-    protected void h(boolean z) {
-        this.d.putBoolean("DIALOG_CANCELABLE", z);
-    }
-
-    protected void i(int i) {
-        this.d.putInt("DIALOG_SCALE", i);
-    }
-
-    protected void j(Set set) {
-        this.d.putIntegerArrayList("NAV_TOP_LEVELS", new ArrayList<>(set));
+    @Override // defpackage.oh0
+    public void c(lh0 lh0Var) {
+        this.a.put(Long.valueOf(lh0Var.b()), lh0Var);
     }
 }

@@ -1,74 +1,70 @@
 package defpackage;
 
-import android.net.Uri;
-import android.text.TextUtils;
-import net.metaquotes.finteza.FintezaConnect;
-import net.metaquotes.metatrader4.terminal.a;
+import java.util.Collection;
+import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class dh1 {
-    private final String b;
-    private String d;
-    private String e;
-    private String f;
-    private String g;
-    private String h;
-    private final Uri.Builder a = new Uri.Builder();
-    private boolean c = true;
+public final class dh1 extends o implements Collection, c91 {
+    private final zg1 m;
 
-    private dh1(String str) {
-        this.b = str;
+    public dh1(zg1 zg1Var) {
+        k61.e(zg1Var, "backing");
+        this.m = zg1Var;
     }
 
-    public static dh1 c(String str) {
-        return new dh1(str);
+    @Override // defpackage.o
+    public int a() {
+        return this.m.size();
     }
 
-    public String a() {
-        if (this.c) {
-            this.a.clearQuery();
-            if (!TextUtils.isEmpty(this.h)) {
-                this.a.appendQueryParameter("iAuth", this.h);
-            }
-            if (TextUtils.isEmpty(this.d)) {
-                this.a.appendQueryParameter("utm_campaign", "mt4android");
-            } else {
-                this.a.appendQueryParameter("utm_campaign", this.d);
-            }
-            this.a.appendQueryParameter("utm_medium", "app");
-            if (TextUtils.isEmpty(this.g)) {
-                this.a.appendQueryParameter("utm_source", "metaquotes.mt4.android");
-            } else {
-                this.a.appendQueryParameter("utm_source", this.g);
-            }
-            if (!TextUtils.isEmpty(this.e)) {
-                this.a.appendQueryParameter("utm_term", this.e);
-            }
-            if (!TextUtils.isEmpty(this.f)) {
-                this.a.appendQueryParameter("utm_content", this.f);
-            }
-            a r0 = a.r0();
-            String networkLinkId = r0 != null ? r0.networkLinkId() : null;
-            if (!TextUtils.isEmpty(networkLinkId)) {
-                this.a.appendQueryParameter("utm_link", networkLinkId);
-            }
-            String uniq = FintezaConnect.getUniq();
-            if (!TextUtils.isEmpty(uniq)) {
-                this.a.appendQueryParameter("utm_uniq", uniq);
-            }
-            this.a.appendQueryParameter("utm_codepage", c81.k());
-        }
-        return this.b + this.a;
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean add(Object obj) {
+        throw new UnsupportedOperationException();
     }
 
-    public dh1 b(String str) {
-        this.d = str;
-        return this;
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean addAll(Collection collection) {
+        k61.e(collection, "elements");
+        throw new UnsupportedOperationException();
     }
 
-    public dh1 d(String str) {
-        this.g = str;
-        return this;
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public void clear() {
+        this.m.clear();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean contains(Object obj) {
+        return this.m.containsValue(obj);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean isEmpty() {
+        return this.m.isEmpty();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable
+    public Iterator iterator() {
+        return this.m.R();
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean remove(Object obj) {
+        return this.m.P(obj);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean removeAll(Collection collection) {
+        k61.e(collection, "elements");
+        this.m.o();
+        return super.removeAll(collection);
+    }
+
+    @Override // java.util.AbstractCollection, java.util.Collection
+    public boolean retainAll(Collection collection) {
+        k61.e(collection, "elements");
+        this.m.o();
+        return super.retainAll(collection);
     }
 }

@@ -1,14 +1,51 @@
 package defpackage;
 
-import android.R;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
 
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class r22 {
-    public static final int c = 0;
-    public static final int[] a = {R.attr.color, R.attr.alpha, R.attr.lStar, net.metaquotes.metatrader4.R.attr.alpha, net.metaquotes.metatrader4.R.attr.lStar};
-    public static final int[] b = {net.metaquotes.metatrader4.R.attr.elevation};
-    public static final int[] d = {net.metaquotes.metatrader4.R.attr.fontProviderAuthority, net.metaquotes.metatrader4.R.attr.fontProviderCerts, net.metaquotes.metatrader4.R.attr.fontProviderFetchStrategy, net.metaquotes.metatrader4.R.attr.fontProviderFetchTimeout, net.metaquotes.metatrader4.R.attr.fontProviderPackage, net.metaquotes.metatrader4.R.attr.fontProviderQuery, net.metaquotes.metatrader4.R.attr.fontProviderSystemFontFamily};
-    public static final int[] e = {R.attr.font, R.attr.fontWeight, R.attr.fontStyle, R.attr.ttcIndex, R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.font, net.metaquotes.metatrader4.R.attr.fontStyle, net.metaquotes.metatrader4.R.attr.fontVariationSettings, net.metaquotes.metatrader4.R.attr.fontWeight, net.metaquotes.metatrader4.R.attr.ttcIndex};
-    public static final int[] f = {R.attr.startColor, R.attr.endColor, R.attr.type, R.attr.centerX, R.attr.centerY, R.attr.gradientRadius, R.attr.tileMode, R.attr.centerColor, R.attr.startX, R.attr.startY, R.attr.endX, R.attr.endY};
-    public static final int[] g = {R.attr.color, R.attr.offset};
+    private static final gn2[] a = new gn2[0];
+
+    public static final Set a(gn2 gn2Var) {
+        k61.e(gn2Var, "<this>");
+        if (gn2Var instanceof si) {
+            return ((si) gn2Var).b();
+        }
+        HashSet hashSet = new HashSet(gn2Var.d());
+        int d = gn2Var.d();
+        for (int i = 0; i < d; i++) {
+            hashSet.add(gn2Var.e(i));
+        }
+        return hashSet;
+    }
+
+    public static final gn2[] b(List list) {
+        gn2[] gn2VarArr;
+        if (list == null || list.isEmpty()) {
+            list = null;
+        }
+        return (list == null || (gn2VarArr = (gn2[]) list.toArray(new gn2[0])) == null) ? a : gn2VarArr;
+    }
+
+    public static final String c(w81 w81Var) {
+        k61.e(w81Var, "<this>");
+        String b = w81Var.b();
+        if (b == null) {
+            b = "<local class name not available>";
+        }
+        return d(b);
+    }
+
+    public static final String d(String str) {
+        k61.e(str, "className");
+        return "Serializer for class '" + str + "' is not found.\nPlease ensure that class is marked as '@Serializable' and that the serialization compiler plugin is applied.\n";
+    }
+
+    public static final Void e(w81 w81Var) {
+        k61.e(w81Var, "<this>");
+        throw new sn2(c(w81Var));
+    }
 }

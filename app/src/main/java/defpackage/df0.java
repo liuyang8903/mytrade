@@ -1,34 +1,22 @@
 package defpackage;
 
-import android.content.Context;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class df0 {
-    private final Context a;
-    private final wd2 b;
+public final class df0 extends RuntimeException {
+    private final transient f90 m;
 
-    public df0(Context context, wd2 wd2Var) {
-        this.a = context;
-        this.b = wd2Var;
+    public df0(f90 f90Var) {
+        this.m = f90Var;
     }
 
-    public boolean a() {
-        int b = b();
-        return b != 1 ? b == 2 : um1.a(this.a) == 4;
+    @Override // java.lang.Throwable
+    public Throwable fillInStackTrace() {
+        setStackTrace(new StackTraceElement[0]);
+        return this;
     }
 
-    public int b() {
-        return this.b.getInt("Chat.DownloadPolicy", 2);
-    }
-
-    public void c(int i) {
-        if (i < 0) {
-            i = 0;
-        }
-        if (i > 2) {
-            i = 2;
-        }
-        this.b.putInt("Chat.DownloadPolicy", i);
+    @Override // java.lang.Throwable
+    public String getLocalizedMessage() {
+        return this.m.toString();
     }
 }

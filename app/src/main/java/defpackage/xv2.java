@@ -1,50 +1,55 @@
 package defpackage;
 
-import android.text.TextUtils;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
+import android.app.AlertDialog;
+import android.app.Dialog;
+import android.content.Context;
+import android.content.DialogInterface;
+import android.os.Bundle;
+import androidx.fragment.app.FragmentManager;
+import androidx.fragment.app.f;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class xv2 {
-    private final sw0 a;
+public class xv2 extends f {
+    private Dialog F0;
+    private DialogInterface.OnCancelListener G0;
+    private Dialog H0;
 
-    public xv2(sw0 sw0Var) {
-        this.a = sw0Var;
+    public static xv2 B2(Dialog dialog, DialogInterface.OnCancelListener onCancelListener) {
+        xv2 xv2Var = new xv2();
+        Dialog dialog2 = (Dialog) x42.m(dialog, "Cannot display null dialog");
+        dialog2.setOnCancelListener(null);
+        dialog2.setOnDismissListener(null);
+        xv2Var.F0 = dialog2;
+        if (onCancelListener != null) {
+            xv2Var.G0 = onCancelListener;
+        }
+        return xv2Var;
     }
 
-    public String a(String str) {
-        try {
-            return new JSONObject(str).getJSONObject("geo").getString("country");
-        } catch (JSONException e) {
-            e.printStackTrace();
-            return null;
+    @Override // androidx.fragment.app.f
+    public void A2(FragmentManager fragmentManager, String str) {
+        super.A2(fragmentManager, str);
+    }
+
+    @Override // androidx.fragment.app.f, android.content.DialogInterface.OnCancelListener
+    public void onCancel(DialogInterface dialogInterface) {
+        DialogInterface.OnCancelListener onCancelListener = this.G0;
+        if (onCancelListener != null) {
+            onCancelListener.onCancel(dialogInterface);
         }
     }
 
-    public cw2 b(String str) {
-        try {
-            return new cw2(new JSONObject(str).getJSONObject("user"));
-        } catch (JSONException e) {
-            e.printStackTrace();
-            return null;
+    @Override // androidx.fragment.app.f
+    public Dialog s2(Bundle bundle) {
+        Dialog dialog = this.F0;
+        if (dialog != null) {
+            return dialog;
         }
-    }
-
-    public String c(String str, String str2) {
-        try {
-            JSONArray optJSONArray = new JSONObject(str).optJSONArray(str2);
-            if (optJSONArray != null) {
-                String optString = optJSONArray.optString(0);
-                if (!TextUtils.isEmpty(optString)) {
-                    return optString;
-                }
-            }
-            return null;
-        } catch (JSONException e) {
-            e.printStackTrace();
-            return null;
+        y2(false);
+        if (this.H0 == null) {
+            this.H0 = new AlertDialog.Builder((Context) x42.l(N())).create();
         }
+        return this.H0;
     }
 }

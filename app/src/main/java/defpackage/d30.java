@@ -1,59 +1,89 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import defpackage.f90;
+import java.io.Serializable;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class d30 {
-    public final Object a;
-    public final oi b;
-    public final lr0 c;
-    public final Object d;
-    public final Throwable e;
+public final class d30 implements f90, Serializable {
+    private final f90 m;
+    private final f90.b n;
 
-    public d30(Object obj, oi oiVar, lr0 lr0Var, Object obj2, Throwable th) {
-        this.a = obj;
-        this.b = oiVar;
-        this.c = lr0Var;
-        this.d = obj2;
-        this.e = th;
+    public d30(f90 f90Var, f90.b bVar) {
+        k61.e(f90Var, "left");
+        k61.e(bVar, "element");
+        this.m = f90Var;
+        this.n = bVar;
     }
 
-    public static /* synthetic */ d30 b(d30 d30Var, Object obj, oi oiVar, lr0 lr0Var, Object obj2, Throwable th, int i, Object obj3) {
-        if ((i & 1) != 0) {
-            obj = d30Var.a;
-        }
-        if ((i & 2) != 0) {
-            oiVar = d30Var.b;
-        }
-        if ((i & 4) != 0) {
-            lr0Var = d30Var.c;
-        }
-        if ((i & 8) != 0) {
-            obj2 = d30Var.d;
-        }
-        if ((i & 16) != 0) {
-            th = d30Var.e;
-        }
-        Throwable th2 = th;
-        lr0 lr0Var2 = lr0Var;
-        return d30Var.a(obj, oiVar, lr0Var2, obj2, th2);
+    private final boolean d(f90.b bVar) {
+        return k61.a(c(bVar.getKey()), bVar);
     }
 
-    public final d30 a(Object obj, oi oiVar, lr0 lr0Var, Object obj2, Throwable th) {
-        return new d30(obj, oiVar, lr0Var, obj2, th);
-    }
-
-    public final boolean c() {
-        return this.e != null;
-    }
-
-    public final void d(xi xiVar, Throwable th) {
-        oi oiVar = this.b;
-        if (oiVar != null) {
-            xiVar.m(oiVar, th);
+    private final boolean f(d30 d30Var) {
+        while (d(d30Var.n)) {
+            f90 f90Var = d30Var.m;
+            if (!(f90Var instanceof d30)) {
+                k61.c(f90Var, "null cannot be cast to non-null type kotlin.coroutines.CoroutineContext.Element");
+                return d((f90.b) f90Var);
+            }
+            d30Var = (d30) f90Var;
         }
-        lr0 lr0Var = this.c;
-        if (lr0Var != null) {
-            xiVar.n(lr0Var, th);
+        return false;
+    }
+
+    private final int g() {
+        int i = 2;
+        d30 d30Var = this;
+        while (true) {
+            f90 f90Var = d30Var.m;
+            d30Var = f90Var instanceof d30 ? (d30) f90Var : null;
+            if (d30Var == null) {
+                return i;
+            }
+            i++;
+        }
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final String h(String str, f90.b bVar) {
+        k61.e(str, "acc");
+        k61.e(bVar, "element");
+        if (str.length() == 0) {
+            return bVar.toString();
+        }
+        return str + ", " + bVar;
+    }
+
+    @Override // defpackage.f90
+    public f90 A(f90.c cVar) {
+        k61.e(cVar, "key");
+        if (this.n.c(cVar) != null) {
+            return this.m;
+        }
+        f90 A = this.m.A(cVar);
+        return A == this.m ? this : A == fk0.m ? this.n : new d30(A, this.n);
+    }
+
+    @Override // defpackage.f90
+    public /* bridge */ f90 U(f90 f90Var) {
+        return f90.a.b(this, f90Var);
+    }
+
+    @Override // defpackage.f90
+    public f90.b c(f90.c cVar) {
+        k61.e(cVar, "key");
+        d30 d30Var = this;
+        while (true) {
+            f90.b c = d30Var.n.c(cVar);
+            if (c != null) {
+                return c;
+            }
+            f90 f90Var = d30Var.m;
+            if (!(f90Var instanceof d30)) {
+                return f90Var.c(cVar);
+            }
+            d30Var = (d30) f90Var;
         }
     }
 
@@ -65,27 +95,27 @@ final class d30 {
             return false;
         }
         d30 d30Var = (d30) obj;
-        return v11.a(this.a, d30Var.a) && v11.a(this.b, d30Var.b) && v11.a(this.c, d30Var.c) && v11.a(this.d, d30Var.d) && v11.a(this.e, d30Var.e);
+        return d30Var.g() == g() && d30Var.f(this);
     }
 
     public int hashCode() {
-        Object obj = this.a;
-        int hashCode = (obj == null ? 0 : obj.hashCode()) * 31;
-        oi oiVar = this.b;
-        int hashCode2 = (hashCode + (oiVar == null ? 0 : oiVar.hashCode())) * 31;
-        lr0 lr0Var = this.c;
-        int hashCode3 = (hashCode2 + (lr0Var == null ? 0 : lr0Var.hashCode())) * 31;
-        Object obj2 = this.d;
-        int hashCode4 = (hashCode3 + (obj2 == null ? 0 : obj2.hashCode())) * 31;
-        Throwable th = this.e;
-        return hashCode4 + (th != null ? th.hashCode() : 0);
+        return this.m.hashCode() + this.n.hashCode();
     }
 
     public String toString() {
-        return "CompletedContinuation(result=" + this.a + ", cancelHandler=" + this.b + ", onCancellation=" + this.c + ", idempotentResume=" + this.d + ", cancelCause=" + this.e + ')';
+        return '[' + ((String) x("", new bw0() { // from class: c30
+            @Override // defpackage.bw0
+            public final Object invoke(Object obj, Object obj2) {
+                String h;
+                h = d30.h((String) obj, (f90.b) obj2);
+                return h;
+            }
+        })) + ']';
     }
 
-    public /* synthetic */ d30(Object obj, oi oiVar, lr0 lr0Var, Object obj2, Throwable th, int i, sa0 sa0Var) {
-        this(obj, (i & 2) != 0 ? null : oiVar, (i & 4) != 0 ? null : lr0Var, (i & 8) != 0 ? null : obj2, (i & 16) != 0 ? null : th);
+    @Override // defpackage.f90
+    public Object x(Object obj, bw0 bw0Var) {
+        k61.e(bw0Var, "operation");
+        return bw0Var.invoke(this.m.x(obj, bw0Var), this.n);
     }
 }

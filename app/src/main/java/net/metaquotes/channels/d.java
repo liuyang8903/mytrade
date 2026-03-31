@@ -1,12 +1,12 @@
 package net.metaquotes.channels;
 
-import defpackage.v11;
+import defpackage.k61;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public interface d extends h {
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a implements d {
         public static final a a = new a();
 
@@ -26,14 +26,14 @@ public interface d extends h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class b implements d {
         private final String a;
         private final String b;
 
         public b(String str, String str2) {
-            v11.e(str, "field");
-            v11.e(str2, "message");
+            k61.e(str, "field");
+            k61.e(str2, "message");
             this.a = str;
             this.b = str2;
         }
@@ -54,7 +54,7 @@ public interface d extends h {
                 return false;
             }
             b bVar = (b) obj;
-            return v11.a(this.a, bVar.a) && v11.a(this.b, bVar.b);
+            return k61.a(this.a, bVar.a) && k61.a(this.b, bVar.b);
         }
 
         public int hashCode() {
@@ -66,7 +66,7 @@ public interface d extends h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class c implements d {
         public static final c a = new c();
 
@@ -86,16 +86,16 @@ public interface d extends h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: net.metaquotes.channels.d$d, reason: collision with other inner class name */
-    public static final class C0127d implements d {
-        public static final C0127d a = new C0127d();
+    public static final class C0117d implements d {
+        public static final C0117d a = new C0117d();
 
-        private C0127d() {
+        private C0117d() {
         }
 
         public boolean equals(Object obj) {
-            return this == obj || (obj instanceof C0127d);
+            return this == obj || (obj instanceof C0117d);
         }
 
         public int hashCode() {

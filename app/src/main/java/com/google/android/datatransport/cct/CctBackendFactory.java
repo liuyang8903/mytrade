@@ -1,16 +1,16 @@
 package com.google.android.datatransport.cct;
 
 import androidx.annotation.Keep;
-import defpackage.hb;
-import defpackage.w80;
-import defpackage.yr2;
+import defpackage.ia0;
+import defpackage.lb;
+import defpackage.o43;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
-public class CctBackendFactory implements hb {
-    @Override // defpackage.hb
-    public yr2 create(w80 w80Var) {
-        return new d(w80Var.b(), w80Var.e(), w80Var.d());
+public class CctBackendFactory implements lb {
+    @Override // defpackage.lb
+    public o43 create(ia0 ia0Var) {
+        return new d(ia0Var.b(), ia0Var.e(), ia0Var.d());
     }
 }

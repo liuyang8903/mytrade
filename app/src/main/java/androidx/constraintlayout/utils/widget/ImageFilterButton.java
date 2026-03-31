@@ -3,6 +3,7 @@ package androidx.constraintlayout.utils.widget;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.graphics.Canvas;
+import android.graphics.Matrix;
 import android.graphics.Outline;
 import android.graphics.Path;
 import android.graphics.RectF;
@@ -11,13 +12,20 @@ import android.graphics.drawable.LayerDrawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewOutlineProvider;
+import android.widget.ImageView;
 import androidx.appcompat.widget.AppCompatImageButton;
 import androidx.constraintlayout.utils.widget.ImageFilterView;
-import defpackage.o22;
+import defpackage.a7;
+import defpackage.yb2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ImageFilterButton extends AppCompatImageButton {
+    private Drawable A;
+    private float B;
+    private float C;
+    private float D;
+    private float E;
     private ImageFilterView.c p;
     private float q;
     private float r;
@@ -28,8 +36,9 @@ public class ImageFilterButton extends AppCompatImageButton {
     Drawable[] w;
     LayerDrawable x;
     private boolean y;
+    private Drawable z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends ViewOutlineProvider {
         a() {
         }
@@ -40,7 +49,7 @@ public class ImageFilterButton extends AppCompatImageButton {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends ViewOutlineProvider {
         b() {
         }
@@ -57,45 +66,108 @@ public class ImageFilterButton extends AppCompatImageButton {
         this.q = 0.0f;
         this.r = 0.0f;
         this.s = Float.NaN;
+        this.w = new Drawable[2];
         this.y = true;
+        this.z = null;
+        this.A = null;
+        this.B = Float.NaN;
+        this.C = Float.NaN;
+        this.D = Float.NaN;
+        this.E = Float.NaN;
         c(context, attributeSet);
     }
 
     private void c(Context context, AttributeSet attributeSet) {
         setPadding(0, 0, 0, 0);
         if (attributeSet != null) {
-            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, o22.r3);
+            TypedArray obtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, yb2.H5);
             int indexCount = obtainStyledAttributes.getIndexCount();
-            Drawable drawable = obtainStyledAttributes.getDrawable(o22.s3);
+            this.z = obtainStyledAttributes.getDrawable(yb2.I5);
             for (int i = 0; i < indexCount; i++) {
                 int index = obtainStyledAttributes.getIndex(i);
-                if (index == o22.u3) {
+                if (index == yb2.L5) {
                     this.q = obtainStyledAttributes.getFloat(index, 0.0f);
-                } else if (index == o22.z3) {
+                } else if (index == yb2.U5) {
                     setWarmth(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.y3) {
+                } else if (index == yb2.T5) {
                     setSaturation(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.t3) {
+                } else if (index == yb2.K5) {
                     setContrast(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.w3) {
+                } else if (index == yb2.R5) {
                     setRound(obtainStyledAttributes.getDimension(index, 0.0f));
-                } else if (index == o22.x3) {
+                } else if (index == yb2.S5) {
                     setRoundPercent(obtainStyledAttributes.getFloat(index, 0.0f));
-                } else if (index == o22.v3) {
+                } else if (index == yb2.Q5) {
                     setOverlay(obtainStyledAttributes.getBoolean(index, this.y));
+                } else if (index == yb2.M5) {
+                    setImagePanX(obtainStyledAttributes.getFloat(index, this.B));
+                } else if (index == yb2.N5) {
+                    setImagePanY(obtainStyledAttributes.getFloat(index, this.C));
+                } else if (index == yb2.O5) {
+                    setImageRotate(obtainStyledAttributes.getFloat(index, this.E));
+                } else if (index == yb2.P5) {
+                    setImageZoom(obtainStyledAttributes.getFloat(index, this.D));
                 }
             }
             obtainStyledAttributes.recycle();
-            if (drawable != null) {
-                Drawable[] drawableArr = new Drawable[2];
-                this.w = drawableArr;
-                drawableArr[0] = getDrawable();
-                this.w[1] = drawable;
-                LayerDrawable layerDrawable = new LayerDrawable(this.w);
-                this.x = layerDrawable;
-                layerDrawable.getDrawable(1).setAlpha((int) (this.q * 255.0f));
-                super.setImageDrawable(this.x);
+            Drawable drawable = getDrawable();
+            this.A = drawable;
+            if (this.z == null || drawable == null) {
+                Drawable drawable2 = getDrawable();
+                this.A = drawable2;
+                if (drawable2 != null) {
+                    Drawable[] drawableArr = this.w;
+                    Drawable mutate = drawable2.mutate();
+                    this.A = mutate;
+                    drawableArr[0] = mutate;
+                    return;
+                }
+                return;
             }
+            Drawable[] drawableArr2 = this.w;
+            Drawable mutate2 = getDrawable().mutate();
+            this.A = mutate2;
+            drawableArr2[0] = mutate2;
+            this.w[1] = this.z.mutate();
+            LayerDrawable layerDrawable = new LayerDrawable(this.w);
+            this.x = layerDrawable;
+            layerDrawable.getDrawable(1).setAlpha((int) (this.q * 255.0f));
+            if (!this.y) {
+                this.x.getDrawable(0).setAlpha((int) ((1.0f - this.q) * 255.0f));
+            }
+            super.setImageDrawable(this.x);
+        }
+    }
+
+    private void d() {
+        if (Float.isNaN(this.B) && Float.isNaN(this.C) && Float.isNaN(this.D) && Float.isNaN(this.E)) {
+            return;
+        }
+        float f = Float.isNaN(this.B) ? 0.0f : this.B;
+        float f2 = Float.isNaN(this.C) ? 0.0f : this.C;
+        float f3 = Float.isNaN(this.D) ? 1.0f : this.D;
+        float f4 = Float.isNaN(this.E) ? 0.0f : this.E;
+        Matrix matrix = new Matrix();
+        matrix.reset();
+        float intrinsicWidth = getDrawable().getIntrinsicWidth();
+        float intrinsicHeight = getDrawable().getIntrinsicHeight();
+        float width = getWidth();
+        float height = getHeight();
+        float f5 = f3 * (intrinsicWidth * height < intrinsicHeight * width ? width / intrinsicWidth : height / intrinsicHeight);
+        matrix.postScale(f5, f5);
+        float f6 = intrinsicWidth * f5;
+        float f7 = f5 * intrinsicHeight;
+        matrix.postTranslate((((f * (width - f6)) + width) - f6) * 0.5f, (((f2 * (height - f7)) + height) - f7) * 0.5f);
+        matrix.postRotate(f4, width / 2.0f, height / 2.0f);
+        setImageMatrix(matrix);
+        setScaleType(ImageView.ScaleType.MATRIX);
+    }
+
+    private void e() {
+        if (Float.isNaN(this.B) && Float.isNaN(this.C) && Float.isNaN(this.D) && Float.isNaN(this.E)) {
+            setScaleType(ImageView.ScaleType.FIT_CENTER);
+        } else {
+            d();
         }
     }
 
@@ -116,6 +188,22 @@ public class ImageFilterButton extends AppCompatImageButton {
         return this.q;
     }
 
+    public float getImagePanX() {
+        return this.B;
+    }
+
+    public float getImagePanY() {
+        return this.C;
+    }
+
+    public float getImageRotate() {
+        return this.E;
+    }
+
+    public float getImageZoom() {
+        return this.D;
+    }
+
     public float getRound() {
         return this.s;
     }
@@ -130,6 +218,24 @@ public class ImageFilterButton extends AppCompatImageButton {
 
     public float getWarmth() {
         return this.p.g;
+    }
+
+    @Override // android.view.View
+    public void layout(int i, int i2, int i3, int i4) {
+        super.layout(i, i2, i3, i4);
+        d();
+    }
+
+    public void setAltImageResource(int i) {
+        Drawable mutate = a7.b(getContext(), i).mutate();
+        this.z = mutate;
+        Drawable[] drawableArr = this.w;
+        drawableArr[0] = this.A;
+        drawableArr[1] = mutate;
+        LayerDrawable layerDrawable = new LayerDrawable(this.w);
+        this.x = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.q);
     }
 
     public void setBrightness(float f) {
@@ -153,6 +259,60 @@ public class ImageFilterButton extends AppCompatImageButton {
             this.x.getDrawable(1).setAlpha((int) (this.q * 255.0f));
             super.setImageDrawable(this.x);
         }
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatImageButton, android.widget.ImageView
+    public void setImageDrawable(Drawable drawable) {
+        if (this.z == null || drawable == null) {
+            super.setImageDrawable(drawable);
+            return;
+        }
+        Drawable mutate = drawable.mutate();
+        this.A = mutate;
+        Drawable[] drawableArr = this.w;
+        drawableArr[0] = mutate;
+        drawableArr[1] = this.z;
+        LayerDrawable layerDrawable = new LayerDrawable(this.w);
+        this.x = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.q);
+    }
+
+    public void setImagePanX(float f) {
+        this.B = f;
+        e();
+    }
+
+    public void setImagePanY(float f) {
+        this.C = f;
+        e();
+    }
+
+    @Override // androidx.appcompat.widget.AppCompatImageButton, android.widget.ImageView
+    public void setImageResource(int i) {
+        if (this.z == null) {
+            super.setImageResource(i);
+            return;
+        }
+        Drawable mutate = a7.b(getContext(), i).mutate();
+        this.A = mutate;
+        Drawable[] drawableArr = this.w;
+        drawableArr[0] = mutate;
+        drawableArr[1] = this.z;
+        LayerDrawable layerDrawable = new LayerDrawable(this.w);
+        this.x = layerDrawable;
+        super.setImageDrawable(layerDrawable);
+        setCrossfade(this.q);
+    }
+
+    public void setImageRotate(float f) {
+        this.E = f;
+        e();
+    }
+
+    public void setImageZoom(float f) {
+        this.D = f;
+        e();
     }
 
     public void setRound(float f) {
@@ -240,7 +400,14 @@ public class ImageFilterButton extends AppCompatImageButton {
         this.q = 0.0f;
         this.r = 0.0f;
         this.s = Float.NaN;
+        this.w = new Drawable[2];
         this.y = true;
+        this.z = null;
+        this.A = null;
+        this.B = Float.NaN;
+        this.C = Float.NaN;
+        this.D = Float.NaN;
+        this.E = Float.NaN;
         c(context, attributeSet);
     }
 }

@@ -8,14 +8,13 @@ import android.view.View;
 import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
-import defpackage.b12;
-import defpackage.c02;
-import defpackage.ix2;
-import defpackage.o02;
-import defpackage.p5;
-import defpackage.qg1;
+import defpackage.la2;
+import defpackage.m92;
+import defpackage.q5;
+import defpackage.rm1;
+import defpackage.y92;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SnackbarContentLayout extends LinearLayout {
     private TextView m;
@@ -25,12 +24,12 @@ public class SnackbarContentLayout extends LinearLayout {
 
     public SnackbarContentLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.o = qg1.g(context, c02.f0, p5.b);
+        this.o = rm1.g(context, m92.f0, q5.b);
     }
 
     private static void a(View view, int i, int i2) {
-        if (ix2.X(view)) {
-            ix2.F0(view, ix2.H(view), i, ix2.G(view), i2);
+        if (view.isPaddingRelative()) {
+            view.setPaddingRelative(view.getPaddingStart(), i, view.getPaddingEnd(), i2);
         } else {
             view.setPadding(view.getPaddingLeft(), i, view.getPaddingRight(), i2);
         }
@@ -62,8 +61,8 @@ public class SnackbarContentLayout extends LinearLayout {
     @Override // android.view.View
     protected void onFinishInflate() {
         super.onFinishInflate();
-        this.m = (TextView) findViewById(b12.k0);
-        this.n = (Button) findViewById(b12.j0);
+        this.m = (TextView) findViewById(la2.p0);
+        this.n = (Button) findViewById(la2.o0);
     }
 
     @Override // android.widget.LinearLayout, android.view.View
@@ -72,8 +71,8 @@ public class SnackbarContentLayout extends LinearLayout {
         if (getOrientation() == 1) {
             return;
         }
-        int dimensionPixelSize = getResources().getDimensionPixelSize(o02.n);
-        int dimensionPixelSize2 = getResources().getDimensionPixelSize(o02.m);
+        int dimensionPixelSize = getResources().getDimensionPixelSize(y92.o);
+        int dimensionPixelSize2 = getResources().getDimensionPixelSize(y92.n);
         Layout layout = this.m.getLayout();
         boolean z = layout != null && layout.getLineCount() > 1;
         if (!z || this.p <= 0 || this.n.getMeasuredWidth() <= this.p) {

@@ -3,6 +3,7 @@
     android:gravity="start|top"
     android:orientation="vertical"
     android:id="@+id/parentPanel"
+    android:clipChildren="true"
     android:layout_width="match_parent"
     android:layout_height="wrap_content">
     <include layout="@layout/m3_alert_dialog_title"/>

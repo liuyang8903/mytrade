@@ -5,7 +5,7 @@ import android.os.Parcelable;
 import com.google.android.gms.common.internal.ReflectedParcelable;
 import com.google.android.gms.fido.common.Transport;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public enum Transport implements ReflectedParcelable {
     BLUETOOTH_CLASSIC("bt"),
@@ -19,7 +19,7 @@ public enum Transport implements ReflectedParcelable {
         @Override // android.os.Parcelable.Creator
         public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
             try {
-                return Transport.a(parcel.readString());
+                return Transport.d(parcel.readString());
             } catch (Transport.a e) {
                 throw new RuntimeException(e);
             }
@@ -32,7 +32,7 @@ public enum Transport implements ReflectedParcelable {
     };
     private final String m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class a extends Exception {
         public a(String str) {
             super(str);
@@ -43,7 +43,7 @@ public enum Transport implements ReflectedParcelable {
         this.m = str;
     }
 
-    public static Transport a(String str) {
+    public static Transport d(String str) {
         for (Transport transport : values()) {
             if (str.equals(transport.m)) {
                 return transport;

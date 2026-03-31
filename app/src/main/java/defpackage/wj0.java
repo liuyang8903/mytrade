@@ -1,25 +1,53 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.text.Editable;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputConnection;
+import android.view.inputmethod.InputConnectionWrapper;
+import android.widget.TextView;
+import androidx.emoji2.text.e;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wj0 implements jl0 {
+final class wj0 extends InputConnectionWrapper {
+    private final TextView a;
+    private final a b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static final class a {
-        private static final wj0 a = new wj0();
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static class a {
+        public boolean a(InputConnection inputConnection, Editable editable, int i, int i2, boolean z) {
+            return e.f(inputConnection, editable, i, i2, z);
+        }
+
+        public void b(EditorInfo editorInfo) {
+            if (e.i()) {
+                e.c().v(editorInfo);
+            }
+        }
     }
 
-    public static wj0 a() {
-        return a.a;
+    wj0(TextView textView, InputConnection inputConnection, EditorInfo editorInfo) {
+        this(textView, inputConnection, editorInfo, new a());
     }
 
-    public static int c() {
-        return tj0.c();
+    private Editable a() {
+        return this.a.getEditableText();
     }
 
-    @Override // defpackage.ny1
-    /* renamed from: b, reason: merged with bridge method [inline-methods] */
-    public Integer get() {
-        return Integer.valueOf(c());
+    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
+    public boolean deleteSurroundingText(int i, int i2) {
+        return this.b.a(this, a(), i, i2, false) || super.deleteSurroundingText(i, i2);
+    }
+
+    @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
+    public boolean deleteSurroundingTextInCodePoints(int i, int i2) {
+        return this.b.a(this, a(), i, i2, true) || super.deleteSurroundingTextInCodePoints(i, i2);
+    }
+
+    wj0(TextView textView, InputConnection inputConnection, EditorInfo editorInfo, a aVar) {
+        super(inputConnection, false);
+        this.a = textView;
+        this.b = aVar;
+        aVar.b(editorInfo);
     }
 }

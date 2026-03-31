@@ -5,19 +5,19 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.util.SparseArray;
 import com.google.android.gms.common.server.response.FastJsonResponse;
-import defpackage.bc1;
-import defpackage.h8;
-import defpackage.kw1;
-import defpackage.vb;
-import defpackage.x31;
-import defpackage.y72;
-import defpackage.z72;
+import defpackage.e8;
+import defpackage.jh1;
+import defpackage.oi2;
+import defpackage.pi2;
+import defpackage.r81;
+import defpackage.x42;
+import defpackage.zb;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
     public static final Parcelable.Creator<SafeParcelResponse> CREATOR = new e();
@@ -31,23 +31,23 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
 
     SafeParcelResponse(int i, Parcel parcel, zan zanVar) {
         this.m = i;
-        this.n = (Parcel) kw1.l(parcel);
+        this.n = (Parcel) x42.l(parcel);
         this.p = zanVar;
-        this.q = zanVar == null ? null : zanVar.c0();
+        this.q = zanVar == null ? null : zanVar.m0();
         this.r = 2;
     }
 
-    private final void j(StringBuilder sb, Map map, Parcel parcel) {
+    private final void i(StringBuilder sb, Map map, Parcel parcel) {
         SparseArray sparseArray = new SparseArray();
         for (Map.Entry entry : map.entrySet()) {
-            sparseArray.put(((FastJsonResponse.Field) entry.getValue()).k0(), entry);
+            sparseArray.put(((FastJsonResponse.Field) entry.getValue()).s0(), entry);
         }
         sb.append('{');
-        int L = y72.L(parcel);
+        int L = oi2.L(parcel);
         boolean z = false;
         while (parcel.dataPosition() < L) {
-            int C = y72.C(parcel);
-            Map.Entry entry2 = (Map.Entry) sparseArray.get(y72.v(C));
+            int C = oi2.C(parcel);
+            Map.Entry entry2 = (Map.Entry) sparseArray.get(oi2.v(C));
             if (entry2 != null) {
                 if (z) {
                     sb.append(",");
@@ -57,44 +57,44 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
                 sb.append("\"");
                 sb.append(str);
                 sb.append("\":");
-                if (field.r0()) {
+                if (field.z0()) {
                     int i = field.p;
                     switch (i) {
                         case 0:
-                            l(sb, field, FastJsonResponse.g(field, Integer.valueOf(y72.E(parcel, C))));
+                            k(sb, field, FastJsonResponse.f(field, Integer.valueOf(oi2.E(parcel, C))));
                             break;
                         case 1:
-                            l(sb, field, FastJsonResponse.g(field, y72.c(parcel, C)));
+                            k(sb, field, FastJsonResponse.f(field, oi2.c(parcel, C)));
                             break;
                         case 2:
-                            l(sb, field, FastJsonResponse.g(field, Long.valueOf(y72.G(parcel, C))));
+                            k(sb, field, FastJsonResponse.f(field, Long.valueOf(oi2.G(parcel, C))));
                             break;
                         case 3:
-                            l(sb, field, FastJsonResponse.g(field, Float.valueOf(y72.A(parcel, C))));
+                            k(sb, field, FastJsonResponse.f(field, Float.valueOf(oi2.A(parcel, C))));
                             break;
                         case 4:
-                            l(sb, field, FastJsonResponse.g(field, Double.valueOf(y72.y(parcel, C))));
+                            k(sb, field, FastJsonResponse.f(field, Double.valueOf(oi2.y(parcel, C))));
                             break;
                         case 5:
-                            l(sb, field, FastJsonResponse.g(field, y72.a(parcel, C)));
+                            k(sb, field, FastJsonResponse.f(field, oi2.a(parcel, C)));
                             break;
                         case 6:
-                            l(sb, field, FastJsonResponse.g(field, Boolean.valueOf(y72.w(parcel, C))));
+                            k(sb, field, FastJsonResponse.f(field, Boolean.valueOf(oi2.w(parcel, C))));
                             break;
                         case 7:
-                            l(sb, field, FastJsonResponse.g(field, y72.p(parcel, C)));
+                            k(sb, field, FastJsonResponse.f(field, oi2.p(parcel, C)));
                             break;
                         case 8:
                         case 9:
-                            l(sb, field, FastJsonResponse.g(field, y72.g(parcel, C)));
+                            k(sb, field, FastJsonResponse.f(field, oi2.g(parcel, C)));
                             break;
                         case 10:
-                            Bundle f = y72.f(parcel, C);
+                            Bundle f = oi2.f(parcel, C);
                             HashMap hashMap = new HashMap();
                             for (String str2 : f.keySet()) {
-                                hashMap.put(str2, (String) kw1.l(f.getString(str2)));
+                                hashMap.put(str2, (String) x42.l(f.getString(str2)));
                             }
-                            l(sb, field, FastJsonResponse.g(field, hashMap));
+                            k(sb, field, FastJsonResponse.f(field, hashMap));
                             break;
                         case 11:
                             throw new IllegalArgumentException("Method does not accept concrete type.");
@@ -105,42 +105,42 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
                     sb.append("[");
                     switch (field.p) {
                         case 0:
-                            h8.f(sb, y72.k(parcel, C));
+                            e8.f(sb, oi2.k(parcel, C));
                             break;
                         case 1:
-                            h8.h(sb, y72.d(parcel, C));
+                            e8.h(sb, oi2.d(parcel, C));
                             break;
                         case 2:
-                            h8.g(sb, y72.l(parcel, C));
+                            e8.g(sb, oi2.l(parcel, C));
                             break;
                         case 3:
-                            h8.e(sb, y72.j(parcel, C));
+                            e8.e(sb, oi2.j(parcel, C));
                             break;
                         case 4:
-                            h8.d(sb, y72.i(parcel, C));
+                            e8.d(sb, oi2.i(parcel, C));
                             break;
                         case 5:
-                            h8.h(sb, y72.b(parcel, C));
+                            e8.h(sb, oi2.b(parcel, C));
                             break;
                         case 6:
-                            h8.i(sb, y72.e(parcel, C));
+                            e8.i(sb, oi2.e(parcel, C));
                             break;
                         case 7:
-                            h8.j(sb, y72.q(parcel, C));
+                            e8.j(sb, oi2.q(parcel, C));
                             break;
                         case 8:
                         case 9:
                         case 10:
                             throw new UnsupportedOperationException("List of type BASE64, BASE64_URL_SAFE, or STRING_MAP is not supported");
                         case 11:
-                            Parcel[] n = y72.n(parcel, C);
+                            Parcel[] n = oi2.n(parcel, C);
                             int length = n.length;
                             for (int i2 = 0; i2 < length; i2++) {
                                 if (i2 > 0) {
                                     sb.append(",");
                                 }
                                 n[i2].setDataPosition(0);
-                                j(sb, field.p0(), n[i2]);
+                                i(sb, field.x0(), n[i2]);
                             }
                             break;
                         default:
@@ -150,46 +150,46 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
                 } else {
                     switch (field.p) {
                         case 0:
-                            sb.append(y72.E(parcel, C));
+                            sb.append(oi2.E(parcel, C));
                             break;
                         case 1:
-                            sb.append(y72.c(parcel, C));
+                            sb.append(oi2.c(parcel, C));
                             break;
                         case 2:
-                            sb.append(y72.G(parcel, C));
+                            sb.append(oi2.G(parcel, C));
                             break;
                         case 3:
-                            sb.append(y72.A(parcel, C));
+                            sb.append(oi2.A(parcel, C));
                             break;
                         case 4:
-                            sb.append(y72.y(parcel, C));
+                            sb.append(oi2.y(parcel, C));
                             break;
                         case 5:
-                            sb.append(y72.a(parcel, C));
+                            sb.append(oi2.a(parcel, C));
                             break;
                         case 6:
-                            sb.append(y72.w(parcel, C));
+                            sb.append(oi2.w(parcel, C));
                             break;
                         case 7:
-                            String p = y72.p(parcel, C);
+                            String p = oi2.p(parcel, C);
                             sb.append("\"");
-                            sb.append(x31.a(p));
+                            sb.append(r81.a(p));
                             sb.append("\"");
                             break;
                         case 8:
-                            byte[] g = y72.g(parcel, C);
+                            byte[] g = oi2.g(parcel, C);
                             sb.append("\"");
-                            sb.append(vb.a(g));
+                            sb.append(zb.a(g));
                             sb.append("\"");
                             break;
                         case 9:
-                            byte[] g2 = y72.g(parcel, C);
+                            byte[] g2 = oi2.g(parcel, C);
                             sb.append("\"");
-                            sb.append(vb.b(g2));
+                            sb.append(zb.b(g2));
                             sb.append("\"");
                             break;
                         case 10:
-                            Bundle f2 = y72.f(parcel, C);
+                            Bundle f2 = oi2.f(parcel, C);
                             Set<String> keySet = f2.keySet();
                             sb.append("{");
                             boolean z2 = true;
@@ -200,16 +200,16 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
                                 sb.append("\"");
                                 sb.append(str3);
                                 sb.append("\":\"");
-                                sb.append(x31.a(f2.getString(str3)));
+                                sb.append(r81.a(f2.getString(str3)));
                                 sb.append("\"");
                                 z2 = false;
                             }
                             sb.append("}");
                             break;
                         case 11:
-                            Parcel m = y72.m(parcel, C);
+                            Parcel m = oi2.m(parcel, C);
                             m.setDataPosition(0);
-                            j(sb, field.p0(), m);
+                            i(sb, field.x0(), m);
                             break;
                         default:
                             throw new IllegalStateException("Unknown field type out");
@@ -222,10 +222,10 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
             sb.append('}');
             return;
         }
-        throw new y72.a("Overread allowed size end=" + L, parcel);
+        throw new oi2.a("Overread allowed size end=" + L, parcel);
     }
 
-    private static final void k(StringBuilder sb, int i, Object obj) {
+    private static final void j(StringBuilder sb, int i, Object obj) {
         switch (i) {
             case 0:
             case 1:
@@ -238,21 +238,21 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
                 return;
             case 7:
                 sb.append("\"");
-                sb.append(x31.a(kw1.l(obj).toString()));
+                sb.append(r81.a(x42.l(obj).toString()));
                 sb.append("\"");
                 return;
             case 8:
                 sb.append("\"");
-                sb.append(vb.a((byte[]) obj));
+                sb.append(zb.a((byte[]) obj));
                 sb.append("\"");
                 return;
             case 9:
                 sb.append("\"");
-                sb.append(vb.b((byte[]) obj));
+                sb.append(zb.b((byte[]) obj));
                 sb.append("\"");
                 return;
             case 10:
-                bc1.a(sb, (HashMap) kw1.l(obj));
+                jh1.a(sb, (HashMap) x42.l(obj));
                 return;
             case 11:
                 throw new IllegalArgumentException("Method does not accept concrete type.");
@@ -261,9 +261,9 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
         }
     }
 
-    private static final void l(StringBuilder sb, FastJsonResponse.Field field, Object obj) {
+    private static final void k(StringBuilder sb, FastJsonResponse.Field field, Object obj) {
         if (!field.o) {
-            k(sb, field.n, obj);
+            j(sb, field.n, obj);
             return;
         }
         ArrayList arrayList = (ArrayList) obj;
@@ -273,7 +273,7 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
             if (i != 0) {
                 sb.append(",");
             }
-            k(sb, field.n, arrayList.get(i));
+            j(sb, field.n, arrayList.get(i));
         }
         sb.append("]");
     }
@@ -284,7 +284,7 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
         if (zanVar == null) {
             return null;
         }
-        return zanVar.d0((String) kw1.l(this.q));
+        return zanVar.n0((String) x42.l(this.q));
     }
 
     @Override // com.google.android.gms.common.server.response.FastSafeParcelableJsonResponse, com.google.android.gms.common.server.response.FastJsonResponse
@@ -293,19 +293,19 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
     }
 
     @Override // com.google.android.gms.common.server.response.FastSafeParcelableJsonResponse, com.google.android.gms.common.server.response.FastJsonResponse
-    public final boolean f(String str) {
+    public final boolean e(String str) {
         throw new UnsupportedOperationException("Converting to JSON does not require this method.");
     }
 
-    public final Parcel i() {
+    public final Parcel h() {
         int i = this.r;
         if (i == 0) {
-            int a = z72.a(this.n);
+            int a = pi2.a(this.n);
             this.s = a;
-            z72.b(this.n, a);
+            pi2.b(this.n, a);
             this.r = 2;
         } else if (i == 1) {
-            z72.b(this.n, this.s);
+            pi2.b(this.n, this.s);
             this.r = 2;
         }
         return this.n;
@@ -313,22 +313,22 @@ public class SafeParcelResponse extends FastSafeParcelableJsonResponse {
 
     @Override // com.google.android.gms.common.server.response.FastJsonResponse
     public final String toString() {
-        kw1.m(this.p, "Cannot convert to JSON on client side.");
-        Parcel i = i();
-        i.setDataPosition(0);
+        x42.m(this.p, "Cannot convert to JSON on client side.");
+        Parcel h = h();
+        h.setDataPosition(0);
         StringBuilder sb = new StringBuilder(100);
-        j(sb, (Map) kw1.l(this.p.d0((String) kw1.l(this.q))), i);
+        i(sb, (Map) x42.l(this.p.n0((String) x42.l(this.q))), h);
         return sb.toString();
     }
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
         int i2 = this.m;
-        int a = z72.a(parcel);
-        z72.l(parcel, 1, i2);
-        z72.q(parcel, 2, i(), false);
+        int a = pi2.a(parcel);
+        pi2.l(parcel, 1, i2);
+        pi2.q(parcel, 2, h(), false);
         int i3 = this.o;
-        z72.r(parcel, 3, i3 != 0 ? i3 != 1 ? this.p : this.p : null, i, false);
-        z72.b(parcel, a);
+        pi2.r(parcel, 3, i3 != 0 ? i3 != 1 ? this.p : this.p : null, i, false);
+        pi2.b(parcel, a);
     }
 }

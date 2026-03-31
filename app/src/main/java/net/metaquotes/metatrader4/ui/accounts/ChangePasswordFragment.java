@@ -1,9 +1,7 @@
 package net.metaquotes.metatrader4.ui.accounts;
 
 import android.app.Activity;
-import android.app.AlertDialog;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextUtils;
@@ -14,27 +12,28 @@ import android.view.ViewGroup;
 import android.widget.AdapterView;
 import android.widget.EditText;
 import androidx.fragment.app.FragmentActivity;
-import defpackage.c81;
-import defpackage.e62;
-import defpackage.sy1;
-import defpackage.yn2;
+import defpackage.c03;
+import defpackage.d82;
+import defpackage.fd1;
+import defpackage.jg2;
+import defpackage.zh1;
 import java.util.Locale;
 import net.metaquotes.common.ui.PasswordWidget;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.ui.accounts.ChangePasswordFragment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class ChangePasswordFragment extends p implements TextWatcher, AdapterView.OnItemSelectedListener {
-    e62 J0;
+    jg2 J0;
     private EditText K0;
     private boolean L0;
-    private final sy1 M0;
+    private final d82 M0;
     private boolean N0;
     private View O0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements sy1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements d82 {
         a() {
         }
 
@@ -42,16 +41,16 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
         public /* synthetic */ void c(int i, Activity activity) {
             ChangePasswordFragment.this.N0 = false;
             boolean z = i == 1;
-            ChangePasswordFragment.this.L2(activity, z);
+            ChangePasswordFragment.this.M2(activity, z);
             if (!z) {
-                ChangePasswordFragment.this.N2();
+                ChangePasswordFragment.this.O2();
             } else {
                 ChangePasswordFragment changePasswordFragment = ChangePasswordFragment.this;
                 changePasswordFragment.J0.c(changePasswordFragment);
             }
         }
 
-        @Override // defpackage.sy1
+        @Override // defpackage.d82
         public void a(final int i, int i2, Object obj) {
             final FragmentActivity H = ChangePasswordFragment.this.H();
             if (H != null) {
@@ -74,64 +73,64 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void L2(Context context, boolean z) {
+    public void M2(Context context, boolean z) {
         if (context == null) {
             return;
         }
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         long h = r0 == null ? 0L : r0.h();
-        AlertDialog.Builder builder = new AlertDialog.Builder(context);
-        Locale c = c81.c();
-        builder.setMessage(z ? String.format(c, context.getString(R.string.change_password_success), Long.valueOf(h)) : String.format(c, context.getString(R.string.change_password_fail), Long.valueOf(h)));
-        builder.setTitle(R.string.otp_change_password);
-        builder.setPositiveButton(R.string.ok, (DialogInterface.OnClickListener) null);
-        builder.create().show();
+        zh1 zh1Var = new zh1(context);
+        Locale c = fd1.c();
+        zh1Var.G(z ? String.format(c, context.getString(R.string.change_password_success), Long.valueOf(h)) : String.format(c, context.getString(R.string.change_password_fail), Long.valueOf(h)));
+        zh1Var.R(R.string.otp_change_password);
+        zh1Var.M(R.string.ok, null);
+        zh1Var.a().show();
     }
 
-    private CharSequence M2(View view, int i) {
+    private CharSequence N2(View view, int i) {
         EditText editText = (EditText) view.findViewById(i);
         return editText == null ? "" : editText.getText().toString();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void N2() {
+    public void O2() {
         View s0 = s0();
         boolean z = !this.N0;
         if (s0 == null || this.O0 == null) {
             return;
         }
-        CharSequence M2 = M2(s0, R.id.current_password);
-        CharSequence M22 = M2(s0, R.id.new_password);
-        CharSequence M23 = M2(s0, R.id.new_password_confirm);
+        CharSequence N2 = N2(s0, R.id.current_password);
+        CharSequence N22 = N2(s0, R.id.new_password);
+        CharSequence N23 = N2(s0, R.id.new_password_confirm);
         PasswordWidget passwordWidget = (PasswordWidget) s0.findViewById(R.id.password_indicator);
         if (passwordWidget != null) {
-            passwordWidget.setPassword(M22.toString());
+            passwordWidget.setPassword(N22.toString());
             passwordWidget.invalidate();
         }
         View findViewById = s0.findViewById(R.id.error_password_empty);
         boolean z2 = false;
-        if (TextUtils.isEmpty(M2)) {
+        if (TextUtils.isEmpty(N2)) {
             findViewById.setVisibility(0);
             z = false;
         } else {
             findViewById.setVisibility(4);
         }
         View findViewById2 = s0.findViewById(R.id.error_password_empty);
-        if (TextUtils.isEmpty(M22)) {
+        if (TextUtils.isEmpty(N22)) {
             findViewById2.setVisibility(0);
             z = false;
         } else {
             findViewById2.setVisibility(4);
         }
         View findViewById3 = s0.findViewById(R.id.error_password_weak);
-        if (yn2.w(M22)) {
+        if (c03.w(N22)) {
             findViewById3.setVisibility(4);
         } else {
             findViewById3.setVisibility(0);
             z = false;
         }
         View findViewById4 = s0.findViewById(R.id.error_password_match);
-        if (M22.toString().equals(M23.toString())) {
+        if (N22.toString().equals(N23.toString())) {
             findViewById4.setVisibility(8);
             z2 = z;
         } else {
@@ -141,18 +140,18 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void O2(View view) {
-        P2();
+    public /* synthetic */ void P2(View view) {
+        Q2();
     }
 
-    public void P2() {
+    public void Q2() {
         View s0 = s0();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
         if (s0 == null || r0 == null) {
             return;
         }
-        if (!r0.accountsChangePassword(this.L0 ? 1 : 0, M2(s0, R.id.current_password).toString(), M2(s0, R.id.new_password).toString())) {
-            L2(s0.getContext(), false);
+        if (!r0.accountsChangePassword(this.L0 ? 1 : 0, N2(s0, R.id.current_password).toString(), N2(s0, R.id.new_password).toString())) {
+            M2(s0.getContext(), false);
         } else {
             this.N0 = true;
             this.O0.setEnabled(false);
@@ -166,17 +165,17 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
 
     @Override // android.text.TextWatcher
     public void afterTextChanged(Editable editable) {
-        N2();
+        O2();
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void l1() {
         super.l1();
-        C2();
+        D2();
         net.metaquotes.metatrader4.terminal.a r0 = net.metaquotes.metatrader4.terminal.a.r0();
-        z2(R.string.change_password);
+        A2(R.string.change_password);
         if (r0 == null || r0.networkConnectionState() < 2) {
-            y2(null);
+            z2(null);
             return;
         }
         StringBuilder sb = new StringBuilder();
@@ -185,7 +184,7 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
             sb.append(", ");
             sb.append(r0.i());
         }
-        y2(sb.toString());
+        z2(sb.toString());
         View s0 = s0();
         if (s0 != null) {
             EditText editText = (EditText) s0.findViewById(R.id.current_password);
@@ -216,7 +215,7 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
         }
     }
 
-    @Override // defpackage.jc, androidx.fragment.app.Fragment
+    @Override // defpackage.oc, androidx.fragment.app.Fragment
     public void n1(View view, Bundle bundle) {
         super.n1(view, bundle);
         Bundle L = L();
@@ -241,10 +240,10 @@ public class ChangePasswordFragment extends p implements TextWatcher, AdapterVie
         View findViewById = view.findViewById(R.id.change_password_button);
         this.O0 = findViewById;
         if (findViewById != null) {
-            findViewById.setOnClickListener(new View.OnClickListener() { // from class: kj
+            findViewById.setOnClickListener(new View.OnClickListener() { // from class: ck
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view2) {
-                    ChangePasswordFragment.this.O2(view2);
+                    ChangePasswordFragment.this.P2(view2);
                 }
             });
         }

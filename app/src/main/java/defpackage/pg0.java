@@ -1,25 +1,20 @@
 package defpackage;
 
-import com.google.android.gms.fido.fido2.api.common.a;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public enum pg0 implements a {
-    ED256(-260),
-    ED512(-261),
-    ED25519(-8),
-    ES256(-7),
-    ES384(-35),
-    ES512(-36);
+final class pg0 implements ej {
+    private final og0 a;
 
-    private final int m;
-
-    pg0(int i) {
-        this.m = i;
+    public pg0(og0 og0Var) {
+        this.a = og0Var;
     }
 
-    @Override // com.google.android.gms.fido.fido2.api.common.a
-    public int a() {
-        return this.m;
+    @Override // defpackage.ej
+    public void a(Throwable th) {
+        this.a.f();
+    }
+
+    public String toString() {
+        return "DisposeOnCancel[" + this.a + ']';
     }
 }

@@ -4,29 +4,29 @@ import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.animation.ObjectAnimator;
 import android.util.Property;
-import com.google.android.material.progressindicator.g;
-import defpackage.f5;
-import defpackage.rl0;
-import defpackage.w7;
+import com.google.android.material.progressindicator.h;
+import defpackage.c5;
+import defpackage.lo0;
+import defpackage.t7;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class d extends h {
+final class d extends i {
     private static final int[] k = {0, 1350, 2700, 4050};
     private static final int[] l = {667, 2017, 3367, 4717};
     private static final int[] m = {1000, 2350, 3700, 5050};
     private static final Property n = new c(Float.class, "animationFraction");
-    private static final Property o = new C0084d(Float.class, "completeEndFraction");
+    private static final Property o = new C0079d(Float.class, "completeEndFraction");
     private ObjectAnimator c;
     private ObjectAnimator d;
-    private final rl0 e;
+    private final lo0 e;
     private final com.google.android.material.progressindicator.b f;
     private int g;
     private float h;
     private float i;
-    f5 j;
+    c5 j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends AnimatorListenerAdapter {
         a() {
         }
@@ -35,11 +35,11 @@ final class d extends h {
         public void onAnimationRepeat(Animator animator) {
             super.onAnimationRepeat(animator);
             d dVar = d.this;
-            dVar.g = (dVar.g + 4) % d.this.f.c.length;
+            dVar.g = (dVar.g + 4) % d.this.f.e.length;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends AnimatorListenerAdapter {
         b() {
         }
@@ -49,14 +49,14 @@ final class d extends h {
             super.onAnimationEnd(animator);
             d.this.a();
             d dVar = d.this;
-            f5 f5Var = dVar.j;
-            if (f5Var != null) {
-                f5Var.b(dVar.a);
+            c5 c5Var = dVar.j;
+            if (c5Var != null) {
+                c5Var.b(dVar.a);
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends Property {
         c(Class cls, String str) {
             super(cls, str);
@@ -75,10 +75,10 @@ final class d extends h {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.progressindicator.d$d, reason: collision with other inner class name */
-    class C0084d extends Property {
-        C0084d(Class cls, String str) {
+    class C0079d extends Property {
+        C0079d(Class cls, String str) {
             super(cls, str);
         }
 
@@ -100,7 +100,7 @@ final class d extends h {
         this.g = 0;
         this.j = null;
         this.f = circularProgressIndicatorSpec;
-        this.e = new rl0();
+        this.e = new lo0();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -117,7 +117,7 @@ final class d extends h {
         if (this.c == null) {
             ObjectAnimator ofFloat = ObjectAnimator.ofFloat(this, (Property<d, Float>) n, 0.0f, 1.0f);
             this.c = ofFloat;
-            ofFloat.setDuration(5400L);
+            ofFloat.setDuration((long) (this.f.n * 5400.0f));
             this.c.setInterpolator(null);
             this.c.setRepeatCount(-1);
             this.c.addListener(new a());
@@ -125,7 +125,7 @@ final class d extends h {
         if (this.d == null) {
             ObjectAnimator ofFloat2 = ObjectAnimator.ofFloat(this, (Property<d, Float>) o, 0.0f, 1.0f);
             this.d = ofFloat2;
-            ofFloat2.setDuration(333L);
+            ofFloat2.setDuration((long) (this.f.n * 333.0f));
             this.d.setInterpolator(this.e);
             this.d.addListener(new b());
         }
@@ -134,15 +134,14 @@ final class d extends h {
     private void r(int i) {
         for (int i2 = 0; i2 < 4; i2++) {
             float b2 = b(i, m[i2], 333);
-            if (b2 >= 0.0f && b2 <= 1.0f) {
+            if (b2 > 0.0f && b2 < 1.0f) {
                 int i3 = i2 + this.g;
-                int[] iArr = this.f.c;
+                int[] iArr = this.f.e;
                 int length = i3 % iArr.length;
                 int length2 = (length + 1) % iArr.length;
                 int i4 = iArr[length];
                 int i5 = iArr[length2];
-                float interpolation = this.e.getInterpolation(b2);
-                ((g.a) this.b.get(0)).c = w7.b().evaluate(interpolation, Integer.valueOf(i4), Integer.valueOf(i5)).intValue();
+                ((h.a) this.b.get(0)).c = t7.b().evaluate(this.e.getInterpolation(b2), Integer.valueOf(i4), Integer.valueOf(i5)).intValue();
                 return;
             }
         }
@@ -153,8 +152,14 @@ final class d extends h {
         this.i = f;
     }
 
-    private void v(int i) {
-        g.a aVar = (g.a) this.b.get(0);
+    private void v() {
+        q();
+        this.c.setDuration((long) (this.f.n * 5400.0f));
+        this.d.setDuration((long) (this.f.n * 333.0f));
+    }
+
+    private void w(int i) {
+        h.a aVar = (h.a) this.b.get(0);
         float f = this.h;
         aVar.a = (f * 1520.0f) - 20.0f;
         aVar.b = f * 1520.0f;
@@ -168,7 +173,7 @@ final class d extends h {
         aVar.b = f3 / 360.0f;
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     void a() {
         ObjectAnimator objectAnimator = this.c;
         if (objectAnimator != null) {
@@ -176,17 +181,18 @@ final class d extends h {
         }
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     public void c() {
+        v();
         s();
     }
 
-    @Override // com.google.android.material.progressindicator.h
-    public void d(f5 f5Var) {
-        this.j = f5Var;
+    @Override // com.google.android.material.progressindicator.i
+    public void d(c5 c5Var) {
+        this.j = c5Var;
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     void f() {
         ObjectAnimator objectAnimator = this.d;
         if (objectAnimator == null || objectAnimator.isRunning()) {
@@ -199,28 +205,28 @@ final class d extends h {
         }
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     void g() {
         q();
         s();
         this.c.start();
     }
 
-    @Override // com.google.android.material.progressindicator.h
+    @Override // com.google.android.material.progressindicator.i
     public void h() {
         this.j = null;
     }
 
     void s() {
         this.g = 0;
-        ((g.a) this.b.get(0)).c = this.f.c[0];
+        ((h.a) this.b.get(0)).c = this.f.e[0];
         this.i = 0.0f;
     }
 
     void t(float f) {
         this.h = f;
         int i = (int) (f * 5400.0f);
-        v(i);
+        w(i);
         r(i);
         this.a.invalidateSelf();
     }

@@ -1,31 +1,45 @@
 package defpackage;
 
-import android.os.Handler;
-import java.util.concurrent.Executor;
-import java.util.concurrent.RejectedExecutionException;
+import defpackage.f90;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class fk0 {
+public final class fk0 implements f90, Serializable {
+    public static final fk0 m = new fk0();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a implements Executor {
-        private final Handler m;
-
-        a(Handler handler) {
-            this.m = (Handler) ow1.g(handler);
-        }
-
-        @Override // java.util.concurrent.Executor
-        public void execute(Runnable runnable) {
-            if (this.m.post((Runnable) ow1.g(runnable))) {
-                return;
-            }
-            throw new RejectedExecutionException(this.m + " is shutting down");
-        }
+    private fk0() {
     }
 
-    public static Executor a(Handler handler) {
-        return new a(handler);
+    @Override // defpackage.f90
+    public f90 A(f90.c cVar) {
+        k61.e(cVar, "key");
+        return this;
+    }
+
+    @Override // defpackage.f90
+    public f90 U(f90 f90Var) {
+        k61.e(f90Var, "context");
+        return f90Var;
+    }
+
+    @Override // defpackage.f90
+    public f90.b c(f90.c cVar) {
+        k61.e(cVar, "key");
+        return null;
+    }
+
+    public int hashCode() {
+        return 0;
+    }
+
+    public String toString() {
+        return "EmptyCoroutineContext";
+    }
+
+    @Override // defpackage.f90
+    public Object x(Object obj, bw0 bw0Var) {
+        k61.e(bw0Var, "operation");
+        return obj;
     }
 }

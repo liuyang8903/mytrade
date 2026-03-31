@@ -12,7 +12,7 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class p {
     private final ArrayList a = new ArrayList();
@@ -138,10 +138,10 @@ class p {
     }
 
     Fragment i(String str) {
-        Fragment F;
+        Fragment D;
         for (o oVar : this.b.values()) {
-            if (oVar != null && (F = oVar.k().F(str)) != null) {
-                return F;
+            if (oVar != null && (D = oVar.k().D(str)) != null) {
+                return D;
             }
         }
         return null;
@@ -230,9 +230,9 @@ class p {
         this.b.put(k.r, oVar);
         if (k.P) {
             if (k.O) {
-                this.d.m(k);
+                this.d.g(k);
             } else {
-                this.d.x(k);
+                this.d.q(k);
             }
             k.P = false;
         }
@@ -244,7 +244,7 @@ class p {
     void s(o oVar) {
         Fragment k = oVar.k();
         if (k.O) {
-            this.d.x(k);
+            this.d.q(k);
         }
         if (this.b.get(k.r) == oVar && ((o) this.b.put(k.r, null)) != null && FragmentManager.J0(2)) {
             Log.v("FragmentManager", "Removed fragment from active set " + k);

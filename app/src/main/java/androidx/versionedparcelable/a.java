@@ -1,29 +1,29 @@
 package androidx.versionedparcelable;
 
 import android.os.Parcelable;
-import defpackage.c8;
-import defpackage.ex2;
+import defpackage.wa3;
+import defpackage.z7;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a {
-    protected final c8 a;
-    protected final c8 b;
-    protected final c8 c;
+    protected final z7 a;
+    protected final z7 b;
+    protected final z7 c;
 
-    public a(c8 c8Var, c8 c8Var2, c8 c8Var3) {
-        this.a = c8Var;
-        this.b = c8Var2;
-        this.c = c8Var3;
+    public a(z7 z7Var, z7 z7Var2, z7 z7Var3) {
+        this.a = z7Var;
+        this.b = z7Var2;
+        this.c = z7Var3;
     }
 
-    private void N(ex2 ex2Var) {
+    private void N(wa3 wa3Var) {
         try {
-            I(c(ex2Var.getClass()).getName());
+            I(c(wa3Var.getClass()).getName());
         } catch (ClassNotFoundException e) {
-            throw new RuntimeException(ex2Var.getClass().getSimpleName() + " does not have a Parcelizer", e);
+            throw new RuntimeException(wa3Var.getClass().getSimpleName() + " does not have a Parcelizer", e);
         }
     }
 
@@ -96,9 +96,9 @@ public abstract class a {
         I(str);
     }
 
-    protected void K(ex2 ex2Var, a aVar) {
+    protected void K(wa3 wa3Var, a aVar) {
         try {
-            e(ex2Var.getClass()).invoke(null, ex2Var, aVar);
+            e(wa3Var.getClass()).invoke(null, wa3Var, aVar);
         } catch (ClassNotFoundException e) {
             throw new RuntimeException("VersionedParcel encountered ClassNotFoundException", e);
         } catch (IllegalAccessException e2) {
@@ -113,20 +113,20 @@ public abstract class a {
         }
     }
 
-    protected void L(ex2 ex2Var) {
-        if (ex2Var == null) {
+    protected void L(wa3 wa3Var) {
+        if (wa3Var == null) {
             I(null);
             return;
         }
-        N(ex2Var);
+        N(wa3Var);
         a b = b();
-        K(ex2Var, b);
+        K(wa3Var, b);
         b.a();
     }
 
-    public void M(ex2 ex2Var, int i) {
+    public void M(wa3 wa3Var, int i) {
         w(i);
-        L(ex2Var);
+        L(wa3Var);
     }
 
     protected abstract void a();
@@ -157,9 +157,9 @@ public abstract class a {
 
     protected abstract boolean m(int i);
 
-    protected ex2 n(String str, a aVar) {
+    protected wa3 n(String str, a aVar) {
         try {
-            return (ex2) d(str).invoke(null, aVar);
+            return (wa3) d(str).invoke(null, aVar);
         } catch (ClassNotFoundException e) {
             throw new RuntimeException("VersionedParcel encountered ClassNotFoundException", e);
         } catch (IllegalAccessException e2) {
@@ -192,7 +192,7 @@ public abstract class a {
         return !m(i) ? str : s();
     }
 
-    protected ex2 u() {
+    protected wa3 u() {
         String s = s();
         if (s == null) {
             return null;
@@ -200,8 +200,8 @@ public abstract class a {
         return n(s, b());
     }
 
-    public ex2 v(ex2 ex2Var, int i) {
-        return !m(i) ? ex2Var : u();
+    public wa3 v(wa3 wa3Var, int i) {
+        return !m(i) ? wa3Var : u();
     }
 
     protected abstract void w(int i);

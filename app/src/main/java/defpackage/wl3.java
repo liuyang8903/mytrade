@@ -1,62 +1,63 @@
 package defpackage;
 
-import java.util.List;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class wl3 extends br3 implements ns3 {
-    private static final wl3 zza;
-    private hr3 zze = br3.q();
+public abstract class wl3 implements IInterface {
+    private final IBinder e;
+    private final String f;
 
-    static {
-        wl3 wl3Var = new wl3();
-        zza = wl3Var;
-        br3.u(wl3.class, wl3Var);
+    protected wl3(IBinder iBinder, String str) {
+        this.e = iBinder;
+        this.f = str;
     }
 
-    private wl3() {
+    protected final void V(int i, Parcel parcel) {
+        try {
+            this.e.transact(1, parcel, null, 1);
+        } finally {
+            parcel.recycle();
+        }
     }
 
-    static /* synthetic */ void D(wl3 wl3Var, yl3 yl3Var) {
-        yl3Var.getClass();
-        hr3 hr3Var = wl3Var.zze;
-        if (!hr3Var.c()) {
-            wl3Var.zze = br3.r(hr3Var);
-        }
-        wl3Var.zze.add(yl3Var);
+    @Override // android.os.IInterface
+    public final IBinder asBinder() {
+        return this.e;
     }
 
-    public static pl3 z() {
-        return (pl3) zza.v();
+    protected final Parcel e() {
+        Parcel obtain = Parcel.obtain();
+        obtain.writeInterfaceToken(this.f);
+        return obtain;
     }
 
-    public final yl3 B(int i) {
-        return (yl3) this.zze.get(0);
+    protected final Parcel g(int i, Parcel parcel) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            try {
+                this.e.transact(2, parcel, obtain, 0);
+                obtain.readException();
+                return obtain;
+            } catch (RuntimeException e) {
+                obtain.recycle();
+                throw e;
+            }
+        } finally {
+            parcel.recycle();
+        }
     }
 
-    public final List C() {
-        return this.zze;
-    }
-
-    @Override // defpackage.br3
-    protected final Object y(int i, Object obj, Object obj2) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    protected final void h(int i, Parcel parcel) {
+        Parcel obtain = Parcel.obtain();
+        try {
+            this.e.transact(i, parcel, obtain, 0);
+            obtain.readException();
+        } finally {
+            parcel.recycle();
+            obtain.recycle();
         }
-        if (i2 == 2) {
-            return br3.t(zza, "\u0001\u0001\u0000\u0000\u0001\u0001\u0001\u0000\u0001\u0000\u0001\u001b", new Object[]{"zze", yl3.class});
-        }
-        if (i2 == 3) {
-            return new wl3();
-        }
-        wk3 wk3Var = null;
-        if (i2 == 4) {
-            return new pl3(wk3Var);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zza;
     }
 }

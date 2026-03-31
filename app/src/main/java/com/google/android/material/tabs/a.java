@@ -3,9 +3,9 @@ package com.google.android.material.tabs;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
 import android.view.View;
-import defpackage.p5;
+import defpackage.q5;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class a extends c {
     a() {
@@ -32,6 +32,6 @@ class a extends c {
             f2 = f(f);
             e = e(f);
         }
-        drawable.setBounds(p5.c((int) a.left, (int) a2.left, f2), drawable.getBounds().top, p5.c((int) a.right, (int) a2.right, e), drawable.getBounds().bottom);
+        drawable.setBounds(q5.c((int) a.left, (int) a2.left, f2), drawable.getBounds().top, q5.c((int) a.right, (int) a2.right, e), drawable.getBounds().bottom);
     }
 }

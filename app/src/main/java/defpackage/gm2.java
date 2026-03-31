@@ -1,28 +1,39 @@
 package defpackage;
 
+import java.util.concurrent.atomic.AtomicReferenceArray;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class gm2 {
-    public static final int a() {
-        return hm2.a();
+final class gm2 extends ql2 {
+    private final /* synthetic */ AtomicReferenceArray e;
+
+    public gm2(long j, gm2 gm2Var, int i) {
+        super(j, gm2Var, i);
+        int i2;
+        i2 = fm2.f;
+        this.e = new AtomicReferenceArray(i2);
     }
 
-    public static final int b(String str, int i, int i2, int i3) {
-        return im2.a(str, i, i2, i3);
+    @Override // defpackage.ql2
+    public int r() {
+        int i;
+        i = fm2.f;
+        return i;
     }
 
-    public static final long c(String str, long j, long j2, long j3) {
-        return im2.b(str, j, j2, j3);
+    @Override // defpackage.ql2
+    public void s(int i, Throwable th, f90 f90Var) {
+        sw2 sw2Var;
+        sw2Var = fm2.e;
+        v().set(i, sw2Var);
+        t();
     }
 
-    public static final String d(String str) {
-        return hm2.b(str);
+    public String toString() {
+        return "SemaphoreSegment[id=" + this.c + ", hashCode=" + hashCode() + ']';
     }
 
-    public static final String e(String str, String str2) {
-        return im2.c(str, str2);
-    }
-
-    public static final boolean f(String str, boolean z) {
-        return im2.d(str, z);
+    public final /* synthetic */ AtomicReferenceArray v() {
+        return this.e;
     }
 }

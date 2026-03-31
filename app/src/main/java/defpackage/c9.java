@@ -1,21 +1,6 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicReference;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class c9 {
-    private final AtomicReference a;
-
-    public c9(Object obj) {
-        this.a = new AtomicReference(obj);
-    }
-
-    public final boolean a(Object obj, Object obj2) {
-        return b9.a(this.a, obj, obj2);
-    }
-
-    public final Object b() {
-        return this.a.get();
-    }
+public abstract /* synthetic */ class c9 {
 }

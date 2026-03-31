@@ -10,12 +10,12 @@ import android.text.Spanned;
 import android.text.TextWatcher;
 import android.util.AttributeSet;
 import android.view.View;
-import defpackage.ir2;
-import defpackage.ro0;
+import defpackage.ms0;
+import defpackage.u33;
 import java.lang.ref.WeakReference;
 import net.metaquotes.common.ui.RobotoEditText;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class AmountEdit extends RobotoEditText {
     private int m;
@@ -31,7 +31,7 @@ public class AmountEdit extends RobotoEditText {
     private Runnable w;
     private final Handler x;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements Runnable {
         a() {
         }
@@ -47,7 +47,7 @@ public class AmountEdit extends RobotoEditText {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b implements InputFilter {
         private int a(Spanned spanned) {
             for (int i = 0; i < spanned.length(); i++) {
@@ -97,7 +97,7 @@ public class AmountEdit extends RobotoEditText {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class c implements TextWatcher {
         private int m;
         private int n;
@@ -189,10 +189,10 @@ public class AmountEdit extends RobotoEditText {
             }
             if (editable.length() > 0) {
                 AmountEdit amountEdit = AmountEdit.this;
-                amountEdit.setTypeface(ro0.a(1, amountEdit.getContext()));
+                amountEdit.setTypeface(ms0.a(1, amountEdit.getContext()));
             } else {
                 AmountEdit amountEdit2 = AmountEdit.this;
-                amountEdit2.setTypeface(ro0.a(0, amountEdit2.getContext()));
+                amountEdit2.setTypeface(ms0.a(0, amountEdit2.getContext()));
             }
         }
 
@@ -250,7 +250,7 @@ public class AmountEdit extends RobotoEditText {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d {
         void s(View view, int i);
     }
@@ -286,7 +286,7 @@ public class AmountEdit extends RobotoEditText {
     }
 
     public double getDoubleValue() {
-        return ir2.d(this.r / this.p, this.q);
+        return u33.d(this.r / this.p, this.q);
     }
 
     public int getMaxValue() {
@@ -331,7 +331,7 @@ public class AmountEdit extends RobotoEditText {
         for (int i2 = 0; i2 < i; i2++) {
             this.p *= 10;
         }
-        setValue((int) ir2.d(d2 * this.p, i));
+        setValue((int) u33.d(d2 * this.p, i));
     }
 
     public void s() {
@@ -349,7 +349,7 @@ public class AmountEdit extends RobotoEditText {
     public void setAsStatic(String str) {
         removeTextChangedListener(this.u);
         setFilters(new InputFilter[]{new InputFilter.AllCaps()});
-        setTypeface(ro0.a(1, getContext()));
+        setTypeface(ms0.a(1, getContext()));
         setText(str);
     }
 

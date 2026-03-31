@@ -1,12 +1,12 @@
 package androidx.fragment.app;
 
 import android.view.View;
-import defpackage.c8;
-import defpackage.v11;
+import defpackage.k61;
+import defpackage.z7;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class r {
     public static final r a;
@@ -23,10 +23,10 @@ public final class r {
     private r() {
     }
 
-    public static final void a(Fragment fragment, Fragment fragment2, boolean z, c8 c8Var, boolean z2) {
-        v11.e(fragment, "inFragment");
-        v11.e(fragment2, "outFragment");
-        v11.e(c8Var, "sharedElements");
+    public static final void a(Fragment fragment, Fragment fragment2, boolean z, z7 z7Var, boolean z2) {
+        k61.e(fragment, "inFragment");
+        k61.e(fragment2, "outFragment");
+        k61.e(z7Var, "sharedElements");
         if (z) {
             fragment2.Q();
         } else {
@@ -36,30 +36,30 @@ public final class r {
 
     private final t b() {
         try {
-            v11.c(androidx.transition.c.class, "null cannot be cast to non-null type java.lang.Class<androidx.fragment.app.FragmentTransitionImpl>");
+            k61.c(androidx.transition.c.class, "null cannot be cast to non-null type java.lang.Class<androidx.fragment.app.FragmentTransitionImpl>");
             return (t) androidx.transition.c.class.getDeclaredConstructor(null).newInstance(null);
         } catch (Exception unused) {
             return null;
         }
     }
 
-    public static final void c(c8 c8Var, c8 c8Var2) {
-        v11.e(c8Var, "<this>");
-        v11.e(c8Var2, "namedViews");
-        int size = c8Var.size();
+    public static final void c(z7 z7Var, z7 z7Var2) {
+        k61.e(z7Var, "<this>");
+        k61.e(z7Var2, "namedViews");
+        int size = z7Var.size();
         while (true) {
             size--;
             if (-1 >= size) {
                 return;
             }
-            if (!c8Var2.containsKey((String) c8Var.m(size))) {
-                c8Var.k(size);
+            if (!z7Var2.containsKey((String) z7Var.m(size))) {
+                z7Var.k(size);
             }
         }
     }
 
     public static final void d(List list, int i) {
-        v11.e(list, "views");
+        k61.e(list, "views");
         Iterator it = list.iterator();
         while (it.hasNext()) {
             ((View) it.next()).setVisibility(i);

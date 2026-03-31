@@ -1,25 +1,39 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import com.google.android.gms.auth.api.signin.GoogleSignInAccount;
+import com.google.android.gms.common.api.Status;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class pq3 extends oq3 {
-    pq3() {
+public abstract class pq3 extends hp3 implements qq3 {
+    public pq3() {
+        super("com.google.android.gms.auth.api.signin.internal.ISignInCallbacks");
     }
 
-    @Override // defpackage.oq3
-    final rq3 a(Object obj) {
-        g03.a(obj);
-        throw null;
-    }
-
-    @Override // defpackage.oq3
-    final void b(Object obj) {
-        g03.a(obj);
-        throw null;
-    }
-
-    @Override // defpackage.oq3
-    final boolean c(ms3 ms3Var) {
-        return false;
+    @Override // defpackage.hp3
+    protected final boolean e(int i, Parcel parcel, Parcel parcel2, int i2) {
+        switch (i) {
+            case 101:
+                GoogleSignInAccount googleSignInAccount = (GoogleSignInAccount) xp3.a(parcel, GoogleSignInAccount.CREATOR);
+                Status status = (Status) xp3.a(parcel, Status.CREATOR);
+                xp3.d(parcel);
+                x(googleSignInAccount, status);
+                break;
+            case 102:
+                Status status2 = (Status) xp3.a(parcel, Status.CREATOR);
+                xp3.d(parcel);
+                M(status2);
+                break;
+            case 103:
+                Status status3 = (Status) xp3.a(parcel, Status.CREATOR);
+                xp3.d(parcel);
+                P(status3);
+                break;
+            default:
+                return false;
+        }
+        parcel2.writeNoException();
+        return true;
     }
 }

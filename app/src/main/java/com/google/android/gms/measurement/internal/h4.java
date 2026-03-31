@@ -4,23 +4,23 @@ import android.content.ContentValues;
 import android.database.sqlite.SQLiteException;
 import android.text.TextUtils;
 import com.google.android.gms.measurement.internal.h4;
-import defpackage.bx3;
-import defpackage.kr3;
-import defpackage.kw1;
-import defpackage.lk3;
-import defpackage.mk3;
-import defpackage.mm3;
-import defpackage.ok3;
-import defpackage.om3;
-import defpackage.pk3;
-import defpackage.sm3;
-import defpackage.tt3;
-import defpackage.uw3;
-import defpackage.vk3;
-import defpackage.vv3;
-import defpackage.xh3;
-import defpackage.z91;
-import defpackage.zg3;
+import defpackage.bf1;
+import defpackage.by3;
+import defpackage.dx3;
+import defpackage.ed4;
+import defpackage.n74;
+import defpackage.p04;
+import defpackage.q04;
+import defpackage.q24;
+import defpackage.s04;
+import defpackage.s24;
+import defpackage.t04;
+import defpackage.w24;
+import defpackage.w94;
+import defpackage.x42;
+import defpackage.xc4;
+import defpackage.yb4;
+import defpackage.z04;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -29,7 +29,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.Callable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class h4 extends t8 implements f {
     private final Map d;
@@ -38,88 +38,88 @@ public final class h4 extends t8 implements f {
     final Map g;
     private final Map h;
     private final Map i;
-    final z91 j;
-    final uw3 k;
+    final bf1 j;
+    final xc4 k;
     private final Map l;
     private final Map m;
     private final Map n;
 
     h4(d9 d9Var) {
         super(d9Var);
-        this.d = new defpackage.c8();
-        this.e = new defpackage.c8();
-        this.f = new defpackage.c8();
-        this.g = new defpackage.c8();
-        this.h = new defpackage.c8();
-        this.l = new defpackage.c8();
-        this.m = new defpackage.c8();
-        this.n = new defpackage.c8();
-        this.i = new defpackage.c8();
+        this.d = new defpackage.z7();
+        this.e = new defpackage.z7();
+        this.f = new defpackage.z7();
+        this.g = new defpackage.z7();
+        this.h = new defpackage.z7();
+        this.l = new defpackage.z7();
+        this.m = new defpackage.z7();
+        this.n = new defpackage.z7();
+        this.i = new defpackage.z7();
         this.j = new e4(this, 20);
         this.k = new f4(this);
     }
 
-    private final pk3 m(String str, byte[] bArr) {
+    private final t04 m(String str, byte[] bArr) {
         if (bArr == null) {
-            return pk3.F();
+            return t04.F();
         }
         try {
-            pk3 pk3Var = (pk3) ((ok3) g9.C(pk3.D(), bArr)).q();
-            this.a.b().v().c("Parsed config. version, gmp_app_id", pk3Var.Q() ? Long.valueOf(pk3Var.B()) : null, pk3Var.P() ? pk3Var.G() : null);
-            return pk3Var;
+            t04 t04Var = (t04) ((s04) g9.C(t04.D(), bArr)).r();
+            this.a.b().v().c("Parsed config. version, gmp_app_id", t04Var.Q() ? Long.valueOf(t04Var.B()) : null, t04Var.P() ? t04Var.G() : null);
+            return t04Var;
         } catch (RuntimeException e) {
             this.a.b().w().c("Unable to merge remote config. appId", j3.z(str), e);
-            return pk3.F();
-        } catch (kr3 e2) {
+            return t04.F();
+        } catch (n74 e2) {
             this.a.b().w().c("Unable to merge remote config. appId", j3.z(str), e2);
-            return pk3.F();
+            return t04.F();
         }
     }
 
-    private final void n(String str, ok3 ok3Var) {
+    private final void n(String str, s04 s04Var) {
         HashSet hashSet = new HashSet();
-        defpackage.c8 c8Var = new defpackage.c8();
-        defpackage.c8 c8Var2 = new defpackage.c8();
-        defpackage.c8 c8Var3 = new defpackage.c8();
-        if (ok3Var != null) {
-            vv3.c();
+        defpackage.z7 z7Var = new defpackage.z7();
+        defpackage.z7 z7Var2 = new defpackage.z7();
+        defpackage.z7 z7Var3 = new defpackage.z7();
+        if (s04Var != null) {
+            yb4.c();
             if (this.a.z().B(null, z2.n0)) {
-                Iterator it = ok3Var.z().iterator();
+                Iterator it = s04Var.A().iterator();
                 while (it.hasNext()) {
-                    hashSet.add(((lk3) it.next()).A());
+                    hashSet.add(((p04) it.next()).A());
                 }
             }
-            for (int i = 0; i < ok3Var.t(); i++) {
-                mk3 mk3Var = (mk3) ok3Var.u(i).w();
-                if (mk3Var.v().isEmpty()) {
+            for (int i = 0; i < s04Var.u(); i++) {
+                q04 q04Var = (q04) s04Var.v(i).w();
+                if (q04Var.w().isEmpty()) {
                     this.a.b().w().a("EventConfig contained null event name");
                 } else {
-                    String v = mk3Var.v();
-                    String b = sm3.b(mk3Var.v());
+                    String w = q04Var.w();
+                    String b = w24.b(q04Var.w());
                     if (!TextUtils.isEmpty(b)) {
-                        mk3Var.u(b);
-                        ok3Var.w(i, mk3Var);
+                        q04Var.v(b);
+                        s04Var.x(i, q04Var);
                     }
-                    if (mk3Var.y() && mk3Var.w()) {
-                        c8Var.put(v, Boolean.TRUE);
+                    if (q04Var.z() && q04Var.x()) {
+                        z7Var.put(w, Boolean.TRUE);
                     }
-                    if (mk3Var.z() && mk3Var.x()) {
-                        c8Var2.put(mk3Var.v(), Boolean.TRUE);
+                    if (q04Var.A() && q04Var.y()) {
+                        z7Var2.put(q04Var.w(), Boolean.TRUE);
                     }
-                    if (mk3Var.A()) {
-                        if (mk3Var.t() < 2 || mk3Var.t() > 65535) {
-                            this.a.b().w().c("Invalid sampling rate. Event name, sample rate", mk3Var.v(), Integer.valueOf(mk3Var.t()));
+                    if (q04Var.B()) {
+                        if (q04Var.u() < 2 || q04Var.u() > 65535) {
+                            this.a.b().w().c("Invalid sampling rate. Event name, sample rate", q04Var.w(), Integer.valueOf(q04Var.u()));
                         } else {
-                            c8Var3.put(mk3Var.v(), Integer.valueOf(mk3Var.t()));
+                            z7Var3.put(q04Var.w(), Integer.valueOf(q04Var.u()));
                         }
                     }
                 }
             }
         }
         this.e.put(str, hashSet);
-        this.f.put(str, c8Var);
-        this.g.put(str, c8Var2);
-        this.i.put(str, c8Var3);
+        this.f.put(str, z7Var);
+        this.g.put(str, z7Var2);
+        this.i.put(str, z7Var3);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:33:0x00af, code lost:
@@ -143,27 +143,27 @@ public final class h4 extends t8 implements f {
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.gms.measurement.internal.h4.o(java.lang.String):void");
     }
 
-    private final void p(final String str, pk3 pk3Var) {
-        if (pk3Var.z() == 0) {
+    private final void p(final String str, t04 t04Var) {
+        if (t04Var.z() == 0) {
             this.j.e(str);
             return;
         }
-        this.a.b().v().b("EES programs found", Integer.valueOf(pk3Var.z()));
-        om3 om3Var = (om3) pk3Var.K().get(0);
+        this.a.b().v().b("EES programs found", Integer.valueOf(t04Var.z()));
+        s24 s24Var = (s24) t04Var.K().get(0);
         try {
-            zg3 zg3Var = new zg3();
-            zg3Var.d("internal.remoteConfig", new Callable() { // from class: com.google.android.gms.measurement.internal.c4
+            dx3 dx3Var = new dx3();
+            dx3Var.d("internal.remoteConfig", new Callable() { // from class: com.google.android.gms.measurement.internal.c4
                 @Override // java.util.concurrent.Callable
                 public final Object call() {
-                    return new tt3("internal.remoteConfig", new g4(h4.this, str));
+                    return new w94("internal.remoteConfig", new g4(h4.this, str));
                 }
             });
-            zg3Var.d("internal.appMetadata", new Callable() { // from class: xk3
+            dx3Var.d("internal.appMetadata", new Callable() { // from class: b14
                 @Override // java.util.concurrent.Callable
                 public final Object call() {
                     final h4 h4Var = h4.this;
                     final String str2 = str;
-                    return new gx3("internal.appMetadata", new Callable() { // from class: com.google.android.gms.measurement.internal.b4
+                    return new jd4("internal.appMetadata", new Callable() { // from class: com.google.android.gms.measurement.internal.b4
                         @Override // java.util.concurrent.Callable
                         public final Object call() {
                             h4 h4Var2 = h4.this;
@@ -187,46 +187,46 @@ public final class h4 extends t8 implements f {
                     });
                 }
             });
-            zg3Var.d("internal.logger", new Callable() { // from class: com.google.android.gms.measurement.internal.d4
+            dx3Var.d("internal.logger", new Callable() { // from class: com.google.android.gms.measurement.internal.d4
                 @Override // java.util.concurrent.Callable
                 public final Object call() {
-                    return new bx3(h4.this.k);
+                    return new ed4(h4.this.k);
                 }
             });
-            zg3Var.c(om3Var);
-            this.j.d(str, zg3Var);
-            this.a.b().v().c("EES program loaded for appId, activities", str, Integer.valueOf(om3Var.z().z()));
-            Iterator it = om3Var.z().C().iterator();
+            dx3Var.c(s24Var);
+            this.j.d(str, dx3Var);
+            this.a.b().v().c("EES program loaded for appId, activities", str, Integer.valueOf(s24Var.z().z()));
+            Iterator it = s24Var.z().C().iterator();
             while (it.hasNext()) {
-                this.a.b().v().b("EES program activity", ((mm3) it.next()).A());
+                this.a.b().v().b("EES program activity", ((q24) it.next()).A());
             }
-        } catch (xh3 unused) {
+        } catch (by3 unused) {
             this.a.b().r().b("Failed to load EES program. appId", str);
         }
     }
 
-    private static final Map q(pk3 pk3Var) {
-        defpackage.c8 c8Var = new defpackage.c8();
-        if (pk3Var != null) {
-            for (vk3 vk3Var : pk3Var.L()) {
-                c8Var.put(vk3Var.A(), vk3Var.B());
+    private static final Map q(t04 t04Var) {
+        defpackage.z7 z7Var = new defpackage.z7();
+        if (t04Var != null) {
+            for (z04 z04Var : t04Var.L()) {
+                z7Var.put(z04Var.A(), z04Var.B());
             }
         }
-        return c8Var;
+        return z7Var;
     }
 
-    static /* bridge */ /* synthetic */ zg3 s(h4 h4Var, String str) {
+    static /* bridge */ /* synthetic */ dx3 s(h4 h4Var, String str) {
         h4Var.i();
-        kw1.f(str);
+        x42.f(str);
         if (!h4Var.C(str)) {
             return null;
         }
         if (!h4Var.h.containsKey(str) || h4Var.h.get(str) == null) {
             h4Var.o(str);
         } else {
-            h4Var.p(str, (pk3) h4Var.h.get(str));
+            h4Var.p(str, (t04) h4Var.h.get(str));
         }
-        return (zg3) h4Var.j.h().get(str);
+        return (dx3) h4Var.j.h().get(str);
     }
 
     final void A(String str) {
@@ -236,7 +236,7 @@ public final class h4 extends t8 implements f {
 
     final boolean B(String str) {
         h();
-        pk3 t = t(str);
+        t04 t = t(str);
         if (t == null) {
             return false;
         }
@@ -244,8 +244,8 @@ public final class h4 extends t8 implements f {
     }
 
     public final boolean C(String str) {
-        pk3 pk3Var;
-        return (TextUtils.isEmpty(str) || (pk3Var = (pk3) this.h.get(str)) == null || pk3Var.z() == 0) ? false : true;
+        t04 t04Var;
+        return (TextUtils.isEmpty(str) || (t04Var = (t04) this.h.get(str)) == null || t04Var.z() == 0) ? false : true;
     }
 
     final boolean D(String str) {
@@ -290,27 +290,27 @@ public final class h4 extends t8 implements f {
     protected final boolean H(String str, byte[] bArr, String str2, String str3) {
         i();
         h();
-        kw1.f(str);
-        ok3 ok3Var = (ok3) m(str, bArr).w();
-        if (ok3Var == null) {
+        x42.f(str);
+        s04 s04Var = (s04) m(str, bArr).w();
+        if (s04Var == null) {
             return false;
         }
-        n(str, ok3Var);
-        p(str, (pk3) ok3Var.q());
-        this.h.put(str, (pk3) ok3Var.q());
-        this.l.put(str, ok3Var.x());
+        n(str, s04Var);
+        p(str, (t04) s04Var.r());
+        this.h.put(str, (t04) s04Var.r());
+        this.l.put(str, s04Var.y());
         this.m.put(str, str2);
         this.n.put(str, str3);
-        this.d.put(str, q((pk3) ok3Var.q()));
-        this.b.W().n(str, new ArrayList(ok3Var.y()));
+        this.d.put(str, q((t04) s04Var.r()));
+        this.b.W().n(str, new ArrayList(s04Var.z()));
         try {
-            ok3Var.v();
-            bArr = ((pk3) ok3Var.q()).m();
+            s04Var.w();
+            bArr = ((t04) s04Var.r()).m();
         } catch (RuntimeException e) {
             this.a.b().w().c("Unable to serialize reduced-size config. Storing full config instead. appId", j3.z(str), e);
         }
         k W = this.b.W();
-        kw1.f(str);
+        x42.f(str);
         W.h();
         W.i();
         ContentValues contentValues = new ContentValues();
@@ -326,7 +326,7 @@ public final class h4 extends t8 implements f {
         } catch (SQLiteException e2) {
             W.a.b().r().c("Error storing remote config. appId", j3.z(str), e2);
         }
-        this.h.put(str, (pk3) ok3Var.q());
+        this.h.put(str, (t04) s04Var.r());
         return true;
     }
 
@@ -399,12 +399,12 @@ public final class h4 extends t8 implements f {
         return num.intValue();
     }
 
-    protected final pk3 t(String str) {
+    protected final t04 t(String str) {
         i();
         h();
-        kw1.f(str);
+        x42.f(str);
         o(str);
-        return (pk3) this.h.get(str);
+        return (t04) this.h.get(str);
     }
 
     protected final String u(String str) {

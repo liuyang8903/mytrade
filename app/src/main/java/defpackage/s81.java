@@ -1,290 +1,245 @@
 package defpackage;
 
-import java.util.concurrent.atomic.AtomicLongFieldUpdater;
-import java.util.concurrent.atomic.AtomicReferenceArray;
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import android.util.Base64;
+import android.util.JsonWriter;
+import java.io.Writer;
+import java.util.Collection;
+import java.util.Date;
+import java.util.Iterator;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class s81 {
-    public static final a e = new a(null);
-    private static final AtomicReferenceFieldUpdater f = AtomicReferenceFieldUpdater.newUpdater(s81.class, Object.class, "_next");
-    private static final AtomicLongFieldUpdater g = AtomicLongFieldUpdater.newUpdater(s81.class, "_state");
-    public static final qk2 h = new qk2("REMOVE_FROZEN");
-    private volatile Object _next;
-    private volatile long _state;
-    private final int a;
-    private final boolean b;
-    private final int c;
-    private final AtomicReferenceArray d;
+final class s81 implements xw1, oa3 {
+    private s81 a = null;
+    private boolean b = true;
+    private final JsonWriter c;
+    private final Map d;
+    private final Map e;
+    private final ww1 f;
+    private final boolean g;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
-            this();
-        }
-
-        public final int a(long j) {
-            return (j & 2305843009213693952L) != 0 ? 2 : 1;
-        }
-
-        public final long b(long j, int i) {
-            return d(j, 1073741823L) | i;
-        }
-
-        public final long c(long j, int i) {
-            return d(j, 1152921503533105152L) | (i << 30);
-        }
-
-        public final long d(long j, long j2) {
-            return j & (~j2);
-        }
-
-        private a() {
-        }
+    s81(Writer writer, Map map, Map map2, ww1 ww1Var, boolean z) {
+        this.c = new JsonWriter(writer);
+        this.d = map;
+        this.e = map2;
+        this.f = ww1Var;
+        this.g = z;
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class b {
-        public final int a;
-
-        public b(int i) {
-            this.a = i;
-        }
+    private boolean o(Object obj) {
+        return obj == null || obj.getClass().isArray() || (obj instanceof Collection) || (obj instanceof Date) || (obj instanceof Enum) || (obj instanceof Number);
     }
 
-    public s81(int i, boolean z) {
-        this.a = i;
-        this.b = z;
-        int i2 = i - 1;
-        this.c = i2;
-        this.d = new AtomicReferenceArray(i);
-        if (i2 > 1073741823) {
-            throw new IllegalStateException("Check failed.");
+    private s81 r(String str, Object obj) {
+        t();
+        this.c.name(str);
+        if (obj != null) {
+            return h(obj, false);
         }
-        if ((i & i2) != 0) {
-            throw new IllegalStateException("Check failed.");
-        }
-    }
-
-    private final s81 b(long j) {
-        s81 s81Var = new s81(this.a * 2, this.b);
-        int i = (int) (1073741823 & j);
-        int i2 = (int) ((1152921503533105152L & j) >> 30);
-        while (true) {
-            int i3 = this.c;
-            if ((i & i3) == (i2 & i3)) {
-                g.set(s81Var, e.d(j, 1152921504606846976L));
-                return s81Var;
-            }
-            Object obj = this.d.get(i3 & i);
-            if (obj == null) {
-                obj = new b(i);
-            }
-            s81Var.d.set(s81Var.c & i, obj);
-            i++;
-        }
-    }
-
-    private final s81 c(long j) {
-        AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f;
-        while (true) {
-            s81 s81Var = (s81) atomicReferenceFieldUpdater.get(this);
-            if (s81Var != null) {
-                return s81Var;
-            }
-            u.a(f, this, null, b(j));
-        }
-    }
-
-    private final s81 e(int i, Object obj) {
-        Object obj2 = this.d.get(this.c & i);
-        if (!(obj2 instanceof b) || ((b) obj2).a != i) {
-            return null;
-        }
-        this.d.set(i & this.c, obj);
+        this.c.nullValue();
         return this;
     }
 
-    private final long h() {
-        long j;
-        long j2;
-        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
-        do {
-            j = atomicLongFieldUpdater.get(this);
-            if ((j & 1152921504606846976L) != 0) {
-                return j;
-            }
-            j2 = 1152921504606846976L | j;
-        } while (!atomicLongFieldUpdater.compareAndSet(this, j, j2));
-        return j2;
+    private s81 s(String str, Object obj) {
+        if (obj == null) {
+            return this;
+        }
+        t();
+        this.c.name(str);
+        return h(obj, false);
     }
 
-    private final s81 k(int i, int i2) {
-        long j;
-        int i3;
-        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
-        do {
-            j = atomicLongFieldUpdater.get(this);
-            i3 = (int) (1073741823 & j);
-            if ((1152921504606846976L & j) != 0) {
-                return i();
-            }
-        } while (!g.compareAndSet(this, j, e.b(j, i2)));
-        this.d.set(this.c & i3, null);
-        return null;
+    private void t() {
+        if (!this.b) {
+            throw new IllegalStateException("Parent context used since this context was created. Cannot use this context anymore.");
+        }
+        s81 s81Var = this.a;
+        if (s81Var != null) {
+            s81Var.t();
+            this.a.b = false;
+            this.a = null;
+            this.c.endObject();
+        }
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:33:0x004e, code lost:
-    
-        return 1;
-     */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    public final int a(java.lang.Object r13) {
-        /*
-            r12 = this;
-            java.util.concurrent.atomic.AtomicLongFieldUpdater r0 = defpackage.s81.g
-        L2:
-            long r3 = r0.get(r12)
-            r1 = 3458764513820540928(0x3000000000000000, double:1.727233711018889E-77)
-            long r1 = r1 & r3
-            r7 = 0
-            int r5 = (r1 > r7 ? 1 : (r1 == r7 ? 0 : -1))
-            if (r5 == 0) goto L16
-            s81$a r13 = defpackage.s81.e
-            int r13 = r13.a(r3)
-            return r13
-        L16:
-            r1 = 1073741823(0x3fffffff, double:5.304989472E-315)
-            long r1 = r1 & r3
-            int r2 = (int) r1
-            r5 = 1152921503533105152(0xfffffffc0000000, double:1.2882296003504729E-231)
-            long r5 = r5 & r3
-            r1 = 30
-            long r5 = r5 >> r1
-            int r9 = (int) r5
-            int r10 = r12.c
-            int r1 = r9 + 2
-            r1 = r1 & r10
-            r5 = r2 & r10
-            r6 = 1
-            if (r1 != r5) goto L30
-            return r6
-        L30:
-            boolean r1 = r12.b
-            r5 = 1073741823(0x3fffffff, float:1.9999999)
-            if (r1 != 0) goto L4f
-            java.util.concurrent.atomic.AtomicReferenceArray r1 = r12.d
-            r11 = r9 & r10
-            java.lang.Object r1 = r1.get(r11)
-            if (r1 == 0) goto L4f
-            int r1 = r12.a
-            r3 = 1024(0x400, float:1.435E-42)
-            if (r1 < r3) goto L4e
-            int r9 = r9 - r2
-            r2 = r9 & r5
-            int r1 = r1 >> 1
-            if (r2 <= r1) goto L2
-        L4e:
-            return r6
-        L4f:
-            int r1 = r9 + 1
-            r1 = r1 & r5
-            r2 = r1
-            java.util.concurrent.atomic.AtomicLongFieldUpdater r1 = defpackage.s81.g
-            s81$a r5 = defpackage.s81.e
-            long r5 = r5.c(r3, r2)
-            r2 = r12
-            boolean r1 = r1.compareAndSet(r2, r3, r5)
-            if (r1 == 0) goto L2
-            java.util.concurrent.atomic.AtomicReferenceArray r0 = r2.d
-            r1 = r9 & r10
-            r0.set(r1, r13)
-            r0 = r2
-        L6a:
-            java.util.concurrent.atomic.AtomicLongFieldUpdater r1 = defpackage.s81.g
-            long r3 = r1.get(r0)
-            r5 = 1152921504606846976(0x1000000000000000, double:1.2882297539194267E-231)
-            long r3 = r3 & r5
-            int r1 = (r3 > r7 ? 1 : (r3 == r7 ? 0 : -1))
-            if (r1 == 0) goto L81
-            s81 r0 = r0.i()
-            s81 r0 = r0.e(r9, r13)
-            if (r0 != 0) goto L6a
-        L81:
-            r13 = 0
-            return r13
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.s81.a(java.lang.Object):int");
+    @Override // defpackage.xw1
+    public xw1 a(uo0 uo0Var, Object obj) {
+        return l(uo0Var.b(), obj);
     }
 
-    public final boolean d() {
-        long j;
-        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
-        do {
-            j = atomicLongFieldUpdater.get(this);
-            if ((j & 2305843009213693952L) != 0) {
-                return true;
-            }
-            if ((1152921504606846976L & j) != 0) {
-                return false;
-            }
-        } while (!atomicLongFieldUpdater.compareAndSet(this, j, 2305843009213693952L | j));
-        return true;
+    @Override // defpackage.xw1
+    public xw1 d(uo0 uo0Var, int i) {
+        return j(uo0Var.b(), i);
     }
 
-    public final int f() {
-        long j = g.get(this);
-        return 1073741823 & (((int) ((j & 1152921503533105152L) >> 30)) - ((int) (1073741823 & j)));
+    @Override // defpackage.xw1
+    public xw1 e(uo0 uo0Var, long j) {
+        return k(uo0Var.b(), j);
     }
 
-    public final boolean g() {
-        long j = g.get(this);
-        return ((int) (1073741823 & j)) == ((int) ((j & 1152921503533105152L) >> 30));
+    public s81 f(int i) {
+        t();
+        this.c.value(i);
+        return this;
     }
 
-    public final s81 i() {
-        return c(h());
+    public s81 g(long j) {
+        t();
+        this.c.value(j);
+        return this;
     }
 
-    public final Object j() {
-        AtomicLongFieldUpdater atomicLongFieldUpdater = g;
-        while (true) {
-            long j = atomicLongFieldUpdater.get(this);
-            if ((1152921504606846976L & j) != 0) {
-                return h;
-            }
-            int i = (int) (1073741823 & j);
-            int i2 = (int) ((1152921503533105152L & j) >> 30);
-            int i3 = this.c;
-            if ((i2 & i3) == (i & i3)) {
-                return null;
-            }
-            Object obj = this.d.get(i3 & i);
-            if (obj == null) {
-                if (this.b) {
-                    return null;
+    s81 h(Object obj, boolean z) {
+        int i = 0;
+        if (z && o(obj)) {
+            throw new uk0(String.format("%s cannot be encoded inline", obj == null ? null : obj.getClass()));
+        }
+        if (obj == null) {
+            this.c.nullValue();
+            return this;
+        }
+        if (obj instanceof Number) {
+            this.c.value((Number) obj);
+            return this;
+        }
+        if (!obj.getClass().isArray()) {
+            if (obj instanceof Collection) {
+                this.c.beginArray();
+                Iterator it = ((Collection) obj).iterator();
+                while (it.hasNext()) {
+                    h(it.next(), false);
                 }
-            } else {
-                if (obj instanceof b) {
-                    return null;
+                this.c.endArray();
+                return this;
+            }
+            if (obj instanceof Map) {
+                this.c.beginObject();
+                for (Map.Entry entry : ((Map) obj).entrySet()) {
+                    Object key = entry.getKey();
+                    try {
+                        l((String) key, entry.getValue());
+                    } catch (ClassCastException e) {
+                        throw new uk0(String.format("Only String keys are currently supported in maps, got %s of type %s instead.", key, key.getClass()), e);
+                    }
                 }
-                int i4 = (i + 1) & 1073741823;
-                if (g.compareAndSet(this, j, e.b(j, i4))) {
-                    this.d.set(this.c & i, null);
-                    return obj;
-                }
-                if (this.b) {
-                    s81 s81Var = this;
-                    do {
-                        s81Var = s81Var.k(i, i4);
-                    } while (s81Var != null);
-                    return obj;
-                }
+                this.c.endObject();
+                return this;
+            }
+            ww1 ww1Var = (ww1) this.d.get(obj.getClass());
+            if (ww1Var != null) {
+                return q(ww1Var, obj, z);
+            }
+            na3 na3Var = (na3) this.e.get(obj.getClass());
+            if (na3Var != null) {
+                na3Var.a(obj, this);
+                return this;
+            }
+            if (!(obj instanceof Enum)) {
+                return q(this.f, obj, z);
+            }
+            b(((Enum) obj).name());
+            return this;
+        }
+        if (obj instanceof byte[]) {
+            return n((byte[]) obj);
+        }
+        this.c.beginArray();
+        if (obj instanceof int[]) {
+            int length = ((int[]) obj).length;
+            while (i < length) {
+                this.c.value(r6[i]);
+                i++;
+            }
+        } else if (obj instanceof long[]) {
+            long[] jArr = (long[]) obj;
+            int length2 = jArr.length;
+            while (i < length2) {
+                g(jArr[i]);
+                i++;
+            }
+        } else if (obj instanceof double[]) {
+            double[] dArr = (double[]) obj;
+            int length3 = dArr.length;
+            while (i < length3) {
+                this.c.value(dArr[i]);
+                i++;
+            }
+        } else if (obj instanceof boolean[]) {
+            boolean[] zArr = (boolean[]) obj;
+            int length4 = zArr.length;
+            while (i < length4) {
+                this.c.value(zArr[i]);
+                i++;
+            }
+        } else if (obj instanceof Number[]) {
+            for (Number number : (Number[]) obj) {
+                h(number, false);
+            }
+        } else {
+            for (Object obj2 : (Object[]) obj) {
+                h(obj2, false);
             }
         }
+        this.c.endArray();
+        return this;
+    }
+
+    @Override // defpackage.oa3
+    /* renamed from: i, reason: merged with bridge method [inline-methods] */
+    public s81 b(String str) {
+        t();
+        this.c.value(str);
+        return this;
+    }
+
+    public s81 j(String str, int i) {
+        t();
+        this.c.name(str);
+        return f(i);
+    }
+
+    public s81 k(String str, long j) {
+        t();
+        this.c.name(str);
+        return g(j);
+    }
+
+    public s81 l(String str, Object obj) {
+        return this.g ? s(str, obj) : r(str, obj);
+    }
+
+    @Override // defpackage.oa3
+    /* renamed from: m, reason: merged with bridge method [inline-methods] */
+    public s81 c(boolean z) {
+        t();
+        this.c.value(z);
+        return this;
+    }
+
+    public s81 n(byte[] bArr) {
+        t();
+        if (bArr == null) {
+            this.c.nullValue();
+            return this;
+        }
+        this.c.value(Base64.encodeToString(bArr, 2));
+        return this;
+    }
+
+    void p() {
+        t();
+        this.c.flush();
+    }
+
+    s81 q(ww1 ww1Var, Object obj, boolean z) {
+        if (!z) {
+            this.c.beginObject();
+        }
+        ww1Var.a(obj, this);
+        if (!z) {
+            this.c.endObject();
+        }
+        return this;
     }
 }

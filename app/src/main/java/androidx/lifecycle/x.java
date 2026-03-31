@@ -1,27 +1,27 @@
 package androidx.lifecycle;
 
 import android.os.Bundle;
-import defpackage.f82;
-import defpackage.g82;
-import defpackage.gi1;
-import defpackage.h82;
-import defpackage.l82;
-import defpackage.p82;
-import defpackage.sa0;
-import defpackage.v11;
+import defpackage.bj2;
+import defpackage.fj2;
+import defpackage.ho1;
+import defpackage.k61;
+import defpackage.qc0;
+import defpackage.vi2;
+import defpackage.wi2;
+import defpackage.xi2;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class x {
     public static final a c = new a(null);
     private final Map a;
-    private f82 b;
+    private vi2 b;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static final class a {
-        public /* synthetic */ a(sa0 sa0Var) {
+        public /* synthetic */ a(qc0 qc0Var) {
             this();
         }
 
@@ -33,13 +33,13 @@ public final class x {
                 return new x();
             }
             ClassLoader classLoader = x.class.getClassLoader();
-            v11.b(classLoader);
+            k61.b(classLoader);
             bundle.setClassLoader(classLoader);
-            return new x(l82.y(l82.a(bundle)));
+            return new x(bj2.y(bj2.a(bundle)));
         }
 
         public final boolean b(Object obj) {
-            return g82.a(obj);
+            return wi2.a(obj);
         }
 
         private a() {
@@ -47,16 +47,16 @@ public final class x {
     }
 
     public x(Map map) {
-        v11.e(map, "initialState");
+        k61.e(map, "initialState");
         this.a = new LinkedHashMap();
-        this.b = new f82(map);
+        this.b = new vi2(map);
     }
 
-    private final gi1 d(String str, boolean z, Object obj) {
+    private final ho1 d(String str, boolean z, Object obj) {
         String b2;
         b bVar;
         if (this.b.c().containsKey(str)) {
-            b2 = h82.b(str);
+            b2 = xi2.b(str);
             throw new IllegalArgumentException(b2.toString());
         }
         Map map = this.a;
@@ -77,65 +77,65 @@ public final class x {
     }
 
     public final Object b(String str) {
-        v11.e(str, "key");
+        k61.e(str, "key");
         return this.b.b(str);
     }
 
-    public final gi1 c(String str) {
-        v11.e(str, "key");
-        gi1 d = d(str, false, null);
-        v11.c(d, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<T of androidx.lifecycle.SavedStateHandle.getLiveData>");
+    public final ho1 c(String str) {
+        k61.e(str, "key");
+        ho1 d = d(str, false, null);
+        k61.c(d, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<T of androidx.lifecycle.SavedStateHandle.getLiveData>");
         return d;
     }
 
-    public final p82.b e() {
+    public final fj2.b e() {
         return this.b.e();
     }
 
     public final void f(String str, Object obj) {
-        v11.e(str, "key");
+        k61.e(str, "key");
         if (c.b(obj)) {
             Object obj2 = this.a.get(str);
-            gi1 gi1Var = obj2 instanceof gi1 ? (gi1) obj2 : null;
-            if (gi1Var != null) {
-                gi1Var.q(obj);
+            ho1 ho1Var = obj2 instanceof ho1 ? (ho1) obj2 : null;
+            if (ho1Var != null) {
+                ho1Var.q(obj);
             }
             this.b.h(str, obj);
             return;
         }
         StringBuilder sb = new StringBuilder();
         sb.append("Can't put value with type ");
-        v11.b(obj);
+        k61.b(obj);
         sb.append(obj.getClass());
         sb.append(" into saved state");
         throw new IllegalArgumentException(sb.toString().toString());
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public static final class b extends gi1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class b extends ho1 {
         private String l;
         private x m;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
         public b(x xVar, String str, Object obj) {
             super(obj);
-            v11.e(str, "key");
+            k61.e(str, "key");
             this.l = str;
             this.m = xVar;
         }
 
-        @Override // defpackage.gi1, androidx.lifecycle.q
+        @Override // defpackage.ho1, androidx.lifecycle.q
         public void q(Object obj) {
-            f82 f82Var;
+            vi2 vi2Var;
             x xVar = this.m;
-            if (xVar != null && (f82Var = xVar.b) != null) {
-                f82Var.h(this.l, obj);
+            if (xVar != null && (vi2Var = xVar.b) != null) {
+                vi2Var.h(this.l, obj);
             }
             super.q(obj);
         }
 
         public b(x xVar, String str) {
-            v11.e(str, "key");
+            k61.e(str, "key");
             this.l = str;
             this.m = xVar;
         }
@@ -143,6 +143,6 @@ public final class x {
 
     public x() {
         this.a = new LinkedHashMap();
-        this.b = new f82(null, 1, 0 == true ? 1 : 0);
+        this.b = new vi2(null, 1, 0 == true ? 1 : 0);
     }
 }

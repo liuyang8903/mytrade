@@ -1,43 +1,66 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Iterator;
+import java.util.concurrent.CopyOnWriteArrayList;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class cy1 extends fi implements l41 {
-    private final boolean t;
+public abstract class cy1 {
+    private boolean a;
+    private final CopyOnWriteArrayList b = new CopyOnWriteArrayList();
+    private lv0 c;
 
-    public cy1(Object obj, Class cls, String str, String str2, int i) {
-        super(obj, cls, str, str2, (i & 1) == 1);
-        this.t = (i & 2) == 2;
+    public cy1(boolean z) {
+        this.a = z;
     }
 
-    @Override // defpackage.fi
-    public b41 a() {
-        return this.t ? this : super.a();
+    public final void a(lj ljVar) {
+        k61.e(ljVar, "cancellable");
+        this.b.add(ljVar);
     }
 
-    public boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (obj instanceof cy1) {
-            cy1 cy1Var = (cy1) obj;
-            return i().equals(cy1Var.i()) && h().equals(cy1Var.h()) && j().equals(cy1Var.j()) && v11.a(e(), cy1Var.e());
-        }
-        if (obj instanceof l41) {
-            return obj.equals(a());
-        }
-        return false;
+    public final lv0 b() {
+        return this.c;
     }
 
-    public int hashCode() {
-        return (((i().hashCode() * 31) + h().hashCode()) * 31) + j().hashCode();
+    public abstract void d();
+
+    public void e(kb kbVar) {
+        k61.e(kbVar, "backEvent");
     }
 
-    public String toString() {
-        b41 a = a();
-        if (a != this) {
-            return a.toString();
+    public void f(kb kbVar) {
+        k61.e(kbVar, "backEvent");
+    }
+
+    public final boolean g() {
+        return this.a;
+    }
+
+    public final void h() {
+        Iterator it = this.b.iterator();
+        while (it.hasNext()) {
+            ((lj) it.next()).cancel();
         }
-        return "property " + h() + " (Kotlin reflection is not available)";
+    }
+
+    public final void i(lj ljVar) {
+        k61.e(ljVar, "cancellable");
+        this.b.remove(ljVar);
+    }
+
+    public final void j(boolean z) {
+        this.a = z;
+        lv0 lv0Var = this.c;
+        if (lv0Var != null) {
+            lv0Var.invoke();
+        }
+    }
+
+    public final void k(lv0 lv0Var) {
+        this.c = lv0Var;
+    }
+
+    public void c() {
     }
 }

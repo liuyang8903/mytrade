@@ -1,29 +1,36 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.gms.common.internal.MethodInvocation;
+import com.google.android.gms.common.internal.TelemetryData;
+import java.util.ArrayList;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class zl3 extends zq3 implements ns3 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct code enable 'Show inconsistent code' option in preferences
-    */
-    /* synthetic */ zl3(defpackage.wk3 r1) {
-        /*
-            r0 = this;
-            bm3 r1 = defpackage.bm3.A()
-            r0.<init>(r1)
-            return
-        */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.zl3.<init>(wk3):void");
+public final class zl3 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final /* bridge */ /* synthetic */ Object createFromParcel(Parcel parcel) {
+        int L = oi2.L(parcel);
+        ArrayList arrayList = null;
+        int i = 0;
+        while (parcel.dataPosition() < L) {
+            int C = oi2.C(parcel);
+            int v = oi2.v(C);
+            if (v == 1) {
+                i = oi2.E(parcel, C);
+            } else if (v != 2) {
+                oi2.K(parcel, C);
+            } else {
+                arrayList = oi2.t(parcel, C, MethodInvocation.CREATOR);
+            }
+        }
+        oi2.u(parcel, L);
+        return new TelemetryData(i, arrayList);
     }
 
-    public final zl3 t(il3 il3Var) {
-        if (this.o) {
-            s();
-            this.o = false;
-        }
-        bm3.B((bm3) this.n, (jl3) il3Var.q());
-        return this;
+    @Override // android.os.Parcelable.Creator
+    public final /* synthetic */ Object[] newArray(int i) {
+        return new TelemetryData[i];
     }
 }

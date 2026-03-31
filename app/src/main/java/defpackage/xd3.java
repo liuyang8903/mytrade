@@ -1,148 +1,33 @@
 package defpackage;
 
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.ListIterator;
-import java.util.RandomAccess;
+import java.util.HashMap;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class xd3 extends qd3 implements List, RandomAccess {
-    private static final bf3 n = new rd3(ee3.r, 0);
-    public static final /* synthetic */ int o = 0;
+public class xd3 {
+    public v60 a;
+    public int b = 0;
+    public int c = 0;
+    public int d = 0;
+    public int e = 0;
+    public float f = Float.NaN;
+    public float g = Float.NaN;
+    public float h = Float.NaN;
+    public float i = Float.NaN;
+    public float j = Float.NaN;
+    public float k = Float.NaN;
+    public float l = Float.NaN;
+    public float m = Float.NaN;
+    public float n = Float.NaN;
+    public float o = Float.NaN;
+    public float p = Float.NaN;
+    public float q = Float.NaN;
+    public int r = 0;
+    public final HashMap s = new HashMap();
+    public String t = null;
 
-    xd3() {
-    }
-
-    static xd3 l(Object[] objArr, int i) {
-        return i == 0 ? ee3.r : new ee3(objArr, i);
-    }
-
-    @Override // java.util.List
-    public final void add(int i, Object obj) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.List
-    public final boolean addAll(int i, Collection collection) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        return indexOf(obj) >= 0;
-    }
-
-    @Override // defpackage.qd3
-    int d(Object[] objArr, int i) {
-        int size = size();
-        for (int i2 = 0; i2 < size; i2++) {
-            objArr[i2] = get(i2);
-        }
-        return size;
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final boolean equals(Object obj) {
-        if (obj == this) {
-            return true;
-        }
-        if (!(obj instanceof List)) {
-            return false;
-        }
-        List list = (List) obj;
-        int size = size();
-        if (size != list.size()) {
-            return false;
-        }
-        if (list instanceof RandomAccess) {
-            for (int i = 0; i < size; i++) {
-                if (!dd3.a(get(i), list.get(i))) {
-                    return false;
-                }
-            }
-            return true;
-        }
-        Iterator it = iterator();
-        Iterator it2 = list.iterator();
-        while (it.hasNext()) {
-            if (!it2.hasNext() || !dd3.a(it.next(), it2.next())) {
-                return false;
-            }
-        }
-        return !it2.hasNext();
-    }
-
-    @Override // java.util.Collection, java.util.List
-    public final int hashCode() {
-        int size = size();
-        int i = 1;
-        for (int i2 = 0; i2 < size; i2++) {
-            i = (i * 31) + get(i2).hashCode();
-        }
-        return i;
-    }
-
-    @Override // java.util.List
-    public final int indexOf(Object obj) {
-        if (obj == null) {
-            return -1;
-        }
-        int size = size();
-        for (int i = 0; i < size; i++) {
-            if (obj.equals(get(i))) {
-                return i;
-            }
-        }
-        return -1;
-    }
-
-    @Override // java.util.AbstractCollection, java.util.Collection, java.lang.Iterable, java.util.List
-    public final /* synthetic */ Iterator iterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    /* renamed from: k, reason: merged with bridge method [inline-methods] */
-    public xd3 subList(int i, int i2) {
-        ed3.e(i, i2, size());
-        int i3 = i2 - i;
-        return i3 == size() ? this : i3 == 0 ? ee3.r : new vd3(this, i, i3);
-    }
-
-    @Override // java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (obj == null) {
-            return -1;
-        }
-        for (int size = size() - 1; size >= 0; size--) {
-            if (obj.equals(get(size))) {
-                return size;
-            }
-        }
-        return -1;
-    }
-
-    @Override // java.util.List
-    public final /* synthetic */ ListIterator listIterator() {
-        return listIterator(0);
-    }
-
-    @Override // java.util.List
-    /* renamed from: m, reason: merged with bridge method [inline-methods] */
-    public final bf3 listIterator(int i) {
-        ed3.b(i, size(), "index");
-        return isEmpty() ? n : new rd3(this, i);
-    }
-
-    @Override // java.util.List
-    public final Object remove(int i) {
-        throw new UnsupportedOperationException();
-    }
-
-    @Override // java.util.List
-    public final Object set(int i, Object obj) {
-        throw new UnsupportedOperationException();
+    public xd3(v60 v60Var) {
+        this.a = null;
+        this.a = v60Var;
     }
 }

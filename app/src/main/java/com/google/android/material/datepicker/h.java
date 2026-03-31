@@ -8,35 +8,38 @@ import android.view.ContextThemeWrapper;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.view.accessibility.AccessibilityManager;
 import android.widget.GridView;
 import android.widget.ListAdapter;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import com.google.android.material.button.MaterialButton;
-import defpackage.b0;
-import defpackage.b12;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.jt1;
-import defpackage.n12;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.w12;
-import defpackage.wq1;
+import defpackage.ab3;
+import defpackage.c1;
+import defpackage.e0;
+import defpackage.gb2;
+import defpackage.j12;
+import defpackage.la2;
+import defpackage.xa2;
+import defpackage.xy1;
+import defpackage.y92;
+import defpackage.ya2;
 import java.util.Calendar;
 import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public final class h<S> extends com.google.android.material.datepicker.m {
-    static final Object D0 = "MONTHS_VIEW_GROUP_TAG";
-    static final Object E0 = "NAVIGATION_PREV_TAG";
-    static final Object F0 = "NAVIGATION_NEXT_TAG";
-    static final Object G0 = "SELECTOR_TOGGLE_TAG";
+    static final Object F0 = "MONTHS_VIEW_GROUP_TAG";
+    static final Object G0 = "NAVIGATION_PREV_TAG";
+    static final Object H0 = "NAVIGATION_NEXT_TAG";
+    static final Object I0 = "SELECTOR_TOGGLE_TAG";
     private View A0;
     private View B0;
     private View C0;
+    private MaterialButton D0;
+    private AccessibilityManager E0;
     private int q0;
     private DateSelector r0;
     private CalendarConstraints s0;
@@ -48,7 +51,7 @@ public final class h<S> extends com.google.android.material.datepicker.m {
     private RecyclerView y0;
     private View z0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements View.OnClickListener {
         final /* synthetic */ com.google.android.material.datepicker.l m;
 
@@ -58,14 +61,11 @@ public final class h<S> extends com.google.android.material.datepicker.m {
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            int i2 = h.this.B2().i2() - 1;
-            if (i2 >= 0) {
-                h.this.E2(this.m.J(i2));
-            }
+            h.this.H2(this.m.J(h.this.D2().i2() - 1));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b implements Runnable {
         final /* synthetic */ int m;
 
@@ -79,19 +79,19 @@ public final class h<S> extends com.google.android.material.datepicker.m {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class c extends e0 {
         c() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.q0(null);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.w0(null);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends n {
         final /* synthetic */ int I;
 
@@ -113,18 +113,18 @@ public final class h<S> extends com.google.android.material.datepicker.m {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e implements m {
         e() {
         }
 
         @Override // com.google.android.material.datepicker.h.m
         public void a(long j) {
-            if (h.this.s0.h().M(j)) {
-                h.this.r0.b0(j);
+            if (h.this.s0.g().T(j)) {
+                h.this.r0.h0(j);
                 Iterator it = h.this.p0.iterator();
                 while (it.hasNext()) {
-                    ((wq1) it.next()).b(h.this.r0.X());
+                    ((xy1) it.next()).b(h.this.r0.d0());
                 }
                 h.this.y0.getAdapter().n();
                 if (h.this.x0 != null) {
@@ -134,19 +134,19 @@ public final class h<S> extends com.google.android.material.datepicker.m {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class f extends b0 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class f extends e0 {
         f() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.L0(false);
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.R0(false);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class g extends RecyclerView.o {
         private final Calendar a = p.r();
         private final Calendar b = p.r();
@@ -159,11 +159,11 @@ public final class h<S> extends com.google.android.material.datepicker.m {
             if ((recyclerView.getAdapter() instanceof q) && (recyclerView.getLayoutManager() instanceof GridLayoutManager)) {
                 q qVar = (q) recyclerView.getAdapter();
                 GridLayoutManager gridLayoutManager = (GridLayoutManager) recyclerView.getLayoutManager();
-                for (jt1 jt1Var : h.this.r0.r()) {
-                    Object obj = jt1Var.a;
-                    if (obj != null && jt1Var.b != null) {
+                for (j12 j12Var : h.this.r0.w()) {
+                    Object obj = j12Var.a;
+                    if (obj != null && j12Var.b != null) {
                         this.a.setTimeInMillis(((Long) obj).longValue());
-                        this.b.setTimeInMillis(((Long) jt1Var.b).longValue());
+                        this.b.setTimeInMillis(((Long) j12Var.b).longValue());
                         int K = qVar.K(this.a.get(1));
                         int K2 = qVar.K(this.b.get(1));
                         View I = gridLayoutManager.I(K);
@@ -183,56 +183,49 @@ public final class h<S> extends com.google.android.material.datepicker.m {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.android.material.datepicker.h$h, reason: collision with other inner class name */
-    class C0078h extends b0 {
-        C0078h() {
+    class C0072h extends e0 {
+        C0072h() {
         }
 
-        @Override // defpackage.b0
-        public void g(View view, j1 j1Var) {
-            super.g(view, j1Var);
-            j1Var.z0(h.this.C0.getVisibility() == 0 ? h.this.o0(w12.W) : h.this.o0(w12.U));
+        @Override // defpackage.e0
+        public void g(View view, c1 c1Var) {
+            super.g(view, c1Var);
+            c1Var.b(new c1.a(16, h.this.C0.getVisibility() == 0 ? h.this.o0(gb2.X) : h.this.o0(gb2.V)));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class i extends RecyclerView.t {
         final /* synthetic */ com.google.android.material.datepicker.l a;
-        final /* synthetic */ MaterialButton b;
 
-        i(com.google.android.material.datepicker.l lVar, MaterialButton materialButton) {
+        i(com.google.android.material.datepicker.l lVar) {
             this.a = lVar;
-            this.b = materialButton;
-        }
-
-        @Override // androidx.recyclerview.widget.RecyclerView.t
-        public void a(RecyclerView recyclerView, int i) {
-            if (i == 0) {
-                recyclerView.announceForAccessibility(this.b.getText());
-            }
         }
 
         @Override // androidx.recyclerview.widget.RecyclerView.t
         public void b(RecyclerView recyclerView, int i, int i2) {
-            int f2 = i < 0 ? h.this.B2().f2() : h.this.B2().i2();
-            h.this.u0 = this.a.J(f2);
-            this.b.setText(this.a.K(f2));
+            int f2 = i < 0 ? h.this.D2().f2() : h.this.D2().i2();
+            Month J = this.a.J(f2);
+            h.this.u0 = J;
+            h.this.D0.setText(this.a.K(f2));
+            h.this.L2(this.a.L(J));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class j implements View.OnClickListener {
         j() {
         }
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            h.this.H2();
+            h.this.K2();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class k implements View.OnClickListener {
         final /* synthetic */ com.google.android.material.datepicker.l m;
 
@@ -242,103 +235,126 @@ public final class h<S> extends com.google.android.material.datepicker.m {
 
         @Override // android.view.View.OnClickListener
         public void onClick(View view) {
-            int f2 = h.this.B2().f2() + 1;
-            if (f2 < h.this.y0.getAdapter().a()) {
-                h.this.E2(this.m.J(f2));
-            }
+            h.this.H2(this.m.J(h.this.D2().f2() + 1));
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     enum l {
         DAY,
         YEAR
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     interface m {
         void a(long j);
     }
 
-    private static int A2(Context context) {
-        Resources resources = context.getResources();
-        int dimensionPixelSize = resources.getDimensionPixelSize(o02.z0) + resources.getDimensionPixelOffset(o02.A0) + resources.getDimensionPixelOffset(o02.y0);
-        int dimensionPixelSize2 = resources.getDimensionPixelSize(o02.t0);
-        int i2 = com.google.android.material.datepicker.k.s;
-        return dimensionPixelSize + dimensionPixelSize2 + (resources.getDimensionPixelSize(o02.r0) * i2) + ((i2 - 1) * resources.getDimensionPixelOffset(o02.x0)) + resources.getDimensionPixelOffset(o02.p0);
+    static int B2(Context context) {
+        return context.getResources().getDimensionPixelSize(y92.z0);
     }
 
-    public static h C2(DateSelector dateSelector, int i2, CalendarConstraints calendarConstraints, DayViewDecorator dayViewDecorator) {
+    private static int C2(Context context) {
+        Resources resources = context.getResources();
+        int dimensionPixelSize = resources.getDimensionPixelSize(y92.H0) + resources.getDimensionPixelOffset(y92.I0) + resources.getDimensionPixelOffset(y92.G0);
+        int dimensionPixelSize2 = resources.getDimensionPixelSize(y92.B0);
+        int i2 = com.google.android.material.datepicker.k.s;
+        return dimensionPixelSize + dimensionPixelSize2 + (resources.getDimensionPixelSize(y92.z0) * i2) + ((i2 - 1) * resources.getDimensionPixelOffset(y92.F0)) + resources.getDimensionPixelOffset(y92.x0);
+    }
+
+    public static h E2(DateSelector dateSelector, int i2, CalendarConstraints calendarConstraints, DayViewDecorator dayViewDecorator) {
         h hVar = new h();
         Bundle bundle = new Bundle();
         bundle.putInt("THEME_RES_ID_KEY", i2);
         bundle.putParcelable("GRID_SELECTOR_KEY", dateSelector);
         bundle.putParcelable("CALENDAR_CONSTRAINTS_KEY", calendarConstraints);
         bundle.putParcelable("DAY_VIEW_DECORATOR_KEY", dayViewDecorator);
-        bundle.putParcelable("CURRENT_MONTH_KEY", calendarConstraints.l());
+        bundle.putParcelable("CURRENT_MONTH_KEY", calendarConstraints.k());
         hVar.X1(bundle);
         return hVar;
     }
 
-    private void D2(int i2) {
+    private void F2(int i2) {
         this.y0.post(new b(i2));
     }
 
-    private void G2() {
-        ix2.q0(this.y0, new f());
+    private void J2() {
+        ab3.j0(this.y0, new f());
     }
 
-    private void t2(View view, com.google.android.material.datepicker.l lVar) {
-        MaterialButton materialButton = (MaterialButton) view.findViewById(b12.t);
-        materialButton.setTag(G0);
-        ix2.q0(materialButton, new C0078h());
-        View findViewById = view.findViewById(b12.v);
+    /* JADX INFO: Access modifiers changed from: private */
+    public void L2(int i2) {
+        this.A0.setEnabled(i2 + 1 < this.y0.getAdapter().a());
+        this.z0.setEnabled(i2 - 1 >= 0);
+    }
+
+    private void v2(View view, com.google.android.material.datepicker.l lVar) {
+        MaterialButton materialButton = (MaterialButton) view.findViewById(la2.t);
+        this.D0 = materialButton;
+        materialButton.setTag(I0);
+        ab3.j0(this.D0, new C0072h());
+        View findViewById = view.findViewById(la2.v);
         this.z0 = findViewById;
-        findViewById.setTag(E0);
-        View findViewById2 = view.findViewById(b12.u);
+        findViewById.setTag(G0);
+        View findViewById2 = view.findViewById(la2.u);
         this.A0 = findViewById2;
-        findViewById2.setTag(F0);
-        this.B0 = view.findViewById(b12.D);
-        this.C0 = view.findViewById(b12.y);
-        F2(l.DAY);
-        materialButton.setText(this.u0.i());
-        this.y0.l(new i(lVar, materialButton));
-        materialButton.setOnClickListener(new j());
+        findViewById2.setTag(H0);
+        this.B0 = view.findViewById(la2.C);
+        this.C0 = view.findViewById(la2.x);
+        I2(l.DAY);
+        this.D0.setText(this.u0.l());
+        this.y0.l(new i(lVar));
+        this.D0.setOnClickListener(new j());
         this.A0.setOnClickListener(new k(lVar));
         this.z0.setOnClickListener(new a(lVar));
+        L2(lVar.L(this.u0));
     }
 
-    private RecyclerView.o u2() {
+    private RecyclerView.o w2() {
         return new g();
     }
 
-    static int z2(Context context) {
-        return context.getResources().getDimensionPixelSize(o02.r0);
+    public DateSelector A2() {
+        return this.r0;
     }
 
-    LinearLayoutManager B2() {
+    LinearLayoutManager D2() {
         return (LinearLayoutManager) this.y0.getLayoutManager();
     }
 
-    void E2(Month month) {
-        com.google.android.material.datepicker.l lVar = (com.google.android.material.datepicker.l) this.y0.getAdapter();
-        int L = lVar.L(month);
-        int L2 = L - lVar.L(this.u0);
-        boolean z = Math.abs(L2) > 3;
-        boolean z2 = L2 > 0;
-        this.u0 = month;
-        if (z && z2) {
-            this.y0.m1(L - 3);
-            D2(L);
-        } else if (!z) {
-            D2(L);
-        } else {
-            this.y0.m1(L + 3);
-            D2(L);
+    void G2() {
+        MaterialButton materialButton = this.D0;
+        if (materialButton != null) {
+            materialButton.sendAccessibilityEvent(8);
         }
     }
 
-    void F2(l lVar) {
+    void H2(Month month) {
+        com.google.android.material.datepicker.l lVar = (com.google.android.material.datepicker.l) this.y0.getAdapter();
+        int L = lVar.L(month);
+        AccessibilityManager accessibilityManager = this.E0;
+        if (accessibilityManager == null || !accessibilityManager.isEnabled()) {
+            int L2 = L - lVar.L(this.u0);
+            boolean z = Math.abs(L2) > 3;
+            boolean z2 = L2 > 0;
+            this.u0 = month;
+            if (z && z2) {
+                this.y0.m1(L - 3);
+                F2(L);
+            } else if (z) {
+                this.y0.m1(L + 3);
+                F2(L);
+            } else {
+                F2(L);
+            }
+        } else {
+            this.u0 = month;
+            this.y0.m1(L);
+        }
+        L2(L);
+    }
+
+    void I2(l lVar) {
         this.v0 = lVar;
         if (lVar == l.YEAR) {
             this.x0.getLayoutManager().D1(((q) this.x0.getAdapter()).K(this.u0.o));
@@ -353,17 +369,19 @@ public final class h<S> extends com.google.android.material.datepicker.m {
             this.C0.setVisibility(0);
             this.z0.setVisibility(0);
             this.A0.setVisibility(0);
-            E2(this.u0);
+            H2(this.u0);
         }
     }
 
-    void H2() {
+    void K2() {
         l lVar = this.v0;
         l lVar2 = l.YEAR;
         if (lVar == lVar2) {
-            F2(l.DAY);
+            I2(l.DAY);
+            this.y0.announceForAccessibility(o0(gb2.Y));
         } else if (lVar == l.DAY) {
-            F2(lVar2);
+            I2(lVar2);
+            this.x0.announceForAccessibility(o0(gb2.Z));
         }
     }
 
@@ -387,44 +405,45 @@ public final class h<S> extends com.google.android.material.datepicker.m {
         ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(N(), this.q0);
         this.w0 = new com.google.android.material.datepicker.b(contextThemeWrapper);
         LayoutInflater cloneInContext = layoutInflater.cloneInContext(contextThemeWrapper);
-        Month m2 = this.s0.m();
-        if (com.google.android.material.datepicker.i.R2(contextThemeWrapper)) {
-            i2 = o12.x;
+        this.E0 = (AccessibilityManager) R1().getSystemService("accessibility");
+        Month l2 = this.s0.l();
+        if (com.google.android.material.datepicker.i.O2(contextThemeWrapper)) {
+            i2 = ya2.z;
             i3 = 1;
         } else {
-            i2 = o12.v;
+            i2 = ya2.x;
             i3 = 0;
         }
         View inflate = cloneInContext.inflate(i2, viewGroup, false);
-        inflate.setMinimumHeight(A2(R1()));
-        GridView gridView = (GridView) inflate.findViewById(b12.z);
-        ix2.q0(gridView, new c());
-        int j2 = this.s0.j();
-        gridView.setAdapter((ListAdapter) (j2 > 0 ? new com.google.android.material.datepicker.g(j2) : new com.google.android.material.datepicker.g()));
-        gridView.setNumColumns(m2.p);
+        inflate.setMinimumHeight(C2(R1()));
+        GridView gridView = (GridView) inflate.findViewById(la2.y);
+        ab3.j0(gridView, new c());
+        int i4 = this.s0.i();
+        gridView.setAdapter((ListAdapter) (i4 > 0 ? new com.google.android.material.datepicker.g(i4) : new com.google.android.material.datepicker.g()));
+        gridView.setNumColumns(l2.p);
         gridView.setEnabled(false);
-        this.y0 = (RecyclerView) inflate.findViewById(b12.C);
+        this.y0 = (RecyclerView) inflate.findViewById(la2.B);
         this.y0.setLayoutManager(new d(N(), i3, false, i3));
-        this.y0.setTag(D0);
+        this.y0.setTag(F0);
         com.google.android.material.datepicker.l lVar = new com.google.android.material.datepicker.l(contextThemeWrapper, this.r0, this.s0, this.t0, new e());
         this.y0.setAdapter(lVar);
-        int integer = contextThemeWrapper.getResources().getInteger(n12.c);
-        RecyclerView recyclerView = (RecyclerView) inflate.findViewById(b12.D);
+        int integer = contextThemeWrapper.getResources().getInteger(xa2.c);
+        RecyclerView recyclerView = (RecyclerView) inflate.findViewById(la2.C);
         this.x0 = recyclerView;
         if (recyclerView != null) {
             recyclerView.setHasFixedSize(true);
             this.x0.setLayoutManager(new GridLayoutManager((Context) contextThemeWrapper, integer, 1, false));
             this.x0.setAdapter(new q(this));
-            this.x0.h(u2());
+            this.x0.h(w2());
         }
-        if (inflate.findViewById(b12.t) != null) {
-            t2(inflate, lVar);
+        if (inflate.findViewById(la2.t) != null) {
+            v2(inflate, lVar);
         }
-        if (!com.google.android.material.datepicker.i.R2(contextThemeWrapper)) {
+        if (!com.google.android.material.datepicker.i.O2(contextThemeWrapper)) {
             new androidx.recyclerview.widget.o().b(this.y0);
         }
         this.y0.m1(lVar.L(this.u0));
-        G2();
+        J2();
         return inflate;
     }
 
@@ -439,23 +458,19 @@ public final class h<S> extends com.google.android.material.datepicker.m {
     }
 
     @Override // com.google.android.material.datepicker.m
-    public boolean k2(wq1 wq1Var) {
-        return super.k2(wq1Var);
+    public boolean k2(xy1 xy1Var) {
+        return super.k2(xy1Var);
     }
 
-    CalendarConstraints v2() {
+    CalendarConstraints x2() {
         return this.s0;
     }
 
-    com.google.android.material.datepicker.b w2() {
+    com.google.android.material.datepicker.b y2() {
         return this.w0;
     }
 
-    Month x2() {
+    Month z2() {
         return this.u0;
-    }
-
-    public DateSelector y2() {
-        return this.r0;
     }
 }

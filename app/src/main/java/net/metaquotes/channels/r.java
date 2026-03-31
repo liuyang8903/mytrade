@@ -13,18 +13,18 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import defpackage.c12;
-import defpackage.h70;
-import defpackage.m21;
-import defpackage.p12;
-import defpackage.pf1;
-import defpackage.q52;
-import defpackage.t92;
+import defpackage.c71;
+import defpackage.kf2;
+import defpackage.m80;
+import defpackage.ma2;
+import defpackage.nl1;
+import defpackage.pk2;
+import defpackage.za2;
 import java.util.ArrayList;
 import java.util.List;
 import net.metaquotes.channels.r;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class r extends PopupWindow {
     private a a;
@@ -36,19 +36,19 @@ public class r extends PopupWindow {
     private c g;
     private DialogInterface.OnClickListener h;
     private RecyclerView i;
-    private final t92 j;
+    private final pk2 j;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public class a extends m21 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public class a extends c71 {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.channels.r$a$a, reason: collision with other inner class name */
-        public class C0129a extends RecyclerView.d0 {
+        public class C0119a extends RecyclerView.d0 {
             private final TextView u;
 
-            public C0129a(View view) {
+            public C0119a(View view) {
                 super(view);
-                this.u = (TextView) view.findViewById(c12.v0);
+                this.u = (TextView) view.findViewById(ma2.s0);
             }
 
             /* JADX INFO: Access modifiers changed from: private */
@@ -74,21 +74,21 @@ public class r extends PopupWindow {
                     this.u.setEnabled(menuItem.isEnabled());
                     this.u.setText(menuItem.getTitle());
                     this.u.setCompoundDrawables(menuItem.getIcon(), null, null, null);
-                    this.u.setBackgroundDrawable(new q52(-7829368));
-                    this.u.setOnClickListener(new View.OnClickListener() { // from class: fg
+                    this.u.setBackgroundDrawable(new kf2(-7829368));
+                    this.u.setOnClickListener(new View.OnClickListener() { // from class: ng
                         @Override // android.view.View.OnClickListener
                         public final void onClick(View view) {
-                            r.a.C0129a.this.R(menuItem, view);
+                            r.a.C0119a.this.R(menuItem, view);
                         }
                     });
                 }
                 if (obj instanceof CharSequence) {
                     this.u.setText((CharSequence) obj);
-                    this.u.setBackgroundDrawable(new q52(-7829368));
-                    this.u.setOnClickListener(new View.OnClickListener() { // from class: gg
+                    this.u.setBackgroundDrawable(new kf2(-7829368));
+                    this.u.setOnClickListener(new View.OnClickListener() { // from class: og
                         @Override // android.view.View.OnClickListener
                         public final void onClick(View view) {
-                            r.a.C0129a.this.S(view);
+                            r.a.C0119a.this.S(view);
                         }
                     });
                 }
@@ -98,37 +98,37 @@ public class r extends PopupWindow {
         public a() {
         }
 
-        @Override // defpackage.m21
+        @Override // defpackage.c71
         protected boolean I(Object obj, Object obj2) {
             return false;
         }
 
-        @Override // defpackage.m21
+        @Override // defpackage.c71
         protected boolean J(Object obj, Object obj2) {
             return obj.equals(obj2);
         }
 
-        @Override // defpackage.m21
+        @Override // defpackage.c71
         protected int O(int i) {
-            return p12.M;
+            return za2.L;
         }
 
         /* JADX INFO: Access modifiers changed from: protected */
-        @Override // defpackage.m21
+        @Override // defpackage.c71
         /* renamed from: T, reason: merged with bridge method [inline-methods] */
-        public void P(C0129a c0129a, Object obj) {
-            c0129a.Q(obj);
+        public void P(C0119a c0119a, Object obj) {
+            c0119a.Q(obj);
         }
 
         /* JADX INFO: Access modifiers changed from: protected */
-        @Override // defpackage.m21
+        @Override // defpackage.c71
         /* renamed from: U, reason: merged with bridge method [inline-methods] */
-        public C0129a R(View view, int i) {
-            return new C0129a(view);
+        public C0119a R(View view, int i) {
+            return new C0119a(view);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends FrameLayout implements View.OnClickListener {
         private View m;
         private View n;
@@ -165,21 +165,21 @@ public class r extends PopupWindow {
         }
 
         private void d(Context context) {
-            View.inflate(context, p12.k, this);
-            this.m = findViewById(c12.T1);
-            this.n = findViewById(c12.C3);
-            View findViewById = findViewById(c12.s4);
+            View.inflate(context, za2.k, this);
+            this.m = findViewById(ma2.O1);
+            this.n = findViewById(ma2.w3);
+            View findViewById = findViewById(ma2.m4);
             this.m.setOnClickListener(this);
             this.n.setOnClickListener(this);
             findViewById.setOnClickListener(this);
             r rVar = r.this;
-            rVar.i = (RecyclerView) rVar.c.findViewById(c12.o3);
+            rVar.i = (RecyclerView) rVar.c.findViewById(ma2.j3);
             r.this.i.setLayoutManager(new LinearLayoutManager(context));
             r rVar2 = r.this;
             rVar2.a = rVar2.new a();
             r.this.i.setAdapter(r.this.a);
             measure(0, 0);
-            setTranslationY(getMeasuredHeight() + (r.this.a.a() * pf1.b(48.0f)));
+            setTranslationY(getMeasuredHeight() + (r.this.a.a() * nl1.b(48.0f)));
             setAlpha(0.0f);
             animate().translationY(0.0f).alpha(1.0f).setDuration(200L);
         }
@@ -225,20 +225,20 @@ public class r extends PopupWindow {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         boolean a(MenuItem menuItem);
     }
 
-    public r(Context context, t92 t92Var) {
+    public r(Context context, pk2 pk2Var) {
         super(-1, -2);
         this.b = new ArrayList();
-        this.j = t92Var;
+        this.j = pk2Var;
         this.f = context;
         b bVar = new b(context);
         this.c = bVar;
-        this.d = (TextView) bVar.findViewById(c12.k4);
-        this.e = (ViewGroup) this.c.findViewById(c12.y1);
+        this.d = (TextView) bVar.findViewById(ma2.e4);
+        this.e = (ViewGroup) this.c.findViewById(ma2.t1);
         setFocusable(true);
         setOutsideTouchable(true);
         setContentView(this.c);
@@ -253,13 +253,13 @@ public class r extends PopupWindow {
 
     public void k(Menu menu) {
         this.c.b(menu);
-        if (menu instanceof h70) {
-            h70 h70Var = (h70) menu;
+        if (menu instanceof m80) {
+            m80 m80Var = (m80) menu;
             TextView textView = this.d;
             if (textView != null) {
-                textView.setText(h70Var.a());
+                textView.setText(m80Var.a());
             }
-            View b2 = h70Var.b();
+            View b2 = m80Var.b();
             if (b2 != null) {
                 this.e.removeAllViews();
                 this.e.addView(b2);

@@ -1,31 +1,59 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-/* loaded from: classes.dex */
-final class dq3 extends fq3 {
-    private final byte[] b;
-    private int c;
-    private int d;
-    private int e;
+import android.content.Context;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Looper;
+import com.google.android.gms.auth.api.signin.GoogleSignInOptions;
+import com.google.android.gms.common.api.Scope;
+import com.google.android.gms.common.d;
+import com.google.android.gms.common.internal.c;
+import defpackage.yx0;
+import java.util.Iterator;
 
-    /* synthetic */ dq3(byte[] bArr, int i, int i2, boolean z, cq3 cq3Var) {
-        super(null);
-        this.e = Integer.MAX_VALUE;
-        this.b = bArr;
-        this.c = 0;
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+/* loaded from: classes.dex */
+public final class dq3 extends c {
+    private final GoogleSignInOptions I;
+
+    public dq3(Context context, Looper looper, f10 f10Var, GoogleSignInOptions googleSignInOptions, yx0.a aVar, yx0.b bVar) {
+        super(context, looper, 91, f10Var, aVar, bVar);
+        GoogleSignInOptions.a aVar2 = googleSignInOptions != null ? new GoogleSignInOptions.a(googleSignInOptions) : new GoogleSignInOptions.a();
+        aVar2.g(fp3.a());
+        if (!f10Var.d().isEmpty()) {
+            Iterator it = f10Var.d().iterator();
+            while (it.hasNext()) {
+                aVar2.f((Scope) it.next(), new Scope[0]);
+            }
+        }
+        this.I = aVar2.a();
     }
 
-    public final int c(int i) {
-        int i2 = this.e;
-        this.e = 0;
-        int i3 = this.c + this.d;
-        this.c = i3;
-        if (i3 <= 0) {
-            this.d = 0;
-            return i2;
+    @Override // com.google.android.gms.common.internal.b
+    protected final String D() {
+        return "com.google.android.gms.auth.api.signin.internal.ISignInService";
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    protected final String E() {
+        return "com.google.android.gms.auth.api.signin.service.START";
+    }
+
+    @Override // com.google.android.gms.common.internal.b, v5.f
+    public final int k() {
+        return d.a;
+    }
+
+    public final GoogleSignInOptions l0() {
+        return this.I;
+    }
+
+    @Override // com.google.android.gms.common.internal.b
+    protected final /* synthetic */ IInterface r(IBinder iBinder) {
+        if (iBinder == null) {
+            return null;
         }
-        this.d = i3;
-        this.c = 0;
-        return i2;
+        IInterface queryLocalInterface = iBinder.queryLocalInterface("com.google.android.gms.auth.api.signin.internal.ISignInService");
+        return queryLocalInterface instanceof rq3 ? (rq3) queryLocalInterface : new rq3(iBinder);
     }
 }

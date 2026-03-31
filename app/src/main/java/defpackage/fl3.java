@@ -1,71 +1,90 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import androidx.work.c;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.Future;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class fl3 extends br3 implements ns3 {
-    private static final fl3 zza;
-    private int zze;
-    private int zzf;
-    private long zzg;
+public abstract class fl3 {
+    private static final String a;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final class a implements nv0 {
+        final /* synthetic */ c m;
+        final /* synthetic */ mc1 n;
+
+        a(c cVar, mc1 mc1Var) {
+            this.m = cVar;
+            this.n = mc1Var;
+        }
+
+        public final void a(Throwable th) {
+            if (th instanceof zk3) {
+                this.m.n(((zk3) th).a());
+            }
+            this.n.cancel(false);
+        }
+
+        @Override // defpackage.nv0
+        public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+            a((Throwable) obj);
+            return b83.a;
+        }
+    }
 
     static {
-        fl3 fl3Var = new fl3();
-        zza = fl3Var;
-        br3.u(fl3.class, fl3Var);
+        String i = ge1.i("WorkerWrapper");
+        k61.d(i, "tagWithPrefix(...)");
+        a = i;
     }
 
-    private fl3() {
-    }
-
-    public static dl3 B() {
-        return (dl3) zza.v();
-    }
-
-    static /* synthetic */ void D(fl3 fl3Var, int i) {
-        fl3Var.zze |= 1;
-        fl3Var.zzf = i;
-    }
-
-    static /* synthetic */ void E(fl3 fl3Var, long j) {
-        fl3Var.zze |= 2;
-        fl3Var.zzg = j;
-    }
-
-    public final long A() {
-        return this.zzg;
-    }
-
-    public final boolean F() {
-        return (this.zze & 2) != 0;
-    }
-
-    public final boolean G() {
-        return (this.zze & 1) != 0;
-    }
-
-    @Override // defpackage.br3
-    protected final Object y(int i, Object obj, Object obj2) {
-        int i2 = i - 1;
-        if (i2 == 0) {
-            return (byte) 1;
+    public static final Object d(mc1 mc1Var, c cVar, s80 s80Var) {
+        try {
+            if (mc1Var.isDone()) {
+                return e(mc1Var);
+            }
+            oj ojVar = new oj(l61.c(s80Var), 1);
+            ojVar.E();
+            mc1Var.d(new j23(mc1Var, ojVar), tf0.m);
+            ojVar.f(new a(cVar, mc1Var));
+            Object x = ojVar.x();
+            if (x == l61.e()) {
+                jc0.c(s80Var);
+            }
+            return x;
+        } catch (ExecutionException e) {
+            throw f(e);
         }
-        if (i2 == 2) {
-            return br3.t(zza, "\u0001\u0002\u0000\u0001\u0001\u0002\u0002\u0000\u0000\u0000\u0001င\u0000\u0002ဂ\u0001", new Object[]{"zze", "zzf", "zzg"});
-        }
-        if (i2 == 3) {
-            return new fl3();
-        }
-        wk3 wk3Var = null;
-        if (i2 == 4) {
-            return new dl3(wk3Var);
-        }
-        if (i2 != 5) {
-            return null;
-        }
-        return zza;
     }
 
-    public final int z() {
-        return this.zzf;
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Object e(Future future) {
+        Object obj;
+        boolean z = false;
+        while (true) {
+            try {
+                obj = future.get();
+                break;
+            } catch (InterruptedException unused) {
+                z = true;
+            } catch (Throwable th) {
+                if (z) {
+                    Thread.currentThread().interrupt();
+                }
+                throw th;
+            }
+        }
+        if (z) {
+            Thread.currentThread().interrupt();
+        }
+        return obj;
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final Throwable f(ExecutionException executionException) {
+        Throwable cause = executionException.getCause();
+        k61.b(cause);
+        return cause;
     }
 }

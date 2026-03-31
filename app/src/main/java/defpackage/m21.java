@@ -1,117 +1,99 @@
 package defpackage;
 
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import androidx.recyclerview.widget.RecyclerView;
-import androidx.recyclerview.widget.e;
-import java.util.ArrayList;
-import java.util.List;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.graphics.Matrix;
+import android.media.ExifInterface;
+import java.io.ByteArrayInputStream;
+import java.io.FileInputStream;
+import java.io.IOException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class m21 extends RecyclerView.h {
-    private List d = new ArrayList();
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private class a extends e.b {
-        private final List a;
-        private final List b;
-
-        public a(List list, List list2) {
-            this.a = list;
-            this.b = list2;
-        }
-
-        @Override // androidx.recyclerview.widget.e.b
-        public boolean a(int i, int i2) {
-            return m21.this.I(this.a.get(i), this.b.get(i2));
-        }
-
-        @Override // androidx.recyclerview.widget.e.b
-        public boolean b(int i, int i2) {
-            return m21.this.J(this.a.get(i), this.b.get(i2));
-        }
-
-        @Override // androidx.recyclerview.widget.e.b
-        public Object c(int i, int i2) {
-            return m21.this.L(this.a.get(i), this.b.get(i2));
-        }
-
-        @Override // androidx.recyclerview.widget.e.b
-        public int d() {
-            return this.b.size();
-        }
-
-        @Override // androidx.recyclerview.widget.e.b
-        public int e() {
-            return this.a.size();
+public abstract class m21 {
+    private static int a(BitmapFactory.Options options, int i, int i2) {
+        int i3 = options.outWidth;
+        int i4 = options.outHeight;
+        int i5 = 1;
+        while (true) {
+            if (i4 <= i2 && i3 <= i) {
+                return i5;
+            }
+            i3 /= 2;
+            i4 /= 2;
+            i5 *= 2;
         }
     }
 
-    protected abstract boolean I(Object obj, Object obj2);
-
-    protected abstract boolean J(Object obj, Object obj2);
-
-    public void K() {
-        S(new ArrayList());
+    private static int b(int i) {
+        if (i == 3) {
+            return 180;
+        }
+        if (i != 6) {
+            return i != 8 ? 0 : 270;
+        }
+        return 90;
     }
 
-    protected Object L(Object obj, Object obj2) {
-        return null;
-    }
-
-    public Object M(int i) {
-        if (this.d.isEmpty() || i < 0 || i >= this.d.size()) {
+    public static Bitmap c(String str, int i, int[] iArr) {
+        if (str == null) {
             return null;
         }
-        return this.d.get(i);
-    }
-
-    public List N() {
-        return this.d;
-    }
-
-    protected abstract int O(int i);
-
-    protected abstract void P(RecyclerView.d0 d0Var, Object obj);
-
-    protected boolean Q(RecyclerView.d0 d0Var, Object obj, List list) {
-        return false;
-    }
-
-    protected abstract RecyclerView.d0 R(View view, int i);
-
-    public final void S(List list) {
-        ArrayList arrayList = new ArrayList(list);
-        e.C0036e b = e.b(new a(this.d, arrayList));
-        this.d = arrayList;
-        b.d(this);
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public final int a() {
-        return this.d.size();
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public final void w(RecyclerView.d0 d0Var, int i) {
-        if (i < 0 || i >= this.d.size()) {
-            return;
+        try {
+            FileInputStream fileInputStream = new FileInputStream(str);
+            try {
+                int available = fileInputStream.available();
+                byte[] bArr = new byte[available];
+                if (fileInputStream.read(bArr) != available) {
+                    fileInputStream.close();
+                    return null;
+                }
+                ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(bArr);
+                try {
+                    BitmapFactory.Options options = new BitmapFactory.Options();
+                    options.inJustDecodeBounds = true;
+                    BitmapFactory.decodeStream(byteArrayInputStream, null, options);
+                    if (iArr != null && iArr.length >= 2) {
+                        iArr[0] = options.outWidth;
+                        iArr[1] = options.outHeight;
+                    }
+                    options.inSampleSize = a(options, i, i);
+                    options.inJustDecodeBounds = false;
+                    byteArrayInputStream.reset();
+                    Bitmap decodeStream = BitmapFactory.decodeStream(byteArrayInputStream, null, options);
+                    Bitmap d = decodeStream != null ? d(str, decodeStream) : null;
+                    byteArrayInputStream.close();
+                    fileInputStream.close();
+                    return d;
+                } finally {
+                }
+            } catch (Throwable th) {
+                try {
+                    fileInputStream.close();
+                } catch (Throwable th2) {
+                    th.addSuppressed(th2);
+                }
+                throw th;
+            }
+        } catch (IOException | OutOfMemoryError unused) {
+            return null;
         }
-        P(d0Var, this.d.get(i));
     }
 
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public void x(RecyclerView.d0 d0Var, int i, List list) {
-        if (i < 0 || i >= this.d.size() || Q(d0Var, this.d.get(i), list)) {
-            return;
+    public static Bitmap d(String str, Bitmap bitmap) {
+        try {
+            int b = b(new ExifInterface(str).getAttributeInt("Orientation", 1));
+            Matrix matrix = new Matrix();
+            if (b != 0) {
+                matrix.preRotate(b);
+            }
+            try {
+                return Bitmap.createBitmap(bitmap, 0, 0, bitmap.getWidth(), bitmap.getHeight(), matrix, true);
+            } catch (IOException unused) {
+                return bitmap;
+            }
+        } catch (IOException unused2) {
+            return bitmap;
         }
-        P(d0Var, this.d.get(i));
-    }
-
-    @Override // androidx.recyclerview.widget.RecyclerView.h
-    public final RecyclerView.d0 y(ViewGroup viewGroup, int i) {
-        return R(LayoutInflater.from(viewGroup.getContext()).inflate(O(i), viewGroup, false), i);
     }
 }

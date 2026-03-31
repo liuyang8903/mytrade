@@ -3,127 +3,124 @@ package net.metaquotes.channels;
 import android.content.Context;
 import android.os.Handler;
 import android.os.Looper;
-import defpackage.bb0;
-import defpackage.bg2;
-import defpackage.cb0;
-import defpackage.f52;
-import defpackage.fa1;
-import defpackage.fb;
-import defpackage.gi1;
-import defpackage.mm;
-import defpackage.ob1;
-import defpackage.od2;
-import defpackage.p61;
-import defpackage.r4;
-import defpackage.r42;
-import defpackage.sb;
-import defpackage.sx0;
-import defpackage.tx2;
-import defpackage.ty;
-import defpackage.ty1;
-import defpackage.uq;
-import defpackage.xg1;
+import defpackage.af2;
+import defpackage.e21;
+import defpackage.e82;
+import defpackage.en;
+import defpackage.hf1;
+import defpackage.ho1;
+import defpackage.ir2;
+import defpackage.jb;
+import defpackage.l4;
+import defpackage.lb3;
+import defpackage.le2;
+import defpackage.lz;
+import defpackage.mr;
+import defpackage.qg1;
+import defpackage.qo2;
+import defpackage.wb;
+import defpackage.ym1;
 import java.util.List;
 import java.util.Locale;
 import net.metaquotes.channels.i0;
 import net.metaquotes.channels.w;
 import net.metaquotes.channels.y;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class y extends tx2 implements cb0 {
-    private final d2 o;
-    private final uq p;
-    private final fa1 q;
-    private final r4 r;
-    private final xg1 s;
-    private final sb t;
-    private final Context u;
-    private ChatDialog y;
-    private int n = -1;
-    private final gi1 v = new gi1();
-    private final gi1 w = new gi1();
-    private final bg2 x = new bg2();
-    private final Runnable z = new Runnable() { // from class: hr
+public class y extends lb3 {
+    private final e2 c;
+    private final mr d;
+    private final hf1 e;
+    private final l4 f;
+    private final ym1 g;
+    private final wb h;
+    private final Context i;
+    private ChatDialog m;
+    private int b = -1;
+    private final ho1 j = new ho1();
+    private final ho1 k = new ho1();
+    private final ir2 l = new ir2();
+    private final Runnable n = new Runnable() { // from class: zr
         @Override // java.lang.Runnable
         public final void run() {
-            y.this.J();
+            y.this.C();
         }
     };
-    private final ty1 A = new ty1() { // from class: ir
-        @Override // defpackage.ty1
+    private final e82 o = new e82() { // from class: as
+        @Override // defpackage.e82
         public final void a(int i, int i2, Object obj) {
-            y.this.K(i, i2, obj);
+            y.this.D(i, i2, obj);
         }
     };
-    private final ty1 B = new ty1() { // from class: jr
-        @Override // defpackage.ty1
+    private final e82 p = new e82() { // from class: bs
+        @Override // defpackage.e82
         public final void a(int i, int i2, Object obj) {
-            y.this.L(i, i2, obj);
+            y.this.E(i, i2, obj);
         }
     };
-    private final ty1 C = new ty1() { // from class: kr
-        @Override // defpackage.ty1
+    private final e82 q = new e82() { // from class: cs
+        @Override // defpackage.e82
         public final void a(int i, int i2, Object obj) {
-            y.this.M(i, i2, obj);
+            y.this.F(i, i2, obj);
         }
     };
-    private final ty1 D = new ty1() { // from class: lr
-        @Override // defpackage.ty1
+    private final e82 r = new e82() { // from class: ds
+        @Override // defpackage.e82
         public final void a(int i, int i2, Object obj) {
-            y.this.N(i, i2, obj);
+            y.this.G(i, i2, obj);
         }
     };
-    private final f52 E = new a();
+    private final af2 s = new a();
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements f52 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements af2 {
         a() {
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         public void b(Exception exc) {
-            if (exc instanceof od2) {
-                y.this.x.n(new c.C0130c());
+            if (exc instanceof qo2) {
+                y.this.l.n(new c.C0120c());
             } else {
-                y.this.x.n(new c.a());
+                y.this.l.n(new c.a());
             }
         }
 
-        @Override // defpackage.f52
+        @Override // defpackage.af2
         /* renamed from: c, reason: merged with bridge method [inline-methods] */
         public void a(Integer num) {
-            y.this.r.a("Account Delete Success");
-            y.this.P();
+            y.this.f.a("Account Delete Success");
+            y.this.I();
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static /* synthetic */ class b {
         static final /* synthetic */ int[] a;
 
         static {
-            int[] iArr = new int[r42.a.values().length];
+            int[] iArr = new int[le2.a.values().length];
             a = iArr;
             try {
-                iArr[r42.a.SUCCESS.ordinal()] = 1;
+                iArr[le2.a.SUCCESS.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                a[r42.a.ERROR.ordinal()] = 2;
+                a[le2.a.ERROR.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static class a implements c {
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         public static class b implements c {
             private final String a;
 
@@ -136,65 +133,65 @@ public class y extends tx2 implements cb0 {
             }
         }
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         /* renamed from: net.metaquotes.channels.y$c$c, reason: collision with other inner class name */
-        public static class C0130c implements c {
+        public static class C0120c implements c {
         }
     }
 
-    public y(d2 d2Var, uq uqVar, fa1 fa1Var, r4 r4Var, xg1 xg1Var, sb sbVar, Context context) {
-        this.o = d2Var;
-        this.p = uqVar;
-        this.q = fa1Var;
-        this.r = r4Var;
-        this.s = xg1Var;
-        this.t = sbVar;
-        this.u = context;
+    public y(e2 e2Var, mr mrVar, hf1 hf1Var, l4 l4Var, ym1 ym1Var, wb wbVar, Context context) {
+        this.c = e2Var;
+        this.d = mrVar;
+        this.e = hf1Var;
+        this.f = l4Var;
+        this.g = ym1Var;
+        this.h = wbVar;
+        this.i = context;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void H(r42 r42Var) {
-        int i = b.a[r42Var.f().ordinal()];
-        this.v.n(i != 1 ? i != 2 ? r42.g() : r42.b(r42Var.e()) : r42.i(w((List) r42Var.d())));
+    public /* synthetic */ void A(le2 le2Var) {
+        int i = b.a[le2Var.f().ordinal()];
+        this.j.n(i != 1 ? i != 2 ? le2.g() : le2.b(le2Var.e()) : le2.i(p((List) le2Var.d())));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void I() {
-        this.y = null;
-        this.o.L0();
-        this.p.b();
-        Y();
+    public /* synthetic */ void B() {
+        this.m = null;
+        this.c.L0();
+        this.d.b();
+        T();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void J() {
-        X(i0.a.SUBSCRIBE_SUCCESS);
+    public /* synthetic */ void C() {
+        S(i0.a.SUBSCRIBE_SUCCESS);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void K(int i, int i2, Object obj) {
+    public /* synthetic */ void D(int i, int i2, Object obj) {
         if (i == 1) {
-            Y();
-            O(false);
+            T();
+            H(false);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void L(int i, int i2, Object obj) {
+    public /* synthetic */ void E(int i, int i2, Object obj) {
         if (i == 1) {
             if (i2 == 31 && (obj instanceof Long)) {
-                W(((Long) obj).longValue());
+                R(((Long) obj).longValue());
                 return;
             }
             return;
         }
         if (i == 35) {
             if (obj instanceof Long) {
-                this.w.q(i0.b(i0.a.UPDATE_UNREAD_DIALOG, obj));
+                this.k.q(i0.b(i0.a.UPDATE_UNREAD_DIALOG, obj));
                 return;
             } else {
                 if (obj instanceof PushDialogItem) {
-                    this.w.q(i0.b(i0.a.UPDATE_UNREAD_PUSH_DIALOG, obj));
+                    this.k.q(i0.b(i0.a.UPDATE_UNREAD_PUSH_DIALOG, obj));
                     return;
                 }
                 return;
@@ -202,34 +199,34 @@ public class y extends tx2 implements cb0 {
         }
         if (i == 8) {
             if (i2 == 0 && (obj instanceof Integer) && ((Integer) obj).intValue() == -2) {
-                this.w.q(i0.a(i0.a.STATE_NEED_LOGIN));
+                this.k.q(i0.a(i0.a.STATE_NEED_LOGIN));
                 return;
             } else {
-                Z();
+                U();
                 return;
             }
         }
         if (i == 10) {
-            Z();
+            U();
             return;
         }
         if (i == 9) {
-            R();
+            K();
             return;
         }
         if (i == 25) {
-            O(false);
-            Z();
+            H(false);
+            U();
             return;
         }
         if (i == 14) {
             if (i2 < 0) {
-                this.w.q(i0.b(i0.a.UNSUBSCRIBE_ERROR, obj));
+                this.k.q(i0.b(i0.a.UNSUBSCRIBE_ERROR, obj));
                 return;
             } else {
                 if (obj instanceof ChatDialog) {
-                    O(false);
-                    X(i0.a.UNSUBSCRIBE_SUCCESS);
+                    H(false);
+                    S(i0.a.UNSUBSCRIBE_SUCCESS);
                     return;
                 }
                 return;
@@ -237,190 +234,166 @@ public class y extends tx2 implements cb0 {
         }
         if (i == 23) {
             if (i2 == 1) {
-                ob1.a().d(this.z, 2000);
+                qg1.a().d(this.n, 2000);
             }
         } else if (i == 26 && (obj instanceof ChatDialog)) {
-            O(false);
+            H(false);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void M(int i, int i2, Object obj) {
-        O(false);
+    public /* synthetic */ void F(int i, int i2, Object obj) {
+        H(false);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void N(int i, int i2, Object obj) {
-        Y();
+    public /* synthetic */ void G(int i, int i2, Object obj) {
+        T();
     }
 
-    private void R() {
-        this.w.q(i0.a(i0.a.STATE_UNREGISTERED));
+    private void K() {
+        this.k.q(i0.a(i0.a.STATE_UNREGISTERED));
     }
 
-    private void W(long j) {
-        this.w.q(i0.b(i0.a.UPDATE_DIALOG_USER, Long.valueOf(j)));
-        if (j == this.o.D()) {
-            Y();
-            Z();
+    private void R(long j) {
+        this.k.q(i0.b(i0.a.UPDATE_DIALOG_USER, Long.valueOf(j)));
+        if (j == this.c.D()) {
+            T();
+            U();
         }
     }
 
-    private void X(i0.a aVar) {
-        this.w.q(i0.a(aVar));
+    private void S(i0.a aVar) {
+        this.k.q(i0.a(aVar));
     }
 
-    private List w(List list) {
-        return new x().a(list, this.o, this.t, this.u.getResources());
+    private List p(List list) {
+        return new x().a(list, this.c, this.h, this.i.getResources());
     }
 
-    public gi1 A() {
-        return this.v;
-    }
-
-    public gi1 B() {
-        return this.x;
-    }
-
-    public gi1 C() {
-        return this.w;
-    }
-
-    public boolean D() {
-        return this.o.D() != 0;
-    }
-
-    public boolean E() {
-        return ConnectionState.getState() == 3;
-    }
-
-    public boolean F() {
-        return this.o.K0() == 1;
-    }
-
-    public boolean G() {
-        return this.o.K0() == 3 && D();
-    }
-
-    public void O(boolean z) {
+    public void H(boolean z) {
         int i;
         if (z) {
-            this.p.b();
+            this.d.b();
         }
         boolean z2 = false;
-        boolean z3 = E() && ((i = this.n) == 3 || i == -1);
-        if (z3 && F()) {
+        boolean z3 = x() && ((i = this.b) == 3 || i == -1);
+        if (z3 && y()) {
             z2 = true;
         }
-        this.p.a(this.n, z2, z3, new sx0() { // from class: mr
-            @Override // defpackage.sx0
+        this.d.a(this.b, z2, z3, new e21() { // from class: es
+            @Override // defpackage.e21
             public final void a(Object obj) {
-                y.this.H((r42) obj);
+                y.this.A((le2) obj);
             }
         });
     }
 
-    public void P() {
-        new Handler(Looper.getMainLooper()).post(new Runnable() { // from class: gr
+    public void I() {
+        new Handler(Looper.getMainLooper()).post(new Runnable() { // from class: yr
             @Override // java.lang.Runnable
             public final void run() {
-                y.this.I();
+                y.this.B();
             }
         });
     }
 
-    public void Q(w wVar) {
+    public void J(w wVar) {
         if (wVar instanceof w.a) {
-            this.o.L(((w.a) wVar).d(), !r3.n());
+            this.c.L(((w.a) wVar).d(), !r3.n());
         }
     }
 
-    public void S() {
-        this.r.a("MQL5 Account Delete Servicedesk");
-        String d0 = this.o.d0();
-        ChatUser E = this.o.E();
+    public void L() {
+        this.f.a("MQL5 Account Delete Servicedesk");
+        String d0 = this.c.d0();
+        ChatUser E = this.c.E();
         if (E == null) {
-            this.E.b(new IllegalArgumentException("Can't open Service Desk Page. ChatUser is Null."));
+            this.s.b(new IllegalArgumentException("Can't open Service Desk Page. ChatUser is Null."));
             return;
         }
         String str = E.login;
-        this.x.n(new c.b(this.q.b(Locale.getDefault().getLanguage(), str, SocketChatEngine.x(this.s.get(), d0))));
+        this.l.n(new c.b(this.e.b(Locale.getDefault().getLanguage(), str, SocketChatEngine.x(this.g.get(), d0))));
     }
 
-    public void T() {
-        this.q.d(this.E);
+    public void M() {
+        this.e.d(this.s);
     }
 
-    public void U(ChatDialog chatDialog) {
-        this.y = chatDialog;
+    public void N(ChatDialog chatDialog) {
+        this.m = chatDialog;
     }
 
-    public y V(int i) {
-        this.n = i;
+    public y O(int i) {
+        this.b = i;
         return this;
     }
 
-    public void Y() {
-        this.w.q(i0.a(i0.a.UPDATE_TOOLBAR));
+    public void P() {
+        Publisher.subscribe(1020, this.p);
+        Publisher.subscribe(1008, this.q);
+        Publisher.subscribe(1030, this.r);
+        Publisher.subscribe(1028, this.o);
     }
 
-    public void Z() {
-        if (this.o.K0() == 3) {
-            this.w.q(i0.a(i0.a.STATE_OLD_CLIENT));
+    public void Q() {
+        Publisher.unsubscribe(1020, this.p);
+        Publisher.unsubscribe(1008, this.q);
+        Publisher.unsubscribe(1030, this.r);
+        Publisher.unsubscribe(1028, this.o);
+    }
+
+    public void T() {
+        this.k.q(i0.a(i0.a.UPDATE_TOOLBAR));
+    }
+
+    public void U() {
+        if (this.c.K0() == 3) {
+            this.k.q(i0.a(i0.a.STATE_OLD_CLIENT));
         }
-        if (F()) {
-            this.w.q(i0.a(i0.a.STATE_REGISTERED));
+        if (y()) {
+            this.k.q(i0.a(i0.a.STATE_REGISTERED));
         }
     }
 
-    @Override // defpackage.cb0
-    public void c(p61 p61Var) {
-        bb0.f(this, p61Var);
-        Publisher.unsubscribe(1020, this.B);
-        Publisher.unsubscribe(1008, this.C);
-        Publisher.unsubscribe(1030, this.D);
-        Publisher.unsubscribe(1028, this.A);
+    public ChatDialog q() {
+        return this.m;
     }
 
-    @Override // defpackage.cb0
-    public void d(p61 p61Var) {
-        bb0.e(this, p61Var);
-        Publisher.subscribe(1020, this.B);
-        Publisher.subscribe(1008, this.C);
-        Publisher.subscribe(1030, this.D);
-        Publisher.subscribe(1028, this.A);
+    public jb r(Context context) {
+        return en.b(context, this.c, this.c.E());
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void e(p61 p61Var) {
-        bb0.c(this, p61Var);
+    public String s() {
+        ChatUser E = this.c.E();
+        return E == null ? this.c.C() : lz.b(E);
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void g(p61 p61Var) {
-        bb0.b(this, p61Var);
+    public ho1 t() {
+        return this.j;
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void j(p61 p61Var) {
-        bb0.d(this, p61Var);
+    public ho1 u() {
+        return this.l;
     }
 
-    @Override // defpackage.cb0
-    public /* synthetic */ void n(p61 p61Var) {
-        bb0.a(this, p61Var);
+    public ho1 v() {
+        return this.k;
     }
 
-    public ChatDialog x() {
-        return this.y;
+    public boolean w() {
+        return this.c.D() != 0;
     }
 
-    public fb y(Context context) {
-        return mm.b(context, this.o, this.o.E());
+    public boolean x() {
+        return ConnectionState.getState() == 3;
     }
 
-    public String z() {
-        ChatUser E = this.o.E();
-        return E == null ? this.o.C() : ty.b(E);
+    public boolean y() {
+        return this.c.K0() == 1;
+    }
+
+    public boolean z() {
+        return this.c.K0() == 3 && w();
     }
 }

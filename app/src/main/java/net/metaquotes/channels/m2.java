@@ -8,26 +8,26 @@ import android.widget.AdapterView;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 import android.widget.PopupWindow;
-import defpackage.c22;
-import defpackage.c70;
-import defpackage.p02;
-import defpackage.p12;
-import defpackage.u02;
+import defpackage.ea2;
+import defpackage.i80;
+import defpackage.mb2;
+import defpackage.z92;
+import defpackage.za2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class m2 extends PopupWindow implements View.OnTouchListener, AdapterView.OnItemClickListener {
     private final ListView m;
     private a n;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface a {
         void a(int i);
     }
 
     public m2(Context context) {
         super(context);
-        ListView listView = (ListView) View.inflate(context, p12.K, null);
+        ListView listView = (ListView) View.inflate(context, za2.J, null);
         this.m = listView;
         if (listView == null) {
             return;
@@ -37,10 +37,10 @@ public class m2 extends PopupWindow implements View.OnTouchListener, AdapterView
         setTouchable(true);
         setFocusable(true);
         setOutsideTouchable(true);
-        setAnimationStyle(c22.a);
+        setAnimationStyle(mb2.a);
         listView.setOnItemClickListener(this);
-        setBackgroundDrawable(c70.e(context, u02.V));
-        setElevation(context.getResources().getDimensionPixelSize(p02.h));
+        setBackgroundDrawable(i80.e(context, ea2.T));
+        setElevation(context.getResources().getDimensionPixelSize(z92.h));
         setHeight(-2);
         setWidth(-2);
     }

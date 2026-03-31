@@ -1,22 +1,104 @@
 package androidx.work.impl;
 
-import defpackage.hk2;
-import defpackage.rf1;
+import android.content.Context;
+import androidx.work.impl.WorkDatabase;
+import defpackage.di3;
+import defpackage.fc2;
+import defpackage.gw0;
+import defpackage.hi3;
+import defpackage.ii3;
+import defpackage.j20;
+import defpackage.k61;
+import defpackage.kz2;
+import defpackage.m90;
+import defpackage.n33;
+import defpackage.nn2;
+import defpackage.ny0;
+import defpackage.o92;
+import defpackage.ow0;
+import defpackage.q62;
+import defpackage.sj2;
+import defpackage.w90;
+import defpackage.x90;
+import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class b extends rf1 {
-    public b() {
-        super(13, 14);
+public abstract class b {
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    static final /* synthetic */ class a extends ow0 implements gw0 {
+        public static final a v = new a();
+
+        a() {
+            super(6, b.class, "createSchedulers", "createSchedulers(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;)Ljava/util/List;", 1);
+        }
+
+        @Override // defpackage.gw0
+        /* renamed from: k, reason: merged with bridge method [inline-methods] */
+        public final List l(Context context, androidx.work.a aVar, kz2 kz2Var, WorkDatabase workDatabase, n33 n33Var, q62 q62Var) {
+            k61.e(context, "p0");
+            k61.e(aVar, "p1");
+            k61.e(kz2Var, "p2");
+            k61.e(workDatabase, "p3");
+            k61.e(n33Var, "p4");
+            k61.e(q62Var, "p5");
+            return b.b(context, aVar, kz2Var, workDatabase, n33Var, q62Var);
+        }
     }
 
-    @Override // defpackage.rf1
-    public void a(hk2 hk2Var) {
-        hk2Var.o("CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `period_start_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))");
-        hk2Var.o("INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`");
-        hk2Var.o("DROP TABLE `WorkSpec`");
-        hk2Var.o("ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`");
-        hk2Var.o("CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at` ON `WorkSpec` (`schedule_requested_at`)");
-        hk2Var.o("CREATE INDEX IF NOT EXISTS `index_WorkSpec_period_start_time` ON `WorkSpec` (`period_start_time`)");
+    /* JADX INFO: Access modifiers changed from: private */
+    public static final List b(Context context, androidx.work.a aVar, kz2 kz2Var, WorkDatabase workDatabase, n33 n33Var, q62 q62Var) {
+        sj2 c = androidx.work.impl.a.c(context, workDatabase, aVar);
+        k61.d(c, "createBestAvailableBackgroundScheduler(...)");
+        return j20.m(c, new ny0(context, aVar, n33Var, q62Var, new di3(q62Var, kz2Var), kz2Var));
+    }
+
+    public static final hi3 c(Context context, androidx.work.a aVar) {
+        k61.e(context, "context");
+        k61.e(aVar, "configuration");
+        return e(context, aVar, null, null, null, null, null, fc2.M0, null);
+    }
+
+    public static final hi3 d(Context context, androidx.work.a aVar, kz2 kz2Var, WorkDatabase workDatabase, n33 n33Var, q62 q62Var, gw0 gw0Var) {
+        k61.e(context, "context");
+        k61.e(aVar, "configuration");
+        k61.e(kz2Var, "workTaskExecutor");
+        k61.e(workDatabase, "workDatabase");
+        k61.e(n33Var, "trackers");
+        k61.e(q62Var, "processor");
+        k61.e(gw0Var, "schedulersCreator");
+        return new hi3(context.getApplicationContext(), aVar, kz2Var, workDatabase, (List) gw0Var.l(context, aVar, kz2Var, workDatabase, n33Var, q62Var), q62Var, n33Var);
+    }
+
+    public static /* synthetic */ hi3 e(Context context, androidx.work.a aVar, kz2 kz2Var, WorkDatabase workDatabase, n33 n33Var, q62 q62Var, gw0 gw0Var, int i, Object obj) {
+        n33 n33Var2;
+        if ((i & 4) != 0) {
+            kz2Var = new ii3(aVar.m());
+        }
+        kz2 kz2Var2 = kz2Var;
+        if ((i & 8) != 0) {
+            WorkDatabase.a aVar2 = WorkDatabase.n;
+            Context applicationContext = context.getApplicationContext();
+            k61.d(applicationContext, "getApplicationContext(...)");
+            nn2 c = kz2Var2.c();
+            k61.d(c, "getSerialTaskExecutor(...)");
+            workDatabase = aVar2.b(applicationContext, c, aVar.a(), context.getResources().getBoolean(o92.a));
+        }
+        if ((i & 16) != 0) {
+            Context applicationContext2 = context.getApplicationContext();
+            k61.d(applicationContext2, "getApplicationContext(...)");
+            n33Var2 = new n33(applicationContext2, kz2Var2, null, null, null, null, 60, null);
+        } else {
+            n33Var2 = n33Var;
+        }
+        return d(context, aVar, kz2Var2, workDatabase, n33Var2, (i & 32) != 0 ? new q62(context.getApplicationContext(), aVar, kz2Var2, workDatabase) : q62Var, (i & 64) != 0 ? a.v : gw0Var);
+    }
+
+    public static final w90 f(kz2 kz2Var) {
+        k61.e(kz2Var, "taskExecutor");
+        m90 a2 = kz2Var.a();
+        k61.d(a2, "getTaskCoroutineDispatcher(...)");
+        return x90.a(a2);
     }
 }

@@ -1,52 +1,44 @@
 package defpackage;
 
-import java.util.List;
-import java.util.concurrent.locks.ReentrantLock;
+import android.os.Binder;
+import android.os.IBinder;
+import android.os.IInterface;
+import android.os.Parcel;
+import defpackage.c21;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class d21 implements jr0 {
-    private final jr0 m;
-    private final ReentrantLock n;
-    private List o;
+public interface d21 extends IInterface {
+    public static final String b = "androidx$core$app$unusedapprestrictions$IUnusedAppRestrictionsBackportService".replace('$', '.');
 
-    public d21(jr0 jr0Var) {
-        v11.e(jr0Var, "pagingSourceFactory");
-        this.m = jr0Var;
-        this.n = new ReentrantLock();
-        this.o = j10.h();
-    }
+    void s(c21 c21Var);
 
-    public final void a() {
-        ReentrantLock reentrantLock = this.n;
-        try {
-            reentrantLock.lock();
-            List<ft1> list = this.o;
-            this.o = j10.h();
-            reentrantLock.unlock();
-            for (ft1 ft1Var : list) {
-                if (!ft1Var.a()) {
-                    ft1Var.e();
-                }
-            }
-        } catch (Throwable th) {
-            reentrantLock.unlock();
-            throw th;
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a extends Binder implements d21 {
+        public a() {
+            attachInterface(this, d21.b);
         }
-    }
 
-    @Override // defpackage.jr0
-    /* renamed from: d, reason: merged with bridge method [inline-methods] */
-    public ft1 b() {
-        ft1 ft1Var = (ft1) this.m.b();
-        ReentrantLock reentrantLock = this.n;
-        try {
-            reentrantLock.lock();
-            this.o = j10.d0(this.o, ft1Var);
-            qu2 qu2Var = qu2.a;
-            return ft1Var;
-        } finally {
-            reentrantLock.unlock();
+        @Override // android.os.Binder
+        public boolean onTransact(int i, Parcel parcel, Parcel parcel2, int i2) {
+            String str = d21.b;
+            if (i >= 1 && i <= 16777215) {
+                parcel.enforceInterface(str);
+            }
+            if (i == 1598968902) {
+                parcel2.writeString(str);
+                return true;
+            }
+            if (i != 1) {
+                return super.onTransact(i, parcel, parcel2, i2);
+            }
+            s(c21.a.e(parcel.readStrongBinder()));
+            return true;
+        }
+
+        @Override // android.os.IInterface
+        public IBinder asBinder() {
+            return this;
         }
     }
 }

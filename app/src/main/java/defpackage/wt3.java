@@ -1,69 +1,35 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class wt3 extends st3 {
-    wt3() {
+final class wt3 implements Iterator {
+    private int m = 0;
+    final /* synthetic */ au3 n;
+
+    wt3(au3 au3Var) {
+        this.n = au3Var;
     }
 
-    @Override // defpackage.st3
-    final int a(int i, byte[] bArr, int i2, int i3) {
-        while (i2 < i3 && bArr[i2] >= 0) {
-            i2++;
+    @Override // java.util.Iterator
+    public final boolean hasNext() {
+        String str;
+        int i = this.m;
+        str = this.n.m;
+        return i < str.length();
+    }
+
+    @Override // java.util.Iterator
+    public final /* bridge */ /* synthetic */ Object next() {
+        String str;
+        int i = this.m;
+        str = this.n.m;
+        if (i >= str.length()) {
+            throw new NoSuchElementException();
         }
-        if (i2 >= i3) {
-            return 0;
-        }
-        while (i2 < i3) {
-            int i4 = i2 + 1;
-            byte b = bArr[i2];
-            if (b >= 0) {
-                i2 = i4;
-            } else {
-                if (b < -32) {
-                    if (i4 >= i3) {
-                        return b;
-                    }
-                    if (b >= -62) {
-                        i2 += 2;
-                        if (bArr[i4] > -65) {
-                        }
-                    }
-                    return -1;
-                }
-                if (b >= -16) {
-                    if (i4 >= i3 - 2) {
-                        return yt3.a(bArr, i4, i3);
-                    }
-                    int i5 = i2 + 2;
-                    byte b2 = bArr[i4];
-                    if (b2 <= -65 && (((b << 28) + (b2 + 112)) >> 30) == 0) {
-                        int i6 = i2 + 3;
-                        if (bArr[i5] <= -65) {
-                            i2 += 4;
-                            if (bArr[i6] > -65) {
-                            }
-                        }
-                    }
-                    return -1;
-                }
-                if (i4 >= i3 - 1) {
-                    return yt3.a(bArr, i4, i3);
-                }
-                int i7 = i2 + 2;
-                byte b3 = bArr[i4];
-                if (b3 > -65 || (b == -32 && b3 < -96)) {
-                    return -1;
-                }
-                if (b == -19 && b3 >= -96) {
-                    return -1;
-                }
-                i2 += 3;
-                if (bArr[i7] > -65) {
-                    return -1;
-                }
-            }
-        }
-        return 0;
+        this.m = i + 1;
+        return new au3(String.valueOf(i));
     }
 }

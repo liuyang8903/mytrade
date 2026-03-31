@@ -1,36 +1,46 @@
 package defpackage;
 
-import android.content.Context;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.nio.charset.StandardCharsets;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class k11 {
-    private static Context a;
-    private static Boolean b;
-
-    public static synchronized boolean a(Context context) {
-        boolean isInstantApp;
-        Boolean bool;
-        synchronized (k11.class) {
-            Context applicationContext = context.getApplicationContext();
-            Context context2 = a;
-            if (context2 != null && (bool = b) != null && context2 == applicationContext) {
-                return bool.booleanValue();
+    private static String a(InputStreamReader inputStreamReader) {
+        StringBuilder sb = new StringBuilder();
+        char[] cArr = new char[Segment.SHARE_MINIMUM];
+        while (true) {
+            int read = inputStreamReader.read(cArr);
+            if (read <= 0) {
+                return sb.toString();
             }
-            b = null;
-            if (lu1.e()) {
-                isInstantApp = applicationContext.getPackageManager().isInstantApp();
-                b = Boolean.valueOf(isInstantApp);
-            } else {
+            sb.append(new String(cArr, 0, read));
+        }
+    }
+
+    public static String b(HttpURLConnection httpURLConnection) {
+        InputStreamReader c = c(httpURLConnection);
+        try {
+            String a = a(c);
+            if (c != null) {
+                c.close();
+            }
+            return a;
+        } catch (Throwable th) {
+            if (c != null) {
                 try {
-                    context.getClassLoader().loadClass("com.google.android.instantapps.supervisor.InstantAppsRuntime");
-                    b = Boolean.TRUE;
-                } catch (ClassNotFoundException unused) {
-                    b = Boolean.FALSE;
+                    c.close();
+                } catch (Throwable th2) {
+                    th.addSuppressed(th2);
                 }
             }
-            a = applicationContext;
-            return b.booleanValue();
+            throw th;
         }
+    }
+
+    private static InputStreamReader c(HttpURLConnection httpURLConnection) {
+        return httpURLConnection.getResponseCode() == 200 ? new InputStreamReader(httpURLConnection.getInputStream(), StandardCharsets.UTF_8) : new InputStreamReader(httpURLConnection.getErrorStream(), StandardCharsets.UTF_8);
     }
 }

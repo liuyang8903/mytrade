@@ -9,6 +9,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
+        app:tabBackground="?attr/channelsColorBackground"
         app:tabGravity="fill"
         app:tabMaxWidth="0dp"
         app:tabTextAppearance="@style/ChatCreateTab"
@@ -31,7 +32,7 @@
     </com.google.android.material.tabs.TabLayout>
     <View
         android:id="@+id/separator"
-        android:background="@color/separator_color"
+        android:background="?attr/channelsColorBorder"
         android:layout_width="match_parent"
         android:layout_height="1dp"
         app:layout_constraintEnd_toEndOf="parent"

@@ -7,25 +7,25 @@ import android.content.pm.ProviderInfo;
 import android.database.Cursor;
 import android.net.Uri;
 import android.util.Log;
-import defpackage.km0;
-import defpackage.kw1;
-import defpackage.nh2;
+import defpackage.jt2;
+import defpackage.vp0;
+import defpackage.x42;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class FirebaseInitProvider extends ContentProvider {
-    private static nh2 m = nh2.e();
+    private static jt2 m = jt2.e();
     private static AtomicBoolean n = new AtomicBoolean(false);
 
     private static void a(ProviderInfo providerInfo) {
-        kw1.m(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
+        x42.m(providerInfo, "FirebaseInitProvider ProviderInfo cannot be null.");
         if ("com.google.firebase.firebaseinitprovider".equals(providerInfo.authority)) {
             throw new IllegalStateException("Incorrect provider authority in manifest. Most likely due to a missing applicationId variable in application's build.gradle.");
         }
     }
 
-    public static nh2 b() {
+    public static jt2 b() {
         return m;
     }
 
@@ -58,7 +58,7 @@ public class FirebaseInitProvider extends ContentProvider {
     public boolean onCreate() {
         try {
             n.set(true);
-            if (km0.p(getContext()) == null) {
+            if (vp0.p(getContext()) == null) {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization unsuccessful");
             } else {
                 Log.i("FirebaseInitProvider", "FirebaseApp initialization successful");

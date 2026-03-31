@@ -4,9 +4,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import android.util.SparseIntArray;
-import defpackage.c8;
+import defpackage.z7;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class b extends a {
     private final SparseIntArray d;
@@ -19,7 +19,7 @@ class b extends a {
     private int k;
 
     b(Parcel parcel) {
-        this(parcel, parcel.dataPosition(), parcel.dataSize(), "", new c8(), new c8(), new c8());
+        this(parcel, parcel.dataPosition(), parcel.dataSize(), "", new z7(), new z7(), new z7());
     }
 
     @Override // androidx.versionedparcelable.a
@@ -143,8 +143,8 @@ class b extends a {
         this.e.writeInt(z ? 1 : 0);
     }
 
-    private b(Parcel parcel, int i, int i2, String str, c8 c8Var, c8 c8Var2, c8 c8Var3) {
-        super(c8Var, c8Var2, c8Var3);
+    private b(Parcel parcel, int i, int i2, String str, z7 z7Var, z7 z7Var2, z7 z7Var3) {
+        super(z7Var, z7Var2, z7Var3);
         this.d = new SparseIntArray();
         this.i = -1;
         this.k = -1;

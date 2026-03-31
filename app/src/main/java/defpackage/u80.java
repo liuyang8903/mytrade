@@ -1,34 +1,49 @@
 package defpackage;
 
-import android.content.Context;
-import androidx.work.b;
-import defpackage.br1;
-import java.io.File;
-import java.io.FilenameFilter;
-import net.metaquotes.metatrader4.tools.SendCrashDumpWorker;
-import net.metaquotes.metatrader4.tools.ZipFileWorker;
+import defpackage.f90;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class u80 {
-    public static /* synthetic */ boolean a(File file, String str) {
-        return !str.endsWith(".zip");
+public abstract class u80 extends hc {
+    private final f90 _context;
+    private transient s80 intercepted;
+
+    public u80(s80 s80Var, f90 f90Var) {
+        super(s80Var);
+        this._context = f90Var;
     }
 
-    public void b(Context context) {
-        String[] list;
-        StringBuilder f = ji2.f();
-        if (f == null || (list = new File(f.toString()).list(new FilenameFilter() { // from class: t80
-            @Override // java.io.FilenameFilter
-            public final boolean accept(File file, String str) {
-                return u80.a(file, str);
+    @Override // defpackage.s80
+    public f90 getContext() {
+        f90 f90Var = this._context;
+        k61.b(f90Var);
+        return f90Var;
+    }
+
+    public final s80 intercepted() {
+        s80 s80Var = this.intercepted;
+        if (s80Var == null) {
+            v80 v80Var = (v80) getContext().c(v80.b);
+            if (v80Var == null || (s80Var = v80Var.B(this)) == null) {
+                s80Var = this;
             }
-        })) == null) {
-            return;
+            this.intercepted = s80Var;
         }
-        i33 e = i33.e(context);
-        for (String str : list) {
-            e.a((br1) ((br1.a) new br1.a(ZipFileWorker.class).l(new b.a().h("FILE_PATH", ((Object) f) + str).a())).a()).b((br1) new br1.a(SendCrashDumpWorker.class).a()).a();
+        return s80Var;
+    }
+
+    @Override // defpackage.hc
+    protected void releaseIntercepted() {
+        s80 s80Var = this.intercepted;
+        if (s80Var != null && s80Var != this) {
+            f90.b c = getContext().c(v80.b);
+            k61.b(c);
+            ((v80) c).q(s80Var);
         }
+        this.intercepted = e40.m;
+    }
+
+    public u80(s80 s80Var) {
+        this(s80Var, s80Var != null ? s80Var.getContext() : null);
     }
 }

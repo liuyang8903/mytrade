@@ -1,72 +1,69 @@
 package defpackage;
 
-import defpackage.yg2;
+import java.io.Serializable;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class nl0 extends yg2 {
-    private final Object b;
-    private final String c;
-    private final String d;
-    private final g91 e;
-    private final yg2.b f;
-    private final j23 g;
+final class nl0 extends l implements ll0, Serializable {
+    private final Enum[] m;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    public /* synthetic */ class a {
-        public static final /* synthetic */ int[] a;
-
-        static {
-            int[] iArr = new int[yg2.b.values().length];
-            iArr[yg2.b.STRICT.ordinal()] = 1;
-            iArr[yg2.b.LOG.ordinal()] = 2;
-            iArr[yg2.b.QUIET.ordinal()] = 3;
-            a = iArr;
-        }
+    public nl0(Enum[] enumArr) {
+        k61.e(enumArr, "entries");
+        this.m = enumArr;
     }
 
-    public nl0(Object obj, String str, String str2, g91 g91Var, yg2.b bVar) {
-        v11.e(obj, "value");
-        v11.e(str, "tag");
-        v11.e(str2, "message");
-        v11.e(g91Var, "logger");
-        v11.e(bVar, "verificationMode");
-        this.b = obj;
-        this.c = str;
-        this.d = str2;
-        this.e = g91Var;
-        this.f = bVar;
-        j23 j23Var = new j23(b(obj, str2));
-        StackTraceElement[] stackTrace = j23Var.getStackTrace();
-        v11.d(stackTrace, "stackTrace");
-        Object[] array = i8.B(stackTrace, 2).toArray(new StackTraceElement[0]);
-        if (array == null) {
-            throw new NullPointerException("null cannot be cast to non-null type kotlin.Array<T of kotlin.collections.ArraysKt__ArraysJVMKt.toTypedArray>");
+    @Override // defpackage.e, java.util.Collection
+    public final /* bridge */ boolean contains(Object obj) {
+        if (obj instanceof Enum) {
+            return h((Enum) obj);
         }
-        j23Var.setStackTrace((StackTraceElement[]) array);
-        this.g = j23Var;
+        return false;
     }
 
-    @Override // defpackage.yg2
-    public Object a() {
-        int i = a.a[this.f.ordinal()];
-        if (i == 1) {
-            throw this.g;
-        }
-        if (i == 2) {
-            this.e.a(this.c, b(this.b, this.d));
-            return null;
-        }
-        if (i == 3) {
-            return null;
-        }
-        throw new bo1();
+    @Override // defpackage.e
+    public int getSize() {
+        return this.m.length;
     }
 
-    @Override // defpackage.yg2
-    public yg2 c(String str, lr0 lr0Var) {
-        v11.e(str, "message");
-        v11.e(lr0Var, "condition");
-        return this;
+    public boolean h(Enum r3) {
+        k61.e(r3, "element");
+        return ((Enum) f8.Q(this.m, r3.ordinal())) == r3;
+    }
+
+    @Override // defpackage.l, java.util.List
+    /* renamed from: i, reason: merged with bridge method [inline-methods] */
+    public Enum get(int i) {
+        l.Companion.b(i, this.m.length);
+        return this.m[i];
+    }
+
+    @Override // defpackage.l, java.util.List
+    public final /* bridge */ int indexOf(Object obj) {
+        if (obj instanceof Enum) {
+            return k((Enum) obj);
+        }
+        return -1;
+    }
+
+    public int k(Enum r3) {
+        k61.e(r3, "element");
+        int ordinal = r3.ordinal();
+        if (((Enum) f8.Q(this.m, ordinal)) == r3) {
+            return ordinal;
+        }
+        return -1;
+    }
+
+    @Override // defpackage.l, java.util.List
+    public final /* bridge */ int lastIndexOf(Object obj) {
+        if (obj instanceof Enum) {
+            return m((Enum) obj);
+        }
+        return -1;
+    }
+
+    public int m(Enum r2) {
+        k61.e(r2, "element");
+        return k(r2);
     }
 }

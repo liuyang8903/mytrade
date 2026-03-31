@@ -1,6 +1,5 @@
 package net.metaquotes.metatrader4.ui.settings;
 
-import android.app.AlertDialog;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.content.res.Resources;
@@ -9,12 +8,13 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.CheckBox;
 import android.widget.TextView;
+import defpackage.zh1;
 import net.metaquotes.metatrader4.R;
 import net.metaquotes.metatrader4.tools.Settings;
 import net.metaquotes.metatrader4.ui.settings.e;
 import net.metaquotes.metatrader4.ui.settings.g;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class g implements e {
     private final Context a;
@@ -50,7 +50,7 @@ public class g implements e {
 
     @Override // net.metaquotes.metatrader4.ui.settings.e
     public void a(final e.a aVar) {
-        DialogInterface.OnClickListener onClickListener = new DialogInterface.OnClickListener() { // from class: yo2
+        DialogInterface.OnClickListener onClickListener = new DialogInterface.OnClickListener() { // from class: a13
             @Override // android.content.DialogInterface.OnClickListener
             public final void onClick(DialogInterface dialogInterface, int i) {
                 g.c(e.a.this, dialogInterface, i);
@@ -64,7 +64,7 @@ public class g implements e {
                 i = 0;
             }
         }
-        new AlertDialog.Builder(this.a).setTitle(R.string.settings_choose_theme).setSingleChoiceItems(new String[]{this.a.getString(R.string.settings_theme_system), this.a.getString(R.string.settings_theme_light), this.a.getString(R.string.settings_theme_dark)}, i, onClickListener).setNegativeButton(R.string.cancel, (DialogInterface.OnClickListener) null).create().show();
+        new zh1(this.a).R(R.string.settings_choose_theme).Q(new String[]{this.a.getString(R.string.settings_theme_system), this.a.getString(R.string.settings_theme_light), this.a.getString(R.string.settings_theme_dark)}, i, onClickListener).I(R.string.cancel, null).w();
     }
 
     @Override // net.metaquotes.metatrader4.ui.settings.e

@@ -1,54 +1,40 @@
 package defpackage;
 
-import android.content.Context;
-import android.os.Bundle;
-import androidx.lifecycle.i;
+import android.graphics.drawable.Drawable;
+import android.view.View;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class zi1 {
-    private final aj1 a;
-
-    public zi1(ui1 ui1Var) {
-        v11.e(ui1Var, "entry");
-        this.a = new aj1(ui1Var, ui1Var.e().s());
+public abstract class zi1 {
+    static d90 a(int i) {
+        return i != 0 ? i != 1 ? b() : new bb0() : new cg2();
     }
 
-    public final Bundle a() {
-        return this.a.a();
+    static d90 b() {
+        return new cg2();
     }
 
-    public final int b() {
-        return this.a.b();
+    static lj0 c() {
+        return new lj0();
     }
 
-    public final String c() {
-        return this.a.c();
+    public static void d(View view, float f) {
+        Drawable background = view.getBackground();
+        if (background instanceof yi1) {
+            ((yi1) background).h0(f);
+        }
     }
 
-    public final ui1 d(bj1 bj1Var, sk1 sk1Var, i.b bVar, ak1 ak1Var) {
-        v11.e(bj1Var, "context");
-        v11.e(sk1Var, "destination");
-        v11.e(bVar, "hostLifecycleState");
-        Bundle a = a();
-        return this.a.d(bj1Var, sk1Var, a != null ? e(a, bj1Var) : null, bVar, ak1Var);
+    public static void e(View view) {
+        Drawable background = view.getBackground();
+        if (background instanceof yi1) {
+            f(view, (yi1) background);
+        }
     }
 
-    public final Bundle e(Bundle bundle, bj1 bj1Var) {
-        v11.e(bundle, "args");
-        v11.e(bj1Var, "context");
-        Context b = bj1Var.b();
-        bundle.setClassLoader(b != null ? b.getClassLoader() : null);
-        return bundle;
-    }
-
-    public final Bundle f() {
-        return this.a.e();
-    }
-
-    public zi1(Bundle bundle) {
-        v11.e(bundle, "state");
-        bundle.setClassLoader(zi1.class.getClassLoader());
-        this.a = new aj1(bundle);
+    public static void f(View view, yi1 yi1Var) {
+        if (yi1Var.Y()) {
+            yi1Var.n0(vc3.k(view));
+        }
     }
 }

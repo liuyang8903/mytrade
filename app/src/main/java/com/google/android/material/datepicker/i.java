@@ -24,30 +24,31 @@ import com.google.android.material.datepicker.CalendarConstraints;
 import com.google.android.material.datepicker.i;
 import com.google.android.material.internal.CheckableImageButton;
 import defpackage.a7;
-import defpackage.aq1;
-import defpackage.az2;
-import defpackage.b11;
-import defpackage.b12;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.g03;
-import defpackage.ix2;
-import defpackage.j22;
-import defpackage.nd1;
-import defpackage.o02;
-import defpackage.o12;
-import defpackage.t02;
-import defpackage.tc1;
-import defpackage.w12;
-import defpackage.wq1;
-import defpackage.xg0;
-import defpackage.z03;
+import defpackage.ab3;
+import defpackage.ai1;
+import defpackage.bf3;
+import defpackage.by1;
+import defpackage.da2;
+import defpackage.gb2;
+import defpackage.he3;
+import defpackage.kj0;
+import defpackage.la2;
+import defpackage.lb2;
+import defpackage.m51;
+import defpackage.m92;
+import defpackage.n51;
+import defpackage.tb2;
+import defpackage.vc3;
+import defpackage.xy1;
+import defpackage.y92;
+import defpackage.ya2;
+import defpackage.yi1;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class i<S> extends androidx.fragment.app.f {
+public class i<S> extends androidx.fragment.app.f {
     static final Object j1 = "CONFIRM_BUTTON_TAG";
     static final Object k1 = "CANCEL_BUTTON_TAG";
     static final Object l1 = "TOGGLE_BUTTON_TAG";
@@ -76,123 +77,95 @@ public final class i<S> extends androidx.fragment.app.f {
     private TextView b1;
     private TextView c1;
     private CheckableImageButton d1;
-    private nd1 e1;
+    private yi1 e1;
     private Button f1;
     private boolean g1;
     private CharSequence h1;
     private CharSequence i1;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class a implements View.OnClickListener {
-        a() {
-        }
-
-        @Override // android.view.View.OnClickListener
-        public void onClick(View view) {
-            Iterator it = i.this.F0.iterator();
-            if (!it.hasNext()) {
-                i.this.n2();
-            } else {
-                g03.a(it.next());
-                i.this.O2();
-                throw null;
-            }
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class b implements View.OnClickListener {
-        b() {
-        }
-
-        @Override // android.view.View.OnClickListener
-        public void onClick(View view) {
-            Iterator it = i.this.G0.iterator();
-            while (it.hasNext()) {
-                ((View.OnClickListener) it.next()).onClick(view);
-            }
-            i.this.n2();
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class c implements aq1 {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class a implements by1 {
         final /* synthetic */ int a;
         final /* synthetic */ View b;
         final /* synthetic */ int c;
+        final /* synthetic */ int d;
+        final /* synthetic */ int e;
 
-        c(int i, View view, int i2) {
+        a(int i, View view, int i2, int i3, int i4) {
             this.a = i;
             this.b = view;
             this.c = i2;
+            this.d = i3;
+            this.e = i4;
         }
 
-        @Override // defpackage.aq1
-        public z03 a(View view, z03 z03Var) {
-            int i = z03Var.f(z03.m.d()).b;
+        @Override // defpackage.by1
+        public bf3 a(View view, bf3 bf3Var) {
+            n51 f = bf3Var.f(bf3.p.e());
             if (this.a >= 0) {
-                this.b.getLayoutParams().height = this.a + i;
+                this.b.getLayoutParams().height = this.a + f.b;
                 View view2 = this.b;
                 view2.setLayoutParams(view2.getLayoutParams());
             }
             View view3 = this.b;
-            view3.setPadding(view3.getPaddingLeft(), this.c + i, this.b.getPaddingRight(), this.b.getPaddingBottom());
-            return z03Var;
+            view3.setPadding(this.c + f.a, this.d + f.b, this.e + f.c, view3.getPaddingBottom());
+            return bf3Var;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    class d extends wq1 {
-        d() {
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    class b extends xy1 {
+        b() {
         }
 
-        @Override // defpackage.wq1
+        @Override // defpackage.xy1
         public void a() {
             i.this.f1.setEnabled(false);
         }
 
-        @Override // defpackage.wq1
+        @Override // defpackage.xy1
         public void b(Object obj) {
             i iVar = i.this;
-            iVar.W2(iVar.M2());
-            i.this.f1.setEnabled(i.this.J2().P());
+            iVar.V2(iVar.J2());
+            i.this.f1.setEnabled(i.this.G2().V());
         }
     }
 
-    public static /* synthetic */ void C2(i iVar, View view) {
-        iVar.f1.setEnabled(iVar.J2().P());
+    public static /* synthetic */ void B2(i iVar, View view) {
+        iVar.f1.setEnabled(iVar.G2().V());
         iVar.d1.toggle();
         iVar.S0 = iVar.S0 == 1 ? 0 : 1;
-        iVar.Y2(iVar.d1);
-        iVar.V2();
+        iVar.X2(iVar.d1);
+        iVar.U2();
     }
 
-    private static Drawable H2(Context context) {
+    private static Drawable E2(Context context) {
         StateListDrawable stateListDrawable = new StateListDrawable();
-        stateListDrawable.addState(new int[]{R.attr.state_checked}, a7.b(context, t02.e));
-        stateListDrawable.addState(new int[0], a7.b(context, t02.f));
+        stateListDrawable.addState(new int[]{R.attr.state_checked}, a7.b(context, da2.e));
+        stateListDrawable.addState(new int[0], a7.b(context, da2.f));
         return stateListDrawable;
     }
 
-    private void I2(Window window) {
+    private void F2(Window window) {
         if (this.g1) {
             return;
         }
-        View findViewById = S1().findViewById(b12.i);
-        xg0.a(window, true, az2.h(findViewById), null);
-        ix2.E0(findViewById, new c(findViewById.getLayoutParams().height, findViewById, findViewById.getPaddingTop()));
+        View findViewById = S1().findViewById(la2.i);
+        kj0.a(window, true, vc3.h(findViewById), null);
+        int paddingTop = findViewById.getPaddingTop();
+        ab3.t0(findViewById, new a(findViewById.getLayoutParams().height, findViewById, findViewById.getPaddingLeft(), paddingTop, findViewById.getPaddingRight()));
         this.g1 = true;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public DateSelector J2() {
+    public DateSelector G2() {
         if (this.K0 == null) {
             this.K0 = (DateSelector) L().getParcelable("DATE_SELECTOR_KEY");
         }
         return this.K0;
     }
 
-    private static CharSequence K2(CharSequence charSequence) {
+    private static CharSequence H2(CharSequence charSequence) {
         if (charSequence == null) {
             return null;
         }
@@ -200,82 +173,86 @@ public final class i<S> extends androidx.fragment.app.f {
         return split.length > 1 ? split[0] : charSequence;
     }
 
-    private String L2() {
-        return J2().I(R1());
+    private String I2() {
+        return G2().R(R1());
     }
 
-    private static int N2(Context context) {
+    private static int K2(Context context) {
         Resources resources = context.getResources();
-        int dimensionPixelOffset = resources.getDimensionPixelOffset(o02.q0);
-        int i = Month.e().p;
-        return (dimensionPixelOffset * 2) + (resources.getDimensionPixelSize(o02.s0) * i) + ((i - 1) * resources.getDimensionPixelOffset(o02.w0));
+        int dimensionPixelOffset = resources.getDimensionPixelOffset(y92.y0);
+        int i = Month.g().p;
+        return (dimensionPixelOffset * 2) + (resources.getDimensionPixelSize(y92.A0) * i) + ((i - 1) * resources.getDimensionPixelOffset(y92.E0));
     }
 
-    private int P2(Context context) {
+    private int M2(Context context) {
         int i = this.J0;
-        return i != 0 ? i : J2().L(context);
+        return i != 0 ? i : G2().S(context);
     }
 
-    private void Q2(Context context) {
+    private void N2(Context context) {
         this.d1.setTag(l1);
-        this.d1.setImageDrawable(H2(context));
+        this.d1.setImageDrawable(E2(context));
         this.d1.setChecked(this.S0 != 0);
-        ix2.q0(this.d1, null);
-        Y2(this.d1);
-        this.d1.setOnClickListener(new View.OnClickListener() { // from class: hd1
+        ab3.j0(this.d1, null);
+        X2(this.d1);
+        this.d1.setOnClickListener(new View.OnClickListener() { // from class: si1
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                i.C2(i.this, view);
+                i.B2(i.this, view);
             }
         });
     }
 
-    static boolean R2(Context context) {
-        return U2(context, R.attr.windowFullscreen);
+    static boolean O2(Context context) {
+        return T2(context, R.attr.windowFullscreen);
     }
 
-    private boolean S2() {
+    private boolean P2() {
         return i0().getConfiguration().orientation == 2;
     }
 
-    static boolean T2(Context context) {
-        return U2(context, c02.m0);
+    static boolean Q2(Context context) {
+        return T2(context, m92.m0);
     }
 
-    static boolean U2(Context context, int i) {
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(tc1.d(context, c02.M, h.class.getCanonicalName()), new int[]{i});
+    static boolean T2(Context context, int i) {
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(ai1.f(context, m92.J, h.class.getCanonicalName()), new int[]{i});
         boolean z = obtainStyledAttributes.getBoolean(0, false);
         obtainStyledAttributes.recycle();
         return z;
     }
 
-    private void V2() {
-        int P2 = P2(R1());
-        h C2 = h.C2(J2(), P2, this.M0, this.N0);
-        this.O0 = C2;
-        m mVar = C2;
+    private void U2() {
+        int M2 = M2(R1());
+        h E2 = h.E2(G2(), M2, this.M0, this.N0);
+        this.O0 = E2;
+        m mVar = E2;
         if (this.S0 == 1) {
-            mVar = j.m2(J2(), P2, this.M0);
+            mVar = j.m2(G2(), M2, this.M0);
         }
         this.L0 = mVar;
-        X2();
-        W2(M2());
+        W2();
+        V2(J2());
         androidx.fragment.app.q n = M().n();
-        n.n(b12.A, this.L0);
+        n.n(la2.z, this.L0);
         n.i();
-        this.L0.k2(new d());
+        this.L0.k2(new b());
     }
 
-    private void X2() {
-        this.b1.setText((this.S0 == 1 && S2()) ? this.i1 : this.h1);
+    private void W2() {
+        this.b1.setText((this.S0 == 1 && P2()) ? this.i1 : this.h1);
     }
 
-    private void Y2(CheckableImageButton checkableImageButton) {
-        this.d1.setContentDescription(this.S0 == 1 ? checkableImageButton.getContext().getString(w12.T) : checkableImageButton.getContext().getString(w12.V));
+    private void X2(CheckableImageButton checkableImageButton) {
+        this.d1.setContentDescription(this.S0 == 1 ? checkableImageButton.getContext().getString(gb2.U) : checkableImageButton.getContext().getString(gb2.W));
     }
 
-    public String M2() {
-        return J2().d(N());
+    public String J2() {
+        return G2().t(N());
+    }
+
+    public final Object L2() {
+        return G2().d0();
     }
 
     @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
@@ -304,34 +281,38 @@ public final class i<S> extends androidx.fragment.app.f {
             charSequence = R1().getResources().getText(this.P0);
         }
         this.h1 = charSequence;
-        this.i1 = K2(charSequence);
+        this.i1 = H2(charSequence);
     }
 
-    public final Object O2() {
-        return J2().X();
+    public void R2(View view) {
+        Iterator it = this.G0.iterator();
+        while (it.hasNext()) {
+            ((View.OnClickListener) it.next()).onClick(view);
+        }
+        n2();
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View S0(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        View inflate = layoutInflater.inflate(this.R0 ? o12.B : o12.A, viewGroup);
+        View inflate = layoutInflater.inflate(this.R0 ? ya2.D : ya2.C, viewGroup);
         Context context = inflate.getContext();
         DayViewDecorator dayViewDecorator = this.N0;
         if (dayViewDecorator != null) {
-            dayViewDecorator.i(context);
+            dayViewDecorator.h(context);
         }
         if (this.R0) {
-            inflate.findViewById(b12.A).setLayoutParams(new LinearLayout.LayoutParams(N2(context), -2));
+            inflate.findViewById(la2.z).setLayoutParams(new LinearLayout.LayoutParams(K2(context), -2));
         } else {
-            inflate.findViewById(b12.B).setLayoutParams(new LinearLayout.LayoutParams(N2(context), -1));
+            inflate.findViewById(la2.A).setLayoutParams(new LinearLayout.LayoutParams(K2(context), -1));
         }
-        TextView textView = (TextView) inflate.findViewById(b12.H);
+        TextView textView = (TextView) inflate.findViewById(la2.G);
         this.c1 = textView;
-        ix2.s0(textView, 1);
-        this.d1 = (CheckableImageButton) inflate.findViewById(b12.I);
-        this.b1 = (TextView) inflate.findViewById(b12.M);
-        Q2(context);
-        this.f1 = (Button) inflate.findViewById(b12.d);
-        if (J2().P()) {
+        textView.setAccessibilityLiveRegion(1);
+        this.d1 = (CheckableImageButton) inflate.findViewById(la2.H);
+        this.b1 = (TextView) inflate.findViewById(la2.L);
+        N2(context);
+        this.f1 = (Button) inflate.findViewById(la2.d);
+        if (G2().V()) {
             this.f1.setEnabled(true);
         } else {
             this.f1.setEnabled(false);
@@ -352,8 +333,13 @@ public final class i<S> extends androidx.fragment.app.f {
         } else if (this.V0 != 0) {
             this.f1.setContentDescription(N().getResources().getText(this.V0));
         }
-        this.f1.setOnClickListener(new a());
-        Button button = (Button) inflate.findViewById(b12.a);
+        this.f1.setOnClickListener(new View.OnClickListener() { // from class: qi1
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                i.this.S2(view);
+            }
+        });
+        Button button = (Button) inflate.findViewById(la2.a);
         button.setTag(k1);
         CharSequence charSequence3 = this.Y0;
         if (charSequence3 != null) {
@@ -370,12 +356,28 @@ public final class i<S> extends androidx.fragment.app.f {
         } else if (this.Z0 != 0) {
             button.setContentDescription(N().getResources().getText(this.Z0));
         }
-        button.setOnClickListener(new b());
+        button.setOnClickListener(new View.OnClickListener() { // from class: ri1
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                i.this.R2(view);
+            }
+        });
         return inflate;
     }
 
-    void W2(String str) {
-        this.c1.setContentDescription(L2());
+    public void S2(View view) {
+        Iterator it = this.F0.iterator();
+        if (!it.hasNext()) {
+            n2();
+        } else {
+            he3.a(it.next());
+            L2();
+            throw null;
+        }
+    }
+
+    void V2(String str) {
+        this.c1.setContentDescription(I2());
         this.c1.setText(str);
     }
 
@@ -386,9 +388,9 @@ public final class i<S> extends androidx.fragment.app.f {
         bundle.putParcelable("DATE_SELECTOR_KEY", this.K0);
         CalendarConstraints.b bVar = new CalendarConstraints.b(this.M0);
         h hVar = this.O0;
-        Month x2 = hVar == null ? null : hVar.x2();
-        if (x2 != null) {
-            bVar.b(x2.r);
+        Month z2 = hVar == null ? null : hVar.z2();
+        if (z2 != null) {
+            bVar.b(z2.r);
         }
         bundle.putParcelable("CALENDAR_CONSTRAINTS_KEY", bVar.a());
         bundle.putParcelable("DAY_VIEW_DECORATOR_KEY", this.N0);
@@ -412,15 +414,15 @@ public final class i<S> extends androidx.fragment.app.f {
         if (this.R0) {
             window.setLayout(-1, -1);
             window.setBackgroundDrawable(this.e1);
-            I2(window);
+            F2(window);
         } else {
             window.setLayout(-2, -2);
-            int dimensionPixelOffset = i0().getDimensionPixelOffset(o02.u0);
+            int dimensionPixelOffset = i0().getDimensionPixelOffset(y92.C0);
             Rect rect = new Rect(dimensionPixelOffset, dimensionPixelOffset, dimensionPixelOffset, dimensionPixelOffset);
             window.setBackgroundDrawable(new InsetDrawable((Drawable) this.e1, dimensionPixelOffset, dimensionPixelOffset, dimensionPixelOffset, dimensionPixelOffset));
-            window.getDecorView().setOnTouchListener(new b11(w2(), rect));
+            window.getDecorView().setOnTouchListener(new m51(w2(), rect));
         }
-        V2();
+        U2();
     }
 
     @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
@@ -453,18 +455,18 @@ public final class i<S> extends androidx.fragment.app.f {
 
     @Override // androidx.fragment.app.f
     public final Dialog s2(Bundle bundle) {
-        Dialog dialog = new Dialog(R1(), P2(R1()));
+        Dialog dialog = new Dialog(R1(), M2(R1()));
         Context context = dialog.getContext();
-        this.R0 = R2(context);
-        int i = c02.M;
-        int i2 = b22.L;
-        this.e1 = new nd1(context, null, i, i2);
-        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(null, j22.k5, i, i2);
-        int color = obtainStyledAttributes.getColor(j22.l5, 0);
+        this.R0 = O2(context);
+        int i = m92.J;
+        int i2 = lb2.O;
+        this.e1 = new yi1(context, null, i, i2);
+        TypedArray obtainStyledAttributes = context.obtainStyledAttributes(null, tb2.h5, i, i2);
+        int color = obtainStyledAttributes.getColor(tb2.i5, 0);
         obtainStyledAttributes.recycle();
-        this.e1.Q(context);
-        this.e1.b0(ColorStateList.valueOf(color));
-        this.e1.a0(ix2.w(dialog.getWindow().getDecorView()));
+        this.e1.W(context);
+        this.e1.i0(ColorStateList.valueOf(color));
+        this.e1.h0(dialog.getWindow().getDecorView().getElevation());
         return dialog;
     }
 }

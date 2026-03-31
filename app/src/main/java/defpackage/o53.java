@@ -1,24 +1,12 @@
 package defpackage;
 
-import android.os.Parcel;
-import android.os.Parcelable;
+import android.graphics.Typeface;
+import android.graphics.fonts.FontFamily;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class o53 {
-    static {
-        o53.class.getClassLoader();
-    }
-
-    public static Parcelable a(Parcel parcel, Parcelable.Creator creator) {
-        if (parcel.readInt() == 0) {
-            return null;
-        }
-        return (Parcelable) creator.createFromParcel(parcel);
-    }
-
-    public static void b(Parcel parcel, Parcelable parcelable) {
-        parcel.writeInt(1);
-        parcelable.writeToParcel(parcel, 0);
+public abstract /* synthetic */ class o53 {
+    public static /* synthetic */ Typeface.CustomFallbackBuilder a(FontFamily fontFamily) {
+        return new Typeface.CustomFallbackBuilder(fontFamily);
     }
 }

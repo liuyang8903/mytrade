@@ -1,82 +1,74 @@
 package defpackage;
 
-import android.text.method.KeyListener;
-import android.text.method.NumberKeyListener;
-import android.view.inputmethod.EditorInfo;
-import android.view.inputmethod.InputConnection;
-import android.widget.EditText;
+import android.os.Handler;
+import android.os.Looper;
+import java.io.BufferedInputStream;
+import java.io.ByteArrayOutputStream;
+import java.net.URL;
+import java.util.concurrent.Executors;
+import okio.Segment;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class hh0 {
-    private final b a;
-    private int b = Integer.MAX_VALUE;
-    private int c = 0;
+public class hh0 {
+    private final Handler a = new Handler(Looper.getMainLooper());
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    private static class a extends b {
-        private final EditText a;
-        private final oh0 b;
-
-        a(EditText editText, boolean z) {
-            this.a = editText;
-            oh0 oh0Var = new oh0(editText, z);
-            this.b = oh0Var;
-            editText.addTextChangedListener(oh0Var);
-            editText.setEditableFactory(ih0.getInstance());
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void f(String str, final af2 af2Var) {
+        try {
+            final byte[] e = e(str);
+            this.a.post(new Runnable() { // from class: fh0
+                @Override // java.lang.Runnable
+                public final void run() {
+                    af2.this.a(e);
+                }
+            });
+        } catch (Exception e2) {
+            this.a.post(new Runnable() { // from class: gh0
+                @Override // java.lang.Runnable
+                public final void run() {
+                    af2.this.b(e2);
+                }
+            });
         }
+    }
 
-        @Override // hh0.b
-        KeyListener a(KeyListener keyListener) {
-            if (keyListener instanceof lh0) {
-                return keyListener;
+    public void d(final String str, final af2 af2Var) {
+        Executors.newSingleThreadExecutor().execute(new Runnable() { // from class: eh0
+            @Override // java.lang.Runnable
+            public final void run() {
+                hh0.this.f(str, af2Var);
             }
-            if (keyListener == null) {
-                return null;
+        });
+    }
+
+    public byte[] e(String str) {
+        byte[] bArr = null;
+        try {
+            URL url = new URL(str);
+            url.openConnection().connect();
+            BufferedInputStream bufferedInputStream = new BufferedInputStream(url.openStream(), Segment.SIZE);
+            try {
+                ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
+                try {
+                    byte[] bArr2 = new byte[Segment.SHARE_MINIMUM];
+                    while (true) {
+                        int read = bufferedInputStream.read(bArr2);
+                        if (read == -1) {
+                            byteArrayOutputStream.flush();
+                            bArr = byteArrayOutputStream.toByteArray();
+                            byteArrayOutputStream.close();
+                            bufferedInputStream.close();
+                            return bArr;
+                        }
+                        byteArrayOutputStream.write(bArr2, 0, read);
+                    }
+                } finally {
+                }
+            } finally {
             }
-            return keyListener instanceof NumberKeyListener ? keyListener : new lh0(keyListener);
+        } catch (Exception unused) {
+            return bArr;
         }
-
-        @Override // hh0.b
-        InputConnection b(InputConnection inputConnection, EditorInfo editorInfo) {
-            return inputConnection instanceof jh0 ? inputConnection : new jh0(this.a, inputConnection, editorInfo);
-        }
-
-        @Override // hh0.b
-        void c(boolean z) {
-            this.b.c(z);
-        }
-    }
-
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
-    static class b {
-        b() {
-        }
-
-        abstract KeyListener a(KeyListener keyListener);
-
-        abstract InputConnection b(InputConnection inputConnection, EditorInfo editorInfo);
-
-        abstract void c(boolean z);
-    }
-
-    public hh0(EditText editText, boolean z) {
-        ow1.h(editText, "editText cannot be null");
-        this.a = new a(editText, z);
-    }
-
-    public KeyListener a(KeyListener keyListener) {
-        return this.a.a(keyListener);
-    }
-
-    public InputConnection b(InputConnection inputConnection, EditorInfo editorInfo) {
-        if (inputConnection == null) {
-            return null;
-        }
-        return this.a.b(inputConnection, editorInfo);
-    }
-
-    public void c(boolean z) {
-        this.a.c(z);
     }
 }

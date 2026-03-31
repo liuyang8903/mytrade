@@ -3,14 +3,14 @@ package androidx.transition;
 import android.graphics.Matrix;
 import android.view.View;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class e0 extends d0 {
+abstract class e0 extends d0 {
+    private static boolean d = true;
+    private static boolean e = true;
     private static boolean f = true;
-    private static boolean g = true;
-    private static boolean h = true;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static void a(View view, Matrix matrix) {
             view.setAnimationMatrix(matrix);
@@ -29,34 +29,34 @@ class e0 extends d0 {
     }
 
     @Override // androidx.transition.d0
-    public void e(View view, Matrix matrix) {
-        if (f) {
+    public void d(View view, Matrix matrix) {
+        if (d) {
             try {
                 a.a(view, matrix);
             } catch (NoSuchMethodError unused) {
-                f = false;
+                d = false;
+            }
+        }
+    }
+
+    @Override // androidx.transition.d0
+    public void h(View view, Matrix matrix) {
+        if (e) {
+            try {
+                a.b(view, matrix);
+            } catch (NoSuchMethodError unused) {
+                e = false;
             }
         }
     }
 
     @Override // androidx.transition.d0
     public void i(View view, Matrix matrix) {
-        if (g) {
-            try {
-                a.b(view, matrix);
-            } catch (NoSuchMethodError unused) {
-                g = false;
-            }
-        }
-    }
-
-    @Override // androidx.transition.d0
-    public void j(View view, Matrix matrix) {
-        if (h) {
+        if (f) {
             try {
                 a.c(view, matrix);
             } catch (NoSuchMethodError unused) {
-                h = false;
+                f = false;
             }
         }
     }

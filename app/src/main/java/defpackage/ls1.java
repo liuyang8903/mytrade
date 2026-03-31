@@ -1,43 +1,63 @@
 package defpackage;
 
-import android.content.ComponentName;
 import android.content.Context;
+import android.view.View;
+import android.widget.FrameLayout;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class ls1 {
-    private static final String a = e91.i("PackageManagerHelper");
+public class ls1 extends FrameLayout {
+    int m;
+    boolean n;
 
-    private static int a(Context context, String str) {
-        return context.getPackageManager().getComponentEnabledSetting(new ComponentName(context, str));
+    public ls1(Context context) {
+        super(context);
+        this.m = 0;
+        this.n = false;
     }
 
-    private static boolean b(int i, boolean z) {
-        return i == 0 ? z : i == 1;
-    }
-
-    public static void c(Context context, Class cls, boolean z) {
-        try {
-            if (z == b(a(context, cls.getName()), false)) {
-                e91.e().a(a, "Skipping component enablement for " + cls.getName());
-                return;
-            }
-            context.getPackageManager().setComponentEnabledSetting(new ComponentName(context, cls.getName()), z ? 1 : 2, 1);
-            e91 e = e91.e();
-            String str = a;
-            StringBuilder sb = new StringBuilder();
-            sb.append(cls.getName());
-            sb.append(" ");
-            sb.append(z ? "enabled" : "disabled");
-            e.a(str, sb.toString());
-        } catch (Exception e2) {
-            e91 e3 = e91.e();
-            String str2 = a;
-            StringBuilder sb2 = new StringBuilder();
-            sb2.append(cls.getName());
-            sb2.append("could not be ");
-            sb2.append(z ? "enabled" : "disabled");
-            e3.b(str2, sb2.toString(), e2);
+    @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
+    protected void onLayout(boolean z, int i, int i2, int i3, int i4) {
+        super.onLayout(z, i, i2, i3, i4);
+        int childCount = getChildCount();
+        int i5 = this.m;
+        for (int i6 = 0; i6 < childCount; i6++) {
+            View childAt = getChildAt(i6);
+            FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt.getLayoutParams();
+            int max = Math.max(i5, childAt.getTop()) + layoutParams.topMargin;
+            childAt.layout(childAt.getLeft(), max, childAt.getRight(), childAt.getMeasuredHeight() + max);
+            i5 = max + childAt.getMeasuredHeight() + layoutParams.bottomMargin;
         }
+    }
+
+    @Override // android.widget.FrameLayout, android.view.View
+    protected void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        int childCount = getChildCount();
+        int i3 = 0;
+        View childAt = getChildAt(0);
+        int size = View.MeasureSpec.getSize(i2);
+        if (childCount > 1) {
+            View childAt2 = getChildAt(0);
+            measureChild(childAt2, i, i2);
+            FrameLayout.LayoutParams layoutParams = (FrameLayout.LayoutParams) childAt2.getLayoutParams();
+            i3 = layoutParams.topMargin + childAt2.getMeasuredHeight() + layoutParams.bottomMargin;
+            int i4 = (size - i3) - this.m;
+            childAt = getChildAt(1);
+            if (!this.n) {
+                i2 = View.MeasureSpec.makeMeasureSpec(i4, Integer.MIN_VALUE);
+            }
+        }
+        FrameLayout.LayoutParams layoutParams2 = (FrameLayout.LayoutParams) childAt.getLayoutParams();
+        measureChild(childAt, i, i2);
+        setMeasuredDimension(getMeasuredWidth(), Math.max(size, this.m + i3 + childAt.getMeasuredHeight() + layoutParams2.bottomMargin + layoutParams2.topMargin));
+    }
+
+    public void setPaddingTop(int i) {
+        this.m = i;
+    }
+
+    public void setScrollingEnabled(boolean z) {
+        this.n = z;
     }
 }

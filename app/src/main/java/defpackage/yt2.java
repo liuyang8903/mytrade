@@ -1,9 +1,63 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import java.lang.reflect.Array;
+import java.util.Arrays;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class yt2 {
-    public static final String a(int i, int i2) {
-        return zu2.a(i & 4294967295L, yk.a(i2));
+public class yt2 extends aj0 {
+    km1 d;
+
+    yt2(String str) {
+        this.a = str;
+        double[] dArr = new double[str.length() / 2];
+        int indexOf = str.indexOf(40) + 1;
+        int indexOf2 = str.indexOf(44, indexOf);
+        int i = 0;
+        while (indexOf2 != -1) {
+            dArr[i] = Double.parseDouble(str.substring(indexOf, indexOf2).trim());
+            indexOf = indexOf2 + 1;
+            indexOf2 = str.indexOf(44, indexOf);
+            i++;
+        }
+        dArr[i] = Double.parseDouble(str.substring(indexOf, str.indexOf(41, indexOf)).trim());
+        this.d = d(Arrays.copyOf(dArr, i + 1));
+    }
+
+    private static km1 d(double[] dArr) {
+        int length = (dArr.length * 3) - 2;
+        int length2 = dArr.length - 1;
+        double d = 1.0d / length2;
+        double[][] dArr2 = (double[][]) Array.newInstance((Class<?>) Double.TYPE, length, 1);
+        double[] dArr3 = new double[length];
+        for (int i = 0; i < dArr.length; i++) {
+            double d2 = dArr[i];
+            int i2 = i + length2;
+            dArr2[i2][0] = d2;
+            double d3 = i * d;
+            dArr3[i2] = d3;
+            if (i > 0) {
+                int i3 = (length2 * 2) + i;
+                dArr2[i3][0] = d2 + 1.0d;
+                dArr3[i3] = d3 + 1.0d;
+                int i4 = i - 1;
+                dArr2[i4][0] = (d2 - 1.0d) - d;
+                dArr3[i4] = (d3 - 1.0d) - d;
+            }
+        }
+        km1 km1Var = new km1(dArr3, dArr2);
+        System.out.println(" 0 " + km1Var.c(0.0d, 0));
+        System.out.println(" 1 " + km1Var.c(1.0d, 0));
+        return km1Var;
+    }
+
+    @Override // defpackage.aj0
+    public double a(double d) {
+        return this.d.c(d, 0);
+    }
+
+    @Override // defpackage.aj0
+    public double b(double d) {
+        return this.d.f(d, 0);
     }
 }

@@ -9,11 +9,11 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.animation.AccelerateInterpolator;
 import android.view.animation.DecelerateInterpolator;
-import defpackage.kf2;
-import defpackage.rs2;
+import defpackage.k53;
+import defpackage.qq2;
 import org.xmlpull.v1.XmlPullParser;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class Slide extends Visibility {
     private static final TimeInterpolator d0 = new DecelerateInterpolator();
@@ -27,7 +27,7 @@ public class Slide extends Visibility {
     private g b0;
     private int c0;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends h {
         a() {
             super(null);
@@ -39,7 +39,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class b extends h {
         b() {
             super(null);
@@ -51,7 +51,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class c extends i {
         c() {
             super(null);
@@ -63,7 +63,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class d extends h {
         d() {
             super(null);
@@ -75,7 +75,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class e extends h {
         e() {
             super(null);
@@ -87,7 +87,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends i {
         f() {
             super(null);
@@ -99,14 +99,14 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private interface g {
         float a(ViewGroup viewGroup, View view);
 
         float b(ViewGroup viewGroup, View view);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class h implements g {
         private h() {
         }
@@ -121,7 +121,7 @@ public class Slide extends Visibility {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private static abstract class i implements g {
         private i() {
         }
@@ -141,50 +141,18 @@ public class Slide extends Visibility {
         this.b0 = k0;
         this.c0 = 80;
         TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, o.h);
-        int g2 = rs2.g(obtainStyledAttributes, (XmlPullParser) attributeSet, "slideEdge", 0, 80);
+        int g2 = k53.g(obtainStyledAttributes, (XmlPullParser) attributeSet, "slideEdge", 0, 80);
         obtainStyledAttributes.recycle();
-        w0(g2);
+        B0(g2);
     }
 
-    private void o0(y yVar) {
+    private void t0(y yVar) {
         int[] iArr = new int[2];
         yVar.b.getLocationOnScreen(iArr);
         yVar.a.put("android:slide:screenPosition", iArr);
     }
 
-    @Override // androidx.transition.Visibility, androidx.transition.Transition
-    public void l(y yVar) {
-        super.l(yVar);
-        o0(yVar);
-    }
-
-    @Override // androidx.transition.Visibility, androidx.transition.Transition
-    public void o(y yVar) {
-        super.o(yVar);
-        o0(yVar);
-    }
-
-    @Override // androidx.transition.Visibility
-    public Animator r0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
-        if (yVar2 == null) {
-            return null;
-        }
-        int[] iArr = (int[]) yVar2.a.get("android:slide:screenPosition");
-        float translationX = view.getTranslationX();
-        float translationY = view.getTranslationY();
-        return a0.a(view, yVar2, iArr[0], iArr[1], this.b0.b(viewGroup, view), this.b0.a(viewGroup, view), translationX, translationY, d0, this);
-    }
-
-    @Override // androidx.transition.Visibility
-    public Animator t0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
-        if (yVar == null) {
-            return null;
-        }
-        int[] iArr = (int[]) yVar.a.get("android:slide:screenPosition");
-        return a0.a(view, yVar, iArr[0], iArr[1], view.getTranslationX(), view.getTranslationY(), this.b0.b(viewGroup, view), this.b0.a(viewGroup, view), e0, this);
-    }
-
-    public void w0(int i2) {
+    public void B0(int i2) {
         if (i2 == 3) {
             this.b0 = f0;
         } else if (i2 == 5) {
@@ -202,8 +170,40 @@ public class Slide extends Visibility {
             this.b0 = j0;
         }
         this.c0 = i2;
-        kf2 kf2Var = new kf2();
-        kf2Var.j(i2);
-        k0(kf2Var);
+        qq2 qq2Var = new qq2();
+        qq2Var.j(i2);
+        p0(qq2Var);
+    }
+
+    @Override // androidx.transition.Visibility, androidx.transition.Transition
+    public void m(y yVar) {
+        super.m(yVar);
+        t0(yVar);
+    }
+
+    @Override // androidx.transition.Visibility, androidx.transition.Transition
+    public void p(y yVar) {
+        super.p(yVar);
+        t0(yVar);
+    }
+
+    @Override // androidx.transition.Visibility
+    public Animator w0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+        if (yVar2 == null) {
+            return null;
+        }
+        int[] iArr = (int[]) yVar2.a.get("android:slide:screenPosition");
+        float translationX = view.getTranslationX();
+        float translationY = view.getTranslationY();
+        return a0.a(view, yVar2, iArr[0], iArr[1], this.b0.b(viewGroup, view), this.b0.a(viewGroup, view), translationX, translationY, d0, this);
+    }
+
+    @Override // androidx.transition.Visibility
+    public Animator y0(ViewGroup viewGroup, View view, y yVar, y yVar2) {
+        if (yVar == null) {
+            return null;
+        }
+        int[] iArr = (int[]) yVar.a.get("android:slide:screenPosition");
+        return a0.a(view, yVar, iArr[0], iArr[1], view.getTranslationX(), view.getTranslationY(), this.b0.b(viewGroup, view), this.b0.a(viewGroup, view), e0, this);
     }
 }

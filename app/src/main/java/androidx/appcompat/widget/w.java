@@ -12,10 +12,10 @@ import android.os.Bundle;
 import android.util.AttributeSet;
 import android.util.DisplayMetrics;
 import android.util.TypedValue;
-import defpackage.u42;
+import defpackage.oe2;
 import java.io.InputStream;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class w extends Resources {
     private final Resources a;
@@ -76,12 +76,12 @@ abstract class w extends Resources {
 
     @Override // android.content.res.Resources
     public Drawable getDrawable(int i, Resources.Theme theme) {
-        return u42.e(this.a, i, theme);
+        return oe2.e(this.a, i, theme);
     }
 
     @Override // android.content.res.Resources
     public Drawable getDrawableForDensity(int i, int i2) {
-        return u42.f(this.a, i, i2, null);
+        return oe2.f(this.a, i, i2, null);
     }
 
     @Override // android.content.res.Resources
@@ -220,7 +220,7 @@ abstract class w extends Resources {
 
     @Override // android.content.res.Resources
     public Drawable getDrawableForDensity(int i, int i2, Resources.Theme theme) {
-        return u42.f(this.a, i, i2, theme);
+        return oe2.f(this.a, i, i2, theme);
     }
 
     @Override // android.content.res.Resources

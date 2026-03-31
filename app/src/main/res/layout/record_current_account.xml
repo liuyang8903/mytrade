@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:metatrader="http://schemas.android.com/apk/res/net.metaquotes.metatrader4"
     android:orientation="vertical"
-    android:background="@color/background_accounts"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
     <FrameLayout

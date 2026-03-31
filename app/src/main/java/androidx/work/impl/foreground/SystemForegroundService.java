@@ -8,33 +8,33 @@ import android.content.Intent;
 import android.os.Build;
 import androidx.lifecycle.LifecycleService;
 import androidx.work.impl.foreground.a;
-import defpackage.e91;
+import defpackage.ge1;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class SystemForegroundService extends LifecycleService implements a.b {
-    private static final String q = e91.i("SystemFgService");
+    private static final String q = ge1.i("SystemFgService");
     private static SystemForegroundService r = null;
     private boolean n;
     androidx.work.impl.foreground.a o;
     NotificationManager p;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class a {
         static void a(Service service, int i, Notification notification, int i2) {
             service.startForeground(i, notification, i2);
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     static class b {
         static void a(Service service, int i, Notification notification, int i2) {
             try {
                 service.startForeground(i, notification, i2);
             } catch (ForegroundServiceStartNotAllowedException e) {
-                e91.e().l(SystemForegroundService.q, "Unable to start foreground service", e);
+                ge1.e().l(SystemForegroundService.q, "Unable to start foreground service", e);
             } catch (SecurityException e2) {
-                e91.e().l(SystemForegroundService.q, "Unable to start foreground service", e2);
+                ge1.e().l(SystemForegroundService.q, "Unable to start foreground service", e2);
             }
         }
     }
@@ -44,6 +44,17 @@ public class SystemForegroundService extends LifecycleService implements a.b {
         androidx.work.impl.foreground.a aVar = new androidx.work.impl.foreground.a(getApplicationContext());
         this.o = aVar;
         aVar.o(this);
+    }
+
+    @Override // androidx.work.impl.foreground.a.b
+    public void a(int i) {
+        this.n = true;
+        ge1.e().a(q, "Shutting down.");
+        if (Build.VERSION.SDK_INT >= 26) {
+            stopForeground(true);
+        }
+        r = null;
+        stopSelf(i);
     }
 
     @Override // androidx.work.impl.foreground.a.b
@@ -85,7 +96,7 @@ public class SystemForegroundService extends LifecycleService implements a.b {
     public int onStartCommand(Intent intent, int i, int i2) {
         super.onStartCommand(intent, i, i2);
         if (this.n) {
-            e91.e().f(q, "Re-initializing SystemForegroundService after a request to shut-down.");
+            ge1.e().f(q, "Re-initializing SystemForegroundService after a request to shut-down.");
             this.o.l();
             g();
             this.n = false;
@@ -93,7 +104,7 @@ public class SystemForegroundService extends LifecycleService implements a.b {
         if (intent == null) {
             return 3;
         }
-        this.o.m(intent);
+        this.o.m(intent, i2);
         return 3;
     }
 
@@ -103,17 +114,6 @@ public class SystemForegroundService extends LifecycleService implements a.b {
             return;
         }
         this.o.n(i, 2048);
-    }
-
-    @Override // androidx.work.impl.foreground.a.b
-    public void stop() {
-        this.n = true;
-        e91.e().a(q, "Shutting down.");
-        if (Build.VERSION.SDK_INT >= 26) {
-            stopForeground(true);
-        }
-        r = null;
-        stopSelf();
     }
 
     public void onTimeout(int i, int i2) {

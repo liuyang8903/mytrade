@@ -5,16 +5,16 @@ import android.os.Build;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 abstract class a {
     private static Method a;
     private static Method b;
     private static boolean c;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: androidx.transition.a$a, reason: collision with other inner class name */
-    static class C0050a {
+    static class C0049a {
         static void a(Canvas canvas) {
             canvas.disableZ();
         }
@@ -29,10 +29,10 @@ abstract class a {
         int i = Build.VERSION.SDK_INT;
         if (i >= 29) {
             if (z) {
-                C0050a.b(canvas);
+                C0049a.b(canvas);
                 return;
             } else {
-                C0050a.a(canvas);
+                C0049a.a(canvas);
                 return;
             }
         }

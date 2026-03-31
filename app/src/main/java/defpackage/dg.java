@@ -1,22 +1,46 @@
 package defpackage;
 
 import android.view.View;
-import android.view.ViewGroup;
-import android.view.ViewParent;
+import net.metaquotes.metatrader4.R;
+import net.metaquotes.metatrader4.ui.common.TabBar;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class dg extends cg {
-    @Override // androidx.fragment.app.f, androidx.fragment.app.Fragment
-    public void l1() {
-        super.l1();
-        View s0 = s0();
-        if (s0 == null) {
-            return;
+public final class dg implements View.OnClickListener {
+    public static final a o = new a(null);
+    private final TabBar m;
+    private final jg2 n;
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static final class a {
+        public /* synthetic */ a(qc0 qc0Var) {
+            this();
         }
-        ViewParent parent = s0.getParent();
-        if (parent instanceof ViewGroup) {
-            ((ViewGroup) parent).getLayoutParams().height = -1;
+
+        private a() {
+        }
+    }
+
+    public dg(TabBar tabBar, jg2 jg2Var) {
+        k61.e(tabBar, "tabBar");
+        k61.e(jg2Var, "router");
+        this.m = tabBar;
+        this.n = jg2Var;
+    }
+
+    @Override // android.view.View.OnClickListener
+    public void onClick(View view) {
+        k61.e(view, "v");
+        int selected = this.m.getSelected();
+        if (selected == 0) {
+            this.n.d(R.id.content_bottom, R.id.nav_trade, null);
+        } else if (selected == 1) {
+            this.n.d(R.id.content_bottom, R.id.nav_history, null);
+        } else {
+            if (selected != 2) {
+                return;
+            }
+            this.n.d(R.id.content_bottom, R.id.nav_journal, null);
         }
     }
 }

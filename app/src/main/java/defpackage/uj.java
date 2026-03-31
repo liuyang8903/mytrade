@@ -1,29 +1,17 @@
 package defpackage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+import android.graphics.Canvas;
+
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public final class uj extends tj {
-    public /* synthetic */ uj(vn0 vn0Var, z70 z70Var, int i, jh jhVar, int i2, sa0 sa0Var) {
-        this(vn0Var, (i2 & 2) != 0 ? sh0.m : z70Var, (i2 & 4) != 0 ? -3 : i, (i2 & 8) != 0 ? jh.SUSPEND : jhVar);
+public abstract class uj {
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public interface a {
+        void a(Canvas canvas);
     }
 
-    @Override // defpackage.pj
-    protected pj h(z70 z70Var, int i, jh jhVar) {
-        return new uj(this.p, z70Var, i, jhVar);
-    }
-
-    @Override // defpackage.pj
-    public vn0 i() {
-        return this.p;
-    }
-
-    @Override // defpackage.tj
-    protected Object s(wn0 wn0Var, n70 n70Var) {
-        Object b = this.p.b(wn0Var, n70Var);
-        return b == w11.c() ? b : qu2.a;
-    }
-
-    public uj(vn0 vn0Var, z70 z70Var, int i, jh jhVar) {
-        super(vn0Var, z70Var, i, jhVar);
+    public static int a(Canvas canvas, float f, float f2, float f3, float f4, int i) {
+        return canvas.saveLayerAlpha(f, f2, f3, f4, i);
     }
 }

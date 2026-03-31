@@ -1,55 +1,33 @@
 package defpackage;
 
-import java.util.List;
-import net.metaquotes.channels.ChatUser;
-import net.metaquotes.channels.d2;
-
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public class sb {
-    private final d2 a;
+public final class sb {
+    public static final sb m = new sb("EXPONENTIAL", 0);
+    public static final sb n = new sb("LINEAR", 1);
+    private static final /* synthetic */ sb[] o;
+    private static final /* synthetic */ ll0 p;
 
-    public sb(d2 d2Var) {
-        this.a = d2Var;
+    static {
+        sb[] d = d();
+        o = d;
+        p = ml0.a(d);
     }
 
-    public static /* synthetic */ void a(sx0 sx0Var, Boolean bool) {
-        if (sx0Var != null) {
-            sx0Var.a(bool);
-        }
+    private sb(String str, int i) {
     }
 
-    public List b() {
-        return this.a.c0();
+    private static final /* synthetic */ sb[] d() {
+        return new sb[]{m, n};
     }
 
-    public boolean c(ChatUser chatUser) {
-        if (chatUser == null) {
-            return false;
-        }
-        for (ChatUser chatUser2 : this.a.c0()) {
-            if (chatUser2 != null && chatUser2.id == chatUser.id) {
-                return true;
-            }
-        }
-        return false;
+    public static sb valueOf(String str) {
+        return (sb) Enum.valueOf(sb.class, str);
     }
 
-    public void d(ChatUser chatUser, boolean z, final sx0 sx0Var) {
-        if (chatUser != null) {
-            this.a.f1(chatUser.id, z, new f52() { // from class: rb
-                @Override // defpackage.f52
-                public final void a(Object obj) {
-                    sb.a(sx0.this, (Boolean) obj);
-                }
-
-                @Override // defpackage.f52
-                public /* synthetic */ void b(Exception exc) {
-                    d52.a(this, exc);
-                }
-            });
-        } else if (sx0Var != null) {
-            sx0Var.a(Boolean.FALSE);
-        }
+    public static sb[] values() {
+        return (sb[]) o.clone();
     }
 }

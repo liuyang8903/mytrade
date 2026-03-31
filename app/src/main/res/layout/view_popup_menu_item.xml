@@ -8,7 +8,9 @@
     android:paddingBottom="@dimen/popup_menu_padding_vrt"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:minHeight="@dimen/popup_menu_min_height">
+    android:minHeight="@dimen/popup_menu_min_height"
+    android:paddingHorizontal="@dimen/popup_menu_padding_hrz"
+    android:paddingVertical="@dimen/popup_menu_padding_vrt">
     <TextView
         android:textColor="@color/popup_menu_text_color"
         android:id="@+id/title"

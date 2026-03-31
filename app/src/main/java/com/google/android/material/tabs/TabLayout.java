@@ -13,7 +13,6 @@ import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
-import android.os.Build;
 import android.text.Layout;
 import android.text.TextUtils;
 import android.util.AttributeSet;
@@ -31,31 +30,31 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.viewpager.widget.ViewPager;
 import defpackage.a7;
-import defpackage.az2;
-import defpackage.b22;
-import defpackage.c02;
-import defpackage.dv1;
-import defpackage.hv1;
-import defpackage.ix2;
-import defpackage.j1;
-import defpackage.lf0;
-import defpackage.o12;
-import defpackage.od1;
-import defpackage.r52;
-import defpackage.so2;
-import defpackage.vu1;
-import defpackage.w12;
-import defpackage.xf0;
+import defpackage.ab3;
+import defpackage.ai0;
+import defpackage.c1;
+import defpackage.c32;
+import defpackage.gb2;
+import defpackage.lb2;
+import defpackage.lf2;
+import defpackage.m92;
+import defpackage.o32;
+import defpackage.rh0;
+import defpackage.s32;
+import defpackage.v03;
+import defpackage.vc3;
+import defpackage.ya2;
+import defpackage.zi1;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @ViewPager.e
 /* loaded from: classes.dex */
 public class TabLayout extends HorizontalScrollView {
-    private static final int m0 = b22.q;
-    private static final dv1 n0 = new hv1(16);
+    private static final int m0 = lb2.o;
+    private static final o32 n0 = new s32(16);
     Drawable A;
     private int B;
     PorterDuff.Mode C;
@@ -90,7 +89,7 @@ public class TabLayout extends HorizontalScrollView {
     private b i0;
     private boolean j0;
     private int k0;
-    private final dv1 l0;
+    private final o32 l0;
     int m;
     private final ArrayList n;
     private g o;
@@ -106,7 +105,7 @@ public class TabLayout extends HorizontalScrollView {
     ColorStateList y;
     ColorStateList z;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a implements ValueAnimator.AnimatorUpdateListener {
         a() {
         }
@@ -117,7 +116,7 @@ public class TabLayout extends HorizontalScrollView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class b implements ViewPager.h {
         private boolean a;
 
@@ -137,7 +136,7 @@ public class TabLayout extends HorizontalScrollView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface c {
         void a(g gVar);
 
@@ -146,11 +145,11 @@ public class TabLayout extends HorizontalScrollView {
         void c(g gVar);
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public interface d extends c {
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     private class e extends DataSetObserver {
         e() {
         }
@@ -166,12 +165,12 @@ public class TabLayout extends HorizontalScrollView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class f extends LinearLayout {
         ValueAnimator m;
         private int n;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements ValueAnimator.AnimatorUpdateListener {
             final /* synthetic */ View a;
             final /* synthetic */ View b;
@@ -226,7 +225,7 @@ public class TabLayout extends HorizontalScrollView {
                 TabLayout tabLayout = TabLayout.this;
                 cVar.d(tabLayout, view, view2, f, tabLayout.A);
             }
-            ix2.h0(this);
+            postInvalidateOnAnimation();
         }
 
         private void k(boolean z, int i, int i2) {
@@ -348,7 +347,7 @@ public class TabLayout extends HorizontalScrollView {
                 if (i3 <= 0) {
                     return;
                 }
-                if (i3 * childCount <= getMeasuredWidth() - (((int) az2.g(getContext(), 16)) * 2)) {
+                if (i3 * childCount <= getMeasuredWidth() - (((int) vc3.g(getContext(), 16)) * 2)) {
                     boolean z2 = false;
                     for (int i5 = 0; i5 < childCount; i5++) {
                         LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) getChildAt(i5).getLayoutParams();
@@ -373,15 +372,10 @@ public class TabLayout extends HorizontalScrollView {
         @Override // android.widget.LinearLayout, android.view.View
         public void onRtlPropertiesChanged(int i) {
             super.onRtlPropertiesChanged(i);
-            if (Build.VERSION.SDK_INT >= 23 || this.n == i) {
-                return;
-            }
-            requestLayout();
-            this.n = i;
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class g {
         private Object a;
         private Drawable b;
@@ -466,9 +460,6 @@ public class TabLayout extends HorizontalScrollView {
                 tabLayout.U(true);
             }
             t();
-            if (com.google.android.material.badge.b.a && this.i.l() && this.i.q.isVisible()) {
-                this.i.invalidate();
-            }
             return this;
         }
 
@@ -497,12 +488,12 @@ public class TabLayout extends HorizontalScrollView {
         void t() {
             i iVar = this.i;
             if (iVar != null) {
-                iVar.t();
+                iVar.p();
             }
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class h implements ViewPager.i {
         private final WeakReference a;
         private int b;
@@ -514,18 +505,21 @@ public class TabLayout extends HorizontalScrollView {
 
         @Override // androidx.viewpager.widget.ViewPager.i
         public void a(int i, float f, int i2) {
+            boolean z;
             TabLayout tabLayout = (TabLayout) this.a.get();
             if (tabLayout != null) {
                 int i3 = this.c;
-                boolean z = true;
-                if (i3 == 2 && this.b != 1) {
-                    z = false;
-                }
                 boolean z2 = true;
-                if (i3 == 2 && this.b == 0) {
+                if (i3 != 2 || this.b == 1) {
+                    z = true;
+                } else {
+                    z = true;
                     z2 = false;
                 }
-                tabLayout.P(i, f, z, z2, false);
+                if (i3 == 2 && this.b == 0) {
+                    z = false;
+                }
+                tabLayout.P(i, f, z2, z, false);
             }
         }
 
@@ -555,7 +549,7 @@ public class TabLayout extends HorizontalScrollView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public final class i extends LinearLayout {
         private g m;
         private TextView n;
@@ -568,7 +562,7 @@ public class TabLayout extends HorizontalScrollView {
         private Drawable u;
         private int v;
 
-        /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+        /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
         class a implements View.OnLayoutChangeListener {
             final /* synthetic */ View a;
 
@@ -579,7 +573,7 @@ public class TabLayout extends HorizontalScrollView {
             @Override // android.view.View.OnLayoutChangeListener
             public void onLayoutChange(View view, int i, int i2, int i3, int i4, int i5, int i6, int i7, int i8) {
                 if (this.a.getVisibility() == 0) {
-                    i.this.s(this.a);
+                    i.this.o(this.a);
                 }
             }
         }
@@ -587,42 +581,26 @@ public class TabLayout extends HorizontalScrollView {
         public i(Context context) {
             super(context);
             this.v = 2;
-            u(context);
-            ix2.F0(this, TabLayout.this.q, TabLayout.this.r, TabLayout.this.s, TabLayout.this.t);
+            q(context);
+            setPaddingRelative(TabLayout.this.q, TabLayout.this.r, TabLayout.this.s, TabLayout.this.t);
             setGravity(17);
             setOrientation(!TabLayout.this.Q ? 1 : 0);
             setClickable(true);
-            ix2.G0(this, vu1.b(getContext(), 1002));
+            ab3.u0(this, c32.b(getContext(), 1002));
         }
 
-        private void f(View view) {
+        private void d(View view) {
             if (view == null) {
                 return;
             }
             view.addOnLayoutChangeListener(new a(view));
         }
 
-        private float g(Layout layout, int i, float f) {
+        private float e(Layout layout, int i, float f) {
             return layout.getLineWidth(i) * (f / layout.getPaint().getTextSize());
         }
 
-        private com.google.android.material.badge.a getBadge() {
-            return this.q;
-        }
-
-        private com.google.android.material.badge.a getOrCreateBadge() {
-            if (this.q == null) {
-                this.q = com.google.android.material.badge.a.d(getContext());
-            }
-            r();
-            com.google.android.material.badge.a aVar = this.q;
-            if (aVar != null) {
-                return aVar;
-            }
-            throw new IllegalStateException("Unable to create badge");
-        }
-
-        private void h(boolean z) {
+        private void f(boolean z) {
             setClipChildren(z);
             setClipToPadding(z);
             ViewGroup viewGroup = (ViewGroup) getParent();
@@ -632,14 +610,8 @@ public class TabLayout extends HorizontalScrollView {
             }
         }
 
-        private FrameLayout i() {
-            FrameLayout frameLayout = new FrameLayout(getContext());
-            frameLayout.setLayoutParams(new FrameLayout.LayoutParams(-2, -2));
-            return frameLayout;
-        }
-
         /* JADX INFO: Access modifiers changed from: private */
-        public void j(Canvas canvas) {
+        public void g(Canvas canvas) {
             Drawable drawable = this.u;
             if (drawable != null) {
                 drawable.setBounds(getLeft(), getTop(), getRight(), getBottom());
@@ -647,111 +619,104 @@ public class TabLayout extends HorizontalScrollView {
             }
         }
 
-        private FrameLayout k(View view) {
-            if ((view == this.o || view == this.n) && com.google.android.material.badge.b.a) {
-                return (FrameLayout) view.getParent();
-            }
-            return null;
+        private com.google.android.material.badge.a getBadge() {
+            return this.q;
         }
 
-        /* JADX INFO: Access modifiers changed from: private */
-        public boolean l() {
+        private com.google.android.material.badge.a getOrCreateBadge() {
+            if (this.q == null) {
+                this.q = com.google.android.material.badge.a.e(getContext());
+            }
+            n();
+            com.google.android.material.badge.a aVar = this.q;
+            if (aVar != null) {
+                return aVar;
+            }
+            throw new IllegalStateException("Unable to create badge");
+        }
+
+        private boolean h() {
             return this.q != null;
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
-        private void m() {
-            FrameLayout frameLayout;
-            if (com.google.android.material.badge.b.a) {
-                frameLayout = i();
-                addView(frameLayout, 0);
-            } else {
-                frameLayout = this;
-            }
-            ImageView imageView = (ImageView) LayoutInflater.from(getContext()).inflate(o12.c, (ViewGroup) frameLayout, false);
+        private void i() {
+            ImageView imageView = (ImageView) LayoutInflater.from(getContext()).inflate(ya2.c, (ViewGroup) this, false);
             this.o = imageView;
-            frameLayout.addView(imageView, 0);
+            addView(imageView, 0);
         }
 
-        /* JADX WARN: Multi-variable type inference failed */
-        private void n() {
-            FrameLayout frameLayout;
-            if (com.google.android.material.badge.b.a) {
-                frameLayout = i();
-                addView(frameLayout);
-            } else {
-                frameLayout = this;
-            }
-            TextView textView = (TextView) LayoutInflater.from(getContext()).inflate(o12.d, (ViewGroup) frameLayout, false);
+        private void j() {
+            TextView textView = (TextView) LayoutInflater.from(getContext()).inflate(ya2.d, (ViewGroup) this, false);
             this.n = textView;
-            frameLayout.addView(textView);
+            addView(textView);
         }
 
-        private void p(View view) {
-            if (l() && view != null) {
-                h(false);
-                com.google.android.material.badge.b.a(this.q, view, k(view));
+        private void l(View view) {
+            if (h() && view != null) {
+                f(false);
+                com.google.android.material.badge.b.b(this.q, view, null);
                 this.p = view;
             }
         }
 
-        private void q() {
-            if (l()) {
-                h(true);
+        private void m() {
+            if (h()) {
+                f(true);
                 View view = this.p;
                 if (view != null) {
-                    com.google.android.material.badge.b.d(this.q, view);
+                    com.google.android.material.badge.b.e(this.q, view);
                     this.p = null;
                 }
             }
         }
 
-        private void r() {
+        private void n() {
             g gVar;
             g gVar2;
-            if (l()) {
+            if (h()) {
                 if (this.r != null) {
-                    q();
+                    m();
                     return;
                 }
                 if (this.o != null && (gVar2 = this.m) != null && gVar2.f() != null) {
                     View view = this.p;
                     ImageView imageView = this.o;
                     if (view == imageView) {
-                        s(imageView);
+                        o(imageView);
                         return;
                     } else {
-                        q();
-                        p(this.o);
+                        m();
+                        l(this.o);
                         return;
                     }
                 }
                 if (this.n == null || (gVar = this.m) == null || gVar.h() != 1) {
-                    q();
+                    m();
                     return;
                 }
                 View view2 = this.p;
                 TextView textView = this.n;
                 if (view2 == textView) {
-                    s(textView);
+                    o(textView);
                 } else {
-                    q();
-                    p(this.n);
+                    m();
+                    l(this.n);
                 }
             }
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public void s(View view) {
-            if (l() && view == this.p) {
-                com.google.android.material.badge.b.e(this.q, view, k(view));
+        public void o(View view) {
+            if (h() && view == this.p) {
+                com.google.android.material.badge.b.f(this.q, view, null);
             }
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         /* JADX WARN: Multi-variable type inference failed */
         /* JADX WARN: Type inference failed for: r3v0, types: [android.graphics.drawable.RippleDrawable] */
-        public void u(Context context) {
+        /* JADX WARN: Type inference failed for: r5v0, types: [android.view.View, com.google.android.material.tabs.TabLayout$i] */
+        public void q(Context context) {
             int i = TabLayout.this.G;
             if (i != 0) {
                 Drawable b = a7.b(context, i);
@@ -768,14 +733,14 @@ public class TabLayout extends HorizontalScrollView {
                 GradientDrawable gradientDrawable2 = new GradientDrawable();
                 gradientDrawable2.setCornerRadius(1.0E-5f);
                 gradientDrawable2.setColor(-1);
-                ColorStateList a2 = r52.a(TabLayout.this.z);
+                ColorStateList a2 = lf2.a(TabLayout.this.z);
                 boolean z = TabLayout.this.U;
                 if (z) {
                     gradientDrawable = null;
                 }
                 gradientDrawable = new RippleDrawable(a2, gradientDrawable, z ? null : gradientDrawable2);
             }
-            ix2.u0(this, gradientDrawable);
+            setBackground(gradientDrawable);
             TabLayout.this.invalidate();
         }
 
@@ -787,7 +752,7 @@ public class TabLayout extends HorizontalScrollView {
             Code decompiled incorrectly, please refer to instructions dump.
             To view partially-correct code enable 'Show inconsistent code' option in preferences
         */
-        private void x(android.widget.TextView r8, android.widget.ImageView r9, boolean r10) {
+        private void t(android.widget.TextView r8, android.widget.ImageView r9, boolean r10) {
             /*
                 r7 = this;
                 com.google.android.material.tabs.TabLayout$g r0 = r7.m
@@ -797,7 +762,7 @@ public class TabLayout extends HorizontalScrollView {
                 if (r0 == 0) goto L1a
                 com.google.android.material.tabs.TabLayout$g r0 = r7.m
                 android.graphics.drawable.Drawable r0 = r0.f()
-                android.graphics.drawable.Drawable r0 = defpackage.lf0.r(r0)
+                android.graphics.drawable.Drawable r0 = defpackage.rh0.r(r0)
                 android.graphics.drawable.Drawable r0 = r0.mutate()
                 goto L1b
             L1a:
@@ -806,11 +771,11 @@ public class TabLayout extends HorizontalScrollView {
                 if (r0 == 0) goto L2d
                 com.google.android.material.tabs.TabLayout r2 = com.google.android.material.tabs.TabLayout.this
                 android.content.res.ColorStateList r2 = r2.y
-                defpackage.lf0.o(r0, r2)
+                r0.setTintList(r2)
                 com.google.android.material.tabs.TabLayout r2 = com.google.android.material.tabs.TabLayout.this
                 android.graphics.PorterDuff$Mode r2 = r2.C
                 if (r2 == 0) goto L2d
-                defpackage.lf0.p(r0, r2)
+                r0.setTintMode(r2)
             L2d:
                 com.google.android.material.tabs.TabLayout$g r2 = r7.m
                 if (r2 == 0) goto L36
@@ -832,7 +797,7 @@ public class TabLayout extends HorizontalScrollView {
                 r9.setImageDrawable(r1)
             L4e:
                 boolean r0 = android.text.TextUtils.isEmpty(r2)
-                if (r8 == 0) goto L78
+                if (r8 == 0) goto L77
                 if (r0 != 0) goto L60
                 com.google.android.material.tabs.TabLayout$g r5 = r7.m
                 int r5 = com.google.android.material.tabs.TabLayout.g.b(r5)
@@ -840,7 +805,7 @@ public class TabLayout extends HorizontalScrollView {
                 if (r5 != r6) goto L60
                 goto L61
             L60:
-                r6 = 0
+                r6 = r4
             L61:
                 if (r0 != 0) goto L65
                 r5 = r2
@@ -850,67 +815,67 @@ public class TabLayout extends HorizontalScrollView {
             L66:
                 r8.setText(r5)
                 if (r6 == 0) goto L6d
-                r5 = 0
-                goto L6f
+                r5 = r4
+                goto L6e
             L6d:
-                r5 = 8
-            L6f:
+                r5 = r3
+            L6e:
                 r8.setVisibility(r5)
-                if (r0 != 0) goto L79
+                if (r0 != 0) goto L78
                 r7.setVisibility(r4)
-                goto L79
+                goto L78
+            L77:
+                r6 = r4
             L78:
-                r6 = 0
-            L79:
-                if (r10 == 0) goto Lbd
-                if (r9 == 0) goto Lbd
+                if (r10 == 0) goto Lbc
+                if (r9 == 0) goto Lbc
                 android.view.ViewGroup$LayoutParams r8 = r9.getLayoutParams()
                 android.view.ViewGroup$MarginLayoutParams r8 = (android.view.ViewGroup.MarginLayoutParams) r8
-                if (r6 == 0) goto L95
+                if (r6 == 0) goto L94
                 int r10 = r9.getVisibility()
-                if (r10 != 0) goto L95
+                if (r10 != 0) goto L94
                 android.content.Context r10 = r7.getContext()
-                float r10 = defpackage.az2.g(r10, r3)
+                float r10 = defpackage.vc3.g(r10, r3)
                 int r10 = (int) r10
-                goto L96
+                goto L95
+            L94:
+                r10 = r4
             L95:
-                r10 = 0
-            L96:
                 com.google.android.material.tabs.TabLayout r3 = com.google.android.material.tabs.TabLayout.this
                 boolean r3 = r3.Q
-                if (r3 == 0) goto Lae
-                int r3 = defpackage.jc1.a(r8)
-                if (r10 == r3) goto Lbd
-                defpackage.jc1.c(r8, r10)
+                if (r3 == 0) goto Lad
+                int r3 = r8.getMarginEnd()
+                if (r10 == r3) goto Lbc
+                r8.setMarginEnd(r10)
                 r8.bottomMargin = r4
                 r9.setLayoutParams(r8)
                 r9.requestLayout()
-                goto Lbd
-            Lae:
+                goto Lbc
+            Lad:
                 int r3 = r8.bottomMargin
-                if (r10 == r3) goto Lbd
+                if (r10 == r3) goto Lbc
                 r8.bottomMargin = r10
-                defpackage.jc1.c(r8, r4)
+                r8.setMarginEnd(r4)
                 r9.setLayoutParams(r8)
                 r9.requestLayout()
-            Lbd:
+            Lbc:
                 com.google.android.material.tabs.TabLayout$g r8 = r7.m
-                if (r8 == 0) goto Lc5
+                if (r8 == 0) goto Lc4
                 java.lang.CharSequence r1 = com.google.android.material.tabs.TabLayout.g.c(r8)
-            Lc5:
+            Lc4:
                 int r8 = android.os.Build.VERSION.SDK_INT
                 r9 = 23
-                if (r8 <= r9) goto Ld2
-                if (r0 != 0) goto Lce
-                goto Lcf
-            Lce:
+                if (r8 <= r9) goto Ld1
+                if (r0 != 0) goto Lcd
+                goto Lce
+            Lcd:
                 r2 = r1
-            Lcf:
-                defpackage.nq2.a(r7, r2)
-            Ld2:
+            Lce:
+                defpackage.z23.a(r7, r2)
+            Ld1:
                 return
             */
-            throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.tabs.TabLayout.i.x(android.widget.TextView, android.widget.ImageView, boolean):void");
+            throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.tabs.TabLayout.i.t(android.widget.TextView, android.widget.ImageView, boolean):void");
         }
 
         @Override // android.view.ViewGroup, android.view.View
@@ -960,7 +925,7 @@ public class TabLayout extends HorizontalScrollView {
             return this.m;
         }
 
-        void o() {
+        void k() {
             setTab(null);
             setSelected(false);
         }
@@ -968,17 +933,17 @@ public class TabLayout extends HorizontalScrollView {
         @Override // android.view.View
         public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
             super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-            j1 V0 = j1.V0(accessibilityNodeInfo);
+            c1 b1 = c1.b1(accessibilityNodeInfo);
             com.google.android.material.badge.a aVar = this.q;
             if (aVar != null && aVar.isVisible()) {
-                V0.s0(this.q.i());
+                b1.y0(this.q.j());
             }
-            V0.r0(j1.f.a(0, 1, this.m.g(), 1, false, isSelected()));
+            b1.x0(c1.g.a(0, 1, this.m.g(), 1, false, isSelected()));
             if (isSelected()) {
-                V0.p0(false);
-                V0.f0(j1.a.i);
+                b1.v0(false);
+                b1.l0(c1.a.i);
             }
-            V0.J0(getResources().getString(w12.k));
+            b1.P0(getResources().getString(gb2.j));
         }
 
         @Override // android.widget.LinearLayout, android.view.View
@@ -993,6 +958,9 @@ public class TabLayout extends HorizontalScrollView {
             super.onMeasure(i, i2);
             if (this.n != null) {
                 float f = TabLayout.this.D;
+                if (isSelected() && TabLayout.this.w != -1) {
+                    f = TabLayout.this.E;
+                }
                 int i3 = this.v;
                 ImageView imageView = this.o;
                 if (imageView == null || imageView.getVisibility() != 0) {
@@ -1005,15 +973,21 @@ public class TabLayout extends HorizontalScrollView {
                 }
                 float textSize = this.n.getTextSize();
                 int lineCount = this.n.getLineCount();
-                int d = so2.d(this.n);
-                if (f != textSize || (d >= 0 && i3 != d)) {
-                    if (TabLayout.this.P != 1 || f <= textSize || lineCount != 1 || ((layout = this.n.getLayout()) != null && g(layout, 0, f) <= (getMeasuredWidth() - getPaddingLeft()) - getPaddingRight())) {
+                int maxLines = this.n.getMaxLines();
+                if (f != textSize || (maxLines >= 0 && i3 != maxLines)) {
+                    if (TabLayout.this.P != 1 || f <= textSize || lineCount != 1 || ((layout = this.n.getLayout()) != null && e(layout, 0, f) <= (getMeasuredWidth() - getPaddingLeft()) - getPaddingRight())) {
                         this.n.setTextSize(0, f);
                         this.n.setMaxLines(i3);
                         super.onMeasure(i, i2);
                     }
                 }
             }
+        }
+
+        final void p() {
+            s();
+            g gVar = this.m;
+            setSelected(gVar != null && gVar.j());
         }
 
         @Override // android.view.View
@@ -1029,48 +1003,17 @@ public class TabLayout extends HorizontalScrollView {
             return true;
         }
 
-        @Override // android.view.View
-        public void setSelected(boolean z) {
-            isSelected();
-            super.setSelected(z);
-            TextView textView = this.n;
-            if (textView != null) {
-                textView.setSelected(z);
-            }
-            ImageView imageView = this.o;
-            if (imageView != null) {
-                imageView.setSelected(z);
-            }
-            View view = this.r;
-            if (view != null) {
-                view.setSelected(z);
-            }
-        }
-
-        void setTab(g gVar) {
-            if (gVar != this.m) {
-                this.m = gVar;
-                t();
-            }
-        }
-
-        final void t() {
-            w();
-            g gVar = this.m;
-            setSelected(gVar != null && gVar.j());
-        }
-
-        final void v() {
+        final void r() {
             setOrientation(!TabLayout.this.Q ? 1 : 0);
             TextView textView = this.s;
             if (textView == null && this.t == null) {
-                x(this.n, this.o, true);
+                t(this.n, this.o, true);
             } else {
-                x(textView, this.t, false);
+                t(textView, this.t, false);
             }
         }
 
-        final void w() {
+        final void s() {
             ViewParent parent;
             g gVar = this.m;
             View e = gVar != null ? gVar.e() : null;
@@ -1099,7 +1042,7 @@ public class TabLayout extends HorizontalScrollView {
                 TextView textView2 = (TextView) e.findViewById(R.id.text1);
                 this.s = textView2;
                 if (textView2 != null) {
-                    this.v = so2.d(textView2);
+                    this.v = textView2.getMaxLines();
                 }
                 this.t = (ImageView) e.findViewById(R.id.icon);
             } else {
@@ -1113,30 +1056,30 @@ public class TabLayout extends HorizontalScrollView {
             }
             if (this.r == null) {
                 if (this.o == null) {
-                    m();
+                    i();
                 }
                 if (this.n == null) {
-                    n();
-                    this.v = so2.d(this.n);
+                    j();
+                    this.v = this.n.getMaxLines();
                 }
-                so2.r(this.n, TabLayout.this.u);
+                v03.o(this.n, TabLayout.this.u);
                 if (!isSelected() || TabLayout.this.w == -1) {
-                    so2.r(this.n, TabLayout.this.v);
+                    v03.o(this.n, TabLayout.this.v);
                 } else {
-                    so2.r(this.n, TabLayout.this.w);
+                    v03.o(this.n, TabLayout.this.w);
                 }
                 ColorStateList colorStateList = TabLayout.this.x;
                 if (colorStateList != null) {
                     this.n.setTextColor(colorStateList);
                 }
-                x(this.n, this.o, true);
-                r();
-                f(this.o);
-                f(this.n);
+                t(this.n, this.o, true);
+                n();
+                d(this.o);
+                d(this.n);
             } else {
                 TextView textView3 = this.s;
                 if (textView3 != null || this.t != null) {
-                    x(textView3, this.t, false);
+                    t(textView3, this.t, false);
                 }
             }
             if (gVar == null || TextUtils.isEmpty(gVar.d)) {
@@ -1144,10 +1087,35 @@ public class TabLayout extends HorizontalScrollView {
             }
             setContentDescription(gVar.d);
         }
+
+        @Override // android.view.View
+        public void setSelected(boolean z) {
+            isSelected();
+            super.setSelected(z);
+            TextView textView = this.n;
+            if (textView != null) {
+                textView.setSelected(z);
+            }
+            ImageView imageView = this.o;
+            if (imageView != null) {
+                imageView.setSelected(z);
+            }
+            View view = this.r;
+            if (view != null) {
+                view.setSelected(z);
+            }
+        }
+
+        void setTab(g gVar) {
+            if (gVar != this.m) {
+                this.m = gVar;
+                p();
+            }
+        }
     }
 
     public TabLayout(Context context, AttributeSet attributeSet) {
-        this(context, attributeSet, c02.z0);
+        this(context, attributeSet, m92.z0);
     }
 
     private void A() {
@@ -1168,7 +1136,7 @@ public class TabLayout extends HorizontalScrollView {
         i iVar = (i) this.p.getChildAt(i2);
         this.p.removeViewAt(i2);
         if (iVar != null) {
-            iVar.o();
+            iVar.k();
             this.l0.a(iVar);
         }
         requestLayout();
@@ -1300,7 +1268,7 @@ public class TabLayout extends HorizontalScrollView {
         if (i2 == -1) {
             return;
         }
-        if (getWindowToken() == null || !ix2.V(this) || this.p.d()) {
+        if (getWindowToken() == null || !isLaidOut() || this.p.d()) {
             N(i2, 0.0f, true);
             return;
         }
@@ -1328,7 +1296,7 @@ public class TabLayout extends HorizontalScrollView {
 
     private void q() {
         int i2 = this.P;
-        ix2.F0(this.p, (i2 == 0 || i2 == 2) ? Math.max(0, this.L - this.q) : 0, 0, 0, 0);
+        this.p.setPaddingRelative((i2 == 0 || i2 == 2) ? Math.max(0, this.L - this.q) : 0, 0, 0, 0);
         int i3 = this.P;
         if (i3 == 0) {
             p(this.M);
@@ -1353,7 +1321,7 @@ public class TabLayout extends HorizontalScrollView {
         int width2 = childAt2 != null ? childAt2.getWidth() : 0;
         int left = (childAt.getLeft() + (width / 2)) - (getWidth() / 2);
         int i5 = (int) ((width + width2) * 0.5f * f2);
-        return ix2.C(this) == 0 ? left + i5 : left - i5;
+        return getLayoutDirection() == 0 ? left + i5 : left - i5;
     }
 
     private void s(g gVar, int i2) {
@@ -1383,7 +1351,7 @@ public class TabLayout extends HorizontalScrollView {
                     childAt.setSelected(i3 == i2);
                     childAt.setActivated(i3 == i2);
                     if (childAt instanceof i) {
-                        ((i) childAt).w();
+                        ((i) childAt).s();
                     }
                 }
                 i3++;
@@ -1402,8 +1370,8 @@ public class TabLayout extends HorizontalScrollView {
     }
 
     private i w(g gVar) {
-        dv1 dv1Var = this.l0;
-        i iVar = dv1Var != null ? (i) dv1Var.b() : null;
+        o32 o32Var = this.l0;
+        i iVar = o32Var != null ? (i) o32Var.b() : null;
         if (iVar == null) {
             iVar = new i(getContext());
         }
@@ -1569,7 +1537,7 @@ public class TabLayout extends HorizontalScrollView {
         int r = r(i2, f2);
         int scrollX = getScrollX();
         boolean z4 = (i2 < getSelectedTabPosition() && r >= scrollX) || (i2 > getSelectedTabPosition() && r <= scrollX) || i2 == getSelectedTabPosition();
-        if (ix2.C(this) == 1) {
+        if (getLayoutDirection() == 1) {
             z4 = (i2 < getSelectedTabPosition() && r <= scrollX) || (i2 > getSelectedTabPosition() && r >= scrollX) || i2 == getSelectedTabPosition();
         }
         if (z4 || this.k0 == 1 || z3) {
@@ -1688,7 +1656,7 @@ public class TabLayout extends HorizontalScrollView {
     @Override // android.view.ViewGroup, android.view.View
     protected void onAttachedToWindow() {
         super.onAttachedToWindow();
-        od1.e(this);
+        zi1.e(this);
         if (this.e0 == null) {
             ViewParent parent = getParent();
             if (parent instanceof ViewPager) {
@@ -1711,7 +1679,7 @@ public class TabLayout extends HorizontalScrollView {
         for (int i2 = 0; i2 < this.p.getChildCount(); i2++) {
             View childAt = this.p.getChildAt(i2);
             if (childAt instanceof i) {
-                ((i) childAt).j(canvas);
+                ((i) childAt).g(canvas);
             }
         }
         super.onDraw(canvas);
@@ -1720,7 +1688,7 @@ public class TabLayout extends HorizontalScrollView {
     @Override // android.view.View
     public void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        j1.V0(accessibilityNodeInfo).q0(j1.e.b(1, getTabCount(), false, 1));
+        c1.b1(accessibilityNodeInfo).w0(c1.f.b(1, getTabCount(), false, 1));
     }
 
     @Override // android.widget.HorizontalScrollView, android.view.ViewGroup
@@ -1730,7 +1698,7 @@ public class TabLayout extends HorizontalScrollView {
 
     @Override // android.widget.HorizontalScrollView, android.widget.FrameLayout, android.view.View
     protected void onMeasure(int i2, int i3) {
-        int round = Math.round(az2.g(getContext(), getDefaultHeight()));
+        int round = Math.round(vc3.g(getContext(), getDefaultHeight()));
         int mode = View.MeasureSpec.getMode(i3);
         if (mode != Integer.MIN_VALUE) {
             if (mode == 0) {
@@ -1743,7 +1711,7 @@ public class TabLayout extends HorizontalScrollView {
         if (View.MeasureSpec.getMode(i2) != 0) {
             int i4 = this.J;
             if (i4 <= 0) {
-                i4 = (int) (size - az2.g(getContext(), 56));
+                i4 = (int) (size - vc3.g(getContext(), 56));
             }
             this.H = i4;
         }
@@ -1780,7 +1748,7 @@ public class TabLayout extends HorizontalScrollView {
     @Override // android.view.View
     public void setElevation(float f2) {
         super.setElevation(f2);
-        od1.d(this, f2);
+        zi1.d(this, f2);
     }
 
     public void setInlineLabel(boolean z) {
@@ -1789,7 +1757,7 @@ public class TabLayout extends HorizontalScrollView {
             for (int i2 = 0; i2 < this.p.getChildCount(); i2++) {
                 View childAt = this.p.getChildAt(i2);
                 if (childAt instanceof i) {
-                    ((i) childAt).v();
+                    ((i) childAt).r();
                 }
             }
             q();
@@ -1814,9 +1782,9 @@ public class TabLayout extends HorizontalScrollView {
         if (drawable == null) {
             drawable = new GradientDrawable();
         }
-        Drawable mutate = lf0.r(drawable).mutate();
+        Drawable mutate = rh0.r(drawable).mutate();
         this.A = mutate;
-        xf0.n(mutate, this.B);
+        ai0.n(mutate, this.B);
         int i2 = this.S;
         if (i2 == -1) {
             i2 = this.A.getIntrinsicHeight();
@@ -1826,14 +1794,14 @@ public class TabLayout extends HorizontalScrollView {
 
     public void setSelectedTabIndicatorColor(int i2) {
         this.B = i2;
-        xf0.n(this.A, i2);
+        ai0.n(this.A, i2);
         U(false);
     }
 
     public void setSelectedTabIndicatorGravity(int i2) {
         if (this.O != i2) {
             this.O = i2;
-            ix2.h0(this.p);
+            this.p.postInvalidateOnAnimation();
         }
     }
 
@@ -1881,7 +1849,7 @@ public class TabLayout extends HorizontalScrollView {
     public void setTabIndicatorFullWidth(boolean z) {
         this.R = z;
         this.p.g();
-        ix2.h0(this.p);
+        this.p.postInvalidateOnAnimation();
     }
 
     public void setTabMode(int i2) {
@@ -1897,7 +1865,7 @@ public class TabLayout extends HorizontalScrollView {
             for (int i2 = 0; i2 < this.p.getChildCount(); i2++) {
                 View childAt = this.p.getChildAt(i2);
                 if (childAt instanceof i) {
-                    ((i) childAt).u(getContext());
+                    ((i) childAt).q(getContext());
                 }
             }
         }
@@ -1925,7 +1893,7 @@ public class TabLayout extends HorizontalScrollView {
             for (int i2 = 0; i2 < this.p.getChildCount(); i2++) {
                 View childAt = this.p.getChildAt(i2);
                 if (childAt instanceof i) {
-                    ((i) childAt).u(getContext());
+                    ((i) childAt).q(getContext());
                 }
             }
         }
@@ -2002,7 +1970,7 @@ public class TabLayout extends HorizontalScrollView {
         }
     }
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     public static class j implements d {
         private final ViewPager a;
 

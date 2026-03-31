@@ -17,26 +17,26 @@ import android.os.Bundle;
 import android.os.SystemClock;
 import android.text.TextUtils;
 import android.util.Log;
-import defpackage.c70;
-import defpackage.k20;
-import defpackage.lo1;
-import defpackage.tt0;
+import defpackage.i80;
+import defpackage.jw1;
+import defpackage.k30;
+import defpackage.xx0;
 import java.util.concurrent.atomic.AtomicInteger;
 import net.metaquotes.channels.ChatMessage;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class a {
     private static final AtomicInteger a = new AtomicInteger((int) SystemClock.elapsedRealtime());
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     /* renamed from: com.google.firebase.messaging.a$a, reason: collision with other inner class name */
-    public static class C0087a {
-        public final lo1.e a;
+    public static class C0082a {
+        public final jw1.e a;
         public final String b;
         public final int c;
 
-        C0087a(lo1.e eVar, String str, int i) {
+        C0082a(jw1.e eVar, String str, int i) {
             this.a = eVar;
             this.b = str;
             this.c = i;
@@ -67,11 +67,11 @@ public abstract class a {
         return PendingIntent.getBroadcast(context, g(), new Intent("com.google.android.c2dm.intent.RECEIVE").setPackage(context2.getPackageName()).putExtra("wrapped_intent", intent), l(1073741824));
     }
 
-    public static C0087a d(Context context, Context context2, p pVar, String str, Bundle bundle) {
+    public static C0082a d(Context context, Context context2, p pVar, String str, Bundle bundle) {
         String packageName = context2.getPackageName();
         Resources resources = context2.getResources();
         PackageManager packageManager = context2.getPackageManager();
-        lo1.e eVar = new lo1.e(context2, str);
+        jw1.e eVar = new jw1.e(context2, str);
         String n = pVar.n(resources, packageName, "gcm.n.title");
         if (!TextUtils.isEmpty(n)) {
             eVar.j(n);
@@ -79,7 +79,7 @@ public abstract class a {
         String n2 = pVar.n(resources, packageName, "gcm.n.body");
         if (!TextUtils.isEmpty(n2)) {
             eVar.i(n2);
-            eVar.v(new lo1.c().h(n2));
+            eVar.v(new jw1.c().h(n2));
         }
         eVar.t(m(packageManager, resources, packageName, pVar.p("gcm.n.icon"), bundle));
         Uri n3 = n(packageName, pVar, resources);
@@ -127,10 +127,10 @@ public abstract class a {
             eVar.o(e[0], e[1], e[2]);
         }
         eVar.k(i(pVar));
-        return new C0087a(eVar, o(pVar), 0);
+        return new C0082a(eVar, o(pVar), 0);
     }
 
-    static C0087a e(Context context, p pVar) {
+    static C0082a e(Context context, p pVar) {
         Bundle j = j(context.getPackageManager(), context.getPackageName());
         return d(context, context, pVar, k(context, pVar.k(), j), j);
     }
@@ -174,7 +174,7 @@ public abstract class a {
             return null;
         }
         try {
-            return Integer.valueOf(c70.c(context, i));
+            return Integer.valueOf(i80.c(context, i));
         } catch (Resources.NotFoundException unused2) {
             Log.w("FirebaseMessaging", "Cannot find the color resource referenced in AndroidManifest.");
             return null;
@@ -210,7 +210,6 @@ public abstract class a {
     }
 
     public static String k(Context context, String str, Bundle bundle) {
-        Object systemService;
         NotificationChannel notificationChannel;
         String string;
         NotificationChannel notificationChannel2;
@@ -222,8 +221,7 @@ public abstract class a {
             if (context.getPackageManager().getApplicationInfo(context.getPackageName(), 0).targetSdkVersion < 26) {
                 return null;
             }
-            systemService = context.getSystemService((Class<Object>) NotificationManager.class);
-            NotificationManager notificationManager = (NotificationManager) systemService;
+            NotificationManager notificationManager = (NotificationManager) context.getSystemService(NotificationManager.class);
             if (!TextUtils.isEmpty(str)) {
                 notificationChannel3 = notificationManager.getNotificationChannel(str);
                 if (notificationChannel3 != null) {
@@ -250,7 +248,7 @@ public abstract class a {
                 } else {
                     string = context.getString(identifier);
                 }
-                notificationManager.createNotificationChannel(tt0.a("fcm_fallback_notification_channel", string, 3));
+                notificationManager.createNotificationChannel(xx0.a("fcm_fallback_notification_channel", string, 3));
             }
             return "fcm_fallback_notification_channel";
         } catch (PackageManager.NameNotFoundException unused) {
@@ -259,7 +257,7 @@ public abstract class a {
     }
 
     private static int l(int i) {
-        return Build.VERSION.SDK_INT >= 23 ? i | 67108864 : i;
+        return i | 67108864;
     }
 
     private static int m(PackageManager packageManager, Resources resources, String str, String str2, Bundle bundle) {
@@ -309,7 +307,7 @@ public abstract class a {
             return true;
         }
         try {
-            if (!k20.a(resources.getDrawable(i, null))) {
+            if (!k30.a(resources.getDrawable(i, null))) {
                 return true;
             }
             Log.e("FirebaseMessaging", "Adaptive icons cannot be used in notifications. Ignoring icon id: " + i);

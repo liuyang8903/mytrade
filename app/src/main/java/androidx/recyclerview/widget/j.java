@@ -2,14 +2,14 @@ package androidx.recyclerview.widget;
 
 import android.graphics.Canvas;
 import android.view.View;
-import defpackage.ix2;
-import defpackage.l21;
-import defpackage.y02;
+import defpackage.ab3;
+import defpackage.b71;
+import defpackage.ia2;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-class j implements l21 {
-    static final l21 a = new j();
+class j implements b71 {
+    static final b71 a = new j();
 
     j() {
     }
@@ -20,34 +20,34 @@ class j implements l21 {
         for (int i = 0; i < childCount; i++) {
             View childAt = recyclerView.getChildAt(i);
             if (childAt != view) {
-                float w = ix2.w(childAt);
-                if (w > f) {
-                    f = w;
+                float u = ab3.u(childAt);
+                if (u > f) {
+                    f = u;
                 }
             }
         }
         return f;
     }
 
-    @Override // defpackage.l21
+    @Override // defpackage.b71
     public void a(View view) {
-        int i = y02.a;
+        int i = ia2.a;
         Object tag = view.getTag(i);
         if (tag instanceof Float) {
-            ix2.y0(view, ((Float) tag).floatValue());
+            ab3.p0(view, ((Float) tag).floatValue());
         }
         view.setTag(i, null);
         view.setTranslationX(0.0f);
         view.setTranslationY(0.0f);
     }
 
-    @Override // defpackage.l21
+    @Override // defpackage.b71
     public void d(Canvas canvas, RecyclerView recyclerView, View view, float f, float f2, int i, boolean z) {
         if (z) {
-            int i2 = y02.a;
+            int i2 = ia2.a;
             if (view.getTag(i2) == null) {
-                Float valueOf = Float.valueOf(ix2.w(view));
-                ix2.y0(view, e(recyclerView, view) + 1.0f);
+                Float valueOf = Float.valueOf(ab3.u(view));
+                ab3.p0(view, e(recyclerView, view) + 1.0f);
                 view.setTag(i2, valueOf);
             }
         }
@@ -55,11 +55,11 @@ class j implements l21 {
         view.setTranslationY(f2);
     }
 
-    @Override // defpackage.l21
+    @Override // defpackage.b71
     public void b(View view) {
     }
 
-    @Override // defpackage.l21
+    @Override // defpackage.b71
     public void c(Canvas canvas, RecyclerView recyclerView, View view, float f, float f2, int i, boolean z) {
     }
 }

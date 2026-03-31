@@ -4,26 +4,26 @@ import android.accounts.Account;
 import android.content.Context;
 import android.os.Looper;
 import com.google.android.gms.common.api.Scope;
-import defpackage.b50;
-import defpackage.kq1;
-import defpackage.kw1;
-import defpackage.m00;
-import defpackage.u5;
-import defpackage.ut0;
+import defpackage.f10;
+import defpackage.ly1;
+import defpackage.v5;
+import defpackage.x42;
+import defpackage.yx0;
+import defpackage.z50;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.Set;
 import java.util.concurrent.Executor;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class c extends b implements u5.f {
-    private final m00 F;
+public abstract class c extends b implements v5.f {
+    private final f10 F;
     private final Set G;
     private final Account H;
 
-    protected c(Context context, Looper looper, int i, m00 m00Var, ut0.a aVar, ut0.b bVar) {
-        this(context, looper, i, m00Var, (b50) aVar, (kq1) bVar);
+    protected c(Context context, Looper looper, int i, f10 f10Var, yx0.a aVar, yx0.b bVar) {
+        this(context, looper, i, f10Var, (z50) aVar, (ly1) bVar);
     }
 
     private final Set k0(Set set) {
@@ -42,12 +42,12 @@ public abstract class c extends b implements u5.f {
         return this.G;
     }
 
-    @Override // u5.f
+    @Override // v5.f
     public Set a() {
         return n() ? this.G : Collections.EMPTY_SET;
     }
 
-    protected final m00 i0() {
+    protected final f10 i0() {
         return this.F;
     }
 
@@ -61,15 +61,15 @@ public abstract class c extends b implements u5.f {
         return null;
     }
 
-    protected c(Context context, Looper looper, int i, m00 m00Var, b50 b50Var, kq1 kq1Var) {
-        this(context, looper, d.a(context), com.google.android.gms.common.a.m(), i, m00Var, (b50) kw1.l(b50Var), (kq1) kw1.l(kq1Var));
+    protected c(Context context, Looper looper, int i, f10 f10Var, z50 z50Var, ly1 ly1Var) {
+        this(context, looper, d.a(context), com.google.android.gms.common.a.m(), i, f10Var, (z50) x42.l(z50Var), (ly1) x42.l(ly1Var));
     }
 
-    protected c(Context context, Looper looper, d dVar, com.google.android.gms.common.a aVar, int i, m00 m00Var, b50 b50Var, kq1 kq1Var) {
-        super(context, looper, dVar, aVar, i, b50Var == null ? null : new f(b50Var), kq1Var != null ? new g(kq1Var) : null, m00Var.j());
-        this.F = m00Var;
-        this.H = m00Var.a();
-        this.G = k0(m00Var.d());
+    protected c(Context context, Looper looper, d dVar, com.google.android.gms.common.a aVar, int i, f10 f10Var, z50 z50Var, ly1 ly1Var) {
+        super(context, looper, dVar, aVar, i, z50Var == null ? null : new f(z50Var), ly1Var != null ? new g(ly1Var) : null, f10Var.j());
+        this.F = f10Var;
+        this.H = f10Var.a();
+        this.G = k0(f10Var.d());
     }
 
     protected Set j0(Set set) {

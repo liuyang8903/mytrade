@@ -1,25 +1,25 @@
 package com.google.android.gms.measurement.internal;
 
-import defpackage.kw1;
-import defpackage.ll3;
+import defpackage.p14;
+import defpackage.x42;
 import java.net.URL;
 import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class o6 implements Runnable {
     private final URL m;
     private final String n;
     final /* synthetic */ p6 o;
-    private final ll3 p;
+    private final p14 p;
 
-    public o6(p6 p6Var, String str, URL url, byte[] bArr, Map map, ll3 ll3Var, byte[] bArr2) {
+    public o6(p6 p6Var, String str, URL url, byte[] bArr, Map map, p14 p14Var, byte[] bArr2) {
         this.o = p6Var;
-        kw1.f(str);
-        kw1.l(url);
-        kw1.l(ll3Var);
+        x42.f(str);
+        x42.l(url);
+        x42.l(p14Var);
         this.m = url;
-        this.p = ll3Var;
+        this.p = p14Var;
         this.n = str;
     }
 
@@ -33,24 +33,20 @@ final class o6 implements Runnable {
     }
 
     final /* synthetic */ void a(int i, Exception exc, byte[] bArr, Map map) {
-        ll3 ll3Var = this.p;
-        ll3Var.a.h(this.n, i, exc, bArr, map);
+        p14 p14Var = this.p;
+        p14Var.a.h(this.n, i, exc, bArr, map);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Removed duplicated region for block: B:37:0x009d  */
-    /* JADX WARN: Removed duplicated region for block: B:43:0x0091  */
+    /* JADX WARN: Removed duplicated region for block: B:37:0x00a1  */
+    /* JADX WARN: Removed duplicated region for block: B:43:0x0093  */
     /* JADX WARN: Type inference failed for: r4v0 */
     /* JADX WARN: Type inference failed for: r4v1 */
     /* JADX WARN: Type inference failed for: r4v10 */
-    /* JADX WARN: Type inference failed for: r4v11 */
     /* JADX WARN: Type inference failed for: r4v12 */
-    /* JADX WARN: Type inference failed for: r4v14 */
-    /* JADX WARN: Type inference failed for: r4v2 */
-    /* JADX WARN: Type inference failed for: r4v3 */
-    /* JADX WARN: Type inference failed for: r4v4, types: [java.util.Map] */
-    /* JADX WARN: Type inference failed for: r4v5, types: [java.util.Map] */
-    /* JADX WARN: Type inference failed for: r4v8 */
+    /* JADX WARN: Type inference failed for: r4v2, types: [java.util.Map] */
+    /* JADX WARN: Type inference failed for: r4v3, types: [java.util.Map] */
+    /* JADX WARN: Type inference failed for: r4v6 */
     /* JADX WARN: Type inference failed for: r4v9 */
     /* JADX WARN: Type inference failed for: r9v0, types: [com.google.android.gms.measurement.internal.o6] */
     @Override // java.lang.Runnable
@@ -106,10 +102,10 @@ final class o6 implements Runnable {
             return
         L64:
             r0 = move-exception
-            goto L8f
+            goto L91
         L66:
             r0 = move-exception
-            goto L9b
+            goto L9f
         L68:
             r0 = move-exception
             r6 = r1
@@ -120,55 +116,59 @@ final class o6 implements Runnable {
             throw r0     // Catch: java.lang.Throwable -> L64 java.io.IOException -> L66
         L70:
             r0 = move-exception
+        L71:
             r4 = r1
-            goto L8f
+            goto L91
         L73:
             r0 = move-exception
+        L74:
             r4 = r1
-            goto L9b
+            goto L9f
         L76:
             r2 = move-exception
-            r4 = r1
-        L78:
-            r0 = r2
-            r2 = 0
-            goto L8f
+            r4 = r2
+            r2 = r0
+            r0 = r4
+            goto L71
         L7b:
             r2 = move-exception
-            r4 = r1
-        L7d:
-            r0 = r2
-            r2 = 0
-            goto L9b
+            r4 = r2
+            r2 = r0
+            r0 = r4
+            goto L74
         L80:
             r2 = move-exception
             goto L8c
         L82:
             r2 = move-exception
-            goto L98
+            goto L9a
         L84:
             java.io.IOException r2 = new java.io.IOException     // Catch: java.lang.Throwable -> L80 java.io.IOException -> L82
             java.lang.String r3 = "Failed to obtain HTTP connection"
             r2.<init>(r3)     // Catch: java.lang.Throwable -> L80 java.io.IOException -> L82
             throw r2     // Catch: java.lang.Throwable -> L80 java.io.IOException -> L82
         L8c:
+            r3 = r2
+            r2 = r0
+            r0 = r3
             r3 = r1
             r4 = r3
-            goto L78
-        L8f:
-            if (r3 == 0) goto L94
+        L91:
+            if (r3 == 0) goto L96
             r3.disconnect()
-        L94:
+        L96:
             r9.b(r2, r1, r1, r4)
             throw r0
-        L98:
+        L9a:
+            r3 = r2
+            r2 = r0
+            r0 = r3
             r3 = r1
             r4 = r3
-            goto L7d
-        L9b:
-            if (r3 == 0) goto La0
+        L9f:
+            if (r3 == 0) goto La4
             r3.disconnect()
-        La0:
+        La4:
             r9.b(r2, r0, r1, r4)
             return
         */

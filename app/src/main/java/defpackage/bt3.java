@@ -1,24 +1,28 @@
 package defpackage;
 
+import java.util.Iterator;
 import java.util.List;
+import java.util.Map;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-final class bt3 extends sc3 {
-    final /* synthetic */ wu3 o;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    bt3(tt3 tt3Var, String str, wu3 wu3Var) {
-        super("getValue");
-        this.o = wu3Var;
+public abstract /* synthetic */ class bt3 {
+    public static rt3 a(gt3 gt3Var, rt3 rt3Var, v14 v14Var, List list) {
+        if (gt3Var.a(rt3Var.f())) {
+            rt3 n = gt3Var.n(rt3Var.f());
+            if (n instanceof ws3) {
+                return ((ws3) n).b(v14Var, list);
+            }
+            throw new IllegalArgumentException(String.format("%s is not a function", rt3Var.f()));
+        }
+        if (!"hasOwnProperty".equals(rt3Var.f())) {
+            throw new IllegalArgumentException(String.format("Object has no function %s", rt3Var.f()));
+        }
+        i34.h("hasOwnProperty", 1, list);
+        return gt3Var.a(v14Var.b((rt3) list.get(0)).f()) ? rt3.j : rt3.k;
     }
 
-    @Override // defpackage.sc3
-    public final nd3 a(rl3 rl3Var, List list) {
-        en3.h("getValue", 2, list);
-        nd3 b = rl3Var.b((nd3) list.get(0));
-        nd3 b2 = rl3Var.b((nd3) list.get(1));
-        String l = this.o.l(b.f());
-        return l != null ? new wd3(l) : b2;
+    public static Iterator b(Map map) {
+        return new et3(map.keySet().iterator());
     }
 }

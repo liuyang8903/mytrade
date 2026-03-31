@@ -4,33 +4,33 @@ import android.annotation.SuppressLint;
 import android.content.Context;
 import androidx.annotation.Keep;
 import com.google.firebase.components.ComponentRegistrar;
-import defpackage.j61;
-import defpackage.km0;
-import defpackage.mc0;
-import defpackage.n30;
-import defpackage.rj2;
-import defpackage.s4;
-import defpackage.t30;
-import defpackage.t4;
-import defpackage.z30;
+import defpackage.ib1;
+import defpackage.ie0;
+import defpackage.l40;
+import defpackage.m4;
+import defpackage.n4;
+import defpackage.qv2;
+import defpackage.r40;
+import defpackage.vp0;
+import defpackage.x40;
 import java.util.Arrays;
 import java.util.List;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 @Keep
 /* loaded from: classes.dex */
 public class AnalyticsConnectorRegistrar implements ComponentRegistrar {
     @Override // com.google.firebase.components.ComponentRegistrar
     @Keep
     @SuppressLint({"MissingPermission"})
-    public List<n30> getComponents() {
-        return Arrays.asList(n30.e(s4.class).b(mc0.k(km0.class)).b(mc0.k(Context.class)).b(mc0.k(rj2.class)).f(new z30() { // from class: com.google.firebase.analytics.connector.internal.a
-            @Override // defpackage.z30
-            public final Object a(t30 t30Var) {
-                s4 c;
-                c = t4.c((km0) t30Var.a(km0.class), (Context) t30Var.a(Context.class), (rj2) t30Var.a(rj2.class));
+    public List<l40> getComponents() {
+        return Arrays.asList(l40.e(m4.class).b(ie0.k(vp0.class)).b(ie0.k(Context.class)).b(ie0.k(qv2.class)).f(new x40() { // from class: com.google.firebase.analytics.connector.internal.a
+            @Override // defpackage.x40
+            public final Object a(r40 r40Var) {
+                m4 c;
+                c = n4.c((vp0) r40Var.a(vp0.class), (Context) r40Var.a(Context.class), (qv2) r40Var.a(qv2.class));
                 return c;
             }
-        }).e().d(), j61.b("fire-analytics", "21.1.1"));
+        }).e().d(), ib1.b("fire-analytics", "21.1.1"));
     }
 }

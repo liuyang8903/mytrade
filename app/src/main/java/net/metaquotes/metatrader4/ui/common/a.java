@@ -3,15 +3,15 @@ package net.metaquotes.metatrader4.ui.common;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.widget.FrameLayout;
-import defpackage.mx2;
-import defpackage.uh0;
-import defpackage.xs0;
-import defpackage.xu2;
+import defpackage.db3;
+import defpackage.hk0;
+import defpackage.l83;
+import defpackage.zw0;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
-public abstract class a extends FrameLayout implements xs0 {
-    private mx2 m;
+public abstract class a extends FrameLayout implements zw0 {
+    private db3 m;
     private boolean n;
 
     a(Context context, AttributeSet attributeSet) {
@@ -22,15 +22,15 @@ public abstract class a extends FrameLayout implements xs0 {
         c();
     }
 
-    public final mx2 a() {
+    public final db3 a() {
         if (this.m == null) {
             this.m = b();
         }
         return this.m;
     }
 
-    protected mx2 b() {
-        return new mx2(this, false);
+    protected db3 b() {
+        return new db3(this, false);
     }
 
     protected void c() {
@@ -38,10 +38,10 @@ public abstract class a extends FrameLayout implements xs0 {
             return;
         }
         this.n = true;
-        ((uh0) e()).a((EmptyDataStub) xu2.a(this));
+        ((hk0) e()).a((EmptyDataStub) l83.a(this));
     }
 
-    @Override // defpackage.ws0
+    @Override // defpackage.yw0
     public final Object e() {
         return a().e();
     }

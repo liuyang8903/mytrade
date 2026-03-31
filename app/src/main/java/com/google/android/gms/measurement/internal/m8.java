@@ -1,9 +1,9 @@
 package com.google.android.gms.measurement.internal;
 
 import android.os.Bundle;
-import defpackage.dv3;
+import defpackage.gb4;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 final class m8 {
     protected long a;
@@ -39,7 +39,7 @@ final class m8 {
     public final boolean d(boolean z, boolean z2, long j) {
         this.d.h();
         this.d.i();
-        dv3.c();
+        gb4.c();
         if (!this.d.a.z().B(null, z2.f0)) {
             this.d.a.F().o.b(this.d.a.c().a());
         } else if (this.d.a.o()) {

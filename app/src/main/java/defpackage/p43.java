@@ -1,53 +1,42 @@
 package defpackage;
 
-import android.content.Context;
-import androidx.work.WorkerParameters;
-import androidx.work.c;
+import android.util.Base64;
+import defpackage.ib;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public abstract class p43 {
-    private static final c c(Context context, String str, WorkerParameters workerParameters) {
-        String str2;
-        try {
-            Object newInstance = d(str).getDeclaredConstructor(Context.class, WorkerParameters.class).newInstance(context, workerParameters);
-            v11.d(newInstance, "{\n                val co…Parameters)\n            }");
-            return (c) newInstance;
-        } catch (Throwable th) {
-            e91 e = e91.e();
-            str2 = q43.a;
-            e.d(str2, "Could not instantiate " + str, th);
-            throw th;
-        }
+
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
+    public static abstract class a {
+        public abstract p43 a();
+
+        public abstract a b(String str);
+
+        public abstract a c(byte[] bArr);
+
+        public abstract a d(e62 e62Var);
     }
 
-    private static final Class d(String str) {
-        String str2;
-        try {
-            Class<? extends U> asSubclass = Class.forName(str).asSubclass(c.class);
-            v11.d(asSubclass, "{\n                Class.…class.java)\n            }");
-            return asSubclass;
-        } catch (Throwable th) {
-            e91 e = e91.e();
-            str2 = q43.a;
-            e.d(str2, "Invalid class: " + str, th);
-            throw th;
-        }
+    public static a a() {
+        return new ib.b().d(e62.DEFAULT);
     }
 
-    public abstract c a(Context context, String str, WorkerParameters workerParameters);
+    public abstract String b();
 
-    public final c b(Context context, String str, WorkerParameters workerParameters) {
-        v11.e(context, "appContext");
-        v11.e(str, "workerClassName");
-        v11.e(workerParameters, "workerParameters");
-        c a = a(context, str, workerParameters);
-        if (a == null) {
-            a = c(context, str, workerParameters);
-        }
-        if (!a.j()) {
-            return a;
-        }
-        throw new IllegalStateException("WorkerFactory (" + getClass().getName() + ") returned an instance of a ListenableWorker (" + str + ") which has already been invoked. createWorker() must always return a new instance of a ListenableWorker.");
+    public abstract byte[] c();
+
+    public abstract e62 d();
+
+    public boolean e() {
+        return c() != null;
+    }
+
+    public p43 f(e62 e62Var) {
+        return a().b(b()).d(e62Var).c(c()).a();
+    }
+
+    public final String toString() {
+        return String.format("TransportContext(%s, %s, %s)", b(), d(), c() == null ? "" : Base64.encodeToString(c(), 2));
     }
 }

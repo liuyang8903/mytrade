@@ -9,10 +9,10 @@ import android.os.Process;
 import android.os.SystemClock;
 import android.util.Log;
 import com.google.firebase.messaging.a;
-import defpackage.by0;
-import defpackage.lo1;
-import defpackage.lu1;
-import defpackage.mn2;
+import defpackage.jw1;
+import defpackage.l21;
+import defpackage.pz2;
+import defpackage.q22;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.ExecutionException;
@@ -20,7 +20,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 class c {
     private final ExecutorService a;
@@ -37,7 +37,7 @@ class c {
         if (((KeyguardManager) this.b.getSystemService("keyguard")).inKeyguardRestrictedInputMode()) {
             return false;
         }
-        if (!lu1.c()) {
+        if (!q22.c()) {
             SystemClock.sleep(10L);
         }
         int myPid = Process.myPid();
@@ -59,38 +59,38 @@ class c {
         return false;
     }
 
-    private void c(a.C0087a c0087a) {
+    private void c(a.C0082a c0082a) {
         if (Log.isLoggable("FirebaseMessaging", 3)) {
             Log.d("FirebaseMessaging", "Showing notification");
         }
-        ((NotificationManager) this.b.getSystemService("notification")).notify(c0087a.b, c0087a.c, c0087a.a.b());
+        ((NotificationManager) this.b.getSystemService("notification")).notify(c0082a.b, c0082a.c, c0082a.a.b());
     }
 
-    private by0 d() {
-        by0 d = by0.d(this.c.p("gcm.n.image"));
-        if (d != null) {
-            d.g(this.a);
+    private l21 d() {
+        l21 g = l21.g(this.c.p("gcm.n.image"));
+        if (g != null) {
+            g.l(this.a);
         }
-        return d;
+        return g;
     }
 
-    private void e(lo1.e eVar, by0 by0Var) {
-        if (by0Var == null) {
+    private void e(jw1.e eVar, l21 l21Var) {
+        if (l21Var == null) {
             return;
         }
         try {
-            Bitmap bitmap = (Bitmap) mn2.b(by0Var.e(), 5L, TimeUnit.SECONDS);
+            Bitmap bitmap = (Bitmap) pz2.b(l21Var.j(), 5L, TimeUnit.SECONDS);
             eVar.n(bitmap);
-            eVar.v(new lo1.b().i(bitmap).h(null));
+            eVar.v(new jw1.b().i(bitmap).h(null));
         } catch (InterruptedException unused) {
             Log.w("FirebaseMessaging", "Interrupted while downloading image, showing notification without it");
-            by0Var.close();
+            l21Var.close();
             Thread.currentThread().interrupt();
         } catch (ExecutionException e) {
             Log.w("FirebaseMessaging", "Failed to download image: " + e.getCause());
         } catch (TimeoutException unused2) {
             Log.w("FirebaseMessaging", "Failed to download image in time, showing notification without it");
-            by0Var.close();
+            l21Var.close();
         }
     }
 
@@ -101,8 +101,8 @@ class c {
         if (b()) {
             return false;
         }
-        by0 d = d();
-        a.C0087a e = a.e(this.b, this.c);
+        l21 d = d();
+        a.C0082a e = a.e(this.b, this.c);
         e(e.a, d);
         c(e);
         return true;

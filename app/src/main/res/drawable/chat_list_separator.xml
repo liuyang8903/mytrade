@@ -2,7 +2,7 @@
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:left="78dp">
         <shape android:shape="rectangle">
-            <solid android:color="@color/color_list_divider"/>
+            <solid android:color="?attr/channelsColorBorder"/>
             <size android:height="1dp"/>
         </shape>
     </item>

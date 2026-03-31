@@ -6,13 +6,13 @@ import android.util.DisplayMetrics;
 import android.view.View;
 import androidx.recyclerview.widget.RecyclerView;
 
-/* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+/* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
 /* loaded from: classes.dex */
 public class o extends s {
     private n d;
     private n e;
 
-    /* compiled from: r8-map-id-20b0a690ca27d3c2fd627973c59e0dd9181c1faa1595dcda116b98c6d5d2770e */
+    /* compiled from: r8-map-id-e729e9dde62c6279a7bbc60b7926be40849d459299a5b2a4cd6d7f11d43b1cc4 */
     class a extends l {
         a(Context context) {
             super(context);
@@ -148,20 +148,20 @@ public class o extends s {
         }
         int P = pVar.P();
         View view = null;
+        int i3 = Integer.MAX_VALUE;
+        int i4 = Integer.MIN_VALUE;
         View view2 = null;
-        int i3 = Integer.MIN_VALUE;
-        int i4 = Integer.MAX_VALUE;
         for (int i5 = 0; i5 < P; i5++) {
             View O = pVar.O(i5);
             if (O != null) {
                 int k = k(O, n);
-                if (k <= 0 && k > i3) {
+                if (k <= 0 && k > i4) {
                     view2 = O;
-                    i3 = k;
-                }
-                if (k >= 0 && k < i4) {
-                    view = O;
                     i4 = k;
+                }
+                if (k >= 0 && k < i3) {
+                    view = O;
+                    i3 = k;
                 }
             }
         }
